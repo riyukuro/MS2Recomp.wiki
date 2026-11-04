@@ -14,4 +14,4 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `duration` | `float` | `m_fDuration` |  |  | `FUN_14185f0b0` 0x14185f0b0 | 223 |
+| `duration` | `float` | `m_fDuration` |  |  | `FUN_14185f0b0`<br>0x14185f0b0 | 223 |

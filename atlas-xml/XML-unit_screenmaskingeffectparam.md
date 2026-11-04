@@ -14,6 +14,6 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `blendingMin` | `float` | `m_fBlendingMin` |  |  | `vfunc_1` 0x140dca130 | 53 |
-| `blendingMax` | `float` | `m_fBlendingMax` |  |  | `vfunc_1` 0x140dca130 | 54 |
-| `texture` | `CString` | `m_strTexture` |  |  | `vfunc_1` 0x140dca130 | 55 |
+| `blendingMin` | `float` | `m_fBlendingMin` |  |  | `vfunc_1`<br>0x140dca130 | 53 |
+| `blendingMax` | `float` | `m_fBlendingMax` |  |  | `vfunc_1`<br>0x140dca130 | 54 |
+| `texture` | `CString` | `m_strTexture` |  |  | `vfunc_1`<br>0x140dca130 | 55 |

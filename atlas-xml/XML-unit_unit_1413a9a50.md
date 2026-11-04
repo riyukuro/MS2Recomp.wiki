@@ -14,5 +14,5 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `rangeBeg` | `int` | `m_nRangeBeg` |  |  | `vfunc_2` 0x1413a9c70 | 81 |
-| `rangeEnd` | `int` | `m_nRangeEnd` |  |  | `vfunc_2` 0x1413a9c70 | 82 |
+| `rangeBeg` | `int` | `m_nRangeBeg` |  |  | `vfunc_2`<br>0x1413a9c70 | 81 |
+| `rangeEnd` | `int` | `m_nRangeEnd` |  |  | `vfunc_2`<br>0x1413a9c70 | 82 |

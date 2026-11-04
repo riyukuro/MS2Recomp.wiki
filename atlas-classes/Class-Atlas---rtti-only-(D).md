@@ -14,7 +14,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f0a630` · subobject +0x0 · 4 slots
 
@@ -37,7 +37,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142d585d8` · subobject +0x0 · 4 slots
 
@@ -60,7 +60,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e2f7d0` · subobject +0x0 · 4 slots
 
@@ -83,7 +83,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f2bf78` · subobject +0x0 · 4 slots
 
@@ -106,7 +106,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f48128` · subobject +0x0 · 4 slots
 
@@ -129,7 +129,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ecc400` · subobject +0x0 · 4 slots
 
@@ -152,7 +152,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e14358` · subobject +0x0 · 4 slots
 
@@ -175,7 +175,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ea6f30` · subobject +0x0 · 4 slots
 
@@ -198,7 +198,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f7f528` · subobject +0x0 · 4 slots
 
@@ -221,7 +221,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f5fbb8` · subobject +0x0 · 4 slots
 
@@ -244,7 +244,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e3b578` · subobject +0x0 · 4 slots
 
@@ -267,7 +267,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e3b5a0` · subobject +0x0 · 4 slots
 
@@ -290,7 +290,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e3b640` · subobject +0x0 · 4 slots
 
@@ -313,7 +313,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e3b5f0` · subobject +0x0 · 4 slots
 
@@ -336,7 +336,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e3b618` · subobject +0x0 · 4 slots
 
@@ -359,7 +359,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e3b5c8` · subobject +0x0 · 4 slots
 
@@ -382,7 +382,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fe2680` · subobject +0x0 · 4 slots
 
@@ -405,7 +405,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e24b68` · subobject +0x0 · 4 slots
 
@@ -428,7 +428,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e83c18` · subobject +0x0 · 4 slots
 
@@ -451,7 +451,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e08618` · subobject +0x0 · 4 slots
 
@@ -474,7 +474,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e09448` · subobject +0x0 · 4 slots
 
@@ -497,7 +497,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e86138` · subobject +0x0 · 4 slots
 
@@ -520,7 +520,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e0d448` · subobject +0x0 · 4 slots
 
@@ -543,7 +543,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e32d08` · subobject +0x0 · 4 slots
 
@@ -566,7 +566,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142dcde30` · subobject +0x0 · 4 slots
 
@@ -589,7 +589,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e19b18` · subobject +0x0 · 4 slots
 
@@ -612,7 +612,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142de9bd8` · subobject +0x0 · 4 slots
 
@@ -635,7 +635,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e691b0` · subobject +0x0 · 4 slots
 
@@ -643,7 +643,7 @@ COL `0x14327d458` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140ede700` | `Unk_ReportDelegateImpl::~Unk_ReportDelegateImpl` | - |
+| 0 | `0x140ede700` | `Unk_ReportDelegateImpl::`<br>`~Unk_ReportDelegateImpl` | - |
 | 1 | `0x140ede920` | `Unk_ReportDelegateImpl::vfunc_1` | - |
 | 2 | `0x140ede980` | `Unk_ReportDelegateImpl::vfunc_2` | - |
 | 3 | `0x140edea00` | `Unk_ReportDelegateImpl::vfunc_3` | - |
@@ -658,7 +658,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142df8658` · subobject +0x0 · 4 slots
 
@@ -681,7 +681,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e6d4c0` · subobject +0x0 · 4 slots
 
@@ -704,7 +704,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ea04c8` · subobject +0x0 · 4 slots
 
@@ -727,7 +727,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e6da18` · subobject +0x0 · 4 slots
 
@@ -750,7 +750,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fa0ea8` · subobject +0x0 · 4 slots
 
@@ -773,7 +773,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f94220` · subobject +0x0 · 4 slots
 
@@ -796,7 +796,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e6f850` · subobject +0x0 · 4 slots
 
@@ -819,7 +819,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142dee660` · subobject +0x0 · 4 slots
 
@@ -842,7 +842,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e738d8` · subobject +0x0 · 4 slots
 
@@ -865,7 +865,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ea23e8` · subobject +0x0 · 4 slots
 
@@ -888,7 +888,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f98f00` · subobject +0x0 · 4 slots
 
@@ -911,7 +911,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e758c8` · subobject +0x0 · 4 slots
 
@@ -934,7 +934,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f9b250` · subobject +0x0 · 4 slots
 
@@ -957,7 +957,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142df5580` · subobject +0x0 · 4 slots
 
@@ -980,7 +980,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e41858` · subobject +0x0 · 4 slots
 
@@ -1003,7 +1003,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f96438` · subobject +0x0 · 4 slots
 
@@ -1026,7 +1026,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f9dfb0` · subobject +0x0 · 4 slots
 
@@ -1049,7 +1049,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142edc488` · subobject +0x0 · 4 slots
 
@@ -1072,7 +1072,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e45290` · subobject +0x0 · 4 slots
 
@@ -1095,7 +1095,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e43770` · subobject +0x0 · 4 slots
 
@@ -1118,7 +1118,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e784d8` · subobject +0x0 · 4 slots
 
@@ -1141,7 +1141,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fa4880` · subobject +0x0 · 4 slots
 
@@ -1164,7 +1164,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fa6df0` · subobject +0x0 · 4 slots
 
@@ -1187,7 +1187,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e49a50` · subobject +0x0 · 4 slots
 
@@ -1210,7 +1210,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142faf498` · subobject +0x0 · 4 slots
 
@@ -1233,7 +1233,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e4a328` · subobject +0x0 · 4 slots
 
@@ -1256,7 +1256,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142edde98` · subobject +0x0 · 4 slots
 
@@ -1279,7 +1279,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e01a58` · subobject +0x0 · 4 slots
 
@@ -1302,7 +1302,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e02408` · subobject +0x0 · 4 slots
 
@@ -1325,7 +1325,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e02c50` · subobject +0x0 · 4 slots
 
@@ -1348,7 +1348,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e8d378` · subobject +0x0 · 4 slots
 
@@ -1371,7 +1371,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fb1190` · subobject +0x0 · 4 slots
 
@@ -1394,7 +1394,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e29550` · subobject +0x0 · 4 slots
 
@@ -1417,7 +1417,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e03428` · subobject +0x0 · 4 slots
 
@@ -1440,7 +1440,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e04488` · subobject +0x0 · 4 slots
 
@@ -1463,7 +1463,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e051b0` · subobject +0x0 · 4 slots
 
@@ -1486,7 +1486,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fb5dc8` · subobject +0x0 · 4 slots
 
@@ -1509,7 +1509,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fb5df0` · subobject +0x0 · 4 slots
 
@@ -1532,7 +1532,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fb70b8` · subobject +0x0 · 4 slots
 
@@ -1555,7 +1555,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fb88b8` · subobject +0x0 · 4 slots
 
@@ -1578,7 +1578,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fba5b0` · subobject +0x0 · 4 slots
 
@@ -1601,7 +1601,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e06460` · subobject +0x0 · 4 slots
 
@@ -1624,7 +1624,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e4c338` · subobject +0x0 · 4 slots
 
@@ -1647,7 +1647,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e07900` · subobject +0x0 · 4 slots
 
@@ -1670,7 +1670,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e5ecf0` · subobject +0x0 · 4 slots
 
@@ -1693,7 +1693,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fbc028` · subobject +0x0 · 4 slots
 
@@ -1716,7 +1716,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e4d9f8` · subobject +0x0 · 4 slots
 
@@ -1739,7 +1739,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ed6c98` · subobject +0x0 · 4 slots
 
@@ -1762,7 +1762,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e7ff00` · subobject +0x0 · 4 slots
 
@@ -1785,7 +1785,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e82058` · subobject +0x0 · 4 slots
 
@@ -1808,7 +1808,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e87498` · subobject +0x0 · 4 slots
 
@@ -1831,7 +1831,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fbe068` · subobject +0x0 · 4 slots
 
@@ -1854,7 +1854,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e0e0f8` · subobject +0x0 · 4 slots
 
@@ -1877,7 +1877,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fbef98` · subobject +0x0 · 4 slots
 
@@ -1900,7 +1900,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e61218` · subobject +0x0 · 4 slots
 
@@ -1923,7 +1923,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e632d8` · subobject +0x0 · 4 slots
 
@@ -1946,7 +1946,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e0ea30` · subobject +0x0 · 4 slots
 
@@ -1969,7 +1969,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e0f208` · subobject +0x0 · 4 slots
 
@@ -1992,7 +1992,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ee85d8` · subobject +0x0 · 4 slots
 
@@ -2015,7 +2015,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ee95e8` · subobject +0x0 · 4 slots
 
@@ -2038,7 +2038,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fc6500` · subobject +0x0 · 4 slots
 
@@ -2061,7 +2061,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e51f40` · subobject +0x0 · 4 slots
 
@@ -2084,7 +2084,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fcd8c0` · subobject +0x0 · 4 slots
 
@@ -2107,7 +2107,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fd2790` · subobject +0x0 · 4 slots
 
@@ -2130,7 +2130,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142eed958` · subobject +0x0 · 4 slots
 
@@ -2153,7 +2153,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e54058` · subobject +0x0 · 4 slots
 
@@ -2176,7 +2176,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fd4930` · subobject +0x0 · 4 slots
 
@@ -2199,7 +2199,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fd8620` · subobject +0x0 · 4 slots
 
@@ -2222,7 +2222,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fdc398` · subobject +0x0 · 4 slots
 
@@ -2245,7 +2245,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f60990` · subobject +0x0 · 4 slots
 
@@ -2268,7 +2268,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fe5910` · subobject +0x0 · 4 slots
 
@@ -2291,7 +2291,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e66d70` · subobject +0x0 · 4 slots
 
@@ -2314,7 +2314,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e8ada0` · subobject +0x0 · 4 slots
 
@@ -2337,7 +2337,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fe67b0` · subobject +0x0 · 4 slots
 
@@ -2360,7 +2360,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fe72f8` · subobject +0x0 · 4 slots
 
@@ -2383,7 +2383,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e8c0c0` · subobject +0x0 · 4 slots
 
@@ -2406,7 +2406,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142feb260` · subobject +0x0 · 4 slots
 
@@ -2429,7 +2429,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142febe00` · subobject +0x0 · 4 slots
 
@@ -2452,7 +2452,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e29578` · subobject +0x0 · 4 slots
 
@@ -2475,7 +2475,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e6bf50` · subobject +0x0 · 4 slots
 
@@ -2498,7 +2498,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e8d8e0` · subobject +0x0 · 4 slots
 
@@ -2521,7 +2521,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fef290` · subobject +0x0 · 4 slots
 
@@ -2544,7 +2544,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e934c0` · subobject +0x0 · 4 slots
 
@@ -2567,7 +2567,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e96d98` · subobject +0x0 · 4 slots
 
@@ -2590,7 +2590,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e97660` · subobject +0x0 · 4 slots
 
@@ -2613,7 +2613,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e98910` · subobject +0x0 · 4 slots
 
@@ -2636,7 +2636,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ff3620` · subobject +0x0 · 4 slots
 
@@ -2659,7 +2659,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ff7b50` · subobject +0x0 · 4 slots
 
@@ -2682,7 +2682,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool`<br>`__cdecl(int, class`<br>`CMsgBoxData const &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142db0cf0` · subobject +0x0 · 4 slots
 
@@ -2722,7 +2722,7 @@ RTTI `Delegate<class ATL::CStringT<char, class StrTraitMFC_DLL<char, class ATL::
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<class ATL::CStringT<char,`<br>`class StrTraitMFC_DLL<char, class`<br>`ATL::ChTraitsCRT<char>>> __cdecl(`<br>`class ATL::CStringT<char, class`<br>`StrTraitMFC_DLL<char, class ATL::`<br>`ChTraitsCRT<char>>> const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<class ATL:`<br>`:CStringT<char,`<br>`class StrTraitMFC_DLL<`<br>`char, class ATL::`<br>`ChTraitsCRT<char>>`<br>`> __cdecl(class ATL:`<br>`:CStringT<char,`<br>`class StrTraitMFC_DLL<`<br>`char, class ATL::`<br>`ChTraitsCRT<char>>`<br>`> const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f8dda0` · subobject +0x0 · 4 slots
 
@@ -2762,7 +2762,7 @@ RTTI `Delegate<int __cdecl(class ItemInfoSlot &)>::DelegateImpl<struct std::pair
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<int __cdecl(class`<br>`ItemInfoSlot &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<int`<br>`__cdecl(class`<br>`ItemInfoSlot &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ec5c80` · subobject +0x0 · 4 slots
 
@@ -2802,7 +2802,7 @@ RTTI `Delegate<void __cdecl(class AScript &)>::DelegateImpl<struct std::pair<cla
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`AScript &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`AScript &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ee85b0` · subobject +0x0 · 4 slots
 
@@ -2842,7 +2842,7 @@ RTTI `Delegate<void __cdecl(class ATL::CAtlList<class TPtr<class CEquipItem>, cl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class ATL::`<br>`CAtlList<class TPtr<class`<br>`CEquipItem>, class ATL::`<br>`CElementTraits<class TPtr<class`<br>`CEquipItem>>> &, class CEquipment`<br>`&)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class ATL::`<br>`CAtlList<class TPtr<`<br>`class CEquipItem>,`<br>`class ATL::`<br>`CElementTraits<`<br>`class TPtr<class`<br>`CEquipItem>>> &,`<br>`class CEquipment &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ee8560` · subobject +0x0 · 4 slots
 
@@ -2882,7 +2882,7 @@ RTTI `Delegate<void __cdecl(class ATL::CStringT<char, class StrTraitMFC_DLL<char
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class ATL::`<br>`CStringT<char, class`<br>`StrTraitMFC_DLL<char, class ATL::`<br>`ChTraitsCRT<char>>> const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class ATL::`<br>`CStringT<char, class`<br>`StrTraitMFC_DLL<`<br>`char, class ATL::`<br>`ChTraitsCRT<char>>`<br>`> const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ff07b0` · subobject +0x0 · 4 slots
 
@@ -2922,7 +2922,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e72bc0` · subobject +0x0 · 4 slots
 
@@ -2945,7 +2945,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e72b20` · subobject +0x0 · 4 slots
 
@@ -2968,7 +2968,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e346d8` · subobject +0x0 · 4 slots
 
@@ -2991,7 +2991,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f57800` · subobject +0x0 · 4 slots
 
@@ -3014,7 +3014,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e8a3f8` · subobject +0x0 · 4 slots
 
@@ -3037,7 +3037,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e20ef8` · subobject +0x0 · 4 slots
 
@@ -3060,7 +3060,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e16288` · subobject +0x0 · 4 slots
 
@@ -3083,7 +3083,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ea0450` · subobject +0x0 · 4 slots
 
@@ -3106,7 +3106,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f941d0` · subobject +0x0 · 4 slots
 
@@ -3129,7 +3129,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e6f800` · subobject +0x0 · 4 slots
 
@@ -3152,7 +3152,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f97c78` · subobject +0x0 · 4 slots
 
@@ -3175,7 +3175,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142df1f80` · subobject +0x0 · 4 slots
 
@@ -3198,7 +3198,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f9b228` · subobject +0x0 · 4 slots
 
@@ -3221,7 +3221,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142df5530` · subobject +0x0 · 4 slots
 
@@ -3244,7 +3244,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142dfa258` · subobject +0x0 · 4 slots
 
@@ -3267,7 +3267,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ed1d98` · subobject +0x0 · 4 slots
 
@@ -3290,7 +3290,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142dfae70` · subobject +0x0 · 4 slots
 
@@ -3313,7 +3313,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142dfbef8` · subobject +0x0 · 4 slots
 
@@ -3336,7 +3336,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e43e10` · subobject +0x0 · 4 slots
 
@@ -3359,7 +3359,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142dfc450` · subobject +0x0 · 4 slots
 
@@ -3382,7 +3382,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e46698` · subobject +0x0 · 4 slots
 
@@ -3405,7 +3405,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142edc4b0` · subobject +0x0 · 4 slots
 
@@ -3428,7 +3428,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e45308` · subobject +0x0 · 4 slots
 
@@ -3451,7 +3451,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fa6da0` · subobject +0x0 · 4 slots
 
@@ -3474,7 +3474,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142faf448` · subobject +0x0 · 4 slots
 
@@ -3497,7 +3497,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e04438` · subobject +0x0 · 4 slots
 
@@ -3520,7 +3520,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fb7068` · subobject +0x0 · 4 slots
 
@@ -3543,7 +3543,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e4b9a0` · subobject +0x0 · 4 slots
 
@@ -3566,7 +3566,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e4e1e0` · subobject +0x0 · 4 slots
 
@@ -3589,7 +3589,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e4eb00` · subobject +0x0 · 4 slots
 
@@ -3612,7 +3612,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e7fe88` · subobject +0x0 · 4 slots
 
@@ -3635,7 +3635,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e80d08` · subobject +0x0 · 4 slots
 
@@ -3658,7 +3658,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e81fe0` · subobject +0x0 · 4 slots
 
@@ -3681,7 +3681,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e827b0` · subobject +0x0 · 4 slots
 
@@ -3704,7 +3704,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fbe040` · subobject +0x0 · 4 slots
 
@@ -3727,7 +3727,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e4fbf0` · subobject +0x0 · 4 slots
 
@@ -3750,7 +3750,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fc7cc0` · subobject +0x0 · 4 slots
 
@@ -3773,7 +3773,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fd2768` · subobject +0x0 · 4 slots
 
@@ -3796,7 +3796,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e53768` · subobject +0x0 · 4 slots
 
@@ -3819,7 +3819,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142eebd98` · subobject +0x0 · 4 slots
 
@@ -3842,7 +3842,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142eed908` · subobject +0x0 · 4 slots
 
@@ -3865,7 +3865,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fd4908` · subobject +0x0 · 4 slots
 
@@ -3888,7 +3888,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fd85f8` · subobject +0x0 · 4 slots
 
@@ -3911,7 +3911,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fd9d30` · subobject +0x0 · 4 slots
 
@@ -3934,7 +3934,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fddc18` · subobject +0x0 · 4 slots
 
@@ -3957,7 +3957,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e59148` · subobject +0x0 · 4 slots
 
@@ -3980,7 +3980,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fe1360` · subobject +0x0 · 4 slots
 
@@ -4003,7 +4003,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fe5820` · subobject +0x0 · 4 slots
 
@@ -4026,7 +4026,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ef4e68` · subobject +0x0 · 4 slots
 
@@ -4049,7 +4049,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e92a20` · subobject +0x0 · 4 slots
 
@@ -4072,7 +4072,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e93498` · subobject +0x0 · 4 slots
 
@@ -4095,7 +4095,7 @@ RTTI `Delegate<void __cdecl(class CInPacket &)>::DelegateImpl<struct std::pair<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CInPacket &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CInPacket &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e988c0` · subobject +0x0 · 4 slots
 
@@ -4135,7 +4135,7 @@ RTTI `Delegate<void __cdecl(class CLogStringCtx *)>::DelegateImpl<struct std::pa
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`CLogStringCtx *)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`CLogStringCtx *)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f16450` · subobject +0x0 · 4 slots
 
@@ -4175,7 +4175,7 @@ RTTI `Delegate<void __cdecl(class GameEventVariable *)>::DelegateImpl<struct std
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`GameEventVariable *)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`GameEventVariable`<br>`*)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ea0478` · subobject +0x0 · 4 slots
 
@@ -4198,7 +4198,7 @@ RTTI `Delegate<void __cdecl(class GameEventVariable *)>::DelegateImpl<struct std
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`GameEventVariable *)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`GameEventVariable`<br>`*)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142df1fa8` · subobject +0x0 · 4 slots
 
@@ -4221,7 +4221,7 @@ RTTI `Delegate<void __cdecl(class GameEventVariable *)>::DelegateImpl<struct std
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`GameEventVariable *)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`GameEventVariable`<br>`*)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142df5e30` · subobject +0x0 · 4 slots
 
@@ -4244,7 +4244,7 @@ RTTI `Delegate<void __cdecl(class GameEventVariable *)>::DelegateImpl<struct std
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`GameEventVariable *)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`GameEventVariable`<br>`*)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e20ed0` · subobject +0x0 · 4 slots
 
@@ -4267,7 +4267,7 @@ RTTI `Delegate<void __cdecl(class GameEventVariable *)>::DelegateImpl<struct std
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`GameEventVariable *)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`GameEventVariable`<br>`*)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142dfae48` · subobject +0x0 · 4 slots
 
@@ -4290,7 +4290,7 @@ RTTI `Delegate<void __cdecl(class GameEventVariable *)>::DelegateImpl<struct std
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`GameEventVariable *)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`GameEventVariable`<br>`*)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fa6d78` · subobject +0x0 · 4 slots
 
@@ -4313,7 +4313,7 @@ RTTI `Delegate<void __cdecl(class GameEventVariable *)>::DelegateImpl<struct std
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`GameEventVariable *)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`GameEventVariable`<br>`*)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e59170` · subobject +0x0 · 4 slots
 
@@ -4336,7 +4336,7 @@ RTTI `Delegate<void __cdecl(class GameEventVariable *)>::DelegateImpl<struct std
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`GameEventVariable *)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`GameEventVariable`<br>`*)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e5cff8` · subobject +0x0 · 4 slots
 
@@ -4376,7 +4376,7 @@ RTTI `Delegate<void __cdecl(class ItemInfoSlot &, class ASSlot &)>::DelegateImpl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`ItemInfoSlot &, class ASSlot &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemInfoSlot &, class`<br>`ASSlot &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ec5ca8` · subobject +0x0 · 4 slots
 
@@ -4399,7 +4399,7 @@ RTTI `Delegate<void __cdecl(class ItemInfoSlot &, class ASSlot &)>::DelegateImpl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`ItemInfoSlot &, class ASSlot &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemInfoSlot &, class`<br>`ASSlot &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e83bf0` · subobject +0x0 · 4 slots
 
@@ -4422,7 +4422,7 @@ RTTI `Delegate<void __cdecl(class ItemInfoSlot &, class ASSlot &)>::DelegateImpl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`ItemInfoSlot &, class ASSlot &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemInfoSlot &, class`<br>`ASSlot &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e08640` · subobject +0x0 · 4 slots
 
@@ -4445,7 +4445,7 @@ RTTI `Delegate<void __cdecl(class ItemInfoSlot &, class ASSlot &)>::DelegateImpl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`ItemInfoSlot &, class ASSlot &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemInfoSlot &, class`<br>`ASSlot &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e84da0` · subobject +0x0 · 4 slots
 
@@ -4468,7 +4468,7 @@ RTTI `Delegate<void __cdecl(class ItemInfoSlot &, class ASSlot &)>::DelegateImpl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`ItemInfoSlot &, class ASSlot &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemInfoSlot &, class`<br>`ASSlot &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e0d470` · subobject +0x0 · 4 slots
 
@@ -4491,7 +4491,7 @@ RTTI `Delegate<void __cdecl(class ItemInfoSlot &, class ASSlot &)>::DelegateImpl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`ItemInfoSlot &, class ASSlot &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemInfoSlot &, class`<br>`ASSlot &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142faf4c0` · subobject +0x0 · 4 slots
 
@@ -4531,7 +4531,7 @@ RTTI `Delegate<void __cdecl(class ItemInfoSlot &, class ASTooltip &)>::DelegateI
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`ItemInfoSlot &, class ASTooltip`<br>`&)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemInfoSlot &, class`<br>`ASTooltip &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e84dc8` · subobject +0x0 · 4 slots
 
@@ -4554,7 +4554,7 @@ RTTI `Delegate<void __cdecl(class ItemInfoSlot &, class ASTooltip &)>::DelegateI
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`ItemInfoSlot &, class ASTooltip`<br>`&)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemInfoSlot &, class`<br>`ASTooltip &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e0d498` · subobject +0x0 · 4 slots
 
@@ -4594,7 +4594,7 @@ RTTI `Delegate<void __cdecl(class ItemScrollSlot &)>::DelegateImpl<struct std::p
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`ItemScrollSlot &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemScrollSlot &)>:`<br>`:DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e4cc88` · subobject +0x0 · 4 slots
 
@@ -4617,7 +4617,7 @@ RTTI `Delegate<void __cdecl(class ItemScrollSlot &)>::DelegateImpl<struct std::p
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`ItemScrollSlot &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemScrollSlot &)>:`<br>`:DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e4e208` · subobject +0x0 · 4 slots
 
@@ -4640,7 +4640,7 @@ RTTI `Delegate<void __cdecl(class ItemScrollSlot &)>::DelegateImpl<struct std::p
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`ItemScrollSlot &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemScrollSlot &)>:`<br>`:DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e4eb28` · subobject +0x0 · 4 slots
 
@@ -4663,7 +4663,7 @@ RTTI `Delegate<void __cdecl(class ItemScrollSlot &)>::DelegateImpl<struct std::p
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`ItemScrollSlot &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemScrollSlot &)>:`<br>`:DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e7feb0` · subobject +0x0 · 4 slots
 
@@ -4686,7 +4686,7 @@ RTTI `Delegate<void __cdecl(class ItemScrollSlot &)>::DelegateImpl<struct std::p
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`ItemScrollSlot &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemScrollSlot &)>:`<br>`:DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e80d30` · subobject +0x0 · 4 slots
 
@@ -4709,7 +4709,7 @@ RTTI `Delegate<void __cdecl(class ItemScrollSlot &)>::DelegateImpl<struct std::p
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`ItemScrollSlot &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemScrollSlot &)>:`<br>`:DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e82008` · subobject +0x0 · 4 slots
 
@@ -4732,7 +4732,7 @@ RTTI `Delegate<void __cdecl(class ItemScrollSlot &)>::DelegateImpl<struct std::p
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class`<br>`ItemScrollSlot &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemScrollSlot &)>:`<br>`:DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e8c0e8` · subobject +0x0 · 4 slots
 

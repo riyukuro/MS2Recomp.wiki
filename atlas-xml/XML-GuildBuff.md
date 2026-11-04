@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `GuildBuff.xml` |
 | Source unit | `src/ms2/commonfiles/guilddef_2.cpp` |
-| Loader | `LoadGuildBuff` (0x1404d5d20) in `src/ms2/commonfiles/guilddef_2.cpp` |
+| Loader | `LoadGuildBuff` (0x1404d5d20) in `src/ms2/commonfiles/`<br>`guilddef_2.cpp` |
 | Category | common |
 | Attributes | 12 (0 partial) |
 

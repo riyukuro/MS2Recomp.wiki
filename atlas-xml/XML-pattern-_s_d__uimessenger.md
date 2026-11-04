@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `%s%d.xml` |
 | Source unit | `src/ms2/client/ms2/uimessenger.cpp` |
-| Loader | `FUN_141a26a00` (0x141a26a00) in `src/ms2/client/ms2/uimessenger.cpp`;<br>`FUN_141a27570` (0x141a27570) in `src/ms2/client/ms2/uimessenger.cpp` |
+| Loader | `FUN_141a26a00` (0x141a26a00) in `src/ms2/client/ms2/`<br>`uimessenger.cpp`; `FUN_141a27570` (0x141a27570) in `src/ms2/`<br>`client/ms2/uimessenger.cpp` |
 | Category | client |
 | Attributes | 39 (1 partial) |
 

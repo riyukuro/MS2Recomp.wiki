@@ -20,8 +20,8 @@ Back to [XML Tables Index](XML-Tables-Index).
 | `startAni` | `CStringA` | `m_strStartAni` | `(empty)` |  | `Load`<br>0x14076a550 | 140 |
 | `idleAni` | `CStringA` | `m_strIdleAni` | `(empty)` |  | `Load`<br>0x14076a550 | 141 |
 | `id` | `int` | `m_nId` |  |  | `Load`<br>0x14076ab40 | 173 |
-| `createAnimation` | `ATL::CAtlArray<`<br>`CStringA>` | `m_createAnims` |  |  | `Load`<br>0x14076ab40 | 174 |
-| `reactAnimation` | `ATL::CAtlArray<`<br>`CStringA>` | `m_reactAnims` |  |  | `Load`<br>0x14076ab40 | 175 |
+| `createAnimation` | `ATL::`<br>`CAtlArray<`<br>`CStringA>` | `m_createAnims` |  |  | `Load`<br>0x14076ab40 | 174 |
+| `reactAnimation` | `ATL::`<br>`CAtlArray<`<br>`CStringA>` | `m_reactAnims` |  |  | `Load`<br>0x14076ab40 | 175 |
 | `reactorStateList` | `CStringA` | `strStates` | `(empty)` |  | `Load`<br>0x14076ab40 | 179 |
 | `connectedEffect` | `CStringA` | `m_strConnectedEffect` | `(empty)` |  | `Load`<br>0x14076ab40 | 181 |
 | `rewardItemListXml` | `CStringW` | `strXml` |  |  | `Load`<br>0x14076ab40 | 197 |

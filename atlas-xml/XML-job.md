@@ -24,9 +24,9 @@ Back to [XML Tables Index](XML-Tables-Index).
 | `uiHighlight` | `bool` | `m_uiHighlight` |  |  | `Load`<br>0x140643720 | 101 |
 | `quickSlotPriority` | `unsigned` | `m_quickSlotPriority` |  |  | `Load`<br>0x140643720 | 102 |
 | `jobLevel` | `int` | `m_jobLevel` |  |  | `Load`<br>0x140643720 | 103 |
-| `subSkillIDs` | `std::vector<`<br>`unsigned>` | `m_subSkillIDs` |  |  | `Load`<br>0x140643720 | 104 |
+| `subSkillIDs` | `std::`<br>`vector<`<br>`unsigned>` | `m_subSkillIDs` |  |  | `Load`<br>0x140643720 | 104 |
 | `isLearn` | `bool` | `m_isLearn` |  |  | `Load`<br>0x140643720 | 105 |
-| `requireLevel` | `std::vector<`<br>`unsigned`<br>`short>` | `m_requireLevel` |  |  | `Load`<br>0x140643720 | 106 |
+| `requireLevel` | `std::`<br>`vector<`<br>`unsigned`<br>`short>` | `m_requireLevel` |  |  | `Load`<br>0x140643720 | 106 |
 | `requireSkillIDs` | `ATL::`<br>`CAtlArray<`<br>`unsigned>` | `m_requireSkillIDs` |  |  | `Load`<br>0x140643720 | 107 |
 | `requireSkillLevels` | `ATL::`<br>`CAtlArray<`<br>`unsigned`<br>`short>` | `m_requireSkillLevels` |  |  | `Load`<br>0x140643720 | 108 |
 | `requireQuestID` | `unsigned` | `m_requireQuestID` |  |  | `Load`<br>0x140643720 | 109 |
@@ -35,7 +35,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 | `defaultWeaponSlot` | `int` | `m_defaultWeaponSlot` |  |  | `Load`<br>0x140643a60 | 149 |
 | `startField` | `unsigned` | `m_startField` |  |  | `Load`<br>0x140643a60 | 150 |
 | `characterVoice` | `CString` | `m_characterVoice` |  |  | `Load`<br>0x140643a60 | 151 |
-| `startItems` | `std::vector<`<br>`unsigned>` | `m_startItems` |  |  | `Load`<br>0x140643a60 | 152 |
+| `startItems` | `std::`<br>`vector<`<br>`unsigned>` | `m_startItems` |  |  | `Load`<br>0x140643a60 | 152 |
 | `subJob1` | `Unk_JobCode` | `m_subJob1` |  | `Unk_JobCode`<br>(Unk_JobCode_None=0) | `Load`<br>0x140643a60 | 153 |
 | `subJob2` | `Unk_JobCode` | `m_subJob2` |  | `Unk_JobCode`<br>(Unk_JobCode_None=0) | `Load`<br>0x140643a60 | 154 |
 | `maxLevel` | `unsigned`<br>`short` | `nMaxLevel` |  |  | `Load`<br>0x140643a60 | 168 |

@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `./data/xml/table/magicPath.xml` |
 | Source unit | `src/ms2/client/ms2/magicdata.cpp` |
-| Loader | `LoadMagicPath` (0x14145c4d0) in `src/ms2/client/ms2/magicdata.cpp` |
+| Loader | `LoadMagicPath` (0x14145c4d0) in `src/ms2/client/ms2/`<br>`magicdata.cpp` |
 | Category | client |
 | Attributes | 23 (0 partial) |
 
@@ -21,7 +21,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `int` | `nId` |  |  | `LoadMagicPath` 0x14145c4d0 | 319 |
+| `id` | `int` | `nId` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 319 |
 
 ## Element `ms2 > type > move`
 
@@ -47,5 +47,5 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 | `traceTargetOffsetPos` | `int` | `m_nTraceTargetOffsetPos` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 349 |
 | `ignorePhysxTestInitPosition` | `int` | `m_nIgnorePhysxTestInitPosition` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 350 |
 | `piercingAttackInterval` | `unsigned` | `m_nPiercingAttackInterval` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 351 |
-| `piercingAttackMaxTargetCount` | `unsigned char` | `m_nPiercingAttackMaxTargetCount` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 352 |
+| `piercingAttackMaxTargetCount` | `unsigned`<br>`char` | `m_nPiercingAttackMaxTargetCount` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 352 |
 | `moveEndHoldDuration` | `unsigned` | `m_nMoveEndHoldDuration` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 353 |

@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `itemExtraction.xml` |
 | Source unit | `src/ms2/commonfiles/itemextractiontable.cpp` |
-| Loader | `Load` (0x140597150) in `src/ms2/commonfiles/itemextractiontable.cpp` |
+| Loader | `Load` (0x140597150) in `src/ms2/commonfiles/`<br>`itemextractiontable.cpp` |
 | Category | common |
 | Attributes | 3 (0 partial) |
 
@@ -20,6 +20,6 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `ScrollCount` | `unsigned int` | `m_nScrollCount` |  |  | `Load` 0x140597150 | 68 |
-| `TargetItemID` | `unsigned int` | `m_nTargetItemId` |  |  | `Load` 0x140597150 | 69 |
-| `ResultItemID` | `unsigned int` | `m_nResultItemId` |  |  | `Load` 0x140597150 | 70 |
+| `ScrollCount` | `unsigned`<br>`int` | `m_nScrollCount` |  |  | `Load`<br>0x140597150 | 68 |
+| `TargetItemID` | `unsigned`<br>`int` | `m_nTargetItemId` |  |  | `Load`<br>0x140597150 | 69 |
+| `ResultItemID` | `unsigned`<br>`int` | `m_nResultItemId` |  |  | `Load`<br>0x140597150 | 70 |

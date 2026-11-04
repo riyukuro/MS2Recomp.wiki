@@ -2212,7 +2212,7 @@ COL `0x14324eb18` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140889360` | `Interior::UGCCubeCategoryTable::~UGCCubeCategoryTable` | - |
+| 0 | `0x140889360` | `Interior::UGCCubeCategoryTable::`<br>`~UGCCubeCategoryTable` | - |
 
 ## UGCCubeCategoryTable::MenuInfo
 
@@ -2232,7 +2232,7 @@ COL `0x14324ea18` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1408893a0` | `MenuInfo::UGCCubeCategoryTable::~UGCCubeCategoryTable` | - |
+| 0 | `0x1408893a0` | `MenuInfo::UGCCubeCategoryTable::`<br>`~UGCCubeCategoryTable` | - |
 
 ## UGCCubeCategoryTable::SortInfo
 
@@ -2252,7 +2252,7 @@ COL `0x14324ea98` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1408893e0` | `SortInfo::UGCCubeCategoryTable::~UGCCubeCategoryTable` | - |
+| 0 | `0x1408893e0` | `SortInfo::UGCCubeCategoryTable::`<br>`~UGCCubeCategoryTable` | - |
 
 ## UGCCubeCategoryTable::TabInfo
 
@@ -2272,7 +2272,7 @@ COL `0x14324e998` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140889420` | `TabInfo::UGCCubeCategoryTable::~UGCCubeCategoryTable` | - |
+| 0 | `0x140889420` | `TabInfo::UGCCubeCategoryTable::`<br>`~UGCCubeCategoryTable` | - |
 
 ## UGCCubePalette::UGCCube
 
@@ -2325,7 +2325,7 @@ RTTI `UIAlignWidgetManager` · TD `0x143aa03d0` · 1 RTTI vftables, 1 slots · f
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
-| 2 | `SingletonClass<class`<br>`UIAlignWidgetManager>` | 9 | -1 | 0 | 0 | 64 | - |
+| 2 | `SingletonClass<`<br>`class`<br>`UIAlignWidgetManager>` | 9 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x143116048` · subobject +0x0 · 1 slots
 
@@ -2398,7 +2398,7 @@ RTTI `UIBossRewardPreviewDialog::Slot` · TD `0x143a7dba8` · 2 RTTI vftables, 2
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `MS2DragSlot` | 0 | -1 | 0 | 5 | 64 | - |
 | 2 | `DragSlot` | 0 | -1 | 0 | 4 | 64 | - |
-| 3 | `NotifyContext::BindData` | 0 | -1 | 0 | 2 | 64 | - |
+| 3 | `NotifyContext::`<br>`BindData` | 0 | -1 | 0 | 2 | 64 | - |
 | 4 | `NiRefObject` | 0 | -1 | 0 | 1 | 64 | - |
 | 5 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 | 6 | `ITooltip` | 120 | -1 | 0 | 0 | 64 | - |
@@ -2409,9 +2409,9 @@ COL `0x14327efc8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140f26530` | `Slot::UIBossRewardPreviewDialog::~UIBossRewardPreviewDialog` | - |
+| 0 | `0x140f26530` | `Slot::UIBossRewardPreviewDialog::`<br>`~UIBossRewardPreviewDialog` | - |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
-| 2 | `0x140f26630` | `UIBossRewardPreviewDialog::Slot::GetClassDesc` | - |
+| 2 | `0x140f26630` | `UIBossRewardPreviewDialog::Slot::`<br>`GetClassDesc` | - |
 | 3 | `0x140f26730` | `UIBossRewardPreviewDialog::Slot::TypeCast` | - |
 | 4 | `0x140f26780` | `UIBossRewardPreviewDialog::Slot::TypeCast` | - |
 | 5 | `0x1422cc4c0` | `DragSlot::vfunc_5` | - |
@@ -2455,7 +2455,7 @@ RTTI `UIBossRewardPreviewDialog::SlotBag` · TD `0x143a7dbe0` · 1 RTTI vftables
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `DragSlotBag` | 0 | -1 | 0 | 3 | 64 | - |
-| 2 | `NotifyContext::BindData` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `NotifyContext::`<br>`BindData` | 0 | -1 | 0 | 2 | 64 | - |
 | 3 | `NiRefObject` | 0 | -1 | 0 | 1 | 64 | - |
 | 4 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
@@ -2465,11 +2465,11 @@ COL `0x14327f098` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140f26590` | `SlotBag::UIBossRewardPreviewDialog::~UIBossRewardPreviewDialog` | - |
+| 0 | `0x140f26590` | `SlotBag::UIBossRewardPreviewDialog::`<br>`~UIBossRewardPreviewDialog` | - |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
-| 2 | `0x140f26640` | `UIBossRewardPreviewDialog::SlotBag::GetClassDesc` | - |
-| 3 | `0x140f267d0` | `UIBossRewardPreviewDialog::SlotBag::TypeCast` | - |
-| 4 | `0x140f26820` | `UIBossRewardPreviewDialog::SlotBag::TypeCast` | - |
+| 2 | `0x140f26640` | `UIBossRewardPreviewDialog::SlotBag::`<br>`GetClassDesc` | - |
+| 3 | `0x140f267d0` | `UIBossRewardPreviewDialog::SlotBag::`<br>`TypeCast` | - |
+| 4 | `0x140f26820` | `UIBossRewardPreviewDialog::SlotBag::`<br>`TypeCast` | - |
 | 5 | `0x1422c8d60` | `NotifyContext::BindData::vfunc_5` | - |
 | 6 | `0x1422c8d70` | `NotifyContext::BindData::vfunc_6` | - |
 | 7 | `0x1422c8d90` | `NotifyContext::BindData::vfunc_7` | - |
@@ -2481,7 +2481,7 @@ COL `0x14327f098` · cdOffset 0
 | 13 | `0x1422ccf10` | `DragSlotBag::vfunc_13` | - |
 | 14 | `0x1422ccf60` | `DragSlotBag::vfunc_14` | - |
 | 15 | `0x1422cd120` | `DragSlotBag::vfunc_15` | - |
-| 16 | `0x140f25240` | `UIBossRewardPreviewDialog::SlotBag::vfunc_16` | - |
+| 16 | `0x140f25240` | `UIBossRewardPreviewDialog::SlotBag::`<br>`vfunc_16` | - |
 
 ## UIBuffBalloon::Entity
 
@@ -2493,7 +2493,7 @@ RTTI `UIBuffBalloon::Entity` · TD `0x143a856e0` · 1 RTTI vftables, 11 slots ·
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `UIHudEntity::TimerEntity` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `UIHudEntity::`<br>`TimerEntity` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `UIHudEntity::Entity` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `CPtred` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -2533,7 +2533,7 @@ COL `0x1432bdfa8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1418ded70` | `CameraData::UICameraEditDialog::~UICameraEditDialog` | - |
+| 0 | `0x1418ded70` | `CameraData::UICameraEditDialog::`<br>`~UICameraEditDialog` | - |
 
 ## UICardReverseGameDialog::CardReward
 
@@ -2553,7 +2553,7 @@ COL `0x14327f1f8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140f29040` | `CardReward::UICardReverseGameDialog::~UICardReverseGameDialog` | - |
+| 0 | `0x140f29040` | `CardReward::UICardReverseGameDialog::`<br>`~UICardReverseGameDialog` | - |
 
 ## UICharacterCreateSelectDialog::TJobData
 
@@ -2593,7 +2593,7 @@ COL `0x1432be560` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1418f9410` | `CCharacterInfo::UICharacterListDialog::~UICharacterListDialog` | - |
+| 0 | `0x1418f9410` | `CCharacterInfo::UICharacterListDialog::`<br>`~UICharacterListDialog` | - |
 
 ## UICharacterListDialog::CDeleteCharacterInfo
 
@@ -2613,7 +2613,7 @@ COL `0x1432be5e0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1418f9450` | `CDeleteCharacterInfo::UICharacterListDialog::`<br>`~UICharacterListDialog` | - |
+| 0 | `0x1418f9450` | `CDeleteCharacterInfo::UICharacterListDialog:`<br>`:~UICharacterListDialog` | - |
 
 ## UIChatBalloon::Entity
 
@@ -2625,7 +2625,7 @@ RTTI `UIChatBalloon::Entity` · TD `0x143a989e0` · 1 RTTI vftables, 11 slots ·
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `UIHudEntity::TimerEntity` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `UIHudEntity::`<br>`TimerEntity` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `UIHudEntity::Entity` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `CPtred` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -2665,7 +2665,7 @@ COL `0x1432bed00` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x14190c450` | `BalloonGroup::UICutSceneCinematic::~UICutSceneCinematic` | - |
+| 0 | `0x14190c450` | `BalloonGroup::UICutSceneCinematic::`<br>`~UICutSceneCinematic` | - |
 
 ## UICutSceneCinematic::BalloonTalk
 
@@ -2685,7 +2685,7 @@ COL `0x1432bec80` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x14190c490` | `BalloonTalk::UICutSceneCinematic::~UICutSceneCinematic` | - |
+| 0 | `0x14190c490` | `BalloonTalk::UICutSceneCinematic::`<br>`~UICutSceneCinematic` | - |
 
 ## UICutSceneCinematic::CinematicTalk
 
@@ -2705,7 +2705,7 @@ COL `0x1432bec00` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x14190c550` | `CinematicTalk::UICutSceneCinematic::~UICutSceneCinematic` | - |
+| 0 | `0x14190c550` | `CinematicTalk::UICutSceneCinematic::`<br>`~UICutSceneCinematic` | - |
 
 ## UIDamageText::CounterInfo
 
@@ -2765,7 +2765,7 @@ COL `0x1432bf318` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x141918720` | `DamageQueueParam::UIDamageText::~UIDamageText` | - |
+| 0 | `0x141918720` | `DamageQueueParam::UIDamageText::`<br>`~UIDamageText` | - |
 
 ## UIDTEventDialog::RewardItem
 
@@ -2785,7 +2785,7 @@ COL `0x14327f9a8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140f392f0` | `RewardItem::UIDTEventDialog::~UIDTEventDialog` | - |
+| 0 | `0x140f392f0` | `RewardItem::UIDTEventDialog::`<br>`~UIDTEventDialog` | - |
 
 ## UIEmoticon::Entity
 
@@ -2797,7 +2797,7 @@ RTTI `UIEmoticon::Entity` · TD `0x143a992b0` · 3 RTTI vftables, 56 slots · fl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `UIHudEntity::TimerEntity` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `UIHudEntity::`<br>`TimerEntity` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `UIHudEntity::Entity` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `CPtred` | 0 | -1 | 0 | 0 | 64 | - |
 | 4 | `UIStatusEventListener` | 160 | -1 | 0 | 0 | 64 | - |
@@ -2890,7 +2890,7 @@ RTTI `UIHpBar::Entity` · TD `0x143a99e68` · 1 RTTI vftables, 11 slots · flags
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `UIHudEntity::TimerEntity` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `UIHudEntity::`<br>`TimerEntity` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `UIHudEntity::Entity` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `CPtred` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -3005,7 +3005,7 @@ RTTI `UIItemAutoUseOptionDialog::Slot` · TD `0x143a7e278` · 2 RTTI vftables, 2
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `MS2DragSlot` | 0 | -1 | 0 | 5 | 64 | - |
 | 2 | `DragSlot` | 0 | -1 | 0 | 4 | 64 | - |
-| 3 | `NotifyContext::BindData` | 0 | -1 | 0 | 2 | 64 | - |
+| 3 | `NotifyContext::`<br>`BindData` | 0 | -1 | 0 | 2 | 64 | - |
 | 4 | `NiRefObject` | 0 | -1 | 0 | 1 | 64 | - |
 | 5 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 | 6 | `ITooltip` | 120 | -1 | 0 | 0 | 64 | - |
@@ -3016,9 +3016,9 @@ COL `0x143280510` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140f508a0` | `Slot::UIItemAutoUseOptionDialog::~UIItemAutoUseOptionDialog` | - |
+| 0 | `0x140f508a0` | `Slot::UIItemAutoUseOptionDialog::`<br>`~UIItemAutoUseOptionDialog` | - |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
-| 2 | `0x140f509a0` | `UIItemAutoUseOptionDialog::Slot::GetClassDesc` | - |
+| 2 | `0x140f509a0` | `UIItemAutoUseOptionDialog::Slot::`<br>`GetClassDesc` | - |
 | 3 | `0x140f50b00` | `UIItemAutoUseOptionDialog::Slot::TypeCast` | - |
 | 4 | `0x140f50b50` | `UIItemAutoUseOptionDialog::Slot::TypeCast` | - |
 | 5 | `0x1422cc4c0` | `DragSlot::vfunc_5` | - |
@@ -3062,7 +3062,7 @@ RTTI `UIItemAutoUseOptionDialog::SlotBag` · TD `0x143a7e2b0` · 1 RTTI vftables
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `DragSlotBag` | 0 | -1 | 0 | 3 | 64 | - |
-| 2 | `NotifyContext::BindData` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `NotifyContext::`<br>`BindData` | 0 | -1 | 0 | 2 | 64 | - |
 | 3 | `NiRefObject` | 0 | -1 | 0 | 1 | 64 | - |
 | 4 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
@@ -3072,11 +3072,11 @@ COL `0x1432805e0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140f50900` | `SlotBag::UIItemAutoUseOptionDialog::~UIItemAutoUseOptionDialog` | - |
+| 0 | `0x140f50900` | `SlotBag::UIItemAutoUseOptionDialog::`<br>`~UIItemAutoUseOptionDialog` | - |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
-| 2 | `0x140f509b0` | `UIItemAutoUseOptionDialog::SlotBag::GetClassDesc` | - |
-| 3 | `0x140f50ba0` | `UIItemAutoUseOptionDialog::SlotBag::TypeCast` | - |
-| 4 | `0x140f50bf0` | `UIItemAutoUseOptionDialog::SlotBag::TypeCast` | - |
+| 2 | `0x140f509b0` | `UIItemAutoUseOptionDialog::SlotBag::`<br>`GetClassDesc` | - |
+| 3 | `0x140f50ba0` | `UIItemAutoUseOptionDialog::SlotBag::`<br>`TypeCast` | - |
+| 4 | `0x140f50bf0` | `UIItemAutoUseOptionDialog::SlotBag::`<br>`TypeCast` | - |
 | 5 | `0x1422c8d60` | `NotifyContext::BindData::vfunc_5` | - |
 | 6 | `0x1422c8d70` | `NotifyContext::BindData::vfunc_6` | - |
 | 7 | `0x1422c8d90` | `NotifyContext::BindData::vfunc_7` | - |
@@ -3088,7 +3088,7 @@ COL `0x1432805e0` · cdOffset 0
 | 13 | `0x1422ccf10` | `DragSlotBag::vfunc_13` | - |
 | 14 | `0x1422ccf60` | `DragSlotBag::vfunc_14` | - |
 | 15 | `0x1422cd120` | `DragSlotBag::vfunc_15` | - |
-| 16 | `0x140f4f2d0` | `UIItemAutoUseOptionDialog::SlotBag::vfunc_16` | - |
+| 16 | `0x140f4f2d0` | `UIItemAutoUseOptionDialog::SlotBag::`<br>`vfunc_16` | - |
 
 ## UIItemExtractionScrollDialog::Slot
 
@@ -3102,7 +3102,7 @@ RTTI `UIItemExtractionScrollDialog::Slot` · TD `0x143a7a5b0` · 2 RTTI vftables
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `MS2DragSlot` | 0 | -1 | 0 | 5 | 64 | - |
 | 2 | `DragSlot` | 0 | -1 | 0 | 4 | 64 | - |
-| 3 | `NotifyContext::BindData` | 0 | -1 | 0 | 2 | 64 | - |
+| 3 | `NotifyContext::`<br>`BindData` | 0 | -1 | 0 | 2 | 64 | - |
 | 4 | `NiRefObject` | 0 | -1 | 0 | 1 | 64 | - |
 | 5 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 | 6 | `ITooltip` | 120 | -1 | 0 | 0 | 64 | - |
@@ -3115,23 +3115,23 @@ COL `0x143278288` · cdOffset 0
 |---:|---|---|---|
 | 0 | `0x140e4ba70` | `Slot::UIItemExtractionScrollDialog::`<br>`~UIItemExtractionScrollDialog` | - |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
-| 2 | `0x140e4bb70` | `UIItemExtractionScrollDialog::Slot::GetClassDesc` | - |
-| 3 | `0x140e4bcb0` | `UIItemExtractionScrollDialog::Slot::TypeCast` | - |
-| 4 | `0x140e4bd00` | `UIItemExtractionScrollDialog::Slot::TypeCast` | - |
+| 2 | `0x140e4bb70` | `UIItemExtractionScrollDialog::Slot::`<br>`GetClassDesc` | - |
+| 3 | `0x140e4bcb0` | `UIItemExtractionScrollDialog::Slot::`<br>`TypeCast` | - |
+| 4 | `0x140e4bd00` | `UIItemExtractionScrollDialog::Slot::`<br>`TypeCast` | - |
 | 5 | `0x1422cc4c0` | `DragSlot::vfunc_5` | - |
 | 6 | `0x1422c8d70` | `NotifyContext::BindData::vfunc_6` | - |
 | 7 | `0x1422cc660` | `DragSlot::vfunc_7` | - |
-| 8 | `0x140e49aa0` | `UIItemExtractionScrollDialog::Slot::vfunc_8` | - |
+| 8 | `0x140e49aa0` | `UIItemExtractionScrollDialog::Slot::`<br>`vfunc_8` | - |
 | 9 | `0x1422c8dd0` | `NotifyContext::BindData::vfunc_9` | - |
 | 10 | `0x1422cc430` | `DragSlot::vfunc_10` | - |
 | 11 | `0x1422cc460` | `DragSlot::vfunc_11` | - |
 | 12 | `0x1422cc490` | `DragSlot::vfunc_12` | - |
-| 13 | `0x140e498c0` | `UIItemExtractionScrollDialog::Slot::vfunc_13` | - |
-| 14 | `0x140e498d0` | `UIItemExtractionScrollDialog::Slot::vfunc_14` | - |
+| 13 | `0x140e498c0` | `UIItemExtractionScrollDialog::Slot::`<br>`vfunc_13` | - |
+| 14 | `0x140e498d0` | `UIItemExtractionScrollDialog::Slot::`<br>`vfunc_14` | - |
 | 15 | `0x1422cc560` | `DragSlot::vfunc_15` | - |
 | 16 | `0x140a7bbd0` | `MS2DragSlot::vfunc_16` | yes |
 | 17 | `0x1422cc5c0` | `DragSlot::vfunc_17` | - |
-| 18 | `0x140e49900` | `UIItemExtractionScrollDialog::Slot::vfunc_18` | - |
+| 18 | `0x140e49900` | `UIItemExtractionScrollDialog::Slot::`<br>`vfunc_18` | - |
 | 19 | `0x140a7bcc0` | `MS2DragSlot::vfunc_19` | yes |
 | 20 | `0x1422cc620` | `DragSlot::vfunc_20` | - |
 | 21 | `0x1422cc640` | `DragSlot::vfunc_21` | - |
@@ -3146,7 +3146,7 @@ COL `0x143278330` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140e499a0` | `UIItemExtractionScrollDialog::Slot::vfunc_0` | - |
+| 0 | `0x140e499a0` | `UIItemExtractionScrollDialog::Slot::`<br>`vfunc_0` | - |
 
 ## UIItemExtractionScrollDialog::SlotBag
 
@@ -3159,7 +3159,7 @@ RTTI `UIItemExtractionScrollDialog::SlotBag` · TD `0x143a7a5e8` · 1 RTTI vftab
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `DragSlotBag` | 0 | -1 | 0 | 3 | 64 | - |
-| 2 | `NotifyContext::BindData` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `NotifyContext::`<br>`BindData` | 0 | -1 | 0 | 2 | 64 | - |
 | 3 | `NiRefObject` | 0 | -1 | 0 | 1 | 64 | - |
 | 4 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
@@ -3171,9 +3171,9 @@ COL `0x143278358` · cdOffset 0
 |---:|---|---|---|
 | 0 | `0x140e4bad0` | `SlotBag::UIItemExtractionScrollDialog::`<br>`~UIItemExtractionScrollDialog` | - |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
-| 2 | `0x140e4bb80` | `UIItemExtractionScrollDialog::SlotBag::GetClassDesc` | - |
-| 3 | `0x140e4bd50` | `UIItemExtractionScrollDialog::SlotBag::TypeCast` | - |
-| 4 | `0x140e4bda0` | `UIItemExtractionScrollDialog::SlotBag::TypeCast` | - |
+| 2 | `0x140e4bb80` | `UIItemExtractionScrollDialog::SlotBag::`<br>`GetClassDesc` | - |
+| 3 | `0x140e4bd50` | `UIItemExtractionScrollDialog::SlotBag::`<br>`TypeCast` | - |
+| 4 | `0x140e4bda0` | `UIItemExtractionScrollDialog::SlotBag::`<br>`TypeCast` | - |
 | 5 | `0x1422c8d60` | `NotifyContext::BindData::vfunc_5` | - |
 | 6 | `0x1422c8d70` | `NotifyContext::BindData::vfunc_6` | - |
 | 7 | `0x1422c8d90` | `NotifyContext::BindData::vfunc_7` | - |
@@ -3185,7 +3185,7 @@ COL `0x143278358` · cdOffset 0
 | 13 | `0x1422ccf10` | `DragSlotBag::vfunc_13` | - |
 | 14 | `0x1422ccf60` | `DragSlotBag::vfunc_14` | - |
 | 15 | `0x1422cd120` | `DragSlotBag::vfunc_15` | - |
-| 16 | `0x140e49d60` | `UIItemExtractionScrollDialog::SlotBag::vfunc_16` | - |
+| 16 | `0x140e49d60` | `UIItemExtractionScrollDialog::SlotBag::`<br>`vfunc_16` | - |
 
 ## UIJobChangeDialog::JobDescription
 
@@ -3205,7 +3205,7 @@ COL `0x1432c34e0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1419dcec0` | `JobDescription::UIJobChangeDialog::~UIJobChangeDialog` | - |
+| 0 | `0x1419dcec0` | `JobDescription::UIJobChangeDialog::`<br>`~UIJobChangeDialog` | - |
 
 ## UIJobChangeDialog::JobPreview
 
@@ -3225,7 +3225,7 @@ COL `0x1432c3460` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1419dcf00` | `JobPreview::UIJobChangeDialog::~UIJobChangeDialog` | - |
+| 0 | `0x1419dcf00` | `JobPreview::UIJobChangeDialog::`<br>`~UIJobChangeDialog` | - |
 
 ## UILapenshardSystemDialog::TabInfo
 
@@ -3245,7 +3245,7 @@ COL `0x1432691b8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140c62dd0` | `TabInfo::UILapenshardSystemDialog::~UILapenshardSystemDialog` | - |
+| 0 | `0x140c62dd0` | `TabInfo::UILapenshardSystemDialog::`<br>`~UILapenshardSystemDialog` | - |
 
 ## UILevelUpGuideDialog::RecommendContnets
 
@@ -3265,7 +3265,7 @@ COL `0x143281fa8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140f8a940` | `RecommendContnets::UILevelUpGuideDialog::~UILevelUpGuideDialog` | - |
+| 0 | `0x140f8a940` | `RecommendContnets::UILevelUpGuideDialog::`<br>`~UILevelUpGuideDialog` | - |
 
 ## UIMasteryObjectMark::EntityContext
 
@@ -3285,7 +3285,7 @@ COL `0x143278e70` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140e5c6c0` | `EntityContext::UIMasteryObjectMark::~UIMasteryObjectMark` | - |
+| 0 | `0x140e5c6c0` | `EntityContext::UIMasteryObjectMark::`<br>`~UIMasteryObjectMark` | - |
 
 ## UIMeratMarketDialog::TDirtySearch
 
@@ -3305,7 +3305,7 @@ COL `0x143291370` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x141315330` | `TDirtySearch::UIMeratMarketDialog::~UIMeratMarketDialog` | - |
+| 0 | `0x141315330` | `TDirtySearch::UIMeratMarketDialog::`<br>`~UIMeratMarketDialog` | - |
 
 ## UIMinimapDialog::TShowAttr
 
@@ -3325,7 +3325,7 @@ COL `0x1432c4e30` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x141a490b0` | `TShowAttr::UIMinimapDialog::~UIMinimapDialog` | - |
+| 0 | `0x141a490b0` | `TShowAttr::UIMinimapDialog::`<br>`~UIMinimapDialog` | - |
 
 ## UIMsg
 
@@ -3391,7 +3391,7 @@ RTTI `UIPetExtractionScrollDialog::Slot` · TD `0x143a7b300` · 2 RTTI vftables,
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `MS2DragSlot` | 0 | -1 | 0 | 5 | 64 | - |
 | 2 | `DragSlot` | 0 | -1 | 0 | 4 | 64 | - |
-| 3 | `NotifyContext::BindData` | 0 | -1 | 0 | 2 | 64 | - |
+| 3 | `NotifyContext::`<br>`BindData` | 0 | -1 | 0 | 2 | 64 | - |
 | 4 | `NiRefObject` | 0 | -1 | 0 | 1 | 64 | - |
 | 5 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 | 6 | `ITooltip` | 120 | -1 | 0 | 0 | 64 | - |
@@ -3404,23 +3404,23 @@ COL `0x143279d68` · cdOffset 0
 |---:|---|---|---|
 | 0 | `0x140e72f30` | `Slot::UIPetExtractionScrollDialog::`<br>`~UIPetExtractionScrollDialog` | - |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
-| 2 | `0x140e73030` | `UIPetExtractionScrollDialog::Slot::GetClassDesc` | - |
-| 3 | `0x140e73120` | `UIPetExtractionScrollDialog::Slot::TypeCast` | - |
-| 4 | `0x140e73170` | `UIPetExtractionScrollDialog::Slot::TypeCast` | - |
+| 2 | `0x140e73030` | `UIPetExtractionScrollDialog::Slot::`<br>`GetClassDesc` | - |
+| 3 | `0x140e73120` | `UIPetExtractionScrollDialog::Slot::`<br>`TypeCast` | - |
+| 4 | `0x140e73170` | `UIPetExtractionScrollDialog::Slot::`<br>`TypeCast` | - |
 | 5 | `0x1422cc4c0` | `DragSlot::vfunc_5` | - |
 | 6 | `0x1422c8d70` | `NotifyContext::BindData::vfunc_6` | - |
 | 7 | `0x1422cc660` | `DragSlot::vfunc_7` | - |
-| 8 | `0x140e70d70` | `UIPetExtractionScrollDialog::Slot::vfunc_8` | - |
+| 8 | `0x140e70d70` | `UIPetExtractionScrollDialog::Slot::`<br>`vfunc_8` | - |
 | 9 | `0x1422c8dd0` | `NotifyContext::BindData::vfunc_9` | - |
 | 10 | `0x1422cc430` | `DragSlot::vfunc_10` | - |
 | 11 | `0x1422cc460` | `DragSlot::vfunc_11` | - |
 | 12 | `0x1422cc490` | `DragSlot::vfunc_12` | - |
-| 13 | `0x140e70b90` | `UIPetExtractionScrollDialog::Slot::vfunc_13` | - |
-| 14 | `0x140e70ba0` | `UIPetExtractionScrollDialog::Slot::vfunc_14` | - |
+| 13 | `0x140e70b90` | `UIPetExtractionScrollDialog::Slot::`<br>`vfunc_13` | - |
+| 14 | `0x140e70ba0` | `UIPetExtractionScrollDialog::Slot::`<br>`vfunc_14` | - |
 | 15 | `0x1422cc560` | `DragSlot::vfunc_15` | - |
 | 16 | `0x140a7bbd0` | `MS2DragSlot::vfunc_16` | yes |
 | 17 | `0x1422cc5c0` | `DragSlot::vfunc_17` | - |
-| 18 | `0x140e70bd0` | `UIPetExtractionScrollDialog::Slot::vfunc_18` | - |
+| 18 | `0x140e70bd0` | `UIPetExtractionScrollDialog::Slot::`<br>`vfunc_18` | - |
 | 19 | `0x140a7bcc0` | `MS2DragSlot::vfunc_19` | yes |
 | 20 | `0x1422cc620` | `DragSlot::vfunc_20` | - |
 | 21 | `0x1422cc640` | `DragSlot::vfunc_21` | - |
@@ -3435,7 +3435,7 @@ COL `0x143279e10` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140e70c70` | `UIPetExtractionScrollDialog::Slot::vfunc_0` | - |
+| 0 | `0x140e70c70` | `UIPetExtractionScrollDialog::Slot::`<br>`vfunc_0` | - |
 
 ## UIPetExtractionScrollDialog::SlotBag
 
@@ -3448,7 +3448,7 @@ RTTI `UIPetExtractionScrollDialog::SlotBag` · TD `0x143a7b338` · 1 RTTI vftabl
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `DragSlotBag` | 0 | -1 | 0 | 3 | 64 | - |
-| 2 | `NotifyContext::BindData` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `NotifyContext::`<br>`BindData` | 0 | -1 | 0 | 2 | 64 | - |
 | 3 | `NiRefObject` | 0 | -1 | 0 | 1 | 64 | - |
 | 4 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
@@ -3460,9 +3460,9 @@ COL `0x143279e38` · cdOffset 0
 |---:|---|---|---|
 | 0 | `0x140e72f90` | `SlotBag::UIPetExtractionScrollDialog::`<br>`~UIPetExtractionScrollDialog` | - |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
-| 2 | `0x140e73040` | `UIPetExtractionScrollDialog::SlotBag::GetClassDesc` | - |
-| 3 | `0x140e731c0` | `UIPetExtractionScrollDialog::SlotBag::TypeCast` | - |
-| 4 | `0x140e73210` | `UIPetExtractionScrollDialog::SlotBag::TypeCast` | - |
+| 2 | `0x140e73040` | `UIPetExtractionScrollDialog::SlotBag::`<br>`GetClassDesc` | - |
+| 3 | `0x140e731c0` | `UIPetExtractionScrollDialog::SlotBag::`<br>`TypeCast` | - |
+| 4 | `0x140e73210` | `UIPetExtractionScrollDialog::SlotBag::`<br>`TypeCast` | - |
 | 5 | `0x1422c8d60` | `NotifyContext::BindData::vfunc_5` | - |
 | 6 | `0x1422c8d70` | `NotifyContext::BindData::vfunc_6` | - |
 | 7 | `0x1422c8d90` | `NotifyContext::BindData::vfunc_7` | - |
@@ -3474,7 +3474,7 @@ COL `0x143279e38` · cdOffset 0
 | 13 | `0x1422ccf10` | `DragSlotBag::vfunc_13` | - |
 | 14 | `0x1422ccf60` | `DragSlotBag::vfunc_14` | - |
 | 15 | `0x1422cd120` | `DragSlotBag::vfunc_15` | - |
-| 16 | `0x140e71030` | `UIPetExtractionScrollDialog::SlotBag::vfunc_16` | - |
+| 16 | `0x140e71030` | `UIPetExtractionScrollDialog::SlotBag::`<br>`vfunc_16` | - |
 
 ## UIPetSystemDialog::TabInfo
 
@@ -3494,7 +3494,7 @@ COL `0x143279fc8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140e75430` | `TabInfo::UIPetSystemDialog::~UIPetSystemDialog` | - |
+| 0 | `0x140e75430` | `TabInfo::UIPetSystemDialog::`<br>`~UIPetSystemDialog` | - |
 
 ## UIPopupProfileImage::Entity
 
@@ -3506,7 +3506,7 @@ RTTI `UIPopupProfileImage::Entity` · TD `0x143a9be38` · 1 RTTI vftables, 11 sl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `UIHudEntity::TimerEntity` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `UIHudEntity::`<br>`TimerEntity` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `UIHudEntity::Entity` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `CPtred` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -3516,7 +3516,7 @@ COL `0x1432c6540` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x141a90320` | `Entity::UIPopupProfileImage::~UIPopupProfileImage` | - |
+| 0 | `0x141a90320` | `Entity::UIPopupProfileImage::`<br>`~UIPopupProfileImage` | - |
 | 1 | `0x140f48f20` | `UIHudEntity::Entity::vfunc_1` | - |
 | 2 | `0x141a8f480` | `UIPopupProfileImage::Entity::vfunc_2` | - |
 | 3 | `0x141a8f4a0` | `UIPopupProfileImage::Entity::vfunc_3` | - |
@@ -3538,7 +3538,7 @@ RTTI `UIShieldBar::Entity` · TD `0x143a7b9b0` · 1 RTTI vftables, 11 slots · f
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `UIHudEntity::TimerEntity` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `UIHudEntity::`<br>`TimerEntity` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `UIHudEntity::Entity` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `CPtred` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -3578,7 +3578,7 @@ COL `0x14327ce40` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140ed3eb0` | `AutoDistribute::UISkillBookTreeDialog::~UISkillBookTreeDialog` | - |
+| 0 | `0x140ed3eb0` | `AutoDistribute::UISkillBookTreeDialog::`<br>`~UISkillBookTreeDialog` | - |
 
 ## UISlimeEventBar::Entity
 
@@ -3591,7 +3591,7 @@ RTTI `UISlimeEventBar::Entity` · TD `0x143a99ec0` · 1 RTTI vftables, 11 slots 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `UIHpBar::Entity` | 0 | -1 | 0 | 3 | 64 | - |
-| 2 | `UIHudEntity::TimerEntity` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `UIHudEntity::`<br>`TimerEntity` | 0 | -1 | 0 | 2 | 64 | - |
 | 3 | `UIHudEntity::Entity` | 0 | -1 | 0 | 1 | 64 | - |
 | 4 | `CPtred` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -3706,7 +3706,7 @@ COL `0x1432c97d0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x141b22350` | `CTalkRewardData::UITalkManager::~UITalkManager` | - |
+| 0 | `0x141b22350` | `CTalkRewardData::UITalkManager::`<br>`~UITalkManager` | - |
 
 ## UITamingBar::Entity
 
@@ -3718,7 +3718,7 @@ RTTI `UITamingBar::Entity` · TD `0x143a7bf08` · 1 RTTI vftables, 11 slots · f
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `UIHudEntity::TimerEntity` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `UIHudEntity::`<br>`TimerEntity` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `UIHudEntity::Entity` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `CPtred` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -3751,7 +3751,7 @@ RTTI `UITombStoneBar::Entity` · TD `0x143a99e90` · 1 RTTI vftables, 11 slots �
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `UIHpBar::Entity` | 0 | -1 | 0 | 3 | 64 | - |
-| 2 | `UIHudEntity::TimerEntity` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `UIHudEntity::`<br>`TimerEntity` | 0 | -1 | 0 | 2 | 64 | - |
 | 3 | `UIHudEntity::Entity` | 0 | -1 | 0 | 1 | 64 | - |
 | 4 | `CPtred` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -3783,7 +3783,7 @@ RTTI `UIUGCCubeBillDialog::Cost` · TD `0x143a7cae0` · 1 RTTI vftables, 3 slots
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `UIUGCCubeBillDialog::PendingCost` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `UIUGCCubeBillDialog:`<br>`:PendingCost` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e6ae78` · subobject +0x0 · 3 slots
 
@@ -3791,7 +3791,7 @@ COL `0x14327d970` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140ee8aa0` | `Cost::UIUGCCubeBillDialog::~UIUGCCubeBillDialog` | - |
+| 0 | `0x140ee8aa0` | `Cost::UIUGCCubeBillDialog::`<br>`~UIUGCCubeBillDialog` | - |
 | 1 | `0x140ee9850` | `UIUGCCubeBillDialog::Cost::Reset` | - |
 | 2 | `0x140ee8ba0` | `UIUGCCubeBillDialog::PendingCost::Assign` | - |
 
@@ -3807,7 +3807,7 @@ COL `0x14327d8f8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140ee8ae0` | `PendingCost::UIUGCCubeBillDialog::~UIUGCCubeBillDialog` | - |
+| 0 | `0x140ee8ae0` | `PendingCost::UIUGCCubeBillDialog::`<br>`~UIUGCCubeBillDialog` | - |
 | 1 | `0x140ee9890` | `UIUGCCubeBillDialog::PendingCost::Reset` | - |
 | 2 | `0x140ee8ba0` | `UIUGCCubeBillDialog::PendingCost::Assign` | - |
 
@@ -3841,7 +3841,7 @@ RTTI `WorldMapManager` · TD `0x143a9ebd0` · 1 RTTI vftables, 1 slots · flags:
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `TSingleton<class WorldMapManager>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `TSingleton<class`<br>`WorldMapManager>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ffa0a8` · subobject +0x0 · 1 slots
 

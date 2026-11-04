@@ -20,10 +20,10 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710` 0x14028f710 | 1048 |
+| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710`<br>0x14028f710 | 1048 |
 
 ## Element `ms2 > table`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `expTableID` | `int` | `nTableId` |  |  | `ReadExpTable` 0x140353ae0 | 382 |
+| `expTableID` | `int` | `nTableId` |  |  | `ReadExpTable`<br>0x140353ae0 | 382 |

@@ -14,6 +14,6 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `align` | `CString` | `align` |  |  | `FUN_140e96a90` 0x140e96a90 | 530 |
-| `offsetX` | `int` | `m_offsetX` |  |  | `FUN_140e96a90` 0x140e96a90 | 532 |
-| `offsetY` | `int` | `m_offsetY` |  |  | `FUN_140e96a90` 0x140e96a90 | 533 |
+| `align` | `CString` | `align` |  |  | `FUN_140e96a90`<br>0x140e96a90 | 530 |
+| `offsetX` | `int` | `m_offsetX` |  |  | `FUN_140e96a90`<br>0x140e96a90 | 532 |
+| `offsetY` | `int` | `m_offsetY` |  |  | `FUN_140e96a90`<br>0x140e96a90 | 533 |

@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `itemRemakeScroll.xml` |
 | Source unit | `src/ms2/commonfiles/itemremakescrolldata.cpp` |
-| Loader | `Load` (0x140615700) in `src/ms2/commonfiles/itemremakescrolldata.cpp` |
+| Loader | `Load` (0x140615700) in `src/ms2/commonfiles/`<br>`itemremakescrolldata.cpp` |
 | Category | common |
 | Attributes | 10 (0 partial) |
 

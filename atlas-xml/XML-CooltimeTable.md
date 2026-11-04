@@ -15,8 +15,8 @@ Back to [XML Tables Index](XML-Tables-Index).
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
 | `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710`<br>0x14028f710 | 1048 |
-| `cooltimeID` | `unsigned` | `nId` |  |  | `Load` 0x140a40a40 | 151 |
-| `cooltimeTick` | `unsigned long` | `nTick` |  |  | `Load` 0x140a40a40 | 152 |
+| `cooltimeID` | `unsigned` | `nId` |  |  | `Load`<br>0x140a40a40 | 151 |
+| `cooltimeTick` | `unsigned`<br>`long` | `nTick` |  |  | `Load`<br>0x140a40a40 | 152 |
 | `feature` | `CStringW` | `strFeatureA` |  |  | `FUN_14036e160`<br>0x14036e160 | 1058 |
 | `feature` | `CStringW` | `strFeatureB` |  |  | `FUN_14036e160`<br>0x14036e160 | 1059 |
 | `locale` | `CStringW` | `strLocaleA` |  |  | `FUN_14036e160`<br>0x14036e160 | 1070 |

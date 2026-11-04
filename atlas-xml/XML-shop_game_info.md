@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `shop_game_info.xml` |
 | Source unit | `src/ms2/commonfiles/npcshopdata.cpp` |
-| Loader | `FUN_1406df690` (0x1406df690) in `src/ms2/commonfiles/npcshopdata.cpp` |
+| Loader | `FUN_1406df690` (0x1406df690) in `src/ms2/commonfiles/`<br>`npcshopdata.cpp` |
 | Category | common |
 | Attributes | 65 (0 partial) |
 
@@ -36,7 +36,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `unsigned int` | `nId` |  |  | `LoadItemDataFile` 0x140558260 | 762 |
+| `id` | `unsigned int` | `nId` |  |  | `LoadItemDataFile`<br>0x140558260 | 762 |
 
 ## Element `ms2 > shop`
 
@@ -78,7 +78,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 |---|---|---|---|---|---|---:|
 | `sn` | `int` | `m_nSn` |  |  | `FUN_1406e0bd0`<br>0x1406e0bd0 | 1203 |
 | `id` | `int` | `m_nItemId` |  |  | `FUN_1406e0bd0`<br>0x1406e0bd0 | 1204 |
-| `paymentType` | `ePaymentType` | `m_ePaymentType` |  | `ePaymentType`<br>(values not<br>recovered) | `FUN_1406e0bd0`<br>0x1406e0bd0 | 1205 |
+| `paymentType` | `ePaymentType` | `m_ePaymentType` |  | `ePaymentType`<br>(values<br>not<br>recovered) | `FUN_1406e0bd0`<br>0x1406e0bd0 | 1205 |
 | `paymentItemID` | `CString` | `strPayment` |  |  | `FUN_1406e0bd0`<br>0x1406e0bd0 | 1207 |
 | `paymentIconTag` | `CString` | `m_strPaymentIconTag` |  |  | `FUN_1406e0bd0`<br>0x1406e0bd0 | 1216 |
 | `price` | `__int64` | `m_nPrice` |  |  | `FUN_1406e0bd0`<br>0x1406e0bd0 | 1217 |
@@ -91,8 +91,8 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 | `checkGameEvent` | `bool` | `m_bCheckGameEvent` |  |  | `FUN_1406e0bd0`<br>0x1406e0bd0 | 1224 |
 | `sellUnit` | `unsigned` | `m_nSellUnit` |  |  | `FUN_1406e0bd0`<br>0x1406e0bd0 | 1225 |
 | `requireAllianceGrade` | `int` | `m_nRequireAllianceGrade` |  |  | `FUN_1406e0bd0`<br>0x1406e0bd0 | 1227 |
-| `frameType` | `eItemFrameType` | `m_eFrameType` |  | `eItemFrameType`<br>(values not<br>recovered) | `FUN_1406e0bd0`<br>0x1406e0bd0 | 1228 |
-| `saleTag` | `eShopSaleTag` | `m_eSaleTag` |  | `eShopSaleTag`<br>(values not<br>recovered) | `FUN_1406e0bd0`<br>0x1406e0bd0 | 1229 |
+| `frameType` | `eItemFrameType` | `m_eFrameType` |  | `eItemFrameType`<br>(values<br>not<br>recovered) | `FUN_1406e0bd0`<br>0x1406e0bd0 | 1228 |
+| `saleTag` | `eShopSaleTag` | `m_eSaleTag` |  | `eShopSaleTag`<br>(values<br>not<br>recovered) | `FUN_1406e0bd0`<br>0x1406e0bd0 | 1229 |
 | `wearForPreview` | `bool` | `m_bWearForPreview` |  |  | `FUN_1406e0bd0`<br>0x1406e0bd0 | 1230 |
 | `requireAchieve` | `CString` | `strValue` |  |  | `FUN_1406e0bd0`<br>0x1406e0bd0 | 1237 |
 | `requireChampionshipInfo` | `CString` | `strValue` |  |  | `FUN_1406e0bd0`<br>0x1406e0bd0 | 1248 |
@@ -100,5 +100,5 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 | `category` | `CStringA` | `m_strCategory` | `(empty)` |  | `FUN_1406e0bd0`<br>0x1406e0bd0 | 1278 |
 | `id` | `unsigned` | `nItemId` |  |  | `FUN_1406e1a50`<br>0x1406e1a50 | 1338 |
 | `premiumItem` | `bool` | `m_bFlag` |  |  | `FUN_1406e1a50`<br>0x1406e1a50 | 1344 |
-| `frameType` | `eItemFrameType` | `m_nProductType` |  | `eItemFrameType`<br>(values not<br>recovered) | `FUN_1406e1a50`<br>0x1406e1a50 | 1345 |
+| `frameType` | `eItemFrameType` | `m_nProductType` |  | `eItemFrameType`<br>(values<br>not<br>recovered) | `FUN_1406e1a50`<br>0x1406e1a50 | 1345 |
 | `category` | `CStringW` | `m_strName` | `(empty)` |  | `FUN_1406e1a50`<br>0x1406e1a50 | 1355 |

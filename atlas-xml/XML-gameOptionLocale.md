@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `gameOptionLocale.xml` |
 | Source unit | `src/ms2/commonfiles/localepath.cpp` |
-| Loader | `LoadGameOptionLocale` (0x14064f390) in `src/ms2/commonfiles/localepath.cpp` |
+| Loader | `LoadGameOptionLocale` (0x14064f390) in `src/ms2/commonfiles/`<br>`localepath.cpp` |
 | Category | common |
 | Attributes | 4 (0 partial) |
 
@@ -20,7 +20,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `locale` | `CString` | `m_strLocale` |  |  | `LoadGameOptionLocale` 0x14064f390 | 230 |
-| `language` | `CString` | `strLanguage` |  |  | `LoadGameOptionLocale` 0x14064f390 | 231 |
-| `region` | `CString` | `strRegion` |  |  | `LoadGameOptionLocale` 0x14064f390 | 232 |
-| `voice` | `CString` | `strVoice` |  |  | `LoadGameOptionLocale` 0x14064f390 | 233 |
+| `locale` | `CString` | `m_strLocale` |  |  | `LoadGameOptionLocale`<br>0x14064f390 | 230 |
+| `language` | `CString` | `strLanguage` |  |  | `LoadGameOptionLocale`<br>0x14064f390 | 231 |
+| `region` | `CString` | `strRegion` |  |  | `LoadGameOptionLocale`<br>0x14064f390 | 232 |
+| `voice` | `CString` | `strVoice` |  |  | `LoadGameOptionLocale`<br>0x14064f390 | 233 |

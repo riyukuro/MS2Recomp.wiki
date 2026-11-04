@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `itemWebfinder.xml` |
 | Source unit | `src/ms2/client/ms2/gamedictionarymanager.cpp` |
-| Loader | `LoadItem` (0x1403b77e0) in `src/ms2/client/ms2/gamedictionarymanager.cpp` |
+| Loader | `LoadItem` (0x1403b77e0) in `src/ms2/client/ms2/`<br>`gamedictionarymanager.cpp` |
 | Category | client |
 | Attributes | 5 (0 partial) |
 
@@ -14,8 +14,8 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `value` | `int` | `nValue` |  |  | `LoadEntry` 0x1403b79d0 | 118 |
-| `id` | `int` | `m_id` |  |  | `LoadEntry` 0x1403b79d0 | 122 |
-| `grade` | `int` | `m_grade` |  |  | `LoadEntry` 0x1403b79d0 | 123 |
-| `invisibleLevel` | `int` | `m_invisibleLevel` |  |  | `LoadEntry` 0x1403b79d0 | 124 |
-| `FieldID` | `unsigned` | `m_fieldId` |  |  | `LoadEntry` 0x1403b79d0 | 125 |
+| `value` | `int` | `nValue` |  |  | `LoadEntry`<br>0x1403b79d0 | 118 |
+| `id` | `int` | `m_id` |  |  | `LoadEntry`<br>0x1403b79d0 | 122 |
+| `grade` | `int` | `m_grade` |  |  | `LoadEntry`<br>0x1403b79d0 | 123 |
+| `invisibleLevel` | `int` | `m_invisibleLevel` |  |  | `LoadEntry`<br>0x1403b79d0 | 124 |
+| `FieldID` | `unsigned` | `m_fieldId` |  |  | `LoadEntry`<br>0x1403b79d0 | 125 |

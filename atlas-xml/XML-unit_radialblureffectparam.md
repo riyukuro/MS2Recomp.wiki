@@ -14,5 +14,5 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `distMin` | `float` | `m_fDistMin` |  |  | `vfunc_1` 0x1416ec180 | 36 |
-| `distMax` | `float` | `m_fDistMax` |  |  | `vfunc_1` 0x1416ec180 | 37 |
+| `distMin` | `float` | `m_fDistMin` |  |  | `vfunc_1`<br>0x1416ec180 | 36 |
+| `distMax` | `float` | `m_fDistMax` |  |  | `vfunc_1`<br>0x1416ec180 | 37 |

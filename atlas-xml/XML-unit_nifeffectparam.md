@@ -37,9 +37,9 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `translate` | `bool` | `bApplyTranslate` |  |  | `vfunc_1` 0x141548b90 | 411 |
-| `rotation` | `?` | `bApplyRotation` |  |  | `vfunc_1` 0x141548b90 | 412 |
-| `scale` | `?` | `bApplyScale` |  |  | `vfunc_1` 0x141548b90 | 413 |
+| `translate` | `bool` | `bApplyTranslate` |  |  | `vfunc_1`<br>0x141548b90 | 411 |
+| `rotation` | `?` | `bApplyRotation` |  |  | `vfunc_1`<br>0x141548b90 | 412 |
+| `scale` | `?` | `bApplyScale` |  |  | `vfunc_1`<br>0x141548b90 | 413 |
 
 ## Element `attachInfo`
 
@@ -56,26 +56,26 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `type` | `CString` | `m_strLerpType` |  |  | `vfunc_1` 0x141548b90 | 418 |
-| `MaxLength` | `float` | `m_fMaxLength` |  |  | `vfunc_1` 0x141548b90 | 419 |
-| `MinLength` | `float` | `m_fMinLength` |  |  | `vfunc_1` 0x141548b90 | 420 |
-| `Step` | `float` | `m_fStep` |  |  | `vfunc_1` 0x141548b90 | 421 |
-| `Velocity` | `float` | `m_fVelocity` |  |  | `vfunc_1` 0x141548b90 | 422 |
+| `type` | `CString` | `m_strLerpType` |  |  | `vfunc_1`<br>0x141548b90 | 418 |
+| `MaxLength` | `float` | `m_fMaxLength` |  |  | `vfunc_1`<br>0x141548b90 | 419 |
+| `MinLength` | `float` | `m_fMinLength` |  |  | `vfunc_1`<br>0x141548b90 | 420 |
+| `Step` | `float` | `m_fStep` |  |  | `vfunc_1`<br>0x141548b90 | 421 |
+| `Velocity` | `float` | `m_fVelocity` |  |  | `vfunc_1`<br>0x141548b90 | 422 |
 
 ## Element `transform`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `translate` | `Vector3` | `m_ptTranslate` |  |  | `vfunc_1` 0x141548b90 | 383 |
-| `rotation` | `Vector3` | `m_ptRotation` |  |  | `vfunc_1` 0x141548b90 | 384 |
-| `scale` | `float` | `m_fScale` |  |  | `vfunc_1` 0x141548b90 | 385 |
+| `translate` | `Vector3` | `m_ptTranslate` |  |  | `vfunc_1`<br>0x141548b90 | 383 |
+| `rotation` | `Vector3` | `m_ptRotation` |  |  | `vfunc_1`<br>0x141548b90 | 384 |
+| `scale` | `float` | `m_fScale` |  |  | `vfunc_1`<br>0x141548b90 | 385 |
 
 ## Element `update`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `translate` | `bool` | `bUpdateTranslate` |  |  | `vfunc_1` 0x141548b90 | 404 |
-| `rotation` | `?` | `bUpdateRotation` |  |  | `vfunc_1` 0x141548b90 | 405 |
-| `scale` | `?` | `bUpdateScale` |  |  | `vfunc_1` 0x141548b90 | 406 |
+| `translate` | `bool` | `bUpdateTranslate` |  |  | `vfunc_1`<br>0x141548b90 | 404 |
+| `rotation` | `?` | `bUpdateRotation` |  |  | `vfunc_1`<br>0x141548b90 | 405 |
+| `scale` | `?` | `bUpdateScale` |  |  | `vfunc_1`<br>0x141548b90 | 406 |
 
 > 4 attribute(s) on this page have an unresolved C++ type (`?`). They are still listed with their XML name and output field.

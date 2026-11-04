@@ -14,4 +14,4 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `type` | `Unk_CompareStatType` | `m_nC` |  |  | `FUN_1407e5e70` 0x1407e5e70 | 232 |
+| `type` | `Unk_CompareStatType` | `m_nC` |  |  | `FUN_1407e5e70`<br>0x1407e5e70 | 232 |

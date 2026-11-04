@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `CharacterAbility.xml` |
 | Source unit | `src/ms2/commonfiles/characterability.cpp` |
-| Loader | `LoadCharacterAbility` (0x1401dfd40) in `src/ms2/commonfiles/characterability.cpp` |
+| Loader | `LoadCharacterAbility` (0x1401dfd40) in `src/ms2/commonfiles/`<br>`characterability.cpp` |
 | Category | common |
 | Attributes | 7 (0 partial) |
 
@@ -20,7 +20,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710` 0x14028f710 | 1048 |
+| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710`<br>0x14028f710 | 1048 |
 
 ## Element `ms2 > ability`
 
@@ -29,6 +29,6 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 | `locale` | `CStringW` | `strLocale` |  |  | `LoadCharacterAbility`<br>0x1401dfd40 | 187 |
 | `id` | `int` | `m_nId` |  |  | `LoadCharacterAbility`<br>0x1401dfd40 | 192 |
 | `categoryID` | `int` | `m_nCategoryId` |  |  | `LoadCharacterAbility`<br>0x1401dfd40 | 193 |
-| `requireLevel` | `unsigned short` | `m_nRequireLevel` |  |  | `LoadCharacterAbility`<br>0x1401dfd40 | 194 |
-| `additionalEffectID` | `unsigned int` | `m_nAdditionalEffectId` |  |  | `LoadCharacterAbility`<br>0x1401dfd40 | 195 |
-| `additionalEffectLevel` | `unsigned short` | `m_nAdditionalEffectLevel` |  |  | `LoadCharacterAbility`<br>0x1401dfd40 | 196 |
+| `requireLevel` | `unsigned`<br>`short` | `m_nRequireLevel` |  |  | `LoadCharacterAbility`<br>0x1401dfd40 | 194 |
+| `additionalEffectID` | `unsigned`<br>`int` | `m_nAdditionalEffectId` |  |  | `LoadCharacterAbility`<br>0x1401dfd40 | 195 |
+| `additionalEffectLevel` | `unsigned`<br>`short` | `m_nAdditionalEffectLevel` |  |  | `LoadCharacterAbility`<br>0x1401dfd40 | 196 |

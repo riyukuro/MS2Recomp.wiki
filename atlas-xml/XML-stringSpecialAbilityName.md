@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `stringSpecialAbilityName.xml` |
 | Source unit | `src/ms2/commonfiles/specialability.cpp` |
-| Loader | `LoadStringSpecialAbilityName` (0x14081d060) in `src/ms2/commonfiles/`<br>`specialability.cpp` |
+| Loader | `LoadStringSpecialAbilityName` (0x14081d060) in `src/ms2/`<br>`commonfiles/specialability.cpp` |
 | Category | common |
 | Attributes | 2 (0 partial) |
 

@@ -14,7 +14,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `dialogName` | `CStringA` | `m_strDialog` |  |  | `vfunc_2` 0x1413a6480 | 109 |
-| `dialogID` | `unsigned` | `m_nDialogID` |  |  | `vfunc_2` 0x1413a6480 | 110 |
-| `isOpen` | `int` | `m_nIsOpen` |  |  | `vfunc_2` 0x1413a6480 | 111 |
-| `subIndex` | `int` | `m_nSubIndex` |  |  | `vfunc_2` 0x1413a6480 | 112 |
+| `dialogName` | `CStringA` | `m_strDialog` |  |  | `vfunc_2`<br>0x1413a6480 | 109 |
+| `dialogID` | `unsigned` | `m_nDialogID` |  |  | `vfunc_2`<br>0x1413a6480 | 110 |
+| `isOpen` | `int` | `m_nIsOpen` |  |  | `vfunc_2`<br>0x1413a6480 | 111 |
+| `subIndex` | `int` | `m_nSubIndex` |  |  | `vfunc_2`<br>0x1413a6480 | 112 |

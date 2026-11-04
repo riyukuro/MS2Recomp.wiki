@@ -24,15 +24,15 @@ RTTI `UIHomeMenuDialog` · TD `0x143a71630` · 2 RTTI vftables, 85 slots · flag
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x178 | `bool` | `m_bFreeCamera` | (the 8 bytes up to +0x180 are padding) |
+| +0x178 | `bool` | `m_bFreeCamera` | (the 8 bytes up to +0x180 are<br>padding) |
 | +0x180 | `CImageHttpClient` | `m_screenshot` |  |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIHomeMenuDialog` | `0x140c29230` | `virtual ~UIHomeMenuDialog()` |
-| 1 | own | `GetTypeName` | `0x140c29280` | `virtual CString GetTypeName()` |
-| 22 | own | `OnLoadComplete` | `0x140c29300` | `virtual void OnLoadComplete()` |
-| 28 | own | `vfunc_28` | `0x140c29340` | `virtual int vfunc_28(const char* szMethod,`<br>`const Scaleform::GFx::Value* pArgs,`<br>`unsigned int nArgs)` |
+| 0 | own | `~UIHomeMenuDialog` | `0x140c29230` | `virtual`<br>`~UIHomeMenuDialog()` |
+| 1 | own | `GetTypeName` | `0x140c29280` | `virtual CString`<br>`GetTypeName()` |
+| 22 | own | `OnLoadComplete` | `0x140c29300` | `virtual void`<br>`OnLoadComplete()` |
+| 28 | own | `vfunc_28` | `0x140c29340` | `virtual int vfunc_28(`<br>`const char* szMethod,`<br>`const Scaleform::GFx::`<br>`Value* pArgs, unsigned`<br>`int nArgs)` |
 | 48 | own | `vfunc_48` | `0x140c2b8e0` | `virtual int vfunc_48()` |
 | 67 | own | `vfunc_67` | `0x140c292d0` | `virtual void vfunc_67()` |
 
@@ -157,11 +157,11 @@ RTTI `UIHomeOptionDialog` · TD `0x143a7fdb8` · 2 RTTI vftables, 85 slots · fl
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIHomeOptionDialog` | `0x140fa8d20` | `virtual ~UIHomeOptionDialog()` |
-| 1 | own | `GetTypeName` | `0x140fa8d60` | `virtual CString GetTypeName()` |
-| 22 | own | `OnLoadComplete` | `0x140fa8db0` | `virtual void OnLoadComplete()` |
-| 28 | own | `vfunc_28` | `0x140fa8de0` | `virtual int vfunc_28(const`<br>`char* szMethod, const`<br>`Scaleform::GFx::Value* pArgs,`<br>`unsigned int nArgs)` |
-| 0 | IMessageListener | `OnMessage` | `0x140fa9570` | `virtual int OnMessage(`<br>`UISwfEntity* pSender, UIMsg*`<br>`pMsg)` |
+| 0 | own | `~UIHomeOptionDialog` | `0x140fa8d20` | `virtual`<br>`~UIHomeOptionDialog(`<br>`)` |
+| 1 | own | `GetTypeName` | `0x140fa8d60` | `virtual CString`<br>`GetTypeName()` |
+| 22 | own | `OnLoadComplete` | `0x140fa8db0` | `virtual void`<br>`OnLoadComplete(`<br>`)` |
+| 28 | own | `vfunc_28` | `0x140fa8de0` | `virtual int`<br>`vfunc_28(const`<br>`char* szMethod,`<br>`const Scaleform:`<br>`:GFx::Value*`<br>`pArgs, unsigned`<br>`int nArgs)` |
+| 0 | IMessageListener | `OnMessage` | `0x140fa9570` | `virtual int`<br>`OnMessage(`<br>`UISwfEntity*`<br>`pSender, UIMsg*`<br>`pMsg)` |
 
 ### Vftable `0x142e8c7a8` · subobject +0x0 · 84 slots
 
@@ -288,15 +288,15 @@ RTTI `UIHomePasswordDialog` · TD `0x143a847d8` · 2 RTTI vftables, 85 slots · 
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIHomePasswordDialog` | `0x1412c8c50` | `virtual`<br>`~UIHomePasswordDialog()` |
-| 1 | own | `GetTypeName` | `0x1412c8cb0` | `virtual CString GetTypeName()` |
-| 22 | own | `OnLoadComplete` | `0x1412c8db0` | `virtual void OnLoadComplete()` |
-| 28 | own | `vfunc_28` | `0x1412c9090` | `virtual int vfunc_28(const`<br>`char* szMethod, const`<br>`Scaleform::GFx::Value* pArgs,`<br>`unsigned int nArgs)` |
-| 43 | own | `vfunc_43` | `0x1412c94d0` | `virtual void vfunc_43()` |
-| 65 | own | `vfunc_65` | `0x1412c8d00` | `virtual int vfunc_65()` |
-| 67 | own | `vfunc_67` | `0x1412c8d30` | `virtual void vfunc_67()` |
-| 79 | own | `vfunc_79` | `0x1412c9030` | `virtual void vfunc_79(void*`<br>`p)` |
-| 0 | IMessageListener | `OnMessage` | `0x1412c9580` | `virtual int OnMessage(`<br>`UISwfEntity* pSender, UIMsg*`<br>`pMsg)` |
+| 0 | own | `~UIHomePasswordDialog` | `0x1412c8c50` | `virtual`<br>`~UIHomePasswordDialog(`<br>`)` |
+| 1 | own | `GetTypeName` | `0x1412c8cb0` | `virtual CString`<br>`GetTypeName()` |
+| 22 | own | `OnLoadComplete` | `0x1412c8db0` | `virtual void`<br>`OnLoadComplete(`<br>`)` |
+| 28 | own | `vfunc_28` | `0x1412c9090` | `virtual int`<br>`vfunc_28(const`<br>`char* szMethod,`<br>`const Scaleform:`<br>`:GFx::Value*`<br>`pArgs, unsigned`<br>`int nArgs)` |
+| 43 | own | `vfunc_43` | `0x1412c94d0` | `virtual void`<br>`vfunc_43()` |
+| 65 | own | `vfunc_65` | `0x1412c8d00` | `virtual int`<br>`vfunc_65()` |
+| 67 | own | `vfunc_67` | `0x1412c8d30` | `virtual void`<br>`vfunc_67()` |
+| 79 | own | `vfunc_79` | `0x1412c9030` | `virtual void`<br>`vfunc_79(void*`<br>`p)` |
+| 0 | IMessageListener | `OnMessage` | `0x1412c9580` | `virtual int`<br>`OnMessage(`<br>`UISwfEntity*`<br>`pSender, UIMsg*`<br>`pMsg)` |
 
 ### Vftable `0x142ede0f8` · subobject +0x0 · 84 slots
 
@@ -417,12 +417,12 @@ TD `0x143a716f0` · 2 RTTI vftables, 86 slots · flags: no-fields, rtti-vftables
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIHomeResizeDialog` | `0x140c2bce0` | `virtual ~UIHomeResizeDialog()` |
-| 1 | own | `GetTypeName` | `0x140c2bd20` | `virtual CString GetTypeName()` |
-| 22 | own | `OnLoadComplete` | `0x140c2bd70` | `virtual void OnLoadComplete()` |
-| 28 | own | `vfunc_28` | `0x140c2be50` | `virtual int vfunc_28(const char*`<br>`szMethod, const Scaleform::GFx::Value*`<br>`pArgs, unsigned int nArgs)` |
-| 43 | own | `vfunc_43` | `0x140c2bdb0` | `virtual void vfunc_43()` |
-| 84 | own | `vfunc_84` | `0x140c2cf50` | `virtual void vfunc_84()` |
+| 0 | own | `~UIHomeResizeDialog` | `0x140c2bce0` | `virtual`<br>`~UIHomeResizeDialog()` |
+| 1 | own | `GetTypeName` | `0x140c2bd20` | `virtual CString`<br>`GetTypeName()` |
+| 22 | own | `OnLoadComplete` | `0x140c2bd70` | `virtual void`<br>`OnLoadComplete()` |
+| 28 | own | `vfunc_28` | `0x140c2be50` | `virtual int vfunc_28(`<br>`const char* szMethod,`<br>`const Scaleform::GFx:`<br>`:Value* pArgs, unsigned`<br>`int nArgs)` |
+| 43 | own | `vfunc_43` | `0x140c2bdb0` | `virtual void vfunc_43(`<br>`)` |
+| 84 | own | `vfunc_84` | `0x140c2cf50` | `virtual void vfunc_84(`<br>`)` |
 
 ### Vftable `0x142e02990` · subobject +0x0 · 85 slots
 
@@ -545,16 +545,16 @@ TD `0x143a828f8` · 2 RTTI vftables, 53 slots · flags: rtti-vftables
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0x70 | `void*` | `m_70` | not touched by this unit |
-| +0x78 | `std::map<int, MS2Ptr<UIHouseMarkEntity>`<br>`>` | `m_entities` | by group id |
-| +0x88 | `std::deque<MS2Ptr<UIHouseMarkEntity> >` | `m_pending` | added before the movie loaded |
+| +0x78 | `std::map<int, MS2Ptr<`<br>`UIHouseMarkEntity> >` | `m_entities` | by group id |
+| +0x88 | `std::deque<MS2Ptr<`<br>`UIHouseMarkEntity> >` | `m_pending` | added before the movie<br>loaded |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~UIHouseMark` | `0x14198c7f0` | `virtual ~UIHouseMark()` |
-| 1 | own | `GetTypeName` | - | `virtual CString GetTypeName()` |
+| 1 | own | `GetTypeName` | - | `virtual CString`<br>`GetTypeName()` |
 | 3 | own | `vfunc_3` | - | `virtual void vfunc_3()` |
 | 15 | own | `vfunc_15` | - | `virtual void vfunc_15()` |
-| 22 | own | `OnLoadComplete` | - | `virtual void OnLoadComplete()` |
+| 22 | own | `OnLoadComplete` | - | `virtual void OnLoadComplete(`<br>`)` |
 
 ### Vftable `0x142fb0fb0` · subobject +0x0 · 52 slots
 
@@ -643,20 +643,20 @@ TD `0x143a99df0` · 1 RTTI vftables, 1 slots · flags: rtti-vftables
 | +0x1c | `NiPoint3` | `m_pos` |  |
 | +0x28 | `bool` | `m_b28` |  |
 | +0x29 | `bool` | `m_bPopup` |  |
-| +0x2c | `int` | `m_nPopupTick` | the tick the popup opened at |
-| +0x30 | `bool` | `m_bReset` | show again on the next update |
+| +0x2c | `int` | `m_nPopupTick` | the tick the popup<br>opened at |
+| +0x30 | `bool` | `m_bReset` | show again on the next<br>update |
 | +0x31 | `bool` | `m_bVisible` |  |
 | +0x34 | `int` | `m_nWaitingProgress` |  |
 | +0x38 | `Unk_HouseMarkTimer` | `m_timer` |  |
-| +0x40 | `int` | `m_nIconType` | 0 sale, 1 waiting, 2 my house, 3 open,<br>4 closed |
+| +0x40 | `int` | `m_nIconType` | 0 sale, 1 waiting, 2 my<br>house, 3 open, 4 closed |
 | +0x44 | `int` | `m_n44` |  |
 | +0x48 | `MS2Ptr<ASMovieClip>` | `m_clip` |  |
-| +0x58 | `MS2Ptr<Unk_140acd6e0>` | `m_btn` |  |
+| +0x58 | `MS2Ptr<`<br>`Unk_140acd6e0>` | `m_btn` |  |
 | +0x68 | `MS2Ptr<ASTextField>` | `m_debugText` |  |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIHouseMarkEntity` | `0x14198adc0` | `virtual ~UIHouseMarkEntity()` |
+| 0 | own | `~UIHouseMarkEntity` | `0x14198adc0` | `virtual`<br>`~UIHouseMarkEntity()` |
 
 ### Vftable `0x142fb0fa0` · subobject +0x0 · 1 slots
 
@@ -687,8 +687,8 @@ RTTI `UIHpBar` · TD `0x143a94bc0` · 2 RTTI vftables, 53 slots · flags: no-fie
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~UIHpBar` | `0x141992860` | `virtual ~UIHpBar()` |
-| 1 | own | `GetTypeName` | `0x1419928a0` | `virtual CString GetTypeName()` |
-| 22 | own | `OnLoadComplete` | `0x1419928f0` | `virtual void OnLoadComplete()` |
+| 1 | own | `GetTypeName` | `0x1419928a0` | `virtual CString`<br>`GetTypeName()` |
+| 22 | own | `OnLoadComplete` | `0x1419928f0` | `virtual void OnLoadComplete(`<br>`)` |
 
 ### Vftable `0x142fb16c8` · subobject +0x0 · 52 slots
 
@@ -788,9 +788,9 @@ RTTI `UIHSLDialog` · TD `0x143a863e0` · 2 RTTI vftables, 85 slots · flags: rt
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~UIHSLDialog` | `0x1412c98e0` | `virtual ~UIHSLDialog()` |
-| 1 | own | `GetTypeName` | `0x1412c9920` | `virtual CString GetTypeName()` |
-| 22 | own | `OnLoadComplete` | `0x1412c9970` | `virtual void OnLoadComplete()` |
-| 28 | own | `vfunc_28` | - | `virtual int vfunc_28(const char* szMethod,`<br>`const Scaleform::GFx::Value* pArgs, unsigned`<br>`int nArgs)` |
+| 1 | own | `GetTypeName` | `0x1412c9920` | `virtual CString`<br>`GetTypeName()` |
+| 22 | own | `OnLoadComplete` | `0x1412c9970` | `virtual void OnLoadComplete(`<br>`)` |
+| 28 | own | `vfunc_28` | - | `virtual int vfunc_28(const`<br>`char* szMethod, const`<br>`Scaleform::GFx::Value*`<br>`pArgs, unsigned int nArgs)` |
 
 ### Vftable `0x142ede448` · subobject +0x0 · 84 slots
 
@@ -912,19 +912,19 @@ RTTI `UIHudEntity` · TD `0x143a6ee18` · 2 RTTI vftables, 53 slots · 52 recove
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x68 | `int` | `m_68` | cache size (OnLoadComplete: createCache count) |
-| +0x70 | `CStringA` | `m_70` | cache clip name ("entity_TamingBar", ...) |
+| +0x68 | `int` | `m_68` | cache size (OnLoadComplete:<br>createCache count) |
+| +0x70 | `CStringA` | `m_70` | cache clip name<br>("entity_TamingBar", ...) |
 | +0x78 | `CAtlList<MS2Ptr<Entity>>` | `m_78` | free entities |
-| +0xa8 | `CAtlMap<int, MS2Ptr<Entity>>` | `m_a8` | actor id -> entity |
+| +0xa8 | `CAtlMap<int, MS2Ptr<`<br>`Entity>>` | `m_a8` | actor id -> entity |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~UIHudEntity` | `0x140f49670` | `virtual ~UIHudEntity()` |
-| 1 | own | `GetTypeName` | `0x140f496f0` | `virtual CString GetTypeName()` |
+| 1 | own | `GetTypeName` | `0x140f496f0` | `virtual CString GetTypeName(`<br>`)` |
 | 10 | own | `vfunc_10` | `0x140f49930` | `virtual void vfunc_10()` |
 | 15 | own | `vfunc_15` | `0x140f49950` | `virtual void vfunc_15()` |
 | 26 | own | `vfunc_26` | `0x140f49900` | `virtual void vfunc_26()` |
-| 41 | own | `vfunc_41` | `0x140f49de0` | `virtual void vfunc_41(const Scaleform::GFx::`<br>`Value& root)` |
+| 41 | own | `vfunc_41` | `0x140f49de0` | `virtual void vfunc_41(const`<br>`Scaleform::GFx::Value&`<br>`root)` |
 | 48 | own | `vfunc_48` | `0x140f4a710` | `virtual int vfunc_48()` |
 
 ### Vftable `0x142e7a5d8` · subobject +0x0 · 52 slots
@@ -1021,12 +1021,12 @@ TD `0x143a7e218` · 2 RTTI vftables, 85 slots · flags: rtti-vftables
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIIndividualDPSDialog` | `0x140f4ac30` | `virtual ~UIIndividualDPSDialog()` |
-| 1 | own | `GetTypeName` | `0x140f4ac70` | `virtual CString GetTypeName()` |
-| 22 | own | `OnLoadComplete` | `0x140f4afc0` | `virtual void OnLoadComplete()` |
-| 28 | own | `vfunc_28` | - | `virtual int vfunc_28(const char*`<br>`szMethod, const Scaleform::GFx::Value*`<br>`pArgs, unsigned int nArgs)` |
-| 67 | own | `vfunc_67` | `0x140f4afa0` | `virtual void vfunc_67()` |
-| 72 | own | `vfunc_72` | `0x140f4b1b0` | `virtual void vfunc_72()` |
+| 0 | own | `~UIIndividualDPSDialog` | `0x140f4ac30` | `virtual`<br>`~UIIndividualDPSDialog(`<br>`)` |
+| 1 | own | `GetTypeName` | `0x140f4ac70` | `virtual CString`<br>`GetTypeName()` |
+| 22 | own | `OnLoadComplete` | `0x140f4afc0` | `virtual void`<br>`OnLoadComplete()` |
+| 28 | own | `vfunc_28` | - | `virtual int vfunc_28(`<br>`const char* szMethod,`<br>`const Scaleform::`<br>`GFx::Value* pArgs,`<br>`unsigned int nArgs)` |
+| 67 | own | `vfunc_67` | `0x140f4afa0` | `virtual void vfunc_67(`<br>`)` |
+| 72 | own | `vfunc_72` | `0x140f4b1b0` | `virtual void vfunc_72(`<br>`)` |
 
 ### Vftable `0x142e7a928` · subobject +0x0 · 84 slots
 
@@ -1034,7 +1034,7 @@ COL `0x1432801c0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140f4b260` | `UIIndividualDPSDialog::~UIIndividualDPSDialog` | yes |
+| 0 | `0x140f4b260` | `UIIndividualDPSDialog::`<br>`~UIIndividualDPSDialog` | yes |
 | 1 | `0x140f4ac70` | `UIIndividualDPSDialog::GetTypeName` | yes |
 | 2 | `0x1422db6c0` | `UISwfEntity::vfunc_2` | - |
 | 3 | `0x1422db6d0` | `UISwfEntity::vfunc_3` | - |
@@ -1154,21 +1154,21 @@ RTTI `UIIndividualPvPDialog` · TD `0x143a864d8` · 2 RTTI vftables, 85 slots ·
 | +0x198 | `MS2Ptr<Unk_140acd6e0>` | `m_spUnregister` | "m_unregistPVP" |
 | +0x1a8 | `MS2Ptr<ASTextField>` | `m_spName` | "m_arenaName" |
 | +0x1b8 | `MS2Ptr<ASTextField>` | `m_spDetail` | "m_arenaDetail" |
-| +0x1c8 | `std::map<int, MS2Ptr<Unk_140acd6e0> >` | `m_arenas` | arena id -> "m_arena<id>" |
+| +0x1c8 | `std::map<int, MS2Ptr<`<br>`Unk_140acd6e0> >` | `m_arenas` | arena id -><br>"m_arena<id>" |
 | +0x1d8 | `int` | `m_nLastPage` | 1; the remembered arena |
 | +0x1dc | `int` | `m_nSelected` | the selected arena |
 | +0x1e0 | `CStringW` | `m_strBannerDir` | the banner folder |
-| +0x1e8 | `std::set<CString>` | `m_icons` | the bound reward icon keys |
+| +0x1e8 | `std::set<CString>` | `m_icons` | the bound reward icon<br>keys |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIIndividualPvPDialog` | `0x1412c9fa0` | `virtual ~UIIndividualPvPDialog()` |
-| 1 | own | `GetTypeName` | `0x1412ca080` | `virtual CString GetTypeName()` |
-| 20 | own | `OnLoadInit` | `0x1412ca0d0` | `virtual void OnLoadInit()` |
-| 22 | own | `OnLoadComplete` | `0x1412ca0f0` | `virtual void OnLoadComplete()` |
-| 26 | own | `vfunc_26` | `0x1412cab00` | `virtual void vfunc_26()` |
-| 53 | own | `vfunc_53` | `0x1412cac50` | `virtual int vfunc_53(void* pCfg)` |
-| 54 | own | `vfunc_54` | `0x1412cabf0` | `virtual int vfunc_54(void* pCfg)` |
+| 0 | own | `~UIIndividualPvPDialog` | `0x1412c9fa0` | `virtual`<br>`~UIIndividualPvPDialog(`<br>`)` |
+| 1 | own | `GetTypeName` | `0x1412ca080` | `virtual CString`<br>`GetTypeName()` |
+| 20 | own | `OnLoadInit` | `0x1412ca0d0` | `virtual void`<br>`OnLoadInit()` |
+| 22 | own | `OnLoadComplete` | `0x1412ca0f0` | `virtual void`<br>`OnLoadComplete()` |
+| 26 | own | `vfunc_26` | `0x1412cab00` | `virtual void vfunc_26(`<br>`)` |
+| 53 | own | `vfunc_53` | `0x1412cac50` | `virtual int vfunc_53(`<br>`void* pCfg)` |
+| 54 | own | `vfunc_54` | `0x1412cabf0` | `virtual int vfunc_54(`<br>`void* pCfg)` |
 
 ### Vftable `0x142eded90` · subobject +0x0 · 84 slots
 
@@ -1176,7 +1176,7 @@ COL `0x143290560` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1412cec20` | `UIIndividualPvPDialog::~UIIndividualPvPDialog` | yes |
+| 0 | `0x1412cec20` | `UIIndividualPvPDialog::`<br>`~UIIndividualPvPDialog` | yes |
 | 1 | `0x1412ca080` | `UIIndividualPvPDialog::GetTypeName` | yes |
 | 2 | `0x1422db6c0` | `UISwfEntity::vfunc_2` | - |
 | 3 | `0x1422db6d0` | `UISwfEntity::vfunc_3` | - |
@@ -1295,12 +1295,12 @@ RTTI `UIInteriorBuildDialog` · TD `0x143a758c0` · 2 RTTI vftables, 85 slots ·
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIInteriorBuildDialog` | `0x140f4b430` | `virtual`<br>`~UIInteriorBuildDialog()` |
-| 1 | own | `GetTypeName` | `0x140f4b470` | `virtual CString GetTypeName(`<br>`)` |
-| 22 | own | `OnLoadComplete` | `0x140f4b550` | `virtual void OnLoadComplete(`<br>`)` |
-| 28 | own | `vfunc_28` | `0x140f4b580` | `virtual int vfunc_28(const`<br>`char* szMethod, const`<br>`Scaleform::GFx::Value*`<br>`pArgs, unsigned int nArgs)` |
-| 67 | own | `vfunc_67` | `0x140f4b520` | `virtual void vfunc_67()` |
-| 0 | IMessageListener | `OnMessage` | `0x140f4b5f0` | `virtual int OnMessage(`<br>`UISwfEntity* pSender, UIMsg*`<br>`pMsg)` |
+| 0 | own | `~UIInteriorBuildDialog` | `0x140f4b430` | `virtual`<br>`~UIInteriorBuildDialog(`<br>`)` |
+| 1 | own | `GetTypeName` | `0x140f4b470` | `virtual CString`<br>`GetTypeName()` |
+| 22 | own | `OnLoadComplete` | `0x140f4b550` | `virtual void`<br>`OnLoadComplete(`<br>`)` |
+| 28 | own | `vfunc_28` | `0x140f4b580` | `virtual int`<br>`vfunc_28(const`<br>`char* szMethod,`<br>`const Scaleform:`<br>`:GFx::Value*`<br>`pArgs, unsigned`<br>`int nArgs)` |
+| 67 | own | `vfunc_67` | `0x140f4b520` | `virtual void`<br>`vfunc_67()` |
+| 0 | IMessageListener | `OnMessage` | `0x140f4b5f0` | `virtual int`<br>`OnMessage(`<br>`UISwfEntity*`<br>`pSender, UIMsg*`<br>`pMsg)` |
 
 ### Vftable `0x142e7ae58` · subobject +0x0 · 84 slots
 
@@ -1308,7 +1308,7 @@ COL `0x143280288` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140f4cae0` | `UIInteriorBuildDialog::~UIInteriorBuildDialog` | yes |
+| 0 | `0x140f4cae0` | `UIInteriorBuildDialog::`<br>`~UIInteriorBuildDialog` | yes |
 | 1 | `0x140f4b470` | `UIInteriorBuildDialog::GetTypeName` | yes |
 | 2 | `0x1422db6c0` | `UISwfEntity::vfunc_2` | - |
 | 3 | `0x1422db6d0` | `UISwfEntity::vfunc_3` | - |
@@ -1427,15 +1427,15 @@ RTTI `UIInteriorPreviewDialog` · TD `0x143a7e248` · 2 RTTI vftables, 85 slots 
 | +0x17c | `int` | `m_17c` | a position is pending |
 | +0x180 | `float` | `m_180` | the pending x |
 | +0x184 | `float` | `m_184` | the pending y |
-| +0x188 | `ATL::CAtlArray<CString>` | `m_188` | the names the items are bound under |
+| +0x188 | `ATL::CAtlArray<CString>` | `m_188` | the names the items are bound<br>under |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIInteriorPreviewDialog` | `0x140f4ccf0` | `virtual ~UIInteriorPreviewDialog()` |
-| 1 | own | `GetTypeName` | `0x140f4cd40` | `virtual CString GetTypeName()` |
-| 22 | own | `OnLoadComplete` | `0x140f4cf60` | `virtual void OnLoadComplete()` |
-| 45 | own | `vfunc_45` | `0x140f4d010` | `virtual void vfunc_45(Scaleform::`<br>`GFx::Value* pRetVal, const CString&`<br>`strMethod, ASData* pArgs)` |
-| 67 | own | `vfunc_67` | `0x140f4cef0` | `virtual void vfunc_67()` |
+| 0 | own | `~UIInteriorPreviewDialog` | `0x140f4ccf0` | `virtual`<br>`~UIInteriorPreviewDialog(`<br>`)` |
+| 1 | own | `GetTypeName` | `0x140f4cd40` | `virtual CString`<br>`GetTypeName()` |
+| 22 | own | `OnLoadComplete` | `0x140f4cf60` | `virtual void`<br>`OnLoadComplete()` |
+| 45 | own | `vfunc_45` | `0x140f4d010` | `virtual void vfunc_45(`<br>`Scaleform::GFx::`<br>`Value* pRetVal, const`<br>`CString& strMethod,`<br>`ASData* pArgs)` |
+| 67 | own | `vfunc_67` | `0x140f4cef0` | `virtual void vfunc_67(`<br>`)` |
 
 ### Vftable `0x142e7b2a8` · subobject +0x0 · 84 slots
 
@@ -1443,7 +1443,7 @@ COL `0x143280350` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140f4de60` | `UIInteriorPreviewDialog::~UIInteriorPreviewDialog` | yes |
+| 0 | `0x140f4de60` | `UIInteriorPreviewDialog::`<br>`~UIInteriorPreviewDialog` | yes |
 | 1 | `0x140f4cd40` | `UIInteriorPreviewDialog::GetTypeName` | yes |
 | 2 | `0x1422db6c0` | `UISwfEntity::vfunc_2` | - |
 | 3 | `0x1422db6d0` | `UISwfEntity::vfunc_3` | - |
@@ -1563,17 +1563,17 @@ RTTI `UIIntroMovie` · TD `0x143a7b938` · 2 RTTI vftables, 56 slots · flags: r
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~UIIntroMovie` | `0x141995140` | `virtual ~UIIntroMovie()` |
-| 1 | own | `GetTypeName` | `0x141995250` | `virtual CString GetTypeName()` |
+| 1 | own | `GetTypeName` | `0x141995250` | `virtual CString`<br>`GetTypeName()` |
 | 13 | own | `vfunc_13` | `0x141995450` | `virtual int vfunc_13()` |
 | 15 | own | `vfunc_15` | `0x1419954b0` | `virtual void vfunc_15()` |
 | 16 | own | `vfunc_16` | `0x1419957a0` | `virtual void vfunc_16()` |
 | 17 | own | `vfunc_17` | `0x1419957b0` | `virtual bool vfunc_17()` |
 | 20 | own | `OnLoadInit` | `0x1419952a0` | `virtual void OnLoadInit()` |
-| 22 | own | `OnLoadComplete` | `0x1419953e0` | `virtual void OnLoadComplete()` |
-| 23 | own | `vfunc_23` | `0x141995410` | `virtual void vfunc_23(void* p)` |
-| 30 | own | `vfunc_30` | `0x1419956b0` | `virtual void vfunc_30(const CString& a1, const`<br>`CString& a2, const CString& a3)` |
-| 31 | own | `vfunc_31` | `0x141995760` | `virtual void vfunc_31(const CString& a1, float`<br>`a2, const void* a3)` |
-| 52 | own | `vfunc_52` | `0x141995190` | `virtual int vfunc_52(const CString& strPath,`<br>`float fVolume)` |
+| 22 | own | `OnLoadComplete` | `0x1419953e0` | `virtual void OnLoadComplete(`<br>`)` |
+| 23 | own | `vfunc_23` | `0x141995410` | `virtual void vfunc_23(`<br>`void* p)` |
+| 30 | own | `vfunc_30` | `0x1419956b0` | `virtual void vfunc_30(`<br>`const CString& a1, const`<br>`CString& a2, const CString&`<br>`a3)` |
+| 31 | own | `vfunc_31` | `0x141995760` | `virtual void vfunc_31(`<br>`const CString& a1, float a2,`<br>`const void* a3)` |
+| 52 | own | `vfunc_52` | `0x141995190` | `virtual int vfunc_52(const`<br>`CString& strPath, float`<br>`fVolume)` |
 | 53 | own | `vfunc_53` | `0x141995200` | `virtual int vfunc_53()` |
 
 ### Vftable `0x142fb1fe0` · subobject +0x0 · 55 slots
@@ -1673,47 +1673,47 @@ RTTI `UIInventoryDialog` · TD `0x143a5cde0` · 4 RTTI vftables, 152 slots · fl
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | static | `int` | `s_nAlignMode` |  |
-| +0x188 | `CString` | `m_188` | the bag name (GetTypeName()) |
+| +0x188 | `CString` | `m_188` | the bag name<br>(GetTypeName()) |
 | +0x190 | `int` | `m_190` | the dialog placed next to<br>("openWindowPos") |
 | +0x194 | `int` | `m_194` | the tab |
 | +0x198 | `int` | `m_198` |  |
-| +0x19c | `int` | `m_19c` | pending refreshes: 1 new marks, 2<br>expand text, 4 bag |
+| +0x19c | `int` | `m_19c` | pending refreshes: 1 new<br>marks, 2 expand text, 4<br>bag |
 | +0x1a0 | `int` | `m_1a0` | the previous tab |
-| +0x1a4 | `int` | `m_1a4` | the open item dialog (1 break, 2<br>donation, 3 lock, 4/5) |
+| +0x1a4 | `int` | `m_1a4` | the open item dialog (1<br>break, 2 donation, 3 lock,<br>4/5) |
 | +0x1a8 | `ATL::CAtlArray<int>` | `m_1a8` | tab -> button index |
 | +0x1c8 | `MS2Ptr<ASButtonBar>` | `m_1c8` | "m_tab" |
 | +0x1d8 | `CStringW` | `m_1d8` | the search text |
 | +0x1e0 | `MS2Ptr<ASTextInput>` | `m_1e0` | "m_inputSearch" |
-| +0x1f0 | `ATL::CAtlArray<std::pair<CString,`<br>`int> >` | `m_1f0` | the tabs (name, tab) |
+| +0x1f0 | `ATL::CAtlArray<std::`<br>`pair<CString, int> >` | `m_1f0` | the tabs (name, tab) |
 | +0x210 | `MS2Ptr<Unk_InvItemBag>` | `m_210` | "m_itemBagEx" |
 | +0x220 | `void*` | `m_220` |  |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIInventoryDialog` | `0x141997080` | `virtual ~UIInventoryDialog()` |
-| 1 | own | `GetTypeName` | `0x141997190` | `virtual CString GetTypeName()` |
-| 13 | own | `vfunc_13` | `0x141999a80` | `virtual int vfunc_13()` |
-| 15 | own | `vfunc_15` | `0x141997580` | `virtual void vfunc_15()` |
-| 18 | own | `vfunc_18` | `0x141999c70` | `virtual void vfunc_18()` |
-| 22 | own | `OnLoadComplete` | `0x141997dd0` | `virtual void OnLoadComplete()` |
-| 26 | own | `vfunc_26` | `0x141998250` | `virtual void vfunc_26()` |
-| 28 | own | `vfunc_28` | `0x141998680` | `virtual int vfunc_28(const char*`<br>`szMethod, const Scaleform::GFx::`<br>`Value* pArgs, unsigned int`<br>`nArgs)` |
-| 43 | own | `vfunc_43` | `0x1419974e0` | `virtual void vfunc_43()` |
-| 46 | own | `vfunc_46` | `0x1419994e0` | `virtual int vfunc_46()` |
-| 62 | own | `vfunc_62` | `0x141997620` | `virtual void vfunc_62(int`<br>`nWidth, int nHeight)` |
-| 65 | own | `vfunc_65` | `0x141997280` | `virtual int vfunc_65()` |
-| 66 | own | `vfunc_66` | `0x14199c020` | `virtual void vfunc_66()` |
-| 67 | own | `vfunc_67` | `0x141997330` | `virtual void vfunc_67()` |
-| 80 | own | `vfunc_80` | `0x141997ba0` | `virtual void vfunc_80(void*`<br>`pRequest)` |
-| 0 | IMessageListener | `OnMessage` | `0x1419982b0` | `virtual int OnMessage(`<br>`UISwfEntity* pSender, UIMsg*`<br>`pMsg)` |
-| 1 | o178 | `vfunc_oa0_1` | `0x141997230` | `virtual int vfunc_oa0_1()` |
-| 7 | o178 | `vfunc_oa0_7` | `0x141997880` | `virtual void vfunc_oa0_7(int a1,`<br>`CStringW s)` |
-| 9 | o178 | `vfunc_oa0_9` | `0x141997800` | `virtual void vfunc_oa0_9(`<br>`unsigned short a1)` |
-| 11 | o178 | `vfunc_oa0_11` | `0x1419976e0` | `virtual void vfunc_oa0_11(void*`<br>`a1)` |
-| 25 | o178 | `vfunc_oa0_25` | `0x141997920` | `virtual void vfunc_oa0_25(void*`<br>`a1)` |
-| 26 | o178 | `vfunc_oa0_26` | `0x141997980` | `virtual void vfunc_oa0_26(void*`<br>`a1)` |
-| 1 | o180 | `vfunc_il1` | `0x1419971e0` | `virtual int vfunc_il1()` |
-| 26 | o180 | `vfunc_26` | `0x1419979e0` | `virtual void vfunc_26(int`<br>`nItemId)` |
+| 0 | own | `~UIInventoryDialog` | `0x141997080` | `virtual`<br>`~UIInventoryDialog(`<br>`)` |
+| 1 | own | `GetTypeName` | `0x141997190` | `virtual CString`<br>`GetTypeName()` |
+| 13 | own | `vfunc_13` | `0x141999a80` | `virtual int`<br>`vfunc_13()` |
+| 15 | own | `vfunc_15` | `0x141997580` | `virtual void`<br>`vfunc_15()` |
+| 18 | own | `vfunc_18` | `0x141999c70` | `virtual void`<br>`vfunc_18()` |
+| 22 | own | `OnLoadComplete` | `0x141997dd0` | `virtual void`<br>`OnLoadComplete(`<br>`)` |
+| 26 | own | `vfunc_26` | `0x141998250` | `virtual void`<br>`vfunc_26()` |
+| 28 | own | `vfunc_28` | `0x141998680` | `virtual int`<br>`vfunc_28(const`<br>`char* szMethod,`<br>`const Scaleform:`<br>`:GFx::Value*`<br>`pArgs, unsigned`<br>`int nArgs)` |
+| 43 | own | `vfunc_43` | `0x1419974e0` | `virtual void`<br>`vfunc_43()` |
+| 46 | own | `vfunc_46` | `0x1419994e0` | `virtual int`<br>`vfunc_46()` |
+| 62 | own | `vfunc_62` | `0x141997620` | `virtual void`<br>`vfunc_62(int`<br>`nWidth, int`<br>`nHeight)` |
+| 65 | own | `vfunc_65` | `0x141997280` | `virtual int`<br>`vfunc_65()` |
+| 66 | own | `vfunc_66` | `0x14199c020` | `virtual void`<br>`vfunc_66()` |
+| 67 | own | `vfunc_67` | `0x141997330` | `virtual void`<br>`vfunc_67()` |
+| 80 | own | `vfunc_80` | `0x141997ba0` | `virtual void`<br>`vfunc_80(void*`<br>`pRequest)` |
+| 0 | IMessageListener | `OnMessage` | `0x1419982b0` | `virtual int`<br>`OnMessage(`<br>`UISwfEntity*`<br>`pSender, UIMsg*`<br>`pMsg)` |
+| 1 | o178 | `vfunc_oa0_1` | `0x141997230` | `virtual int`<br>`vfunc_oa0_1()` |
+| 7 | o178 | `vfunc_oa0_7` | `0x141997880` | `virtual void`<br>`vfunc_oa0_7(int`<br>`a1, CStringW s)` |
+| 9 | o178 | `vfunc_oa0_9` | `0x141997800` | `virtual void`<br>`vfunc_oa0_9(`<br>`unsigned short`<br>`a1)` |
+| 11 | o178 | `vfunc_oa0_11` | `0x1419976e0` | `virtual void`<br>`vfunc_oa0_11(`<br>`void* a1)` |
+| 25 | o178 | `vfunc_oa0_25` | `0x141997920` | `virtual void`<br>`vfunc_oa0_25(`<br>`void* a1)` |
+| 26 | o178 | `vfunc_oa0_26` | `0x141997980` | `virtual void`<br>`vfunc_oa0_26(`<br>`void* a1)` |
+| 1 | o180 | `vfunc_il1` | `0x1419971e0` | `virtual int`<br>`vfunc_il1()` |
+| 26 | o180 | `vfunc_26` | `0x1419979e0` | `virtual void`<br>`vfunc_26(int`<br>`nItemId)` |
 
 ### Vftable `0x142fb3310` · subobject +0x0 · 84 slots
 
@@ -1922,12 +1922,12 @@ RTTI `UIInviteGroupDialog` · TD `0x143a99738` · 2 RTTI vftables, 85 slots · f
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIInviteGroupDialog` | `0x14199f7e0` | `virtual ~UIInviteGroupDialog()` |
-| 1 | own | `GetTypeName` | `0x14199f820` | `virtual CString GetTypeName()` |
-| 13 | own | `vfunc_13` | `0x14199f9a0` | `virtual int vfunc_13()` |
-| 20 | own | `OnLoadInit` | `0x14199f8a0` | `virtual void OnLoadInit()` |
-| 28 | own | `vfunc_28` | `0x14199fae0` | `virtual int vfunc_28(const char*`<br>`szMethod, const Scaleform::GFx::Value*`<br>`pArgs, unsigned int nArgs)` |
-| 67 | own | `vfunc_67` | `0x14199f870` | `virtual void vfunc_67()` |
+| 0 | own | `~UIInviteGroupDialog` | `0x14199f7e0` | `virtual`<br>`~UIInviteGroupDialog(`<br>`)` |
+| 1 | own | `GetTypeName` | `0x14199f820` | `virtual CString`<br>`GetTypeName()` |
+| 13 | own | `vfunc_13` | `0x14199f9a0` | `virtual int vfunc_13(`<br>`)` |
+| 20 | own | `OnLoadInit` | `0x14199f8a0` | `virtual void`<br>`OnLoadInit()` |
+| 28 | own | `vfunc_28` | `0x14199fae0` | `virtual int vfunc_28(`<br>`const char* szMethod,`<br>`const Scaleform::`<br>`GFx::Value* pArgs,`<br>`unsigned int nArgs)` |
+| 67 | own | `vfunc_67` | `0x14199f870` | `virtual void vfunc_67(`<br>`)` |
 
 ### Vftable `0x142fb3ba0` · subobject +0x0 · 84 slots
 
@@ -2050,19 +2050,19 @@ RTTI `UIInviteMentoringDialog` · TD `0x143a6e120` · 2 RTTI vftables, 85 slots 
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x178 | `bool` | `m_bMentorPage` | 1 = mentor page (search list), 0<br>= mentee page |
-| +0x180 | `MS2Ptr<ASMovieClip>` | `m_spPage` | "menteePage" / "mentorPage" |
-| +0x190 | `ATL::CAtlArray<Unk_MentorPtr<`<br>`CMentor> >` | `m_mentors` | the kept search list |
+| +0x178 | `bool` | `m_bMentorPage` | 1 = mentor page (search<br>list), 0 = mentee page |
+| +0x180 | `MS2Ptr<ASMovieClip>` | `m_spPage` | "menteePage" /<br>"mentorPage" |
+| +0x190 | `ATL::CAtlArray<`<br>`Unk_MentorPtr<CMentor>`<br>`>` | `m_mentors` | the kept search list |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIInviteMentoringDialog` | `0x140c2df20` | `virtual ~UIInviteMentoringDialog()` |
-| 1 | own | `GetTypeName` | `0x140c2df90` | `virtual CString GetTypeName()` |
-| 22 | own | `OnLoadComplete` | `0x140c2e020` | `virtual void OnLoadComplete()` |
-| 28 | own | `vfunc_28` | `0x140c2e340` | `virtual int vfunc_28(const char*`<br>`szMethod, const Scaleform::GFx::`<br>`Value* pArgs, unsigned int nArgs)` |
-| 48 | own | `vfunc_48` | `0x140c30610` | `virtual int vfunc_48()` |
-| 66 | own | `vfunc_66` | `0x140c2e2c0` | `virtual void vfunc_66()` |
-| 67 | own | `vfunc_67` | `0x140c2dfe0` | `virtual void vfunc_67()` |
+| 0 | own | `~UIInviteMentoringDialog` | `0x140c2df20` | `virtual`<br>`~UIInviteMentoringDialog(`<br>`)` |
+| 1 | own | `GetTypeName` | `0x140c2df90` | `virtual CString`<br>`GetTypeName()` |
+| 22 | own | `OnLoadComplete` | `0x140c2e020` | `virtual void`<br>`OnLoadComplete()` |
+| 28 | own | `vfunc_28` | `0x140c2e340` | `virtual int vfunc_28(`<br>`const char* szMethod,`<br>`const Scaleform::`<br>`GFx::Value* pArgs,`<br>`unsigned int nArgs)` |
+| 48 | own | `vfunc_48` | `0x140c30610` | `virtual int vfunc_48(`<br>`)` |
+| 66 | own | `vfunc_66` | `0x140c2e2c0` | `virtual void vfunc_66(`<br>`)` |
+| 67 | own | `vfunc_67` | `0x140c2dfe0` | `virtual void vfunc_67(`<br>`)` |
 
 ### Vftable `0x142e03170` · subobject +0x0 · 84 slots
 
@@ -2070,7 +2070,7 @@ COL `0x1432677a8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140c305d0` | `UIInviteMentoringDialog::~UIInviteMentoringDialog` | yes |
+| 0 | `0x140c305d0` | `UIInviteMentoringDialog::`<br>`~UIInviteMentoringDialog` | yes |
 | 1 | `0x140c2df90` | `UIInviteMentoringDialog::GetTypeName` | yes |
 | 2 | `0x1422db6c0` | `UISwfEntity::vfunc_2` | - |
 | 3 | `0x1422db6d0` | `UISwfEntity::vfunc_3` | - |
@@ -2186,20 +2186,20 @@ RTTI `UIItemAutoUseOptionDialog` · TD `0x143a73cc8` · 3 RTTI vftables, 117 slo
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x180 | `CString` | `m_strBag` | name of the bag control (the class<br>name) |
-| +0x188 | `ATL::CAtlArray<unsigned int>` | `m_thresholds` | hp thresholds of the drop-down (0, 10,<br>20, ...) |
+| +0x180 | `CString` | `m_strBag` | name of the bag control<br>(the class name) |
+| +0x188 | `ATL::CAtlArray<`<br>`unsigned int>` | `m_thresholds` | hp thresholds of the<br>drop-down (0, 10, 20, ...) |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIItemAutoUseOptionDialog` | `0x140f4f560` | `virtual`<br>`~UIItemAutoUseOptionDialog()` |
-| 1 | own | `GetTypeName` | `0x140f4f5f0` | `virtual CString GetTypeName()` |
-| 11 | own | `vfunc_oa0_25` | `0x140f4fa30` | `virtual void vfunc_oa0_25(void* p)`<br>`override` |
-| 12 | own | `vfunc_oa0_26` | `0x140f4fa90` | `virtual void vfunc_oa0_26(void* p)`<br>`override` |
-| 15 | own | `vfunc_15` | `0x140f4f990` | `virtual void vfunc_15()` |
-| 22 | own | `OnLoadComplete` | `0x140f4f710` | `virtual void OnLoadComplete()` |
-| 28 | own | `vfunc_28` | `0x140f4f9c0` | `virtual int vfunc_28(const char*`<br>`szMethod, const Scaleform::GFx::`<br>`Value* pArgs, unsigned int nArgs)` |
-| 65 | own | `vfunc_65` | `0x140f4f640` | `virtual int vfunc_65()` |
-| 67 | own | `vfunc_67` | `0x140f4f6a0` | `virtual void vfunc_67()` |
+| 0 | own | `~UIItemAutoUseOptionDialog` | `0x140f4f560` | `virtual`<br>`~UIItemAutoUseOptionDialog(`<br>`)` |
+| 1 | own | `GetTypeName` | `0x140f4f5f0` | `virtual CString`<br>`GetTypeName()` |
+| 11 | own | `vfunc_oa0_25` | `0x140f4fa30` | `virtual void`<br>`vfunc_oa0_25(void* p)`<br>`override` |
+| 12 | own | `vfunc_oa0_26` | `0x140f4fa90` | `virtual void`<br>`vfunc_oa0_26(void* p)`<br>`override` |
+| 15 | own | `vfunc_15` | `0x140f4f990` | `virtual void vfunc_15(`<br>`)` |
+| 22 | own | `OnLoadComplete` | `0x140f4f710` | `virtual void`<br>`OnLoadComplete()` |
+| 28 | own | `vfunc_28` | `0x140f4f9c0` | `virtual int vfunc_28(`<br>`const char* szMethod,`<br>`const Scaleform::`<br>`GFx::Value* pArgs,`<br>`unsigned int nArgs)` |
+| 65 | own | `vfunc_65` | `0x140f4f640` | `virtual int vfunc_65(`<br>`)` |
+| 67 | own | `vfunc_67` | `0x140f4f6a0` | `virtual void vfunc_67(`<br>`)` |
 
 ### Vftable `0x142e7bb40` · subobject +0x0 · 84 slots
 
@@ -2207,7 +2207,7 @@ COL `0x143280418` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140f50960` | `UIItemAutoUseOptionDialog::~UIItemAutoUseOptionDialog` | yes |
+| 0 | `0x140f50960` | `UIItemAutoUseOptionDialog::`<br>`~UIItemAutoUseOptionDialog` | yes |
 | 1 | `0x140f4f5f0` | `UIItemAutoUseOptionDialog::GetTypeName` | yes |
 | 2 | `0x1422db6c0` | `UISwfEntity::vfunc_2` | - |
 | 3 | `0x1422db6d0` | `UISwfEntity::vfunc_3` | - |
@@ -2306,7 +2306,7 @@ COL `0x1432804e8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140f50894` | `UIItemAutoUseOptionDialog::~UIItemAutoUseOptionDialog` | yes |
+| 0 | `0x140f50894` | `UIItemAutoUseOptionDialog::`<br>`~UIItemAutoUseOptionDialog` | yes |
 | 1 | `0x141b0cc40` | `UIStatusEventListener::vfunc_oa0_1` | yes |
 | 2 | `0x140aa6d70` | `UIStatusEventListener::vfunc_oa0_2` | yes |
 | 3 | `0x140ba4fc0` | `UIStatusEventListener::vfunc_oa0_3` | - |
@@ -2364,8 +2364,8 @@ RTTI `UIItemBillBoardDialog` · TD `0x143a719f0` · 2 RTTI vftables, 85 slots ·
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0x178 | `BillBoardInfo` | `m_info` | the shown billboard |
-| +0x200 | `bool` | `m_bInstall` | 1: the install form, 0: a shown billboard |
-| +0x208 | `__int64` | `m_nItemUid` | the billboard item being installed |
+| +0x200 | `bool` | `m_bInstall` | 1: the install form, 0:<br>a shown billboard |
+| +0x208 | `__int64` | `m_nItemUid` | the billboard item<br>being installed |
 | +0x210 | `MS2Ptr<ASMovieClip>` | `m_customerMovie` | "customerMovie" |
 | +0x220 | `MS2Ptr<ASMovieClip>` | `m_advertiserMovie` | "advertiserMovie" |
 | +0x230 | `MS2Ptr<Unk_BbButton>` | `m_homeButton` | "m_homeButton" |
@@ -2374,11 +2374,11 @@ RTTI `UIItemBillBoardDialog` · TD `0x143a719f0` · 2 RTTI vftables, 85 slots ·
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIItemBillBoardDialog` | `0x140c30a70` | `virtual ~UIItemBillBoardDialog()` |
-| 1 | own | `GetTypeName` | `0x140c30bd0` | `virtual CString GetTypeName()` |
-| 22 | own | `OnLoadComplete` | `0x140c30c20` | `virtual void OnLoadComplete()` |
-| 65 | own | `vfunc_65` | `0x140c31fa0` | `virtual int vfunc_65()` |
-| 67 | own | `vfunc_67` | `0x140c31fd0` | `virtual void vfunc_67()` |
+| 0 | own | `~UIItemBillBoardDialog` | `0x140c30a70` | `virtual`<br>`~UIItemBillBoardDialog(`<br>`)` |
+| 1 | own | `GetTypeName` | `0x140c30bd0` | `virtual CString`<br>`GetTypeName()` |
+| 22 | own | `OnLoadComplete` | `0x140c30c20` | `virtual void`<br>`OnLoadComplete()` |
+| 65 | own | `vfunc_65` | `0x140c31fa0` | `virtual int vfunc_65(`<br>`)` |
+| 67 | own | `vfunc_67` | `0x140c31fd0` | `virtual void vfunc_67(`<br>`)` |
 
 ### Vftable `0x142e04180` · subobject +0x0 · 84 slots
 
@@ -2386,7 +2386,7 @@ COL `0x1432678f0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140c354a0` | `UIItemBillBoardDialog::~UIItemBillBoardDialog` | yes |
+| 0 | `0x140c354a0` | `UIItemBillBoardDialog::`<br>`~UIItemBillBoardDialog` | yes |
 | 1 | `0x140c30bd0` | `UIItemBillBoardDialog::GetTypeName` | yes |
 | 2 | `0x1422db6c0` | `UISwfEntity::vfunc_2` | - |
 | 3 | `0x1422db6d0` | `UISwfEntity::vfunc_3` | - |
@@ -2511,9 +2511,9 @@ TD `0x143a71bb8` · 2 RTTI vftables, 85 slots · flags: offsets-incomplete, rtti
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIItemBlueprintCreateDialog` | - | `virtual`<br>`~UIItemBlueprintCreateDialog()` |
-| 1 | own | `GetTypeName` | - | `virtual CString GetTypeName()` |
-| 2 | own | `OnLoadComplete` | - | `virtual void OnLoadComplete()` |
+| 0 | own | `~UIItemBlueprintCreateDialog` | - | `virtual`<br>`~UIItemBlueprintCreateDialog(`<br>`)` |
+| 1 | own | `GetTypeName` | - | `virtual CString`<br>`GetTypeName()` |
+| 2 | own | `OnLoadComplete` | - | `virtual void`<br>`OnLoadComplete()` |
 | 26 | own | `vfunc_26` | - | `virtual void vfunc_26()` |
 | 72 | own | `vfunc_72` | - | `virtual void vfunc_72()` |
 
@@ -2523,7 +2523,7 @@ COL `0x143267b38` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140c397e0` | `UIItemBlueprintCreateDialog::~UIItemBlueprintCreateDialog` | yes |
+| 0 | `0x140c397e0` | `UIItemBlueprintCreateDialog::`<br>`~UIItemBlueprintCreateDialog` | yes |
 | 1 | `0x140c35ae0` | `UIItemBlueprintCreateDialog::GetTypeName` | yes |
 | 2 | `0x1422db6c0` | `UISwfEntity::vfunc_2` | - |
 | 3 | `0x1422db6d0` | `UISwfEntity::vfunc_3` | - |
@@ -2545,7 +2545,7 @@ COL `0x143267b38` · cdOffset 0
 | 19 | `0x1422dc580` | `UISwfEntity::vfunc_19` | - |
 | 20 | `0x14131eae0` | `UIObject::OnLoadInit` | yes |
 | 21 | `0x1422dc620` | `UISwfEntity::vfunc_21` | - |
-| 22 | `0x140c35b30` | `UIItemBlueprintCreateDialog::OnLoadComplete` | yes |
+| 22 | `0x140c35b30` | `UIItemBlueprintCreateDialog::`<br>`OnLoadComplete` | yes |
 | 23 | `0x1422dc680` | `UISwfEntity::vfunc_23` | - |
 | 24 | `0x1422dc6a0` | `UISwfEntity::vfunc_24` | - |
 | 25 | `0x1422dc6c0` | `UISwfEntity::vfunc_25` | - |
@@ -2640,24 +2640,24 @@ RTTI `UIItemBreakBase` · TD `0x143a9a140` · 4 RTTI vftables, 157 slots · flag
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x188 | `int` | `m_188` | breaking (startBreak .. endBreak) |
+| +0x188 | `int` | `m_188` | breaking (startBreak ..<br>endBreak) |
 | +0x190 | `ATL::CAtlList<CString>` | `m_190` | the reward item bindings |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIItemBreakBase` | `0x1419a1360` | `virtual ~UIItemBreakBase()` |
+| 0 | own | `~UIItemBreakBase` | `0x1419a1360` | `virtual ~UIItemBreakBase(`<br>`)` |
 | 15 | own | `vfunc_15` | `0x1419a1a40` | `virtual void vfunc_15()` |
-| 20 | own | `OnLoadInit` | `0x1419a1740` | `virtual void OnLoadInit()` |
-| 22 | own | `OnLoadComplete` | `0x1419a1770` | `virtual void OnLoadComplete()` |
+| 20 | own | `OnLoadInit` | `0x1419a1740` | `virtual void OnLoadInit(`<br>`)` |
+| 22 | own | `OnLoadComplete` | `0x1419a1770` | `virtual void`<br>`OnLoadComplete()` |
 | 26 | own | `vfunc_26` | `0x1419a1830` | `virtual void vfunc_26()` |
-| 28 | own | `vfunc_28` | `0x1419a19f0` | `virtual int vfunc_28(const char* szMethod,`<br>`const Scaleform::GFx::Value* pArgs, unsigned`<br>`int nArgs)` |
+| 28 | own | `vfunc_28` | `0x1419a19f0` | `virtual int vfunc_28(`<br>`const char* szMethod,`<br>`const Scaleform::GFx::`<br>`Value* pArgs, unsigned int`<br>`nArgs)` |
 | 43 | own | `vfunc_43` | `0x1419a1bb0` | `virtual void vfunc_43()` |
-| 45 | own | `vfunc_45` | `0x1419a19d0` | `virtual void vfunc_45(Scaleform::GFx::Value*`<br>`pRetVal, const CString& strMethod, ASData*`<br>`pArgs)` |
+| 45 | own | `vfunc_45` | `0x1419a19d0` | `virtual void vfunc_45(`<br>`Scaleform::GFx::Value*`<br>`pRetVal, const CString&`<br>`strMethod, ASData* pArgs)` |
 | 46 | own | `vfunc_46` | `0x1419a1400` | `virtual int vfunc_46()` |
 | 66 | own | `vfunc_66` | `0x1419a1a80` | `virtual void vfunc_66()` |
 | 67 | own | `vfunc_67` | `0x1419a18c0` | `virtual void vfunc_67()` |
 | 73 | own | `vfunc_73` | `0x1419a1970` | `virtual int vfunc_73()` |
-| 88 | own | `vfunc_88` | - | `virtual int vfunc_88() = 0` |
+| 88 | own | `vfunc_88` | - | `virtual int vfunc_88() =`<br>`0` |
 
 ### Vftable `0x142fb4eb0` · subobject +0x0 · 89 slots
 
@@ -2869,24 +2869,24 @@ TD `0x143a5ce08` · 4 RTTI vftables, 157 slots · flags: rtti-vftables
 |---|---|---|---|
 | +0x1c0 | `int` | `m_1c0` | the manager mode (1) |
 | +0x1c8 | `ATL::CAtlList<CString>` | `m_1c8` | the preview item bindings |
-| +0x1f8 | `int` | `m_1f8` | the bundle type (an inventory tab) |
+| +0x1f8 | `int` | `m_1f8` | the bundle type (an inventory<br>tab) |
 | +0x1fc | `int` | `m_1fc` | the bundle rank (and below) |
 | +0x200 | `std::map<int, int>` | `m_200` | bundle type -> dropdown index |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIItemBreakDialog` | `0x1419a22a0` | `virtual ~UIItemBreakDialog()` |
-| 1 | own | `GetTypeName` | `0x1419a2330` | `virtual CString GetTypeName()` |
-| 20 | own | `OnLoadInit` | `0x1419a2380` | `virtual void OnLoadInit()` |
-| 22 | own | `OnLoadComplete` | `0x1419a2400` | `virtual void OnLoadComplete()` |
-| 28 | own | `vfunc_28` | `0x1419a3a80` | `virtual int vfunc_28(const char* szMethod,`<br>`const Scaleform::GFx::Value* pArgs,`<br>`unsigned int nArgs)` |
+| 0 | own | `~UIItemBreakDialog` | `0x1419a22a0` | `virtual`<br>`~UIItemBreakDialog()` |
+| 1 | own | `GetTypeName` | `0x1419a2330` | `virtual CString`<br>`GetTypeName()` |
+| 20 | own | `OnLoadInit` | `0x1419a2380` | `virtual void OnLoadInit(`<br>`)` |
+| 22 | own | `OnLoadComplete` | `0x1419a2400` | `virtual void`<br>`OnLoadComplete()` |
+| 28 | own | `vfunc_28` | `0x1419a3a80` | `virtual int vfunc_28(`<br>`const char* szMethod,`<br>`const Scaleform::GFx:`<br>`:Value* pArgs, unsigned`<br>`int nArgs)` |
 | 46 | own | `vfunc_46` | `0x1419a3110` | `virtual int vfunc_46()` |
-| 67 | own | `vfunc_67` | `0x1419a2ce0` | `virtual void vfunc_67()` |
+| 67 | own | `vfunc_67` | `0x1419a2ce0` | `virtual void vfunc_67(`<br>`)` |
 | 73 | own | `vfunc_73` | `0x1419a2d70` | `virtual int vfunc_73()` |
-| 84 | own | `vfunc_84` | `0x1419a36b0` | `virtual void vfunc_84(CInPacket* pPacket)` |
-| 85 | own | `vfunc_85` | `0x1419a2e30` | `virtual void vfunc_85(bool bReset, int`<br>`nIndex)` |
+| 84 | own | `vfunc_84` | `0x1419a36b0` | `virtual void vfunc_84(`<br>`CInPacket* pPacket)` |
+| 85 | own | `vfunc_85` | `0x1419a2e30` | `virtual void vfunc_85(`<br>`bool bReset, int nIndex)` |
 | 86 | own | `vfunc_86` | `0x1419a2dd0` | `virtual int vfunc_86()` |
-| 87 | own | `vfunc_87` | `0x1419a4420` | `virtual bool vfunc_87(int nResult, const`<br>`CMsgBoxData& box)` |
+| 87 | own | `vfunc_87` | `0x1419a4420` | `virtual bool vfunc_87(`<br>`int nResult, const`<br>`CMsgBoxData& box)` |
 | 88 | own | `vfunc_88` | `0x1419a2e10` | `virtual int vfunc_88()` |
 
 ### Vftable `0x142fb53b8` · subobject +0x0 · 89 slots
@@ -3101,18 +3101,18 @@ TD `0x143a5ce30` · 4 RTTI vftables, 157 slots · flags: rtti-vftables
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIItemBreakDonationDialog` | `0x1419a4db0` | `virtual`<br>`~UIItemBreakDonationDialog()` |
-| 1 | own | `GetTypeName` | `0x1419a4e20` | `virtual CString GetTypeName()` |
-| 20 | own | `OnLoadInit` | `0x1419a4e70` | `virtual void OnLoadInit()` |
-| 28 | own | `vfunc_28` | `0x1419a51b0` | `virtual int vfunc_28(const char*`<br>`szMethod, const Scaleform::GFx::`<br>`Value* pArgs, unsigned int nArgs)` |
-| 46 | own | `vfunc_46` | `0x1419a5050` | `virtual int vfunc_46()` |
-| 67 | own | `vfunc_67` | `0x1419a4ef0` | `virtual void vfunc_67()` |
-| 73 | own | `vfunc_73` | `0x1419a4f70` | `virtual int vfunc_73()` |
-| 84 | own | `vfunc_84` | `0x1419a5160` | `virtual void vfunc_84(CInPacket*`<br>`pPacket)` |
-| 85 | own | `vfunc_85` | `0x1419a5030` | `virtual void vfunc_85(bool bReset,`<br>`int nIndex)` |
-| 86 | own | `vfunc_86` | `0x1419a4fd0` | `virtual int vfunc_86()` |
-| 87 | own | `vfunc_87` | `0x1419a5980` | `virtual bool vfunc_87(int nResult,`<br>`const CMsgBoxData& box)` |
-| 88 | own | `vfunc_88` | `0x1419a5010` | `virtual int vfunc_88()` |
+| 0 | own | `~UIItemBreakDonationDialog` | `0x1419a4db0` | `virtual`<br>`~UIItemBreakDonationDialog(`<br>`)` |
+| 1 | own | `GetTypeName` | `0x1419a4e20` | `virtual CString`<br>`GetTypeName()` |
+| 20 | own | `OnLoadInit` | `0x1419a4e70` | `virtual void`<br>`OnLoadInit()` |
+| 28 | own | `vfunc_28` | `0x1419a51b0` | `virtual int vfunc_28(`<br>`const char* szMethod,`<br>`const Scaleform::`<br>`GFx::Value* pArgs,`<br>`unsigned int nArgs)` |
+| 46 | own | `vfunc_46` | `0x1419a5050` | `virtual int vfunc_46(`<br>`)` |
+| 67 | own | `vfunc_67` | `0x1419a4ef0` | `virtual void vfunc_67(`<br>`)` |
+| 73 | own | `vfunc_73` | `0x1419a4f70` | `virtual int vfunc_73(`<br>`)` |
+| 84 | own | `vfunc_84` | `0x1419a5160` | `virtual void vfunc_84(`<br>`CInPacket* pPacket)` |
+| 85 | own | `vfunc_85` | `0x1419a5030` | `virtual void vfunc_85(`<br>`bool bReset, int`<br>`nIndex)` |
+| 86 | own | `vfunc_86` | `0x1419a4fd0` | `virtual int vfunc_86(`<br>`)` |
+| 87 | own | `vfunc_87` | `0x1419a5980` | `virtual bool vfunc_87(`<br>`int nResult, const`<br>`CMsgBoxData& box)` |
+| 88 | own | `vfunc_88` | `0x1419a5010` | `virtual int vfunc_88(`<br>`)` |
 
 ### Vftable `0x142fb58c0` · subobject +0x0 · 89 slots
 
@@ -3120,7 +3120,7 @@ COL `0x1432c2200` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1419a9480` | `UIItemBreakDonationDialog::~UIItemBreakDonationDialog` | yes |
+| 0 | `0x1419a9480` | `UIItemBreakDonationDialog::`<br>`~UIItemBreakDonationDialog` | yes |
 | 1 | `0x1419a4e20` | `UIItemBreakDonationDialog::GetTypeName` | yes |
 | 2 | `0x1422db6c0` | `UISwfEntity::vfunc_2` | - |
 | 3 | `0x1422db6d0` | `UISwfEntity::vfunc_3` | - |
@@ -3224,7 +3224,7 @@ COL `0x1432c22e0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1419a9324` | `UIItemBreakDonationDialog::~UIItemBreakDonationDialog` | yes |
+| 0 | `0x1419a9324` | `UIItemBreakDonationDialog::`<br>`~UIItemBreakDonationDialog` | yes |
 | 1 | `0x141b0cc40` | `UIStatusEventListener::vfunc_oa0_1` | yes |
 | 2 | `0x140aa6d70` | `UIStatusEventListener::vfunc_oa0_2` | yes |
 | 3 | `0x140ba4fc0` | `UIStatusEventListener::vfunc_oa0_3` | - |
@@ -3263,7 +3263,7 @@ COL `0x1432c2308` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1419a9330` | `UIItemBreakDonationDialog::~UIItemBreakDonationDialog` | yes |
+| 0 | `0x1419a9330` | `UIItemBreakDonationDialog::`<br>`~UIItemBreakDonationDialog` | yes |
 | 1 | `0x1419cad60` | `UIItemEventListener::vfunc_il1` | yes |
 | 2 | `0x140be5490` | `UIItemEventListener::vfunc_2` | - |
 | 3 | `0x140c255d0` | `UIItemEventListener::vfunc_3` | - |
@@ -3323,35 +3323,35 @@ RTTI `UIItemColoringDialog` · TD `0x143a983e8` · 4 RTTI vftables, 126 slots ·
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x198 | `unsigned` | `m_198` | the last "SaleBeautyShop" pose tick |
+| +0x198 | `unsigned` | `m_198` | the last "SaleBeautyShop" pose<br>tick |
 | +0x19c | `unsigned` | `m_19c` | the pose interval (5..10 s) |
 | +0x1a0 | `int` | `m_1a0` | the shop packet mode |
 | - | `int` | `m_1a4` |  |
 | +0x1a8 | `CBeautyShopDataCli` | `m_1a8` | the shop |
-| +0x250 | `int` | `m_250` | the selected item index (-1: none) |
-| +0x254 | `std::pair<unsigned, unsigned>` | `m_254` | the palette and the colour |
+| +0x250 | `int` | `m_250` | the selected item index (-1:<br>none) |
+| +0x254 | `std::pair<unsigned,`<br>`unsigned>` | `m_254` | the palette and the colour |
 | +0x25c | `int` | `m_25c` | the page is up |
 | +0x260 | `bool` | `m_260` | dye requests pending |
 | +0x264 | `int` | `m_264` | their count |
 | +0x268 | `MS2Ptr<Customize>` | `m_268` | the customize controller |
-| +0x278 | `ATL::CAtlList<MS2Ptr<CItem> >` | `m_278` | the dyeable items |
-| +0x2a8 | `ATL::CAtlList<MS2Ptr<CItem> >` | `m_2a8` | the basket |
-| +0x2d8 | `class UICameraEditDialog*` | `m_2d8` | the camera (UI 0x4ef2's object) |
+| +0x278 | `ATL::CAtlList<MS2Ptr<`<br>`CItem> >` | `m_278` | the dyeable items |
+| +0x2a8 | `ATL::CAtlList<MS2Ptr<`<br>`CItem> >` | `m_2a8` | the basket |
+| +0x2d8 | `class UICameraEditDialog*` | `m_2d8` | the camera (UI 0x4ef2's<br>object) |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIItemColoringDialog` | `0x1419ac060` | `virtual`<br>`~UIItemColoringDialog()` |
+| 0 | own | `~UIItemColoringDialog` | `0x1419ac060` | `virtual`<br>`~UIItemColoringDialog(`<br>`)` |
 | 1 | own | `GetTypeName` | - | `virtual CString`<br>`GetTypeName()` |
-| 13 | own | `vfunc_13` | - | `virtual int vfunc_13()` |
-| 15 | own | `vfunc_15` | - | `virtual void vfunc_15()` |
-| 20 | own | `OnLoadInit` | - | `virtual void OnLoadInit()` |
-| 22 | own | `OnLoadComplete` | - | `virtual void`<br>`OnLoadComplete()` |
-| 28 | own | `vfunc_28` | - | `virtual int vfunc_28(const`<br>`char* szMethod, const`<br>`Scaleform::GFx::Value*`<br>`pArgs, unsigned int nArgs)` |
-| 45 | own | `vfunc_45` | - | `virtual void vfunc_45(`<br>`Scaleform::GFx::Value*`<br>`pRetVal, const CString&`<br>`strMethod, ASData* pArgs)` |
-| 67 | own | `vfunc_67` | - | `virtual void vfunc_67()` |
-| 74 | own | `vfunc_74` | - | `virtual int vfunc_74(int`<br>`a1, void* p2, void* p3)` |
-| 0 | IMessageListener | `OnMessage` | - | `virtual int OnMessage(`<br>`UISwfEntity* pSender,`<br>`UIMsg* pMsg)` |
-| 24 | UIItemEventListener | `vfunc_24` | - | `virtual void vfunc_24(`<br>`void* pItem)` |
+| 13 | own | `vfunc_13` | - | `virtual int`<br>`vfunc_13()` |
+| 15 | own | `vfunc_15` | - | `virtual void`<br>`vfunc_15()` |
+| 20 | own | `OnLoadInit` | - | `virtual void`<br>`OnLoadInit()` |
+| 22 | own | `OnLoadComplete` | - | `virtual void`<br>`OnLoadComplete(`<br>`)` |
+| 28 | own | `vfunc_28` | - | `virtual int`<br>`vfunc_28(const`<br>`char* szMethod,`<br>`const Scaleform:`<br>`:GFx::Value*`<br>`pArgs, unsigned`<br>`int nArgs)` |
+| 45 | own | `vfunc_45` | - | `virtual void`<br>`vfunc_45(`<br>`Scaleform::GFx:`<br>`:Value* pRetVal,`<br>`const CString&`<br>`strMethod,`<br>`ASData* pArgs)` |
+| 67 | own | `vfunc_67` | - | `virtual void`<br>`vfunc_67()` |
+| 74 | own | `vfunc_74` | - | `virtual int`<br>`vfunc_74(int a1,`<br>`void* p2, void*`<br>`p3)` |
+| 0 | IMessageListener | `OnMessage` | - | `virtual int`<br>`OnMessage(`<br>`UISwfEntity*`<br>`pSender, UIMsg*`<br>`pMsg)` |
+| 24 | UIItemEventListener | `vfunc_24` | - | `virtual void`<br>`vfunc_24(void*`<br>`pItem)` |
 
 ### Vftable `0x142fb6c58` · subobject +0x0 · 84 slots
 
@@ -3529,19 +3529,19 @@ RTTI `UIItemCreateDialog` · TD `0x143a9a510` · 2 RTTI vftables, 85 slots · fl
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x178 | `ATL::CAtlArray<MS2Ptr<CItemData> >` | `m_items` | the item rows of the list |
+| +0x178 | `ATL::CAtlArray<`<br>`MS2Ptr<CItemData> >` | `m_items` | the item rows of the<br>list |
 | +0x198 | `MS2Ptr<ASButton>` | `m_spClearInven` |  |
-| +0x1a8 | `MS2Ptr<ASScrollingList>` | `m_spContextMenu` |  |
+| +0x1a8 | `MS2Ptr<`<br>`ASScrollingList>` | `m_spContextMenu` |  |
 | +0x1b8 | `std::set<CStringW>` | `m_functions` | the item function names |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 1 | own | `GetTypeName` | `0x1419b3d10` | `virtual CString GetTypeName()` |
+| 1 | own | `GetTypeName` | `0x1419b3d10` | `virtual CString`<br>`GetTypeName()` |
 | 13 | own | `vfunc_13` | `0x1419b3f60` | `virtual int vfunc_13()` |
-| 22 | own | `OnLoadComplete` | `0x1419b3d60` | `virtual void OnLoadComplete()` |
+| 22 | own | `OnLoadComplete` | `0x1419b3d60` | `virtual void OnLoadComplete(`<br>`)` |
 | 26 | own | `vfunc_26` | `0x1419b3f10` | `virtual void vfunc_26()` |
-| 28 | own | `vfunc_28` | - | `virtual int vfunc_28(const char* szMethod,`<br>`const Scaleform::GFx::Value* pArgs, unsigned`<br>`int nArgs)` |
-| 49 | own | `vfunc_49` | `0x1419b4a00` | `virtual void vfunc_49(Scaleform::GFx::Value*`<br>`pRetVal, ASData* pArgs)` |
+| 28 | own | `vfunc_28` | - | `virtual int vfunc_28(const`<br>`char* szMethod, const`<br>`Scaleform::GFx::Value*`<br>`pArgs, unsigned int nArgs)` |
+| 49 | own | `vfunc_49` | `0x1419b4a00` | `virtual void vfunc_49(`<br>`Scaleform::GFx::Value*`<br>`pRetVal, ASData* pArgs)` |
 
 ### Vftable `0x142fb7d38` · subobject +0x0 · 84 slots
 
@@ -3677,7 +3677,7 @@ TD `0x143a71cb0` · 2 RTTI vftables, 85 slots · flags: offsets-incomplete, rtti
 | 0 | own | `GetTypeName` | - | `virtual CString GetTypeName()` |
 | 1 | own | `OnLoadComplete` | - | `virtual void OnLoadComplete()` |
 | 26 | own | `vfunc_26` | - | `virtual void vfunc_26()` |
-| 49 | own | `vfunc_49` | - | `virtual void vfunc_49(Scaleform::GFx::Value*,`<br>`ASData*)` |
+| 49 | own | `vfunc_49` | - | `virtual void vfunc_49(Scaleform:`<br>`:GFx::Value*, ASData*)` |
 
 ### Vftable `0x142e059c8` · subobject +0x0 · 84 slots
 
@@ -3802,7 +3802,7 @@ RTTI `UIItemDropSimulatorDialog` · TD `0x143a990b8` · 2 RTTI vftables, 85 slot
 |---|---|---|---|---|
 | 1 | own | `GetTypeName` | `0x14192a330` | `virtual CString GetTypeName()` |
 | 20 | own | `OnLoadInit` | `0x14192a380` | `virtual void OnLoadInit()` |
-| 28 | own | `vfunc_28` | - | `virtual int vfunc_28(const char* szMethod, const`<br>`Scaleform::GFx::Value* pArgs, unsigned int nArgs)` |
+| 28 | own | `vfunc_28` | - | `virtual int vfunc_28(const`<br>`char* szMethod, const Scaleform:`<br>`:GFx::Value* pArgs, unsigned`<br>`int nArgs)` |
 | 48 | own | `vfunc_48` | `0x14192ab00` | `virtual int vfunc_48()` |
 
 ### Vftable `0x142fa2068` · subobject +0x0 · 84 slots
@@ -3811,7 +3811,7 @@ COL `0x1432bf958` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x14192aac0` | `UIItemDropSimulatorDialog::~UIItemDropSimulatorDialog` | - |
+| 0 | `0x14192aac0` | `UIItemDropSimulatorDialog::`<br>`~UIItemDropSimulatorDialog` | - |
 | 1 | `0x14192a330` | `UIItemDropSimulatorDialog::GetTypeName` | yes |
 | 2 | `0x1422db6c0` | `UISwfEntity::vfunc_2` | - |
 | 3 | `0x1422db6d0` | `UISwfEntity::vfunc_3` | - |
@@ -3934,19 +3934,19 @@ RTTI `UIItemEditDialog` · TD `0x143a9a690` · 4 RTTI vftables, 126 slots · fla
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIItemEditDialog` | `0x1419be250` | `virtual ~UIItemEditDialog() = default` |
-| 1 | own | `vfunc_1` | - | `virtual int vfunc_1(void* p)` |
-| 2 | own | `vfunc_2` | - | `virtual int vfunc_2(void* p, float fValue,`<br>`int nIndex)` |
-| 3 | own | `vfunc_3` | - | `virtual int vfunc_3(void* p, float fValue)` |
-| 4 | own | `GetTypeName` | - | `virtual CString GetTypeName()` |
-| 5 | own | `OnLoadComplete` | - | `virtual void OnLoadComplete()` |
-| 6 | own | `OnMessage` | - | `virtual int OnMessage(UISwfEntity* pSender,`<br>`UIMsg* pMsg)` |
+| 0 | own | `~UIItemEditDialog` | `0x1419be250` | `virtual`<br>`~UIItemEditDialog() =`<br>`default` |
+| 1 | own | `vfunc_1` | - | `virtual int vfunc_1(`<br>`void* p)` |
+| 2 | own | `vfunc_2` | - | `virtual int vfunc_2(`<br>`void* p, float fValue,`<br>`int nIndex)` |
+| 3 | own | `vfunc_3` | - | `virtual int vfunc_3(`<br>`void* p, float fValue)` |
+| 4 | own | `GetTypeName` | - | `virtual CString`<br>`GetTypeName()` |
+| 5 | own | `OnLoadComplete` | - | `virtual void`<br>`OnLoadComplete()` |
+| 6 | own | `OnMessage` | - | `virtual int OnMessage(`<br>`UISwfEntity* pSender,`<br>`UIMsg* pMsg)` |
 | 13 | own | `vfunc_13` | - | `virtual int vfunc_13()` |
 | 15 | own | `vfunc_15` | - | `virtual void vfunc_15()` |
-| 24 | own | `vfunc_24` | - | `virtual void vfunc_24(void* p)` |
-| 28 | own | `vfunc_28` | - | `virtual int vfunc_28(const char* szMethod,`<br>`const Scaleform::GFx::Value* pArgs,`<br>`unsigned int nArgs)` |
+| 24 | own | `vfunc_24` | - | `virtual void vfunc_24(`<br>`void* p)` |
+| 28 | own | `vfunc_28` | - | `virtual int vfunc_28(`<br>`const char* szMethod,`<br>`const Scaleform::GFx::`<br>`Value* pArgs, unsigned`<br>`int nArgs)` |
 | 67 | own | `vfunc_67` | - | `virtual void vfunc_67()` |
-| 79 | own | `vfunc_79` | - | `virtual void vfunc_79(void* p)` |
+| 79 | own | `vfunc_79` | - | `virtual void vfunc_79(`<br>`void* p)` |
 
 ### Vftable `0x142fb8480` · subobject +0x0 · 84 slots
 
@@ -4126,16 +4126,16 @@ TD `0x143a88e78` · 4 RTTI vftables, 155 slots · flags: rtti-vftables
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0x1a0 | `unsigned __int64` | `m_selectedUid` |  |
-| +0x1a8 | `int` | `m_expMode` | 1 = ophelia, 2 = peachy |
-| +0x1b0 | `ATL::CAtlArray<CString>` | `m_bag0` |  |
-| +0x1d0 | `ATL::CAtlArray<CString>` | `m_bag1` |  |
+| +0x1a8 | `int` | `m_expMode` | 1 = ophelia, 2 =<br>peachy |
+| +0x1b0 | `ATL::CAtlArray<`<br>`CString>` | `m_bag0` |  |
+| +0x1d0 | `ATL::CAtlArray<`<br>`CString>` | `m_bag1` |  |
 | +0x1f0 | `int` | `m_state` |  |
 | +0x1f8 | `MS2Ptr<CItem>` | `m_item` |  |
 | +0x208 | `int` | `m_208` |  |
 | +0x210 | `unsigned __int64` | `m_210` |  |
 | +0x218 | `int` | `m_218` |  |
 | +0x220 | `unsigned __int64` | `m_220` |  |
-| +0x228 | `float m_228, m_22c, m_230,`<br>`m_234, m_238,` | `m_23c` |  |
+| +0x228 | `float m_228, m_22c,`<br>`m_230, m_234, m_238,` | `m_23c` |  |
 | +0x240 | `CIngredientContainer` | `m_ingredients` |  |
 | +0x270 | `MS2Ptr<Unk_EnButton>` | `m_debugBtnFillIngredientUnit` |  |
 | +0x280 | `MS2Ptr<Unk_EnButton>` | `m_debugBtnFillIngredient` |  |
@@ -4146,23 +4146,23 @@ TD `0x143a88e78` · 4 RTTI vftables, 155 slots · flags: rtti-vftables
 | +0x2b8 | `unsigned` | `m_2b8` |  |
 | +0x2bc | `int` | `m_2bc` |  |
 | +0x2c0 | `int` | `m_failStack` |  |
-| +0x2c8 | `ATL::CAtlArray<unsigned`<br>`__int64>` | `m_failStackUids` |  |
+| +0x2c8 | `ATL::CAtlArray<`<br>`unsigned __int64>` | `m_failStackUids` |  |
 | +0x2e8 | `ItemEntity` | `m_result` |  |
-| +0x318 | `MS2Ptr<CEnchantOption>` | `m_option` |  |
+| +0x318 | `MS2Ptr<`<br>`CEnchantOption>` | `m_option` |  |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIItemEnchantDialog` | `0x1419bf160` | `virtual ~UIItemEnchantDialog()` |
-| 1 | own | `GetTypeName` | `0x1419bf2c0` | `virtual CString GetTypeName()` |
-| 2 | own | `OnLoadInit` | `0x1419bf310` | `virtual void OnLoadInit()` |
-| 3 | own | `OnLoadComplete` | `0x1419bf410` | `virtual void OnLoadComplete()` |
-| 4 | own | `OnMessage` | `0x1419bfc50` | `virtual int OnMessage(UISwfEntity*`<br>`pSender, UIMsg* pMsg)` |
-| 13 | own | `vfunc_13` | `0x1419bfc40` | `virtual int vfunc_13()` |
-| 28 | own | `vfunc_28` | `0x1419bf910` | `virtual int vfunc_28(const char*`<br>`szMethod, const Scaleform::GFx::Value*`<br>`pArgs, unsigned int nArgs)` |
-| 43 | own | `vfunc_43` | `0x1419bfc20` | `virtual void vfunc_43()` |
-| 48 | own | `vfunc_48` | `0x1419ca850` | `virtual int vfunc_48()` |
-| 67 | own | `vfunc_67` | `0x1419bf590` | `virtual void vfunc_67()` |
-| 85 | own | `vfunc_85` | `0x1419bfca0` | `virtual void vfunc_85(int nType)` |
+| 0 | own | `~UIItemEnchantDialog` | `0x1419bf160` | `virtual`<br>`~UIItemEnchantDialog(`<br>`)` |
+| 1 | own | `GetTypeName` | `0x1419bf2c0` | `virtual CString`<br>`GetTypeName()` |
+| 2 | own | `OnLoadInit` | `0x1419bf310` | `virtual void`<br>`OnLoadInit()` |
+| 3 | own | `OnLoadComplete` | `0x1419bf410` | `virtual void`<br>`OnLoadComplete()` |
+| 4 | own | `OnMessage` | `0x1419bfc50` | `virtual int OnMessage(`<br>`UISwfEntity* pSender,`<br>`UIMsg* pMsg)` |
+| 13 | own | `vfunc_13` | `0x1419bfc40` | `virtual int vfunc_13(`<br>`)` |
+| 28 | own | `vfunc_28` | `0x1419bf910` | `virtual int vfunc_28(`<br>`const char* szMethod,`<br>`const Scaleform::`<br>`GFx::Value* pArgs,`<br>`unsigned int nArgs)` |
+| 43 | own | `vfunc_43` | `0x1419bfc20` | `virtual void vfunc_43(`<br>`)` |
+| 48 | own | `vfunc_48` | `0x1419ca850` | `virtual int vfunc_48(`<br>`)` |
+| 67 | own | `vfunc_67` | `0x1419bf590` | `virtual void vfunc_67(`<br>`)` |
+| 85 | own | `vfunc_85` | `0x1419bfca0` | `virtual void vfunc_85(`<br>`int nType)` |
 
 ### Vftable `0x142fba090` · subobject +0x0 · 87 slots
 
@@ -4370,7 +4370,7 @@ RTTI `UIItemEnchantSimulateDialog` · TD `0x143a86508` · 2 RTTI vftables, 85 sl
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 1 | own | `GetTypeName` | `0x1412d1450` | `virtual CString GetTypeName()` |
-| 28 | own | `vfunc_28` | - | `virtual int vfunc_28(const char* szMethod, const`<br>`Scaleform::GFx::Value* pArgs, unsigned int nArgs)` |
+| 28 | own | `vfunc_28` | - | `virtual int vfunc_28(const`<br>`char* szMethod, const Scaleform:`<br>`:GFx::Value* pArgs, unsigned`<br>`int nArgs)` |
 | 48 | own | `vfunc_48` | `0x1412d2530` | `virtual int vfunc_48()` |
 | 79 | own | `vfunc_79` | `0x1412d19a0` | `virtual void vfunc_79(void* p)` |
 
@@ -4380,7 +4380,7 @@ COL `0x1432906a8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1412d24f0` | `UIItemEnchantSimulateDialog::~UIItemEnchantSimulateDialog` | - |
+| 0 | `0x1412d24f0` | `UIItemEnchantSimulateDialog::`<br>`~UIItemEnchantSimulateDialog` | - |
 | 1 | `0x1412d1450` | `UIItemEnchantSimulateDialog::GetTypeName` | yes |
 | 2 | `0x1422db6c0` | `UISwfEntity::vfunc_2` | - |
 | 3 | `0x1422db6d0` | `UISwfEntity::vfunc_3` | - |
@@ -4499,22 +4499,22 @@ RTTI `UIItemEnchantTransformDialog` · TD `0x143a71d80` · 2 RTTI vftables, 85 s
 | +0x180 | `CString` | `m_strTargetBag` | "<UI>.Target" |
 | +0x188 | `CString` | `m_strSelectBag` | "<UI>.Select" |
 | +0x190 | `CString` | `m_strOutputBag` | "<UI>.Output" |
-| +0x198 | `ATL::CAtlArray<CString>` | `m_outputNames` | the bound output slot names |
+| +0x198 | `ATL::CAtlArray<`<br>`CString>` | `m_outputNames` | the bound output slot<br>names |
 | +0x1b8 | `MS2Ptr<CItem>` | `m_selected` | the picked target |
-| +0x1c8 | `ATL::CAtlArray<MS2Ptr<CItem> >` | `m_targets` |  |
-| +0x1e8 | `ATL::CAtlArray<MS2Ptr<CItem> >` | `m_outputs` |  |
+| +0x1c8 | `ATL::CAtlArray<`<br>`MS2Ptr<CItem> >` | `m_targets` |  |
+| +0x1e8 | `ATL::CAtlArray<`<br>`MS2Ptr<CItem> >` | `m_outputs` |  |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIItemEnchantTransformDialog` | `0x140c3ced0` | `virtual`<br>`~UIItemEnchantTransformDialog()` |
-| 1 | own | `GetTypeName` | `0x140c3cfa0` | `virtual CString GetTypeName()` |
-| 13 | own | `vfunc_13` | `0x140c3d280` | `virtual int vfunc_13()` |
-| 22 | own | `OnLoadComplete` | `0x140c3d150` | `virtual void OnLoadComplete()` |
-| 28 | own | `vfunc_28` | - | `virtual int vfunc_28(const`<br>`char* szMethod, const`<br>`Scaleform::GFx::Value* pArgs,`<br>`unsigned int nArgs)` |
-| 43 | own | `vfunc_43` | `0x140c3d020` | `virtual void vfunc_43()` |
-| 65 | own | `vfunc_65` | `0x140c3cff0` | `virtual int vfunc_65()` |
-| 67 | own | `vfunc_67` | `0x140c3d190` | `virtual void vfunc_67()` |
-| 79 | own | `vfunc_79` | `0x140c3d3d0` | `virtual void vfunc_79(void*`<br>`pPacket)` |
+| 0 | own | `~UIItemEnchantTransformDialog` | `0x140c3ced0` | `virtual`<br>`~UIItemEnchantTransformDialog(`<br>`)` |
+| 1 | own | `GetTypeName` | `0x140c3cfa0` | `virtual CString`<br>`GetTypeName()` |
+| 13 | own | `vfunc_13` | `0x140c3d280` | `virtual int vfunc_13(`<br>`)` |
+| 22 | own | `OnLoadComplete` | `0x140c3d150` | `virtual void`<br>`OnLoadComplete()` |
+| 28 | own | `vfunc_28` | - | `virtual int vfunc_28(`<br>`const char* szMethod,`<br>`const Scaleform::`<br>`GFx::Value* pArgs,`<br>`unsigned int nArgs)` |
+| 43 | own | `vfunc_43` | `0x140c3d020` | `virtual void vfunc_43(`<br>`)` |
+| 65 | own | `vfunc_65` | `0x140c3cff0` | `virtual int vfunc_65(`<br>`)` |
+| 67 | own | `vfunc_67` | `0x140c3d190` | `virtual void vfunc_67(`<br>`)` |
+| 79 | own | `vfunc_79` | `0x140c3d3d0` | `virtual void vfunc_79(`<br>`void* pPacket)` |
 
 ### Vftable `0x142e061a8` · subobject +0x0 · 84 slots
 
@@ -4522,7 +4522,7 @@ COL `0x143267e48` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140c3f0a0` | `UIItemEnchantTransformDialog::~UIItemEnchantTransformDialog` | yes |
+| 0 | `0x140c3f0a0` | `UIItemEnchantTransformDialog::`<br>`~UIItemEnchantTransformDialog` | yes |
 | 1 | `0x140c3cfa0` | `UIItemEnchantTransformDialog::GetTypeName` | yes |
 | 2 | `0x1422db6c0` | `UISwfEntity::vfunc_2` | - |
 | 3 | `0x1422db6d0` | `UISwfEntity::vfunc_3` | - |
@@ -4544,7 +4544,7 @@ COL `0x143267e48` · cdOffset 0
 | 19 | `0x1422dc580` | `UISwfEntity::vfunc_19` | - |
 | 20 | `0x14131eae0` | `UIObject::OnLoadInit` | yes |
 | 21 | `0x1422dc620` | `UISwfEntity::vfunc_21` | - |
-| 22 | `0x140c3d150` | `UIItemEnchantTransformDialog::OnLoadComplete` | yes |
+| 22 | `0x140c3d150` | `UIItemEnchantTransformDialog::`<br>`OnLoadComplete` | yes |
 | 23 | `0x1422dc680` | `UISwfEntity::vfunc_23` | - |
 | 24 | `0x1422dc6a0` | `UISwfEntity::vfunc_24` | - |
 | 25 | `0x1422dc6c0` | `UISwfEntity::vfunc_25` | - |
@@ -4635,40 +4635,40 @@ TD `0x143a9a8b0` · 1 RTTI vftables, 34 slots · flags: rtti-vftables
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIItemEventDispatcher` | `0x1419cadd0` | `virtual ~UIItemEventDispatcher()` |
-| 1 | own | `vfunc_1` | `0x1419caf40` | `virtual void vfunc_1(void*)` |
-| 2 | own | `vfunc_2` | `0x1419cafe0` | `virtual void vfunc_2(void*, bool)` |
-| 3 | own | `vfunc_3` | `0x1419cb090` | `virtual void vfunc_3(void*, int)` |
-| 4 | own | `vfunc_4` | `0x1419cb140` | `virtual void vfunc_4(void*, int)` |
-| 5 | own | `vfunc_5` | `0x1419cb1f0` | `virtual void vfunc_5(void*)` |
-| 6 | own | `vfunc_6` | `0x1419cb290` | `virtual void vfunc_6(void*)` |
-| 7 | own | `vfunc_7` | `0x1419cb330` | `virtual void vfunc_7(void*)` |
-| 8 | own | `vfunc_8` | `0x1419cb3d0` | `virtual void vfunc_8(void*)` |
-| 9 | own | `vfunc_9` | `0x1419cb470` | `virtual void vfunc_9(void*)` |
-| 10 | own | `vfunc_10` | `0x1419cb510` | `virtual void vfunc_10(void*)` |
-| 11 | own | `vfunc_11` | `0x1419cb5b0` | `virtual void vfunc_11()` |
-| 12 | own | `vfunc_12` | `0x1419cb640` | `virtual void vfunc_12()` |
-| 13 | own | `vfunc_13` | `0x1419cb6d0` | `virtual void vfunc_13(void*)` |
-| 14 | own | `vfunc_14` | `0x1419cb770` | `virtual void vfunc_14(void*)` |
-| 15 | own | `vfunc_15` | `0x1419cb810` | `virtual void vfunc_15(void*)` |
-| 16 | own | `vfunc_16` | `0x1419cb8b0` | `virtual void vfunc_16(void*, int)` |
-| 17 | own | `vfunc_17` | `0x1419cb960` | `virtual void vfunc_17(void*)` |
-| 18 | own | `vfunc_18` | `0x1419cba00` | `virtual void vfunc_18(void*)` |
-| 19 | own | `vfunc_19` | `0x1419cbaa0` | `virtual void vfunc_19(void*)` |
-| 20 | own | `vfunc_20` | `0x1419cbb40` | `virtual void vfunc_20(void*)` |
-| 21 | own | `vfunc_21` | `0x1419cbbe0` | `virtual void vfunc_21(void*)` |
-| 22 | own | `vfunc_22` | `0x1419cbc80` | `virtual void vfunc_22(void*)` |
-| 23 | own | `vfunc_23` | `0x1419cbd20` | `virtual void vfunc_23(void*)` |
-| 24 | own | `vfunc_24` | `0x1419cbdc0` | `virtual void vfunc_24(void*)` |
-| 25 | own | `vfunc_25` | `0x1419cbe60` | `virtual void vfunc_25(int)` |
-| 26 | own | `vfunc_26` | `0x1419cbf00` | `virtual void vfunc_26(int)` |
-| 27 | own | `vfunc_27` | `0x1419cbfa0` | `virtual void vfunc_27(void*)` |
-| 28 | own | `vfunc_28` | `0x1419cc040` | `virtual void vfunc_28(void*)` |
-| 29 | own | `vfunc_29` | `0x1419cc0e0` | `virtual void vfunc_29(void*)` |
-| 30 | own | `vfunc_30` | `0x1419cc180` | `virtual void vfunc_30(void*)` |
-| 31 | own | `vfunc_31` | `0x1419cc220` | `virtual void vfunc_31(void*, int, int)` |
-| 32 | own | `vfunc_32` | `0x1419cc2e0` | `virtual void vfunc_32(int, int)` |
-| 33 | own | `vfunc_33` | `0x1419cc390` | `virtual void vfunc_33()` |
+| 0 | own | `~UIItemEventDispatcher` | `0x1419cadd0` | `virtual`<br>`~UIItemEventDispatcher(`<br>`)` |
+| 1 | own | `vfunc_1` | `0x1419caf40` | `virtual void vfunc_1(`<br>`void*)` |
+| 2 | own | `vfunc_2` | `0x1419cafe0` | `virtual void vfunc_2(`<br>`void*, bool)` |
+| 3 | own | `vfunc_3` | `0x1419cb090` | `virtual void vfunc_3(`<br>`void*, int)` |
+| 4 | own | `vfunc_4` | `0x1419cb140` | `virtual void vfunc_4(`<br>`void*, int)` |
+| 5 | own | `vfunc_5` | `0x1419cb1f0` | `virtual void vfunc_5(`<br>`void*)` |
+| 6 | own | `vfunc_6` | `0x1419cb290` | `virtual void vfunc_6(`<br>`void*)` |
+| 7 | own | `vfunc_7` | `0x1419cb330` | `virtual void vfunc_7(`<br>`void*)` |
+| 8 | own | `vfunc_8` | `0x1419cb3d0` | `virtual void vfunc_8(`<br>`void*)` |
+| 9 | own | `vfunc_9` | `0x1419cb470` | `virtual void vfunc_9(`<br>`void*)` |
+| 10 | own | `vfunc_10` | `0x1419cb510` | `virtual void vfunc_10(`<br>`void*)` |
+| 11 | own | `vfunc_11` | `0x1419cb5b0` | `virtual void vfunc_11(`<br>`)` |
+| 12 | own | `vfunc_12` | `0x1419cb640` | `virtual void vfunc_12(`<br>`)` |
+| 13 | own | `vfunc_13` | `0x1419cb6d0` | `virtual void vfunc_13(`<br>`void*)` |
+| 14 | own | `vfunc_14` | `0x1419cb770` | `virtual void vfunc_14(`<br>`void*)` |
+| 15 | own | `vfunc_15` | `0x1419cb810` | `virtual void vfunc_15(`<br>`void*)` |
+| 16 | own | `vfunc_16` | `0x1419cb8b0` | `virtual void vfunc_16(`<br>`void*, int)` |
+| 17 | own | `vfunc_17` | `0x1419cb960` | `virtual void vfunc_17(`<br>`void*)` |
+| 18 | own | `vfunc_18` | `0x1419cba00` | `virtual void vfunc_18(`<br>`void*)` |
+| 19 | own | `vfunc_19` | `0x1419cbaa0` | `virtual void vfunc_19(`<br>`void*)` |
+| 20 | own | `vfunc_20` | `0x1419cbb40` | `virtual void vfunc_20(`<br>`void*)` |
+| 21 | own | `vfunc_21` | `0x1419cbbe0` | `virtual void vfunc_21(`<br>`void*)` |
+| 22 | own | `vfunc_22` | `0x1419cbc80` | `virtual void vfunc_22(`<br>`void*)` |
+| 23 | own | `vfunc_23` | `0x1419cbd20` | `virtual void vfunc_23(`<br>`void*)` |
+| 24 | own | `vfunc_24` | `0x1419cbdc0` | `virtual void vfunc_24(`<br>`void*)` |
+| 25 | own | `vfunc_25` | `0x1419cbe60` | `virtual void vfunc_25(`<br>`int)` |
+| 26 | own | `vfunc_26` | `0x1419cbf00` | `virtual void vfunc_26(`<br>`int)` |
+| 27 | own | `vfunc_27` | `0x1419cbfa0` | `virtual void vfunc_27(`<br>`void*)` |
+| 28 | own | `vfunc_28` | `0x1419cc040` | `virtual void vfunc_28(`<br>`void*)` |
+| 29 | own | `vfunc_29` | `0x1419cc0e0` | `virtual void vfunc_29(`<br>`void*)` |
+| 30 | own | `vfunc_30` | `0x1419cc180` | `virtual void vfunc_30(`<br>`void*)` |
+| 31 | own | `vfunc_31` | `0x1419cc220` | `virtual void vfunc_31(`<br>`void*, int, int)` |
+| 32 | own | `vfunc_32` | `0x1419cc2e0` | `virtual void vfunc_32(`<br>`int, int)` |
+| 33 | own | `vfunc_33` | `0x1419cc390` | `virtual void vfunc_33(`<br>`)` |
 
 ### Vftable `0x142fba760` · subobject +0x0 · 34 slots
 
@@ -4676,7 +4676,7 @@ COL `0x1432c2f50` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1419cc530` | `UIItemEventDispatcher::~UIItemEventDispatcher` | yes |
+| 0 | `0x1419cc530` | `UIItemEventDispatcher::`<br>`~UIItemEventDispatcher` | yes |
 | 1 | `0x1419caf40` | `UIItemEventDispatcher::vfunc_1` | yes |
 | 2 | `0x1419cafe0` | `UIItemEventDispatcher::vfunc_2` | yes |
 | 3 | `0x1419cb090` | `UIItemEventDispatcher::vfunc_3` | yes |
@@ -4740,14 +4740,14 @@ RTTI `UIItemEventOpenBoxDialog` · TD `0x143a59c48` · 2 RTTI vftables, 85 slots
 | +0x1b8 | `MS2Ptr<ASTextField>` | `m_1b8` | "m_eventDesc" |
 | +0x1c8 | `MS2Ptr<Unk_140acd6e0>` | `m_1c8` | "m_requestButton" |
 | +0x1d8 | `MS2Ptr<ASUIComponent>` | `m_1d8` | "m_slot" (the box item slot) |
-| +0x1e8 | `CString` | `m_1e8` | the name the box item is bound under |
+| +0x1e8 | `CString` | `m_1e8` | the name the box item is bound<br>under |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIItemEventOpenBoxDialog` | `0x140e477f0` | `virtual ~UIItemEventOpenBoxDialog()` |
-| 1 | own | `GetTypeName` | `0x140e47a50` | `virtual CString GetTypeName()` |
-| 22 | own | `OnLoadComplete` | `0x140e47b40` | `virtual void OnLoadComplete()` |
-| 67 | own | `vfunc_67` | `0x140e47aa0` | `virtual void vfunc_67()` |
+| 0 | own | `~UIItemEventOpenBoxDialog` | `0x140e477f0` | `virtual`<br>`~UIItemEventOpenBoxDialog(`<br>`)` |
+| 1 | own | `GetTypeName` | `0x140e47a50` | `virtual CString`<br>`GetTypeName()` |
+| 22 | own | `OnLoadComplete` | `0x140e47b40` | `virtual void`<br>`OnLoadComplete()` |
+| 67 | own | `vfunc_67` | `0x140e47aa0` | `virtual void vfunc_67(`<br>`)` |
 
 ### Vftable `0x142e4b6c0` · subobject +0x0 · 84 slots
 
@@ -4755,7 +4755,7 @@ COL `0x143277f78` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140e492d0` | `UIItemEventOpenBoxDialog::~UIItemEventOpenBoxDialog` | yes |
+| 0 | `0x140e492d0` | `UIItemEventOpenBoxDialog::`<br>`~UIItemEventOpenBoxDialog` | yes |
 | 1 | `0x140e47a50` | `UIItemEventOpenBoxDialog::GetTypeName` | yes |
 | 2 | `0x1422db6c0` | `UISwfEntity::vfunc_2` | - |
 | 3 | `0x1422db6d0` | `UISwfEntity::vfunc_3` | - |
@@ -4872,28 +4872,28 @@ RTTI `UIItemExchangeScrollDialog` · TD `0x143a6e060` · 3 RTTI vftables, 117 sl
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0x180 | `__int64` | `m_uidScroll` | uid of the scroll item |
-| +0x188 | `__int64` | `m_uidTarget` | uid of the upgrade target item |
-| +0x190 | `ATL::CAtlArray<CString>` | `m_infoKeys` | "<name>_info_<n>" slot binds |
-| +0x1b0 | `ATL::CAtlArray<CString>` | `m_dragKeys` | "<name>_drag_<n>" slot binds |
+| +0x188 | `__int64` | `m_uidTarget` | uid of the upgrade<br>target item |
+| +0x190 | `ATL::CAtlArray<`<br>`CString>` | `m_infoKeys` | "<name>_info_<n>" slot<br>binds |
+| +0x1b0 | `ATL::CAtlArray<`<br>`CString>` | `m_dragKeys` | "<name>_drag_<n>" slot<br>binds |
 | +0x1d0 | `MS2Ptr<ASMovieClip>` | `m_spScroll` | "m_scroll" |
 | +0x1e0 | `MS2Ptr<Unk_140acd6e0>` | `m_spOk` | "m_ok" |
-| +0x1f0 | `MS2Ptr<CExchangeItemInfo>` | `m_spExchange` | the table row |
-| +0x200 | `MS2SvrPtr<CIngredientContainer>` | `m_spIngredients` | the ingredients the server sent<br>(upgrade) |
+| +0x1f0 | `MS2Ptr<`<br>`CExchangeItemInfo>` | `m_spExchange` | the table row |
+| +0x200 | `MS2SvrPtr<`<br>`CIngredientContainer>` | `m_spIngredients` | the ingredients the<br>server sent (upgrade) |
 | +0x210 | `MS2Ptr<Unk_140acd6e0>` | `m_spDebugAddMax` | "m_debugAddMax" |
 | +0x220 | `MS2Ptr<Unk_140acd6e0>` | `m_spDebugAdd10` | "m_debugAdd10" |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `vfunc_oa0_11` | `0x140f51460` | `virtual void vfunc_oa0_11(void* p) override` |
-| 1 | own | `GetTypeName` | `0x140f50eb0` | `virtual CString GetTypeName()` |
+| 0 | own | `vfunc_oa0_11` | `0x140f51460` | `virtual void vfunc_oa0_11(`<br>`void* p) override` |
+| 1 | own | `GetTypeName` | `0x140f50eb0` | `virtual CString`<br>`GetTypeName()` |
 | 15 | own | `vfunc_15` | `0x140f51350` | `virtual void vfunc_15()` |
-| 22 | own | `OnLoadComplete` | `0x140f51150` | `virtual void OnLoadComplete()` |
+| 22 | own | `OnLoadComplete` | `0x140f51150` | `virtual void OnLoadComplete(`<br>`)` |
 | 26 | own | `vfunc_26` | `0x140f50f80` | `virtual void vfunc_26()` |
-| 28 | own | `vfunc_28` | `0x140f51280` | `virtual int vfunc_28(const char* szMethod,`<br>`const Scaleform::GFx::Value* pArgs, unsigned`<br>`int nArgs)` |
+| 28 | own | `vfunc_28` | `0x140f51280` | `virtual int vfunc_28(const`<br>`char* szMethod, const`<br>`Scaleform::GFx::Value*`<br>`pArgs, unsigned int nArgs)` |
 | 65 | own | `vfunc_65` | `0x140f50f00` | `virtual int vfunc_65()` |
 | 67 | own | `vfunc_67` | `0x140f50f30` | `virtual void vfunc_67()` |
 | 72 | own | `vfunc_72` | `0x140f50f50` | `virtual void vfunc_72()` |
-| 79 | own | `vfunc_79` | `0x140f51360` | `virtual void vfunc_79(void* p)` |
+| 79 | own | `vfunc_79` | `0x140f51360` | `virtual void vfunc_79(`<br>`void* p)` |
 
 ### Vftable `0x142e7ce70` · subobject +0x0 · 84 slots
 
@@ -4901,7 +4901,7 @@ COL `0x143280778` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140f56920` | `UIItemExchangeScrollDialog::~UIItemExchangeScrollDialog` | - |
+| 0 | `0x140f56920` | `UIItemExchangeScrollDialog::`<br>`~UIItemExchangeScrollDialog` | - |
 | 1 | `0x140f50eb0` | `UIItemExchangeScrollDialog::GetTypeName` | yes |
 | 2 | `0x1422db6c0` | `UISwfEntity::vfunc_2` | - |
 | 3 | `0x1422db6d0` | `UISwfEntity::vfunc_3` | - |
@@ -5000,7 +5000,7 @@ COL `0x143280848` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140f56850` | `UIItemExchangeScrollDialog::~UIItemExchangeScrollDialog` | - |
+| 0 | `0x140f56850` | `UIItemExchangeScrollDialog::`<br>`~UIItemExchangeScrollDialog` | - |
 | 1 | `0x141b0cc40` | `UIStatusEventListener::vfunc_oa0_1` | yes |
 | 2 | `0x140aa6d70` | `UIStatusEventListener::vfunc_oa0_2` | yes |
 | 3 | `0x140ba4fc0` | `UIStatusEventListener::vfunc_oa0_3` | - |
@@ -5061,13 +5061,13 @@ RTTI `UIItemExtractionScrollDialog` · TD `0x143a757c8` · 2 RTTI vftables, 85 s
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIItemExtractionScrollDialog` | `0x140e4b9c0` | `virtual`<br>`~UIItemExtractionScrollDialog()`<br>`= default` |
-| 1 | own | `GetTypeName` | `0x140e49f70` | `virtual CString GetTypeName()` |
-| 22 | own | `OnLoadComplete` | `0x140e4a580` | `virtual void OnLoadComplete()` |
-| 26 | own | `vfunc_26` | `0x140e4a550` | `virtual void vfunc_26()` |
-| 28 | own | `vfunc_28` | - | `virtual int vfunc_28(const`<br>`char* szMethod, const`<br>`Scaleform::GFx::Value* pArgs,`<br>`unsigned int nArgs)` |
-| 67 | own | `vfunc_67` | `0x140e49fc0` | `virtual void vfunc_67()` |
-| 79 | own | `vfunc_79` | `0x140e4a010` | `virtual void vfunc_79(void*`<br>`pPacket)` |
+| 0 | own | `~UIItemExtractionScrollDialog` | `0x140e4b9c0` | `virtual`<br>`~UIItemExtractionScrollDialog(`<br>`) = default` |
+| 1 | own | `GetTypeName` | `0x140e49f70` | `virtual CString`<br>`GetTypeName()` |
+| 22 | own | `OnLoadComplete` | `0x140e4a580` | `virtual void`<br>`OnLoadComplete()` |
+| 26 | own | `vfunc_26` | `0x140e4a550` | `virtual void vfunc_26(`<br>`)` |
+| 28 | own | `vfunc_28` | - | `virtual int vfunc_28(`<br>`const char* szMethod,`<br>`const Scaleform::`<br>`GFx::Value* pArgs,`<br>`unsigned int nArgs)` |
+| 67 | own | `vfunc_67` | `0x140e49fc0` | `virtual void vfunc_67(`<br>`)` |
+| 79 | own | `vfunc_79` | `0x140e4a010` | `virtual void vfunc_79(`<br>`void* pPacket)` |
 
 ### Vftable `0x142e4c070` · subobject +0x0 · 84 slots
 
@@ -5075,7 +5075,7 @@ COL `0x1432781c0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140e4bb30` | `UIItemExtractionScrollDialog::~UIItemExtractionScrollDialog` | yes |
+| 0 | `0x140e4bb30` | `UIItemExtractionScrollDialog::`<br>`~UIItemExtractionScrollDialog` | yes |
 | 1 | `0x140e49f70` | `UIItemExtractionScrollDialog::GetTypeName` | yes |
 | 2 | `0x1422db6c0` | `UISwfEntity::vfunc_2` | - |
 | 3 | `0x1422db6d0` | `UISwfEntity::vfunc_3` | - |
@@ -5097,7 +5097,7 @@ COL `0x1432781c0` · cdOffset 0
 | 19 | `0x1422dc580` | `UISwfEntity::vfunc_19` | - |
 | 20 | `0x14131eae0` | `UIObject::OnLoadInit` | yes |
 | 21 | `0x1422dc620` | `UISwfEntity::vfunc_21` | - |
-| 22 | `0x140e4a580` | `UIItemExtractionScrollDialog::OnLoadComplete` | yes |
+| 22 | `0x140e4a580` | `UIItemExtractionScrollDialog::`<br>`OnLoadComplete` | yes |
 | 23 | `0x1422dc680` | `UISwfEntity::vfunc_23` | - |
 | 24 | `0x1422dc6a0` | `UISwfEntity::vfunc_24` | - |
 | 25 | `0x1422dc6c0` | `UISwfEntity::vfunc_25` | - |
@@ -5190,30 +5190,30 @@ TD `0x143a71ea8` · 2 RTTI vftables, 85 slots · flags: rtti-vftables
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x178 | `int` | `m_boxItemId` | item id of the box that is being<br>opened |
-| +0x17c | `int` | `m_machineId` | item id of the capsule machine<br>(the key shop) |
+| +0x178 | `int` | `m_boxItemId` | item id of the box that is<br>being opened |
+| +0x17c | `int` | `m_machineId` | item id of the capsule<br>machine (the key shop) |
 | +0x180 | `CStringW` | `m_title` | name of the box item |
 | +0x188 | `int` | `m_uiType` | GachaBoxData::m_nUi |
 | +0x18c | `int` | `m_season` | GachaBoxData::GetSeason() |
 | +0x190 | `bool` | `m_multi` | ten at a time |
 | +0x191 | `bool` | `m_sent` | the open request was sent |
-| +0x194 | `int` | `m_sndRolling` | handle of the looping rolling<br>effect |
-| +0x198 | `Unk_StrVec` | `m_bagIds` | names of the three prize preview<br>bags |
+| +0x194 | `int` | `m_sndRolling` | handle of the looping<br>rolling effect |
+| +0x198 | `Unk_StrVec` | `m_bagIds` | names of the three prize<br>preview bags |
 | +0x1b0 | `Unk_ItemVec` | `m_result` | the obtained items<br>(std::vector<ItemEntity>) |
-| +0x1c8 | `Unk_StrVec` | `m_slotBinds` | the "binding" strings handed to<br>the AS result slots |
-| +0x1e0 | `std::set<ItemEntity,`<br>`Unk_GachaLess>` | `m_special` | rare items of the last result |
-| +0x1f0 | `MS2Ptr<ASMovieClip>` | `m_resultItem` | "m_resultItem" of the machine |
+| +0x1c8 | `Unk_StrVec` | `m_slotBinds` | the "binding" strings<br>handed to the AS result<br>slots |
+| +0x1e0 | `std::set<ItemEntity,`<br>`Unk_GachaLess>` | `m_special` | rare items of the last<br>result |
+| +0x1f0 | `MS2Ptr<ASMovieClip>` | `m_resultItem` | "m_resultItem" of the<br>machine |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIItemGachaBoxDialog` | - | `virtual ~UIItemGachaBoxDialog()` |
-| 1 | own | `GetTypeName` | - | `virtual CString GetTypeName()` |
-| 2 | own | `OnLoadComplete` | - | `virtual void OnLoadComplete()` |
+| 0 | own | `~UIItemGachaBoxDialog` | - | `virtual`<br>`~UIItemGachaBoxDialog()` |
+| 1 | own | `GetTypeName` | - | `virtual CString`<br>`GetTypeName()` |
+| 2 | own | `OnLoadComplete` | - | `virtual void`<br>`OnLoadComplete()` |
 | 26 | own | `vfunc_26` | - | `virtual void vfunc_26()` |
-| 28 | own | `vfunc_28` | - | `virtual int vfunc_28(const char*, const`<br>`Scaleform::GFx::Value*, unsigned int)` |
+| 28 | own | `vfunc_28` | - | `virtual int vfunc_28(`<br>`const char*, const`<br>`Scaleform::GFx::`<br>`Value*, unsigned int)` |
 | 65 | own | `vfunc_65` | - | `virtual int vfunc_65()` |
 | 67 | own | `vfunc_67` | - | `virtual void vfunc_67()` |
-| 79 | own | `vfunc_79` | - | `virtual void vfunc_79(void*)` |
+| 79 | own | `vfunc_79` | - | `virtual void vfunc_79(`<br>`void*)` |
 
 ### Vftable `0x142e07648` · subobject +0x0 · 84 slots
 

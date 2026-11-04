@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `AutoActionPricePackage.xml` |
 | Source unit | `src/ms2/client/ms2/smartpushtable.cpp` |
-| Loader | `LoadPackages` (0x140810d30) in `src/ms2/client/ms2/smartpushtable.cpp` |
+| Loader | `LoadPackages` (0x140810d30) in `src/ms2/client/ms2/`<br>`smartpushtable.cpp` |
 | Category | client |
 | Attributes | 5 (0 partial) |
 
@@ -20,8 +20,8 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `content` | `CStringW` | `m_strContent` |  |  | `LoadPackages` 0x140810d30 | 166 |
-| `id` | `int` | `m_nId` |  |  | `LoadPackages` 0x140810d30 | 167 |
-| `duration` | `unsigned` | `m_nDuration` |  |  | `LoadPackages` 0x140810d30 | 168 |
-| `merat` | `__int64` | `m_nMerat` |  |  | `LoadPackages` 0x140810d30 | 169 |
-| `meso` | `__int64` | `m_nMeso` |  |  | `LoadPackages` 0x140810d30 | 170 |
+| `content` | `CStringW` | `m_strContent` |  |  | `LoadPackages`<br>0x140810d30 | 166 |
+| `id` | `int` | `m_nId` |  |  | `LoadPackages`<br>0x140810d30 | 167 |
+| `duration` | `unsigned` | `m_nDuration` |  |  | `LoadPackages`<br>0x140810d30 | 168 |
+| `merat` | `__int64` | `m_nMerat` |  |  | `LoadPackages`<br>0x140810d30 | 169 |
+| `meso` | `__int64` | `m_nMeso` |  |  | `LoadPackages`<br>0x140810d30 | 170 |

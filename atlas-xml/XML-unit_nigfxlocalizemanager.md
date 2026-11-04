@@ -20,5 +20,5 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `locale` | `CString` | `strLocale` | `(empty)` |  | `ParseStringXml` 0x1422ebc80 | 170 |
-| `id` | `CString` | `strKey` |  |  | `ParseStringXml` 0x1422ebc80 | 173 |
+| `locale` | `CString` | `strLocale` | `(empty)` |  | `ParseStringXml`<br>0x1422ebc80 | 170 |
+| `id` | `CString` | `strKey` |  |  | `ParseStringXml`<br>0x1422ebc80 | 173 |

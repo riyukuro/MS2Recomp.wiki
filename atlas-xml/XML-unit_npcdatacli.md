@@ -20,25 +20,25 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `iconName` | `CString` | `m_strIcon` |  |  | `LoadXml` 0x140a7c420 | 164 |
-| `minimapIconName` | `CStringA` | `m_strMinimapIcon` |  |  | `LoadXml` 0x140a7c420 | 165 |
-| `shopIconName` | `CStringA` | `m_strShopIcon` |  |  | `LoadXml` 0x140a7c420 | 166 |
-| `npcSoundStart` | `CStringA` | `m_strSoundStart` |  |  | `LoadXml` 0x140a7c420 | 167 |
-| `npcSoundEnd` | `CStringA` | `m_strSoundEnd` |  |  | `LoadXml` 0x140a7c420 | 168 |
-| `npcSoundDead` | `CStringA` | `m_strSoundDead` |  |  | `LoadXml` 0x140a7c420 | 169 |
-| `regenEffect` | `CString` | `m_strRegenEffect` |  |  | `LoadXml` 0x140a7c420 | 170 |
-| `deadEffect` | `CStringA` | `m_strDeadEffect` |  |  | `LoadXml` 0x140a7c420 | 171 |
-| `damageEffect` | `CStringA` | `m_strDamageEffect` |  |  | `LoadXml` 0x140a7c420 | 172 |
-| `createEffect` | `CStringA` | `m_strCreateEffect` |  |  | `LoadXml` 0x140a7c420 | 173 |
-| `keepEffect` | `CStringA` | `m_strKeepEffect` |  |  | `LoadXml` 0x140a7c420 | 174 |
-| `illust` | `CStringA` | `m_strIllust` |  |  | `LoadXml` 0x140a7c420 | 175 |
-| `hpBar` | `bool` | `m_bHpBar` |  |  | `LoadXml` 0x140a7c420 | 176 |
-| `attackDamage` | `bool` | `m_bAttackDamage` |  |  | `LoadXml` 0x140a7c420 | 177 |
-| `nametag` | `bool` | `m_bNametag` |  |  | `LoadXml` 0x140a7c420 | 178 |
-| `gender` | `int` | `m_nGender` |  |  | `LoadXml` 0x140a7c420 | 179 |
+| `iconName` | `CString` | `m_strIcon` |  |  | `LoadXml`<br>0x140a7c420 | 164 |
+| `minimapIconName` | `CStringA` | `m_strMinimapIcon` |  |  | `LoadXml`<br>0x140a7c420 | 165 |
+| `shopIconName` | `CStringA` | `m_strShopIcon` |  |  | `LoadXml`<br>0x140a7c420 | 166 |
+| `npcSoundStart` | `CStringA` | `m_strSoundStart` |  |  | `LoadXml`<br>0x140a7c420 | 167 |
+| `npcSoundEnd` | `CStringA` | `m_strSoundEnd` |  |  | `LoadXml`<br>0x140a7c420 | 168 |
+| `npcSoundDead` | `CStringA` | `m_strSoundDead` |  |  | `LoadXml`<br>0x140a7c420 | 169 |
+| `regenEffect` | `CString` | `m_strRegenEffect` |  |  | `LoadXml`<br>0x140a7c420 | 170 |
+| `deadEffect` | `CStringA` | `m_strDeadEffect` |  |  | `LoadXml`<br>0x140a7c420 | 171 |
+| `damageEffect` | `CStringA` | `m_strDamageEffect` |  |  | `LoadXml`<br>0x140a7c420 | 172 |
+| `createEffect` | `CStringA` | `m_strCreateEffect` |  |  | `LoadXml`<br>0x140a7c420 | 173 |
+| `keepEffect` | `CStringA` | `m_strKeepEffect` |  |  | `LoadXml`<br>0x140a7c420 | 174 |
+| `illust` | `CStringA` | `m_strIllust` |  |  | `LoadXml`<br>0x140a7c420 | 175 |
+| `hpBar` | `bool` | `m_bHpBar` |  |  | `LoadXml`<br>0x140a7c420 | 176 |
+| `attackDamage` | `bool` | `m_bAttackDamage` |  |  | `LoadXml`<br>0x140a7c420 | 177 |
+| `nametag` | `bool` | `m_bNametag` |  |  | `LoadXml`<br>0x140a7c420 | 178 |
+| `gender` | `int` | `m_nGender` |  |  | `LoadXml`<br>0x140a7c420 | 179 |
 
 ## Element `effectdummy > dummy`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `name` | `CStringA` | `strName` |  |  | `LoadXml` 0x140a7c420 | 196 |
+| `name` | `CStringA` | `strName` |  |  | `LoadXml`<br>0x140a7c420 | 196 |

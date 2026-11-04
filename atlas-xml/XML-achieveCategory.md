@@ -20,20 +20,20 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `int` | `m_nId` |  |  | `Load` 0x14093e610 | 1305 |
-| `categoryTag` | `CStringA` | `m_strCategoryTag` |  |  | `Load` 0x14093e610 | 1308 |
-| `contentsTag` | `CStringA` | `m_strContentsTag` |  |  | `Load` 0x14093e610 | 1309 |
-| `eventFilter` | `CStringW` | `m_strEventFilter` |  |  | `Load` 0x14093e610 | 1310 |
-| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710` 0x14028f710 | 1048 |
-| `feature` | `CStringW` | `strFeatureA` |  |  | `FUN_14036e160` 0x14036e160 | 1058 |
-| `feature` | `CStringW` | `strFeatureB` |  |  | `FUN_14036e160` 0x14036e160 | 1059 |
-| `locale` | `CStringW` | `strLocaleA` |  |  | `FUN_14036e160` 0x14036e160 | 1070 |
-| `locale` | `CStringW` | `strLocaleB` |  |  | `FUN_14036e160` 0x14036e160 | 1071 |
+| `id` | `int` | `m_nId` |  |  | `Load`<br>0x14093e610 | 1305 |
+| `categoryTag` | `CStringA` | `m_strCategoryTag` |  |  | `Load`<br>0x14093e610 | 1308 |
+| `contentsTag` | `CStringA` | `m_strContentsTag` |  |  | `Load`<br>0x14093e610 | 1309 |
+| `eventFilter` | `CStringW` | `m_strEventFilter` |  |  | `Load`<br>0x14093e610 | 1310 |
+| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710`<br>0x14028f710 | 1048 |
+| `feature` | `CStringW` | `strFeatureA` |  |  | `FUN_14036e160`<br>0x14036e160 | 1058 |
+| `feature` | `CStringW` | `strFeatureB` |  |  | `FUN_14036e160`<br>0x14036e160 | 1059 |
+| `locale` | `CStringW` | `strLocaleA` |  |  | `FUN_14036e160`<br>0x14036e160 | 1070 |
+| `locale` | `CStringW` | `strLocaleB` |  |  | `FUN_14036e160`<br>0x14036e160 | 1071 |
 
 ## Element `child`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `int` | `m_nId` |  |  | `Load` 0x14093e610 | 1314 |
-| `categoryTag` | `CStringA` | `m_strCategoryTag` |  |  | `Load` 0x14093e610 | 1316 |
-| `contentsTag` | `CStringA` | `m_strContentsTag` |  |  | `Load` 0x14093e610 | 1317 |
+| `id` | `int` | `m_nId` |  |  | `Load`<br>0x14093e610 | 1314 |
+| `categoryTag` | `CStringA` | `m_strCategoryTag` |  |  | `Load`<br>0x14093e610 | 1316 |
+| `contentsTag` | `CStringA` | `m_strContentsTag` |  |  | `Load`<br>0x14093e610 | 1317 |

@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `(path passed in)` |
 | Source unit | `src/ms2/commonfiles/npcshopdata.cpp` |
-| Loader | no single loader; readers: `Read` (0x1406e2600), `?`, `FUN_1406e4fa0` (0x1406e4fa0) |
+| Loader | no single loader; readers: `Read` (0x1406e2600), `?`, `FUN_1406e4fa0`<br>(0x1406e4fa0) |
 | Category | common |
 | Attributes | 12 (4 partial) |
 

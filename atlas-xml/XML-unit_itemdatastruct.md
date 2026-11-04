@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `(path passed in)` |
 | Source unit | `src/ms2/commonfiles/itemdatastruct.cpp` |
-| Loader | no single loader; readers: `Load` (0x140543730), `Load` (0x140543ca0), `Load`<br>(0x140544b70), `LoadXml` (0x1405468d0), `Load` (0x1405475c0) |
+| Loader | no single loader; readers: `Load` (0x140543730), `Load`<br>(0x140543ca0), `Load` (0x140544b70), `LoadXml` (0x1405468d0), `Load`<br>(0x1405475c0) |
 | Category | common |
 | Attributes | 167 (0 partial) |
 
@@ -40,11 +40,11 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 | `bias` | `float` | `unknown1c` |  |  | `Load`<br>0x140543730 | 243 |
 | `shadowscale` | `float` | `shadowScale` |  |  | `Load`<br>0x140543730 | 244 |
 | `shadowbias` | `float` | `shadowBias` |  |  | `Load`<br>0x140543730 | 245 |
-| `dropani` | `efd::Point3` | `dropAni` |  |  | `Load`<br>0x140543730 | 246 |
+| `dropani` | `efd::`<br>`Point3` | `dropAni` |  |  | `Load`<br>0x140543730 | 246 |
 | `dropanispeed` | `float` | `dropAniSpeed` |  |  | `Load`<br>0x140543730 | 247 |
-| `beani` | `efd::Point3` | `beAni` |  |  | `Load`<br>0x140543730 | 248 |
+| `beani` | `efd::`<br>`Point3` | `beAni` |  |  | `Load`<br>0x140543730 | 248 |
 | `beanispeed` | `float` | `beAniSpeed` |  |  | `Load`<br>0x140543730 | 249 |
-| `getani` | `efd::Point3` | `getAni` |  |  | `Load`<br>0x140543730 | 250 |
+| `getani` | `efd::`<br>`Point3` | `getAni` |  |  | `Load`<br>0x140543730 | 250 |
 | `getanispeed` | `float` | `getAniSpeed` |  |  | `Load`<br>0x140543730 | 251 |
 | `bounceheight` | `float` | `bounceHeight` |  |  | `Load`<br>0x140543730 | 252 |
 | `bounceperiod` | `float` | `bouncePeriod` |  |  | `Load`<br>0x140543730 | 253 |
@@ -68,12 +68,12 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 | `weapon` | `int` | `weapon` |  |  | `Load`<br>0x140543ca0 | 313 |
 | `placeable` | `int` | `placeable` |  |  | `Load`<br>0x140543ca0 | 314 |
 | `capHair` | `CString` | `strCapHair` | `(empty)` |  | `Load`<br>0x140543ca0 | 378 |
-| `value` | `ATL::CAtlMap<`<br>`CStringW,`<br>`CStringW,ATL:`<br>`:`<br>`CStringElementTraits<`<br>`CStringW>>` | `values` |  |  | `Load`<br>0x140544b70 | 442 |
+| `value` | `ATL::`<br>`CAtlMap<`<br>`CStringW,`<br>`CStringW,`<br>`ATL::`<br>`CStringElementTraits<`<br>`CStringW>`<br>`>` | `values` |  |  | `Load`<br>0x140544b70 | 442 |
 | `min` | `float` | `minValue` |  |  | `Load`<br>0x140544b70 | 443 |
 | `max` | `float` | `maxValue` |  |  | `Load`<br>0x140544b70 | 444 |
 | `reverse` | `int` | `reverse` |  |  | `Load`<br>0x140544b70 | 445 |
 | `position` | `POSITION` | `position` |  |  | `LoadXml`<br>0x1405468d0 | 907 |
-| `rotation` | `efd::Point3` | `rotation` |  |  | `LoadXml`<br>0x1405468d0 | 908 |
+| `rotation` | `efd::`<br>`Point3` | `rotation` |  |  | `LoadXml`<br>0x1405468d0 | 908 |
 | `scale` | `float` | `scale` |  |  | `LoadXml`<br>0x1405468d0 | 909 |
 | `slotMax` | `unsigned` | `slotMax` |  |  | `Load`<br>0x1405475c0 | 1124 |
 | `collection` | `int` | `collection` |  |  | `Load`<br>0x1405475c0 | 1126 |
@@ -97,7 +97,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 | `moveDisable` | `bool` | `moveDisable` |  |  | `Load`<br>0x1405475c0 | 1158 |
 | `filter` | `ItemHousingFilter` | `filter` |  | `ItemHousingFilter`<br>(ItemHousingFilterDefault=100) | `LoadElement`<br>0x140548fe0 | 1476 |
 | `categoryIndex` | `ItemHousingCategory` | `categoryIndex` |  | `ItemHousingCategory`<br>(ItemHousingCategoryDefault=10000) | `LoadElement`<br>0x140548fe0 | 1477 |
-| `categoryTag` | `std::vector<`<br>`unsigned>` | `categoryTag` |  |  | `LoadElement`<br>0x140548fe0 | 1478 |
+| `categoryTag` | `std::`<br>`vector<`<br>`unsigned>` | `categoryTag` |  |  | `LoadElement`<br>0x140548fe0 | 1478 |
 | `trophyID` | `unsigned` | `trophyID` |  |  | `LoadElement`<br>0x140548fe0 | 1479 |
 | `trophyLevel` | `unsigned` | `trophyLevel` |  |  | `LoadElement`<br>0x140548fe0 | 1480 |
 | `interiorLevel` | `unsigned`<br>`short` | `interiorLevel` |  |  | `LoadElement`<br>0x140548fe0 | 1481 |
@@ -128,31 +128,31 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `color` | `bool` | `flag10` |  |  | `Load` 0x140546a90 | 935 |
-| `colorPalette` | `unsigned` | `unknown14` |  |  | `Load` 0x140546a90 | 936 |
-| `defaultColorIndex` | `CString` | `strIds` | `-1` |  | `Load` 0x140546a90 | 937 |
-| `colorDelay` | `CString` | `strDelays` | `(empty)` |  | `Load` 0x140546a90 | 939 |
-| `scale` | `bool` | `scale` |  |  | `Load` 0x140546a90 | 941 |
-| `rotation` | `bool` | `rotation` |  |  | `Load` 0x140546a90 | 942 |
-| `translation` | `bool` | `translation` |  |  | `Load` 0x140546a90 | 943 |
-| `capAttach` | `bool` | `capAttach` |  |  | `Load` 0x140546a90 | 944 |
+| `color` | `bool` | `flag10` |  |  | `Load`<br>0x140546a90 | 935 |
+| `colorPalette` | `unsigned` | `unknown14` |  |  | `Load`<br>0x140546a90 | 936 |
+| `defaultColorIndex` | `CString` | `strIds` | `-1` |  | `Load`<br>0x140546a90 | 937 |
+| `colorDelay` | `CString` | `strDelays` | `(empty)` |  | `Load`<br>0x140546a90 | 939 |
+| `scale` | `bool` | `scale` |  |  | `Load`<br>0x140546a90 | 941 |
+| `rotation` | `bool` | `rotation` |  |  | `Load`<br>0x140546a90 | 942 |
+| `translation` | `bool` | `translation` |  |  | `Load`<br>0x140546a90 | 943 |
+| `capAttach` | `bool` | `capAttach` |  |  | `Load`<br>0x140546a90 | 944 |
 
 ## Element `cutting > mesh`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `name` | `CString` | `strName` | `(empty)` |  | `FUN_14054af00` 0x14054af00 | 2024 |
-| `gender` | `int` | `nGender` |  |  | `FUN_14054af00` 0x14054af00 | 2028 |
+| `name` | `CString` | `strName` | `(empty)` |  | `FUN_14054af00`<br>0x14054af00 | 2024 |
+| `gender` | `int` | `nGender` |  |  | `FUN_14054af00`<br>0x14054af00 | 2028 |
 
 ## Element `effect`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `enchantShape` | `int` | `enchantShape` |  |  | `Load` 0x140549740 | 1614 |
-| `idle` | `CString` | `idle` |  |  | `Load` 0x140549740 | 1615 |
-| `battleIdle` | `CString` | `battleIdle` |  |  | `Load` 0x140549740 | 1616 |
-| `characterIdle` | `CString` | `characterIdle` |  |  | `Load` 0x140549740 | 1617 |
-| `characterBattleIdle` | `CString` | `characterBattleIdle` |  |  | `Load` 0x140549740 | 1618 |
+| `enchantShape` | `int` | `enchantShape` |  |  | `Load`<br>0x140549740 | 1614 |
+| `idle` | `CString` | `idle` |  |  | `Load`<br>0x140549740 | 1615 |
+| `battleIdle` | `CString` | `battleIdle` |  |  | `Load`<br>0x140549740 | 1616 |
+| `characterIdle` | `CString` | `characterIdle` |  |  | `Load`<br>0x140549740 | 1617 |
+| `characterBattleIdle` | `CString` | `characterBattleIdle` |  |  | `Load`<br>0x140549740 | 1618 |
 
 ## Element `function`
 
@@ -168,7 +168,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `fusionable` | `int` | `fusionable` |  |  | `LoadXml` 0x140549520 | 1567 |
+| `fusionable` | `int` | `fusionable` |  |  | `LoadXml`<br>0x140549520 | 1567 |
 
 ## Element `housing`
 
@@ -176,7 +176,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 |---|---|---|---|---|---|---:|
 | `filter` | `ItemHousingFilter` | `filter` |  | `ItemHousingFilter`<br>(ItemHousingFilterDefault=100) | `LoadXml`<br>0x140548e50 | 1459 |
 | `categoryIndex` | `ItemHousingCategory` | `categoryIndex` |  | `ItemHousingCategory`<br>(ItemHousingCategoryDefault=10000) | `LoadXml`<br>0x140548e50 | 1460 |
-| `categoryTag` | `std::vector<`<br>`unsigned>` | `categoryTag` |  |  | `LoadXml`<br>0x140548e50 | 1461 |
+| `categoryTag` | `std::`<br>`vector<`<br>`unsigned>` | `categoryTag` |  |  | `LoadXml`<br>0x140548e50 | 1461 |
 | `trophyID` | `unsigned` | `trophyID` |  |  | `LoadXml`<br>0x140548e50 | 1462 |
 | `trophyLevel` | `unsigned` | `trophyLevel` |  |  | `LoadXml`<br>0x140548e50 | 1463 |
 | `interiorLevel` | `unsigned`<br>`short` | `interiorLevel` |  |  | `LoadXml`<br>0x140548e50 | 1464 |
@@ -187,23 +187,23 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `placeable` | `int` | `placeable` |  |  | `Load` 0x140548320 | 1295 |
-| `unchangeable` | `int` | `unchangeable` |  |  | `Load` 0x140548320 | 1296 |
-| `cannotStackAttach` | `int` | `cannotStackAttach` |  |  | `Load` 0x140548320 | 1297 |
-| `stackable` | `int` | `stackable` |  |  | `Load` 0x140548320 | 1298 |
-| `attachable` | `int` | `attachable` |  |  | `Load` 0x140548320 | 1299 |
-| `wall` | `int` | `wall` |  |  | `Load` 0x140548320 | 1300 |
-| `generatePhysX` | `int` | `generatePhysX` |  |  | `Load` 0x140548320 | 1301 |
-| `cubeProp` | `int` | `cubeProp` |  |  | `Load` 0x140548320 | 1302 |
-| `space` | `int` | `space` |  |  | `Load` 0x140548320 | 1303 |
-| `animatable` | `int` | `animatable` |  |  | `Load` 0x140548320 | 1304 |
-| `objCode` | `unsigned` | `objCode` |  |  | `Load` 0x140548320 | 1305 |
-| `staticAngle` | `float` | `staticAngle` |  |  | `Load` 0x140548320 | 1306 |
-| `asset` | `CString` | `asset` |  |  | `Load` 0x140548320 | 1307 |
-| `preset` | `CString` | `preset` |  |  | `Load` 0x140548320 | 1308 |
-| `mapAttribute` | `CString` | `mapAttribute` |  |  | `Load` 0x140548320 | 1309 |
-| `propCollisionGroup` | `int` | `propCollisionGroup` |  |  | `Load` 0x140548320 | 1310 |
-| `useInstancing` | `bool` | `useInstancing` |  |  | `Load` 0x140548320 | 1311 |
+| `placeable` | `int` | `placeable` |  |  | `Load`<br>0x140548320 | 1295 |
+| `unchangeable` | `int` | `unchangeable` |  |  | `Load`<br>0x140548320 | 1296 |
+| `cannotStackAttach` | `int` | `cannotStackAttach` |  |  | `Load`<br>0x140548320 | 1297 |
+| `stackable` | `int` | `stackable` |  |  | `Load`<br>0x140548320 | 1298 |
+| `attachable` | `int` | `attachable` |  |  | `Load`<br>0x140548320 | 1299 |
+| `wall` | `int` | `wall` |  |  | `Load`<br>0x140548320 | 1300 |
+| `generatePhysX` | `int` | `generatePhysX` |  |  | `Load`<br>0x140548320 | 1301 |
+| `cubeProp` | `int` | `cubeProp` |  |  | `Load`<br>0x140548320 | 1302 |
+| `space` | `int` | `space` |  |  | `Load`<br>0x140548320 | 1303 |
+| `animatable` | `int` | `animatable` |  |  | `Load`<br>0x140548320 | 1304 |
+| `objCode` | `unsigned` | `objCode` |  |  | `Load`<br>0x140548320 | 1305 |
+| `staticAngle` | `float` | `staticAngle` |  |  | `Load`<br>0x140548320 | 1306 |
+| `asset` | `CString` | `asset` |  |  | `Load`<br>0x140548320 | 1307 |
+| `preset` | `CString` | `preset` |  |  | `Load`<br>0x140548320 | 1308 |
+| `mapAttribute` | `CString` | `mapAttribute` |  |  | `Load`<br>0x140548320 | 1309 |
+| `propCollisionGroup` | `int` | `propCollisionGroup` |  |  | `Load`<br>0x140548320 | 1310 |
+| `useInstancing` | `bool` | `useInstancing` |  |  | `Load`<br>0x140548320 | 1311 |
 
 ## Element `jointangle`
 
@@ -242,7 +242,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 | `vipLevel` | `int` | `vipLevel` |  |  | `Load`<br>0x1405452f0 | 584 |
 | `jobLimit` | `ATL::`<br>`CAtlArray<`<br>`unsigned>` | `jobLimit` |  |  | `Load`<br>0x1405452f0 | 585 |
 | `disableJobLimit` | `ATL::`<br>`CAtlArray<`<br>`unsigned>` | `disableJobLimit` |  |  | `Load`<br>0x1405452f0 | 586 |
-| `recommendJobs` | `std::set<int>` | `recommendJobs` |  |  | `Load`<br>0x1405452f0 | 587 |
+| `recommendJobs` | `std::set<`<br>`int>` | `recommendJobs` |  |  | `Load`<br>0x1405452f0 | 587 |
 
 ## Element `physx`
 
@@ -254,31 +254,31 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `price` | `std::vector<__int64>` | `sellPrice` |  |  | `Load` 0x1405475c0 | 1136 |
+| `price` | `std::vector<`<br>`__int64>` | `sellPrice` |  |  | `Load`<br>0x1405475c0 | 1136 |
 
 ## Element `skill`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `skillID` | `unsigned` | `skillId` |  |  | `LoadXml` 0x140546770 | 876 |
-| `skillLevel` | `unsigned short` | `skillLevel` |  |  | `LoadXml` 0x140546770 | 877 |
+| `skillID` | `unsigned` | `skillId` |  |  | `LoadXml`<br>0x140546770 | 876 |
+| `skillLevel` | `unsigned`<br>`short` | `skillLevel` |  |  | `LoadXml`<br>0x140546770 | 877 |
 
 ## Element `ucc`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `mesh` | `T*` | `mesh` |  | `T` (values not<br>recovered) | `LoadXml` 0x1405495d0 | 1587 |
+| `mesh` | `T*` | `mesh` |  | `T` (values not<br>recovered) | `LoadXml`<br>0x1405495d0 | 1587 |
 
 ## Element `userrotation`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `min` | `float` | `rotationMin.x` |  |  | `Load` 0x140543ca0 | 330 |
-| `max` | `float` | `rotationMax.x` |  |  | `Load` 0x140543ca0 | 331 |
-| `default` | `CString` | `strDefault` | `(empty)` |  | `Load` 0x140543ca0 | 333 |
-| `min` | `float` | `rotationMin.y` |  |  | `Load` 0x140543ca0 | 341 |
-| `max` | `float` | `rotationMax.y` |  |  | `Load` 0x140543ca0 | 342 |
-| `default` | `CString` | `strDefault` | `(empty)` |  | `Load` 0x140543ca0 | 344 |
-| `min` | `float` | `rotationMin.z` |  |  | `Load` 0x140543ca0 | 352 |
-| `max` | `float` | `rotationMax.z` |  |  | `Load` 0x140543ca0 | 353 |
-| `default` | `CString` | `strDefault` | `(empty)` |  | `Load` 0x140543ca0 | 355 |
+| `min` | `float` | `rotationMin.x` |  |  | `Load`<br>0x140543ca0 | 330 |
+| `max` | `float` | `rotationMax.x` |  |  | `Load`<br>0x140543ca0 | 331 |
+| `default` | `CString` | `strDefault` | `(empty)` |  | `Load`<br>0x140543ca0 | 333 |
+| `min` | `float` | `rotationMin.y` |  |  | `Load`<br>0x140543ca0 | 341 |
+| `max` | `float` | `rotationMax.y` |  |  | `Load`<br>0x140543ca0 | 342 |
+| `default` | `CString` | `strDefault` | `(empty)` |  | `Load`<br>0x140543ca0 | 344 |
+| `min` | `float` | `rotationMin.z` |  |  | `Load`<br>0x140543ca0 | 352 |
+| `max` | `float` | `rotationMax.z` |  |  | `Load`<br>0x140543ca0 | 353 |
+| `default` | `CString` | `strDefault` | `(empty)` |  | `Load`<br>0x140543ca0 | 355 |

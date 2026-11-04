@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `feature_setting.xml` |
 | Source unit | `src/ms2/commonfiles/featuremanager.cpp` |
-| Loader | `LoadFeatureSetting` (0x14036cd50) in `src/ms2/commonfiles/featuremanager.cpp` |
+| Loader | `LoadFeatureSetting` (0x14036cd50) in `src/ms2/commonfiles/`<br>`featuremanager.cpp` |
 | Category | common |
 | Attributes | 1 (0 partial) |
 
@@ -14,4 +14,4 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `type` | `CString` | `strType` |  |  | `LoadFeatureSetting` 0x14036cd50 | 775 |
+| `type` | `CString` | `strType` |  |  | `LoadFeatureSetting`<br>0x14036cd50 | 775 |

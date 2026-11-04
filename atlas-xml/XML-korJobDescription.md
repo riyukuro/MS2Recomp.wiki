@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `korJobDescription.xml` |
 | Source unit | `src/ms2/client/ms2/uijobchangedialog.cpp` |
-| Loader | `LoadJobDescription` (0x1419db970) in `src/ms2/client/ms2/uijobchangedialog.cpp` |
+| Loader | `LoadJobDescription` (0x1419db970) in `src/ms2/client/ms2/`<br>`uijobchangedialog.cpp` |
 | Category | client |
 | Attributes | 1 (0 partial) |
 
@@ -20,4 +20,4 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `code` | `int` | `nJob` |  |  | `LoadJobDescription` 0x1419db970 | 255 |
+| `code` | `int` | `nJob` |  |  | `LoadJobDescription`<br>0x1419db970 | 255 |

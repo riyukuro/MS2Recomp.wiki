@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `GuildQuestRewardFactor.xml` |
 | Source unit | `src/ms2/commonfiles/guilddef_2.cpp` |
-| Loader | `LoadGuildQuestRewardFactor` (0x1404d6ac0) in `src/ms2/commonfiles/guilddef_2.cpp` |
+| Loader | `LoadGuildQuestRewardFactor` (0x1404d6ac0) in `src/ms2/`<br>`commonfiles/guilddef_2.cpp` |
 | Category | common |
 | Attributes | 11 (5 partial) |
 
@@ -19,7 +19,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 | `feature` | `CStringW` | `strFeatureB` |  |  | `FUN_14036e160`<br>0x14036e160 | 1059 |
 | `locale` | `CStringW` | `strLocaleA` |  |  | `FUN_14036e160`<br>0x14036e160 | 1070 |
 | `locale` | `CStringW` | `strLocaleB` |  |  | `FUN_14036e160`<br>0x14036e160 | 1071 |
-| `level` | `unsigned short` | `level` |  |  | `LoadGuildQuestRewardFactor`<br>0x1404d6ac0 | 590 |
+| `level` | `unsigned`<br>`short` | `level` |  |  | `LoadGuildQuestRewardFactor`<br>0x1404d6ac0 | 590 |
 | `guildExpFactor` | `?` | `guildExp` |  |  | `LoadGuildQuestRewardFactor`<br>0x1404d6ac0 | 591 |
 | `userExpFactor` | `?` | `userExp` |  |  | `LoadGuildQuestRewardFactor`<br>0x1404d6ac0 | 592 |
 | `guildFundFactor` | `?` | `guildFund` |  |  | `LoadGuildQuestRewardFactor`<br>0x1404d6ac0 | 593 |

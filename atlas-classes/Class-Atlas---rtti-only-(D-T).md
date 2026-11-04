@@ -118,7 +118,7 @@ COL `0x14325f8c8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140b283e0` | `FieldPropertyGravityCli::~FieldPropertyGravityCli` | - |
+| 0 | `0x140b283e0` | `FieldPropertyGravityCli::`<br>`~FieldPropertyGravityCli` | - |
 | 1 | `0x140380970` | `FieldPropertyGravity::vfunc_1` | yes |
 | 2 | `0x1403809b0` | `FieldPropertyGravity::vfunc_2` | yes |
 | 3 | `0x140380a00` | `FieldPropertyGravity::vfunc_3` | yes |
@@ -145,7 +145,7 @@ COL `0x14325f9e8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140b28420` | `FieldPropertyHideMyPCCli::~FieldPropertyHideMyPCCli` | - |
+| 0 | `0x140b28420` | `FieldPropertyHideMyPCCli::`<br>`~FieldPropertyHideMyPCCli` | - |
 | 1 | `0x140380be0` | `FieldPropertyHideMyPC::vfunc_1` | yes |
 | 2 | `0x140380c10` | `FieldPropertyHideMyPC::vfunc_2` | yes |
 | 3 | `0x140380c40` | `FieldPropertyHideMyPC::vfunc_3` | yes |
@@ -172,7 +172,7 @@ COL `0x14325fa78` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140b28460` | `FieldPropertyLockMyPCCli::~FieldPropertyLockMyPCCli` | - |
+| 0 | `0x140b28460` | `FieldPropertyLockMyPCCli::`<br>`~FieldPropertyLockMyPCCli` | - |
 | 1 | `0x140380ca0` | `FieldPropertyLockMyPC::vfunc_1` | yes |
 | 2 | `0x140380cd0` | `FieldPropertyLockMyPC::vfunc_2` | yes |
 | 3 | `0x140380d00` | `FieldPropertyLockMyPC::vfunc_3` | yes |
@@ -199,7 +199,7 @@ COL `0x14325f958` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140b284a0` | `FieldPropertyMusicConcertCli::~FieldPropertyMusicConcertCli` | - |
+| 0 | `0x140b284a0` | `FieldPropertyMusicConcertCli::`<br>`~FieldPropertyMusicConcertCli` | - |
 | 1 | `0x140380ad0` | `FieldPropertyMusicConcert::vfunc_1` | yes |
 | 2 | `0x140380b20` | `FieldPropertyMusicConcert::vfunc_2` | yes |
 | 3 | `0x140380b80` | `FieldPropertyMusicConcert::vfunc_3` | yes |
@@ -226,7 +226,7 @@ COL `0x14325fdd8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140b284e0` | `FieldPropertyPhotoStudioCli::~FieldPropertyPhotoStudioCli` | - |
+| 0 | `0x140b284e0` | `FieldPropertyPhotoStudioCli::`<br>`~FieldPropertyPhotoStudioCli` | - |
 | 1 | `0x140381ba0` | `FieldPropertyPhotoStudio::vfunc_1` | yes |
 | 2 | `0x140381be0` | `FieldPropertyPhotoStudio::vfunc_2` | yes |
 | 3 | `0x140381c30` | `FieldPropertyPhotoStudio::vfunc_3` | yes |
@@ -253,7 +253,7 @@ COL `0x14325fb08` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140b28520` | `FieldPropertyUserTagSymbolCli::~FieldPropertyUserTagSymbolCli` | - |
+| 0 | `0x140b28520` | `FieldPropertyUserTagSymbolCli::`<br>`~FieldPropertyUserTagSymbolCli` | - |
 | 1 | `0x140380e10` | `FieldPropertyUserTagSymbol::vfunc_1` | yes |
 | 2 | `0x140380e70` | `FieldPropertyUserTagSymbol::vfunc_2` | yes |
 | 3 | `0x140380ed0` | `FieldPropertyUserTagSymbol::vfunc_3` | yes |
@@ -280,7 +280,7 @@ COL `0x14325fb98` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140b28560` | `FieldPropertyWeatherCli::~FieldPropertyWeatherCli` | - |
+| 0 | `0x140b28560` | `FieldPropertyWeatherCli::`<br>`~FieldPropertyWeatherCli` | - |
 | 1 | `0x140381420` | `FieldPropertyWeather::vfunc_1` | yes |
 | 2 | `0x140381470` | `FieldPropertyWeather::vfunc_2` | yes |
 | 3 | `0x1403814d0` | `FieldPropertyWeather::vfunc_3` | yes |
@@ -297,8 +297,8 @@ RTTI `FunctorHandler<class TFunctor<bool, class ParamList<class TiXmlDocument &,
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImpl<bool, class ParamList<`<br>`class TiXmlDocument &, class`<br>`EmptyParam>>` | 0 | -1 | 0 | 1 | 64 | - |
-| 2 | `FunctorImplBase<bool>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `FunctorImpl<bool,`<br>`class ParamList<`<br>`class TiXmlDocument`<br>`&, class EmptyParam>`<br>`>` | 0 | -1 | 0 | 1 | 64 | - |
+| 2 | `FunctorImplBase<`<br>`bool>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f46850` · subobject +0x0 · 3 slots
 
@@ -320,8 +320,8 @@ RTTI `FunctorHandler<class TFunctor<class ATL::CStringT<char, class StrTraitMFC_
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImpl<class ATL::CStringT<`<br>`char, class StrTraitMFC_DLL<char,`<br>`class ATL::ChTraitsCRT<char>>>,`<br>`class ParamList<class ATL::`<br>`CStringT<char, class`<br>`StrTraitMFC_DLL<char, class ATL::`<br>`ChTraitsCRT<char>>>, class`<br>`ParamList<bool, class EmptyParam>>`<br>`>` | 0 | -1 | 0 | 1 | 64 | - |
-| 2 | `FunctorImplBase<class ATL::`<br>`CStringT<char, class`<br>`StrTraitMFC_DLL<char, class ATL::`<br>`ChTraitsCRT<char>>>>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `FunctorImpl<class`<br>`ATL::CStringT<`<br>`char, class`<br>`StrTraitMFC_DLL<`<br>`char, class ATL::`<br>`ChTraitsCRT<char>>`<br>`>, class ParamList<`<br>`class ATL::CStringT<`<br>`char, class`<br>`StrTraitMFC_DLL<`<br>`char, class ATL::`<br>`ChTraitsCRT<char>>`<br>`>, class ParamList<`<br>`bool, class`<br>`EmptyParam>>>` | 0 | -1 | 0 | 1 | 64 | - |
+| 2 | `FunctorImplBase<`<br>`class ATL::CStringT<`<br>`char, class`<br>`StrTraitMFC_DLL<`<br>`char, class ATL::`<br>`ChTraitsCRT<char>>`<br>`>>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f46890` · subobject +0x0 · 3 slots
 
@@ -343,8 +343,8 @@ RTTI `FunctorHandler<class TFunctor<class Scaleform::Render::Image *, class Para
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImpl<class Scaleform::`<br>`Render::Image *, class ParamList<`<br>`class GFxImageLoader::Protocol`<br>`const &, class ParamList<class`<br>`Scaleform::Render::TextureManager`<br>`*, class EmptyParam>>>` | 0 | -1 | 0 | 1 | 64 | - |
-| 2 | `FunctorImplBase<class Scaleform::`<br>`Render::Image *>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `FunctorImpl<class`<br>`Scaleform::Render:`<br>`:Image *, class`<br>`ParamList<class`<br>`GFxImageLoader::`<br>`Protocol const &,`<br>`class ParamList<`<br>`class Scaleform::`<br>`Render::`<br>`TextureManager *,`<br>`class EmptyParam>>>` | 0 | -1 | 0 | 1 | 64 | - |
+| 2 | `FunctorImplBase<`<br>`class Scaleform::`<br>`Render::Image *>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f1e6c0` · subobject +0x0 · 3 slots
 
@@ -366,7 +366,7 @@ RTTI `FunctorImpl<bool, class ParamList<class TiXmlDocument &, class EmptyParam>
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImplBase<bool>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `FunctorImplBase<`<br>`bool>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f466b8` · subobject +0x0 · 3 slots
 
@@ -388,7 +388,7 @@ RTTI `FunctorImpl<bool, class ParamList<struct HWND__*, class EmptyParam>>` · T
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImplBase<bool>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `FunctorImplBase<`<br>`bool>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fe2550` · subobject +0x0 · 3 slots
 
@@ -410,7 +410,7 @@ RTTI `FunctorImpl<class ATL::CStringT<char, class StrTraitMFC_DLL<char, class AT
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImplBase<class ATL::`<br>`CStringT<char, class`<br>`StrTraitMFC_DLL<char, class ATL::`<br>`ChTraitsCRT<char>>>>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `FunctorImplBase<`<br>`class ATL::CStringT<`<br>`char, class`<br>`StrTraitMFC_DLL<`<br>`char, class ATL::`<br>`ChTraitsCRT<char>>`<br>`>>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f466f0` · subobject +0x0 · 3 slots
 
@@ -432,7 +432,7 @@ RTTI `FunctorImpl<class Scaleform::Render::Image *, class ParamList<class GFxIma
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImplBase<class Scaleform::`<br>`Render::Image *>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `FunctorImplBase<`<br>`class Scaleform::`<br>`Render::Image *>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f1e070` · subobject +0x0 · 3 slots
 
@@ -454,7 +454,7 @@ RTTI `FunctorImpl<int, class EmptyParam>` · TD `0x143a74f98` · 1 RTTI vftables
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImplBase<int>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `FunctorImplBase<`<br>`int>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e23ba8` · subobject +0x0 · 3 slots
 
@@ -476,7 +476,7 @@ RTTI `FunctorImpl<unsigned int, class ParamList<class ATL::CStringT<char, class 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImplBase<unsigned int>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `FunctorImplBase<`<br>`unsigned int>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ebb888` · subobject +0x0 · 3 slots
 
@@ -498,7 +498,7 @@ RTTI `FunctorImpl<unsigned long, class ParamList<unsigned long, class ParamList<
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImplBase<unsigned long>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `FunctorImplBase<`<br>`unsigned long>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142d339d8` · subobject +0x0 · 3 slots
 
@@ -520,7 +520,7 @@ RTTI `FunctorImpl<void, class EmptyParam>` · TD `0x143a69e88` · 1 RTTI vftable
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImplBase<void>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `FunctorImplBase<`<br>`void>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142dbfbc0` · subobject +0x0 · 3 slots
 
@@ -542,7 +542,7 @@ RTTI `FunctorImpl<void, class ParamList<class ATL::CStringT<char, class StrTrait
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImplBase<void>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `FunctorImplBase<`<br>`void>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e12268` · subobject +0x0 · 3 slots
 
@@ -564,7 +564,7 @@ RTTI `FunctorImpl<void, class ParamList<class ATL::CStringT<char, class StrTrait
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImplBase<void>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `FunctorImplBase<`<br>`void>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f46830` · subobject +0x0 · 3 slots
 
@@ -586,7 +586,7 @@ RTTI `FunctorImpl<void, class ParamList<int, class EmptyParam>>` · TD `0x143a9c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImplBase<void>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `FunctorImplBase<`<br>`void>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fe03a0` · subobject +0x0 · 3 slots
 
@@ -608,7 +608,7 @@ RTTI `FunctorImpl<void, class ParamList<void *, class EmptyParam>>` · TD `0x143
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImplBase<void>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `FunctorImplBase<`<br>`void>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ec2400` · subobject +0x0 · 3 slots
 
@@ -767,7 +767,7 @@ COL `0x143238180` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x14041e630` | `GameEventShutdownDesignersMarket::`<br>`~GameEventShutdownDesignersMarket` | - |
-| 1 | `0x14041db10` | `GameEventShutdownDesignersMarket::GetTypeName` | - |
+| 1 | `0x14041db10` | `GameEventShutdownDesignersMarket::`<br>`GetTypeName` | - |
 | 2 | `0x14041d780` | `GameEventShutdownNoParam::vfunc_2` | yes |
 | 3 | `0x1402e2190` | `GameEvent::vfunc_3` | yes |
 | 4 | `0x1402e21d0` | `GameEvent::vfunc_4` | yes |
@@ -798,7 +798,7 @@ COL `0x143238478` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x14041e6b0` | `GameEventShutdownEnchantScroll::~GameEventShutdownEnchantScroll` | - |
+| 0 | `0x14041e6b0` | `GameEventShutdownEnchantScroll::`<br>`~GameEventShutdownEnchantScroll` | - |
 | 1 | `0x14041dfc0` | `GameEventShutdownEnchantScroll::GetTypeName` | - |
 | 2 | `0x14041d540` | `GameEventShutdown::vfunc_2` | yes |
 | 3 | `0x1402e2190` | `GameEvent::vfunc_3` | yes |
@@ -831,7 +831,7 @@ COL `0x143238510` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x14041e6f0` | `GameEventShutdownItemSocketTarget::`<br>`~GameEventShutdownItemSocketTarget` | - |
-| 1 | `0x14041e0b0` | `GameEventShutdownItemSocketTarget::GetTypeName` | - |
+| 1 | `0x14041e0b0` | `GameEventShutdownItemSocketTarget::`<br>`GetTypeName` | - |
 | 2 | `0x14041d540` | `GameEventShutdown::vfunc_2` | yes |
 | 3 | `0x1402e2190` | `GameEvent::vfunc_3` | yes |
 | 4 | `0x1402e21d0` | `GameEvent::vfunc_4` | yes |
@@ -862,8 +862,8 @@ COL `0x1432385a8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x14041e730` | `GameEventShutdownItemSocketTargetGemStone::`<br>`~GameEventShutdownItemSocketTargetGemStone` | - |
-| 1 | `0x14041e1a0` | `GameEventShutdownItemSocketTargetGemStone::GetTypeName` | - |
+| 0 | `0x14041e730` | `GameEventShutdownItemSocketTargetGemStone:`<br>`:~GameEventShutdownItemSocketTargetGemStone` | - |
+| 1 | `0x14041e1a0` | `GameEventShutdownItemSocketTargetGemStone:`<br>`:GetTypeName` | - |
 | 2 | `0x14041d540` | `GameEventShutdown::vfunc_2` | yes |
 | 3 | `0x1402e2190` | `GameEvent::vfunc_3` | yes |
 | 4 | `0x1402e21d0` | `GameEvent::vfunc_4` | yes |
@@ -894,7 +894,7 @@ COL `0x143238348` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x14041e770` | `GameEventShutdownMastery::~GameEventShutdownMastery` | - |
+| 0 | `0x14041e770` | `GameEventShutdownMastery::`<br>`~GameEventShutdownMastery` | - |
 | 1 | `0x14041dde0` | `GameEventShutdownMastery::GetTypeName` | - |
 | 2 | `0x14041d540` | `GameEventShutdown::vfunc_2` | yes |
 | 3 | `0x1402e2190` | `GameEvent::vfunc_3` | yes |
@@ -926,7 +926,7 @@ COL `0x1432383e0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x14041e7b0` | `GameEventShutdownMasteryReward::~GameEventShutdownMasteryReward` | - |
+| 0 | `0x14041e7b0` | `GameEventShutdownMasteryReward::`<br>`~GameEventShutdownMasteryReward` | - |
 | 1 | `0x14041ded0` | `GameEventShutdownMasteryReward::GetTypeName` | - |
 | 2 | `0x14041d540` | `GameEventShutdown::vfunc_2` | yes |
 | 3 | `0x1402e2190` | `GameEvent::vfunc_3` | yes |
@@ -959,7 +959,7 @@ COL `0x143238218` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x14041e7f0` | `GameEventShutdownMusicScoreMarket::`<br>`~GameEventShutdownMusicScoreMarket` | - |
-| 1 | `0x14041dc00` | `GameEventShutdownMusicScoreMarket::GetTypeName` | - |
+| 1 | `0x14041dc00` | `GameEventShutdownMusicScoreMarket::`<br>`GetTypeName` | - |
 | 2 | `0x14041d780` | `GameEventShutdownNoParam::vfunc_2` | yes |
 | 3 | `0x1402e2190` | `GameEvent::vfunc_3` | yes |
 | 4 | `0x1402e21d0` | `GameEvent::vfunc_4` | yes |
@@ -990,7 +990,7 @@ COL `0x1432382b0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x14041e870` | `GameEventShutdownNpcTalk::~GameEventShutdownNpcTalk` | - |
+| 0 | `0x14041e870` | `GameEventShutdownNpcTalk::`<br>`~GameEventShutdownNpcTalk` | - |
 | 1 | `0x14041dcf0` | `GameEventShutdownNpcTalk::GetTypeName` | - |
 | 2 | `0x14041d540` | `GameEventShutdown::vfunc_2` | yes |
 | 3 | `0x1402e2190` | `GameEvent::vfunc_3` | yes |
@@ -1022,7 +1022,7 @@ COL `0x143238050` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x14041e8b0` | `GameEventShutdownShop::~GameEventShutdownShop` | - |
+| 0 | `0x14041e8b0` | `GameEventShutdownShop::`<br>`~GameEventShutdownShop` | - |
 | 1 | `0x14041d870` | `GameEventShutdownShop::GetTypeName` | - |
 | 2 | `0x14041d540` | `GameEventShutdown::vfunc_2` | yes |
 | 3 | `0x1402e2190` | `GameEvent::vfunc_3` | yes |
@@ -1043,7 +1043,7 @@ RTTI `GameRanking::Arcade` · TD `0x143a6dc98` · 1 RTTI vftables, 7 slots · fl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `GameRanking::IResponse` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `GameRanking::`<br>`IResponse` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `CPtred` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ddf2a8` · subobject +0x0 · 7 slots
@@ -1070,7 +1070,7 @@ RTTI `GameRanking::BossColosseum` · TD `0x143a6de10` · 1 RTTI vftables, 7 slot
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `GameRanking::IResponse` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `GameRanking::`<br>`IResponse` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `CPtred` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ddf468` · subobject +0x0 · 7 slots
@@ -1097,7 +1097,7 @@ RTTI `GameRanking::BossDamageAmount` · TD `0x143a6dd38` · 1 RTTI vftables, 7 s
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `GameRanking::IResponse` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `GameRanking::`<br>`IResponse` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `CPtred` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ddf368` · subobject +0x0 · 7 slots
@@ -1106,7 +1106,7 @@ COL `0x143261250` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140b44ef0` | `BossDamageAmount::GameRanking::~GameRanking` | - |
+| 0 | `0x140b44ef0` | `BossDamageAmount::GameRanking::`<br>`~GameRanking` | - |
 | 1 | `0x140b3bdd0` | `GameRanking::BossDamageAmount::Read` | - |
 | 2 | `0x140b4b690` | `GameRanking::IResponse::IsPercent` | - |
 | 3 | `0x140b49040` | `GameRanking::IResponse::GetRank` | - |
@@ -1124,7 +1124,7 @@ RTTI `GameRanking::BossDamageCount` · TD `0x143a6dcc8` · 1 RTTI vftables, 7 sl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `GameRanking::IResponse` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `GameRanking::`<br>`IResponse` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `CPtred` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ddf2e8` · subobject +0x0 · 7 slots
@@ -1151,7 +1151,7 @@ RTTI `GameRanking::BossDamageDate` · TD `0x143a6dd00` · 1 RTTI vftables, 7 slo
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `GameRanking::IResponse` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `GameRanking::`<br>`IResponse` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `CPtred` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ddf328` · subobject +0x0 · 7 slots
@@ -1178,7 +1178,7 @@ RTTI `GameRanking::BossKillCount` · TD `0x143a6dc30` · 1 RTTI vftables, 7 slot
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `GameRanking::IResponse` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `GameRanking::`<br>`IResponse` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `CPtred` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ddf228` · subobject +0x0 · 7 slots
@@ -1205,7 +1205,7 @@ RTTI `GameRanking::BossKillRecord` · TD `0x143a6dc60` · 1 RTTI vftables, 7 slo
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `GameRanking::IResponse` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `GameRanking::`<br>`IResponse` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `CPtred` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ddf268` · subobject +0x0 · 7 slots
@@ -1232,7 +1232,7 @@ RTTI `GameRanking::BossRumbleCount` · TD `0x143a6dd70` · 1 RTTI vftables, 7 sl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `GameRanking::IResponse` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `GameRanking::`<br>`IResponse` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `CPtred` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ddf3a8` · subobject +0x0 · 7 slots
@@ -1259,7 +1259,7 @@ RTTI `GameRanking::BossRumbleRecord` · TD `0x143a6dda8` · 1 RTTI vftables, 7 s
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `GameRanking::IResponse` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `GameRanking::`<br>`IResponse` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `CPtred` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ddf3e8` · subobject +0x0 · 7 slots
@@ -1268,7 +1268,7 @@ COL `0x143261360` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140b45230` | `BossRumbleRecord::GameRanking::~GameRanking` | - |
+| 0 | `0x140b45230` | `BossRumbleRecord::GameRanking::`<br>`~GameRanking` | - |
 | 1 | `0x140b3c8d0` | `GameRanking::BossRumbleRecord::Read` | - |
 | 2 | `0x140b4b690` | `GameRanking::IResponse::IsPercent` | - |
 | 3 | `0x140b49040` | `GameRanking::IResponse::GetRank` | - |
@@ -1286,7 +1286,7 @@ RTTI `GameRanking::DarkStream` · TD `0x143a6db68` · 1 RTTI vftables, 7 slots �
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `GameRanking::IResponse` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `GameRanking::`<br>`IResponse` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `CPtred` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ddf128` · subobject +0x0 · 7 slots
@@ -1313,7 +1313,7 @@ RTTI `GameRanking::GuildPvp` · TD `0x143a6dbc8` · 1 RTTI vftables, 7 slots · 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `GameRanking::IResponse` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `GameRanking::`<br>`IResponse` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `CPtred` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ddf1a8` · subobject +0x0 · 7 slots
@@ -1340,7 +1340,7 @@ RTTI `GameRanking::GuildTrophy` · TD `0x143a6db08` · 1 RTTI vftables, 7 slots 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `GameRanking::IResponse` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `GameRanking::`<br>`IResponse` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `CPtred` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ddf0a8` · subobject +0x0 · 7 slots
@@ -1367,7 +1367,7 @@ RTTI `GameRanking::UgcMapCommendation` · TD `0x143a6dbf8` · 1 RTTI vftables, 7
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `GameRanking::IResponse` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `GameRanking::`<br>`IResponse` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `CPtred` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ddf1e8` · subobject +0x0 · 7 slots
@@ -1376,7 +1376,7 @@ COL `0x143260f20` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140b45d70` | `UgcMapCommendation::GameRanking::~GameRanking` | - |
+| 0 | `0x140b45d70` | `UgcMapCommendation::GameRanking::`<br>`~GameRanking` | - |
 | 1 | `0x140b39930` | `GameRanking::UgcMapCommendation::Read` | - |
 | 2 | `0x140b4b690` | `GameRanking::IResponse::IsPercent` | - |
 | 3 | `0x140b49040` | `GameRanking::IResponse::GetRank` | - |
@@ -1394,7 +1394,7 @@ RTTI `GameRanking::UserPvp` · TD `0x143a6db98` · 1 RTTI vftables, 7 slots · f
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `GameRanking::IResponse` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `GameRanking::`<br>`IResponse` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `CPtred` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ddf168` · subobject +0x0 · 7 slots
@@ -1421,7 +1421,7 @@ RTTI `GameRanking::UserTrophy` · TD `0x143a6db38` · 1 RTTI vftables, 7 slots �
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `GameRanking::IResponse` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `GameRanking::`<br>`IResponse` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `CPtred` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ddf0e8` · subobject +0x0 · 7 slots
@@ -1448,7 +1448,7 @@ RTTI `GameRanking::WorldChampion` · TD `0x143a6dde0` · 1 RTTI vftables, 7 slot
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `GameRanking::IResponse` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `GameRanking::`<br>`IResponse` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `CPtred` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ddf428` · subobject +0x0 · 7 slots
@@ -1561,7 +1561,7 @@ COL `0x1432815c8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140f7b810` | `SaleParam::ItemSocketSystemPageBase::~ItemSocketSystemPageBase` | - |
+| 0 | `0x140f7b810` | `SaleParam::ItemSocketSystemPageBase::`<br>`~ItemSocketSystemPageBase` | - |
 
 ## ITooltip
 
@@ -1603,7 +1603,7 @@ COL `0x143236e28` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1403eb690` | `Reward::LongTermAttendGiftContext::~LongTermAttendGiftContext` | - |
+| 0 | `0x1403eb690` | `Reward::LongTermAttendGiftContext::`<br>`~LongTermAttendGiftContext` | - |
 
 ## MS2KFMFactory::ResponseData
 
@@ -1615,8 +1615,8 @@ RTTI `MS2KFMFactory::ResponseData` · TD `0x143a77240` · 1 RTTI vftables, 10 sl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egmAnimation::KFMFactory::`<br>`ResponseData` | 0 | -1 | 0 | 3 | 64 | - |
-| 2 | `efd::IAssetResponseData` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `egmAnimation::`<br>`KFMFactory::`<br>`ResponseData` | 0 | -1 | 0 | 3 | 64 | - |
+| 2 | `efd::`<br>`IAssetResponseData` | 0 | -1 | 0 | 2 | 64 | - |
 | 3 | `efd::IBase` | 0 | -1 | 0 | 1 | 64 | - |
 | 4 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
@@ -1634,7 +1634,7 @@ COL `0x143271dc8` · cdOffset 0
 | 5 | `0x140d94730` | `MS2KFMFactory::ResponseData::TypeCast` | - |
 | 6 | `0x140d94300` | `MS2KFMFactory::ResponseData::GetClassDesc` | - |
 | 7 | `0x1409f2f80` | `efd::IBase::GetClassID` | - |
-| 8 | `0x140d94160` | `ResponseData::MS2KFMFactory::~MS2KFMFactory` | - |
+| 8 | `0x140d94160` | `ResponseData::MS2KFMFactory::`<br>`~MS2KFMFactory` | - |
 | 9 | `0x140d900c0` | `MS2KFMFactory::ResponseData::LoadKFMTool` | - |
 
 ## MS2Renderer
@@ -1694,11 +1694,11 @@ COL `0x1432723e8` · cdOffset 0
 | 32 | `0x1427cf760` | `NiDX9Renderer::GetDefaultDepthStencilBuffer` | - |
 | 33 | `0x1427cf740` | `NiDX9Renderer::GetDefaultBackBuffer` | - |
 | 34 | `0x1427ce710` | `NiDX9Renderer::FindClosestPixelFormat` | - |
-| 35 | `0x1427ce560` | `NiDX9Renderer::FindClosestDepthStencilFormat` | - |
+| 35 | `0x1427ce560` | `NiDX9Renderer::`<br>`FindClosestDepthStencilFormat` | - |
 | 36 | `0x141d27100` | `NiRenderer::FindClosestDepthStencilFormat` | - |
-| 37 | `0x1427cfaa0` | `NiDX9Renderer::GetMaxBuffersPerRenderTargetGroup` | - |
-| 38 | `0x1427cfa80` | `NiDX9Renderer::GetIndependentBufferBitDepths` | - |
-| 39 | `0x1427d6660` | `NiDX9Renderer::UseLegacyPipelineAsDefaultMaterial` | - |
+| 37 | `0x1427cfaa0` | `NiDX9Renderer::`<br>`GetMaxBuffersPerRenderTargetGroup` | - |
+| 38 | `0x1427cfa80` | `NiDX9Renderer::`<br>`GetIndependentBufferBitDepths` | - |
+| 39 | `0x1427d6660` | `NiDX9Renderer::`<br>`UseLegacyPipelineAsDefaultMaterial` | - |
 | 40 | `0x141d265b0` | `NiRenderer::ApplyDefaultMaterial` | - |
 | 41 | `0x1427d2d00` | `NiDX9Renderer::PrecacheTexture` | - |
 | 42 | `0x1427d5c50` | `NiDX9Renderer::SetMipmapSkipLevel` | - |
@@ -1714,7 +1714,7 @@ COL `0x1432723e8` · cdOffset 0
 | 52 | `0x1427d53e0` | `NiDX9Renderer::SaveScreenShot` | - |
 | 53 | `0x1427ce330` | `NiDX9Renderer::FastCopy` | - |
 | 54 | `0x1427cb3a0` | `NiDX9Renderer::Copy` | - |
-| 55 | `0x141d26cb0` | `NiRenderer::CreateCompatibleDepthStencilBuffer` | - |
+| 55 | `0x141d26cb0` | `NiRenderer::`<br>`CreateCompatibleDepthStencilBuffer` | - |
 | 56 | `0x140d9d830` | `MS2Renderer::GetLeftRightSwap` | - |
 | 57 | `0x140d9daf0` | `MS2Renderer::SetLeftRightSwap` | - |
 | 58 | `0x140d9d870` | `MS2Renderer::GetMaxFogValue` | - |
@@ -1724,19 +1724,19 @@ COL `0x1432723e8` · cdOffset 0
 | 62 | `0x140d9da70` | `MS2Renderer::SetErrorShader` | - |
 | 63 | `0x1427d30d0` | `NiDX9Renderer::PushProfileMarker` | - |
 | 64 | `0x1427d2b60` | `NiDX9Renderer::PopProfileMarker` | - |
-| 65 | `0x1427cc8f0` | `NiDX9Renderer::CreateWindowRenderTargetGroup` | - |
-| 66 | `0x1427d4740` | `NiDX9Renderer::RecreateWindowRenderTargetGroup` | - |
-| 67 | `0x1427d4c20` | `NiDX9Renderer::ReleaseWindowRenderTargetGroup` | - |
+| 65 | `0x1427cc8f0` | `NiDX9Renderer::`<br>`CreateWindowRenderTargetGroup` | - |
+| 66 | `0x1427d4740` | `NiDX9Renderer::`<br>`RecreateWindowRenderTargetGroup` | - |
+| 67 | `0x1427d4c20` | `NiDX9Renderer::`<br>`ReleaseWindowRenderTargetGroup` | - |
 | 68 | `0x1427d0280` | `NiDX9Renderer::GetWindowRenderTargetGroup` | - |
 | 69 | `0x140d9d8c0` | `MS2Renderer::PreloadTexture` | - |
-| 70 | `0x1427cc5f0` | `NiDX9Renderer::CreateSourceTextureRendererData` | - |
-| 71 | `0x1427cc490` | `NiDX9Renderer::CreateRenderedTextureRendererData` | - |
-| 72 | `0x1427cc4f0` | `NiDX9Renderer::CreateSourceCubeMapRendererData` | - |
-| 73 | `0x1427cc430` | `NiDX9Renderer::CreateRenderedCubeMapRendererData` | - |
-| 74 | `0x1427cb8e0` | `NiDX9Renderer::CreateDynamicTextureRendererData` | - |
+| 70 | `0x1427cc5f0` | `NiDX9Renderer::`<br>`CreateSourceTextureRendererData` | - |
+| 71 | `0x1427cc490` | `NiDX9Renderer::`<br>`CreateRenderedTextureRendererData` | - |
+| 72 | `0x1427cc4f0` | `NiDX9Renderer::`<br>`CreateSourceCubeMapRendererData` | - |
+| 73 | `0x1427cc430` | `NiDX9Renderer::`<br>`CreateRenderedCubeMapRendererData` | - |
+| 74 | `0x1427cb8e0` | `NiDX9Renderer::`<br>`CreateDynamicTextureRendererData` | - |
 | 75 | `0x1427cb9f0` | `NiDX9Renderer::CreatePaletteRendererData` | - |
-| 76 | `0x1427cb730` | `NiDX9Renderer::CreateDepthStencilRendererData` | - |
-| 77 | `0x141d26d20` | `NiRenderer::CreateResolvableDepthStencilBuffer` | - |
+| 76 | `0x1427cb730` | `NiDX9Renderer::`<br>`CreateDepthStencilRendererData` | - |
+| 77 | `0x141d26d20` | `NiRenderer::`<br>`CreateResolvableDepthStencilBuffer` | - |
 | 78 | `0x1427d2350` | `NiDX9Renderer::LockDynamicTexture` | - |
 | 79 | `0x1427d6500` | `NiDX9Renderer::UnLockDynamicTexture` | - |
 | 80 | `0x140d9d4c0` | `MS2Renderer::GetFragmentShader` | - |
@@ -1754,7 +1754,7 @@ COL `0x1432723e8` · cdOffset 0
 | 92 | `0x1427cd920` | `NiDX9Renderer::Do_SetCameraData` | - |
 | 93 | `0x1427cdea0` | `NiDX9Renderer::Do_SetScreenSpaceCameraData` | - |
 | 94 | `0x1427cd780` | `NiDX9Renderer::Do_GetCameraData` | - |
-| 95 | `0x1427ccf90` | `NiDX9Renderer::Do_BeginUsingRenderTargetGroup` | - |
+| 95 | `0x1427ccf90` | `NiDX9Renderer::`<br>`Do_BeginUsingRenderTargetGroup` | - |
 | 96 | `0x1427cd5a0` | `NiDX9Renderer::Do_EndUsingRenderTargetGroup` | - |
 | 97 | `0x140d9d3e0` | `MS2Renderer::Do_RenderMesh` | - |
 | 98 | `0x1427d5200` | `NiDX9Renderer::RemoveRenderedCubeMapData` | - |
@@ -1780,11 +1780,11 @@ RTTI `NotifyBinding` · TD `0x143aa0c00` · 1 RTTI vftables, 2 slots · flags: r
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `NotifyHandler` | 0 | -1 | 0 | 5 | 64 | - |
-| 2 | `Scaleform::GFx::FunctionHandler` | 0 | -1 | 0 | 4 | 64 | - |
-| 3 | `Scaleform::RefCountBase<class`<br>`Scaleform::GFx::FunctionHandler,`<br>`2>` | 0 | -1 | 0 | 3 | 64 | - |
-| 4 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
-| 5 | `Scaleform::RefCountImpl` | 0 | -1 | 0 | 1 | 64 | - |
-| 6 | `Scaleform::RefCountImplCore` | 0 | -1 | 0 | 0 | 64 | - |
+| 2 | `Scaleform::GFx::`<br>`FunctionHandler` | 0 | -1 | 0 | 4 | 64 | - |
+| 3 | `Scaleform::`<br>`RefCountBase<class`<br>`Scaleform::GFx::`<br>`FunctionHandler, 2>` | 0 | -1 | 0 | 3 | 64 | - |
+| 4 | `Scaleform::`<br>`RefCountBaseStatImpl<`<br>`class Scaleform::`<br>`RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
+| 5 | `Scaleform::`<br>`RefCountImpl` | 0 | -1 | 0 | 1 | 64 | - |
+| 6 | `Scaleform::`<br>`RefCountImplCore` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x14311b378` · subobject +0x0 · 2 slots
 
@@ -1858,11 +1858,11 @@ RTTI `NotifyDragSlot` · TD `0x143aa0c28` · 1 RTTI vftables, 2 slots · flags: 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `NotifyHandler` | 0 | -1 | 0 | 5 | 64 | - |
-| 2 | `Scaleform::GFx::FunctionHandler` | 0 | -1 | 0 | 4 | 64 | - |
-| 3 | `Scaleform::RefCountBase<class`<br>`Scaleform::GFx::FunctionHandler,`<br>`2>` | 0 | -1 | 0 | 3 | 64 | - |
-| 4 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
-| 5 | `Scaleform::RefCountImpl` | 0 | -1 | 0 | 1 | 64 | - |
-| 6 | `Scaleform::RefCountImplCore` | 0 | -1 | 0 | 0 | 64 | - |
+| 2 | `Scaleform::GFx::`<br>`FunctionHandler` | 0 | -1 | 0 | 4 | 64 | - |
+| 3 | `Scaleform::`<br>`RefCountBase<class`<br>`Scaleform::GFx::`<br>`FunctionHandler, 2>` | 0 | -1 | 0 | 3 | 64 | - |
+| 4 | `Scaleform::`<br>`RefCountBaseStatImpl<`<br>`class Scaleform::`<br>`RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
+| 5 | `Scaleform::`<br>`RefCountImpl` | 0 | -1 | 0 | 1 | 64 | - |
+| 6 | `Scaleform::`<br>`RefCountImplCore` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x14311b578` · subobject +0x0 · 2 slots
 
@@ -1883,11 +1883,11 @@ RTTI `NotifyHandler` · TD `0x143aa0bd8` · 1 RTTI vftables, 2 slots · flags: r
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Scaleform::GFx::FunctionHandler` | 0 | -1 | 0 | 4 | 64 | - |
-| 2 | `Scaleform::RefCountBase<class`<br>`Scaleform::GFx::FunctionHandler,`<br>`2>` | 0 | -1 | 0 | 3 | 64 | - |
-| 3 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
-| 4 | `Scaleform::RefCountImpl` | 0 | -1 | 0 | 1 | 64 | - |
-| 5 | `Scaleform::RefCountImplCore` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Scaleform::GFx::`<br>`FunctionHandler` | 0 | -1 | 0 | 4 | 64 | - |
+| 2 | `Scaleform::`<br>`RefCountBase<class`<br>`Scaleform::GFx::`<br>`FunctionHandler, 2>` | 0 | -1 | 0 | 3 | 64 | - |
+| 3 | `Scaleform::`<br>`RefCountBaseStatImpl<`<br>`class Scaleform::`<br>`RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
+| 4 | `Scaleform::`<br>`RefCountImpl` | 0 | -1 | 0 | 1 | 64 | - |
+| 5 | `Scaleform::`<br>`RefCountImplCore` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x14311b2b8` · subobject +0x0 · 2 slots
 
@@ -1909,11 +1909,11 @@ RTTI `NotifySwfEntity` · TD `0x143aa0c50` · 1 RTTI vftables, 2 slots · flags:
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `NotifyHandler` | 0 | -1 | 0 | 5 | 64 | - |
-| 2 | `Scaleform::GFx::FunctionHandler` | 0 | -1 | 0 | 4 | 64 | - |
-| 3 | `Scaleform::RefCountBase<class`<br>`Scaleform::GFx::FunctionHandler,`<br>`2>` | 0 | -1 | 0 | 3 | 64 | - |
-| 4 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
-| 5 | `Scaleform::RefCountImpl` | 0 | -1 | 0 | 1 | 64 | - |
-| 6 | `Scaleform::RefCountImplCore` | 0 | -1 | 0 | 0 | 64 | - |
+| 2 | `Scaleform::GFx::`<br>`FunctionHandler` | 0 | -1 | 0 | 4 | 64 | - |
+| 3 | `Scaleform::`<br>`RefCountBase<class`<br>`Scaleform::GFx::`<br>`FunctionHandler, 2>` | 0 | -1 | 0 | 3 | 64 | - |
+| 4 | `Scaleform::`<br>`RefCountBaseStatImpl<`<br>`class Scaleform::`<br>`RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
+| 5 | `Scaleform::`<br>`RefCountImpl` | 0 | -1 | 0 | 1 | 64 | - |
+| 6 | `Scaleform::`<br>`RefCountImplCore` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x14311b628` · subobject +0x0 · 2 slots
 
@@ -2211,7 +2211,7 @@ COL `0x1432474c8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1407432b0` | `TrialResult::LogContext::Probability::~Probability` | - |
+| 0 | `0x1407432b0` | `TrialResult::LogContext::Probability::`<br>`~Probability` | - |
 
 ## RpsContext::RewardData
 
@@ -2319,7 +2319,7 @@ COL `0x1432a0cc8` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x14151e270` | `ServiceUpdate::~ServiceUpdate` | - |
-| 1 | `0x1414bc680` | `NiVisualTracker::GraphCallbackObject::TakeSample` | - |
+| 1 | `0x1414bc680` | `NiVisualTracker::GraphCallbackObject::`<br>`TakeSample` | - |
 | 2 | `0x14151e930` | `ServiceUpdate::TakeSample` | - |
 
 ## ServiceUpdate<class ecrPhysX::PropService>
@@ -2342,7 +2342,7 @@ COL `0x1432a0dd8` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x14151e330` | `ServiceUpdate::~ServiceUpdate` | - |
-| 1 | `0x1414bc680` | `NiVisualTracker::GraphCallbackObject::TakeSample` | - |
+| 1 | `0x1414bc680` | `NiVisualTracker::GraphCallbackObject::`<br>`TakeSample` | - |
 | 2 | `0x14151e9b0` | `ServiceUpdate::TakeSample` | - |
 
 ## ServiceUpdate<class egfPhysX::SceneService>
@@ -2365,7 +2365,7 @@ COL `0x1432a0e60` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x14151e390` | `ServiceUpdate::~ServiceUpdate` | - |
-| 1 | `0x1414bc680` | `NiVisualTracker::GraphCallbackObject::TakeSample` | - |
+| 1 | `0x1414bc680` | `NiVisualTracker::GraphCallbackObject::`<br>`TakeSample` | - |
 | 2 | `0x14151e9f0` | `ServiceUpdate::TakeSample` | - |
 
 ## ServiceUpdate<class GFxService>
@@ -2388,7 +2388,7 @@ COL `0x1432a0d50` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x14151e2d0` | `ServiceUpdate::~ServiceUpdate` | - |
-| 1 | `0x1414bc680` | `NiVisualTracker::GraphCallbackObject::TakeSample` | - |
+| 1 | `0x1414bc680` | `NiVisualTracker::GraphCallbackObject::`<br>`TakeSample` | - |
 | 2 | `0x14151e970` | `ServiceUpdate::TakeSample` | - |
 
 ## ServiceUpdate<class WorldService>
@@ -2411,7 +2411,7 @@ COL `0x1432a0c40` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x14151e3f0` | `ServiceUpdate::~ServiceUpdate` | - |
-| 1 | `0x1414bc680` | `NiVisualTracker::GraphCallbackObject::TakeSample` | - |
+| 1 | `0x1414bc680` | `NiVisualTracker::GraphCallbackObject::`<br>`TakeSample` | - |
 | 2 | `0x14151ea30` | `ServiceUpdate::TakeSample` | - |
 
 ## SingletonClass<class GFxManager>
@@ -2500,7 +2500,7 @@ COL `0x143236aa8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1403eb6d0` | `Reward::StampEventContext::~StampEventContext` | - |
+| 0 | `0x1403eb6d0` | `Reward::StampEventContext::`<br>`~StampEventContext` | - |
 
 ## StampEventContext::Stamp
 
@@ -2520,7 +2520,7 @@ COL `0x143236a28` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1403eb8d0` | `Stamp::StampEventContext::~StampEventContext` | - |
+| 0 | `0x1403eb8d0` | `Stamp::StampEventContext::`<br>`~StampEventContext` | - |
 
 ## StringXmlProc<enum IndividualArenaStringId>
 
@@ -2576,7 +2576,7 @@ RTTI `TabContentsPetInfo::EquipSlot` · TD `0x143a73ee0` · 2 RTTI vftables, 27 
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `MS2DragSlot` | 0 | -1 | 0 | 5 | 64 | - |
 | 2 | `DragSlot` | 0 | -1 | 0 | 4 | 64 | - |
-| 3 | `NotifyContext::BindData` | 0 | -1 | 0 | 2 | 64 | - |
+| 3 | `NotifyContext::`<br>`BindData` | 0 | -1 | 0 | 2 | 64 | - |
 | 4 | `NiRefObject` | 0 | -1 | 0 | 1 | 64 | - |
 | 5 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 | 6 | `ITooltip` | 120 | -1 | 0 | 0 | 64 | - |
@@ -2587,9 +2587,9 @@ COL `0x14326bdd0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140cbe9a0` | `EquipSlot::TabContentsPetInfo::~TabContentsPetInfo` | - |
+| 0 | `0x140cbe9a0` | `EquipSlot::TabContentsPetInfo::`<br>`~TabContentsPetInfo` | - |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
-| 2 | `0x140cbeda0` | `TabContentsPetInfo::EquipSlot::GetClassDesc` | - |
+| 2 | `0x140cbeda0` | `TabContentsPetInfo::EquipSlot::`<br>`GetClassDesc` | - |
 | 3 | `0x140cbf250` | `TabContentsPetInfo::EquipSlot::TypeCast` | - |
 | 4 | `0x140cbf2a0` | `TabContentsPetInfo::EquipSlot::TypeCast` | - |
 | 5 | `0x1422cc4c0` | `DragSlot::vfunc_5` | - |
@@ -2633,7 +2633,7 @@ RTTI `TabContentsPetInfo::EquipSlotBag` · TD `0x143a73f18` · 1 RTTI vftables, 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `DragSlotBag` | 0 | -1 | 0 | 3 | 64 | - |
-| 2 | `NotifyContext::BindData` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `NotifyContext::`<br>`BindData` | 0 | -1 | 0 | 2 | 64 | - |
 | 3 | `NiRefObject` | 0 | -1 | 0 | 1 | 64 | - |
 | 4 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
@@ -2643,11 +2643,11 @@ COL `0x14326bea0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140cbea00` | `EquipSlotBag::TabContentsPetInfo::~TabContentsPetInfo` | - |
+| 0 | `0x140cbea00` | `EquipSlotBag::TabContentsPetInfo::`<br>`~TabContentsPetInfo` | - |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
-| 2 | `0x140cbedb0` | `TabContentsPetInfo::EquipSlotBag::GetClassDesc` | - |
-| 3 | `0x140cbf2f0` | `TabContentsPetInfo::EquipSlotBag::TypeCast` | - |
-| 4 | `0x140cbf340` | `TabContentsPetInfo::EquipSlotBag::TypeCast` | - |
+| 2 | `0x140cbedb0` | `TabContentsPetInfo::EquipSlotBag::`<br>`GetClassDesc` | - |
+| 3 | `0x140cbf2f0` | `TabContentsPetInfo::EquipSlotBag::`<br>`TypeCast` | - |
+| 4 | `0x140cbf340` | `TabContentsPetInfo::EquipSlotBag::`<br>`TypeCast` | - |
 | 5 | `0x1422c8d60` | `NotifyContext::BindData::vfunc_5` | - |
 | 6 | `0x1422c8d70` | `NotifyContext::BindData::vfunc_6` | - |
 | 7 | `0x1422c8d90` | `NotifyContext::BindData::vfunc_7` | - |
@@ -2658,8 +2658,8 @@ COL `0x14326bea0` · cdOffset 0
 | 12 | `0x1422cce30` | `DragSlotBag::vfunc_12` | - |
 | 13 | `0x1422ccf10` | `DragSlotBag::vfunc_13` | - |
 | 14 | `0x1422ccf60` | `DragSlotBag::vfunc_14` | - |
-| 15 | `0x140cbcd20` | `TabContentsPetInfo::EquipSlotBag::vfunc_15` | - |
-| 16 | `0x140cbcde0` | `TabContentsPetInfo::EquipSlotBag::vfunc_16` | - |
+| 15 | `0x140cbcd20` | `TabContentsPetInfo::EquipSlotBag::`<br>`vfunc_15` | - |
+| 16 | `0x140cbcde0` | `TabContentsPetInfo::EquipSlotBag::`<br>`vfunc_16` | - |
 
 ## TCircleList<class efd::SmartPointer<class NiAVObject>>
 
@@ -2686,7 +2686,7 @@ RTTI `TExpInterpolator<class CameraData>` · TD `0x143a84600` · 1 RTTI vftables
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `TInterpolator<class CameraData>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `TInterpolator<class`<br>`CameraData>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ec38e8` · subobject +0x0 · 4 slots
 
@@ -2717,7 +2717,7 @@ COL `0x143236b28` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1403eb610` | `QuestContext::TimeRunEventContext::~TimeRunEventContext` | - |
+| 0 | `0x1403eb610` | `QuestContext::TimeRunEventContext::`<br>`~TimeRunEventContext` | - |
 
 ## TInterpolator<class CameraData>
 
@@ -2763,7 +2763,7 @@ RTTI `TLinearInterpolator<class CameraData>` · TD `0x143a84588` · 1 RTTI vftab
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `TInterpolator<class CameraData>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `TInterpolator<class`<br>`CameraData>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ec3898` · subobject +0x0 · 4 slots
 
@@ -2786,7 +2786,7 @@ RTTI `TLinearInterpolator<float>` · TD `0x143a68fa0` · 1 RTTI vftables, 4 slot
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `TInterpolator<float>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `TInterpolator<`<br>`float>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142db4320` · subobject +0x0 · 4 slots
 
@@ -2809,7 +2809,7 @@ RTTI `TLogInterpolator<class CameraData>` · TD `0x143a845c8` · 1 RTTI vftables
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `TInterpolator<class CameraData>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `TInterpolator<class`<br>`CameraData>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ec38c0` · subobject +0x0 · 4 slots
 

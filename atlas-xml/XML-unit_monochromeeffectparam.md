@@ -14,5 +14,5 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `saturationMin` | `float` | `m_fSaturationMin` |  |  | `vfunc_1` 0x141487730 | 41 |
-| `saturationMax` | `float` | `m_fSaturationMax` |  |  | `vfunc_1` 0x141487730 | 42 |
+| `saturationMin` | `float` | `m_fSaturationMin` |  |  | `vfunc_1`<br>0x141487730 | 41 |
+| `saturationMax` | `float` | `m_fSaturationMax` |  |  | `vfunc_1`<br>0x141487730 | 42 |

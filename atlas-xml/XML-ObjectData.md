@@ -20,6 +20,6 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `int` | `nId` |  |  | `LoadDisplays` 0x14070c800 | 103 |
-| `actionkey` | `CString` | `m_strActionKey` | `(empty)` |  | `LoadDisplays` 0x14070c800 | 104 |
-| `ui` | `CString` | `m_strUi` | `(empty)` |  | `LoadDisplays` 0x14070c800 | 105 |
+| `id` | `int` | `nId` |  |  | `LoadDisplays`<br>0x14070c800 | 103 |
+| `actionkey` | `CString` | `m_strActionKey` | `(empty)` |  | `LoadDisplays`<br>0x14070c800 | 104 |
+| `ui` | `CString` | `m_strUi` | `(empty)` |  | `LoadDisplays`<br>0x14070c800 | 105 |

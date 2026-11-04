@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `SeasonReward_mapleSurvival.xml` |
 | Source unit | `src/ms2/commonfiles/seasondatatable.cpp` |
-| Loader | `ReadRewards` (0x140793990) in `src/ms2/commonfiles/seasondatatable.cpp` |
+| Loader | `ReadRewards` (0x140793990) in `src/ms2/commonfiles/`<br>`seasondatatable.cpp` |
 | Category | common |
 | Attributes | 9 (0 partial) |
 

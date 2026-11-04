@@ -14,4 +14,4 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `code` | `int` | `nCode` |  |  | `FUN_14076a1e0` 0x14076a1e0 | 86 |
+| `code` | `int` | `nCode` |  |  | `FUN_14076a1e0`<br>0x14076a1e0 | 86 |

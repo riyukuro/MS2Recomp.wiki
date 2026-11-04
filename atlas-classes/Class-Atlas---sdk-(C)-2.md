@@ -14,18 +14,18 @@ RTTI `CryptoPP::DL_SignerImpl<struct CryptoPP::DL_SignatureSchemeOptions<class C
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::DL_ObjectImpl<class`<br>`CryptoPP::DL_SignerBase<class`<br>`CryptoPP::Integer>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<class`<br>`CryptoPP::DL_SS<struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_GDSA<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA1, int>,`<br>`struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_GDSA<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA1>, class`<br>`CryptoPP::DL_PrivateKey_GFP<class`<br>`CryptoPP::DL_GroupParameters_GFP>`<br>`>` | 0 | -1 | 0 | 11 | 64 | - |
-| 2 | `CryptoPP::DL_ObjectImplBase<class`<br>`CryptoPP::DL_SignerBase<class`<br>`CryptoPP::Integer>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<class`<br>`CryptoPP::DL_SS<struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_GDSA<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA1, int>,`<br>`struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_GDSA<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA1>, class`<br>`CryptoPP::DL_PrivateKey_GFP<class`<br>`CryptoPP::DL_GroupParameters_GFP>`<br>`>` | 0 | -1 | 0 | 10 | 64 | - |
-| 3 | `CryptoPP::AlgorithmImpl<class`<br>`CryptoPP::DL_SignerBase<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::DL_SS<struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_GDSA<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA1, int>>` | 0 | -1 | 0 | 9 | 64 | - |
-| 4 | `CryptoPP::DL_SignerBase<class`<br>`CryptoPP::Integer>` | 0 | -1 | 0 | 8 | 64 | - |
-| 5 | `CryptoPP::DL_SignatureSchemeBase<`<br>`class CryptoPP::PK_Signer, class`<br>`CryptoPP::DL_PrivateKey<class`<br>`CryptoPP::Integer>>` | 0 | -1 | 0 | 7 | 64 | - |
-| 6 | `CryptoPP::PK_Signer` | 0 | -1 | 0 | 5 | 64 | - |
-| 7 | `CryptoPP::PK_SignatureScheme` | 0 | -1 | 0 | 0 | 64 | - |
-| 8 | `CryptoPP::PrivateKeyAlgorithm` | 8 | -1 | 0 | 3 | 64 | - |
-| 9 | `CryptoPP::AsymmetricAlgorithm` | 8 | -1 | 0 | 2 | 64 | - |
-| 10 | `CryptoPP::Algorithm` | 8 | -1 | 0 | 1 | 64 | - |
+| 1 | `CryptoPP::`<br>`DL_ObjectImpl<`<br>`class CryptoPP::`<br>`DL_SignerBase<`<br>`class CryptoPP::`<br>`Integer>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<`<br>`class CryptoPP::`<br>`DL_SS<struct`<br>`CryptoPP::`<br>`DL_SignatureKeys_GFP,`<br>`class CryptoPP::`<br>`DL_Algorithm_GDSA<`<br>`class CryptoPP::`<br>`Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEn`<br>`codingMethod_DSA,`<br>`class CryptoPP::`<br>`SHA1, int>, struct`<br>`CryptoPP::`<br>`DL_SignatureKeys_GFP,`<br>`class CryptoPP::`<br>`DL_Algorithm_GDSA<`<br>`class CryptoPP::`<br>`Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEn`<br>`codingMethod_DSA,`<br>`class CryptoPP::`<br>`SHA1>, class`<br>`CryptoPP::`<br>`DL_PrivateKey_GFP<`<br>`class CryptoPP::`<br>`DL_GroupParameters_GFP>`<br>`>` | 0 | -1 | 0 | 11 | 64 | - |
+| 2 | `CryptoPP::`<br>`DL_ObjectImplBase<`<br>`class CryptoPP::`<br>`DL_SignerBase<`<br>`class CryptoPP::`<br>`Integer>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<`<br>`class CryptoPP::`<br>`DL_SS<struct`<br>`CryptoPP::`<br>`DL_SignatureKeys_GFP,`<br>`class CryptoPP::`<br>`DL_Algorithm_GDSA<`<br>`class CryptoPP::`<br>`Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEn`<br>`codingMethod_DSA,`<br>`class CryptoPP::`<br>`SHA1, int>, struct`<br>`CryptoPP::`<br>`DL_SignatureKeys_GFP,`<br>`class CryptoPP::`<br>`DL_Algorithm_GDSA<`<br>`class CryptoPP::`<br>`Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEn`<br>`codingMethod_DSA,`<br>`class CryptoPP::`<br>`SHA1>, class`<br>`CryptoPP::`<br>`DL_PrivateKey_GFP<`<br>`class CryptoPP::`<br>`DL_GroupParameters_GFP>`<br>`>` | 0 | -1 | 0 | 10 | 64 | - |
+| 3 | `CryptoPP::`<br>`AlgorithmImpl<`<br>`class CryptoPP::`<br>`DL_SignerBase<`<br>`class CryptoPP::`<br>`Integer>, class`<br>`CryptoPP::DL_SS<`<br>`struct CryptoPP::`<br>`DL_SignatureKeys_GFP,`<br>`class CryptoPP::`<br>`DL_Algorithm_GDSA<`<br>`class CryptoPP::`<br>`Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEn`<br>`codingMethod_DSA,`<br>`class CryptoPP::`<br>`SHA1, int>>` | 0 | -1 | 0 | 9 | 64 | - |
+| 4 | `CryptoPP::`<br>`DL_SignerBase<`<br>`class CryptoPP::`<br>`Integer>` | 0 | -1 | 0 | 8 | 64 | - |
+| 5 | `CryptoPP::`<br>`DL_SignatureSchemeBase<`<br>`class CryptoPP::`<br>`PK_Signer, class`<br>`CryptoPP::`<br>`DL_PrivateKey<`<br>`class CryptoPP::`<br>`Integer>>` | 0 | -1 | 0 | 7 | 64 | - |
+| 6 | `CryptoPP::`<br>`PK_Signer` | 0 | -1 | 0 | 5 | 64 | - |
+| 7 | `CryptoPP::`<br>`PK_SignatureScheme` | 0 | -1 | 0 | 0 | 64 | - |
+| 8 | `CryptoPP::`<br>`PrivateKeyAlgorithm` | 8 | -1 | 0 | 3 | 64 | - |
+| 9 | `CryptoPP::`<br>`AsymmetricAlgorithm` | 8 | -1 | 0 | 2 | 64 | - |
+| 10 | `CryptoPP::`<br>`Algorithm` | 8 | -1 | 0 | 1 | 64 | - |
 | 11 | `CryptoPP::Clonable` | 8 | -1 | 0 | 0 | 64 | - |
-| 12 | `CryptoPP::DL_Base<class CryptoPP:`<br>`:DL_PrivateKey<class CryptoPP::`<br>`Integer>>` | 16 | -1 | 0 | 0 | 64 | - |
+| 12 | `CryptoPP::DL_Base<`<br>`class CryptoPP::`<br>`DL_PrivateKey<`<br>`class CryptoPP::`<br>`Integer>>` | 16 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x14312f780` · subobject +0x0 · 19 slots
 
@@ -86,18 +86,18 @@ RTTI `CryptoPP::DL_SignerImpl<struct CryptoPP::DL_SignatureSchemeOptions<class C
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::DL_ObjectImpl<class`<br>`CryptoPP::DL_SignerBase<class`<br>`CryptoPP::Integer>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<class`<br>`CryptoPP::DL_SS<struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_NR<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_NR,`<br>`class CryptoPP::SHA1, int>,`<br>`struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_NR<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_NR,`<br>`class CryptoPP::SHA1>, class`<br>`CryptoPP::DL_PrivateKey_GFP<class`<br>`CryptoPP::DL_GroupParameters_GFP>`<br>`>` | 0 | -1 | 0 | 11 | 64 | - |
-| 2 | `CryptoPP::DL_ObjectImplBase<class`<br>`CryptoPP::DL_SignerBase<class`<br>`CryptoPP::Integer>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<class`<br>`CryptoPP::DL_SS<struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_NR<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_NR,`<br>`class CryptoPP::SHA1, int>,`<br>`struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_NR<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_NR,`<br>`class CryptoPP::SHA1>, class`<br>`CryptoPP::DL_PrivateKey_GFP<class`<br>`CryptoPP::DL_GroupParameters_GFP>`<br>`>` | 0 | -1 | 0 | 10 | 64 | - |
-| 3 | `CryptoPP::AlgorithmImpl<class`<br>`CryptoPP::DL_SignerBase<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::DL_SS<struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_NR<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_NR,`<br>`class CryptoPP::SHA1, int>>` | 0 | -1 | 0 | 9 | 64 | - |
-| 4 | `CryptoPP::DL_SignerBase<class`<br>`CryptoPP::Integer>` | 0 | -1 | 0 | 8 | 64 | - |
-| 5 | `CryptoPP::DL_SignatureSchemeBase<`<br>`class CryptoPP::PK_Signer, class`<br>`CryptoPP::DL_PrivateKey<class`<br>`CryptoPP::Integer>>` | 0 | -1 | 0 | 7 | 64 | - |
-| 6 | `CryptoPP::PK_Signer` | 0 | -1 | 0 | 5 | 64 | - |
-| 7 | `CryptoPP::PK_SignatureScheme` | 0 | -1 | 0 | 0 | 64 | - |
-| 8 | `CryptoPP::PrivateKeyAlgorithm` | 8 | -1 | 0 | 3 | 64 | - |
-| 9 | `CryptoPP::AsymmetricAlgorithm` | 8 | -1 | 0 | 2 | 64 | - |
-| 10 | `CryptoPP::Algorithm` | 8 | -1 | 0 | 1 | 64 | - |
+| 1 | `CryptoPP::`<br>`DL_ObjectImpl<`<br>`class CryptoPP::`<br>`DL_SignerBase<`<br>`class CryptoPP::`<br>`Integer>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<`<br>`class CryptoPP::`<br>`DL_SS<struct`<br>`CryptoPP::`<br>`DL_SignatureKeys_GFP,`<br>`class CryptoPP::`<br>`DL_Algorithm_NR<`<br>`class CryptoPP::`<br>`Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEn`<br>`codingMethod_NR,`<br>`class CryptoPP::`<br>`SHA1, int>, struct`<br>`CryptoPP::`<br>`DL_SignatureKeys_GFP,`<br>`class CryptoPP::`<br>`DL_Algorithm_NR<`<br>`class CryptoPP::`<br>`Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEn`<br>`codingMethod_NR,`<br>`class CryptoPP::`<br>`SHA1>, class`<br>`CryptoPP::`<br>`DL_PrivateKey_GFP<`<br>`class CryptoPP::`<br>`DL_GroupParameters_GFP>`<br>`>` | 0 | -1 | 0 | 11 | 64 | - |
+| 2 | `CryptoPP::`<br>`DL_ObjectImplBase<`<br>`class CryptoPP::`<br>`DL_SignerBase<`<br>`class CryptoPP::`<br>`Integer>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<`<br>`class CryptoPP::`<br>`DL_SS<struct`<br>`CryptoPP::`<br>`DL_SignatureKeys_GFP,`<br>`class CryptoPP::`<br>`DL_Algorithm_NR<`<br>`class CryptoPP::`<br>`Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEn`<br>`codingMethod_NR,`<br>`class CryptoPP::`<br>`SHA1, int>, struct`<br>`CryptoPP::`<br>`DL_SignatureKeys_GFP,`<br>`class CryptoPP::`<br>`DL_Algorithm_NR<`<br>`class CryptoPP::`<br>`Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEn`<br>`codingMethod_NR,`<br>`class CryptoPP::`<br>`SHA1>, class`<br>`CryptoPP::`<br>`DL_PrivateKey_GFP<`<br>`class CryptoPP::`<br>`DL_GroupParameters_GFP>`<br>`>` | 0 | -1 | 0 | 10 | 64 | - |
+| 3 | `CryptoPP::`<br>`AlgorithmImpl<`<br>`class CryptoPP::`<br>`DL_SignerBase<`<br>`class CryptoPP::`<br>`Integer>, class`<br>`CryptoPP::DL_SS<`<br>`struct CryptoPP::`<br>`DL_SignatureKeys_GFP,`<br>`class CryptoPP::`<br>`DL_Algorithm_NR<`<br>`class CryptoPP::`<br>`Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEn`<br>`codingMethod_NR,`<br>`class CryptoPP::`<br>`SHA1, int>>` | 0 | -1 | 0 | 9 | 64 | - |
+| 4 | `CryptoPP::`<br>`DL_SignerBase<`<br>`class CryptoPP::`<br>`Integer>` | 0 | -1 | 0 | 8 | 64 | - |
+| 5 | `CryptoPP::`<br>`DL_SignatureSchemeBase<`<br>`class CryptoPP::`<br>`PK_Signer, class`<br>`CryptoPP::`<br>`DL_PrivateKey<`<br>`class CryptoPP::`<br>`Integer>>` | 0 | -1 | 0 | 7 | 64 | - |
+| 6 | `CryptoPP::`<br>`PK_Signer` | 0 | -1 | 0 | 5 | 64 | - |
+| 7 | `CryptoPP::`<br>`PK_SignatureScheme` | 0 | -1 | 0 | 0 | 64 | - |
+| 8 | `CryptoPP::`<br>`PrivateKeyAlgorithm` | 8 | -1 | 0 | 3 | 64 | - |
+| 9 | `CryptoPP::`<br>`AsymmetricAlgorithm` | 8 | -1 | 0 | 2 | 64 | - |
+| 10 | `CryptoPP::`<br>`Algorithm` | 8 | -1 | 0 | 1 | 64 | - |
 | 11 | `CryptoPP::Clonable` | 8 | -1 | 0 | 0 | 64 | - |
-| 12 | `CryptoPP::DL_Base<class CryptoPP:`<br>`:DL_PrivateKey<class CryptoPP::`<br>`Integer>>` | 16 | -1 | 0 | 0 | 64 | - |
+| 12 | `CryptoPP::DL_Base<`<br>`class CryptoPP::`<br>`DL_PrivateKey<`<br>`class CryptoPP::`<br>`Integer>>` | 16 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x14312f980` · subobject +0x0 · 19 slots
 
@@ -158,18 +158,18 @@ RTTI `CryptoPP::DL_SignerImpl<struct CryptoPP::DL_SignatureSchemeOptions<class C
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::DL_ObjectImpl<class`<br>`CryptoPP::DL_SignerBase<class`<br>`CryptoPP::Integer>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<class`<br>`CryptoPP::DSA2<class CryptoPP::`<br>`SHA1>, struct CryptoPP::`<br>`DL_Keys_DSA, class CryptoPP::`<br>`DL_Algorithm_GDSA<class CryptoPP:`<br>`:Integer>, class CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA1>, class`<br>`CryptoPP::`<br>`DL_PrivateKey_WithSignaturePairwi`<br>`seConsistencyTest<class CryptoPP:`<br>`:DL_PrivateKey_GFP<class`<br>`CryptoPP::DL_GroupParameters_DSA>`<br>`, class CryptoPP::DSA2<class`<br>`CryptoPP::SHA1>>>` | 0 | -1 | 0 | 11 | 64 | - |
-| 2 | `CryptoPP::DL_ObjectImplBase<class`<br>`CryptoPP::DL_SignerBase<class`<br>`CryptoPP::Integer>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<class`<br>`CryptoPP::DSA2<class CryptoPP::`<br>`SHA1>, struct CryptoPP::`<br>`DL_Keys_DSA, class CryptoPP::`<br>`DL_Algorithm_GDSA<class CryptoPP:`<br>`:Integer>, class CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA1>, class`<br>`CryptoPP::`<br>`DL_PrivateKey_WithSignaturePairwi`<br>`seConsistencyTest<class CryptoPP:`<br>`:DL_PrivateKey_GFP<class`<br>`CryptoPP::DL_GroupParameters_DSA>`<br>`, class CryptoPP::DSA2<class`<br>`CryptoPP::SHA1>>>` | 0 | -1 | 0 | 10 | 64 | - |
-| 3 | `CryptoPP::AlgorithmImpl<class`<br>`CryptoPP::DL_SignerBase<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::DSA2<class CryptoPP::`<br>`SHA1>>` | 0 | -1 | 0 | 9 | 64 | - |
-| 4 | `CryptoPP::DL_SignerBase<class`<br>`CryptoPP::Integer>` | 0 | -1 | 0 | 8 | 64 | - |
-| 5 | `CryptoPP::DL_SignatureSchemeBase<`<br>`class CryptoPP::PK_Signer, class`<br>`CryptoPP::DL_PrivateKey<class`<br>`CryptoPP::Integer>>` | 0 | -1 | 0 | 7 | 64 | - |
-| 6 | `CryptoPP::PK_Signer` | 0 | -1 | 0 | 5 | 64 | - |
-| 7 | `CryptoPP::PK_SignatureScheme` | 0 | -1 | 0 | 0 | 64 | - |
-| 8 | `CryptoPP::PrivateKeyAlgorithm` | 8 | -1 | 0 | 3 | 64 | - |
-| 9 | `CryptoPP::AsymmetricAlgorithm` | 8 | -1 | 0 | 2 | 64 | - |
-| 10 | `CryptoPP::Algorithm` | 8 | -1 | 0 | 1 | 64 | - |
+| 1 | `CryptoPP::`<br>`DL_ObjectImpl<`<br>`class CryptoPP::`<br>`DL_SignerBase<`<br>`class CryptoPP::`<br>`Integer>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<`<br>`class CryptoPP::`<br>`DSA2<class CryptoPP:`<br>`:SHA1>, struct`<br>`CryptoPP::`<br>`DL_Keys_DSA, class`<br>`CryptoPP::`<br>`DL_Algorithm_GDSA<`<br>`class CryptoPP::`<br>`Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEn`<br>`codingMethod_DSA,`<br>`class CryptoPP::`<br>`SHA1>, class`<br>`CryptoPP::`<br>`DL_PrivateKey_WithSig`<br>`naturePairwiseConsist`<br>`encyTest<class`<br>`CryptoPP::`<br>`DL_PrivateKey_GFP<`<br>`class CryptoPP::`<br>`DL_GroupParameters_DSA>`<br>`, class CryptoPP::`<br>`DSA2<class CryptoPP:`<br>`:SHA1>>>` | 0 | -1 | 0 | 11 | 64 | - |
+| 2 | `CryptoPP::`<br>`DL_ObjectImplBase<`<br>`class CryptoPP::`<br>`DL_SignerBase<`<br>`class CryptoPP::`<br>`Integer>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<`<br>`class CryptoPP::`<br>`DSA2<class CryptoPP:`<br>`:SHA1>, struct`<br>`CryptoPP::`<br>`DL_Keys_DSA, class`<br>`CryptoPP::`<br>`DL_Algorithm_GDSA<`<br>`class CryptoPP::`<br>`Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEn`<br>`codingMethod_DSA,`<br>`class CryptoPP::`<br>`SHA1>, class`<br>`CryptoPP::`<br>`DL_PrivateKey_WithSig`<br>`naturePairwiseConsist`<br>`encyTest<class`<br>`CryptoPP::`<br>`DL_PrivateKey_GFP<`<br>`class CryptoPP::`<br>`DL_GroupParameters_DSA>`<br>`, class CryptoPP::`<br>`DSA2<class CryptoPP:`<br>`:SHA1>>>` | 0 | -1 | 0 | 10 | 64 | - |
+| 3 | `CryptoPP::`<br>`AlgorithmImpl<`<br>`class CryptoPP::`<br>`DL_SignerBase<`<br>`class CryptoPP::`<br>`Integer>, class`<br>`CryptoPP::DSA2<`<br>`class CryptoPP::`<br>`SHA1>>` | 0 | -1 | 0 | 9 | 64 | - |
+| 4 | `CryptoPP::`<br>`DL_SignerBase<`<br>`class CryptoPP::`<br>`Integer>` | 0 | -1 | 0 | 8 | 64 | - |
+| 5 | `CryptoPP::`<br>`DL_SignatureSchemeBase<`<br>`class CryptoPP::`<br>`PK_Signer, class`<br>`CryptoPP::`<br>`DL_PrivateKey<`<br>`class CryptoPP::`<br>`Integer>>` | 0 | -1 | 0 | 7 | 64 | - |
+| 6 | `CryptoPP::`<br>`PK_Signer` | 0 | -1 | 0 | 5 | 64 | - |
+| 7 | `CryptoPP::`<br>`PK_SignatureScheme` | 0 | -1 | 0 | 0 | 64 | - |
+| 8 | `CryptoPP::`<br>`PrivateKeyAlgorithm` | 8 | -1 | 0 | 3 | 64 | - |
+| 9 | `CryptoPP::`<br>`AsymmetricAlgorithm` | 8 | -1 | 0 | 2 | 64 | - |
+| 10 | `CryptoPP::`<br>`Algorithm` | 8 | -1 | 0 | 1 | 64 | - |
 | 11 | `CryptoPP::Clonable` | 8 | -1 | 0 | 0 | 64 | - |
-| 12 | `CryptoPP::DL_Base<class CryptoPP:`<br>`:DL_PrivateKey<class CryptoPP::`<br>`Integer>>` | 16 | -1 | 0 | 0 | 64 | - |
+| 12 | `CryptoPP::DL_Base<`<br>`class CryptoPP::`<br>`DL_PrivateKey<`<br>`class CryptoPP::`<br>`Integer>>` | 16 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x14312b668` · subobject +0x0 · 19 slots
 
@@ -270,18 +270,18 @@ RTTI `CryptoPP::DL_VerifierImpl<struct CryptoPP::DL_SignatureSchemeOptions<class
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::DL_ObjectImpl<class`<br>`CryptoPP::DL_VerifierBase<struct`<br>`CryptoPP::EC2NPoint>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<class`<br>`CryptoPP::DL_SS<struct CryptoPP::`<br>`DL_Keys_ECDSA<class CryptoPP::`<br>`EC2N>, class CryptoPP::`<br>`DL_Algorithm_ECDSA<class`<br>`CryptoPP::EC2N>, class CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA256, int>,`<br>`struct CryptoPP::DL_Keys_ECDSA<`<br>`class CryptoPP::EC2N>, class`<br>`CryptoPP::DL_Algorithm_ECDSA<`<br>`class CryptoPP::EC2N>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA256>, class`<br>`CryptoPP::DL_PublicKey_EC<class`<br>`CryptoPP::EC2N>>` | 0 | -1 | 0 | 11 | 64 | - |
-| 2 | `CryptoPP::DL_ObjectImplBase<class`<br>`CryptoPP::DL_VerifierBase<struct`<br>`CryptoPP::EC2NPoint>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<class`<br>`CryptoPP::DL_SS<struct CryptoPP::`<br>`DL_Keys_ECDSA<class CryptoPP::`<br>`EC2N>, class CryptoPP::`<br>`DL_Algorithm_ECDSA<class`<br>`CryptoPP::EC2N>, class CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA256, int>,`<br>`struct CryptoPP::DL_Keys_ECDSA<`<br>`class CryptoPP::EC2N>, class`<br>`CryptoPP::DL_Algorithm_ECDSA<`<br>`class CryptoPP::EC2N>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA256>, class`<br>`CryptoPP::DL_PublicKey_EC<class`<br>`CryptoPP::EC2N>>` | 0 | -1 | 0 | 10 | 64 | - |
-| 3 | `CryptoPP::AlgorithmImpl<class`<br>`CryptoPP::DL_VerifierBase<struct`<br>`CryptoPP::EC2NPoint>, class`<br>`CryptoPP::DL_SS<struct CryptoPP::`<br>`DL_Keys_ECDSA<class CryptoPP::`<br>`EC2N>, class CryptoPP::`<br>`DL_Algorithm_ECDSA<class`<br>`CryptoPP::EC2N>, class CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA256, int>>` | 0 | -1 | 0 | 9 | 64 | - |
-| 4 | `CryptoPP::DL_VerifierBase<struct`<br>`CryptoPP::EC2NPoint>` | 0 | -1 | 0 | 8 | 64 | - |
-| 5 | `CryptoPP::DL_SignatureSchemeBase<`<br>`class CryptoPP::PK_Verifier,`<br>`class CryptoPP::DL_PublicKey<`<br>`struct CryptoPP::EC2NPoint>>` | 0 | -1 | 0 | 7 | 64 | - |
-| 6 | `CryptoPP::PK_Verifier` | 0 | -1 | 0 | 5 | 64 | - |
-| 7 | `CryptoPP::PK_SignatureScheme` | 0 | -1 | 0 | 0 | 64 | - |
-| 8 | `CryptoPP::PublicKeyAlgorithm` | 8 | -1 | 0 | 3 | 64 | - |
-| 9 | `CryptoPP::AsymmetricAlgorithm` | 8 | -1 | 0 | 2 | 64 | - |
-| 10 | `CryptoPP::Algorithm` | 8 | -1 | 0 | 1 | 64 | - |
+| 1 | `CryptoPP::`<br>`DL_ObjectImpl<`<br>`class CryptoPP::`<br>`DL_VerifierBase<`<br>`struct CryptoPP::`<br>`EC2NPoint>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<`<br>`class CryptoPP::`<br>`DL_SS<struct`<br>`CryptoPP::`<br>`DL_Keys_ECDSA<`<br>`class CryptoPP::`<br>`EC2N>, class`<br>`CryptoPP::`<br>`DL_Algorithm_ECDSA<`<br>`class CryptoPP::`<br>`EC2N>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEn`<br>`codingMethod_DSA,`<br>`class CryptoPP::`<br>`SHA256, int>,`<br>`struct CryptoPP::`<br>`DL_Keys_ECDSA<`<br>`class CryptoPP::`<br>`EC2N>, class`<br>`CryptoPP::`<br>`DL_Algorithm_ECDSA<`<br>`class CryptoPP::`<br>`EC2N>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEn`<br>`codingMethod_DSA,`<br>`class CryptoPP::`<br>`SHA256>, class`<br>`CryptoPP::`<br>`DL_PublicKey_EC<`<br>`class CryptoPP::`<br>`EC2N>>` | 0 | -1 | 0 | 11 | 64 | - |
+| 2 | `CryptoPP::`<br>`DL_ObjectImplBase<`<br>`class CryptoPP::`<br>`DL_VerifierBase<`<br>`struct CryptoPP::`<br>`EC2NPoint>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<`<br>`class CryptoPP::`<br>`DL_SS<struct`<br>`CryptoPP::`<br>`DL_Keys_ECDSA<`<br>`class CryptoPP::`<br>`EC2N>, class`<br>`CryptoPP::`<br>`DL_Algorithm_ECDSA<`<br>`class CryptoPP::`<br>`EC2N>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEn`<br>`codingMethod_DSA,`<br>`class CryptoPP::`<br>`SHA256, int>,`<br>`struct CryptoPP::`<br>`DL_Keys_ECDSA<`<br>`class CryptoPP::`<br>`EC2N>, class`<br>`CryptoPP::`<br>`DL_Algorithm_ECDSA<`<br>`class CryptoPP::`<br>`EC2N>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEn`<br>`codingMethod_DSA,`<br>`class CryptoPP::`<br>`SHA256>, class`<br>`CryptoPP::`<br>`DL_PublicKey_EC<`<br>`class CryptoPP::`<br>`EC2N>>` | 0 | -1 | 0 | 10 | 64 | - |
+| 3 | `CryptoPP::`<br>`AlgorithmImpl<`<br>`class CryptoPP::`<br>`DL_VerifierBase<`<br>`struct CryptoPP::`<br>`EC2NPoint>, class`<br>`CryptoPP::DL_SS<`<br>`struct CryptoPP::`<br>`DL_Keys_ECDSA<`<br>`class CryptoPP::`<br>`EC2N>, class`<br>`CryptoPP::`<br>`DL_Algorithm_ECDSA<`<br>`class CryptoPP::`<br>`EC2N>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEn`<br>`codingMethod_DSA,`<br>`class CryptoPP::`<br>`SHA256, int>>` | 0 | -1 | 0 | 9 | 64 | - |
+| 4 | `CryptoPP::`<br>`DL_VerifierBase<`<br>`struct CryptoPP::`<br>`EC2NPoint>` | 0 | -1 | 0 | 8 | 64 | - |
+| 5 | `CryptoPP::`<br>`DL_SignatureSchemeBase<`<br>`class CryptoPP::`<br>`PK_Verifier, class`<br>`CryptoPP::`<br>`DL_PublicKey<struct`<br>`CryptoPP::`<br>`EC2NPoint>>` | 0 | -1 | 0 | 7 | 64 | - |
+| 6 | `CryptoPP::`<br>`PK_Verifier` | 0 | -1 | 0 | 5 | 64 | - |
+| 7 | `CryptoPP::`<br>`PK_SignatureScheme` | 0 | -1 | 0 | 0 | 64 | - |
+| 8 | `CryptoPP::`<br>`PublicKeyAlgorithm` | 8 | -1 | 0 | 3 | 64 | - |
+| 9 | `CryptoPP::`<br>`AsymmetricAlgorithm` | 8 | -1 | 0 | 2 | 64 | - |
+| 10 | `CryptoPP::`<br>`Algorithm` | 8 | -1 | 0 | 1 | 64 | - |
 | 11 | `CryptoPP::Clonable` | 8 | -1 | 0 | 0 | 64 | - |
-| 12 | `CryptoPP::DL_Base<class CryptoPP:`<br>`:DL_PublicKey<struct CryptoPP::`<br>`EC2NPoint>>` | 16 | -1 | 0 | 0 | 64 | - |
+| 12 | `CryptoPP::DL_Base<`<br>`class CryptoPP::`<br>`DL_PublicKey<struct`<br>`CryptoPP::`<br>`EC2NPoint>>` | 16 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x14312b248` · subobject +0x0 · 21 slots
 
@@ -344,18 +344,18 @@ RTTI `CryptoPP::DL_VerifierImpl<struct CryptoPP::DL_SignatureSchemeOptions<class
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::DL_ObjectImpl<class`<br>`CryptoPP::DL_VerifierBase<struct`<br>`CryptoPP::ECPPoint>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<class`<br>`CryptoPP::DL_SS<struct CryptoPP::`<br>`DL_Keys_ECDSA<class CryptoPP::`<br>`ECP>, class CryptoPP::`<br>`DL_Algorithm_ECDSA<class`<br>`CryptoPP::ECP>, class CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA256, int>,`<br>`struct CryptoPP::DL_Keys_ECDSA<`<br>`class CryptoPP::ECP>, class`<br>`CryptoPP::DL_Algorithm_ECDSA<`<br>`class CryptoPP::ECP>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA256>, class`<br>`CryptoPP::DL_PublicKey_EC<class`<br>`CryptoPP::ECP>>` | 0 | -1 | 0 | 11 | 64 | - |
-| 2 | `CryptoPP::DL_ObjectImplBase<class`<br>`CryptoPP::DL_VerifierBase<struct`<br>`CryptoPP::ECPPoint>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<class`<br>`CryptoPP::DL_SS<struct CryptoPP::`<br>`DL_Keys_ECDSA<class CryptoPP::`<br>`ECP>, class CryptoPP::`<br>`DL_Algorithm_ECDSA<class`<br>`CryptoPP::ECP>, class CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA256, int>,`<br>`struct CryptoPP::DL_Keys_ECDSA<`<br>`class CryptoPP::ECP>, class`<br>`CryptoPP::DL_Algorithm_ECDSA<`<br>`class CryptoPP::ECP>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA256>, class`<br>`CryptoPP::DL_PublicKey_EC<class`<br>`CryptoPP::ECP>>` | 0 | -1 | 0 | 10 | 64 | - |
-| 3 | `CryptoPP::AlgorithmImpl<class`<br>`CryptoPP::DL_VerifierBase<struct`<br>`CryptoPP::ECPPoint>, class`<br>`CryptoPP::DL_SS<struct CryptoPP::`<br>`DL_Keys_ECDSA<class CryptoPP::`<br>`ECP>, class CryptoPP::`<br>`DL_Algorithm_ECDSA<class`<br>`CryptoPP::ECP>, class CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA256, int>>` | 0 | -1 | 0 | 9 | 64 | - |
-| 4 | `CryptoPP::DL_VerifierBase<struct`<br>`CryptoPP::ECPPoint>` | 0 | -1 | 0 | 8 | 64 | - |
-| 5 | `CryptoPP::DL_SignatureSchemeBase<`<br>`class CryptoPP::PK_Verifier,`<br>`class CryptoPP::DL_PublicKey<`<br>`struct CryptoPP::ECPPoint>>` | 0 | -1 | 0 | 7 | 64 | - |
-| 6 | `CryptoPP::PK_Verifier` | 0 | -1 | 0 | 5 | 64 | - |
-| 7 | `CryptoPP::PK_SignatureScheme` | 0 | -1 | 0 | 0 | 64 | - |
-| 8 | `CryptoPP::PublicKeyAlgorithm` | 8 | -1 | 0 | 3 | 64 | - |
-| 9 | `CryptoPP::AsymmetricAlgorithm` | 8 | -1 | 0 | 2 | 64 | - |
-| 10 | `CryptoPP::Algorithm` | 8 | -1 | 0 | 1 | 64 | - |
+| 1 | `CryptoPP::`<br>`DL_ObjectImpl<`<br>`class CryptoPP::`<br>`DL_VerifierBase<`<br>`struct CryptoPP::`<br>`ECPPoint>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<`<br>`class CryptoPP::`<br>`DL_SS<struct`<br>`CryptoPP::`<br>`DL_Keys_ECDSA<`<br>`class CryptoPP::`<br>`ECP>, class`<br>`CryptoPP::`<br>`DL_Algorithm_ECDSA<`<br>`class CryptoPP::`<br>`ECP>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEn`<br>`codingMethod_DSA,`<br>`class CryptoPP::`<br>`SHA256, int>,`<br>`struct CryptoPP::`<br>`DL_Keys_ECDSA<`<br>`class CryptoPP::`<br>`ECP>, class`<br>`CryptoPP::`<br>`DL_Algorithm_ECDSA<`<br>`class CryptoPP::`<br>`ECP>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEn`<br>`codingMethod_DSA,`<br>`class CryptoPP::`<br>`SHA256>, class`<br>`CryptoPP::`<br>`DL_PublicKey_EC<`<br>`class CryptoPP::`<br>`ECP>>` | 0 | -1 | 0 | 11 | 64 | - |
+| 2 | `CryptoPP::`<br>`DL_ObjectImplBase<`<br>`class CryptoPP::`<br>`DL_VerifierBase<`<br>`struct CryptoPP::`<br>`ECPPoint>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<`<br>`class CryptoPP::`<br>`DL_SS<struct`<br>`CryptoPP::`<br>`DL_Keys_ECDSA<`<br>`class CryptoPP::`<br>`ECP>, class`<br>`CryptoPP::`<br>`DL_Algorithm_ECDSA<`<br>`class CryptoPP::`<br>`ECP>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEn`<br>`codingMethod_DSA,`<br>`class CryptoPP::`<br>`SHA256, int>,`<br>`struct CryptoPP::`<br>`DL_Keys_ECDSA<`<br>`class CryptoPP::`<br>`ECP>, class`<br>`CryptoPP::`<br>`DL_Algorithm_ECDSA<`<br>`class CryptoPP::`<br>`ECP>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEn`<br>`codingMethod_DSA,`<br>`class CryptoPP::`<br>`SHA256>, class`<br>`CryptoPP::`<br>`DL_PublicKey_EC<`<br>`class CryptoPP::`<br>`ECP>>` | 0 | -1 | 0 | 10 | 64 | - |
+| 3 | `CryptoPP::`<br>`AlgorithmImpl<`<br>`class CryptoPP::`<br>`DL_VerifierBase<`<br>`struct CryptoPP::`<br>`ECPPoint>, class`<br>`CryptoPP::DL_SS<`<br>`struct CryptoPP::`<br>`DL_Keys_ECDSA<`<br>`class CryptoPP::`<br>`ECP>, class`<br>`CryptoPP::`<br>`DL_Algorithm_ECDSA<`<br>`class CryptoPP::`<br>`ECP>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEn`<br>`codingMethod_DSA,`<br>`class CryptoPP::`<br>`SHA256, int>>` | 0 | -1 | 0 | 9 | 64 | - |
+| 4 | `CryptoPP::`<br>`DL_VerifierBase<`<br>`struct CryptoPP::`<br>`ECPPoint>` | 0 | -1 | 0 | 8 | 64 | - |
+| 5 | `CryptoPP::`<br>`DL_SignatureSchemeBase<`<br>`class CryptoPP::`<br>`PK_Verifier, class`<br>`CryptoPP::`<br>`DL_PublicKey<struct`<br>`CryptoPP::`<br>`ECPPoint>>` | 0 | -1 | 0 | 7 | 64 | - |
+| 6 | `CryptoPP::`<br>`PK_Verifier` | 0 | -1 | 0 | 5 | 64 | - |
+| 7 | `CryptoPP::`<br>`PK_SignatureScheme` | 0 | -1 | 0 | 0 | 64 | - |
+| 8 | `CryptoPP::`<br>`PublicKeyAlgorithm` | 8 | -1 | 0 | 3 | 64 | - |
+| 9 | `CryptoPP::`<br>`AsymmetricAlgorithm` | 8 | -1 | 0 | 2 | 64 | - |
+| 10 | `CryptoPP::`<br>`Algorithm` | 8 | -1 | 0 | 1 | 64 | - |
 | 11 | `CryptoPP::Clonable` | 8 | -1 | 0 | 0 | 64 | - |
-| 12 | `CryptoPP::DL_Base<class CryptoPP:`<br>`:DL_PublicKey<struct CryptoPP::`<br>`ECPPoint>>` | 16 | -1 | 0 | 0 | 64 | - |
+| 12 | `CryptoPP::DL_Base<`<br>`class CryptoPP::`<br>`DL_PublicKey<struct`<br>`CryptoPP::`<br>`ECPPoint>>` | 16 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x14312b478` · subobject +0x0 · 21 slots
 
@@ -418,18 +418,18 @@ RTTI `CryptoPP::DL_VerifierImpl<struct CryptoPP::DL_SignatureSchemeOptions<class
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::DL_ObjectImpl<class`<br>`CryptoPP::DL_VerifierBase<class`<br>`CryptoPP::Integer>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<class`<br>`CryptoPP::DL_SS<struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_GDSA<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA1, int>,`<br>`struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_GDSA<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA1>, class`<br>`CryptoPP::DL_PublicKey_GFP<class`<br>`CryptoPP::DL_GroupParameters_GFP>`<br>`>` | 0 | -1 | 0 | 11 | 64 | - |
-| 2 | `CryptoPP::DL_ObjectImplBase<class`<br>`CryptoPP::DL_VerifierBase<class`<br>`CryptoPP::Integer>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<class`<br>`CryptoPP::DL_SS<struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_GDSA<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA1, int>,`<br>`struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_GDSA<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA1>, class`<br>`CryptoPP::DL_PublicKey_GFP<class`<br>`CryptoPP::DL_GroupParameters_GFP>`<br>`>` | 0 | -1 | 0 | 10 | 64 | - |
-| 3 | `CryptoPP::AlgorithmImpl<class`<br>`CryptoPP::DL_VerifierBase<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::DL_SS<struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_GDSA<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA1, int>>` | 0 | -1 | 0 | 9 | 64 | - |
-| 4 | `CryptoPP::DL_VerifierBase<class`<br>`CryptoPP::Integer>` | 0 | -1 | 0 | 8 | 64 | - |
-| 5 | `CryptoPP::DL_SignatureSchemeBase<`<br>`class CryptoPP::PK_Verifier,`<br>`class CryptoPP::DL_PublicKey<`<br>`class CryptoPP::Integer>>` | 0 | -1 | 0 | 7 | 64 | - |
-| 6 | `CryptoPP::PK_Verifier` | 0 | -1 | 0 | 5 | 64 | - |
-| 7 | `CryptoPP::PK_SignatureScheme` | 0 | -1 | 0 | 0 | 64 | - |
-| 8 | `CryptoPP::PublicKeyAlgorithm` | 8 | -1 | 0 | 3 | 64 | - |
-| 9 | `CryptoPP::AsymmetricAlgorithm` | 8 | -1 | 0 | 2 | 64 | - |
-| 10 | `CryptoPP::Algorithm` | 8 | -1 | 0 | 1 | 64 | - |
+| 1 | `CryptoPP::`<br>`DL_ObjectImpl<`<br>`class CryptoPP::`<br>`DL_VerifierBase<`<br>`class CryptoPP::`<br>`Integer>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<`<br>`class CryptoPP::`<br>`DL_SS<struct`<br>`CryptoPP::`<br>`DL_SignatureKeys_GFP,`<br>`class CryptoPP::`<br>`DL_Algorithm_GDSA<`<br>`class CryptoPP::`<br>`Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEn`<br>`codingMethod_DSA,`<br>`class CryptoPP::`<br>`SHA1, int>, struct`<br>`CryptoPP::`<br>`DL_SignatureKeys_GFP,`<br>`class CryptoPP::`<br>`DL_Algorithm_GDSA<`<br>`class CryptoPP::`<br>`Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEn`<br>`codingMethod_DSA,`<br>`class CryptoPP::`<br>`SHA1>, class`<br>`CryptoPP::`<br>`DL_PublicKey_GFP<`<br>`class CryptoPP::`<br>`DL_GroupParameters_GFP>`<br>`>` | 0 | -1 | 0 | 11 | 64 | - |
+| 2 | `CryptoPP::`<br>`DL_ObjectImplBase<`<br>`class CryptoPP::`<br>`DL_VerifierBase<`<br>`class CryptoPP::`<br>`Integer>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<`<br>`class CryptoPP::`<br>`DL_SS<struct`<br>`CryptoPP::`<br>`DL_SignatureKeys_GFP,`<br>`class CryptoPP::`<br>`DL_Algorithm_GDSA<`<br>`class CryptoPP::`<br>`Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEn`<br>`codingMethod_DSA,`<br>`class CryptoPP::`<br>`SHA1, int>, struct`<br>`CryptoPP::`<br>`DL_SignatureKeys_GFP,`<br>`class CryptoPP::`<br>`DL_Algorithm_GDSA<`<br>`class CryptoPP::`<br>`Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEn`<br>`codingMethod_DSA,`<br>`class CryptoPP::`<br>`SHA1>, class`<br>`CryptoPP::`<br>`DL_PublicKey_GFP<`<br>`class CryptoPP::`<br>`DL_GroupParameters_GFP>`<br>`>` | 0 | -1 | 0 | 10 | 64 | - |
+| 3 | `CryptoPP::`<br>`AlgorithmImpl<`<br>`class CryptoPP::`<br>`DL_VerifierBase<`<br>`class CryptoPP::`<br>`Integer>, class`<br>`CryptoPP::DL_SS<`<br>`struct CryptoPP::`<br>`DL_SignatureKeys_GFP,`<br>`class CryptoPP::`<br>`DL_Algorithm_GDSA<`<br>`class CryptoPP::`<br>`Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEn`<br>`codingMethod_DSA,`<br>`class CryptoPP::`<br>`SHA1, int>>` | 0 | -1 | 0 | 9 | 64 | - |
+| 4 | `CryptoPP::`<br>`DL_VerifierBase<`<br>`class CryptoPP::`<br>`Integer>` | 0 | -1 | 0 | 8 | 64 | - |
+| 5 | `CryptoPP::`<br>`DL_SignatureSchemeBase<`<br>`class CryptoPP::`<br>`PK_Verifier, class`<br>`CryptoPP::`<br>`DL_PublicKey<class`<br>`CryptoPP::Integer>`<br>`>` | 0 | -1 | 0 | 7 | 64 | - |
+| 6 | `CryptoPP::`<br>`PK_Verifier` | 0 | -1 | 0 | 5 | 64 | - |
+| 7 | `CryptoPP::`<br>`PK_SignatureScheme` | 0 | -1 | 0 | 0 | 64 | - |
+| 8 | `CryptoPP::`<br>`PublicKeyAlgorithm` | 8 | -1 | 0 | 3 | 64 | - |
+| 9 | `CryptoPP::`<br>`AsymmetricAlgorithm` | 8 | -1 | 0 | 2 | 64 | - |
+| 10 | `CryptoPP::`<br>`Algorithm` | 8 | -1 | 0 | 1 | 64 | - |
 | 11 | `CryptoPP::Clonable` | 8 | -1 | 0 | 0 | 64 | - |
-| 12 | `CryptoPP::DL_Base<class CryptoPP:`<br>`:DL_PublicKey<class CryptoPP::`<br>`Integer>>` | 16 | -1 | 0 | 0 | 64 | - |
+| 12 | `CryptoPP::DL_Base<`<br>`class CryptoPP::`<br>`DL_PublicKey<class`<br>`CryptoPP::Integer>`<br>`>` | 16 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x14312f878` · subobject +0x0 · 21 slots
 
@@ -492,18 +492,18 @@ RTTI `CryptoPP::DL_VerifierImpl<struct CryptoPP::DL_SignatureSchemeOptions<class
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::DL_ObjectImpl<class`<br>`CryptoPP::DL_VerifierBase<class`<br>`CryptoPP::Integer>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<class`<br>`CryptoPP::DL_SS<struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_NR<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_NR,`<br>`class CryptoPP::SHA1, int>,`<br>`struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_NR<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_NR,`<br>`class CryptoPP::SHA1>, class`<br>`CryptoPP::DL_PublicKey_GFP<class`<br>`CryptoPP::DL_GroupParameters_GFP>`<br>`>` | 0 | -1 | 0 | 11 | 64 | - |
-| 2 | `CryptoPP::DL_ObjectImplBase<class`<br>`CryptoPP::DL_VerifierBase<class`<br>`CryptoPP::Integer>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<class`<br>`CryptoPP::DL_SS<struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_NR<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_NR,`<br>`class CryptoPP::SHA1, int>,`<br>`struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_NR<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_NR,`<br>`class CryptoPP::SHA1>, class`<br>`CryptoPP::DL_PublicKey_GFP<class`<br>`CryptoPP::DL_GroupParameters_GFP>`<br>`>` | 0 | -1 | 0 | 10 | 64 | - |
-| 3 | `CryptoPP::AlgorithmImpl<class`<br>`CryptoPP::DL_VerifierBase<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::DL_SS<struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_NR<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_NR,`<br>`class CryptoPP::SHA1, int>>` | 0 | -1 | 0 | 9 | 64 | - |
-| 4 | `CryptoPP::DL_VerifierBase<class`<br>`CryptoPP::Integer>` | 0 | -1 | 0 | 8 | 64 | - |
-| 5 | `CryptoPP::DL_SignatureSchemeBase<`<br>`class CryptoPP::PK_Verifier,`<br>`class CryptoPP::DL_PublicKey<`<br>`class CryptoPP::Integer>>` | 0 | -1 | 0 | 7 | 64 | - |
-| 6 | `CryptoPP::PK_Verifier` | 0 | -1 | 0 | 5 | 64 | - |
-| 7 | `CryptoPP::PK_SignatureScheme` | 0 | -1 | 0 | 0 | 64 | - |
-| 8 | `CryptoPP::PublicKeyAlgorithm` | 8 | -1 | 0 | 3 | 64 | - |
-| 9 | `CryptoPP::AsymmetricAlgorithm` | 8 | -1 | 0 | 2 | 64 | - |
-| 10 | `CryptoPP::Algorithm` | 8 | -1 | 0 | 1 | 64 | - |
+| 1 | `CryptoPP::`<br>`DL_ObjectImpl<`<br>`class CryptoPP::`<br>`DL_VerifierBase<`<br>`class CryptoPP::`<br>`Integer>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<`<br>`class CryptoPP::`<br>`DL_SS<struct`<br>`CryptoPP::`<br>`DL_SignatureKeys_GFP,`<br>`class CryptoPP::`<br>`DL_Algorithm_NR<`<br>`class CryptoPP::`<br>`Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEn`<br>`codingMethod_NR,`<br>`class CryptoPP::`<br>`SHA1, int>, struct`<br>`CryptoPP::`<br>`DL_SignatureKeys_GFP,`<br>`class CryptoPP::`<br>`DL_Algorithm_NR<`<br>`class CryptoPP::`<br>`Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEn`<br>`codingMethod_NR,`<br>`class CryptoPP::`<br>`SHA1>, class`<br>`CryptoPP::`<br>`DL_PublicKey_GFP<`<br>`class CryptoPP::`<br>`DL_GroupParameters_GFP>`<br>`>` | 0 | -1 | 0 | 11 | 64 | - |
+| 2 | `CryptoPP::`<br>`DL_ObjectImplBase<`<br>`class CryptoPP::`<br>`DL_VerifierBase<`<br>`class CryptoPP::`<br>`Integer>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<`<br>`class CryptoPP::`<br>`DL_SS<struct`<br>`CryptoPP::`<br>`DL_SignatureKeys_GFP,`<br>`class CryptoPP::`<br>`DL_Algorithm_NR<`<br>`class CryptoPP::`<br>`Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEn`<br>`codingMethod_NR,`<br>`class CryptoPP::`<br>`SHA1, int>, struct`<br>`CryptoPP::`<br>`DL_SignatureKeys_GFP,`<br>`class CryptoPP::`<br>`DL_Algorithm_NR<`<br>`class CryptoPP::`<br>`Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEn`<br>`codingMethod_NR,`<br>`class CryptoPP::`<br>`SHA1>, class`<br>`CryptoPP::`<br>`DL_PublicKey_GFP<`<br>`class CryptoPP::`<br>`DL_GroupParameters_GFP>`<br>`>` | 0 | -1 | 0 | 10 | 64 | - |
+| 3 | `CryptoPP::`<br>`AlgorithmImpl<`<br>`class CryptoPP::`<br>`DL_VerifierBase<`<br>`class CryptoPP::`<br>`Integer>, class`<br>`CryptoPP::DL_SS<`<br>`struct CryptoPP::`<br>`DL_SignatureKeys_GFP,`<br>`class CryptoPP::`<br>`DL_Algorithm_NR<`<br>`class CryptoPP::`<br>`Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEn`<br>`codingMethod_NR,`<br>`class CryptoPP::`<br>`SHA1, int>>` | 0 | -1 | 0 | 9 | 64 | - |
+| 4 | `CryptoPP::`<br>`DL_VerifierBase<`<br>`class CryptoPP::`<br>`Integer>` | 0 | -1 | 0 | 8 | 64 | - |
+| 5 | `CryptoPP::`<br>`DL_SignatureSchemeBase<`<br>`class CryptoPP::`<br>`PK_Verifier, class`<br>`CryptoPP::`<br>`DL_PublicKey<class`<br>`CryptoPP::Integer>`<br>`>` | 0 | -1 | 0 | 7 | 64 | - |
+| 6 | `CryptoPP::`<br>`PK_Verifier` | 0 | -1 | 0 | 5 | 64 | - |
+| 7 | `CryptoPP::`<br>`PK_SignatureScheme` | 0 | -1 | 0 | 0 | 64 | - |
+| 8 | `CryptoPP::`<br>`PublicKeyAlgorithm` | 8 | -1 | 0 | 3 | 64 | - |
+| 9 | `CryptoPP::`<br>`AsymmetricAlgorithm` | 8 | -1 | 0 | 2 | 64 | - |
+| 10 | `CryptoPP::`<br>`Algorithm` | 8 | -1 | 0 | 1 | 64 | - |
 | 11 | `CryptoPP::Clonable` | 8 | -1 | 0 | 0 | 64 | - |
-| 12 | `CryptoPP::DL_Base<class CryptoPP:`<br>`:DL_PublicKey<class CryptoPP::`<br>`Integer>>` | 16 | -1 | 0 | 0 | 64 | - |
+| 12 | `CryptoPP::DL_Base<`<br>`class CryptoPP::`<br>`DL_PublicKey<class`<br>`CryptoPP::Integer>`<br>`>` | 16 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x14312fa78` · subobject +0x0 · 21 slots
 
@@ -566,18 +566,18 @@ RTTI `CryptoPP::DL_VerifierImpl<struct CryptoPP::DL_SignatureSchemeOptions<class
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::DL_ObjectImpl<class`<br>`CryptoPP::DL_VerifierBase<class`<br>`CryptoPP::Integer>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<class`<br>`CryptoPP::DSA2<class CryptoPP::`<br>`SHA1>, struct CryptoPP::`<br>`DL_Keys_DSA, class CryptoPP::`<br>`DL_Algorithm_GDSA<class CryptoPP:`<br>`:Integer>, class CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA1>, class`<br>`CryptoPP::DL_PublicKey_GFP<class`<br>`CryptoPP::DL_GroupParameters_DSA>`<br>`>` | 0 | -1 | 0 | 11 | 64 | - |
-| 2 | `CryptoPP::DL_ObjectImplBase<class`<br>`CryptoPP::DL_VerifierBase<class`<br>`CryptoPP::Integer>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<class`<br>`CryptoPP::DSA2<class CryptoPP::`<br>`SHA1>, struct CryptoPP::`<br>`DL_Keys_DSA, class CryptoPP::`<br>`DL_Algorithm_GDSA<class CryptoPP:`<br>`:Integer>, class CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA1>, class`<br>`CryptoPP::DL_PublicKey_GFP<class`<br>`CryptoPP::DL_GroupParameters_DSA>`<br>`>` | 0 | -1 | 0 | 10 | 64 | - |
-| 3 | `CryptoPP::AlgorithmImpl<class`<br>`CryptoPP::DL_VerifierBase<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::DSA2<class CryptoPP::`<br>`SHA1>>` | 0 | -1 | 0 | 9 | 64 | - |
-| 4 | `CryptoPP::DL_VerifierBase<class`<br>`CryptoPP::Integer>` | 0 | -1 | 0 | 8 | 64 | - |
-| 5 | `CryptoPP::DL_SignatureSchemeBase<`<br>`class CryptoPP::PK_Verifier,`<br>`class CryptoPP::DL_PublicKey<`<br>`class CryptoPP::Integer>>` | 0 | -1 | 0 | 7 | 64 | - |
-| 6 | `CryptoPP::PK_Verifier` | 0 | -1 | 0 | 5 | 64 | - |
-| 7 | `CryptoPP::PK_SignatureScheme` | 0 | -1 | 0 | 0 | 64 | - |
-| 8 | `CryptoPP::PublicKeyAlgorithm` | 8 | -1 | 0 | 3 | 64 | - |
-| 9 | `CryptoPP::AsymmetricAlgorithm` | 8 | -1 | 0 | 2 | 64 | - |
-| 10 | `CryptoPP::Algorithm` | 8 | -1 | 0 | 1 | 64 | - |
+| 1 | `CryptoPP::`<br>`DL_ObjectImpl<`<br>`class CryptoPP::`<br>`DL_VerifierBase<`<br>`class CryptoPP::`<br>`Integer>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<`<br>`class CryptoPP::`<br>`DSA2<class CryptoPP:`<br>`:SHA1>, struct`<br>`CryptoPP::`<br>`DL_Keys_DSA, class`<br>`CryptoPP::`<br>`DL_Algorithm_GDSA<`<br>`class CryptoPP::`<br>`Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEn`<br>`codingMethod_DSA,`<br>`class CryptoPP::`<br>`SHA1>, class`<br>`CryptoPP::`<br>`DL_PublicKey_GFP<`<br>`class CryptoPP::`<br>`DL_GroupParameters_DSA>`<br>`>` | 0 | -1 | 0 | 11 | 64 | - |
+| 2 | `CryptoPP::`<br>`DL_ObjectImplBase<`<br>`class CryptoPP::`<br>`DL_VerifierBase<`<br>`class CryptoPP::`<br>`Integer>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<`<br>`class CryptoPP::`<br>`DSA2<class CryptoPP:`<br>`:SHA1>, struct`<br>`CryptoPP::`<br>`DL_Keys_DSA, class`<br>`CryptoPP::`<br>`DL_Algorithm_GDSA<`<br>`class CryptoPP::`<br>`Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEn`<br>`codingMethod_DSA,`<br>`class CryptoPP::`<br>`SHA1>, class`<br>`CryptoPP::`<br>`DL_PublicKey_GFP<`<br>`class CryptoPP::`<br>`DL_GroupParameters_DSA>`<br>`>` | 0 | -1 | 0 | 10 | 64 | - |
+| 3 | `CryptoPP::`<br>`AlgorithmImpl<`<br>`class CryptoPP::`<br>`DL_VerifierBase<`<br>`class CryptoPP::`<br>`Integer>, class`<br>`CryptoPP::DSA2<`<br>`class CryptoPP::`<br>`SHA1>>` | 0 | -1 | 0 | 9 | 64 | - |
+| 4 | `CryptoPP::`<br>`DL_VerifierBase<`<br>`class CryptoPP::`<br>`Integer>` | 0 | -1 | 0 | 8 | 64 | - |
+| 5 | `CryptoPP::`<br>`DL_SignatureSchemeBase<`<br>`class CryptoPP::`<br>`PK_Verifier, class`<br>`CryptoPP::`<br>`DL_PublicKey<class`<br>`CryptoPP::Integer>`<br>`>` | 0 | -1 | 0 | 7 | 64 | - |
+| 6 | `CryptoPP::`<br>`PK_Verifier` | 0 | -1 | 0 | 5 | 64 | - |
+| 7 | `CryptoPP::`<br>`PK_SignatureScheme` | 0 | -1 | 0 | 0 | 64 | - |
+| 8 | `CryptoPP::`<br>`PublicKeyAlgorithm` | 8 | -1 | 0 | 3 | 64 | - |
+| 9 | `CryptoPP::`<br>`AsymmetricAlgorithm` | 8 | -1 | 0 | 2 | 64 | - |
+| 10 | `CryptoPP::`<br>`Algorithm` | 8 | -1 | 0 | 1 | 64 | - |
 | 11 | `CryptoPP::Clonable` | 8 | -1 | 0 | 0 | 64 | - |
-| 12 | `CryptoPP::DL_Base<class CryptoPP:`<br>`:DL_PublicKey<class CryptoPP::`<br>`Integer>>` | 16 | -1 | 0 | 0 | 64 | - |
+| 12 | `CryptoPP::DL_Base<`<br>`class CryptoPP::`<br>`DL_PublicKey<class`<br>`CryptoPP::Integer>`<br>`>` | 16 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x14312b760` · subobject +0x0 · 21 slots
 
@@ -640,7 +640,7 @@ RTTI `CryptoPP::EC2N` · TD `0x143aa23f8` · 1 RTTI vftables, 13 slots · flags:
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::AbstractGroup<struct`<br>`CryptoPP::EC2NPoint>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `CryptoPP::`<br>`AbstractGroup<`<br>`struct CryptoPP::`<br>`EC2NPoint>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x143126118` · subobject +0x0 · 13 slots
 
@@ -680,7 +680,7 @@ RTTI `CryptoPP::ECP` · TD `0x143aa23d0` · 1 RTTI vftables, 13 slots · flags: 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::AbstractGroup<struct`<br>`CryptoPP::ECPPoint>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `CryptoPP::`<br>`AbstractGroup<`<br>`struct CryptoPP::`<br>`ECPPoint>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x143126288` · subobject +0x0 · 13 slots
 
@@ -712,7 +712,7 @@ RTTI `CryptoPP::EcPrecomputation<class CryptoPP::EC2N>` · TD `0x143aa41c0` · 1
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::DL_GroupPrecomputation<`<br>`struct CryptoPP::EC2NPoint>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `CryptoPP::`<br>`DL_GroupPrecomputation<`<br>`struct CryptoPP::`<br>`EC2NPoint>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x143126250` · subobject +0x0 · 6 slots
 
@@ -737,7 +737,7 @@ RTTI `CryptoPP::EcPrecomputation<class CryptoPP::ECP>` · TD `0x143aa4370` · 1 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::DL_GroupPrecomputation<`<br>`struct CryptoPP::ECPPoint>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `CryptoPP::`<br>`DL_GroupPrecomputation<`<br>`struct CryptoPP::`<br>`ECPPoint>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x1431263c0` · subobject +0x0 · 6 slots
 
@@ -792,9 +792,9 @@ RTTI `CryptoPP::EuclideanDomainOf<class CryptoPP::Integer>` · TD `0x143aa7bb0` 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::AbstractEuclideanDomain<`<br>`class CryptoPP::Integer>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `CryptoPP::AbstractRing<class`<br>`CryptoPP::Integer>` | 0 | -1 | 0 | 1 | 64 | - |
-| 3 | `CryptoPP::AbstractGroup<class`<br>`CryptoPP::Integer>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `CryptoPP::`<br>`AbstractEuclideanDomain<`<br>`class CryptoPP::`<br>`Integer>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `CryptoPP::`<br>`AbstractRing<class`<br>`CryptoPP::Integer>` | 0 | -1 | 0 | 1 | 64 | - |
+| 3 | `CryptoPP::`<br>`AbstractGroup<class`<br>`CryptoPP::Integer>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x14312dad0` · subobject +0x0 · 26 slots
 
@@ -839,9 +839,9 @@ RTTI `CryptoPP::EuclideanDomainOf<class CryptoPP::PolynomialMod2>` · TD `0x143a
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::AbstractEuclideanDomain<`<br>`class CryptoPP::PolynomialMod2>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `CryptoPP::AbstractRing<class`<br>`CryptoPP::PolynomialMod2>` | 0 | -1 | 0 | 1 | 64 | - |
-| 3 | `CryptoPP::AbstractGroup<class`<br>`CryptoPP::PolynomialMod2>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `CryptoPP::`<br>`AbstractEuclideanDomain<`<br>`class CryptoPP::`<br>`PolynomialMod2>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `CryptoPP::`<br>`AbstractRing<class`<br>`CryptoPP::`<br>`PolynomialMod2>` | 0 | -1 | 0 | 1 | 64 | - |
+| 3 | `CryptoPP::`<br>`AbstractGroup<class`<br>`CryptoPP::`<br>`PolynomialMod2>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x143125de0` · subobject +0x0 · 26 slots
 
@@ -924,11 +924,11 @@ RTTI `CryptoPP::FilterWithBufferedInput` · TD `0x143a586a8` · 2 RTTI vftables,
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `CryptoPP::Filter` | 0 | -1 | 0 | 5 | 64 | - |
-| 2 | `CryptoPP::BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
+| 2 | `CryptoPP::`<br>`BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
 | 3 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
 | 4 | `CryptoPP::Clonable` | 0 | -1 | 0 | 0 | 64 | - |
 | 5 | `CryptoPP::Waitable` | 8 | -1 | 0 | 0 | 64 | - |
-| 6 | `CryptoPP::NotCopyable` | 24 | -1 | 0 | 0 | 64 | - |
+| 6 | `CryptoPP::`<br>`NotCopyable` | 24 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x14311d890` · subobject +0x0 · 56 slots
 
@@ -939,59 +939,59 @@ COL `0x1432d2ee8` · cdOffset 0
 | 0 | `0x1423116c0` | `FUN_1423116c0` | - |
 | 1 | `0x1403904d0` | `CryptoPP::Clonable::Clone` | - |
 | 2 | `0x14038fe50` | `CryptoPP::Algorithm::AlgorithmName` | - |
-| 3 | `0x140390570` | `CryptoPP::BufferedTransformation::CreatePutSpace` | - |
-| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::CanModifyInput` | - |
+| 3 | `0x140390570` | `CryptoPP::BufferedTransformation::`<br>`CreatePutSpace` | - |
+| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::`<br>`CanModifyInput` | - |
 | 5 | `0x140390cf0` | `CryptoPP::FilterWithBufferedInput::Put2` | - |
-| 6 | `0x140390de0` | `CryptoPP::FilterWithBufferedInput::PutModifiable2` | - |
-| 7 | `0x142313520` | `CryptoPP::FilterWithBufferedInput::IsolatedInitialize` | - |
+| 6 | `0x140390de0` | `CryptoPP::FilterWithBufferedInput::`<br>`PutModifiable2` | - |
+| 7 | `0x142313520` | `CryptoPP::FilterWithBufferedInput::`<br>`IsolatedInitialize` | - |
 | 8 | `0x142313350` | `FUN_142313350` | - |
-| 9 | `0x140390990` | `CryptoPP::BufferedTransformation::IsolatedMessageSeriesEnd` | - |
+| 9 | `0x140390990` | `CryptoPP::BufferedTransformation::`<br>`IsolatedMessageSeriesEnd` | - |
 | 10 | `0x142312cb0` | `CryptoPP::Filter::Initialize` | - |
 | 11 | `0x1423128c0` | `CryptoPP::Filter::Flush` | - |
 | 12 | `0x142313f60` | `CryptoPP::Filter::MessageSeriesEnd` | - |
-| 13 | `0x140390e40` | `CryptoPP::BufferedTransformation::SetAutoSignalPropagation` | - |
-| 14 | `0x140390760` | `CryptoPP::BufferedTransformation::GetAutoSignalPropagation` | - |
-| 15 | `0x142306a10` | `CryptoPP::BufferedTransformation::MaxRetrievable` | - |
-| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::AnyRetrievable` | - |
+| 13 | `0x140390e40` | `CryptoPP::BufferedTransformation::`<br>`SetAutoSignalPropagation` | - |
+| 14 | `0x140390760` | `CryptoPP::BufferedTransformation::`<br>`GetAutoSignalPropagation` | - |
+| 15 | `0x142306a10` | `CryptoPP::BufferedTransformation::`<br>`MaxRetrievable` | - |
+| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::`<br>`AnyRetrievable` | - |
 | 17 | `0x142306490` | `CryptoPP::BufferedTransformation::Get` | - |
 | 18 | `0x142306430` | `CryptoPP::BufferedTransformation::Get` | - |
 | 19 | `0x142306d00` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 20 | `0x142306ca0` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 21 | `0x1423078d0` | `CryptoPP::BufferedTransformation::Skip` | - |
-| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::TotalBytesRetrievable` | - |
-| 23 | `0x142306be0` | `CryptoPP::BufferedTransformation::NumberOfMessages` | - |
-| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::AnyMessages` | - |
-| 25 | `0x1423067e0` | `CryptoPP::BufferedTransformation::GetNextMessage` | - |
-| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::SkipMessages` | - |
-| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::SkipAll` | - |
-| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::GetNextMessageSeries` | - |
-| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::NumberOfMessagesInThisSeries` | - |
-| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::NumberOfMessageSeries` | - |
+| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::`<br>`TotalBytesRetrievable` | - |
+| 23 | `0x142306be0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessages` | - |
+| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::`<br>`AnyMessages` | - |
+| 25 | `0x1423067e0` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessage` | - |
+| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::`<br>`SkipMessages` | - |
+| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::`<br>`SkipAll` | - |
+| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessageSeries` | - |
+| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessagesInThisSeries` | - |
+| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessageSeries` | - |
 | 31 | `0x1423159a0` | `CryptoPP::Filter::TransferTo2` | - |
 | 32 | `0x142312480` | `CryptoPP::Filter::CopyRangeTo2` | - |
-| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::ChannelCreatePutSpace` | - |
-| 34 | `0x1423059f0` | `CryptoPP::BufferedTransformation::ChannelPut2` | - |
-| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::ChannelPutModifiable2` | - |
-| 36 | `0x1423058e0` | `CryptoPP::BufferedTransformation::ChannelFlush` | - |
-| 37 | `0x142305970` | `CryptoPP::BufferedTransformation::ChannelMessageSeriesEnd` | - |
-| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::SetRetrievalChannel` | - |
+| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::`<br>`ChannelCreatePutSpace` | - |
+| 34 | `0x1423059f0` | `CryptoPP::BufferedTransformation::`<br>`ChannelPut2` | - |
+| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::`<br>`ChannelPutModifiable2` | - |
+| 36 | `0x1423058e0` | `CryptoPP::BufferedTransformation::`<br>`ChannelFlush` | - |
+| 37 | `0x142305970` | `CryptoPP::BufferedTransformation::`<br>`ChannelMessageSeriesEnd` | - |
+| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::`<br>`SetRetrievalChannel` | - |
 | 39 | `0x140390170` | `CryptoPP::Filter::Attachable` | - |
 | 40 | `0x142311d50` | `CryptoPP::Filter::AttachedTransformation` | - |
 | 41 | `0x142311d00` | `CryptoPP::Filter::AttachedTransformation` | - |
 | 42 | `0x142312680` | `CryptoPP::Filter::Detach` | - |
 | 43 | `0x1423057e0` | `CryptoPP::BufferedTransformation::Attach` | - |
 | 44 | `0x1423140f0` | `CryptoPP::Filter::NewDefaultAttachment` | - |
-| 45 | `0x140390e50` | `CryptoPP::Filter::ShouldPropagateMessageEnd` | - |
-| 46 | `0x140390e60` | `CryptoPP::Filter::ShouldPropagateMessageSeriesEnd` | - |
+| 45 | `0x140390e50` | `CryptoPP::Filter::`<br>`ShouldPropagateMessageEnd` | - |
+| 46 | `0x140390e60` | `CryptoPP::Filter::`<br>`ShouldPropagateMessageSeriesEnd` | - |
 | 47 | `0x140390830` | `CryptoPP::FilterWithBufferedInput::`<br>`InitializeDerivedAndReturnNewSizes` | - |
-| 48 | `0x140390820` | `CryptoPP::FilterWithBufferedInput::InitializeDerived` | - |
+| 48 | `0x140390820` | `CryptoPP::FilterWithBufferedInput::`<br>`InitializeDerived` | - |
 | 49 | `0x14280ef52` | `Unk_CMISAnchorSvc::DecRefCount` | - |
-| 50 | `0x140390ba0` | `CryptoPP::FilterWithBufferedInput::NextPutSingle` | - |
+| 50 | `0x140390ba0` | `CryptoPP::FilterWithBufferedInput::`<br>`NextPutSingle` | - |
 | 51 | `0x1423141f0` | `FUN_1423141f0` | - |
 | 52 | `0x142314130` | `FUN_142314130` | - |
 | 53 | `0x14280ef52` | `Unk_CMISAnchorSvc::DecRefCount` | - |
-| 54 | `0x140390700` | `CryptoPP::FilterWithBufferedInput::FlushDerived` | - |
-| 55 | `0x140390b80` | `CryptoPP::FilterWithBufferedInput::NextPut` | - |
+| 54 | `0x140390700` | `CryptoPP::FilterWithBufferedInput::`<br>`FlushDerived` | - |
+| 55 | `0x140390b80` | `CryptoPP::FilterWithBufferedInput::`<br>`NextPut` | - |
 
 ### Vftable `0x14311da58` · subobject +0x8 · 3 slots
 
@@ -1000,8 +1000,8 @@ COL `0x1432d2f10` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x142311494` | `FUN_142311494` | - |
-| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::GetMaxWaitObjectCount` | - |
-| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::GetWaitObjects` | - |
+| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::`<br>`GetMaxWaitObjectCount` | - |
+| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::`<br>`GetWaitObjects` | - |
 
 ## CryptoPP::FixedBlockSize<16>
 
@@ -1029,9 +1029,9 @@ RTTI `CryptoPP::GF2NP` · TD `0x143aa3de0` · 1 RTTI vftables, 25 slots · flags
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::QuotientRing<class`<br>`CryptoPP::EuclideanDomainOf<class`<br>`CryptoPP::PolynomialMod2>>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `CryptoPP::AbstractRing<class`<br>`CryptoPP::PolynomialMod2>` | 0 | -1 | 0 | 1 | 64 | - |
-| 3 | `CryptoPP::AbstractGroup<class`<br>`CryptoPP::PolynomialMod2>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `CryptoPP::`<br>`QuotientRing<class`<br>`CryptoPP::`<br>`EuclideanDomainOf<`<br>`class CryptoPP::`<br>`PolynomialMod2>>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `CryptoPP::`<br>`AbstractRing<class`<br>`CryptoPP::`<br>`PolynomialMod2>` | 0 | -1 | 0 | 1 | 64 | - |
+| 3 | `CryptoPP::`<br>`AbstractGroup<class`<br>`CryptoPP::`<br>`PolynomialMod2>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x143125f78` · subobject +0x0 · 25 slots
 
@@ -1076,9 +1076,9 @@ RTTI `CryptoPP::GF2NPP` · TD `0x143aa4030` · 1 RTTI vftables, 25 slots · flag
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `CryptoPP::GF2NP` | 0 | -1 | 0 | 3 | 64 | - |
-| 2 | `CryptoPP::QuotientRing<class`<br>`CryptoPP::EuclideanDomainOf<class`<br>`CryptoPP::PolynomialMod2>>` | 0 | -1 | 0 | 2 | 64 | - |
-| 3 | `CryptoPP::AbstractRing<class`<br>`CryptoPP::PolynomialMod2>` | 0 | -1 | 0 | 1 | 64 | - |
-| 4 | `CryptoPP::AbstractGroup<class`<br>`CryptoPP::PolynomialMod2>` | 0 | -1 | 0 | 0 | 64 | - |
+| 2 | `CryptoPP::`<br>`QuotientRing<class`<br>`CryptoPP::`<br>`EuclideanDomainOf<`<br>`class CryptoPP::`<br>`PolynomialMod2>>` | 0 | -1 | 0 | 2 | 64 | - |
+| 3 | `CryptoPP::`<br>`AbstractRing<class`<br>`CryptoPP::`<br>`PolynomialMod2>` | 0 | -1 | 0 | 1 | 64 | - |
+| 4 | `CryptoPP::`<br>`AbstractGroup<class`<br>`CryptoPP::`<br>`PolynomialMod2>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x143126048` · subobject +0x0 · 25 slots
 
@@ -1123,9 +1123,9 @@ RTTI `CryptoPP::GF2NT` · TD `0x143aab188` · 1 RTTI vftables, 25 slots · flags
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `CryptoPP::GF2NP` | 0 | -1 | 0 | 3 | 64 | - |
-| 2 | `CryptoPP::QuotientRing<class`<br>`CryptoPP::EuclideanDomainOf<class`<br>`CryptoPP::PolynomialMod2>>` | 0 | -1 | 0 | 2 | 64 | - |
-| 3 | `CryptoPP::AbstractRing<class`<br>`CryptoPP::PolynomialMod2>` | 0 | -1 | 0 | 1 | 64 | - |
-| 4 | `CryptoPP::AbstractGroup<class`<br>`CryptoPP::PolynomialMod2>` | 0 | -1 | 0 | 0 | 64 | - |
+| 2 | `CryptoPP::`<br>`QuotientRing<class`<br>`CryptoPP::`<br>`EuclideanDomainOf<`<br>`class CryptoPP::`<br>`PolynomialMod2>>` | 0 | -1 | 0 | 2 | 64 | - |
+| 3 | `CryptoPP::`<br>`AbstractRing<class`<br>`CryptoPP::`<br>`PolynomialMod2>` | 0 | -1 | 0 | 1 | 64 | - |
+| 4 | `CryptoPP::`<br>`AbstractGroup<class`<br>`CryptoPP::`<br>`PolynomialMod2>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x143130c58` · subobject +0x0 · 25 slots
 
@@ -1169,13 +1169,13 @@ RTTI `CryptoPP::Grouper` · TD `0x143a58788` · 2 RTTI vftables, 50 slots · fla
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::Bufferless<class`<br>`CryptoPP::Filter>` | 0 | -1 | 0 | 6 | 64 | - |
+| 1 | `CryptoPP::`<br>`Bufferless<class`<br>`CryptoPP::Filter>` | 0 | -1 | 0 | 6 | 64 | - |
 | 2 | `CryptoPP::Filter` | 0 | -1 | 0 | 5 | 64 | - |
-| 3 | `CryptoPP::BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
+| 3 | `CryptoPP::`<br>`BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
 | 4 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
 | 5 | `CryptoPP::Clonable` | 0 | -1 | 0 | 0 | 64 | - |
 | 6 | `CryptoPP::Waitable` | 8 | -1 | 0 | 0 | 64 | - |
-| 7 | `CryptoPP::NotCopyable` | 24 | -1 | 0 | 0 | 64 | - |
+| 7 | `CryptoPP::`<br>`NotCopyable` | 24 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142d30e70` · subobject +0x0 · 47 slots
 
@@ -1186,50 +1186,50 @@ COL `0x1432300d8` · cdOffset 0
 | 0 | `0x14038fc10` | `Grouper::CryptoPP::~CryptoPP` | - |
 | 1 | `0x1403904d0` | `CryptoPP::Clonable::Clone` | - |
 | 2 | `0x14038fe50` | `CryptoPP::Algorithm::AlgorithmName` | - |
-| 3 | `0x140390570` | `CryptoPP::BufferedTransformation::CreatePutSpace` | - |
-| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::CanModifyInput` | - |
+| 3 | `0x140390570` | `CryptoPP::BufferedTransformation::`<br>`CreatePutSpace` | - |
+| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::`<br>`CanModifyInput` | - |
 | 5 | `0x142316c50` | `CryptoPP::Grouper::Put2` | - |
-| 6 | `0x140390d90` | `CryptoPP::BufferedTransformation::PutModifiable2` | - |
+| 6 | `0x140390d90` | `CryptoPP::BufferedTransformation::`<br>`PutModifiable2` | - |
 | 7 | `0x1423165f0` | `CryptoPP::Grouper::IsolatedInitialize` | - |
 | 8 | `0x140390880` | `Bufferless::IsolatedFlush` | - |
-| 9 | `0x140390990` | `CryptoPP::BufferedTransformation::IsolatedMessageSeriesEnd` | - |
+| 9 | `0x140390990` | `CryptoPP::BufferedTransformation::`<br>`IsolatedMessageSeriesEnd` | - |
 | 10 | `0x142312cb0` | `CryptoPP::Filter::Initialize` | - |
 | 11 | `0x1423128c0` | `CryptoPP::Filter::Flush` | - |
 | 12 | `0x142313f60` | `CryptoPP::Filter::MessageSeriesEnd` | - |
-| 13 | `0x140390e40` | `CryptoPP::BufferedTransformation::SetAutoSignalPropagation` | - |
-| 14 | `0x140390760` | `CryptoPP::BufferedTransformation::GetAutoSignalPropagation` | - |
-| 15 | `0x142306a10` | `CryptoPP::BufferedTransformation::MaxRetrievable` | - |
-| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::AnyRetrievable` | - |
+| 13 | `0x140390e40` | `CryptoPP::BufferedTransformation::`<br>`SetAutoSignalPropagation` | - |
+| 14 | `0x140390760` | `CryptoPP::BufferedTransformation::`<br>`GetAutoSignalPropagation` | - |
+| 15 | `0x142306a10` | `CryptoPP::BufferedTransformation::`<br>`MaxRetrievable` | - |
+| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::`<br>`AnyRetrievable` | - |
 | 17 | `0x142306490` | `CryptoPP::BufferedTransformation::Get` | - |
 | 18 | `0x142306430` | `CryptoPP::BufferedTransformation::Get` | - |
 | 19 | `0x142306d00` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 20 | `0x142306ca0` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 21 | `0x1423078d0` | `CryptoPP::BufferedTransformation::Skip` | - |
-| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::TotalBytesRetrievable` | - |
-| 23 | `0x142306be0` | `CryptoPP::BufferedTransformation::NumberOfMessages` | - |
-| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::AnyMessages` | - |
-| 25 | `0x1423067e0` | `CryptoPP::BufferedTransformation::GetNextMessage` | - |
-| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::SkipMessages` | - |
-| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::SkipAll` | - |
-| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::GetNextMessageSeries` | - |
-| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::NumberOfMessagesInThisSeries` | - |
-| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::NumberOfMessageSeries` | - |
+| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::`<br>`TotalBytesRetrievable` | - |
+| 23 | `0x142306be0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessages` | - |
+| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::`<br>`AnyMessages` | - |
+| 25 | `0x1423067e0` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessage` | - |
+| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::`<br>`SkipMessages` | - |
+| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::`<br>`SkipAll` | - |
+| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessageSeries` | - |
+| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessagesInThisSeries` | - |
+| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessageSeries` | - |
 | 31 | `0x1423159a0` | `CryptoPP::Filter::TransferTo2` | - |
 | 32 | `0x142312480` | `CryptoPP::Filter::CopyRangeTo2` | - |
-| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::ChannelCreatePutSpace` | - |
-| 34 | `0x1423059f0` | `CryptoPP::BufferedTransformation::ChannelPut2` | - |
-| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::ChannelPutModifiable2` | - |
-| 36 | `0x1423058e0` | `CryptoPP::BufferedTransformation::ChannelFlush` | - |
-| 37 | `0x142305970` | `CryptoPP::BufferedTransformation::ChannelMessageSeriesEnd` | - |
-| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::SetRetrievalChannel` | - |
+| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::`<br>`ChannelCreatePutSpace` | - |
+| 34 | `0x1423059f0` | `CryptoPP::BufferedTransformation::`<br>`ChannelPut2` | - |
+| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::`<br>`ChannelPutModifiable2` | - |
+| 36 | `0x1423058e0` | `CryptoPP::BufferedTransformation::`<br>`ChannelFlush` | - |
+| 37 | `0x142305970` | `CryptoPP::BufferedTransformation::`<br>`ChannelMessageSeriesEnd` | - |
+| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::`<br>`SetRetrievalChannel` | - |
 | 39 | `0x140390170` | `CryptoPP::Filter::Attachable` | - |
 | 40 | `0x142311d50` | `CryptoPP::Filter::AttachedTransformation` | - |
 | 41 | `0x142311d00` | `CryptoPP::Filter::AttachedTransformation` | - |
 | 42 | `0x142312680` | `CryptoPP::Filter::Detach` | - |
 | 43 | `0x1423057e0` | `CryptoPP::BufferedTransformation::Attach` | - |
 | 44 | `0x1423140f0` | `CryptoPP::Filter::NewDefaultAttachment` | - |
-| 45 | `0x140390e50` | `CryptoPP::Filter::ShouldPropagateMessageEnd` | - |
-| 46 | `0x140390e60` | `CryptoPP::Filter::ShouldPropagateMessageSeriesEnd` | - |
+| 45 | `0x140390e50` | `CryptoPP::Filter::`<br>`ShouldPropagateMessageEnd` | - |
+| 46 | `0x140390e60` | `CryptoPP::Filter::`<br>`ShouldPropagateMessageSeriesEnd` | - |
 
 ### Vftable `0x142d30ff0` · subobject +0x8 · 3 slots
 
@@ -1238,8 +1238,8 @@ COL `0x143230190` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x14038f96c` | `Grouper::CryptoPP::~CryptoPP` | - |
-| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::GetMaxWaitObjectCount` | - |
-| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::GetWaitObjects` | - |
+| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::`<br>`GetMaxWaitObjectCount` | - |
+| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::`<br>`GetWaitObjects` | - |
 
 ## CryptoPP::HashFilter
 
@@ -1251,14 +1251,14 @@ RTTI `CryptoPP::HashFilter` · TD `0x143aa1370` · 2 RTTI vftables, 50 slots · 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::Bufferless<class`<br>`CryptoPP::Filter>` | 0 | -1 | 0 | 6 | 64 | - |
+| 1 | `CryptoPP::`<br>`Bufferless<class`<br>`CryptoPP::Filter>` | 0 | -1 | 0 | 6 | 64 | - |
 | 2 | `CryptoPP::Filter` | 0 | -1 | 0 | 5 | 64 | - |
-| 3 | `CryptoPP::BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
+| 3 | `CryptoPP::`<br>`BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
 | 4 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
 | 5 | `CryptoPP::Clonable` | 0 | -1 | 0 | 0 | 64 | - |
 | 6 | `CryptoPP::Waitable` | 8 | -1 | 0 | 0 | 64 | - |
-| 7 | `CryptoPP::NotCopyable` | 24 | -1 | 0 | 0 | 64 | - |
-| 8 | `CryptoPP::FilterPutSpaceHelper` | 48 | -1 | 0 | 0 | 77 | - |
+| 7 | `CryptoPP::`<br>`NotCopyable` | 24 | -1 | 0 | 0 | 64 | - |
+| 8 | `CryptoPP::`<br>`FilterPutSpaceHelper` | 48 | -1 | 0 | 0 | 77 | - |
 
 ### Vftable `0x14311dc60` · subobject +0x0 · 47 slots
 
@@ -1270,49 +1270,49 @@ COL `0x1432d3118` · cdOffset 0
 | 1 | `0x1403904d0` | `CryptoPP::Clonable::Clone` | - |
 | 2 | `0x142311b50` | `FUN_142311b50` | - |
 | 3 | `0x142312640` | `FUN_142312640` | - |
-| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::CanModifyInput` | - |
+| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::`<br>`CanModifyInput` | - |
 | 5 | `0x142314810` | `FUN_142314810` | - |
-| 6 | `0x140390d90` | `CryptoPP::BufferedTransformation::PutModifiable2` | - |
+| 6 | `0x140390d90` | `CryptoPP::BufferedTransformation::`<br>`PutModifiable2` | - |
 | 7 | `0x1423135f0` | `FUN_1423135f0` | - |
 | 8 | `0x140390880` | `Bufferless::IsolatedFlush` | - |
-| 9 | `0x140390990` | `CryptoPP::BufferedTransformation::IsolatedMessageSeriesEnd` | - |
+| 9 | `0x140390990` | `CryptoPP::BufferedTransformation::`<br>`IsolatedMessageSeriesEnd` | - |
 | 10 | `0x142312cb0` | `CryptoPP::Filter::Initialize` | - |
 | 11 | `0x1423128c0` | `CryptoPP::Filter::Flush` | - |
 | 12 | `0x142313f60` | `CryptoPP::Filter::MessageSeriesEnd` | - |
-| 13 | `0x140390e40` | `CryptoPP::BufferedTransformation::SetAutoSignalPropagation` | - |
-| 14 | `0x140390760` | `CryptoPP::BufferedTransformation::GetAutoSignalPropagation` | - |
-| 15 | `0x142306a10` | `CryptoPP::BufferedTransformation::MaxRetrievable` | - |
-| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::AnyRetrievable` | - |
+| 13 | `0x140390e40` | `CryptoPP::BufferedTransformation::`<br>`SetAutoSignalPropagation` | - |
+| 14 | `0x140390760` | `CryptoPP::BufferedTransformation::`<br>`GetAutoSignalPropagation` | - |
+| 15 | `0x142306a10` | `CryptoPP::BufferedTransformation::`<br>`MaxRetrievable` | - |
+| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::`<br>`AnyRetrievable` | - |
 | 17 | `0x142306490` | `CryptoPP::BufferedTransformation::Get` | - |
 | 18 | `0x142306430` | `CryptoPP::BufferedTransformation::Get` | - |
 | 19 | `0x142306d00` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 20 | `0x142306ca0` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 21 | `0x1423078d0` | `CryptoPP::BufferedTransformation::Skip` | - |
-| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::TotalBytesRetrievable` | - |
-| 23 | `0x142306be0` | `CryptoPP::BufferedTransformation::NumberOfMessages` | - |
-| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::AnyMessages` | - |
-| 25 | `0x1423067e0` | `CryptoPP::BufferedTransformation::GetNextMessage` | - |
-| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::SkipMessages` | - |
-| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::SkipAll` | - |
-| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::GetNextMessageSeries` | - |
-| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::NumberOfMessagesInThisSeries` | - |
-| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::NumberOfMessageSeries` | - |
+| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::`<br>`TotalBytesRetrievable` | - |
+| 23 | `0x142306be0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessages` | - |
+| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::`<br>`AnyMessages` | - |
+| 25 | `0x1423067e0` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessage` | - |
+| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::`<br>`SkipMessages` | - |
+| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::`<br>`SkipAll` | - |
+| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessageSeries` | - |
+| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessagesInThisSeries` | - |
+| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessageSeries` | - |
 | 31 | `0x1423159a0` | `CryptoPP::Filter::TransferTo2` | - |
 | 32 | `0x142312480` | `CryptoPP::Filter::CopyRangeTo2` | - |
-| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::ChannelCreatePutSpace` | - |
-| 34 | `0x1423059f0` | `CryptoPP::BufferedTransformation::ChannelPut2` | - |
-| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::ChannelPutModifiable2` | - |
-| 36 | `0x1423058e0` | `CryptoPP::BufferedTransformation::ChannelFlush` | - |
-| 37 | `0x142305970` | `CryptoPP::BufferedTransformation::ChannelMessageSeriesEnd` | - |
-| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::SetRetrievalChannel` | - |
+| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::`<br>`ChannelCreatePutSpace` | - |
+| 34 | `0x1423059f0` | `CryptoPP::BufferedTransformation::`<br>`ChannelPut2` | - |
+| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::`<br>`ChannelPutModifiable2` | - |
+| 36 | `0x1423058e0` | `CryptoPP::BufferedTransformation::`<br>`ChannelFlush` | - |
+| 37 | `0x142305970` | `CryptoPP::BufferedTransformation::`<br>`ChannelMessageSeriesEnd` | - |
+| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::`<br>`SetRetrievalChannel` | - |
 | 39 | `0x140390170` | `CryptoPP::Filter::Attachable` | - |
 | 40 | `0x142311d50` | `CryptoPP::Filter::AttachedTransformation` | - |
 | 41 | `0x142311d00` | `CryptoPP::Filter::AttachedTransformation` | - |
 | 42 | `0x142312680` | `CryptoPP::Filter::Detach` | - |
 | 43 | `0x1423057e0` | `CryptoPP::BufferedTransformation::Attach` | - |
 | 44 | `0x1423140f0` | `CryptoPP::Filter::NewDefaultAttachment` | - |
-| 45 | `0x140390e50` | `CryptoPP::Filter::ShouldPropagateMessageEnd` | - |
-| 46 | `0x140390e60` | `CryptoPP::Filter::ShouldPropagateMessageSeriesEnd` | - |
+| 45 | `0x140390e50` | `CryptoPP::Filter::`<br>`ShouldPropagateMessageEnd` | - |
+| 46 | `0x140390e60` | `CryptoPP::Filter::`<br>`ShouldPropagateMessageSeriesEnd` | - |
 
 ### Vftable `0x14311dde0` · subobject +0x8 · 3 slots
 
@@ -1321,8 +1321,8 @@ COL `0x1432d3200` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x1423114a0` | `FUN_1423114a0` | - |
-| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::GetMaxWaitObjectCount` | - |
-| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::GetWaitObjects` | - |
+| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::`<br>`GetMaxWaitObjectCount` | - |
+| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::`<br>`GetWaitObjects` | - |
 
 ## CryptoPP::HashInputTooLong
 
@@ -1334,7 +1334,7 @@ RTTI `CryptoPP::HashInputTooLong` · TD `0x143aa0f70` · 1 RTTI vftables, 2 slot
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::InvalidDataFormat` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `CryptoPP::`<br>`InvalidDataFormat` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `CryptoPP::Exception` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `std::exception` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -1365,13 +1365,13 @@ RTTI `CryptoPP::HashVerificationFilter` · TD `0x143aa13a0` · 2 RTTI vftables, 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::FilterWithBufferedInput` | 0 | -1 | 0 | 6 | 64 | - |
+| 1 | `CryptoPP::`<br>`FilterWithBufferedInput` | 0 | -1 | 0 | 6 | 64 | - |
 | 2 | `CryptoPP::Filter` | 0 | -1 | 0 | 5 | 64 | - |
-| 3 | `CryptoPP::BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
+| 3 | `CryptoPP::`<br>`BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
 | 4 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
 | 5 | `CryptoPP::Clonable` | 0 | -1 | 0 | 0 | 64 | - |
 | 6 | `CryptoPP::Waitable` | 8 | -1 | 0 | 0 | 64 | - |
-| 7 | `CryptoPP::NotCopyable` | 24 | -1 | 0 | 0 | 64 | - |
+| 7 | `CryptoPP::`<br>`NotCopyable` | 24 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x14311de18` · subobject +0x0 · 56 slots
 
@@ -1382,59 +1382,59 @@ COL `0x1432d3228` · cdOffset 0
 | 0 | `0x1423117c0` | `FUN_1423117c0` | - |
 | 1 | `0x1403904d0` | `CryptoPP::Clonable::Clone` | - |
 | 2 | `0x142311b70` | `FUN_142311b70` | - |
-| 3 | `0x140390570` | `CryptoPP::BufferedTransformation::CreatePutSpace` | - |
-| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::CanModifyInput` | - |
+| 3 | `0x140390570` | `CryptoPP::BufferedTransformation::`<br>`CreatePutSpace` | - |
+| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::`<br>`CanModifyInput` | - |
 | 5 | `0x140390cf0` | `CryptoPP::FilterWithBufferedInput::Put2` | - |
-| 6 | `0x140390de0` | `CryptoPP::FilterWithBufferedInput::PutModifiable2` | - |
-| 7 | `0x142313520` | `CryptoPP::FilterWithBufferedInput::IsolatedInitialize` | - |
+| 6 | `0x140390de0` | `CryptoPP::FilterWithBufferedInput::`<br>`PutModifiable2` | - |
+| 7 | `0x142313520` | `CryptoPP::FilterWithBufferedInput::`<br>`IsolatedInitialize` | - |
 | 8 | `0x142313350` | `FUN_142313350` | - |
-| 9 | `0x140390990` | `CryptoPP::BufferedTransformation::IsolatedMessageSeriesEnd` | - |
+| 9 | `0x140390990` | `CryptoPP::BufferedTransformation::`<br>`IsolatedMessageSeriesEnd` | - |
 | 10 | `0x142312cb0` | `CryptoPP::Filter::Initialize` | - |
 | 11 | `0x1423128c0` | `CryptoPP::Filter::Flush` | - |
 | 12 | `0x142313f60` | `CryptoPP::Filter::MessageSeriesEnd` | - |
-| 13 | `0x140390e40` | `CryptoPP::BufferedTransformation::SetAutoSignalPropagation` | - |
-| 14 | `0x140390760` | `CryptoPP::BufferedTransformation::GetAutoSignalPropagation` | - |
-| 15 | `0x142306a10` | `CryptoPP::BufferedTransformation::MaxRetrievable` | - |
-| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::AnyRetrievable` | - |
+| 13 | `0x140390e40` | `CryptoPP::BufferedTransformation::`<br>`SetAutoSignalPropagation` | - |
+| 14 | `0x140390760` | `CryptoPP::BufferedTransformation::`<br>`GetAutoSignalPropagation` | - |
+| 15 | `0x142306a10` | `CryptoPP::BufferedTransformation::`<br>`MaxRetrievable` | - |
+| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::`<br>`AnyRetrievable` | - |
 | 17 | `0x142306490` | `CryptoPP::BufferedTransformation::Get` | - |
 | 18 | `0x142306430` | `CryptoPP::BufferedTransformation::Get` | - |
 | 19 | `0x142306d00` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 20 | `0x142306ca0` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 21 | `0x1423078d0` | `CryptoPP::BufferedTransformation::Skip` | - |
-| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::TotalBytesRetrievable` | - |
-| 23 | `0x142306be0` | `CryptoPP::BufferedTransformation::NumberOfMessages` | - |
-| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::AnyMessages` | - |
-| 25 | `0x1423067e0` | `CryptoPP::BufferedTransformation::GetNextMessage` | - |
-| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::SkipMessages` | - |
-| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::SkipAll` | - |
-| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::GetNextMessageSeries` | - |
-| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::NumberOfMessagesInThisSeries` | - |
-| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::NumberOfMessageSeries` | - |
+| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::`<br>`TotalBytesRetrievable` | - |
+| 23 | `0x142306be0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessages` | - |
+| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::`<br>`AnyMessages` | - |
+| 25 | `0x1423067e0` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessage` | - |
+| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::`<br>`SkipMessages` | - |
+| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::`<br>`SkipAll` | - |
+| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessageSeries` | - |
+| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessagesInThisSeries` | - |
+| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessageSeries` | - |
 | 31 | `0x1423159a0` | `CryptoPP::Filter::TransferTo2` | - |
 | 32 | `0x142312480` | `CryptoPP::Filter::CopyRangeTo2` | - |
-| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::ChannelCreatePutSpace` | - |
-| 34 | `0x1423059f0` | `CryptoPP::BufferedTransformation::ChannelPut2` | - |
-| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::ChannelPutModifiable2` | - |
-| 36 | `0x1423058e0` | `CryptoPP::BufferedTransformation::ChannelFlush` | - |
-| 37 | `0x142305970` | `CryptoPP::BufferedTransformation::ChannelMessageSeriesEnd` | - |
-| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::SetRetrievalChannel` | - |
+| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::`<br>`ChannelCreatePutSpace` | - |
+| 34 | `0x1423059f0` | `CryptoPP::BufferedTransformation::`<br>`ChannelPut2` | - |
+| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::`<br>`ChannelPutModifiable2` | - |
+| 36 | `0x1423058e0` | `CryptoPP::BufferedTransformation::`<br>`ChannelFlush` | - |
+| 37 | `0x142305970` | `CryptoPP::BufferedTransformation::`<br>`ChannelMessageSeriesEnd` | - |
+| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::`<br>`SetRetrievalChannel` | - |
 | 39 | `0x140390170` | `CryptoPP::Filter::Attachable` | - |
 | 40 | `0x142311d50` | `CryptoPP::Filter::AttachedTransformation` | - |
 | 41 | `0x142311d00` | `CryptoPP::Filter::AttachedTransformation` | - |
 | 42 | `0x142312680` | `CryptoPP::Filter::Detach` | - |
 | 43 | `0x1423057e0` | `CryptoPP::BufferedTransformation::Attach` | - |
 | 44 | `0x1423140f0` | `CryptoPP::Filter::NewDefaultAttachment` | - |
-| 45 | `0x140390e50` | `CryptoPP::Filter::ShouldPropagateMessageEnd` | - |
-| 46 | `0x140390e60` | `CryptoPP::Filter::ShouldPropagateMessageSeriesEnd` | - |
+| 45 | `0x140390e50` | `CryptoPP::Filter::`<br>`ShouldPropagateMessageEnd` | - |
+| 46 | `0x140390e60` | `CryptoPP::Filter::`<br>`ShouldPropagateMessageSeriesEnd` | - |
 | 47 | `0x142312fa0` | `FUN_142312fa0` | - |
-| 48 | `0x140390820` | `CryptoPP::FilterWithBufferedInput::InitializeDerived` | - |
+| 48 | `0x140390820` | `CryptoPP::FilterWithBufferedInput::`<br>`InitializeDerived` | - |
 | 49 | `0x1423126f0` | `FUN_1423126f0` | - |
-| 50 | `0x140390ba0` | `CryptoPP::FilterWithBufferedInput::NextPutSingle` | - |
+| 50 | `0x140390ba0` | `CryptoPP::FilterWithBufferedInput::`<br>`NextPutSingle` | - |
 | 51 | `0x142314240` | `FUN_142314240` | - |
 | 52 | `0x142314130` | `FUN_142314130` | - |
 | 53 | `0x142313830` | `FUN_142313830` | - |
-| 54 | `0x140390700` | `CryptoPP::FilterWithBufferedInput::FlushDerived` | - |
-| 55 | `0x140390b80` | `CryptoPP::FilterWithBufferedInput::NextPut` | - |
+| 54 | `0x140390700` | `CryptoPP::FilterWithBufferedInput::`<br>`FlushDerived` | - |
+| 55 | `0x140390b80` | `CryptoPP::FilterWithBufferedInput::`<br>`NextPut` | - |
 
 ### Vftable `0x14311dfe0` · subobject +0x8 · 3 slots
 
@@ -1443,8 +1443,8 @@ COL `0x1432d32e0` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x1423114ac` | `FUN_1423114ac` | - |
-| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::GetMaxWaitObjectCount` | - |
-| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::GetWaitObjects` | - |
+| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::`<br>`GetMaxWaitObjectCount` | - |
+| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::`<br>`GetWaitObjects` | - |
 
 ## CryptoPP::HashVerificationFilter::HashVerificationFailed
 
@@ -1478,14 +1478,14 @@ RTTI `CryptoPP::HexDecoder` · TD `0x143aa43b8` · 2 RTTI vftables, 51 slots · 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::BaseN_Decoder` | 0 | -1 | 0 | 7 | 64 | - |
-| 2 | `CryptoPP::Unflushable<class`<br>`CryptoPP::Filter>` | 0 | -1 | 0 | 6 | 64 | - |
+| 1 | `CryptoPP::`<br>`BaseN_Decoder` | 0 | -1 | 0 | 7 | 64 | - |
+| 2 | `CryptoPP::`<br>`Unflushable<class`<br>`CryptoPP::Filter>` | 0 | -1 | 0 | 6 | 64 | - |
 | 3 | `CryptoPP::Filter` | 0 | -1 | 0 | 5 | 64 | - |
-| 4 | `CryptoPP::BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
+| 4 | `CryptoPP::`<br>`BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
 | 5 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
 | 6 | `CryptoPP::Clonable` | 0 | -1 | 0 | 0 | 64 | - |
 | 7 | `CryptoPP::Waitable` | 8 | -1 | 0 | 0 | 64 | - |
-| 8 | `CryptoPP::NotCopyable` | 24 | -1 | 0 | 0 | 64 | - |
+| 8 | `CryptoPP::`<br>`NotCopyable` | 24 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x1431263f8` · subobject +0x0 · 48 slots
 
@@ -1496,50 +1496,50 @@ COL `0x1432d7bf8` · cdOffset 0
 | 0 | `0x14232d200` | `FUN_14232d200` | - |
 | 1 | `0x1403904d0` | `CryptoPP::Clonable::Clone` | - |
 | 2 | `0x14038fe50` | `CryptoPP::Algorithm::AlgorithmName` | - |
-| 3 | `0x140390570` | `CryptoPP::BufferedTransformation::CreatePutSpace` | - |
-| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::CanModifyInput` | - |
+| 3 | `0x140390570` | `CryptoPP::BufferedTransformation::`<br>`CreatePutSpace` | - |
+| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::`<br>`CanModifyInput` | - |
 | 5 | `0x142316810` | `CryptoPP::BaseN_Decoder::Put2` | - |
-| 6 | `0x140390d90` | `CryptoPP::BufferedTransformation::PutModifiable2` | - |
+| 6 | `0x140390d90` | `CryptoPP::BufferedTransformation::`<br>`PutModifiable2` | - |
 | 7 | `0x142317290` | `FUN_142317290` | - |
 | 8 | `0x1403908c0` | `Unflushable::IsolatedFlush` | - |
-| 9 | `0x140390990` | `CryptoPP::BufferedTransformation::IsolatedMessageSeriesEnd` | - |
+| 9 | `0x140390990` | `CryptoPP::BufferedTransformation::`<br>`IsolatedMessageSeriesEnd` | - |
 | 10 | `0x142312cb0` | `CryptoPP::Filter::Initialize` | - |
 | 11 | `0x1403906b0` | `Unflushable::Flush` | - |
 | 12 | `0x142313f60` | `CryptoPP::Filter::MessageSeriesEnd` | - |
-| 13 | `0x140390e40` | `CryptoPP::BufferedTransformation::SetAutoSignalPropagation` | - |
-| 14 | `0x140390760` | `CryptoPP::BufferedTransformation::GetAutoSignalPropagation` | - |
-| 15 | `0x142306a10` | `CryptoPP::BufferedTransformation::MaxRetrievable` | - |
-| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::AnyRetrievable` | - |
+| 13 | `0x140390e40` | `CryptoPP::BufferedTransformation::`<br>`SetAutoSignalPropagation` | - |
+| 14 | `0x140390760` | `CryptoPP::BufferedTransformation::`<br>`GetAutoSignalPropagation` | - |
+| 15 | `0x142306a10` | `CryptoPP::BufferedTransformation::`<br>`MaxRetrievable` | - |
+| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::`<br>`AnyRetrievable` | - |
 | 17 | `0x142306490` | `CryptoPP::BufferedTransformation::Get` | - |
 | 18 | `0x142306430` | `CryptoPP::BufferedTransformation::Get` | - |
 | 19 | `0x142306d00` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 20 | `0x142306ca0` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 21 | `0x1423078d0` | `CryptoPP::BufferedTransformation::Skip` | - |
-| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::TotalBytesRetrievable` | - |
-| 23 | `0x142306be0` | `CryptoPP::BufferedTransformation::NumberOfMessages` | - |
-| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::AnyMessages` | - |
-| 25 | `0x1423067e0` | `CryptoPP::BufferedTransformation::GetNextMessage` | - |
-| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::SkipMessages` | - |
-| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::SkipAll` | - |
-| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::GetNextMessageSeries` | - |
-| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::NumberOfMessagesInThisSeries` | - |
-| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::NumberOfMessageSeries` | - |
+| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::`<br>`TotalBytesRetrievable` | - |
+| 23 | `0x142306be0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessages` | - |
+| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::`<br>`AnyMessages` | - |
+| 25 | `0x1423067e0` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessage` | - |
+| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::`<br>`SkipMessages` | - |
+| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::`<br>`SkipAll` | - |
+| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessageSeries` | - |
+| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessagesInThisSeries` | - |
+| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessageSeries` | - |
 | 31 | `0x1423159a0` | `CryptoPP::Filter::TransferTo2` | - |
 | 32 | `0x142312480` | `CryptoPP::Filter::CopyRangeTo2` | - |
-| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::ChannelCreatePutSpace` | - |
-| 34 | `0x1423059f0` | `CryptoPP::BufferedTransformation::ChannelPut2` | - |
-| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::ChannelPutModifiable2` | - |
+| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::`<br>`ChannelCreatePutSpace` | - |
+| 34 | `0x1423059f0` | `CryptoPP::BufferedTransformation::`<br>`ChannelPut2` | - |
+| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::`<br>`ChannelPutModifiable2` | - |
 | 36 | `0x140390290` | `Unflushable::ChannelFlush` | - |
-| 37 | `0x142305970` | `CryptoPP::BufferedTransformation::ChannelMessageSeriesEnd` | - |
-| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::SetRetrievalChannel` | - |
+| 37 | `0x142305970` | `CryptoPP::BufferedTransformation::`<br>`ChannelMessageSeriesEnd` | - |
+| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::`<br>`SetRetrievalChannel` | - |
 | 39 | `0x140390170` | `CryptoPP::Filter::Attachable` | - |
 | 40 | `0x142311d50` | `CryptoPP::Filter::AttachedTransformation` | - |
 | 41 | `0x142311d00` | `CryptoPP::Filter::AttachedTransformation` | - |
 | 42 | `0x142312680` | `CryptoPP::Filter::Detach` | - |
 | 43 | `0x1423057e0` | `CryptoPP::BufferedTransformation::Attach` | - |
 | 44 | `0x1423140f0` | `CryptoPP::Filter::NewDefaultAttachment` | - |
-| 45 | `0x140390e50` | `CryptoPP::Filter::ShouldPropagateMessageEnd` | - |
-| 46 | `0x140390e60` | `CryptoPP::Filter::ShouldPropagateMessageSeriesEnd` | - |
+| 45 | `0x140390e50` | `CryptoPP::Filter::`<br>`ShouldPropagateMessageEnd` | - |
+| 46 | `0x140390e60` | `CryptoPP::Filter::`<br>`ShouldPropagateMessageSeriesEnd` | - |
 | 47 | `0x140390870` | `Unflushable::InputBufferIsEmpty` | - |
 
 ### Vftable `0x143126580` · subobject +0x8 · 3 slots
@@ -1549,8 +1549,8 @@ COL `0x1432d7cb8` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x14232bb88` | `FUN_14232bb88` | - |
-| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::GetMaxWaitObjectCount` | - |
-| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::GetWaitObjects` | - |
+| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::`<br>`GetMaxWaitObjectCount` | - |
+| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::`<br>`GetWaitObjects` | - |
 
 ## CryptoPP::HexEncoder
 
@@ -1562,15 +1562,15 @@ RTTI `CryptoPP::HexEncoder` · TD `0x143a587b0` · 2 RTTI vftables, 59 slots · 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::SimpleProxyFilter` | 0 | -1 | 0 | 8 | 64 | - |
-| 2 | `CryptoPP::ProxyFilter` | 0 | -1 | 0 | 7 | 64 | - |
-| 3 | `CryptoPP::FilterWithBufferedInput` | 0 | -1 | 0 | 6 | 64 | - |
+| 1 | `CryptoPP::`<br>`SimpleProxyFilter` | 0 | -1 | 0 | 8 | 64 | - |
+| 2 | `CryptoPP::`<br>`ProxyFilter` | 0 | -1 | 0 | 7 | 64 | - |
+| 3 | `CryptoPP::`<br>`FilterWithBufferedInput` | 0 | -1 | 0 | 6 | 64 | - |
 | 4 | `CryptoPP::Filter` | 0 | -1 | 0 | 5 | 64 | - |
-| 5 | `CryptoPP::BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
+| 5 | `CryptoPP::`<br>`BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
 | 6 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
 | 7 | `CryptoPP::Clonable` | 0 | -1 | 0 | 0 | 64 | - |
 | 8 | `CryptoPP::Waitable` | 8 | -1 | 0 | 0 | 64 | - |
-| 9 | `CryptoPP::NotCopyable` | 24 | -1 | 0 | 0 | 64 | - |
+| 9 | `CryptoPP::`<br>`NotCopyable` | 24 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142d31010` · subobject +0x0 · 56 slots
 
@@ -1581,59 +1581,59 @@ COL `0x1432301b8` · cdOffset 0
 | 0 | `0x14038fc50` | `HexEncoder::CryptoPP::~CryptoPP` | - |
 | 1 | `0x1403904d0` | `CryptoPP::Clonable::Clone` | - |
 | 2 | `0x14038fe50` | `CryptoPP::Algorithm::AlgorithmName` | - |
-| 3 | `0x140390570` | `CryptoPP::BufferedTransformation::CreatePutSpace` | - |
-| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::CanModifyInput` | - |
+| 3 | `0x140390570` | `CryptoPP::BufferedTransformation::`<br>`CreatePutSpace` | - |
+| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::`<br>`CanModifyInput` | - |
 | 5 | `0x140390cf0` | `CryptoPP::FilterWithBufferedInput::Put2` | - |
-| 6 | `0x140390de0` | `CryptoPP::FilterWithBufferedInput::PutModifiable2` | - |
+| 6 | `0x140390de0` | `CryptoPP::FilterWithBufferedInput::`<br>`PutModifiable2` | - |
 | 7 | `0x142317480` | `CryptoPP::HexEncoder::IsolatedInitialize` | - |
 | 8 | `0x1423133e0` | `CryptoPP::ProxyFilter::IsolatedFlush` | - |
-| 9 | `0x140390990` | `CryptoPP::BufferedTransformation::IsolatedMessageSeriesEnd` | - |
+| 9 | `0x140390990` | `CryptoPP::BufferedTransformation::`<br>`IsolatedMessageSeriesEnd` | - |
 | 10 | `0x142312cb0` | `CryptoPP::Filter::Initialize` | - |
 | 11 | `0x1423128c0` | `CryptoPP::Filter::Flush` | - |
 | 12 | `0x142313f60` | `CryptoPP::Filter::MessageSeriesEnd` | - |
-| 13 | `0x140390e40` | `CryptoPP::BufferedTransformation::SetAutoSignalPropagation` | - |
-| 14 | `0x140390760` | `CryptoPP::BufferedTransformation::GetAutoSignalPropagation` | - |
-| 15 | `0x142306a10` | `CryptoPP::BufferedTransformation::MaxRetrievable` | - |
-| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::AnyRetrievable` | - |
+| 13 | `0x140390e40` | `CryptoPP::BufferedTransformation::`<br>`SetAutoSignalPropagation` | - |
+| 14 | `0x140390760` | `CryptoPP::BufferedTransformation::`<br>`GetAutoSignalPropagation` | - |
+| 15 | `0x142306a10` | `CryptoPP::BufferedTransformation::`<br>`MaxRetrievable` | - |
+| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::`<br>`AnyRetrievable` | - |
 | 17 | `0x142306490` | `CryptoPP::BufferedTransformation::Get` | - |
 | 18 | `0x142306430` | `CryptoPP::BufferedTransformation::Get` | - |
 | 19 | `0x142306d00` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 20 | `0x142306ca0` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 21 | `0x1423078d0` | `CryptoPP::BufferedTransformation::Skip` | - |
-| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::TotalBytesRetrievable` | - |
-| 23 | `0x142306be0` | `CryptoPP::BufferedTransformation::NumberOfMessages` | - |
-| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::AnyMessages` | - |
-| 25 | `0x1423067e0` | `CryptoPP::BufferedTransformation::GetNextMessage` | - |
-| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::SkipMessages` | - |
-| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::SkipAll` | - |
-| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::GetNextMessageSeries` | - |
-| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::NumberOfMessagesInThisSeries` | - |
-| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::NumberOfMessageSeries` | - |
+| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::`<br>`TotalBytesRetrievable` | - |
+| 23 | `0x142306be0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessages` | - |
+| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::`<br>`AnyMessages` | - |
+| 25 | `0x1423067e0` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessage` | - |
+| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::`<br>`SkipMessages` | - |
+| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::`<br>`SkipAll` | - |
+| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessageSeries` | - |
+| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessagesInThisSeries` | - |
+| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessageSeries` | - |
 | 31 | `0x1423159a0` | `CryptoPP::Filter::TransferTo2` | - |
 | 32 | `0x142312480` | `CryptoPP::Filter::CopyRangeTo2` | - |
-| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::ChannelCreatePutSpace` | - |
-| 34 | `0x1423059f0` | `CryptoPP::BufferedTransformation::ChannelPut2` | - |
-| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::ChannelPutModifiable2` | - |
-| 36 | `0x1423058e0` | `CryptoPP::BufferedTransformation::ChannelFlush` | - |
-| 37 | `0x142305970` | `CryptoPP::BufferedTransformation::ChannelMessageSeriesEnd` | - |
-| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::SetRetrievalChannel` | - |
+| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::`<br>`ChannelCreatePutSpace` | - |
+| 34 | `0x1423059f0` | `CryptoPP::BufferedTransformation::`<br>`ChannelPut2` | - |
+| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::`<br>`ChannelPutModifiable2` | - |
+| 36 | `0x1423058e0` | `CryptoPP::BufferedTransformation::`<br>`ChannelFlush` | - |
+| 37 | `0x142305970` | `CryptoPP::BufferedTransformation::`<br>`ChannelMessageSeriesEnd` | - |
+| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::`<br>`SetRetrievalChannel` | - |
 | 39 | `0x140390170` | `CryptoPP::Filter::Attachable` | - |
 | 40 | `0x142311d50` | `CryptoPP::Filter::AttachedTransformation` | - |
 | 41 | `0x142311d00` | `CryptoPP::Filter::AttachedTransformation` | - |
 | 42 | `0x142312680` | `CryptoPP::Filter::Detach` | - |
 | 43 | `0x1423057e0` | `CryptoPP::BufferedTransformation::Attach` | - |
 | 44 | `0x1423140f0` | `CryptoPP::Filter::NewDefaultAttachment` | - |
-| 45 | `0x140390e50` | `CryptoPP::Filter::ShouldPropagateMessageEnd` | - |
-| 46 | `0x140390e60` | `CryptoPP::Filter::ShouldPropagateMessageSeriesEnd` | - |
+| 45 | `0x140390e50` | `CryptoPP::Filter::`<br>`ShouldPropagateMessageEnd` | - |
+| 46 | `0x140390e60` | `CryptoPP::Filter::`<br>`ShouldPropagateMessageSeriesEnd` | - |
 | 47 | `0x140390830` | `CryptoPP::FilterWithBufferedInput::`<br>`InitializeDerivedAndReturnNewSizes` | - |
-| 48 | `0x140390820` | `CryptoPP::FilterWithBufferedInput::InitializeDerived` | - |
+| 48 | `0x140390820` | `CryptoPP::FilterWithBufferedInput::`<br>`InitializeDerived` | - |
 | 49 | `0x1403906a0` | `CryptoPP::SimpleProxyFilter::FirstPut` | - |
-| 50 | `0x140390ba0` | `CryptoPP::FilterWithBufferedInput::NextPutSingle` | - |
+| 50 | `0x140390ba0` | `CryptoPP::FilterWithBufferedInput::`<br>`NextPutSingle` | - |
 | 51 | `0x1423142b0` | `CryptoPP::ProxyFilter::NextPutMultiple` | - |
 | 52 | `0x142314140` | `CryptoPP::ProxyFilter::NextPutModifiable` | - |
 | 53 | `0x1403909a0` | `CryptoPP::SimpleProxyFilter::LastPut` | - |
-| 54 | `0x140390700` | `CryptoPP::FilterWithBufferedInput::FlushDerived` | - |
-| 55 | `0x140390b80` | `CryptoPP::FilterWithBufferedInput::NextPut` | - |
+| 54 | `0x140390700` | `CryptoPP::FilterWithBufferedInput::`<br>`FlushDerived` | - |
+| 55 | `0x140390b80` | `CryptoPP::FilterWithBufferedInput::`<br>`NextPut` | - |
 
 ### Vftable `0x142d311d8` · subobject +0x8 · 3 slots
 
@@ -1642,8 +1642,8 @@ COL `0x143230280` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x14038f978` | `HexEncoder::CryptoPP::~CryptoPP` | - |
-| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::GetMaxWaitObjectCount` | - |
-| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::GetWaitObjects` | - |
+| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::`<br>`GetMaxWaitObjectCount` | - |
+| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::`<br>`GetWaitObjects` | - |
 
 ## CryptoPP::HMAC<class CryptoPP::SHA1>
 
@@ -1655,15 +1655,15 @@ RTTI `CryptoPP::HMAC<class CryptoPP::SHA1>` · TD `0x143aa8668` · 2 RTTI vftabl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::`<br>`MessageAuthenticationCodeImpl<`<br>`class CryptoPP::HMAC_Base, class`<br>`CryptoPP::HMAC<class CryptoPP::`<br>`SHA1>>` | 0 | -1 | 0 | 9 | 64 | - |
-| 2 | `CryptoPP::AlgorithmImpl<class`<br>`CryptoPP::`<br>`SimpleKeyingInterfaceImpl<class`<br>`CryptoPP::HMAC_Base, class`<br>`CryptoPP::HMAC<class CryptoPP::`<br>`SHA1>>, class CryptoPP::HMAC<`<br>`class CryptoPP::SHA1>>` | 0 | -1 | 0 | 8 | 64 | - |
-| 3 | `CryptoPP::`<br>`SimpleKeyingInterfaceImpl<class`<br>`CryptoPP::HMAC_Base, class`<br>`CryptoPP::HMAC<class CryptoPP::`<br>`SHA1>>` | 0 | -1 | 0 | 7 | 64 | - |
-| 4 | `CryptoPP::HMAC_Base` | 0 | -1 | 0 | 6 | 64 | - |
-| 5 | `CryptoPP::VariableKeyLength<16,`<br>`0, 2147483647, 1, 4, 0>` | 16 | -1 | 0 | 0 | 64 | - |
+| 1 | `CryptoPP::`<br>`MessageAuthenticationCodeImpl<`<br>`class CryptoPP::`<br>`HMAC_Base, class`<br>`CryptoPP::HMAC<`<br>`class CryptoPP::`<br>`SHA1>>` | 0 | -1 | 0 | 9 | 64 | - |
+| 2 | `CryptoPP::`<br>`AlgorithmImpl<`<br>`class CryptoPP::`<br>`SimpleKeyingInterfaceImpl<`<br>`class CryptoPP::`<br>`HMAC_Base, class`<br>`CryptoPP::HMAC<`<br>`class CryptoPP::`<br>`SHA1>>, class`<br>`CryptoPP::HMAC<`<br>`class CryptoPP::`<br>`SHA1>>` | 0 | -1 | 0 | 8 | 64 | - |
+| 3 | `CryptoPP::`<br>`SimpleKeyingInterfaceImpl<`<br>`class CryptoPP::`<br>`HMAC_Base, class`<br>`CryptoPP::HMAC<`<br>`class CryptoPP::`<br>`SHA1>>` | 0 | -1 | 0 | 7 | 64 | - |
+| 4 | `CryptoPP::`<br>`HMAC_Base` | 0 | -1 | 0 | 6 | 64 | - |
+| 5 | `CryptoPP::`<br>`VariableKeyLength<`<br>`16, 0, 2147483647,`<br>`1, 4, 0>` | 16 | -1 | 0 | 0 | 64 | - |
 | 6 | `CryptoPP::`<br>`MessageAuthenticationCode` | 0 | -1 | 0 | 4 | 64 | - |
-| 7 | `CryptoPP::SimpleKeyingInterface` | 0 | -1 | 0 | 0 | 64 | - |
-| 8 | `CryptoPP::HashTransformation` | 8 | -1 | 0 | 2 | 64 | - |
-| 9 | `CryptoPP::Algorithm` | 8 | -1 | 0 | 1 | 64 | - |
+| 7 | `CryptoPP::`<br>`SimpleKeyingInterface` | 0 | -1 | 0 | 0 | 64 | - |
+| 8 | `CryptoPP::`<br>`HashTransformation` | 8 | -1 | 0 | 2 | 64 | - |
+| 9 | `CryptoPP::`<br>`Algorithm` | 8 | -1 | 0 | 1 | 64 | - |
 | 10 | `CryptoPP::Clonable` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x143130428` · subobject +0x0 · 16 slots
@@ -1677,14 +1677,14 @@ COL `0x1432dcee8` · cdOffset 0
 | 2 | `0x142378630` | `FUN_142378630` | - |
 | 3 | `0x142376b80` | `FUN_142376b80` | - |
 | 4 | `0x142378170` | `FUN_142378170` | - |
-| 5 | `0x1403a9940` | `CryptoPP::SimpleKeyingInterface::IsValidKeyLength` | - |
+| 5 | `0x1403a9940` | `CryptoPP::SimpleKeyingInterface::`<br>`IsValidKeyLength` | - |
 | 6 | `0x142307480` | `CryptoPP::SimpleKeyingInterface::SetKey` | - |
 | 7 | `0x142378470` | `FUN_142378470` | - |
 | 8 | `0x142378480` | `FUN_142378480` | - |
-| 9 | `0x1403a9d50` | `CryptoPP::SimpleKeyingInterface::MinIVLength` | - |
-| 10 | `0x1403a9c80` | `CryptoPP::SimpleKeyingInterface::MaxIVLength` | - |
-| 11 | `0x1403aae20` | `CryptoPP::SimpleKeyingInterface::Resynchronize` | - |
-| 12 | `0x1423067a0` | `CryptoPP::SimpleKeyingInterface::GetNextIV` | - |
+| 9 | `0x1403a9d50` | `CryptoPP::SimpleKeyingInterface::`<br>`MinIVLength` | - |
+| 10 | `0x1403a9c80` | `CryptoPP::SimpleKeyingInterface::`<br>`MaxIVLength` | - |
+| 11 | `0x1403aae20` | `CryptoPP::SimpleKeyingInterface::`<br>`Resynchronize` | - |
+| 12 | `0x1423067a0` | `CryptoPP::SimpleKeyingInterface::`<br>`GetNextIV` | - |
 | 13 | `0x142377d30` | `FUN_142377d30` | - |
 | 14 | `0x142390310` | `FUN_142390310` | - |
 | 15 | `0x142375180` | `FUN_142375180` | - |
@@ -1706,13 +1706,13 @@ COL `0x1432dd178` · cdOffset 0
 | 8 | `0x142332aa0` | `FUN_142332aa0` | - |
 | 9 | `0x1423788a0` | `FUN_1423788a0` | - |
 | 10 | `0x142306c80` | `FUN_142306c80` | - |
-| 11 | `0x1403901d0` | `CryptoPP::HashTransformation::CalculateDigest` | - |
+| 11 | `0x1403901d0` | `CryptoPP::HashTransformation::`<br>`CalculateDigest` | - |
 | 12 | `0x140391000` | `CryptoPP::HashTransformation::Verify` | - |
-| 13 | `0x140391050` | `CryptoPP::HashTransformation::VerifyDigest` | - |
+| 13 | `0x140391050` | `CryptoPP::HashTransformation::`<br>`VerifyDigest` | - |
 | 14 | `0x1423901e0` | `FUN_1423901e0` | - |
-| 15 | `0x140390220` | `CryptoPP::HashTransformation::CalculateTruncatedDigest` | - |
-| 16 | `0x1423085e0` | `CryptoPP::HashTransformation::TruncatedVerify` | - |
-| 17 | `0x1403910a0` | `CryptoPP::HashTransformation::VerifyTruncatedDigest` | - |
+| 15 | `0x140390220` | `CryptoPP::HashTransformation::`<br>`CalculateTruncatedDigest` | - |
+| 16 | `0x1423085e0` | `CryptoPP::HashTransformation::`<br>`TruncatedVerify` | - |
+| 17 | `0x1403910a0` | `CryptoPP::HashTransformation::`<br>`VerifyTruncatedDigest` | - |
 
 ## CryptoPP::HMAC_Base
 
@@ -1748,7 +1748,7 @@ RTTI `CryptoPP::InputRejecting<class CryptoPP::BufferedTransformation>::InputRej
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::NotImplemented` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `CryptoPP::`<br>`NotImplemented` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `CryptoPP::Exception` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `std::exception` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -1758,7 +1758,7 @@ COL `0x1432308f0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1403a8af0` | `InputRejected::InputRejecting::~InputRejecting` | - |
+| 0 | `0x1403a8af0` | `InputRejected::InputRejecting::`<br>`~InputRejecting` | - |
 | 1 | `0x140392020` | `CryptoPP::Exception::what` | - |
 
 ## CryptoPP::InputRejecting<class CryptoPP::Filter>
@@ -1779,7 +1779,7 @@ RTTI `CryptoPP::InputRejecting<class CryptoPP::Filter>::InputRejected` · TD `0x
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::NotImplemented` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `CryptoPP::`<br>`NotImplemented` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `CryptoPP::Exception` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `std::exception` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -1789,7 +1789,7 @@ COL `0x143230b60` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1403a8b30` | `InputRejected::InputRejecting::~InputRejecting` | - |
+| 0 | `0x1403a8b30` | `InputRejected::InputRejecting::`<br>`~InputRejecting` | - |
 | 1 | `0x140392020` | `CryptoPP::Exception::what` | - |
 
 ## CryptoPP::Integer
@@ -1802,8 +1802,8 @@ RTTI `CryptoPP::Integer` · TD `0x143aa1ba8` · 1 RTTI vftables, 4 slots · flag
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::InitializeInteger` | 8 | -1 | 0 | 0 | 77 | - |
-| 2 | `CryptoPP::ASN1Object` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `CryptoPP::`<br>`InitializeInteger` | 8 | -1 | 0 | 0 | 77 | - |
+| 2 | `CryptoPP::`<br>`ASN1Object` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x14312d860` · subobject +0x0 · 4 slots
 
@@ -1914,7 +1914,7 @@ RTTI `CryptoPP::InvalidCiphertext` · TD `0x143aa0d68` · 1 RTTI vftables, 2 slo
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::InvalidDataFormat` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `CryptoPP::`<br>`InvalidDataFormat` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `CryptoPP::Exception` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `std::exception` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -1959,7 +1959,7 @@ RTTI `CryptoPP::InvalidKeyLength` · TD `0x143aa0de8` · 1 RTTI vftables, 2 slot
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::InvalidArgument` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `CryptoPP::`<br>`InvalidArgument` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `CryptoPP::Exception` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `std::exception` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -2014,7 +2014,7 @@ RTTI `CryptoPP::KDF2_RNG` · TD `0x143aa7b80` · 1 RTTI vftables, 11 slots · fl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::RandomNumberGenerator` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `CryptoPP::`<br>`RandomNumberGenerator` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `CryptoPP::Clonable` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -2027,13 +2027,13 @@ COL `0x1432dbc90` · cdOffset 0
 | 0 | `0x14235d570` | `FUN_14235d570` | - |
 | 1 | `0x1403904d0` | `CryptoPP::Clonable::Clone` | - |
 | 2 | `0x14038fe50` | `CryptoPP::Algorithm::AlgorithmName` | - |
-| 3 | `0x1403a96a0` | `CryptoPP::RandomNumberGenerator::IncorporateEntropy` | - |
-| 4 | `0x1403a8d90` | `CryptoPP::RandomNumberGenerator::CanIncorporateEntropy` | - |
-| 5 | `0x142306070` | `CryptoPP::RandomNumberGenerator::GenerateByte` | - |
-| 6 | `0x142305f80` | `CryptoPP::RandomNumberGenerator::GenerateBit` | - |
-| 7 | `0x142306380` | `CryptoPP::RandomNumberGenerator::GenerateWord32` | - |
+| 3 | `0x1403a96a0` | `CryptoPP::RandomNumberGenerator::`<br>`IncorporateEntropy` | - |
+| 4 | `0x1403a8d90` | `CryptoPP::RandomNumberGenerator::`<br>`CanIncorporateEntropy` | - |
+| 5 | `0x142306070` | `CryptoPP::RandomNumberGenerator::`<br>`GenerateByte` | - |
+| 6 | `0x142305f80` | `CryptoPP::RandomNumberGenerator::`<br>`GenerateBit` | - |
+| 7 | `0x142306380` | `CryptoPP::RandomNumberGenerator::`<br>`GenerateWord32` | - |
 | 8 | `0x142367030` | `FUN_142367030` | - |
-| 9 | `0x142305e70` | `CryptoPP::RandomNumberGenerator::DiscardBytes` | - |
+| 9 | `0x142305e70` | `CryptoPP::RandomNumberGenerator::`<br>`DiscardBytes` | - |
 | 10 | `0x1423060f0` | `CryptoPP::RandomNumberGenerator::`<br>`GenerateIntoBufferedTransformation` | - |
 
 ## CryptoPP::KeyAgreementAlgorithm
@@ -2062,9 +2062,9 @@ RTTI `CryptoPP::MaurerRandomnessTest` · TD `0x143aab208` · 2 RTTI vftables, 47
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::Bufferless<class`<br>`CryptoPP::Sink>` | 0 | -1 | 0 | 5 | 64 | - |
+| 1 | `CryptoPP::`<br>`Bufferless<class`<br>`CryptoPP::Sink>` | 0 | -1 | 0 | 5 | 64 | - |
 | 2 | `CryptoPP::Sink` | 0 | -1 | 0 | 4 | 64 | - |
-| 3 | `CryptoPP::BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
+| 3 | `CryptoPP::`<br>`BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
 | 4 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
 | 5 | `CryptoPP::Clonable` | 0 | -1 | 0 | 0 | 64 | - |
 | 6 | `CryptoPP::Waitable` | 8 | -1 | 0 | 0 | 64 | - |
@@ -2078,45 +2078,45 @@ COL `0x1432dee90` · cdOffset 0
 | 0 | `0x14238eb40` | `FUN_14238eb40` | - |
 | 1 | `0x1403904d0` | `CryptoPP::Clonable::Clone` | - |
 | 2 | `0x14038fe50` | `CryptoPP::Algorithm::AlgorithmName` | - |
-| 3 | `0x140390570` | `CryptoPP::BufferedTransformation::CreatePutSpace` | - |
-| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::CanModifyInput` | - |
+| 3 | `0x140390570` | `CryptoPP::BufferedTransformation::`<br>`CreatePutSpace` | - |
+| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::`<br>`CanModifyInput` | - |
 | 5 | `0x14238f020` | `FUN_14238f020` | - |
-| 6 | `0x140390d90` | `CryptoPP::BufferedTransformation::PutModifiable2` | - |
+| 6 | `0x140390d90` | `CryptoPP::BufferedTransformation::`<br>`PutModifiable2` | - |
 | 7 | `0x1423069b0` | `FUN_1423069b0` | - |
 | 8 | `0x1403908a0` | `Bufferless::IsolatedFlush` | - |
-| 9 | `0x140390990` | `CryptoPP::BufferedTransformation::IsolatedMessageSeriesEnd` | - |
-| 10 | `0x142306990` | `CryptoPP::BufferedTransformation::Initialize` | - |
+| 9 | `0x140390990` | `CryptoPP::BufferedTransformation::`<br>`IsolatedMessageSeriesEnd` | - |
+| 10 | `0x142306990` | `CryptoPP::BufferedTransformation::`<br>`Initialize` | - |
 | 11 | `0x142305f70` | `CryptoPP::BufferedTransformation::Flush` | - |
-| 12 | `0x142306a90` | `CryptoPP::BufferedTransformation::MessageSeriesEnd` | - |
-| 13 | `0x140390e40` | `CryptoPP::BufferedTransformation::SetAutoSignalPropagation` | - |
-| 14 | `0x140390760` | `CryptoPP::BufferedTransformation::GetAutoSignalPropagation` | - |
-| 15 | `0x142306a10` | `CryptoPP::BufferedTransformation::MaxRetrievable` | - |
-| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::AnyRetrievable` | - |
+| 12 | `0x142306a90` | `CryptoPP::BufferedTransformation::`<br>`MessageSeriesEnd` | - |
+| 13 | `0x140390e40` | `CryptoPP::BufferedTransformation::`<br>`SetAutoSignalPropagation` | - |
+| 14 | `0x140390760` | `CryptoPP::BufferedTransformation::`<br>`GetAutoSignalPropagation` | - |
+| 15 | `0x142306a10` | `CryptoPP::BufferedTransformation::`<br>`MaxRetrievable` | - |
+| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::`<br>`AnyRetrievable` | - |
 | 17 | `0x142306490` | `CryptoPP::BufferedTransformation::Get` | - |
 | 18 | `0x142306430` | `CryptoPP::BufferedTransformation::Get` | - |
 | 19 | `0x142306d00` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 20 | `0x142306ca0` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 21 | `0x1423078d0` | `CryptoPP::BufferedTransformation::Skip` | - |
-| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::TotalBytesRetrievable` | - |
-| 23 | `0x142306be0` | `CryptoPP::BufferedTransformation::NumberOfMessages` | - |
-| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::AnyMessages` | - |
-| 25 | `0x1423067e0` | `CryptoPP::BufferedTransformation::GetNextMessage` | - |
-| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::SkipMessages` | - |
-| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::SkipAll` | - |
-| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::GetNextMessageSeries` | - |
-| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::NumberOfMessagesInThisSeries` | - |
-| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::NumberOfMessageSeries` | - |
+| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::`<br>`TotalBytesRetrievable` | - |
+| 23 | `0x142306be0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessages` | - |
+| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::`<br>`AnyMessages` | - |
+| 25 | `0x1423067e0` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessage` | - |
+| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::`<br>`SkipMessages` | - |
+| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::`<br>`SkipAll` | - |
+| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessageSeries` | - |
+| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessagesInThisSeries` | - |
+| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessageSeries` | - |
 | 31 | `0x140390fc0` | `CryptoPP::Sink::TransferTo2` | - |
 | 32 | `0x140390550` | `CryptoPP::Sink::CopyRangeTo2` | - |
-| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::ChannelCreatePutSpace` | - |
-| 34 | `0x1423059f0` | `CryptoPP::BufferedTransformation::ChannelPut2` | - |
-| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::ChannelPutModifiable2` | - |
-| 36 | `0x1423058e0` | `CryptoPP::BufferedTransformation::ChannelFlush` | - |
-| 37 | `0x142305970` | `CryptoPP::BufferedTransformation::ChannelMessageSeriesEnd` | - |
-| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::SetRetrievalChannel` | - |
-| 39 | `0x140390160` | `CryptoPP::BufferedTransformation::Attachable` | - |
-| 40 | `0x140390190` | `CryptoPP::BufferedTransformation::AttachedTransformation` | - |
-| 41 | `0x140390180` | `CryptoPP::BufferedTransformation::AttachedTransformation` | - |
+| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::`<br>`ChannelCreatePutSpace` | - |
+| 34 | `0x1423059f0` | `CryptoPP::BufferedTransformation::`<br>`ChannelPut2` | - |
+| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::`<br>`ChannelPutModifiable2` | - |
+| 36 | `0x1423058e0` | `CryptoPP::BufferedTransformation::`<br>`ChannelFlush` | - |
+| 37 | `0x142305970` | `CryptoPP::BufferedTransformation::`<br>`ChannelMessageSeriesEnd` | - |
+| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::`<br>`SetRetrievalChannel` | - |
+| 39 | `0x140390160` | `CryptoPP::BufferedTransformation::`<br>`Attachable` | - |
+| 40 | `0x140390190` | `CryptoPP::BufferedTransformation::`<br>`AttachedTransformation` | - |
+| 41 | `0x140390180` | `CryptoPP::BufferedTransformation::`<br>`AttachedTransformation` | - |
 | 42 | `0x1403905b0` | `CryptoPP::BufferedTransformation::Detach` | - |
 | 43 | `0x1423057e0` | `CryptoPP::BufferedTransformation::Attach` | - |
 
@@ -2127,8 +2127,8 @@ COL `0x1432def38` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x14238eb34` | `FUN_14238eb34` | - |
-| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::GetMaxWaitObjectCount` | - |
-| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::GetWaitObjects` | - |
+| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::`<br>`GetMaxWaitObjectCount` | - |
+| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::`<br>`GetWaitObjects` | - |
 
 ## CryptoPP::MessageAuthenticationCode
 
@@ -2148,13 +2148,13 @@ RTTI `CryptoPP::MessageAuthenticationCodeImpl<class CryptoPP::HMAC_Base, class C
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::AlgorithmImpl<class`<br>`CryptoPP::`<br>`SimpleKeyingInterfaceImpl<class`<br>`CryptoPP::HMAC_Base, class`<br>`CryptoPP::HMAC<class CryptoPP::`<br>`SHA1>>, class CryptoPP::HMAC<class`<br>`CryptoPP::SHA1>>` | 0 | -1 | 0 | 8 | 64 | - |
-| 2 | `CryptoPP::`<br>`SimpleKeyingInterfaceImpl<class`<br>`CryptoPP::HMAC_Base, class`<br>`CryptoPP::HMAC<class CryptoPP::`<br>`SHA1>>` | 0 | -1 | 0 | 7 | 64 | - |
+| 1 | `CryptoPP::`<br>`AlgorithmImpl<class`<br>`CryptoPP::`<br>`SimpleKeyingInterfaceImpl<`<br>`class CryptoPP::`<br>`HMAC_Base, class`<br>`CryptoPP::HMAC<`<br>`class CryptoPP::`<br>`SHA1>>, class`<br>`CryptoPP::HMAC<`<br>`class CryptoPP::`<br>`SHA1>>` | 0 | -1 | 0 | 8 | 64 | - |
+| 2 | `CryptoPP::`<br>`SimpleKeyingInterfaceImpl<`<br>`class CryptoPP::`<br>`HMAC_Base, class`<br>`CryptoPP::HMAC<`<br>`class CryptoPP::`<br>`SHA1>>` | 0 | -1 | 0 | 7 | 64 | - |
 | 3 | `CryptoPP::HMAC_Base` | 0 | -1 | 0 | 6 | 64 | - |
-| 4 | `CryptoPP::VariableKeyLength<16, 0,`<br>`2147483647, 1, 4, 0>` | 16 | -1 | 0 | 0 | 64 | - |
+| 4 | `CryptoPP::`<br>`VariableKeyLength<`<br>`16, 0, 2147483647, 1,`<br>`4, 0>` | 16 | -1 | 0 | 0 | 64 | - |
 | 5 | `CryptoPP::`<br>`MessageAuthenticationCode` | 0 | -1 | 0 | 4 | 64 | - |
-| 6 | `CryptoPP::SimpleKeyingInterface` | 0 | -1 | 0 | 0 | 64 | - |
-| 7 | `CryptoPP::HashTransformation` | 8 | -1 | 0 | 2 | 64 | - |
+| 6 | `CryptoPP::`<br>`SimpleKeyingInterface` | 0 | -1 | 0 | 0 | 64 | - |
+| 7 | `CryptoPP::`<br>`HashTransformation` | 8 | -1 | 0 | 2 | 64 | - |
 | 8 | `CryptoPP::Algorithm` | 8 | -1 | 0 | 1 | 64 | - |
 | 9 | `CryptoPP::Clonable` | 8 | -1 | 0 | 0 | 64 | - |
 
@@ -2169,14 +2169,14 @@ COL `0x1432deba8` · cdOffset 0
 | 2 | `0x142378630` | `FUN_142378630` | - |
 | 3 | `0x142376b80` | `FUN_142376b80` | - |
 | 4 | `0x142378170` | `FUN_142378170` | - |
-| 5 | `0x1403a9940` | `CryptoPP::SimpleKeyingInterface::IsValidKeyLength` | - |
+| 5 | `0x1403a9940` | `CryptoPP::SimpleKeyingInterface::`<br>`IsValidKeyLength` | - |
 | 6 | `0x142307480` | `CryptoPP::SimpleKeyingInterface::SetKey` | - |
 | 7 | `0x142378470` | `FUN_142378470` | - |
 | 8 | `0x142378480` | `FUN_142378480` | - |
-| 9 | `0x1403a9d50` | `CryptoPP::SimpleKeyingInterface::MinIVLength` | - |
-| 10 | `0x1403a9c80` | `CryptoPP::SimpleKeyingInterface::MaxIVLength` | - |
-| 11 | `0x1403aae20` | `CryptoPP::SimpleKeyingInterface::Resynchronize` | - |
-| 12 | `0x1423067a0` | `CryptoPP::SimpleKeyingInterface::GetNextIV` | - |
+| 9 | `0x1403a9d50` | `CryptoPP::SimpleKeyingInterface::`<br>`MinIVLength` | - |
+| 10 | `0x1403a9c80` | `CryptoPP::SimpleKeyingInterface::`<br>`MaxIVLength` | - |
+| 11 | `0x1403aae20` | `CryptoPP::SimpleKeyingInterface::`<br>`Resynchronize` | - |
+| 12 | `0x1423067a0` | `CryptoPP::SimpleKeyingInterface::`<br>`GetNextIV` | - |
 | 13 | `0x142377d30` | `FUN_142377d30` | - |
 | 14 | `0x142390310` | `FUN_142390310` | - |
 | 15 | `0x14280ef52` | `Unk_CMISAnchorSvc::DecRefCount` | - |
@@ -2198,13 +2198,13 @@ COL `0x1432debd0` · cdOffset 0
 | 8 | `0x142332aa0` | `FUN_142332aa0` | - |
 | 9 | `0x1423788a0` | `FUN_1423788a0` | - |
 | 10 | `0x142306c80` | `FUN_142306c80` | - |
-| 11 | `0x1403901d0` | `CryptoPP::HashTransformation::CalculateDigest` | - |
+| 11 | `0x1403901d0` | `CryptoPP::HashTransformation::`<br>`CalculateDigest` | - |
 | 12 | `0x140391000` | `CryptoPP::HashTransformation::Verify` | - |
-| 13 | `0x140391050` | `CryptoPP::HashTransformation::VerifyDigest` | - |
+| 13 | `0x140391050` | `CryptoPP::HashTransformation::`<br>`VerifyDigest` | - |
 | 14 | `0x1423901e0` | `FUN_1423901e0` | - |
-| 15 | `0x140390220` | `CryptoPP::HashTransformation::CalculateTruncatedDigest` | - |
-| 16 | `0x1423085e0` | `CryptoPP::HashTransformation::TruncatedVerify` | - |
-| 17 | `0x1403910a0` | `CryptoPP::HashTransformation::VerifyTruncatedDigest` | - |
+| 15 | `0x140390220` | `CryptoPP::HashTransformation::`<br>`CalculateTruncatedDigest` | - |
+| 16 | `0x1423085e0` | `CryptoPP::HashTransformation::`<br>`TruncatedVerify` | - |
+| 17 | `0x1403910a0` | `CryptoPP::HashTransformation::`<br>`VerifyTruncatedDigest` | - |
 
 ## CryptoPP::MessageQueue
 
@@ -2216,8 +2216,8 @@ RTTI `CryptoPP::MessageQueue` · TD `0x143aa7920` · 2 RTTI vftables, 47 slots �
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::AutoSignaling<class`<br>`CryptoPP::BufferedTransformation>` | 0 | -1 | 0 | 4 | 64 | - |
-| 2 | `CryptoPP::BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
+| 1 | `CryptoPP::`<br>`AutoSignaling<class`<br>`CryptoPP::`<br>`BufferedTransformation>` | 0 | -1 | 0 | 4 | 64 | - |
+| 2 | `CryptoPP::`<br>`BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
 | 3 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
 | 4 | `CryptoPP::Clonable` | 0 | -1 | 0 | 0 | 64 | - |
 | 5 | `CryptoPP::Waitable` | 8 | -1 | 0 | 0 | 64 | - |
@@ -2231,16 +2231,16 @@ COL `0x1432db758` · cdOffset 0
 | 0 | `0x142355c20` | `FUN_142355c20` | - |
 | 1 | `0x1403904d0` | `CryptoPP::Clonable::Clone` | - |
 | 2 | `0x14038fe50` | `CryptoPP::Algorithm::AlgorithmName` | - |
-| 3 | `0x140390570` | `CryptoPP::BufferedTransformation::CreatePutSpace` | - |
-| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::CanModifyInput` | - |
+| 3 | `0x140390570` | `CryptoPP::BufferedTransformation::`<br>`CreatePutSpace` | - |
+| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::`<br>`CanModifyInput` | - |
 | 5 | `0x1423567d0` | `FUN_1423567d0` | - |
-| 6 | `0x140390d90` | `CryptoPP::BufferedTransformation::PutModifiable2` | - |
+| 6 | `0x140390d90` | `CryptoPP::BufferedTransformation::`<br>`PutModifiable2` | - |
 | 7 | `0x142356410` | `FUN_142356410` | - |
 | 8 | `0x142356400` | `FUN_142356400` | - |
 | 9 | `0x1423565a0` | `FUN_1423565a0` | - |
-| 10 | `0x142306990` | `CryptoPP::BufferedTransformation::Initialize` | - |
+| 10 | `0x142306990` | `CryptoPP::BufferedTransformation::`<br>`Initialize` | - |
 | 11 | `0x142305f70` | `CryptoPP::BufferedTransformation::Flush` | - |
-| 12 | `0x142306a90` | `CryptoPP::BufferedTransformation::MessageSeriesEnd` | - |
+| 12 | `0x142306a90` | `CryptoPP::BufferedTransformation::`<br>`MessageSeriesEnd` | - |
 | 13 | `0x1423569b0` | `FUN_1423569b0` | - |
 | 14 | `0x142356270` | `FUN_142356270` | - |
 | 15 | `0x142356700` | `FUN_142356700` | - |
@@ -2252,24 +2252,24 @@ COL `0x1432db758` · cdOffset 0
 | 21 | `0x1423078d0` | `CryptoPP::BufferedTransformation::Skip` | - |
 | 22 | `0x142356a10` | `FUN_142356a10` | - |
 | 23 | `0x142356750` | `FUN_142356750` | - |
-| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::AnyMessages` | - |
+| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::`<br>`AnyMessages` | - |
 | 25 | `0x142356280` | `FUN_142356280` | - |
-| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::SkipMessages` | - |
-| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::SkipAll` | - |
-| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::GetNextMessageSeries` | - |
+| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::`<br>`SkipMessages` | - |
+| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::`<br>`SkipAll` | - |
+| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessageSeries` | - |
 | 29 | `0x142356760` | `FUN_142356760` | - |
 | 30 | `0x142356740` | `FUN_142356740` | - |
 | 31 | `0x142356a20` | `FUN_142356a20` | - |
 | 32 | `0x1423561f0` | `FUN_1423561f0` | - |
-| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::ChannelCreatePutSpace` | - |
-| 34 | `0x1423059f0` | `CryptoPP::BufferedTransformation::ChannelPut2` | - |
-| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::ChannelPutModifiable2` | - |
-| 36 | `0x1423058e0` | `CryptoPP::BufferedTransformation::ChannelFlush` | - |
-| 37 | `0x142305970` | `CryptoPP::BufferedTransformation::ChannelMessageSeriesEnd` | - |
-| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::SetRetrievalChannel` | - |
-| 39 | `0x140390160` | `CryptoPP::BufferedTransformation::Attachable` | - |
-| 40 | `0x140390190` | `CryptoPP::BufferedTransformation::AttachedTransformation` | - |
-| 41 | `0x140390180` | `CryptoPP::BufferedTransformation::AttachedTransformation` | - |
+| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::`<br>`ChannelCreatePutSpace` | - |
+| 34 | `0x1423059f0` | `CryptoPP::BufferedTransformation::`<br>`ChannelPut2` | - |
+| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::`<br>`ChannelPutModifiable2` | - |
+| 36 | `0x1423058e0` | `CryptoPP::BufferedTransformation::`<br>`ChannelFlush` | - |
+| 37 | `0x142305970` | `CryptoPP::BufferedTransformation::`<br>`ChannelMessageSeriesEnd` | - |
+| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::`<br>`SetRetrievalChannel` | - |
+| 39 | `0x140390160` | `CryptoPP::BufferedTransformation::`<br>`Attachable` | - |
+| 40 | `0x140390190` | `CryptoPP::BufferedTransformation::`<br>`AttachedTransformation` | - |
+| 41 | `0x140390180` | `CryptoPP::BufferedTransformation::`<br>`AttachedTransformation` | - |
 | 42 | `0x1403905b0` | `CryptoPP::BufferedTransformation::Detach` | - |
 | 43 | `0x1423057e0` | `CryptoPP::BufferedTransformation::Attach` | - |
 
@@ -2280,8 +2280,8 @@ COL `0x1432db868` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x142355c08` | `FUN_142355c08` | - |
-| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::GetMaxWaitObjectCount` | - |
-| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::GetWaitObjects` | - |
+| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::`<br>`GetMaxWaitObjectCount` | - |
+| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::`<br>`GetWaitObjects` | - |
 
 ## CryptoPP::ModePolicyCommonTemplate<struct CryptoPP::AdditiveCipherAbstractPolicy>
 
@@ -2301,7 +2301,7 @@ RTTI `CryptoPP::ModExpPrecomputation` · TD `0x143aa34b0` · 1 RTTI vftables, 6 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::DL_GroupPrecomputation<`<br>`class CryptoPP::Integer>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `CryptoPP::`<br>`DL_GroupPrecomputation<`<br>`class CryptoPP::`<br>`Integer>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x143124fb8` · subobject +0x0 · 6 slots
 
@@ -2326,8 +2326,8 @@ RTTI `CryptoPP::ModularArithmetic` · TD `0x143aa2e58` · 1 RTTI vftables, 27 sl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::AbstractRing<class`<br>`CryptoPP::Integer>` | 0 | -1 | 0 | 1 | 64 | - |
-| 2 | `CryptoPP::AbstractGroup<class`<br>`CryptoPP::Integer>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `CryptoPP::`<br>`AbstractRing<class`<br>`CryptoPP::Integer>` | 0 | -1 | 0 | 1 | 64 | - |
+| 2 | `CryptoPP::`<br>`AbstractGroup<class`<br>`CryptoPP::Integer>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x143124748` · subobject +0x0 · 27 slots
 
@@ -2373,9 +2373,9 @@ RTTI `CryptoPP::MontgomeryRepresentation` · TD `0x143aa2f28` · 1 RTTI vftables
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::ModularArithmetic` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `CryptoPP::AbstractRing<class`<br>`CryptoPP::Integer>` | 0 | -1 | 0 | 1 | 64 | - |
-| 3 | `CryptoPP::AbstractGroup<class`<br>`CryptoPP::Integer>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `CryptoPP::`<br>`ModularArithmetic` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `CryptoPP::`<br>`AbstractRing<class`<br>`CryptoPP::Integer>` | 0 | -1 | 0 | 1 | 64 | - |
+| 3 | `CryptoPP::`<br>`AbstractGroup<class`<br>`CryptoPP::Integer>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x143124828` · subobject +0x0 · 27 slots
 
@@ -2429,7 +2429,7 @@ RTTI `CryptoPP::NameValuePairs::ValueTypeMismatch` · TD `0x143a57db0` · 1 RTTI
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::InvalidArgument` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `CryptoPP::`<br>`InvalidArgument` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `CryptoPP::Exception` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `std::exception` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -2439,7 +2439,7 @@ COL `0x14322f3d8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x14038fdd0` | `ValueTypeMismatch::NameValuePairs::CryptoPP::~CryptoPP` | - |
+| 0 | `0x14038fdd0` | `ValueTypeMismatch::NameValuePairs::`<br>`CryptoPP::~CryptoPP` | - |
 | 1 | `0x140392020` | `CryptoPP::Exception::what` | - |
 
 ## CryptoPP::NonblockingRng
@@ -2452,7 +2452,7 @@ RTTI `CryptoPP::NonblockingRng` · TD `0x143aab270` · 1 RTTI vftables, 11 slots
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::RandomNumberGenerator` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `CryptoPP::`<br>`RandomNumberGenerator` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `CryptoPP::Clonable` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -2465,13 +2465,13 @@ COL `0x1432defe8` · cdOffset 0
 | 0 | `0x14238fcf0` | `FUN_14238fcf0` | - |
 | 1 | `0x1403904d0` | `CryptoPP::Clonable::Clone` | - |
 | 2 | `0x14038fe50` | `CryptoPP::Algorithm::AlgorithmName` | - |
-| 3 | `0x1403a96a0` | `CryptoPP::RandomNumberGenerator::IncorporateEntropy` | - |
-| 4 | `0x1403a8d90` | `CryptoPP::RandomNumberGenerator::CanIncorporateEntropy` | - |
-| 5 | `0x142306070` | `CryptoPP::RandomNumberGenerator::GenerateByte` | - |
-| 6 | `0x142305f80` | `CryptoPP::RandomNumberGenerator::GenerateBit` | - |
-| 7 | `0x142306380` | `CryptoPP::RandomNumberGenerator::GenerateWord32` | - |
+| 3 | `0x1403a96a0` | `CryptoPP::RandomNumberGenerator::`<br>`IncorporateEntropy` | - |
+| 4 | `0x1403a8d90` | `CryptoPP::RandomNumberGenerator::`<br>`CanIncorporateEntropy` | - |
+| 5 | `0x142306070` | `CryptoPP::RandomNumberGenerator::`<br>`GenerateByte` | - |
+| 6 | `0x142305f80` | `CryptoPP::RandomNumberGenerator::`<br>`GenerateBit` | - |
+| 7 | `0x142306380` | `CryptoPP::RandomNumberGenerator::`<br>`GenerateWord32` | - |
 | 8 | `0x14238fd60` | `FUN_14238fd60` | - |
-| 9 | `0x142305e70` | `CryptoPP::RandomNumberGenerator::DiscardBytes` | - |
+| 9 | `0x142305e70` | `CryptoPP::RandomNumberGenerator::`<br>`DiscardBytes` | - |
 | 10 | `0x1423060f0` | `CryptoPP::RandomNumberGenerator::`<br>`GenerateIntoBufferedTransformation` | - |
 
 ## CryptoPP::NotCopyable
@@ -2514,7 +2514,7 @@ RTTI `CryptoPP::NullNameValuePairs` · TD `0x143aa0cf8` · 1 RTTI vftables, 2 sl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::NameValuePairs` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `CryptoPP::`<br>`NameValuePairs` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x14311b768` · subobject +0x0 · 2 slots
 
@@ -2536,9 +2536,9 @@ RTTI `CryptoPP::NullStore` · TD `0x143aab1b0` · 2 RTTI vftables, 48 slots · f
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `CryptoPP::Store` | 0 | -1 | 0 | 6 | 64 | - |
-| 2 | `CryptoPP::AutoSignaling<class`<br>`CryptoPP::InputRejecting<class`<br>`CryptoPP::BufferedTransformation>>` | 0 | -1 | 0 | 5 | 64 | - |
-| 3 | `CryptoPP::InputRejecting<class`<br>`CryptoPP::BufferedTransformation>` | 0 | -1 | 0 | 4 | 64 | - |
-| 4 | `CryptoPP::BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
+| 2 | `CryptoPP::`<br>`AutoSignaling<class`<br>`CryptoPP::`<br>`InputRejecting<`<br>`class CryptoPP::`<br>`BufferedTransformation>`<br>`>` | 0 | -1 | 0 | 5 | 64 | - |
+| 3 | `CryptoPP::`<br>`InputRejecting<`<br>`class CryptoPP::`<br>`BufferedTransformation>` | 0 | -1 | 0 | 4 | 64 | - |
+| 4 | `CryptoPP::`<br>`BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
 | 5 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
 | 6 | `CryptoPP::Clonable` | 0 | -1 | 0 | 0 | 64 | - |
 | 7 | `CryptoPP::Waitable` | 8 | -1 | 0 | 0 | 64 | - |
@@ -2552,45 +2552,45 @@ COL `0x1432ded18` · cdOffset 0
 | 0 | `0x1423811f0` | `FUN_1423811f0` | - |
 | 1 | `0x1403904d0` | `CryptoPP::Clonable::Clone` | - |
 | 2 | `0x14038fe50` | `CryptoPP::Algorithm::AlgorithmName` | - |
-| 3 | `0x140390570` | `CryptoPP::BufferedTransformation::CreatePutSpace` | - |
-| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::CanModifyInput` | - |
+| 3 | `0x140390570` | `CryptoPP::BufferedTransformation::`<br>`CreatePutSpace` | - |
+| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::`<br>`CanModifyInput` | - |
 | 5 | `0x1403aa430` | `InputRejecting::Put2` | - |
-| 6 | `0x140390d90` | `CryptoPP::BufferedTransformation::PutModifiable2` | - |
+| 6 | `0x140390d90` | `CryptoPP::BufferedTransformation::`<br>`PutModifiable2` | - |
 | 7 | `0x1403a9a20` | `CryptoPP::Store::IsolatedInitialize` | - |
 | 8 | `0x1403a9990` | `InputRejecting::IsolatedFlush` | - |
 | 9 | `0x1403a9a60` | `InputRejecting::IsolatedMessageSeriesEnd` | - |
-| 10 | `0x142306990` | `CryptoPP::BufferedTransformation::Initialize` | - |
+| 10 | `0x142306990` | `CryptoPP::BufferedTransformation::`<br>`Initialize` | - |
 | 11 | `0x142305f70` | `CryptoPP::BufferedTransformation::Flush` | - |
-| 12 | `0x142306a90` | `CryptoPP::BufferedTransformation::MessageSeriesEnd` | - |
+| 12 | `0x142306a90` | `CryptoPP::BufferedTransformation::`<br>`MessageSeriesEnd` | - |
 | 13 | `0x1403ab090` | `AutoSignaling::SetAutoSignalPropagation` | - |
 | 14 | `0x1403a9370` | `AutoSignaling::GetAutoSignalPropagation` | - |
 | 15 | `0x142381fe0` | `FUN_142381fe0` | - |
-| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::AnyRetrievable` | - |
+| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::`<br>`AnyRetrievable` | - |
 | 17 | `0x142306490` | `CryptoPP::BufferedTransformation::Get` | - |
 | 18 | `0x142306430` | `CryptoPP::BufferedTransformation::Get` | - |
 | 19 | `0x142306d00` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 20 | `0x142306ca0` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 21 | `0x1423078d0` | `CryptoPP::BufferedTransformation::Skip` | - |
-| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::TotalBytesRetrievable` | - |
+| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::`<br>`TotalBytesRetrievable` | - |
 | 23 | `0x1403aa130` | `CryptoPP::Store::NumberOfMessages` | - |
-| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::AnyMessages` | - |
+| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::`<br>`AnyMessages` | - |
 | 25 | `0x142312c80` | `CryptoPP::Store::GetNextMessage` | - |
-| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::SkipMessages` | - |
-| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::SkipAll` | - |
-| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::GetNextMessageSeries` | - |
-| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::NumberOfMessagesInThisSeries` | - |
-| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::NumberOfMessageSeries` | - |
+| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::`<br>`SkipMessages` | - |
+| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::`<br>`SkipAll` | - |
+| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessageSeries` | - |
+| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessagesInThisSeries` | - |
+| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessageSeries` | - |
 | 31 | `0x1423159f0` | `FUN_1423159f0` | - |
 | 32 | `0x1423124d0` | `FUN_1423124d0` | - |
-| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::ChannelCreatePutSpace` | - |
+| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::`<br>`ChannelCreatePutSpace` | - |
 | 34 | `0x1403a8e70` | `InputRejecting::ChannelPut2` | - |
-| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::ChannelPutModifiable2` | - |
-| 36 | `0x1423058e0` | `CryptoPP::BufferedTransformation::ChannelFlush` | - |
+| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::`<br>`ChannelPutModifiable2` | - |
+| 36 | `0x1423058e0` | `CryptoPP::BufferedTransformation::`<br>`ChannelFlush` | - |
 | 37 | `0x1403a8db0` | `InputRejecting::ChannelMessageSeriesEnd` | - |
-| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::SetRetrievalChannel` | - |
-| 39 | `0x140390160` | `CryptoPP::BufferedTransformation::Attachable` | - |
-| 40 | `0x140390190` | `CryptoPP::BufferedTransformation::AttachedTransformation` | - |
-| 41 | `0x140390180` | `CryptoPP::BufferedTransformation::AttachedTransformation` | - |
+| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::`<br>`SetRetrievalChannel` | - |
+| 39 | `0x140390160` | `CryptoPP::BufferedTransformation::`<br>`Attachable` | - |
+| 40 | `0x140390190` | `CryptoPP::BufferedTransformation::`<br>`AttachedTransformation` | - |
+| 41 | `0x140390180` | `CryptoPP::BufferedTransformation::`<br>`AttachedTransformation` | - |
 | 42 | `0x1403905b0` | `CryptoPP::BufferedTransformation::Detach` | - |
 | 43 | `0x1423057e0` | `CryptoPP::BufferedTransformation::Attach` | - |
 | 44 | `0x142382130` | `FUN_142382130` | - |
@@ -2602,8 +2602,8 @@ COL `0x1432dedd0` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x1423811dc` | `FUN_1423811dc` | - |
-| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::GetMaxWaitObjectCount` | - |
-| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::GetWaitObjects` | - |
+| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::`<br>`GetMaxWaitObjectCount` | - |
+| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::`<br>`GetWaitObjects` | - |
 
 ## CryptoPP::ObjectHolder<class CryptoPP::BlockCipherFinal<0, class CryptoPP::Rijndael::Enc>>
 
@@ -2661,10 +2661,10 @@ RTTI `CryptoPP::OutputProxy` · TD `0x143aa1540` · 2 RTTI vftables, 47 slots ·
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::CustomSignalPropagation<`<br>`class CryptoPP::Sink>` | 0 | -1 | 0 | 6 | 64 | - |
-| 2 | `CryptoPP::CustomFlushPropagation<`<br>`class CryptoPP::Sink>` | 0 | -1 | 0 | 5 | 64 | - |
+| 1 | `CryptoPP::`<br>`CustomSignalPropagation<`<br>`class CryptoPP::`<br>`Sink>` | 0 | -1 | 0 | 6 | 64 | - |
+| 2 | `CryptoPP::`<br>`CustomFlushPropagation<`<br>`class CryptoPP::`<br>`Sink>` | 0 | -1 | 0 | 5 | 64 | - |
 | 3 | `CryptoPP::Sink` | 0 | -1 | 0 | 4 | 64 | - |
-| 4 | `CryptoPP::BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
+| 4 | `CryptoPP::`<br>`BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
 | 5 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
 | 6 | `CryptoPP::Clonable` | 0 | -1 | 0 | 0 | 64 | - |
 | 7 | `CryptoPP::Waitable` | 8 | -1 | 0 | 0 | 64 | - |
@@ -2679,33 +2679,33 @@ COL `0x1432d37b8` · cdOffset 0
 | 1 | `0x1403904d0` | `CryptoPP::Clonable::Clone` | - |
 | 2 | `0x14038fe50` | `CryptoPP::Algorithm::AlgorithmName` | - |
 | 3 | `0x142312650` | `FUN_142312650` | - |
-| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::CanModifyInput` | - |
+| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::`<br>`CanModifyInput` | - |
 | 5 | `0x1423149b0` | `FUN_1423149b0` | - |
 | 6 | `0x1423155d0` | `FUN_1423155d0` | - |
 | 7 | `0x142313400` | `FUN_142313400` | - |
 | 8 | `0x142313340` | `FUN_142313340` | - |
-| 9 | `0x140390990` | `CryptoPP::BufferedTransformation::IsolatedMessageSeriesEnd` | - |
+| 9 | `0x140390990` | `CryptoPP::BufferedTransformation::`<br>`IsolatedMessageSeriesEnd` | - |
 | 10 | `0x142312d10` | `FUN_142312d10` | - |
 | 11 | `0x142312970` | `FUN_142312970` | - |
 | 12 | `0x142314020` | `FUN_142314020` | - |
-| 13 | `0x140390e40` | `CryptoPP::BufferedTransformation::SetAutoSignalPropagation` | - |
-| 14 | `0x140390760` | `CryptoPP::BufferedTransformation::GetAutoSignalPropagation` | - |
-| 15 | `0x142306a10` | `CryptoPP::BufferedTransformation::MaxRetrievable` | - |
-| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::AnyRetrievable` | - |
+| 13 | `0x140390e40` | `CryptoPP::BufferedTransformation::`<br>`SetAutoSignalPropagation` | - |
+| 14 | `0x140390760` | `CryptoPP::BufferedTransformation::`<br>`GetAutoSignalPropagation` | - |
+| 15 | `0x142306a10` | `CryptoPP::BufferedTransformation::`<br>`MaxRetrievable` | - |
+| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::`<br>`AnyRetrievable` | - |
 | 17 | `0x142306490` | `CryptoPP::BufferedTransformation::Get` | - |
 | 18 | `0x142306430` | `CryptoPP::BufferedTransformation::Get` | - |
 | 19 | `0x142306d00` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 20 | `0x142306ca0` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 21 | `0x1423078d0` | `CryptoPP::BufferedTransformation::Skip` | - |
-| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::TotalBytesRetrievable` | - |
-| 23 | `0x142306be0` | `CryptoPP::BufferedTransformation::NumberOfMessages` | - |
-| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::AnyMessages` | - |
-| 25 | `0x1423067e0` | `CryptoPP::BufferedTransformation::GetNextMessage` | - |
-| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::SkipMessages` | - |
-| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::SkipAll` | - |
-| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::GetNextMessageSeries` | - |
-| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::NumberOfMessagesInThisSeries` | - |
-| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::NumberOfMessageSeries` | - |
+| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::`<br>`TotalBytesRetrievable` | - |
+| 23 | `0x142306be0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessages` | - |
+| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::`<br>`AnyMessages` | - |
+| 25 | `0x1423067e0` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessage` | - |
+| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::`<br>`SkipMessages` | - |
+| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::`<br>`SkipAll` | - |
+| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessageSeries` | - |
+| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessagesInThisSeries` | - |
+| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessageSeries` | - |
 | 31 | `0x140390fc0` | `CryptoPP::Sink::TransferTo2` | - |
 | 32 | `0x140390550` | `CryptoPP::Sink::CopyRangeTo2` | - |
 | 33 | `0x142311f60` | `FUN_142311f60` | - |
@@ -2713,10 +2713,10 @@ COL `0x1432d37b8` · cdOffset 0
 | 35 | `0x142312340` | `FUN_142312340` | - |
 | 36 | `0x142311fa0` | `FUN_142311fa0` | - |
 | 37 | `0x142312010` | `FUN_142312010` | - |
-| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::SetRetrievalChannel` | - |
-| 39 | `0x140390160` | `CryptoPP::BufferedTransformation::Attachable` | - |
-| 40 | `0x140390190` | `CryptoPP::BufferedTransformation::AttachedTransformation` | - |
-| 41 | `0x140390180` | `CryptoPP::BufferedTransformation::AttachedTransformation` | - |
+| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::`<br>`SetRetrievalChannel` | - |
+| 39 | `0x140390160` | `CryptoPP::BufferedTransformation::`<br>`Attachable` | - |
+| 40 | `0x140390190` | `CryptoPP::BufferedTransformation::`<br>`AttachedTransformation` | - |
+| 41 | `0x140390180` | `CryptoPP::BufferedTransformation::`<br>`AttachedTransformation` | - |
 | 42 | `0x1403905b0` | `CryptoPP::BufferedTransformation::Detach` | - |
 | 43 | `0x1423057e0` | `CryptoPP::BufferedTransformation::Attach` | - |
 
@@ -2727,8 +2727,8 @@ COL `0x1432d3870` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x1423114b8` | `FUN_1423114b8` | - |
-| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::GetMaxWaitObjectCount` | - |
-| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::GetWaitObjects` | - |
+| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::`<br>`GetMaxWaitObjectCount` | - |
+| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::`<br>`GetWaitObjects` | - |
 
 ## CryptoPP::P1363_MGF1
 
@@ -2740,7 +2740,7 @@ RTTI `CryptoPP::P1363_MGF1` · TD `0x143aa3380` · 1 RTTI vftables, 2 slots · f
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::MaskGeneratingFunction` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `CryptoPP::`<br>`MaskGeneratingFunction` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x143124e98` · subobject +0x0 · 2 slots
 
@@ -2777,13 +2777,13 @@ RTTI `CryptoPP::PK_DefaultDecryptionFilter` · TD `0x143aa0f30` · 2 RTTI vftabl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::Unflushable<class`<br>`CryptoPP::Filter>` | 0 | -1 | 0 | 6 | 64 | - |
+| 1 | `CryptoPP::`<br>`Unflushable<class`<br>`CryptoPP::Filter>` | 0 | -1 | 0 | 6 | 64 | - |
 | 2 | `CryptoPP::Filter` | 0 | -1 | 0 | 5 | 64 | - |
-| 3 | `CryptoPP::BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
+| 3 | `CryptoPP::`<br>`BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
 | 4 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
 | 5 | `CryptoPP::Clonable` | 0 | -1 | 0 | 0 | 64 | - |
 | 6 | `CryptoPP::Waitable` | 8 | -1 | 0 | 0 | 64 | - |
-| 7 | `CryptoPP::NotCopyable` | 24 | -1 | 0 | 0 | 64 | - |
+| 7 | `CryptoPP::`<br>`NotCopyable` | 24 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x14311c8c8` · subobject +0x0 · 48 slots
 
@@ -2794,50 +2794,50 @@ COL `0x1432d2b58` · cdOffset 0
 | 0 | `0x142305460` | `FUN_142305460` | - |
 | 1 | `0x1403904d0` | `CryptoPP::Clonable::Clone` | - |
 | 2 | `0x14038fe50` | `CryptoPP::Algorithm::AlgorithmName` | - |
-| 3 | `0x140390570` | `CryptoPP::BufferedTransformation::CreatePutSpace` | - |
-| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::CanModifyInput` | - |
+| 3 | `0x140390570` | `CryptoPP::BufferedTransformation::`<br>`CreatePutSpace` | - |
+| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::`<br>`CanModifyInput` | - |
 | 5 | `0x142306fc0` | `FUN_142306fc0` | - |
-| 6 | `0x140390d90` | `CryptoPP::BufferedTransformation::PutModifiable2` | - |
+| 6 | `0x140390d90` | `CryptoPP::BufferedTransformation::`<br>`PutModifiable2` | - |
 | 7 | `0x1423069b0` | `FUN_1423069b0` | - |
 | 8 | `0x1403908c0` | `Unflushable::IsolatedFlush` | - |
-| 9 | `0x140390990` | `CryptoPP::BufferedTransformation::IsolatedMessageSeriesEnd` | - |
+| 9 | `0x140390990` | `CryptoPP::BufferedTransformation::`<br>`IsolatedMessageSeriesEnd` | - |
 | 10 | `0x142312cb0` | `CryptoPP::Filter::Initialize` | - |
 | 11 | `0x1403906b0` | `Unflushable::Flush` | - |
 | 12 | `0x142313f60` | `CryptoPP::Filter::MessageSeriesEnd` | - |
-| 13 | `0x140390e40` | `CryptoPP::BufferedTransformation::SetAutoSignalPropagation` | - |
-| 14 | `0x140390760` | `CryptoPP::BufferedTransformation::GetAutoSignalPropagation` | - |
-| 15 | `0x142306a10` | `CryptoPP::BufferedTransformation::MaxRetrievable` | - |
-| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::AnyRetrievable` | - |
+| 13 | `0x140390e40` | `CryptoPP::BufferedTransformation::`<br>`SetAutoSignalPropagation` | - |
+| 14 | `0x140390760` | `CryptoPP::BufferedTransformation::`<br>`GetAutoSignalPropagation` | - |
+| 15 | `0x142306a10` | `CryptoPP::BufferedTransformation::`<br>`MaxRetrievable` | - |
+| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::`<br>`AnyRetrievable` | - |
 | 17 | `0x142306490` | `CryptoPP::BufferedTransformation::Get` | - |
 | 18 | `0x142306430` | `CryptoPP::BufferedTransformation::Get` | - |
 | 19 | `0x142306d00` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 20 | `0x142306ca0` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 21 | `0x1423078d0` | `CryptoPP::BufferedTransformation::Skip` | - |
-| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::TotalBytesRetrievable` | - |
-| 23 | `0x142306be0` | `CryptoPP::BufferedTransformation::NumberOfMessages` | - |
-| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::AnyMessages` | - |
-| 25 | `0x1423067e0` | `CryptoPP::BufferedTransformation::GetNextMessage` | - |
-| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::SkipMessages` | - |
-| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::SkipAll` | - |
-| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::GetNextMessageSeries` | - |
-| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::NumberOfMessagesInThisSeries` | - |
-| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::NumberOfMessageSeries` | - |
+| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::`<br>`TotalBytesRetrievable` | - |
+| 23 | `0x142306be0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessages` | - |
+| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::`<br>`AnyMessages` | - |
+| 25 | `0x1423067e0` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessage` | - |
+| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::`<br>`SkipMessages` | - |
+| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::`<br>`SkipAll` | - |
+| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessageSeries` | - |
+| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessagesInThisSeries` | - |
+| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessageSeries` | - |
 | 31 | `0x1423159a0` | `CryptoPP::Filter::TransferTo2` | - |
 | 32 | `0x142312480` | `CryptoPP::Filter::CopyRangeTo2` | - |
-| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::ChannelCreatePutSpace` | - |
-| 34 | `0x1423059f0` | `CryptoPP::BufferedTransformation::ChannelPut2` | - |
-| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::ChannelPutModifiable2` | - |
+| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::`<br>`ChannelCreatePutSpace` | - |
+| 34 | `0x1423059f0` | `CryptoPP::BufferedTransformation::`<br>`ChannelPut2` | - |
+| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::`<br>`ChannelPutModifiable2` | - |
 | 36 | `0x140390290` | `Unflushable::ChannelFlush` | - |
-| 37 | `0x142305970` | `CryptoPP::BufferedTransformation::ChannelMessageSeriesEnd` | - |
-| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::SetRetrievalChannel` | - |
+| 37 | `0x142305970` | `CryptoPP::BufferedTransformation::`<br>`ChannelMessageSeriesEnd` | - |
+| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::`<br>`SetRetrievalChannel` | - |
 | 39 | `0x140390170` | `CryptoPP::Filter::Attachable` | - |
 | 40 | `0x142311d50` | `CryptoPP::Filter::AttachedTransformation` | - |
 | 41 | `0x142311d00` | `CryptoPP::Filter::AttachedTransformation` | - |
 | 42 | `0x142312680` | `CryptoPP::Filter::Detach` | - |
 | 43 | `0x1423057e0` | `CryptoPP::BufferedTransformation::Attach` | - |
 | 44 | `0x1423140f0` | `CryptoPP::Filter::NewDefaultAttachment` | - |
-| 45 | `0x140390e50` | `CryptoPP::Filter::ShouldPropagateMessageEnd` | - |
-| 46 | `0x140390e60` | `CryptoPP::Filter::ShouldPropagateMessageSeriesEnd` | - |
+| 45 | `0x140390e50` | `CryptoPP::Filter::`<br>`ShouldPropagateMessageEnd` | - |
+| 46 | `0x140390e60` | `CryptoPP::Filter::`<br>`ShouldPropagateMessageSeriesEnd` | - |
 | 47 | `0x140390870` | `Unflushable::InputBufferIsEmpty` | - |
 
 ### Vftable `0x14311ca50` · subobject +0x8 · 3 slots
@@ -2847,8 +2847,8 @@ COL `0x1432d2c10` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x1423052b0` | `FUN_1423052b0` | - |
-| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::GetMaxWaitObjectCount` | - |
-| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::GetWaitObjects` | - |
+| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::`<br>`GetMaxWaitObjectCount` | - |
+| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::`<br>`GetWaitObjects` | - |
 
 ## CryptoPP::PK_DefaultEncryptionFilter
 
@@ -2860,13 +2860,13 @@ RTTI `CryptoPP::PK_DefaultEncryptionFilter` · TD `0x143aa0ef0` · 2 RTTI vftabl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::Unflushable<class`<br>`CryptoPP::Filter>` | 0 | -1 | 0 | 6 | 64 | - |
+| 1 | `CryptoPP::`<br>`Unflushable<class`<br>`CryptoPP::Filter>` | 0 | -1 | 0 | 6 | 64 | - |
 | 2 | `CryptoPP::Filter` | 0 | -1 | 0 | 5 | 64 | - |
-| 3 | `CryptoPP::BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
+| 3 | `CryptoPP::`<br>`BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
 | 4 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
 | 5 | `CryptoPP::Clonable` | 0 | -1 | 0 | 0 | 64 | - |
 | 6 | `CryptoPP::Waitable` | 8 | -1 | 0 | 0 | 64 | - |
-| 7 | `CryptoPP::NotCopyable` | 24 | -1 | 0 | 0 | 64 | - |
+| 7 | `CryptoPP::`<br>`NotCopyable` | 24 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x14311c6f0` · subobject +0x0 · 48 slots
 
@@ -2877,50 +2877,50 @@ COL `0x1432d2a78` · cdOffset 0
 | 0 | `0x1423054f0` | `FUN_1423054f0` | - |
 | 1 | `0x1403904d0` | `CryptoPP::Clonable::Clone` | - |
 | 2 | `0x14038fe50` | `CryptoPP::Algorithm::AlgorithmName` | - |
-| 3 | `0x140390570` | `CryptoPP::BufferedTransformation::CreatePutSpace` | - |
-| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::CanModifyInput` | - |
+| 3 | `0x140390570` | `CryptoPP::BufferedTransformation::`<br>`CreatePutSpace` | - |
+| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::`<br>`CanModifyInput` | - |
 | 5 | `0x1423071b0` | `FUN_1423071b0` | - |
-| 6 | `0x140390d90` | `CryptoPP::BufferedTransformation::PutModifiable2` | - |
+| 6 | `0x140390d90` | `CryptoPP::BufferedTransformation::`<br>`PutModifiable2` | - |
 | 7 | `0x1423069b0` | `FUN_1423069b0` | - |
 | 8 | `0x1403908c0` | `Unflushable::IsolatedFlush` | - |
-| 9 | `0x140390990` | `CryptoPP::BufferedTransformation::IsolatedMessageSeriesEnd` | - |
+| 9 | `0x140390990` | `CryptoPP::BufferedTransformation::`<br>`IsolatedMessageSeriesEnd` | - |
 | 10 | `0x142312cb0` | `CryptoPP::Filter::Initialize` | - |
 | 11 | `0x1403906b0` | `Unflushable::Flush` | - |
 | 12 | `0x142313f60` | `CryptoPP::Filter::MessageSeriesEnd` | - |
-| 13 | `0x140390e40` | `CryptoPP::BufferedTransformation::SetAutoSignalPropagation` | - |
-| 14 | `0x140390760` | `CryptoPP::BufferedTransformation::GetAutoSignalPropagation` | - |
-| 15 | `0x142306a10` | `CryptoPP::BufferedTransformation::MaxRetrievable` | - |
-| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::AnyRetrievable` | - |
+| 13 | `0x140390e40` | `CryptoPP::BufferedTransformation::`<br>`SetAutoSignalPropagation` | - |
+| 14 | `0x140390760` | `CryptoPP::BufferedTransformation::`<br>`GetAutoSignalPropagation` | - |
+| 15 | `0x142306a10` | `CryptoPP::BufferedTransformation::`<br>`MaxRetrievable` | - |
+| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::`<br>`AnyRetrievable` | - |
 | 17 | `0x142306490` | `CryptoPP::BufferedTransformation::Get` | - |
 | 18 | `0x142306430` | `CryptoPP::BufferedTransformation::Get` | - |
 | 19 | `0x142306d00` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 20 | `0x142306ca0` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 21 | `0x1423078d0` | `CryptoPP::BufferedTransformation::Skip` | - |
-| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::TotalBytesRetrievable` | - |
-| 23 | `0x142306be0` | `CryptoPP::BufferedTransformation::NumberOfMessages` | - |
-| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::AnyMessages` | - |
-| 25 | `0x1423067e0` | `CryptoPP::BufferedTransformation::GetNextMessage` | - |
-| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::SkipMessages` | - |
-| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::SkipAll` | - |
-| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::GetNextMessageSeries` | - |
-| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::NumberOfMessagesInThisSeries` | - |
-| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::NumberOfMessageSeries` | - |
+| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::`<br>`TotalBytesRetrievable` | - |
+| 23 | `0x142306be0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessages` | - |
+| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::`<br>`AnyMessages` | - |
+| 25 | `0x1423067e0` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessage` | - |
+| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::`<br>`SkipMessages` | - |
+| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::`<br>`SkipAll` | - |
+| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessageSeries` | - |
+| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessagesInThisSeries` | - |
+| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessageSeries` | - |
 | 31 | `0x1423159a0` | `CryptoPP::Filter::TransferTo2` | - |
 | 32 | `0x142312480` | `CryptoPP::Filter::CopyRangeTo2` | - |
-| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::ChannelCreatePutSpace` | - |
-| 34 | `0x1423059f0` | `CryptoPP::BufferedTransformation::ChannelPut2` | - |
-| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::ChannelPutModifiable2` | - |
+| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::`<br>`ChannelCreatePutSpace` | - |
+| 34 | `0x1423059f0` | `CryptoPP::BufferedTransformation::`<br>`ChannelPut2` | - |
+| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::`<br>`ChannelPutModifiable2` | - |
 | 36 | `0x140390290` | `Unflushable::ChannelFlush` | - |
-| 37 | `0x142305970` | `CryptoPP::BufferedTransformation::ChannelMessageSeriesEnd` | - |
-| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::SetRetrievalChannel` | - |
+| 37 | `0x142305970` | `CryptoPP::BufferedTransformation::`<br>`ChannelMessageSeriesEnd` | - |
+| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::`<br>`SetRetrievalChannel` | - |
 | 39 | `0x140390170` | `CryptoPP::Filter::Attachable` | - |
 | 40 | `0x142311d50` | `CryptoPP::Filter::AttachedTransformation` | - |
 | 41 | `0x142311d00` | `CryptoPP::Filter::AttachedTransformation` | - |
 | 42 | `0x142312680` | `CryptoPP::Filter::Detach` | - |
 | 43 | `0x1423057e0` | `CryptoPP::BufferedTransformation::Attach` | - |
 | 44 | `0x1423140f0` | `CryptoPP::Filter::NewDefaultAttachment` | - |
-| 45 | `0x140390e50` | `CryptoPP::Filter::ShouldPropagateMessageEnd` | - |
-| 46 | `0x140390e60` | `CryptoPP::Filter::ShouldPropagateMessageSeriesEnd` | - |
+| 45 | `0x140390e50` | `CryptoPP::Filter::`<br>`ShouldPropagateMessageEnd` | - |
+| 46 | `0x140390e60` | `CryptoPP::Filter::`<br>`ShouldPropagateMessageSeriesEnd` | - |
 | 47 | `0x140390870` | `Unflushable::InputBufferIsEmpty` | - |
 
 ### Vftable `0x14311c878` · subobject +0x8 · 3 slots
@@ -2930,8 +2930,8 @@ COL `0x1432d2b30` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x1423052bc` | `FUN_1423052bc` | - |
-| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::GetMaxWaitObjectCount` | - |
-| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::GetWaitObjects` | - |
+| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::`<br>`GetMaxWaitObjectCount` | - |
+| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::`<br>`GetWaitObjects` | - |
 
 ## CryptoPP::PK_DeterministicSignatureMessageEncodingMethod
 
@@ -2976,11 +2976,11 @@ RTTI `CryptoPP::PK_MessageAccumulatorImpl<class CryptoPP::SHA1>` · TD `0x143aa7
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `CryptoPP::`<br>`PK_MessageAccumulatorBase` | 0 | -1 | 0 | 4 | 64 | - |
-| 2 | `CryptoPP::PK_MessageAccumulator` | 0 | -1 | 0 | 3 | 64 | - |
-| 3 | `CryptoPP::HashTransformation` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `CryptoPP::`<br>`PK_MessageAccumulator` | 0 | -1 | 0 | 3 | 64 | - |
+| 3 | `CryptoPP::`<br>`HashTransformation` | 0 | -1 | 0 | 2 | 64 | - |
 | 4 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
 | 5 | `CryptoPP::Clonable` | 0 | -1 | 0 | 0 | 64 | - |
-| 6 | `CryptoPP::ObjectHolder<class`<br>`CryptoPP::SHA1>` | 192 | -1 | 0 | 0 | 77 | - |
+| 6 | `CryptoPP::`<br>`ObjectHolder<class`<br>`CryptoPP::SHA1>` | 192 | -1 | 0 | 0 | 77 | - |
 
 ### Vftable `0x14312b8c8` · subobject +0x0 · 19 slots
 
@@ -2999,13 +2999,13 @@ COL `0x1432db2f0` · cdOffset 0
 | 8 | `0x142332aa0` | `FUN_142332aa0` | - |
 | 9 | `0x142342ab0` | `FUN_142342ab0` | - |
 | 10 | `0x142306c80` | `FUN_142306c80` | - |
-| 11 | `0x1403901d0` | `CryptoPP::HashTransformation::CalculateDigest` | - |
+| 11 | `0x1403901d0` | `CryptoPP::HashTransformation::`<br>`CalculateDigest` | - |
 | 12 | `0x140391000` | `CryptoPP::HashTransformation::Verify` | - |
-| 13 | `0x140391050` | `CryptoPP::HashTransformation::VerifyDigest` | - |
+| 13 | `0x140391050` | `CryptoPP::HashTransformation::`<br>`VerifyDigest` | - |
 | 14 | `0x14234c790` | `FUN_14234c790` | - |
-| 15 | `0x140390220` | `CryptoPP::HashTransformation::CalculateTruncatedDigest` | - |
-| 16 | `0x1423085e0` | `CryptoPP::HashTransformation::TruncatedVerify` | - |
-| 17 | `0x1403910a0` | `CryptoPP::HashTransformation::VerifyTruncatedDigest` | - |
+| 15 | `0x140390220` | `CryptoPP::HashTransformation::`<br>`CalculateTruncatedDigest` | - |
+| 16 | `0x1423085e0` | `CryptoPP::HashTransformation::`<br>`TruncatedVerify` | - |
+| 17 | `0x1403910a0` | `CryptoPP::HashTransformation::`<br>`VerifyTruncatedDigest` | - |
 | 18 | `0x14232d630` | `FUN_14232d630` | - |
 
 ## CryptoPP::PK_MessageAccumulatorImpl<class CryptoPP::SHA256>
@@ -3019,11 +3019,11 @@ RTTI `CryptoPP::PK_MessageAccumulatorImpl<class CryptoPP::SHA256>` · TD `0x143a
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `CryptoPP::`<br>`PK_MessageAccumulatorBase` | 0 | -1 | 0 | 4 | 64 | - |
-| 2 | `CryptoPP::PK_MessageAccumulator` | 0 | -1 | 0 | 3 | 64 | - |
-| 3 | `CryptoPP::HashTransformation` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `CryptoPP::`<br>`PK_MessageAccumulator` | 0 | -1 | 0 | 3 | 64 | - |
+| 3 | `CryptoPP::`<br>`HashTransformation` | 0 | -1 | 0 | 2 | 64 | - |
 | 4 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
 | 5 | `CryptoPP::Clonable` | 0 | -1 | 0 | 0 | 64 | - |
-| 6 | `CryptoPP::ObjectHolder<class`<br>`CryptoPP::SHA256>` | 192 | -1 | 0 | 0 | 77 | - |
+| 6 | `CryptoPP::`<br>`ObjectHolder<class`<br>`CryptoPP::SHA256>` | 192 | -1 | 0 | 0 | 77 | - |
 
 ### Vftable `0x14312b968` · subobject +0x0 · 19 slots
 
@@ -3042,13 +3042,13 @@ COL `0x1432db410` · cdOffset 0
 | 8 | `0x142332aa0` | `FUN_142332aa0` | - |
 | 9 | `0x142342ab0` | `FUN_142342ab0` | - |
 | 10 | `0x142306c80` | `FUN_142306c80` | - |
-| 11 | `0x1403901d0` | `CryptoPP::HashTransformation::CalculateDigest` | - |
+| 11 | `0x1403901d0` | `CryptoPP::HashTransformation::`<br>`CalculateDigest` | - |
 | 12 | `0x140391000` | `CryptoPP::HashTransformation::Verify` | - |
-| 13 | `0x140391050` | `CryptoPP::HashTransformation::VerifyDigest` | - |
+| 13 | `0x140391050` | `CryptoPP::HashTransformation::`<br>`VerifyDigest` | - |
 | 14 | `0x14234c790` | `FUN_14234c790` | - |
-| 15 | `0x140390220` | `CryptoPP::HashTransformation::CalculateTruncatedDigest` | - |
-| 16 | `0x1423085e0` | `CryptoPP::HashTransformation::TruncatedVerify` | - |
-| 17 | `0x1403910a0` | `CryptoPP::HashTransformation::VerifyTruncatedDigest` | - |
+| 15 | `0x140390220` | `CryptoPP::HashTransformation::`<br>`CalculateTruncatedDigest` | - |
+| 16 | `0x1423085e0` | `CryptoPP::HashTransformation::`<br>`TruncatedVerify` | - |
+| 17 | `0x1403910a0` | `CryptoPP::HashTransformation::`<br>`VerifyTruncatedDigest` | - |
 | 18 | `0x14232d640` | `FUN_14232d640` | - |
 
 ## CryptoPP::PK_SignatureMessageEncodingMethod
@@ -3099,7 +3099,7 @@ RTTI `CryptoPP::PK_SignatureScheme::KeyTooShort` · TD `0x143aa7cb8` · 1 RTTI v
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::PK_SignatureScheme::`<br>`InvalidKeyLength` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `CryptoPP::`<br>`PK_SignatureScheme:`<br>`:InvalidKeyLength` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `CryptoPP::Exception` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `std::exception` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -3138,12 +3138,12 @@ RTTI `CryptoPP::PKCS8PrivateKey` · TD `0x143aa31a0` · 3 RTTI vftables, 23 slot
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::ASN1CryptoMaterial<class`<br>`CryptoPP::PrivateKey>` | 0 | -1 | 0 | 5 | 64 | - |
-| 2 | `CryptoPP::ASN1Object` | 0 | -1 | 0 | 0 | 64 | - |
-| 3 | `CryptoPP::PrivateKey` | 8 | -1 | 0 | 3 | 64 | - |
+| 1 | `CryptoPP::`<br>`ASN1CryptoMaterial<`<br>`class CryptoPP::`<br>`PrivateKey>` | 0 | -1 | 0 | 5 | 64 | - |
+| 2 | `CryptoPP::`<br>`ASN1Object` | 0 | -1 | 0 | 0 | 64 | - |
+| 3 | `CryptoPP::`<br>`PrivateKey` | 8 | -1 | 0 | 3 | 64 | - |
 | 4 | `CryptoPP::`<br>`GeneratableCryptoMaterial` | 8 | -1 | 0 | 2 | 64 | - |
-| 5 | `CryptoPP::CryptoMaterial` | 0 | 16 | 4 | 1 | 80 | - |
-| 6 | `CryptoPP::NameValuePairs` | 0 | 16 | 4 | 0 | 64 | - |
+| 5 | `CryptoPP::`<br>`CryptoMaterial` | 0 | 16 | 4 | 1 | 80 | - |
+| 6 | `CryptoPP::`<br>`NameValuePairs` | 0 | 16 | 4 | 0 | 64 | - |
 
 ### Vftable `0x143124d18` · subobject +0x0 · 11 slots
 
@@ -3237,13 +3237,13 @@ RTTI `CryptoPP::ProxyFilter` · TD `0x143a58678` · 2 RTTI vftables, 59 slots ·
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::FilterWithBufferedInput` | 0 | -1 | 0 | 6 | 64 | - |
+| 1 | `CryptoPP::`<br>`FilterWithBufferedInput` | 0 | -1 | 0 | 6 | 64 | - |
 | 2 | `CryptoPP::Filter` | 0 | -1 | 0 | 5 | 64 | - |
-| 3 | `CryptoPP::BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
+| 3 | `CryptoPP::`<br>`BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
 | 4 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
 | 5 | `CryptoPP::Clonable` | 0 | -1 | 0 | 0 | 64 | - |
 | 6 | `CryptoPP::Waitable` | 8 | -1 | 0 | 0 | 64 | - |
-| 7 | `CryptoPP::NotCopyable` | 24 | -1 | 0 | 0 | 64 | - |
+| 7 | `CryptoPP::`<br>`NotCopyable` | 24 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x14311e7c0` · subobject +0x0 · 56 slots
 
@@ -3254,59 +3254,59 @@ COL `0x1432d3898` · cdOffset 0
 | 0 | `0x142311870` | `FUN_142311870` | - |
 | 1 | `0x1403904d0` | `CryptoPP::Clonable::Clone` | - |
 | 2 | `0x14038fe50` | `CryptoPP::Algorithm::AlgorithmName` | - |
-| 3 | `0x140390570` | `CryptoPP::BufferedTransformation::CreatePutSpace` | - |
-| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::CanModifyInput` | - |
+| 3 | `0x140390570` | `CryptoPP::BufferedTransformation::`<br>`CreatePutSpace` | - |
+| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::`<br>`CanModifyInput` | - |
 | 5 | `0x140390cf0` | `CryptoPP::FilterWithBufferedInput::Put2` | - |
-| 6 | `0x140390de0` | `CryptoPP::FilterWithBufferedInput::PutModifiable2` | - |
-| 7 | `0x142313520` | `CryptoPP::FilterWithBufferedInput::IsolatedInitialize` | - |
+| 6 | `0x140390de0` | `CryptoPP::FilterWithBufferedInput::`<br>`PutModifiable2` | - |
+| 7 | `0x142313520` | `CryptoPP::FilterWithBufferedInput::`<br>`IsolatedInitialize` | - |
 | 8 | `0x1423133e0` | `CryptoPP::ProxyFilter::IsolatedFlush` | - |
-| 9 | `0x140390990` | `CryptoPP::BufferedTransformation::IsolatedMessageSeriesEnd` | - |
+| 9 | `0x140390990` | `CryptoPP::BufferedTransformation::`<br>`IsolatedMessageSeriesEnd` | - |
 | 10 | `0x142312cb0` | `CryptoPP::Filter::Initialize` | - |
 | 11 | `0x1423128c0` | `CryptoPP::Filter::Flush` | - |
 | 12 | `0x142313f60` | `CryptoPP::Filter::MessageSeriesEnd` | - |
-| 13 | `0x140390e40` | `CryptoPP::BufferedTransformation::SetAutoSignalPropagation` | - |
-| 14 | `0x140390760` | `CryptoPP::BufferedTransformation::GetAutoSignalPropagation` | - |
-| 15 | `0x142306a10` | `CryptoPP::BufferedTransformation::MaxRetrievable` | - |
-| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::AnyRetrievable` | - |
+| 13 | `0x140390e40` | `CryptoPP::BufferedTransformation::`<br>`SetAutoSignalPropagation` | - |
+| 14 | `0x140390760` | `CryptoPP::BufferedTransformation::`<br>`GetAutoSignalPropagation` | - |
+| 15 | `0x142306a10` | `CryptoPP::BufferedTransformation::`<br>`MaxRetrievable` | - |
+| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::`<br>`AnyRetrievable` | - |
 | 17 | `0x142306490` | `CryptoPP::BufferedTransformation::Get` | - |
 | 18 | `0x142306430` | `CryptoPP::BufferedTransformation::Get` | - |
 | 19 | `0x142306d00` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 20 | `0x142306ca0` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 21 | `0x1423078d0` | `CryptoPP::BufferedTransformation::Skip` | - |
-| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::TotalBytesRetrievable` | - |
-| 23 | `0x142306be0` | `CryptoPP::BufferedTransformation::NumberOfMessages` | - |
-| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::AnyMessages` | - |
-| 25 | `0x1423067e0` | `CryptoPP::BufferedTransformation::GetNextMessage` | - |
-| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::SkipMessages` | - |
-| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::SkipAll` | - |
-| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::GetNextMessageSeries` | - |
-| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::NumberOfMessagesInThisSeries` | - |
-| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::NumberOfMessageSeries` | - |
+| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::`<br>`TotalBytesRetrievable` | - |
+| 23 | `0x142306be0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessages` | - |
+| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::`<br>`AnyMessages` | - |
+| 25 | `0x1423067e0` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessage` | - |
+| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::`<br>`SkipMessages` | - |
+| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::`<br>`SkipAll` | - |
+| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessageSeries` | - |
+| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessagesInThisSeries` | - |
+| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessageSeries` | - |
 | 31 | `0x1423159a0` | `CryptoPP::Filter::TransferTo2` | - |
 | 32 | `0x142312480` | `CryptoPP::Filter::CopyRangeTo2` | - |
-| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::ChannelCreatePutSpace` | - |
-| 34 | `0x1423059f0` | `CryptoPP::BufferedTransformation::ChannelPut2` | - |
-| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::ChannelPutModifiable2` | - |
-| 36 | `0x1423058e0` | `CryptoPP::BufferedTransformation::ChannelFlush` | - |
-| 37 | `0x142305970` | `CryptoPP::BufferedTransformation::ChannelMessageSeriesEnd` | - |
-| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::SetRetrievalChannel` | - |
+| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::`<br>`ChannelCreatePutSpace` | - |
+| 34 | `0x1423059f0` | `CryptoPP::BufferedTransformation::`<br>`ChannelPut2` | - |
+| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::`<br>`ChannelPutModifiable2` | - |
+| 36 | `0x1423058e0` | `CryptoPP::BufferedTransformation::`<br>`ChannelFlush` | - |
+| 37 | `0x142305970` | `CryptoPP::BufferedTransformation::`<br>`ChannelMessageSeriesEnd` | - |
+| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::`<br>`SetRetrievalChannel` | - |
 | 39 | `0x140390170` | `CryptoPP::Filter::Attachable` | - |
 | 40 | `0x142311d50` | `CryptoPP::Filter::AttachedTransformation` | - |
 | 41 | `0x142311d00` | `CryptoPP::Filter::AttachedTransformation` | - |
 | 42 | `0x142312680` | `CryptoPP::Filter::Detach` | - |
 | 43 | `0x1423057e0` | `CryptoPP::BufferedTransformation::Attach` | - |
 | 44 | `0x1423140f0` | `CryptoPP::Filter::NewDefaultAttachment` | - |
-| 45 | `0x140390e50` | `CryptoPP::Filter::ShouldPropagateMessageEnd` | - |
-| 46 | `0x140390e60` | `CryptoPP::Filter::ShouldPropagateMessageSeriesEnd` | - |
+| 45 | `0x140390e50` | `CryptoPP::Filter::`<br>`ShouldPropagateMessageEnd` | - |
+| 46 | `0x140390e60` | `CryptoPP::Filter::`<br>`ShouldPropagateMessageSeriesEnd` | - |
 | 47 | `0x140390830` | `CryptoPP::FilterWithBufferedInput::`<br>`InitializeDerivedAndReturnNewSizes` | - |
-| 48 | `0x140390820` | `CryptoPP::FilterWithBufferedInput::InitializeDerived` | - |
+| 48 | `0x140390820` | `CryptoPP::FilterWithBufferedInput::`<br>`InitializeDerived` | - |
 | 49 | `0x14280ef52` | `Unk_CMISAnchorSvc::DecRefCount` | - |
-| 50 | `0x140390ba0` | `CryptoPP::FilterWithBufferedInput::NextPutSingle` | - |
+| 50 | `0x140390ba0` | `CryptoPP::FilterWithBufferedInput::`<br>`NextPutSingle` | - |
 | 51 | `0x1423142b0` | `CryptoPP::ProxyFilter::NextPutMultiple` | - |
 | 52 | `0x142314140` | `CryptoPP::ProxyFilter::NextPutModifiable` | - |
 | 53 | `0x14280ef52` | `Unk_CMISAnchorSvc::DecRefCount` | - |
-| 54 | `0x140390700` | `CryptoPP::FilterWithBufferedInput::FlushDerived` | - |
-| 55 | `0x140390b80` | `CryptoPP::FilterWithBufferedInput::NextPut` | - |
+| 54 | `0x140390700` | `CryptoPP::FilterWithBufferedInput::`<br>`FlushDerived` | - |
+| 55 | `0x140390b80` | `CryptoPP::FilterWithBufferedInput::`<br>`NextPut` | - |
 
 ### Vftable `0x14311e988` · subobject +0x8 · 3 slots
 
@@ -3315,8 +3315,8 @@ COL `0x1432d38c0` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x1423114c4` | `FUN_1423114c4` | - |
-| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::GetMaxWaitObjectCount` | - |
-| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::GetWaitObjects` | - |
+| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::`<br>`GetMaxWaitObjectCount` | - |
+| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::`<br>`GetWaitObjects` | - |
 
 ## CryptoPP::PublicKey
 
@@ -3344,8 +3344,8 @@ RTTI `CryptoPP::QuotientRing<class CryptoPP::EuclideanDomainOf<class CryptoPP::P
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::AbstractRing<class`<br>`CryptoPP::PolynomialMod2>` | 0 | -1 | 0 | 1 | 64 | - |
-| 2 | `CryptoPP::AbstractGroup<class`<br>`CryptoPP::PolynomialMod2>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `CryptoPP::`<br>`AbstractRing<class`<br>`CryptoPP::`<br>`PolynomialMod2>` | 0 | -1 | 0 | 1 | 64 | - |
+| 2 | `CryptoPP::`<br>`AbstractGroup<class`<br>`CryptoPP::`<br>`PolynomialMod2>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x143125eb8` · subobject +0x0 · 23 slots
 
@@ -3395,10 +3395,10 @@ RTTI `CryptoPP::RandomPool` · TD `0x143aab2a0` · 1 RTTI vftables, 11 slots · 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::RandomNumberGenerator` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `CryptoPP::`<br>`RandomNumberGenerator` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `CryptoPP::Clonable` | 0 | -1 | 0 | 0 | 64 | - |
-| 4 | `CryptoPP::NotCopyable` | 8 | -1 | 0 | 0 | 64 | - |
+| 4 | `CryptoPP::`<br>`NotCopyable` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x1431320d8` · subobject +0x0 · 11 slots
 
@@ -3411,11 +3411,11 @@ COL `0x1432df078` · cdOffset 0
 | 2 | `0x14038fe50` | `CryptoPP::Algorithm::AlgorithmName` | - |
 | 3 | `0x142390ab0` | `FUN_142390ab0` | - |
 | 4 | `0x1423909a0` | `FUN_1423909a0` | - |
-| 5 | `0x142306070` | `CryptoPP::RandomNumberGenerator::GenerateByte` | - |
-| 6 | `0x142305f80` | `CryptoPP::RandomNumberGenerator::GenerateBit` | - |
-| 7 | `0x142306380` | `CryptoPP::RandomNumberGenerator::GenerateWord32` | - |
+| 5 | `0x142306070` | `CryptoPP::RandomNumberGenerator::`<br>`GenerateByte` | - |
+| 6 | `0x142305f80` | `CryptoPP::RandomNumberGenerator::`<br>`GenerateBit` | - |
+| 7 | `0x142306380` | `CryptoPP::RandomNumberGenerator::`<br>`GenerateWord32` | - |
 | 8 | `0x142306000` | `FUN_142306000` | - |
-| 9 | `0x142305e70` | `CryptoPP::RandomNumberGenerator::DiscardBytes` | - |
+| 9 | `0x142305e70` | `CryptoPP::RandomNumberGenerator::`<br>`DiscardBytes` | - |
 | 10 | `0x1423909b0` | `FUN_1423909b0` | - |
 
 ## CryptoPP::Rijndael::Base
@@ -3474,12 +3474,12 @@ RTTI `CryptoPP::SHA1` · TD `0x143a58188` · 1 RTTI vftables, 24 slots · flags:
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::`<br>`IteratedHashWithStaticTransform<`<br>`unsigned int, struct CryptoPP::`<br>`EnumToType<enum CryptoPP::`<br>`ByteOrder, 1>, 64, 20, class`<br>`CryptoPP::SHA1, 0, 0>` | 0 | -1 | 0 | 7 | 64 | - |
-| 2 | `CryptoPP::ClonableImpl<class`<br>`CryptoPP::SHA1, class CryptoPP::`<br>`AlgorithmImpl<class CryptoPP::`<br>`IteratedHash<unsigned int, struct`<br>`CryptoPP::EnumToType<enum`<br>`CryptoPP::ByteOrder, 1>, 64, class`<br>`CryptoPP::HashTransformation>,`<br>`class CryptoPP::SHA1>>` | 0 | -1 | 0 | 6 | 64 | - |
-| 3 | `CryptoPP::AlgorithmImpl<class`<br>`CryptoPP::IteratedHash<unsigned`<br>`int, struct CryptoPP::EnumToType<`<br>`enum CryptoPP::ByteOrder, 1>, 64,`<br>`class CryptoPP::`<br>`HashTransformation>, class`<br>`CryptoPP::SHA1>` | 0 | -1 | 0 | 5 | 64 | - |
-| 4 | `CryptoPP::IteratedHash<unsigned`<br>`int, struct CryptoPP::EnumToType<`<br>`enum CryptoPP::ByteOrder, 1>, 64,`<br>`class CryptoPP::`<br>`HashTransformation>` | 0 | -1 | 0 | 4 | 64 | - |
-| 5 | `CryptoPP::IteratedHashBase<`<br>`unsigned int, class CryptoPP::`<br>`HashTransformation>` | 0 | -1 | 0 | 3 | 64 | - |
-| 6 | `CryptoPP::HashTransformation` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `CryptoPP::`<br>`IteratedHashWithStaticTransform<`<br>`unsigned int, struct`<br>`CryptoPP::`<br>`EnumToType<enum`<br>`CryptoPP::`<br>`ByteOrder, 1>, 64,`<br>`20, class CryptoPP::`<br>`SHA1, 0, 0>` | 0 | -1 | 0 | 7 | 64 | - |
+| 2 | `CryptoPP::`<br>`ClonableImpl<class`<br>`CryptoPP::SHA1,`<br>`class CryptoPP::`<br>`AlgorithmImpl<class`<br>`CryptoPP::`<br>`IteratedHash<`<br>`unsigned int, struct`<br>`CryptoPP::`<br>`EnumToType<enum`<br>`CryptoPP::`<br>`ByteOrder, 1>, 64,`<br>`class CryptoPP::`<br>`HashTransformation>`<br>`, class CryptoPP::`<br>`SHA1>>` | 0 | -1 | 0 | 6 | 64 | - |
+| 3 | `CryptoPP::`<br>`AlgorithmImpl<class`<br>`CryptoPP::`<br>`IteratedHash<`<br>`unsigned int, struct`<br>`CryptoPP::`<br>`EnumToType<enum`<br>`CryptoPP::`<br>`ByteOrder, 1>, 64,`<br>`class CryptoPP::`<br>`HashTransformation>`<br>`, class CryptoPP::`<br>`SHA1>` | 0 | -1 | 0 | 5 | 64 | - |
+| 4 | `CryptoPP::`<br>`IteratedHash<`<br>`unsigned int, struct`<br>`CryptoPP::`<br>`EnumToType<enum`<br>`CryptoPP::`<br>`ByteOrder, 1>, 64,`<br>`class CryptoPP::`<br>`HashTransformation>` | 0 | -1 | 0 | 4 | 64 | - |
+| 5 | `CryptoPP::`<br>`IteratedHashBase<`<br>`unsigned int, class`<br>`CryptoPP::`<br>`HashTransformation>` | 0 | -1 | 0 | 3 | 64 | - |
+| 6 | `CryptoPP::`<br>`HashTransformation` | 0 | -1 | 0 | 2 | 64 | - |
 | 7 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
 | 8 | `CryptoPP::Clonable` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -3496,20 +3496,20 @@ COL `0x14322f618` · cdOffset 0
 | 4 | `0x142309ec0` | `IteratedHashBase::CreateUpdateSpace` | - |
 | 5 | `0x140390650` | `CryptoPP::HashTransformation::Final` | - |
 | 6 | `0x14230ab80` | `IteratedHashBase::Restart` | - |
-| 7 | `0x140390640` | `IteratedHashWithStaticTransform::DigestSize` | - |
+| 7 | `0x140390640` | `IteratedHashWithStaticTransform::`<br>`DigestSize` | - |
 | 8 | `0x1403901c0` | `IteratedHash::BlockSize` | - |
 | 9 | `0x140390bf0` | `IteratedHashBase::OptimalBlockSize` | - |
 | 10 | `0x140390c10` | `IteratedHashBase::OptimalDataAlignment` | - |
-| 11 | `0x1403901d0` | `CryptoPP::HashTransformation::CalculateDigest` | - |
+| 11 | `0x1403901d0` | `CryptoPP::HashTransformation::`<br>`CalculateDigest` | - |
 | 12 | `0x140391000` | `CryptoPP::HashTransformation::Verify` | - |
-| 13 | `0x140391050` | `CryptoPP::HashTransformation::VerifyDigest` | - |
+| 13 | `0x140391050` | `CryptoPP::HashTransformation::`<br>`VerifyDigest` | - |
 | 14 | `0x14230abf0` | `IteratedHashBase::TruncatedFinal` | - |
-| 15 | `0x140390220` | `CryptoPP::HashTransformation::CalculateTruncatedDigest` | - |
-| 16 | `0x1423085e0` | `CryptoPP::HashTransformation::TruncatedVerify` | - |
-| 17 | `0x1403910a0` | `CryptoPP::HashTransformation::VerifyTruncatedDigest` | - |
+| 15 | `0x140390220` | `CryptoPP::HashTransformation::`<br>`CalculateTruncatedDigest` | - |
+| 16 | `0x1423085e0` | `CryptoPP::HashTransformation::`<br>`TruncatedVerify` | - |
+| 17 | `0x1403910a0` | `CryptoPP::HashTransformation::`<br>`VerifyTruncatedDigest` | - |
 | 18 | `0x1403907f0` | `IteratedHashWithStaticTransform::Init` | - |
 | 19 | `0x140390770` | `IteratedHash::GetByteOrder` | - |
-| 20 | `0x1403907b0` | `IteratedHashWithStaticTransform::HashEndianCorrectedBlock` | - |
+| 20 | `0x1403907b0` | `IteratedHashWithStaticTransform::`<br>`HashEndianCorrectedBlock` | - |
 | 21 | `0x14230a1c0` | `IteratedHashBase::HashMultipleBlocks` | - |
 | 22 | `0x140390590` | `IteratedHash::DataBuf` | - |
 | 23 | `0x140390e70` | `IteratedHashWithStaticTransform::StateBuf` | - |
@@ -3524,12 +3524,12 @@ RTTI `CryptoPP::SHA256` · TD `0x143aa34e8` · 1 RTTI vftables, 24 slots · flag
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::`<br>`IteratedHashWithStaticTransform<`<br>`unsigned int, struct CryptoPP::`<br>`EnumToType<enum CryptoPP::`<br>`ByteOrder, 1>, 64, 32, class`<br>`CryptoPP::SHA256, 32, 1>` | 0 | -1 | 0 | 7 | 64 | - |
-| 2 | `CryptoPP::ClonableImpl<class`<br>`CryptoPP::SHA256, class CryptoPP::`<br>`AlgorithmImpl<class CryptoPP::`<br>`IteratedHash<unsigned int, struct`<br>`CryptoPP::EnumToType<enum`<br>`CryptoPP::ByteOrder, 1>, 64, class`<br>`CryptoPP::HashTransformation>,`<br>`class CryptoPP::SHA256>>` | 0 | -1 | 0 | 6 | 64 | - |
-| 3 | `CryptoPP::AlgorithmImpl<class`<br>`CryptoPP::IteratedHash<unsigned`<br>`int, struct CryptoPP::EnumToType<`<br>`enum CryptoPP::ByteOrder, 1>, 64,`<br>`class CryptoPP::`<br>`HashTransformation>, class`<br>`CryptoPP::SHA256>` | 0 | -1 | 0 | 5 | 64 | - |
-| 4 | `CryptoPP::IteratedHash<unsigned`<br>`int, struct CryptoPP::EnumToType<`<br>`enum CryptoPP::ByteOrder, 1>, 64,`<br>`class CryptoPP::`<br>`HashTransformation>` | 0 | -1 | 0 | 4 | 64 | - |
-| 5 | `CryptoPP::IteratedHashBase<`<br>`unsigned int, class CryptoPP::`<br>`HashTransformation>` | 0 | -1 | 0 | 3 | 64 | - |
-| 6 | `CryptoPP::HashTransformation` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `CryptoPP::`<br>`IteratedHashWithStaticTransform<`<br>`unsigned int, struct`<br>`CryptoPP::`<br>`EnumToType<enum`<br>`CryptoPP::`<br>`ByteOrder, 1>, 64,`<br>`32, class CryptoPP::`<br>`SHA256, 32, 1>` | 0 | -1 | 0 | 7 | 64 | - |
+| 2 | `CryptoPP::`<br>`ClonableImpl<class`<br>`CryptoPP::SHA256,`<br>`class CryptoPP::`<br>`AlgorithmImpl<class`<br>`CryptoPP::`<br>`IteratedHash<`<br>`unsigned int, struct`<br>`CryptoPP::`<br>`EnumToType<enum`<br>`CryptoPP::`<br>`ByteOrder, 1>, 64,`<br>`class CryptoPP::`<br>`HashTransformation>`<br>`, class CryptoPP::`<br>`SHA256>>` | 0 | -1 | 0 | 6 | 64 | - |
+| 3 | `CryptoPP::`<br>`AlgorithmImpl<class`<br>`CryptoPP::`<br>`IteratedHash<`<br>`unsigned int, struct`<br>`CryptoPP::`<br>`EnumToType<enum`<br>`CryptoPP::`<br>`ByteOrder, 1>, 64,`<br>`class CryptoPP::`<br>`HashTransformation>`<br>`, class CryptoPP::`<br>`SHA256>` | 0 | -1 | 0 | 5 | 64 | - |
+| 4 | `CryptoPP::`<br>`IteratedHash<`<br>`unsigned int, struct`<br>`CryptoPP::`<br>`EnumToType<enum`<br>`CryptoPP::`<br>`ByteOrder, 1>, 64,`<br>`class CryptoPP::`<br>`HashTransformation>` | 0 | -1 | 0 | 4 | 64 | - |
+| 5 | `CryptoPP::`<br>`IteratedHashBase<`<br>`unsigned int, class`<br>`CryptoPP::`<br>`HashTransformation>` | 0 | -1 | 0 | 3 | 64 | - |
+| 6 | `CryptoPP::`<br>`HashTransformation` | 0 | -1 | 0 | 2 | 64 | - |
 | 7 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
 | 8 | `CryptoPP::Clonable` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -3550,13 +3550,13 @@ COL `0x1432d5c00` · cdOffset 0
 | 8 | `0x1403901c0` | `IteratedHash::BlockSize` | - |
 | 9 | `0x140390bf0` | `IteratedHashBase::OptimalBlockSize` | - |
 | 10 | `0x140390c10` | `IteratedHashBase::OptimalDataAlignment` | - |
-| 11 | `0x1403901d0` | `CryptoPP::HashTransformation::CalculateDigest` | - |
+| 11 | `0x1403901d0` | `CryptoPP::HashTransformation::`<br>`CalculateDigest` | - |
 | 12 | `0x140391000` | `CryptoPP::HashTransformation::Verify` | - |
-| 13 | `0x140391050` | `CryptoPP::HashTransformation::VerifyDigest` | - |
+| 13 | `0x140391050` | `CryptoPP::HashTransformation::`<br>`VerifyDigest` | - |
 | 14 | `0x14230abf0` | `IteratedHashBase::TruncatedFinal` | - |
-| 15 | `0x140390220` | `CryptoPP::HashTransformation::CalculateTruncatedDigest` | - |
-| 16 | `0x1423085e0` | `CryptoPP::HashTransformation::TruncatedVerify` | - |
-| 17 | `0x1403910a0` | `CryptoPP::HashTransformation::VerifyTruncatedDigest` | - |
+| 15 | `0x140390220` | `CryptoPP::HashTransformation::`<br>`CalculateTruncatedDigest` | - |
+| 16 | `0x1423085e0` | `CryptoPP::HashTransformation::`<br>`TruncatedVerify` | - |
+| 17 | `0x1403910a0` | `CryptoPP::HashTransformation::`<br>`VerifyTruncatedDigest` | - |
 | 18 | `0x14233ea40` | `FUN_14233ea40` | - |
 | 19 | `0x140390770` | `IteratedHash::GetByteOrder` | - |
 | 20 | `0x14233e9b0` | `FUN_14233e9b0` | - |
@@ -3574,13 +3574,13 @@ RTTI `CryptoPP::SignatureVerificationFilter` · TD `0x143aa1458` · 2 RTTI vftab
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::FilterWithBufferedInput` | 0 | -1 | 0 | 6 | 64 | - |
+| 1 | `CryptoPP::`<br>`FilterWithBufferedInput` | 0 | -1 | 0 | 6 | 64 | - |
 | 2 | `CryptoPP::Filter` | 0 | -1 | 0 | 5 | 64 | - |
-| 3 | `CryptoPP::BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
+| 3 | `CryptoPP::`<br>`BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
 | 4 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
 | 5 | `CryptoPP::Clonable` | 0 | -1 | 0 | 0 | 64 | - |
 | 6 | `CryptoPP::Waitable` | 8 | -1 | 0 | 0 | 64 | - |
-| 7 | `CryptoPP::NotCopyable` | 24 | -1 | 0 | 0 | 64 | - |
+| 7 | `CryptoPP::`<br>`NotCopyable` | 24 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x14311e420` · subobject +0x0 · 56 slots
 
@@ -3591,59 +3591,59 @@ COL `0x1432d3560` · cdOffset 0
 | 0 | `0x1423118f0` | `FUN_1423118f0` | - |
 | 1 | `0x1403904d0` | `CryptoPP::Clonable::Clone` | - |
 | 2 | `0x142311b90` | `FUN_142311b90` | - |
-| 3 | `0x140390570` | `CryptoPP::BufferedTransformation::CreatePutSpace` | - |
-| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::CanModifyInput` | - |
+| 3 | `0x140390570` | `CryptoPP::BufferedTransformation::`<br>`CreatePutSpace` | - |
+| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::`<br>`CanModifyInput` | - |
 | 5 | `0x140390cf0` | `CryptoPP::FilterWithBufferedInput::Put2` | - |
-| 6 | `0x140390de0` | `CryptoPP::FilterWithBufferedInput::PutModifiable2` | - |
-| 7 | `0x142313520` | `CryptoPP::FilterWithBufferedInput::IsolatedInitialize` | - |
+| 6 | `0x140390de0` | `CryptoPP::FilterWithBufferedInput::`<br>`PutModifiable2` | - |
+| 7 | `0x142313520` | `CryptoPP::FilterWithBufferedInput::`<br>`IsolatedInitialize` | - |
 | 8 | `0x142313350` | `FUN_142313350` | - |
-| 9 | `0x140390990` | `CryptoPP::BufferedTransformation::IsolatedMessageSeriesEnd` | - |
+| 9 | `0x140390990` | `CryptoPP::BufferedTransformation::`<br>`IsolatedMessageSeriesEnd` | - |
 | 10 | `0x142312cb0` | `CryptoPP::Filter::Initialize` | - |
 | 11 | `0x1423128c0` | `CryptoPP::Filter::Flush` | - |
 | 12 | `0x142313f60` | `CryptoPP::Filter::MessageSeriesEnd` | - |
-| 13 | `0x140390e40` | `CryptoPP::BufferedTransformation::SetAutoSignalPropagation` | - |
-| 14 | `0x140390760` | `CryptoPP::BufferedTransformation::GetAutoSignalPropagation` | - |
-| 15 | `0x142306a10` | `CryptoPP::BufferedTransformation::MaxRetrievable` | - |
-| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::AnyRetrievable` | - |
+| 13 | `0x140390e40` | `CryptoPP::BufferedTransformation::`<br>`SetAutoSignalPropagation` | - |
+| 14 | `0x140390760` | `CryptoPP::BufferedTransformation::`<br>`GetAutoSignalPropagation` | - |
+| 15 | `0x142306a10` | `CryptoPP::BufferedTransformation::`<br>`MaxRetrievable` | - |
+| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::`<br>`AnyRetrievable` | - |
 | 17 | `0x142306490` | `CryptoPP::BufferedTransformation::Get` | - |
 | 18 | `0x142306430` | `CryptoPP::BufferedTransformation::Get` | - |
 | 19 | `0x142306d00` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 20 | `0x142306ca0` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 21 | `0x1423078d0` | `CryptoPP::BufferedTransformation::Skip` | - |
-| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::TotalBytesRetrievable` | - |
-| 23 | `0x142306be0` | `CryptoPP::BufferedTransformation::NumberOfMessages` | - |
-| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::AnyMessages` | - |
-| 25 | `0x1423067e0` | `CryptoPP::BufferedTransformation::GetNextMessage` | - |
-| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::SkipMessages` | - |
-| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::SkipAll` | - |
-| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::GetNextMessageSeries` | - |
-| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::NumberOfMessagesInThisSeries` | - |
-| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::NumberOfMessageSeries` | - |
+| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::`<br>`TotalBytesRetrievable` | - |
+| 23 | `0x142306be0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessages` | - |
+| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::`<br>`AnyMessages` | - |
+| 25 | `0x1423067e0` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessage` | - |
+| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::`<br>`SkipMessages` | - |
+| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::`<br>`SkipAll` | - |
+| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessageSeries` | - |
+| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessagesInThisSeries` | - |
+| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessageSeries` | - |
 | 31 | `0x1423159a0` | `CryptoPP::Filter::TransferTo2` | - |
 | 32 | `0x142312480` | `CryptoPP::Filter::CopyRangeTo2` | - |
-| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::ChannelCreatePutSpace` | - |
-| 34 | `0x1423059f0` | `CryptoPP::BufferedTransformation::ChannelPut2` | - |
-| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::ChannelPutModifiable2` | - |
-| 36 | `0x1423058e0` | `CryptoPP::BufferedTransformation::ChannelFlush` | - |
-| 37 | `0x142305970` | `CryptoPP::BufferedTransformation::ChannelMessageSeriesEnd` | - |
-| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::SetRetrievalChannel` | - |
+| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::`<br>`ChannelCreatePutSpace` | - |
+| 34 | `0x1423059f0` | `CryptoPP::BufferedTransformation::`<br>`ChannelPut2` | - |
+| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::`<br>`ChannelPutModifiable2` | - |
+| 36 | `0x1423058e0` | `CryptoPP::BufferedTransformation::`<br>`ChannelFlush` | - |
+| 37 | `0x142305970` | `CryptoPP::BufferedTransformation::`<br>`ChannelMessageSeriesEnd` | - |
+| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::`<br>`SetRetrievalChannel` | - |
 | 39 | `0x140390170` | `CryptoPP::Filter::Attachable` | - |
 | 40 | `0x142311d50` | `CryptoPP::Filter::AttachedTransformation` | - |
 | 41 | `0x142311d00` | `CryptoPP::Filter::AttachedTransformation` | - |
 | 42 | `0x142312680` | `CryptoPP::Filter::Detach` | - |
 | 43 | `0x1423057e0` | `CryptoPP::BufferedTransformation::Attach` | - |
 | 44 | `0x1423140f0` | `CryptoPP::Filter::NewDefaultAttachment` | - |
-| 45 | `0x140390e50` | `CryptoPP::Filter::ShouldPropagateMessageEnd` | - |
-| 46 | `0x140390e60` | `CryptoPP::Filter::ShouldPropagateMessageSeriesEnd` | - |
+| 45 | `0x140390e50` | `CryptoPP::Filter::`<br>`ShouldPropagateMessageEnd` | - |
+| 46 | `0x140390e60` | `CryptoPP::Filter::`<br>`ShouldPropagateMessageSeriesEnd` | - |
 | 47 | `0x142313080` | `FUN_142313080` | - |
-| 48 | `0x140390820` | `CryptoPP::FilterWithBufferedInput::InitializeDerived` | - |
+| 48 | `0x140390820` | `CryptoPP::FilterWithBufferedInput::`<br>`InitializeDerived` | - |
 | 49 | `0x142312780` | `FUN_142312780` | - |
-| 50 | `0x140390ba0` | `CryptoPP::FilterWithBufferedInput::NextPutSingle` | - |
+| 50 | `0x140390ba0` | `CryptoPP::FilterWithBufferedInput::`<br>`NextPutSingle` | - |
 | 51 | `0x1423142e0` | `FUN_1423142e0` | - |
 | 52 | `0x142314130` | `FUN_142314130` | - |
 | 53 | `0x142313970` | `FUN_142313970` | - |
-| 54 | `0x140390700` | `CryptoPP::FilterWithBufferedInput::FlushDerived` | - |
-| 55 | `0x140390b80` | `CryptoPP::FilterWithBufferedInput::NextPut` | - |
+| 54 | `0x140390700` | `CryptoPP::FilterWithBufferedInput::`<br>`FlushDerived` | - |
+| 55 | `0x140390b80` | `CryptoPP::FilterWithBufferedInput::`<br>`NextPut` | - |
 
 ### Vftable `0x14311e5e8` · subobject +0x8 · 3 slots
 
@@ -3652,8 +3652,8 @@ COL `0x1432d3610` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x1423114d0` | `FUN_1423114d0` | - |
-| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::GetMaxWaitObjectCount` | - |
-| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::GetWaitObjects` | - |
+| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::`<br>`GetMaxWaitObjectCount` | - |
+| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::`<br>`GetWaitObjects` | - |
 
 ## CryptoPP::SignatureVerificationFilter::SignatureVerificationFailed
 
@@ -3719,14 +3719,14 @@ RTTI `CryptoPP::SimpleProxyFilter` · TD `0x143a58640` · 2 RTTI vftables, 59 sl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::ProxyFilter` | 0 | -1 | 0 | 7 | 64 | - |
-| 2 | `CryptoPP::FilterWithBufferedInput` | 0 | -1 | 0 | 6 | 64 | - |
+| 1 | `CryptoPP::`<br>`ProxyFilter` | 0 | -1 | 0 | 7 | 64 | - |
+| 2 | `CryptoPP::`<br>`FilterWithBufferedInput` | 0 | -1 | 0 | 6 | 64 | - |
 | 3 | `CryptoPP::Filter` | 0 | -1 | 0 | 5 | 64 | - |
-| 4 | `CryptoPP::BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
+| 4 | `CryptoPP::`<br>`BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
 | 5 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
 | 6 | `CryptoPP::Clonable` | 0 | -1 | 0 | 0 | 64 | - |
 | 7 | `CryptoPP::Waitable` | 8 | -1 | 0 | 0 | 64 | - |
-| 8 | `CryptoPP::NotCopyable` | 24 | -1 | 0 | 0 | 64 | - |
+| 8 | `CryptoPP::`<br>`NotCopyable` | 24 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142d30918` · subobject +0x0 · 56 slots
 
@@ -3737,59 +3737,59 @@ COL `0x14322fd40` · cdOffset 0
 | 0 | `0x14038fd90` | `SimpleProxyFilter::CryptoPP::~CryptoPP` | - |
 | 1 | `0x1403904d0` | `CryptoPP::Clonable::Clone` | - |
 | 2 | `0x14038fe50` | `CryptoPP::Algorithm::AlgorithmName` | - |
-| 3 | `0x140390570` | `CryptoPP::BufferedTransformation::CreatePutSpace` | - |
-| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::CanModifyInput` | - |
+| 3 | `0x140390570` | `CryptoPP::BufferedTransformation::`<br>`CreatePutSpace` | - |
+| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::`<br>`CanModifyInput` | - |
 | 5 | `0x140390cf0` | `CryptoPP::FilterWithBufferedInput::Put2` | - |
-| 6 | `0x140390de0` | `CryptoPP::FilterWithBufferedInput::PutModifiable2` | - |
-| 7 | `0x142313520` | `CryptoPP::FilterWithBufferedInput::IsolatedInitialize` | - |
+| 6 | `0x140390de0` | `CryptoPP::FilterWithBufferedInput::`<br>`PutModifiable2` | - |
+| 7 | `0x142313520` | `CryptoPP::FilterWithBufferedInput::`<br>`IsolatedInitialize` | - |
 | 8 | `0x1423133e0` | `CryptoPP::ProxyFilter::IsolatedFlush` | - |
-| 9 | `0x140390990` | `CryptoPP::BufferedTransformation::IsolatedMessageSeriesEnd` | - |
+| 9 | `0x140390990` | `CryptoPP::BufferedTransformation::`<br>`IsolatedMessageSeriesEnd` | - |
 | 10 | `0x142312cb0` | `CryptoPP::Filter::Initialize` | - |
 | 11 | `0x1423128c0` | `CryptoPP::Filter::Flush` | - |
 | 12 | `0x142313f60` | `CryptoPP::Filter::MessageSeriesEnd` | - |
-| 13 | `0x140390e40` | `CryptoPP::BufferedTransformation::SetAutoSignalPropagation` | - |
-| 14 | `0x140390760` | `CryptoPP::BufferedTransformation::GetAutoSignalPropagation` | - |
-| 15 | `0x142306a10` | `CryptoPP::BufferedTransformation::MaxRetrievable` | - |
-| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::AnyRetrievable` | - |
+| 13 | `0x140390e40` | `CryptoPP::BufferedTransformation::`<br>`SetAutoSignalPropagation` | - |
+| 14 | `0x140390760` | `CryptoPP::BufferedTransformation::`<br>`GetAutoSignalPropagation` | - |
+| 15 | `0x142306a10` | `CryptoPP::BufferedTransformation::`<br>`MaxRetrievable` | - |
+| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::`<br>`AnyRetrievable` | - |
 | 17 | `0x142306490` | `CryptoPP::BufferedTransformation::Get` | - |
 | 18 | `0x142306430` | `CryptoPP::BufferedTransformation::Get` | - |
 | 19 | `0x142306d00` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 20 | `0x142306ca0` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 21 | `0x1423078d0` | `CryptoPP::BufferedTransformation::Skip` | - |
-| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::TotalBytesRetrievable` | - |
-| 23 | `0x142306be0` | `CryptoPP::BufferedTransformation::NumberOfMessages` | - |
-| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::AnyMessages` | - |
-| 25 | `0x1423067e0` | `CryptoPP::BufferedTransformation::GetNextMessage` | - |
-| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::SkipMessages` | - |
-| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::SkipAll` | - |
-| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::GetNextMessageSeries` | - |
-| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::NumberOfMessagesInThisSeries` | - |
-| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::NumberOfMessageSeries` | - |
+| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::`<br>`TotalBytesRetrievable` | - |
+| 23 | `0x142306be0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessages` | - |
+| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::`<br>`AnyMessages` | - |
+| 25 | `0x1423067e0` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessage` | - |
+| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::`<br>`SkipMessages` | - |
+| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::`<br>`SkipAll` | - |
+| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessageSeries` | - |
+| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessagesInThisSeries` | - |
+| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessageSeries` | - |
 | 31 | `0x1423159a0` | `CryptoPP::Filter::TransferTo2` | - |
 | 32 | `0x142312480` | `CryptoPP::Filter::CopyRangeTo2` | - |
-| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::ChannelCreatePutSpace` | - |
-| 34 | `0x1423059f0` | `CryptoPP::BufferedTransformation::ChannelPut2` | - |
-| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::ChannelPutModifiable2` | - |
-| 36 | `0x1423058e0` | `CryptoPP::BufferedTransformation::ChannelFlush` | - |
-| 37 | `0x142305970` | `CryptoPP::BufferedTransformation::ChannelMessageSeriesEnd` | - |
-| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::SetRetrievalChannel` | - |
+| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::`<br>`ChannelCreatePutSpace` | - |
+| 34 | `0x1423059f0` | `CryptoPP::BufferedTransformation::`<br>`ChannelPut2` | - |
+| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::`<br>`ChannelPutModifiable2` | - |
+| 36 | `0x1423058e0` | `CryptoPP::BufferedTransformation::`<br>`ChannelFlush` | - |
+| 37 | `0x142305970` | `CryptoPP::BufferedTransformation::`<br>`ChannelMessageSeriesEnd` | - |
+| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::`<br>`SetRetrievalChannel` | - |
 | 39 | `0x140390170` | `CryptoPP::Filter::Attachable` | - |
 | 40 | `0x142311d50` | `CryptoPP::Filter::AttachedTransformation` | - |
 | 41 | `0x142311d00` | `CryptoPP::Filter::AttachedTransformation` | - |
 | 42 | `0x142312680` | `CryptoPP::Filter::Detach` | - |
 | 43 | `0x1423057e0` | `CryptoPP::BufferedTransformation::Attach` | - |
 | 44 | `0x1423140f0` | `CryptoPP::Filter::NewDefaultAttachment` | - |
-| 45 | `0x140390e50` | `CryptoPP::Filter::ShouldPropagateMessageEnd` | - |
-| 46 | `0x140390e60` | `CryptoPP::Filter::ShouldPropagateMessageSeriesEnd` | - |
+| 45 | `0x140390e50` | `CryptoPP::Filter::`<br>`ShouldPropagateMessageEnd` | - |
+| 46 | `0x140390e60` | `CryptoPP::Filter::`<br>`ShouldPropagateMessageSeriesEnd` | - |
 | 47 | `0x140390830` | `CryptoPP::FilterWithBufferedInput::`<br>`InitializeDerivedAndReturnNewSizes` | - |
-| 48 | `0x140390820` | `CryptoPP::FilterWithBufferedInput::InitializeDerived` | - |
+| 48 | `0x140390820` | `CryptoPP::FilterWithBufferedInput::`<br>`InitializeDerived` | - |
 | 49 | `0x1403906a0` | `CryptoPP::SimpleProxyFilter::FirstPut` | - |
-| 50 | `0x140390ba0` | `CryptoPP::FilterWithBufferedInput::NextPutSingle` | - |
+| 50 | `0x140390ba0` | `CryptoPP::FilterWithBufferedInput::`<br>`NextPutSingle` | - |
 | 51 | `0x1423142b0` | `CryptoPP::ProxyFilter::NextPutMultiple` | - |
 | 52 | `0x142314140` | `CryptoPP::ProxyFilter::NextPutModifiable` | - |
 | 53 | `0x1403909a0` | `CryptoPP::SimpleProxyFilter::LastPut` | - |
-| 54 | `0x140390700` | `CryptoPP::FilterWithBufferedInput::FlushDerived` | - |
-| 55 | `0x140390b80` | `CryptoPP::FilterWithBufferedInput::NextPut` | - |
+| 54 | `0x140390700` | `CryptoPP::FilterWithBufferedInput::`<br>`FlushDerived` | - |
+| 55 | `0x140390b80` | `CryptoPP::FilterWithBufferedInput::`<br>`NextPut` | - |
 
 ### Vftable `0x142d30ae0` · subobject +0x8 · 3 slots
 
@@ -3798,8 +3798,8 @@ COL `0x14322ff08` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x14038f984` | `SimpleProxyFilter::CryptoPP::~CryptoPP` | - |
-| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::GetMaxWaitObjectCount` | - |
-| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::GetWaitObjects` | - |
+| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::`<br>`GetMaxWaitObjectCount` | - |
+| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::`<br>`GetWaitObjects` | - |
 
 ## CryptoPP::Sink
 
@@ -3828,13 +3828,13 @@ RTTI `CryptoPP::SourceTemplate<class CryptoPP::StringStore>` · TD `0x143a58c90`
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `CryptoPP::Source` | 0 | -1 | 0 | 7 | 64 | - |
-| 2 | `CryptoPP::InputRejecting<class`<br>`CryptoPP::Filter>` | 0 | -1 | 0 | 6 | 64 | - |
+| 2 | `CryptoPP::`<br>`InputRejecting<`<br>`class CryptoPP::`<br>`Filter>` | 0 | -1 | 0 | 6 | 64 | - |
 | 3 | `CryptoPP::Filter` | 0 | -1 | 0 | 5 | 64 | - |
-| 4 | `CryptoPP::BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
+| 4 | `CryptoPP::`<br>`BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
 | 5 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
 | 6 | `CryptoPP::Clonable` | 0 | -1 | 0 | 0 | 64 | - |
 | 7 | `CryptoPP::Waitable` | 8 | -1 | 0 | 0 | 64 | - |
-| 8 | `CryptoPP::NotCopyable` | 24 | -1 | 0 | 0 | 64 | - |
+| 8 | `CryptoPP::`<br>`NotCopyable` | 24 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142d33078` · subobject +0x0 · 51 slots
 
@@ -3845,10 +3845,10 @@ COL `0x143230d68` · cdOffset 0
 | 0 | `0x1403a8930` | `SourceTemplate::~SourceTemplate` | - |
 | 1 | `0x1403904d0` | `CryptoPP::Clonable::Clone` | - |
 | 2 | `0x14038fe50` | `CryptoPP::Algorithm::AlgorithmName` | - |
-| 3 | `0x140390570` | `CryptoPP::BufferedTransformation::CreatePutSpace` | - |
-| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::CanModifyInput` | - |
+| 3 | `0x140390570` | `CryptoPP::BufferedTransformation::`<br>`CreatePutSpace` | - |
+| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::`<br>`CanModifyInput` | - |
 | 5 | `0x1403aa490` | `InputRejecting::Put2` | - |
-| 6 | `0x140390d90` | `CryptoPP::BufferedTransformation::PutModifiable2` | - |
+| 6 | `0x140390d90` | `CryptoPP::BufferedTransformation::`<br>`PutModifiable2` | - |
 | 7 | `0x1403a99d0` | `SourceTemplate::IsolatedInitialize` | - |
 | 8 | `0x1403a99b0` | `InputRejecting::IsolatedFlush` | - |
 | 9 | `0x1403a9ab0` | `InputRejecting::IsolatedMessageSeriesEnd` | - |
@@ -3857,38 +3857,38 @@ COL `0x143230d68` · cdOffset 0
 | 12 | `0x142313f60` | `CryptoPP::Filter::MessageSeriesEnd` | - |
 | 13 | `0x1403ab0b0` | `SourceTemplate::SetAutoSignalPropagation` | - |
 | 14 | `0x1403a9380` | `SourceTemplate::GetAutoSignalPropagation` | - |
-| 15 | `0x142306a10` | `CryptoPP::BufferedTransformation::MaxRetrievable` | - |
-| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::AnyRetrievable` | - |
+| 15 | `0x142306a10` | `CryptoPP::BufferedTransformation::`<br>`MaxRetrievable` | - |
+| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::`<br>`AnyRetrievable` | - |
 | 17 | `0x142306490` | `CryptoPP::BufferedTransformation::Get` | - |
 | 18 | `0x142306430` | `CryptoPP::BufferedTransformation::Get` | - |
 | 19 | `0x142306d00` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 20 | `0x142306ca0` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 21 | `0x1423078d0` | `CryptoPP::BufferedTransformation::Skip` | - |
-| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::TotalBytesRetrievable` | - |
-| 23 | `0x142306be0` | `CryptoPP::BufferedTransformation::NumberOfMessages` | - |
-| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::AnyMessages` | - |
-| 25 | `0x1423067e0` | `CryptoPP::BufferedTransformation::GetNextMessage` | - |
-| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::SkipMessages` | - |
-| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::SkipAll` | - |
-| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::GetNextMessageSeries` | - |
-| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::NumberOfMessagesInThisSeries` | - |
-| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::NumberOfMessageSeries` | - |
+| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::`<br>`TotalBytesRetrievable` | - |
+| 23 | `0x142306be0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessages` | - |
+| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::`<br>`AnyMessages` | - |
+| 25 | `0x1423067e0` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessage` | - |
+| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::`<br>`SkipMessages` | - |
+| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::`<br>`SkipAll` | - |
+| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessageSeries` | - |
+| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessagesInThisSeries` | - |
+| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessageSeries` | - |
 | 31 | `0x1423159a0` | `CryptoPP::Filter::TransferTo2` | - |
 | 32 | `0x142312480` | `CryptoPP::Filter::CopyRangeTo2` | - |
-| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::ChannelCreatePutSpace` | - |
+| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::`<br>`ChannelCreatePutSpace` | - |
 | 34 | `0x1403a8ed0` | `InputRejecting::ChannelPut2` | - |
-| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::ChannelPutModifiable2` | - |
-| 36 | `0x1423058e0` | `CryptoPP::BufferedTransformation::ChannelFlush` | - |
+| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::`<br>`ChannelPutModifiable2` | - |
+| 36 | `0x1423058e0` | `CryptoPP::BufferedTransformation::`<br>`ChannelFlush` | - |
 | 37 | `0x1403a8e10` | `InputRejecting::ChannelMessageSeriesEnd` | - |
-| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::SetRetrievalChannel` | - |
+| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::`<br>`SetRetrievalChannel` | - |
 | 39 | `0x140390170` | `CryptoPP::Filter::Attachable` | - |
 | 40 | `0x142311d50` | `CryptoPP::Filter::AttachedTransformation` | - |
 | 41 | `0x142311d00` | `CryptoPP::Filter::AttachedTransformation` | - |
 | 42 | `0x142312680` | `CryptoPP::Filter::Detach` | - |
 | 43 | `0x1423057e0` | `CryptoPP::BufferedTransformation::Attach` | - |
 | 44 | `0x1423140f0` | `CryptoPP::Filter::NewDefaultAttachment` | - |
-| 45 | `0x140390e50` | `CryptoPP::Filter::ShouldPropagateMessageEnd` | - |
-| 46 | `0x140390e60` | `CryptoPP::Filter::ShouldPropagateMessageSeriesEnd` | - |
+| 45 | `0x140390e50` | `CryptoPP::Filter::`<br>`ShouldPropagateMessageEnd` | - |
+| 46 | `0x140390e60` | `CryptoPP::Filter::`<br>`ShouldPropagateMessageSeriesEnd` | - |
 | 47 | `0x1403aa2e0` | `SourceTemplate::Pump2` | - |
 | 48 | `0x1403aa3d0` | `SourceTemplate::PumpMessages2` | - |
 | 49 | `0x1403aa350` | `SourceTemplate::PumpAll2` | - |
@@ -3901,8 +3901,8 @@ COL `0x143230d90` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x1403a872c` | `SourceTemplate::~SourceTemplate` | - |
-| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::GetMaxWaitObjectCount` | - |
-| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::GetWaitObjects` | - |
+| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::`<br>`GetMaxWaitObjectCount` | - |
+| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::`<br>`GetWaitObjects` | - |
 
 ## CryptoPP::Store
 
@@ -3930,15 +3930,15 @@ RTTI `CryptoPP::StreamTransformationFilter` · TD `0x143aa12c0` · 2 RTTI vftabl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::FilterWithBufferedInput` | 0 | -1 | 0 | 6 | 64 | - |
+| 1 | `CryptoPP::`<br>`FilterWithBufferedInput` | 0 | -1 | 0 | 6 | 64 | - |
 | 2 | `CryptoPP::Filter` | 0 | -1 | 0 | 5 | 64 | - |
-| 3 | `CryptoPP::BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
+| 3 | `CryptoPP::`<br>`BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
 | 4 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
 | 5 | `CryptoPP::Clonable` | 0 | -1 | 0 | 0 | 64 | - |
 | 6 | `CryptoPP::Waitable` | 8 | -1 | 0 | 0 | 64 | - |
-| 7 | `CryptoPP::NotCopyable` | 24 | -1 | 0 | 0 | 64 | - |
-| 8 | `CryptoPP::BlockPaddingSchemeDef` | 137 | -1 | 0 | 0 | 64 | - |
-| 9 | `CryptoPP::FilterPutSpaceHelper` | 144 | -1 | 0 | 0 | 77 | - |
+| 7 | `CryptoPP::`<br>`NotCopyable` | 24 | -1 | 0 | 0 | 64 | - |
+| 8 | `CryptoPP::`<br>`BlockPaddingSchemeDef` | 137 | -1 | 0 | 0 | 64 | - |
+| 9 | `CryptoPP::`<br>`FilterPutSpaceHelper` | 144 | -1 | 0 | 0 | 77 | - |
 
 ### Vftable `0x14311da78` · subobject +0x0 · 56 slots
 
@@ -3949,59 +3949,59 @@ COL `0x1432d2f38` · cdOffset 0
 | 0 | `0x1423119a0` | `FUN_1423119a0` | - |
 | 1 | `0x1403904d0` | `CryptoPP::Clonable::Clone` | - |
 | 2 | `0x142311bc0` | `FUN_142311bc0` | - |
-| 3 | `0x140390570` | `CryptoPP::BufferedTransformation::CreatePutSpace` | - |
-| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::CanModifyInput` | - |
+| 3 | `0x140390570` | `CryptoPP::BufferedTransformation::`<br>`CreatePutSpace` | - |
+| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::`<br>`CanModifyInput` | - |
 | 5 | `0x140390cf0` | `CryptoPP::FilterWithBufferedInput::Put2` | - |
-| 6 | `0x140390de0` | `CryptoPP::FilterWithBufferedInput::PutModifiable2` | - |
-| 7 | `0x142313520` | `CryptoPP::FilterWithBufferedInput::IsolatedInitialize` | - |
+| 6 | `0x140390de0` | `CryptoPP::FilterWithBufferedInput::`<br>`PutModifiable2` | - |
+| 7 | `0x142313520` | `CryptoPP::FilterWithBufferedInput::`<br>`IsolatedInitialize` | - |
 | 8 | `0x142313350` | `FUN_142313350` | - |
-| 9 | `0x140390990` | `CryptoPP::BufferedTransformation::IsolatedMessageSeriesEnd` | - |
+| 9 | `0x140390990` | `CryptoPP::BufferedTransformation::`<br>`IsolatedMessageSeriesEnd` | - |
 | 10 | `0x142312cb0` | `CryptoPP::Filter::Initialize` | - |
 | 11 | `0x1423128c0` | `CryptoPP::Filter::Flush` | - |
 | 12 | `0x142313f60` | `CryptoPP::Filter::MessageSeriesEnd` | - |
-| 13 | `0x140390e40` | `CryptoPP::BufferedTransformation::SetAutoSignalPropagation` | - |
-| 14 | `0x140390760` | `CryptoPP::BufferedTransformation::GetAutoSignalPropagation` | - |
-| 15 | `0x142306a10` | `CryptoPP::BufferedTransformation::MaxRetrievable` | - |
-| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::AnyRetrievable` | - |
+| 13 | `0x140390e40` | `CryptoPP::BufferedTransformation::`<br>`SetAutoSignalPropagation` | - |
+| 14 | `0x140390760` | `CryptoPP::BufferedTransformation::`<br>`GetAutoSignalPropagation` | - |
+| 15 | `0x142306a10` | `CryptoPP::BufferedTransformation::`<br>`MaxRetrievable` | - |
+| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::`<br>`AnyRetrievable` | - |
 | 17 | `0x142306490` | `CryptoPP::BufferedTransformation::Get` | - |
 | 18 | `0x142306430` | `CryptoPP::BufferedTransformation::Get` | - |
 | 19 | `0x142306d00` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 20 | `0x142306ca0` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 21 | `0x1423078d0` | `CryptoPP::BufferedTransformation::Skip` | - |
-| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::TotalBytesRetrievable` | - |
-| 23 | `0x142306be0` | `CryptoPP::BufferedTransformation::NumberOfMessages` | - |
-| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::AnyMessages` | - |
-| 25 | `0x1423067e0` | `CryptoPP::BufferedTransformation::GetNextMessage` | - |
-| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::SkipMessages` | - |
-| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::SkipAll` | - |
-| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::GetNextMessageSeries` | - |
-| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::NumberOfMessagesInThisSeries` | - |
-| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::NumberOfMessageSeries` | - |
+| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::`<br>`TotalBytesRetrievable` | - |
+| 23 | `0x142306be0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessages` | - |
+| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::`<br>`AnyMessages` | - |
+| 25 | `0x1423067e0` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessage` | - |
+| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::`<br>`SkipMessages` | - |
+| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::`<br>`SkipAll` | - |
+| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessageSeries` | - |
+| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessagesInThisSeries` | - |
+| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessageSeries` | - |
 | 31 | `0x1423159a0` | `CryptoPP::Filter::TransferTo2` | - |
 | 32 | `0x142312480` | `CryptoPP::Filter::CopyRangeTo2` | - |
-| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::ChannelCreatePutSpace` | - |
-| 34 | `0x1423059f0` | `CryptoPP::BufferedTransformation::ChannelPut2` | - |
-| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::ChannelPutModifiable2` | - |
-| 36 | `0x1423058e0` | `CryptoPP::BufferedTransformation::ChannelFlush` | - |
-| 37 | `0x142305970` | `CryptoPP::BufferedTransformation::ChannelMessageSeriesEnd` | - |
-| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::SetRetrievalChannel` | - |
+| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::`<br>`ChannelCreatePutSpace` | - |
+| 34 | `0x1423059f0` | `CryptoPP::BufferedTransformation::`<br>`ChannelPut2` | - |
+| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::`<br>`ChannelPutModifiable2` | - |
+| 36 | `0x1423058e0` | `CryptoPP::BufferedTransformation::`<br>`ChannelFlush` | - |
+| 37 | `0x142305970` | `CryptoPP::BufferedTransformation::`<br>`ChannelMessageSeriesEnd` | - |
+| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::`<br>`SetRetrievalChannel` | - |
 | 39 | `0x140390170` | `CryptoPP::Filter::Attachable` | - |
 | 40 | `0x142311d50` | `CryptoPP::Filter::AttachedTransformation` | - |
 | 41 | `0x142311d00` | `CryptoPP::Filter::AttachedTransformation` | - |
 | 42 | `0x142312680` | `CryptoPP::Filter::Detach` | - |
 | 43 | `0x1423057e0` | `CryptoPP::BufferedTransformation::Attach` | - |
 | 44 | `0x1423140f0` | `CryptoPP::Filter::NewDefaultAttachment` | - |
-| 45 | `0x140390e50` | `CryptoPP::Filter::ShouldPropagateMessageEnd` | - |
-| 46 | `0x140390e60` | `CryptoPP::Filter::ShouldPropagateMessageSeriesEnd` | - |
+| 45 | `0x140390e50` | `CryptoPP::Filter::`<br>`ShouldPropagateMessageEnd` | - |
+| 46 | `0x140390e60` | `CryptoPP::Filter::`<br>`ShouldPropagateMessageSeriesEnd` | - |
 | 47 | `0x142313160` | `FUN_142313160` | - |
-| 48 | `0x140390820` | `CryptoPP::FilterWithBufferedInput::InitializeDerived` | - |
+| 48 | `0x140390820` | `CryptoPP::FilterWithBufferedInput::`<br>`InitializeDerived` | - |
 | 49 | `0x142312860` | `FUN_142312860` | - |
-| 50 | `0x140390ba0` | `CryptoPP::FilterWithBufferedInput::NextPutSingle` | - |
+| 50 | `0x140390ba0` | `CryptoPP::FilterWithBufferedInput::`<br>`NextPutSingle` | - |
 | 51 | `0x142314350` | `FUN_142314350` | - |
 | 52 | `0x142314170` | `FUN_142314170` | - |
 | 53 | `0x142313ac0` | `FUN_142313ac0` | - |
-| 54 | `0x140390700` | `CryptoPP::FilterWithBufferedInput::FlushDerived` | - |
-| 55 | `0x140390b80` | `CryptoPP::FilterWithBufferedInput::NextPut` | - |
+| 54 | `0x140390700` | `CryptoPP::FilterWithBufferedInput::`<br>`FlushDerived` | - |
+| 55 | `0x140390b80` | `CryptoPP::FilterWithBufferedInput::`<br>`NextPut` | - |
 
 ### Vftable `0x14311dc40` · subobject +0x8 · 3 slots
 
@@ -4010,8 +4010,8 @@ COL `0x1432d30f0` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x1423114dc` | `FUN_1423114dc` | - |
-| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::GetMaxWaitObjectCount` | - |
-| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::GetWaitObjects` | - |
+| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::`<br>`GetMaxWaitObjectCount` | - |
+| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::`<br>`GetWaitObjects` | - |
 
 ## CryptoPP::StringSinkTemplate<class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>>>
 
@@ -4023,9 +4023,9 @@ RTTI `CryptoPP::StringSinkTemplate<class std::basic_string<char, struct std::cha
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::Bufferless<class`<br>`CryptoPP::Sink>` | 0 | -1 | 0 | 5 | 64 | - |
+| 1 | `CryptoPP::`<br>`Bufferless<class`<br>`CryptoPP::Sink>` | 0 | -1 | 0 | 5 | 64 | - |
 | 2 | `CryptoPP::Sink` | 0 | -1 | 0 | 4 | 64 | - |
-| 3 | `CryptoPP::BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
+| 3 | `CryptoPP::`<br>`BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
 | 4 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
 | 5 | `CryptoPP::Clonable` | 0 | -1 | 0 | 0 | 64 | - |
 | 6 | `CryptoPP::Waitable` | 8 | -1 | 0 | 0 | 64 | - |
@@ -4039,45 +4039,45 @@ COL `0x14322ff30` · cdOffset 0
 | 0 | `0x14038fa50` | `StringSinkTemplate::~StringSinkTemplate` | - |
 | 1 | `0x1403904d0` | `CryptoPP::Clonable::Clone` | - |
 | 2 | `0x14038fe50` | `CryptoPP::Algorithm::AlgorithmName` | - |
-| 3 | `0x140390570` | `CryptoPP::BufferedTransformation::CreatePutSpace` | - |
-| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::CanModifyInput` | - |
+| 3 | `0x140390570` | `CryptoPP::BufferedTransformation::`<br>`CreatePutSpace` | - |
+| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::`<br>`CanModifyInput` | - |
 | 5 | `0x140390c30` | `StringSinkTemplate::Put2` | - |
-| 6 | `0x140390d90` | `CryptoPP::BufferedTransformation::PutModifiable2` | - |
+| 6 | `0x140390d90` | `CryptoPP::BufferedTransformation::`<br>`PutModifiable2` | - |
 | 7 | `0x1403908e0` | `StringSinkTemplate::IsolatedInitialize` | - |
 | 8 | `0x1403908a0` | `Bufferless::IsolatedFlush` | - |
-| 9 | `0x140390990` | `CryptoPP::BufferedTransformation::IsolatedMessageSeriesEnd` | - |
-| 10 | `0x142306990` | `CryptoPP::BufferedTransformation::Initialize` | - |
+| 9 | `0x140390990` | `CryptoPP::BufferedTransformation::`<br>`IsolatedMessageSeriesEnd` | - |
+| 10 | `0x142306990` | `CryptoPP::BufferedTransformation::`<br>`Initialize` | - |
 | 11 | `0x142305f70` | `CryptoPP::BufferedTransformation::Flush` | - |
-| 12 | `0x142306a90` | `CryptoPP::BufferedTransformation::MessageSeriesEnd` | - |
-| 13 | `0x140390e40` | `CryptoPP::BufferedTransformation::SetAutoSignalPropagation` | - |
-| 14 | `0x140390760` | `CryptoPP::BufferedTransformation::GetAutoSignalPropagation` | - |
-| 15 | `0x142306a10` | `CryptoPP::BufferedTransformation::MaxRetrievable` | - |
-| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::AnyRetrievable` | - |
+| 12 | `0x142306a90` | `CryptoPP::BufferedTransformation::`<br>`MessageSeriesEnd` | - |
+| 13 | `0x140390e40` | `CryptoPP::BufferedTransformation::`<br>`SetAutoSignalPropagation` | - |
+| 14 | `0x140390760` | `CryptoPP::BufferedTransformation::`<br>`GetAutoSignalPropagation` | - |
+| 15 | `0x142306a10` | `CryptoPP::BufferedTransformation::`<br>`MaxRetrievable` | - |
+| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::`<br>`AnyRetrievable` | - |
 | 17 | `0x142306490` | `CryptoPP::BufferedTransformation::Get` | - |
 | 18 | `0x142306430` | `CryptoPP::BufferedTransformation::Get` | - |
 | 19 | `0x142306d00` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 20 | `0x142306ca0` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 21 | `0x1423078d0` | `CryptoPP::BufferedTransformation::Skip` | - |
-| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::TotalBytesRetrievable` | - |
-| 23 | `0x142306be0` | `CryptoPP::BufferedTransformation::NumberOfMessages` | - |
-| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::AnyMessages` | - |
-| 25 | `0x1423067e0` | `CryptoPP::BufferedTransformation::GetNextMessage` | - |
-| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::SkipMessages` | - |
-| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::SkipAll` | - |
-| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::GetNextMessageSeries` | - |
-| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::NumberOfMessagesInThisSeries` | - |
-| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::NumberOfMessageSeries` | - |
+| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::`<br>`TotalBytesRetrievable` | - |
+| 23 | `0x142306be0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessages` | - |
+| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::`<br>`AnyMessages` | - |
+| 25 | `0x1423067e0` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessage` | - |
+| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::`<br>`SkipMessages` | - |
+| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::`<br>`SkipAll` | - |
+| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessageSeries` | - |
+| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessagesInThisSeries` | - |
+| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessageSeries` | - |
 | 31 | `0x140390fc0` | `CryptoPP::Sink::TransferTo2` | - |
 | 32 | `0x140390550` | `CryptoPP::Sink::CopyRangeTo2` | - |
-| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::ChannelCreatePutSpace` | - |
-| 34 | `0x1423059f0` | `CryptoPP::BufferedTransformation::ChannelPut2` | - |
-| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::ChannelPutModifiable2` | - |
-| 36 | `0x1423058e0` | `CryptoPP::BufferedTransformation::ChannelFlush` | - |
-| 37 | `0x142305970` | `CryptoPP::BufferedTransformation::ChannelMessageSeriesEnd` | - |
-| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::SetRetrievalChannel` | - |
-| 39 | `0x140390160` | `CryptoPP::BufferedTransformation::Attachable` | - |
-| 40 | `0x140390190` | `CryptoPP::BufferedTransformation::AttachedTransformation` | - |
-| 41 | `0x140390180` | `CryptoPP::BufferedTransformation::AttachedTransformation` | - |
+| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::`<br>`ChannelCreatePutSpace` | - |
+| 34 | `0x1423059f0` | `CryptoPP::BufferedTransformation::`<br>`ChannelPut2` | - |
+| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::`<br>`ChannelPutModifiable2` | - |
+| 36 | `0x1423058e0` | `CryptoPP::BufferedTransformation::`<br>`ChannelFlush` | - |
+| 37 | `0x142305970` | `CryptoPP::BufferedTransformation::`<br>`ChannelMessageSeriesEnd` | - |
+| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::`<br>`SetRetrievalChannel` | - |
+| 39 | `0x140390160` | `CryptoPP::BufferedTransformation::`<br>`Attachable` | - |
+| 40 | `0x140390190` | `CryptoPP::BufferedTransformation::`<br>`AttachedTransformation` | - |
+| 41 | `0x140390180` | `CryptoPP::BufferedTransformation::`<br>`AttachedTransformation` | - |
 | 42 | `0x1403905b0` | `CryptoPP::BufferedTransformation::Detach` | - |
 | 43 | `0x1423057e0` | `CryptoPP::BufferedTransformation::Attach` | - |
 
@@ -4088,8 +4088,8 @@ COL `0x14322ffd8` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x14038f954` | `StringSinkTemplate::~StringSinkTemplate` | - |
-| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::GetMaxWaitObjectCount` | - |
-| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::GetWaitObjects` | - |
+| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::`<br>`GetMaxWaitObjectCount` | - |
+| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::`<br>`GetWaitObjects` | - |
 
 ## CryptoPP::StringSource
 
@@ -4101,15 +4101,15 @@ RTTI `CryptoPP::StringSource` · TD `0x143a58c58` · 2 RTTI vftables, 54 slots �
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::SourceTemplate<class`<br>`CryptoPP::StringStore>` | 0 | -1 | 0 | 8 | 64 | - |
+| 1 | `CryptoPP::`<br>`SourceTemplate<`<br>`class CryptoPP::`<br>`StringStore>` | 0 | -1 | 0 | 8 | 64 | - |
 | 2 | `CryptoPP::Source` | 0 | -1 | 0 | 7 | 64 | - |
-| 3 | `CryptoPP::InputRejecting<class`<br>`CryptoPP::Filter>` | 0 | -1 | 0 | 6 | 64 | - |
+| 3 | `CryptoPP::`<br>`InputRejecting<`<br>`class CryptoPP::`<br>`Filter>` | 0 | -1 | 0 | 6 | 64 | - |
 | 4 | `CryptoPP::Filter` | 0 | -1 | 0 | 5 | 64 | - |
-| 5 | `CryptoPP::BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
+| 5 | `CryptoPP::`<br>`BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
 | 6 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
 | 7 | `CryptoPP::Clonable` | 0 | -1 | 0 | 0 | 64 | - |
 | 8 | `CryptoPP::Waitable` | 8 | -1 | 0 | 0 | 64 | - |
-| 9 | `CryptoPP::NotCopyable` | 24 | -1 | 0 | 0 | 64 | - |
+| 9 | `CryptoPP::`<br>`NotCopyable` | 24 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142d33238` · subobject +0x0 · 51 slots
 
@@ -4120,10 +4120,10 @@ COL `0x143230bf0` · cdOffset 0
 | 0 | `0x1403a8bb0` | `StringSource::CryptoPP::~CryptoPP` | - |
 | 1 | `0x1403904d0` | `CryptoPP::Clonable::Clone` | - |
 | 2 | `0x14038fe50` | `CryptoPP::Algorithm::AlgorithmName` | - |
-| 3 | `0x140390570` | `CryptoPP::BufferedTransformation::CreatePutSpace` | - |
-| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::CanModifyInput` | - |
+| 3 | `0x140390570` | `CryptoPP::BufferedTransformation::`<br>`CreatePutSpace` | - |
+| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::`<br>`CanModifyInput` | - |
 | 5 | `0x1403aa490` | `InputRejecting::Put2` | - |
-| 6 | `0x140390d90` | `CryptoPP::BufferedTransformation::PutModifiable2` | - |
+| 6 | `0x140390d90` | `CryptoPP::BufferedTransformation::`<br>`PutModifiable2` | - |
 | 7 | `0x1403a99d0` | `SourceTemplate::IsolatedInitialize` | - |
 | 8 | `0x1403a99b0` | `InputRejecting::IsolatedFlush` | - |
 | 9 | `0x1403a9ab0` | `InputRejecting::IsolatedMessageSeriesEnd` | - |
@@ -4132,38 +4132,38 @@ COL `0x143230bf0` · cdOffset 0
 | 12 | `0x142313f60` | `CryptoPP::Filter::MessageSeriesEnd` | - |
 | 13 | `0x1403ab0b0` | `SourceTemplate::SetAutoSignalPropagation` | - |
 | 14 | `0x1403a9380` | `SourceTemplate::GetAutoSignalPropagation` | - |
-| 15 | `0x142306a10` | `CryptoPP::BufferedTransformation::MaxRetrievable` | - |
-| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::AnyRetrievable` | - |
+| 15 | `0x142306a10` | `CryptoPP::BufferedTransformation::`<br>`MaxRetrievable` | - |
+| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::`<br>`AnyRetrievable` | - |
 | 17 | `0x142306490` | `CryptoPP::BufferedTransformation::Get` | - |
 | 18 | `0x142306430` | `CryptoPP::BufferedTransformation::Get` | - |
 | 19 | `0x142306d00` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 20 | `0x142306ca0` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 21 | `0x1423078d0` | `CryptoPP::BufferedTransformation::Skip` | - |
-| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::TotalBytesRetrievable` | - |
-| 23 | `0x142306be0` | `CryptoPP::BufferedTransformation::NumberOfMessages` | - |
-| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::AnyMessages` | - |
-| 25 | `0x1423067e0` | `CryptoPP::BufferedTransformation::GetNextMessage` | - |
-| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::SkipMessages` | - |
-| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::SkipAll` | - |
-| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::GetNextMessageSeries` | - |
-| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::NumberOfMessagesInThisSeries` | - |
-| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::NumberOfMessageSeries` | - |
+| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::`<br>`TotalBytesRetrievable` | - |
+| 23 | `0x142306be0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessages` | - |
+| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::`<br>`AnyMessages` | - |
+| 25 | `0x1423067e0` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessage` | - |
+| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::`<br>`SkipMessages` | - |
+| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::`<br>`SkipAll` | - |
+| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessageSeries` | - |
+| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessagesInThisSeries` | - |
+| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessageSeries` | - |
 | 31 | `0x1423159a0` | `CryptoPP::Filter::TransferTo2` | - |
 | 32 | `0x142312480` | `CryptoPP::Filter::CopyRangeTo2` | - |
-| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::ChannelCreatePutSpace` | - |
+| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::`<br>`ChannelCreatePutSpace` | - |
 | 34 | `0x1403a8ed0` | `InputRejecting::ChannelPut2` | - |
-| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::ChannelPutModifiable2` | - |
-| 36 | `0x1423058e0` | `CryptoPP::BufferedTransformation::ChannelFlush` | - |
+| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::`<br>`ChannelPutModifiable2` | - |
+| 36 | `0x1423058e0` | `CryptoPP::BufferedTransformation::`<br>`ChannelFlush` | - |
 | 37 | `0x1403a8e10` | `InputRejecting::ChannelMessageSeriesEnd` | - |
-| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::SetRetrievalChannel` | - |
+| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::`<br>`SetRetrievalChannel` | - |
 | 39 | `0x140390170` | `CryptoPP::Filter::Attachable` | - |
 | 40 | `0x142311d50` | `CryptoPP::Filter::AttachedTransformation` | - |
 | 41 | `0x142311d00` | `CryptoPP::Filter::AttachedTransformation` | - |
 | 42 | `0x142312680` | `CryptoPP::Filter::Detach` | - |
 | 43 | `0x1423057e0` | `CryptoPP::BufferedTransformation::Attach` | - |
 | 44 | `0x1423140f0` | `CryptoPP::Filter::NewDefaultAttachment` | - |
-| 45 | `0x140390e50` | `CryptoPP::Filter::ShouldPropagateMessageEnd` | - |
-| 46 | `0x140390e60` | `CryptoPP::Filter::ShouldPropagateMessageSeriesEnd` | - |
+| 45 | `0x140390e50` | `CryptoPP::Filter::`<br>`ShouldPropagateMessageEnd` | - |
+| 46 | `0x140390e60` | `CryptoPP::Filter::`<br>`ShouldPropagateMessageSeriesEnd` | - |
 | 47 | `0x1403aa2e0` | `SourceTemplate::Pump2` | - |
 | 48 | `0x1403aa3d0` | `SourceTemplate::PumpMessages2` | - |
 | 49 | `0x1403aa350` | `SourceTemplate::PumpAll2` | - |
@@ -4176,8 +4176,8 @@ COL `0x143230d40` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x1403a8750` | `StringSource::CryptoPP::~CryptoPP` | - |
-| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::GetMaxWaitObjectCount` | - |
-| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::GetWaitObjects` | - |
+| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::`<br>`GetMaxWaitObjectCount` | - |
+| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::`<br>`GetWaitObjects` | - |
 
 ## CryptoPP::StringStore
 
@@ -4190,9 +4190,9 @@ RTTI `CryptoPP::StringStore` · TD `0x143a58bb8` · 2 RTTI vftables, 48 slots ·
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `CryptoPP::Store` | 0 | -1 | 0 | 6 | 64 | - |
-| 2 | `CryptoPP::AutoSignaling<class`<br>`CryptoPP::InputRejecting<class`<br>`CryptoPP::BufferedTransformation>>` | 0 | -1 | 0 | 5 | 64 | - |
-| 3 | `CryptoPP::InputRejecting<class`<br>`CryptoPP::BufferedTransformation>` | 0 | -1 | 0 | 4 | 64 | - |
-| 4 | `CryptoPP::BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
+| 2 | `CryptoPP::`<br>`AutoSignaling<class`<br>`CryptoPP::`<br>`InputRejecting<`<br>`class CryptoPP::`<br>`BufferedTransformation>`<br>`>` | 0 | -1 | 0 | 5 | 64 | - |
+| 3 | `CryptoPP::`<br>`InputRejecting<`<br>`class CryptoPP::`<br>`BufferedTransformation>` | 0 | -1 | 0 | 4 | 64 | - |
+| 4 | `CryptoPP::`<br>`BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
 | 5 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
 | 6 | `CryptoPP::Clonable` | 0 | -1 | 0 | 0 | 64 | - |
 | 7 | `CryptoPP::Waitable` | 8 | -1 | 0 | 0 | 64 | - |
@@ -4206,45 +4206,45 @@ COL `0x143230980` · cdOffset 0
 | 0 | `0x1403a8bf0` | `StringStore::CryptoPP::~CryptoPP` | - |
 | 1 | `0x1403904d0` | `CryptoPP::Clonable::Clone` | - |
 | 2 | `0x14038fe50` | `CryptoPP::Algorithm::AlgorithmName` | - |
-| 3 | `0x140390570` | `CryptoPP::BufferedTransformation::CreatePutSpace` | - |
-| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::CanModifyInput` | - |
+| 3 | `0x140390570` | `CryptoPP::BufferedTransformation::`<br>`CreatePutSpace` | - |
+| 4 | `0x140390280` | `CryptoPP::BufferedTransformation::`<br>`CanModifyInput` | - |
 | 5 | `0x1403aa430` | `InputRejecting::Put2` | - |
-| 6 | `0x140390d90` | `CryptoPP::BufferedTransformation::PutModifiable2` | - |
+| 6 | `0x140390d90` | `CryptoPP::BufferedTransformation::`<br>`PutModifiable2` | - |
 | 7 | `0x1403a9a20` | `CryptoPP::Store::IsolatedInitialize` | - |
 | 8 | `0x1403a9990` | `InputRejecting::IsolatedFlush` | - |
 | 9 | `0x1403a9a60` | `InputRejecting::IsolatedMessageSeriesEnd` | - |
-| 10 | `0x142306990` | `CryptoPP::BufferedTransformation::Initialize` | - |
+| 10 | `0x142306990` | `CryptoPP::BufferedTransformation::`<br>`Initialize` | - |
 | 11 | `0x142305f70` | `CryptoPP::BufferedTransformation::Flush` | - |
-| 12 | `0x142306a90` | `CryptoPP::BufferedTransformation::MessageSeriesEnd` | - |
+| 12 | `0x142306a90` | `CryptoPP::BufferedTransformation::`<br>`MessageSeriesEnd` | - |
 | 13 | `0x1403ab090` | `AutoSignaling::SetAutoSignalPropagation` | - |
 | 14 | `0x1403a9370` | `AutoSignaling::GetAutoSignalPropagation` | - |
-| 15 | `0x142306a10` | `CryptoPP::BufferedTransformation::MaxRetrievable` | - |
-| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::AnyRetrievable` | - |
+| 15 | `0x142306a10` | `CryptoPP::BufferedTransformation::`<br>`MaxRetrievable` | - |
+| 16 | `0x142305790` | `CryptoPP::BufferedTransformation::`<br>`AnyRetrievable` | - |
 | 17 | `0x142306490` | `CryptoPP::BufferedTransformation::Get` | - |
 | 18 | `0x142306430` | `CryptoPP::BufferedTransformation::Get` | - |
 | 19 | `0x142306d00` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 20 | `0x142306ca0` | `CryptoPP::BufferedTransformation::Peek` | - |
 | 21 | `0x1423078d0` | `CryptoPP::BufferedTransformation::Skip` | - |
-| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::TotalBytesRetrievable` | - |
+| 22 | `0x142308290` | `CryptoPP::BufferedTransformation::`<br>`TotalBytesRetrievable` | - |
 | 23 | `0x1403aa130` | `CryptoPP::Store::NumberOfMessages` | - |
-| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::AnyMessages` | - |
+| 24 | `0x142305740` | `CryptoPP::BufferedTransformation::`<br>`AnyMessages` | - |
 | 25 | `0x142312c80` | `CryptoPP::Store::GetNextMessage` | - |
-| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::SkipMessages` | - |
-| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::SkipAll` | - |
-| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::GetNextMessageSeries` | - |
-| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::NumberOfMessagesInThisSeries` | - |
-| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::NumberOfMessageSeries` | - |
+| 26 | `0x1423079c0` | `CryptoPP::BufferedTransformation::`<br>`SkipMessages` | - |
+| 27 | `0x142307950` | `CryptoPP::BufferedTransformation::`<br>`SkipAll` | - |
+| 28 | `0x140390790` | `CryptoPP::BufferedTransformation::`<br>`GetNextMessageSeries` | - |
+| 29 | `0x140390bc0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessagesInThisSeries` | - |
+| 30 | `0x140390bb0` | `CryptoPP::BufferedTransformation::`<br>`NumberOfMessageSeries` | - |
 | 31 | `0x142315b50` | `CryptoPP::StringStore::TransferTo2` | - |
 | 32 | `0x142312590` | `CryptoPP::StringStore::CopyRangeTo2` | - |
-| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::ChannelCreatePutSpace` | - |
+| 33 | `0x142305860` | `CryptoPP::BufferedTransformation::`<br>`ChannelCreatePutSpace` | - |
 | 34 | `0x1403a8e70` | `InputRejecting::ChannelPut2` | - |
-| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::ChannelPutModifiable2` | - |
-| 36 | `0x1423058e0` | `CryptoPP::BufferedTransformation::ChannelFlush` | - |
+| 35 | `0x142305a90` | `CryptoPP::BufferedTransformation::`<br>`ChannelPutModifiable2` | - |
+| 36 | `0x1423058e0` | `CryptoPP::BufferedTransformation::`<br>`ChannelFlush` | - |
 | 37 | `0x1403a8db0` | `InputRejecting::ChannelMessageSeriesEnd` | - |
-| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::SetRetrievalChannel` | - |
-| 39 | `0x140390160` | `CryptoPP::BufferedTransformation::Attachable` | - |
-| 40 | `0x140390190` | `CryptoPP::BufferedTransformation::AttachedTransformation` | - |
-| 41 | `0x140390180` | `CryptoPP::BufferedTransformation::AttachedTransformation` | - |
+| 38 | `0x1423076f0` | `CryptoPP::BufferedTransformation::`<br>`SetRetrievalChannel` | - |
+| 39 | `0x140390160` | `CryptoPP::BufferedTransformation::`<br>`Attachable` | - |
+| 40 | `0x140390190` | `CryptoPP::BufferedTransformation::`<br>`AttachedTransformation` | - |
+| 41 | `0x140390180` | `CryptoPP::BufferedTransformation::`<br>`AttachedTransformation` | - |
 | 42 | `0x1403905b0` | `CryptoPP::BufferedTransformation::Detach` | - |
 | 43 | `0x1423057e0` | `CryptoPP::BufferedTransformation::Attach` | - |
 | 44 | `0x142315890` | `CryptoPP::StringStore::StoreInitialize` | - |
@@ -4256,8 +4256,8 @@ COL `0x143230a30` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x1403a875c` | `StringStore::CryptoPP::~CryptoPP` | - |
-| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::GetMaxWaitObjectCount` | - |
-| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::GetWaitObjects` | - |
+| 1 | `0x142306770` | `CryptoPP::BufferedTransformation::`<br>`GetMaxWaitObjectCount` | - |
+| 2 | `0x142306820` | `CryptoPP::BufferedTransformation::`<br>`GetWaitObjects` | - |
 
 ## CryptoPP::SymmetricCipher
 
@@ -4322,8 +4322,8 @@ RTTI `CryptoPP::UnknownOID` · TD `0x143aa1ab8` · 1 RTTI vftables, 2 slots · f
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::BERDecodeErr` | 0 | -1 | 0 | 3 | 64 | - |
-| 2 | `CryptoPP::InvalidArgument` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `CryptoPP::`<br>`BERDecodeErr` | 0 | -1 | 0 | 3 | 64 | - |
+| 2 | `CryptoPP::`<br>`InvalidArgument` | 0 | -1 | 0 | 2 | 64 | - |
 | 3 | `CryptoPP::Exception` | 0 | -1 | 0 | 1 | 64 | - |
 | 4 | `std::exception` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -4370,11 +4370,11 @@ RTTI `CryptoPP::X509PublicKey` · TD `0x143aa3120` · 2 RTTI vftables, 20 slots 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::ASN1CryptoMaterial<class`<br>`CryptoPP::PublicKey>` | 0 | -1 | 0 | 4 | 64 | - |
-| 2 | `CryptoPP::ASN1Object` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `CryptoPP::`<br>`ASN1CryptoMaterial<`<br>`class CryptoPP::`<br>`PublicKey>` | 0 | -1 | 0 | 4 | 64 | - |
+| 2 | `CryptoPP::`<br>`ASN1Object` | 0 | -1 | 0 | 0 | 64 | - |
 | 3 | `CryptoPP::PublicKey` | 8 | -1 | 0 | 2 | 64 | - |
-| 4 | `CryptoPP::CryptoMaterial` | 0 | 8 | 4 | 1 | 80 | - |
-| 5 | `CryptoPP::NameValuePairs` | 0 | 8 | 4 | 0 | 64 | - |
+| 4 | `CryptoPP::`<br>`CryptoMaterial` | 0 | 8 | 4 | 1 | 80 | - |
+| 5 | `CryptoPP::`<br>`NameValuePairs` | 0 | 8 | 4 | 0 | 64 | - |
 
 ### Vftable `0x143124c68` · subobject +0x0 · 9 slots
 
@@ -4420,10 +4420,10 @@ RTTI `CryptoPP::X917RNG` · TD `0x143aab1e0` · 1 RTTI vftables, 11 slots · fla
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::RandomNumberGenerator` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `CryptoPP::`<br>`RandomNumberGenerator` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `CryptoPP::Clonable` | 0 | -1 | 0 | 0 | 64 | - |
-| 4 | `CryptoPP::NotCopyable` | 8 | -1 | 0 | 0 | 64 | - |
+| 4 | `CryptoPP::`<br>`NotCopyable` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x143131bd0` · subobject +0x0 · 11 slots
 
@@ -4434,13 +4434,13 @@ COL `0x1432dedf8` · cdOffset 0
 | 0 | `0x14238eb70` | `FUN_14238eb70` | - |
 | 1 | `0x1403904d0` | `CryptoPP::Clonable::Clone` | - |
 | 2 | `0x14038fe50` | `CryptoPP::Algorithm::AlgorithmName` | - |
-| 3 | `0x1403a96a0` | `CryptoPP::RandomNumberGenerator::IncorporateEntropy` | - |
-| 4 | `0x1403a8d90` | `CryptoPP::RandomNumberGenerator::CanIncorporateEntropy` | - |
-| 5 | `0x142306070` | `CryptoPP::RandomNumberGenerator::GenerateByte` | - |
-| 6 | `0x142305f80` | `CryptoPP::RandomNumberGenerator::GenerateBit` | - |
-| 7 | `0x142306380` | `CryptoPP::RandomNumberGenerator::GenerateWord32` | - |
+| 3 | `0x1403a96a0` | `CryptoPP::RandomNumberGenerator::`<br>`IncorporateEntropy` | - |
+| 4 | `0x1403a8d90` | `CryptoPP::RandomNumberGenerator::`<br>`CanIncorporateEntropy` | - |
+| 5 | `0x142306070` | `CryptoPP::RandomNumberGenerator::`<br>`GenerateByte` | - |
+| 6 | `0x142305f80` | `CryptoPP::RandomNumberGenerator::`<br>`GenerateBit` | - |
+| 7 | `0x142306380` | `CryptoPP::RandomNumberGenerator::`<br>`GenerateWord32` | - |
 | 8 | `0x142306000` | `FUN_142306000` | - |
-| 9 | `0x142305e70` | `CryptoPP::RandomNumberGenerator::DiscardBytes` | - |
+| 9 | `0x142305e70` | `CryptoPP::RandomNumberGenerator::`<br>`DiscardBytes` | - |
 | 10 | `0x14238ecc0` | `FUN_14238ecc0` | - |
 
 ---

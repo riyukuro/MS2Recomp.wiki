@@ -85,7 +85,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CBlueprintItemData](Class-Atlas---placeholder-%28A-C%29#cblueprintitemdata) | 0x58 (pin) | CPtred | source |
 | [CBossTargetCameraData](Class-Atlas---placeholder-%28A-C%29#cbosstargetcameradata) | 0x58 (pin) | CMapCameraData | source |
 | [CBoxCollision](Class-Atlas---placeholder-%28A-C%29#cboxcollision) | 0x150 (pin) | CBaseCollision | source |
-| [CBreakableObject](Class-Atlas---placeholder-%28A-C%29#cbreakableobject) | 0x2c0 (pin) | CPtred, CGlobalKeyTextCallback | source |
+| [CBreakableObject](Class-Atlas---placeholder-%28A-C%29#cbreakableobject) | 0x2c0 (pin) | CPtred,<br>CGlobalKeyTextCallback | source |
 | [CBufferCryptManager](Class-Atlas---placeholder-%28A-C%29#cbuffercryptmanager) | 0x58 (pin) | TSingleton<CBufferCryptManager> | source |
 | [CCacheData](Class-Atlas---placeholder-%28A-C%29#ccachedata) | 0x28 (pin) | CPtred | source |
 | [CCapExtraData](Class-Atlas---placeholder-%28A-C%29#ccapextradata) | 0x90 (pin) | CItemExtraData | source |
@@ -120,7 +120,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CDebugHelper](Class-Atlas---placeholder-%28A-C%29#cdebughelper) | 0x40 (pin) | TSingleton<CDebugHelper> | source |
 | [CDecalExtraData](Class-Atlas---placeholder-%28A-C%29#cdecalextradata) | 0x68 (pin) | CItemExtraData | source |
 | [CDetectContext](Class-Atlas---placeholder-%28A-C%29#cdetectcontext) | 0x90 (pin) | CPtred | source |
-| [CDirWatcher](Class-Atlas---placeholder-%28A-C%29#cdirwatcher) | 0x28 (pin) | CThread, TSingleton<CDirWatcher> | source |
+| [CDirWatcher](Class-Atlas---placeholder-%28A-C%29#cdirwatcher) | 0x28 (pin) | CThread,<br>TSingleton<CDirWatcher> | source |
 | [CDrawDebugString](Class-Atlas---placeholder-%28A-C%29#cdrawdebugstring) | 0x168 (pin) | NiVisualTrackerBase | source |
 | [CEditCameraMode](Class-Atlas---placeholder-%28A-C%29#ceditcameramode) | 0x88 (pin) | CFreeCameraMode | source |
 | [CEpicQuest](Class-Atlas---placeholder-%28A-C%29#cepicquest) | 0x80 (pin) | CStoryQuest | source |
@@ -264,7 +264,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CInteractObjectData](Class-Atlas---placeholder-%28C%29#cinteractobjectdata) | 0x320 (pin) | CCacheData,<br>CValidData<CInteractObjectData> | source |
 | [CInteractWebObject](Class-Atlas---placeholder-%28C%29#cinteractwebobject) | 0xb0 (scan) | CInteractObject | source |
 | [CItem](Class-Atlas---placeholder-%28C%29#citem) | 0x1a0 (pin) | CPtred | source |
-| [CItemData](Class-Atlas---placeholder-%28C%29#citemdata) | 0x390 (pin) | CPtred, CValidData<CItemData>,<br>CObjectCount<CItemData> | source |
+| [CItemData](Class-Atlas---placeholder-%28C%29#citemdata) | 0x390 (pin) | CPtred,<br>CValidData<CItemData>,<br>CObjectCount<CItemData> | source |
 | [CItemEnchantUtil](Class-Atlas---placeholder-%28C%29#citemenchantutil) | 0x50 (pin) | TSingleton<CItemEnchantUtil> | source |
 | [CItemExtraData](Class-Atlas---placeholder-%28C%29#citemextradata) | 0x58 (pin) | CPtred | source |
 | [CItemGemPropertyTable](Class-Atlas---placeholder-%28C%29#citemgempropertytable) | 0xa8 (pin) | TSingleton<CItemGemPropertyTable>,<br>CValidData<CItemGemPropertyTable> | source |
@@ -294,7 +294,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CLoadingDescriptionTable](Class-Atlas---placeholder-%28C%29-2#cloadingdescriptiontable) | 0x20 (pin) | TSingleton<CLoadingDescriptionTable>,<br>CValidData<CLoadingDescriptionTable> | source |
 | [CLoadingDialog](Class-Atlas---placeholder-%28C%29-2#cloadingdialog) | 0xf0 (pin) | CPtred | source |
 | [CLockCriticalSection](Class-Atlas---placeholder-%28C%29-2#clockcriticalsection) | 0x30 (pin) | _RTL_CRITICAL_SECTION | source |
-| [CLuaClient](Class-Atlas---placeholder-%28C%29-2#cluaclient) | 0x78 (pin) | CLua, TSingleton<CLuaClient> | source |
+| [CLuaClient](Class-Atlas---placeholder-%28C%29-2#cluaclient) | 0x78 (pin) | CLua,<br>TSingleton<CLuaClient> | source |
 | [Club::NameInfo](Class-Atlas---placeholder-%28C%29-2#clubnameinfo) | 0x28 (pin) | CPtred | source |
 | [Club::UserClub](Class-Atlas---placeholder-%28C%29-2#clubuserclub) | 0x48 (pin) | CPtred | source |
 | [CMachineIDManager](Class-Atlas---placeholder-%28C%29-2#cmachineidmanager) | 0x20 (pin) | TSingleton<CMachineIDManager> | source |
@@ -536,7 +536,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CNMLogoutVirtualFunc](Class-Atlas---placeholder-%28C%29-3#cnmlogoutvirtualfunc) | 0x38 (pin) | CNMFunc | source |
 | [CNMLogReportSyncEvent](Class-Atlas---placeholder-%28C%29-3#cnmlogreportsyncevent) | 0x30 (pin) | CNMEvent | source |
 | [CNMLogReportSyncFunc](Class-Atlas---placeholder-%28C%29-3#cnmlogreportsyncfunc) | 0x38 (pin) | CNMFunc | source |
-| [CNMManager](Class-Atlas---placeholder-%28C%29-3#cnmmanager) | 0x40 (scan) | CNMSingleton<class CNMManager> | source |
+| [CNMManager](Class-Atlas---placeholder-%28C%29-3#cnmmanager) | 0x40 (scan) | CNMSingleton<class<br>CNMManager> | source |
 | [CNMMessageData](Class-Atlas---placeholder-%28C%29-3#cnmmessagedata) | 0x1018 (pin) | CNMSerializable | source |
 | [CNMMessengerReplyEvent](Class-Atlas---placeholder-%28C%29-3#cnmmessengerreplyevent) | 0x30 (pin) | CNMEvent | source |
 | [CNMMinimizeAllFunc](Class-Atlas---placeholder-%28C%29-3#cnmminimizeallfunc) | 0x38 (pin) | CNMFunc | source |
@@ -621,7 +621,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CNpcSpawnData](Class-Atlas---placeholder-%28C%29-4#cnpcspawndata) | 0x30 (pin) | CPtred | source |
 | [CNpcVibrate](Class-Atlas---placeholder-%28C%29-4#cnpcvibrate) | 0x28 (pin) | CPtred | source |
 | [CObjectCount](Class-Atlas---placeholder-%28C%29-4#cobjectcount) | - | - | source |
-| [COffscreenWebBrowser](Class-Atlas---placeholder-%28C%29-4#coffscreenwebbrowser) | 0x178 (pin) | CefClient, CefRenderHandler,<br>CefRequestHandler,<br>CefLifeSpanHandler,<br>CefContextMenuHandler | source |
+| [COffscreenWebBrowser](Class-Atlas---placeholder-%28C%29-4#coffscreenwebbrowser) | 0x178 (pin) | CefClient,<br>CefRenderHandler,<br>CefRequestHandler,<br>CefLifeSpanHandler,<br>CefContextMenuHandler | source |
 | [Common::Constants](Class-Atlas---placeholder-%28C%29-4#commonconstants) | 0xae68 (pin) | 0Common, TSingleton<> | source |
 | [CommonResource](Class-Atlas---placeholder-%28C%29-4#commonresource) | 0x608 (pin) | TSingleton<CommonResource>,<br>CValidData<CommonResource> | source |
 | [ConditionContext](Class-Atlas---placeholder-%28C%29-4#conditioncontext) | 0x8 (pin) | - | source |
@@ -803,7 +803,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [MeshInstancing](Class-Atlas---placeholder-%28C-T%29#meshinstancing) | 0xd8 (pin) | - | source |
 | [MS2BoxPtr](Class-Atlas---placeholder-%28C-T%29#ms2boxptr) | - | - | source |
 | [MS2Color](Class-Atlas---placeholder-%28C-T%29#ms2color) | 0x10 (pin) | - | source |
-| [MS2Colors](Class-Atlas---placeholder-%28C-T%29#ms2colors) | - | ATL::CAtlArray<unsigned long> | source |
+| [MS2Colors](Class-Atlas---placeholder-%28C-T%29#ms2colors) | - | ATL::CAtlArray<unsigned<br>long> | source |
 | [MS2MemFile](Class-Atlas---placeholder-%28C-T%29#ms2memfile) | 0x40 (pin) | efd::FileCommon | source |
 | [MS2PropertyVisualizationService](Class-Atlas---placeholder-%28C-T%29#ms2propertyvisualizationservice) | 0xa8 (pin) | egmVisualizers::PropertyVisualizationService | source |
 | [MS2Ptr](Class-Atlas---placeholder-%28C-T%29#ms2ptr) | - | - | source |
@@ -845,7 +845,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [QuestNavigation::TraceContext](Class-Atlas---placeholder-%28C-T%29#questnavigationtracecontext) | 0x50 (pin) | CPtred | source |
 | [QuestNavigation::TraceResult](Class-Atlas---placeholder-%28C-T%29#questnavigationtraceresult) | 0x50 (pin) | CPtred | source |
 | [RankDuelStatisticalData](Class-Atlas---placeholder-%28C-T%29#rankduelstatisticaldata) | 0x28 (pin) | CPtred | source |
-| [RecodeMgr](Class-Atlas---placeholder-%28C-T%29#recodemgr) | 0x78 (pin) | CThread, TSingleton<RecodeMgr> | source |
+| [RecodeMgr](Class-Atlas---placeholder-%28C-T%29#recodemgr) | 0x78 (pin) | CThread,<br>TSingleton<RecodeMgr> | source |
 | [ReconnectionContext](Class-Atlas---placeholder-%28C-T%29#reconnectioncontext) | 0x30 (pin) | CPtred | source |
 | [ReconnectionContextCli](Class-Atlas---placeholder-%28C-T%29#reconnectioncontextcli) | 0x50 (pin) | CPtred | source |
 | [ReconnectionOptions](Class-Atlas---placeholder-%28C-T%29#reconnectionoptions) | 0x48 (pin) | CPtred | source |
@@ -991,7 +991,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [Unk_InstanceIdList](Class-Atlas---placeholder-%28T-W%29#unk_instanceidlist) | 0x10 (pin) | - | source |
 | [Unk_InstancingCell](Class-Atlas---placeholder-%28T-W%29#unk_instancingcell) | 0x10 (pin) | - | source |
 | [Unk_InstancingScale](Class-Atlas---placeholder-%28T-W%29#unk_instancingscale) | - | - | source |
-| [Unk_InteractReqItem](Class-Atlas---placeholder-%28T-W%29#unk_interactreqitem) | 0x8 (pin) | std::pair<unsigned, unsigned<br>short> | source |
+| [Unk_InteractReqItem](Class-Atlas---placeholder-%28T-W%29#unk_interactreqitem) | 0x8 (pin) | std::pair<unsigned,<br>unsigned short> | source |
 | [Unk_IntervalTimer](Class-Atlas---placeholder-%28T-W%29#unk_intervaltimer) | 0x8 (pin) | - | source |
 | [Unk_InventoryItemKey](Class-Atlas---placeholder-%28T-W%29#unk_inventoryitemkey) | 0xc (pin) | - | source |
 | [Unk_ItemUgcInfo](Class-Atlas---placeholder-%28T-W%29#unk_itemugcinfo) | - | - | source |
@@ -1047,7 +1047,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [Unk_SEAttrMap](Class-Atlas---placeholder-%28T-W%29#unk_seattrmap) | - | - | source |
 | [Unk_SEParam](Class-Atlas---placeholder-%28T-W%29#unk_separam) | - | - | source |
 | [Unk_ServiceManager](Class-Atlas---placeholder-%28T-W%29#unk_servicemanager) | - | - | source |
-| [Unk_ShutdownEventVftableTag](Class-Atlas---placeholder-%28T-W%29#unk_shutdowneventvftabletag) | - | - | source |
+| [Unk_<br>ShutdownEventVftableTag](Class-Atlas---placeholder-%28T-W%29#unk_shutdowneventvftabletag) | - | - | source |
 | [Unk_ShutdownUGCUploadInfo](Class-Atlas---placeholder-%28T-W%29#unk_shutdownugcuploadinfo) | - | - | source |
 | [Unk_SingletonObj1](Class-Atlas---placeholder-%28T-W%29#unk_singletonobj1) | - | Client::Constants | source |
 | [Unk_SkillUsePayload](Class-Atlas---placeholder-%28T-W%29#unk_skillusepayload) | 0x68 (pin) | - | source |
@@ -1060,7 +1060,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [Unk_SyncWeddingEmotion](Class-Atlas---placeholder-%28T-W%29#unk_syncweddingemotion) | - | Unk_StateDataArg | source |
 | [Unk_TalkIdList](Class-Atlas---placeholder-%28T-W%29#unk_talkidlist) | 0x20 (pin) | ATL::CAtlArray<unsigned> | source |
 | [Unk_TalkIdState](Class-Atlas---placeholder-%28T-W%29#unk_talkidstate) | 0x28 (pin) | - | source |
-| [Unk_TalkItemList](Class-Atlas---placeholder-%28T-W%29#unk_talkitemlist) | 0x20 (pin) | ATL::CAtlArray<MS2Ptr<CItem> > | source |
+| [Unk_TalkItemList](Class-Atlas---placeholder-%28T-W%29#unk_talkitemlist) | 0x20 (pin) | ATL::CAtlArray<MS2Ptr<CItem><br>> | source |
 | [Unk_TargetPtr](Class-Atlas---placeholder-%28T-W%29#unk_targetptr) | 0x8 (pin) | - | source |
 | [Unk_TextFormat](Class-Atlas---placeholder-%28T-W%29#unk_textformat) | 0x10 (pin) | - | source |
 | [Unk_TiXmlString](Class-Atlas---placeholder-%28T-W%29#unk_tixmlstring) | 0x12 (comment) | - | source |
@@ -1080,7 +1080,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [UserUGCMapInfo](Class-Atlas---placeholder-%28T-W%29#userugcmapinfo) | 0x48 (pin) | CPtred | source |
 | [Vector3](Class-Atlas---placeholder-%28T-W%29#vector3) | 0xc (pin) | - | source |
 | [WebGuide](Class-Atlas---placeholder-%28T-W%29#webguide) | 0x28 (pin) | CPtred | source |
-| [WebGuideTable](Class-Atlas---placeholder-%28T-W%29#webguidetable) | 0x88 (pin) | DataTableMap<WebGuide, CString,<br>ATL::CStringElementTraits<CString><br>>, TSingleton<WebGuideTable> | source |
+| [WebGuideTable](Class-Atlas---placeholder-%28T-W%29#webguidetable) | 0x88 (pin) | DataTableMap<WebGuide,<br>CString,<br>ATL::CStringElementTraits<CString><br>>,<br>TSingleton<WebGuideTable> | source |
 | [WeddingCompleteRewardItem](Class-Atlas---placeholder-%28T-W%29#weddingcompleterewarditem) | 0x50 (pin) | CPtred | source |
 | [WeddingEmotionData](Class-Atlas---placeholder-%28T-W%29#weddingemotiondata) | 0x30 (pin) | CPtred | source |
 | [WeddingEmotionTable](Class-Atlas---placeholder-%28T-W%29#weddingemotiontable) | 0x20 (pin) | TSingleton<WeddingEmotionTable>,<br>CValidData<WeddingEmotionTable> | source |

@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `./Data/Xml/Riding/%08d.xml` |
 | Source unit | `src/ms2/unnamed/unit_140781d80_ridingtable.cpp` |
-| Loader | `LoadRiding` (0x140784a20) in `src/ms2/unnamed/unit_140781d80_ridingtable.cpp`;<br>`LoadRidingEffectDummy` (0x140784de0) in `src/ms2/unnamed/`<br>`unit_140781d80_ridingtable.cpp` |
+| Loader | `LoadRiding` (0x140784a20) in `src/ms2/unnamed/`<br>`unit_140781d80_ridingtable.cpp`; `LoadRidingEffectDummy`<br>(0x140784de0) in `src/ms2/unnamed/unit_140781d80_ridingtable.cpp` |
 | Category | unnamed |
 | Attributes | 34 (0 partial) |
 
@@ -61,19 +61,19 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `width` | `float` | `m_fWidth` |  |  | `FUN_140783800` 0x140783800 | 428 |
-| `height` | `float` | `m_fHeight` |  |  | `FUN_140783800` 0x140783800 | 429 |
-| `depth` | `float` | `m_fDepth` |  |  | `FUN_140783800` 0x140783800 | 430 |
-| `physic` | `bool` | `m_bPhysic` |  |  | `FUN_140783800` 0x140783800 | 431 |
+| `width` | `float` | `m_fWidth` |  |  | `FUN_140783800`<br>0x140783800 | 428 |
+| `height` | `float` | `m_fHeight` |  |  | `FUN_140783800`<br>0x140783800 | 429 |
+| `depth` | `float` | `m_fDepth` |  |  | `FUN_140783800`<br>0x140783800 | 430 |
+| `physic` | `bool` | `m_bPhysic` |  |  | `FUN_140783800`<br>0x140783800 | 431 |
 
 ## Element `ms2 > effectdummy > dummy`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `name` | `CString` | `strName` |  |  | `LoadRidingEffectDummy` 0x140784de0 | 812 |
+| `name` | `CString` | `strName` |  |  | `LoadRidingEffectDummy`<br>0x140784de0 | 812 |
 
 ## Element `shadow`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `scale` | `float` | `m_fScale` |  |  | `FUN_140783980` 0x140783980 | 470 |
+| `scale` | `float` | `m_fScale` |  |  | `FUN_140783980`<br>0x140783980 | 470 |

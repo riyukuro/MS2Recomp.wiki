@@ -6559,8 +6559,8 @@ flags: placeholder-name, unit-local-view, size-unknown
 | +0x00 | `unsigned char` | `m_nKind` | 4: notice, 5: forced logout |
 | +0x04 | `unsigned` | `m_nFlags` | where to show it |
 | +0x08 | `CStringW` | `m_strText` |  |
-| +0x10 | `unsigned` | `m_nArg` | (flag 0x10: the repeat count) |
-| +0x18 | `ATL::CAtlArray<CString>` | `m_aExtra` | (dtor 0x1401641d0 = CAtlArray<CStringA>, fx18) |
+| +0x10 | `unsigned` | `m_nArg` | (flag 0x10: the repeat<br>count) |
+| +0x18 | `ATL::CAtlArray<CString>` | `m_aExtra` | (dtor 0x1401641d0 =<br>CAtlArray<CStringA>, fx18) |
 
 *Other unit-local views:* `src/ms2/client/ms2/scenestatelogin.cpp:44`, `src/ms2/client/ms2/scenestatemulti.cpp:135`, `src/ms2/unnamed/unit_1407a4f20_packetserializers.cpp:756`
 
@@ -6689,7 +6689,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 16 | own | `pad_22` | - | `virtual void pad_22()` |
 | 17 | own | `pad_23` | - | `virtual void pad_23()` |
 | 24 | own | `vfunc_24` | - | `virtual void vfunc_24(bool)` |
-| 25 | own | `vfunc_25` | - | `virtual void vfunc_25(const Scaleform::GFx::Value&)` |
+| 25 | own | `vfunc_25` | - | `virtual void vfunc_25(const Scaleform:`<br>`:GFx::Value&)` |
 
 *Other unit-local views:* `src/ms2/client/ms2/uibeautyshopdialog.cpp:162`, `src/ms2/client/ms2/uibeautyshopstyledialog.cpp:123`
 
@@ -6738,7 +6738,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 28 | own | `vfunc_28` | - | `virtual void vfunc_28()` |
 | 29 | own | `vfunc_29` | - | `virtual void vfunc_29()` |
 | 30 | own | `vfunc_30` | - | `virtual void vfunc_30()` |
-| 31 | own | `vfunc_31` | - | `virtual void vfunc_31(CString,int,int)` |
+| 31 | own | `vfunc_31` | - | `virtual void vfunc_31(CString,int,`<br>`int)` |
 | 32 | own | `vfunc_32` | - | `virtual void vfunc_32()` |
 | 33 | own | `vfunc_33` | - | `virtual void vfunc_33()` |
 | 34 | own | `vfunc_34` | - | `virtual void vfunc_34(COutPacket&)` |
@@ -6801,7 +6801,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | - | `char` | `m_pad_00[0x38]` |  |
-| +0x38 | `ATL::CAtlMap<CString, MS2Ptr<Unk_WebGuideEntry>, ATL::`<br>`CStringElementTraits<CString> >` | `m_map` |  |
+| +0x38 | `ATL::CAtlMap<CString, MS2Ptr<`<br>`Unk_WebGuideEntry>, ATL::`<br>`CStringElementTraits<CString> >` | `m_map` |  |
 
 ## Unk_1414b4620
 
@@ -6904,7 +6904,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 56 | own | `vfunc_56` | - | `virtual void vfunc_56()` |
 | 57 | own | `vfunc_57` | - | `virtual void vfunc_57()` |
 | 58 | own | `vfunc_58` | - | `virtual void vfunc_58()` |
-| 59 | own | `vfunc_59` | - | `virtual void vfunc_59(int a1, int a2, int a3, int a4)` |
+| 59 | own | `vfunc_59` | - | `virtual void vfunc_59(int a1, int a2,`<br>`int a3, int a4)` |
 
 *Other unit-local views:* `src/ms2/client/ms2/statemicrogame.cpp:185`, `src/ms2/client/ms2/uicoupledanceeventdialog.cpp:70`, `src/ms2/client/ms2/uimicrogamerps.cpp:852`
 
@@ -7056,7 +7056,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 37 | own | `AC_V` | - | `#define AC_V(n) virtual void vfunc_##n(); AC_V(0) AC_V(`<br>`1) AC_V(2) AC_V(3) AC_V(4) AC_V(5) AC_V(6) AC_V(7) AC_V(`<br>`8) AC_V(9) AC_V(10) AC_V(11) AC_V(12) AC_V(13) AC_V(14)`<br>`AC_V(15) AC_V` |
+| 37 | own | `AC_V` | - | `#define AC_V(n) virtual void vfunc_##n(`<br>`); AC_V(0) AC_V(1) AC_V(2) AC_V(3) AC_V(`<br>`4) AC_V(5) AC_V(6) AC_V(7) AC_V(8) AC_V(`<br>`9) AC_V(10) AC_V(11) AC_V(12) AC_V(13)`<br>`AC_V(14) AC_V(15) AC_V` |
 
 ## Unk_AcQuestMgr
 
@@ -7095,9 +7095,9 @@ flags: placeholder-name
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x00 | `int` | `m_nCur` | current action type (0x1e: none) |
+| +0x00 | `int` | `m_nCur` | current action type (0x1e:<br>none) |
 | +0x08 | `Unk_ActionKeyMap` | `m_actions` |  |
-| +0x38 | `Unk_ActionKeyMap` | `m_actionsCubeMode` | (cube craft mode: MyPC::FUN_1416595d0) |
+| +0x38 | `Unk_ActionKeyMap` | `m_actionsCubeMode` | (cube craft mode:<br>MyPC::FUN_1416595d0) |
 | +0x68 | `Unk_ActionKeyMap` | `m_actionsFishing` | (CFishingManager active) |
 | +0x98 | `unsigned` | `m_nNextTick` |  |
 | +0x9c | `int` | `m_bEnabled` |  |
@@ -7251,11 +7251,11 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | - | `unsigned char` | `m_pad_18[0x17c - 0x18]` |  |
-| +0x17c | `NiPoint3` | `m_vOuterGlow` | shader constant of the outer glow color |
-| - | `unsigned char` | `m_pad_188[0x1d8 - 0x188]` |  |
+| +0x17c | `NiPoint3` | `m_vOuterGlow` | shader constant of the<br>outer glow color |
+| - | `unsigned char` | `m_pad_188[0x1d8 -`<br>`0x188]` |  |
 | +0x1d8 | `bool` | `m_bRenderFlag` |  |
 | +0x1dc | `int` | `m_nRenderValue` |  |
-| - | `unsigned char` | `m_pad_1e0[0x200 - 0x1e0]` |  |
+| - | `unsigned char` | `m_pad_1e0[0x200 -`<br>`0x1e0]` |  |
 | +0x200 | `unsigned int` | `m_uiFogColor` |  |
 | +0x204 | `float` | `m_fFogNear` |  |
 | +0x208 | `float` | `m_fFogFar` |  |
@@ -7593,8 +7593,8 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 78 | own | `AL_V` | - | `#define AL_V(n) virtual void vfunc_##n(); AL_V(0) AL_V(`<br>`1) AL_V(2) AL_V(3) AL_V(4) AL_V(5) AL_V(6) AL_V(7) AL_V(`<br>`8) AL_V(9) AL_V(10) AL_V(11) AL_V(12) AL_V(13) AL_V(14)`<br>`AL_V(15) AL_V` |
-| 141 | own | `AL_V` | - | `AL_V(79) AL_V(80) AL_V(81) AL_V(82) AL_V(83) AL_V(84)`<br>`AL_V(85) AL_V(86) AL_V(87) AL_V(88) AL_V(89) AL_V(90)`<br>`AL_V(91) AL_V(92) AL_V(93) AL_V(94) AL_V(95) AL_V(96)`<br>`AL_V(97) AL_V(98)` |
+| 78 | own | `AL_V` | - | `#define AL_V(n) virtual void vfunc_##n(`<br>`); AL_V(0) AL_V(1) AL_V(2) AL_V(3) AL_V(`<br>`4) AL_V(5) AL_V(6) AL_V(7) AL_V(8) AL_V(`<br>`9) AL_V(10) AL_V(11) AL_V(12) AL_V(13)`<br>`AL_V(14) AL_V(15) AL_V` |
+| 141 | own | `AL_V` | - | `AL_V(79) AL_V(80) AL_V(81) AL_V(82)`<br>`AL_V(83) AL_V(84) AL_V(85) AL_V(86)`<br>`AL_V(87) AL_V(88) AL_V(89) AL_V(90)`<br>`AL_V(91) AL_V(92) AL_V(93) AL_V(94)`<br>`AL_V(95) AL_V(96) AL_V(97) AL_V(98)` |
 
 *Other unit-local views:* `src/ms2/client/ms2/uiadventurelevelolddialog.cpp:43`
 
@@ -7702,7 +7702,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 133 | own | `vfunc_133` | - | `virtual void vfunc_133()` |
 | 134 | own | `vfunc_134` | - | `virtual void vfunc_134()` |
 | 135 | own | `vfunc_135` | - | `virtual void vfunc_135()` |
-| 136 | own | `vfunc_136` | - | `virtual void vfunc_136(const CString& strModel, const`<br>`efd::utf8string& kAnim, float fScale)` |
+| 136 | own | `vfunc_136` | - | `virtual void vfunc_136(const CString&`<br>`strModel, const efd::utf8string&`<br>`kAnim, float fScale)` |
 | 137 | own | `vfunc_137` | - | `virtual void vfunc_137()` |
 | 138 | own | `vfunc_138` | - | `virtual void vfunc_138()` |
 | 139 | own | `vfunc_139` | - | `virtual void vfunc_139()` |

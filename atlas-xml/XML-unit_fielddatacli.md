@@ -55,25 +55,25 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `threshold` | `float` | `m_fHdrThreshold` |  |  | `vfunc_1` 0x140a55500 | 253 |
-| `offset` | `float` | `m_fHdrOffset` |  |  | `vfunc_1` 0x140a55500 | 254 |
-| `middlegray` | `float` | `m_fHdrMiddleGray` |  |  | `vfunc_1` 0x140a55500 | 255 |
-| `bloomscale` | `float` | `m_fHdrBloomScale` |  |  | `vfunc_1` 0x140a55500 | 256 |
-| `glowscale` | `float` | `m_fHdrGlowScale` |  |  | `vfunc_1` 0x140a55500 | 257 |
+| `threshold` | `float` | `m_fHdrThreshold` |  |  | `vfunc_1`<br>0x140a55500 | 253 |
+| `offset` | `float` | `m_fHdrOffset` |  |  | `vfunc_1`<br>0x140a55500 | 254 |
+| `middlegray` | `float` | `m_fHdrMiddleGray` |  |  | `vfunc_1`<br>0x140a55500 | 255 |
+| `bloomscale` | `float` | `m_fHdrBloomScale` |  |  | `vfunc_1`<br>0x140a55500 | 256 |
+| `glowscale` | `float` | `m_fHdrGlowScale` |  |  | `vfunc_1`<br>0x140a55500 | 257 |
 
 ## Element `optimize`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `fastglow` | `bool` | `m_bFastGlow` |  |  | `vfunc_1` 0x140a55500 | 288 |
-| `fastshimmer` | `int` | `m_nFastShimmer` |  |  | `vfunc_1` 0x140a55500 | 289 |
+| `fastglow` | `bool` | `m_bFastGlow` |  |  | `vfunc_1`<br>0x140a55500 | 288 |
+| `fastshimmer` | `int` | `m_nFastShimmer` |  |  | `vfunc_1`<br>0x140a55500 | 289 |
 
 ## Element `shadow`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `intensity` | `float` | `m_fShadowIntensity` |  |  | `vfunc_1` 0x140a55500 | 278 |
-| `simpleshadow` | `float` | `m_fShadowSimple` |  |  | `vfunc_1` 0x140a55500 | 279 |
+| `intensity` | `float` | `m_fShadowIntensity` |  |  | `vfunc_1`<br>0x140a55500 | 278 |
+| `simpleshadow` | `float` | `m_fShadowSimple` |  |  | `vfunc_1`<br>0x140a55500 | 279 |
 
 ## Element `ui`
 

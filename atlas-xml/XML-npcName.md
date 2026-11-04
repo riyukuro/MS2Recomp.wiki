@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `npcName.xml` |
 | Source unit | `src/ms2/client/ms2/uinpcpreviewdialog.cpp` |
-| Loader | `LoadNpcName` (0x141a6ec20) in `src/ms2/client/ms2/uinpcpreviewdialog.cpp` |
+| Loader | `LoadNpcName` (0x141a6ec20) in `src/ms2/client/ms2/`<br>`uinpcpreviewdialog.cpp` |
 | Category | client |
 | Attributes | 1 (0 partial) |
 

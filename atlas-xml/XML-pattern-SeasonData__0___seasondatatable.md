@@ -21,15 +21,15 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `seasonID` | `int` | `m_nSeasonID` |  |  | `ReadData` 0x1407927d0 | 522 |
-| `seasonName` | `CStringW` | `m_strSeasonName` |  |  | `ReadData` 0x1407927d0 | 523 |
-| `eventStart` | `CMsTime` | `m_start` |  |  | `ReadData` 0x1407927d0 | 524 |
-| `eventEnd` | `CMsTime` | `m_end` |  |  | `ReadData` 0x1407927d0 | 525 |
+| `seasonID` | `int` | `m_nSeasonID` |  |  | `ReadData`<br>0x1407927d0 | 522 |
+| `seasonName` | `CStringW` | `m_strSeasonName` |  |  | `ReadData`<br>0x1407927d0 | 523 |
+| `eventStart` | `CMsTime` | `m_start` |  |  | `ReadData`<br>0x1407927d0 | 524 |
+| `eventEnd` | `CMsTime` | `m_end` |  |  | `ReadData`<br>0x1407927d0 | 525 |
 
 ## Element `season`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `type` | `CStringA` | `strKind` |  |  | `ReadNames` 0x1407931f0 | 620 |
-| `id` | `int` | `nSeason` |  |  | `ReadNames` 0x1407931f0 | 622 |
-| `name` | `CStringW` | `strText` |  |  | `ReadNames` 0x1407931f0 | 625 |
+| `type` | `CStringA` | `strKind` |  |  | `ReadNames`<br>0x1407931f0 | 620 |
+| `id` | `int` | `nSeason` |  |  | `ReadNames`<br>0x1407931f0 | 622 |
+| `name` | `CStringW` | `strText` |  |  | `ReadNames`<br>0x1407931f0 | 625 |

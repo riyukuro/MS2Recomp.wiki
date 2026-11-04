@@ -21,7 +21,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `filePath` | `CString` | `m_strFilePath` |  |  | `vfunc_1` 0x140afe8f0 | 52 |
+| `filePath` | `CString` | `m_strFilePath` |  |  | `vfunc_1`<br>0x140afe8f0 | 52 |
 
 ## Element `attachInfo`
 
@@ -34,5 +34,5 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `translate` | `bool` | `bUpdateTranslate` |  |  | `vfunc_1` 0x140afe8f0 | 80 |
-| `rotation` | `bool` | `bUpdateRotation` |  |  | `vfunc_1` 0x140afe8f0 | 81 |
+| `translate` | `bool` | `bUpdateTranslate` |  |  | `vfunc_1`<br>0x140afe8f0 | 80 |
+| `rotation` | `bool` | `bUpdateRotation` |  |  | `vfunc_1`<br>0x140afe8f0 | 81 |

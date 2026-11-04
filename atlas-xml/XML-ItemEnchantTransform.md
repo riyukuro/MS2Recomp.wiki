@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `ItemEnchantTransform.xml` |
 | Source unit | `src/ms2/commonfiles/itemenchanttransformtable.cpp` |
-| Loader | `LoadItemEnchantTransform` (0x140591630) in `src/ms2/commonfiles/`<br>`itemenchanttransformtable.cpp` |
+| Loader | `LoadItemEnchantTransform` (0x140591630) in `src/ms2/`<br>`commonfiles/itemenchanttransformtable.cpp` |
 | Category | common |
 | Attributes | 13 (0 partial) |
 

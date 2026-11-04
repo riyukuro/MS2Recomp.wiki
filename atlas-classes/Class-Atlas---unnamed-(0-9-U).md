@@ -71,29 +71,29 @@ RTTI `AdPushEntityLimitedBundle` · TD `0x143a7a050` · 1 RTTI vftables, 12 slot
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x28 | `MS2Ptr<UIAdPushLimitedDialog>` | `m_dlg` | the floating (maximized) dialog |
-| +0x38 | `MS2Ptr<ASMovieClip>` | `m_badge` | the badge movie clip in the push<br>dialog |
+| +0x28 | `MS2Ptr<`<br>`UIAdPushLimitedDialog>` | `m_dlg` | the floating (maximized)<br>dialog |
+| +0x38 | `MS2Ptr<ASMovieClip>` | `m_badge` | the badge movie clip in<br>the push dialog |
 | +0x48 | `bool` | `m_bMinimized` |  |
 | +0x4c | `int` | `m_n4c` |  |
 | +0x50 | `int` | `m_n50` |  |
-| +0x58 | `MS2Ptr<Unk_AdMarketItem>` | `m_item` |  |
+| +0x58 | `MS2Ptr<`<br>`Unk_AdMarketItem>` | `m_item` |  |
 | +0x68 | `bool` | `m_bShowRemain` |  |
 | +0x70 | `__int64` | `m_endTime` |  |
 | +0x78 | `__int64` | `m_n78` |  |
 | +0x80 | `__int64` | `m_saleEndTime` |  |
 | +0x88 | `MS2Ptr<ASTextField>` | `m_remain` | "m_remainTime" |
-| +0x98 | `NiPoint2` | `m_max` | where the maximized dialog opens |
+| +0x98 | `NiPoint2` | `m_max` | where the maximized dialog<br>opens |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 1 | own | `vfunc_1` | - | `virtual bool vfunc_1()` |
 | 2 | own | `vfunc_2` | - | `virtual void vfunc_2(bool bRemove)` |
 | 3 | own | `vfunc_3` | - | `virtual void vfunc_3()` |
-| 4 | own | `vfunc_4` | - | `virtual void vfunc_4(Unk_AdXmlNode* pRoot,`<br>`Unk_AdXmlNode* pNode)` |
-| 5 | own | `vfunc_5` | - | `virtual void vfunc_5(Unk_AdXmlNode* pNode)` |
+| 4 | own | `vfunc_4` | - | `virtual void vfunc_4(Unk_AdXmlNode*`<br>`pRoot, Unk_AdXmlNode* pNode)` |
+| 5 | own | `vfunc_5` | - | `virtual void vfunc_5(Unk_AdXmlNode*`<br>`pNode)` |
 | 6 | own | `vfunc_6` | - | `virtual CStringA vfunc_6()` |
 | 7 | own | `vfunc_7` | - | `virtual bool vfunc_7()` |
-| 8 | own | `vfunc_8` | - | `virtual void vfunc_8(Scaleform::GFx::Value* pValue,`<br>`ASData* pData)` |
+| 8 | own | `vfunc_8` | - | `virtual void vfunc_8(Scaleform::GFx:`<br>`:Value* pValue, ASData* pData)` |
 | 9 | own | `vfunc_9` | - | `virtual void vfunc_9()` |
 | 10 | own | `vfunc_10` | - | `virtual bool vfunc_10()` |
 | 11 | own | `vfunc_11` | - | `virtual bool vfunc_11()` |
@@ -104,7 +104,7 @@ COL `0x143277bc8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140e45430` | `AdPushEntityLimitedBundle::~AdPushEntityLimitedBundle` | - |
+| 0 | `0x140e45430` | `AdPushEntityLimitedBundle::`<br>`~AdPushEntityLimitedBundle` | - |
 | 1 | `0x140e42d40` | `AdPushEntityLimitedBundle::vfunc_1` | yes |
 | 2 | `0x140e43340` | `AdPushEntityLimitedBundle::vfunc_2` | yes |
 | 3 | `0x140e43430` | `AdPushEntityLimitedBundle::vfunc_3` | yes |
@@ -249,7 +249,7 @@ COL `0x143268508` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140c54a40` | `ForceFillIngredient::CCItemSocketSystemPacket::`<br>`~CCItemSocketSystemPacket` | - |
+| 0 | `0x140c54a40` | `ForceFillIngredient::`<br>`CCItemSocketSystemPacket::`<br>`~CCItemSocketSystemPacket` | - |
 
 Vftable symbol(s): `??_7ForceFillIngredient@CCItemRemakeOptionPacket@@6B@`, `??_7ForceFillIngredient@CCItemSocketSystemPacket@@6B@`, `??_7ForceFillIngredient@CCItemExchangeScrollPacket@@6B@`
 
@@ -276,7 +276,7 @@ COL `0x143281850` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140f7bd70` | `CCItemSocketSystemPacket::GemStoneInEquip::vfunc_0` | yes |
+| 0 | `0x140f7bd70` | `CCItemSocketSystemPacket::GemStoneInEquip:`<br>`:vfunc_0` | yes |
 
 Vftable symbol(s): `??_7GemStoneInEquip@CCItemSocketSystemPacket@@6B@`
 
@@ -292,7 +292,7 @@ RTTI `GemStoneUpgrade` · TD `0x143a7f358` · 1 RTTI vftables, 1 slots · flags:
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CCItemSocketSystemPacket::`<br>`GemStoneInEquip` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `CCItemSocketSystemPacket:`<br>`:GemStoneInEquip` | 0 | -1 | 0 | 0 | 64 | - |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
@@ -304,7 +304,7 @@ COL `0x143281878` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140f7bd70` | `CCItemSocketSystemPacket::GemStoneInEquip::vfunc_0` | yes |
+| 0 | `0x140f7bd70` | `CCItemSocketSystemPacket::GemStoneInEquip:`<br>`:vfunc_0` | yes |
 
 Vftable symbol(s): `??_7GemStoneUpgrade@CCItemSocketSystemPacket@@6B@`
 
@@ -318,7 +318,7 @@ RTTI `GemStoneUpgradeResult` · TD `0x143a7f3a0` · 1 RTTI vftables, 1 slots · 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CCItemSocketSystemPacket::`<br>`GemStoneInEquip` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `CCItemSocketSystemPacket:`<br>`:GemStoneInEquip` | 0 | -1 | 0 | 0 | 64 | - |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
@@ -333,7 +333,7 @@ COL `0x1432818f8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140f7bd70` | `CCItemSocketSystemPacket::GemStoneInEquip::vfunc_0` | yes |
+| 0 | `0x140f7bd70` | `CCItemSocketSystemPacket::GemStoneInEquip:`<br>`:vfunc_0` | yes |
 
 Vftable symbol(s): `??_7GemStoneUpgradeResult@CCItemSocketSystemPacket@@6B@`
 
@@ -347,7 +347,7 @@ RTTI `SelectItem` · TD `0x143a7f3e8` · 1 RTTI vftables, 2 slots · flags: unit
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CCItemSocketSystemPacket::`<br>`GemStoneInEquip` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `CCItemSocketSystemPacket:`<br>`:GemStoneInEquip` | 0 | -1 | 0 | 0 | 64 | - |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
@@ -359,8 +359,8 @@ COL `0x143281978` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140f7bd70` | `CCItemSocketSystemPacket::GemStoneInEquip::vfunc_0` | yes |
-| 1 | `0x140f7b850` | `SelectItem::CCItemSocketSystemPacket::~CCItemSocketSystemPacket` | - |
+| 0 | `0x140f7bd70` | `CCItemSocketSystemPacket::GemStoneInEquip:`<br>`:vfunc_0` | yes |
+| 1 | `0x140f7b850` | `SelectItem::CCItemSocketSystemPacket::`<br>`~CCItemSocketSystemPacket` | - |
 
 Vftable symbol(s): `??_7SelectItem@CCItemSocketSystemPacket@@6B@`
 
@@ -376,7 +376,7 @@ RTTI `SelectItemResult` · TD `0x143a7f270` · 1 RTTI vftables, 2 slots · flags
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CCItemSocketSystemPacket::`<br>`GemStoneInEquip` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `CCItemSocketSystemPacket:`<br>`:GemStoneInEquip` | 0 | -1 | 0 | 0 | 64 | - |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
@@ -389,8 +389,8 @@ COL `0x143281648` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140f7bd70` | `CCItemSocketSystemPacket::GemStoneInEquip::vfunc_0` | yes |
-| 1 | `0x140f7b890` | `SelectItemResult::CCItemSocketSystemPacket::`<br>`~CCItemSocketSystemPacket` | - |
+| 0 | `0x140f7bd70` | `CCItemSocketSystemPacket::GemStoneInEquip:`<br>`:vfunc_0` | yes |
+| 1 | `0x140f7b890` | `SelectItemResult::CCItemSocketSystemPacket:`<br>`:~CCItemSocketSystemPacket` | - |
 
 Vftable symbol(s): `??_7SelectItemResult@CCItemSocketSystemPacket@@6B@`
 
@@ -531,7 +531,7 @@ RTTI `CFieldBannerData` · TD `0x143a54110` · 2 RTTI vftables, 2 slots · flags
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `CPtred` | 0 | -1 | 0 | 0 | 64 | yes |
-| 2 | `CValidData<class CFieldBannerData>` | 24 | -1 | 0 | 0 | 77 | yes |
+| 2 | `CValidData<class`<br>`CFieldBannerData>` | 24 | -1 | 0 | 0 | 77 | yes |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
@@ -544,12 +544,12 @@ RTTI `CFieldBannerData` · TD `0x143a54110` · 2 RTTI vftables, 2 slots · flags
 | +0x38 | `CStringA` | `m_strDefault` | "default" |
 | +0x40 | `CStringA` | `m_strWebOpenURL` | "webOpenURL" |
 | +0x48 | `bool` | `m_bManage` | "isManage" |
-| +0x49 | `bool` | `m_bVisible` | "isVisible" (default true) |
-| +0x50 | `ATL::CAtlArray<__int64>` | `m_hourly` | 24 entries (the "price" list) |
+| +0x49 | `bool` | `m_bVisible` | "isVisible" (default<br>true) |
+| +0x50 | `ATL::CAtlArray<`<br>`__int64>` | `m_hourly` | 24 entries (the "price"<br>list) |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CFieldBannerData` | `0x1401b6e00` | `virtual ~CFieldBannerData()` |
+| 0 | own | `~CFieldBannerData` | `0x1401b6e00` | `virtual`<br>`~CFieldBannerData()` |
 
 ### Vftable `0x142ced0d0` · subobject +0x0 · 1 slots
 
@@ -603,11 +603,11 @@ RTTI `ChromaEffectBase` · TD `0x143a6ba10` · 1 RTTI vftables, 6 slots · 6 rec
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~ChromaEffectBase` | `0x140a93d50` | `virtual ~ChromaEffectBase()` |
-| 1 | own | `GetInterval` | `0x140a94360` | `virtual DWORD GetInterval()` |
-| 2 | own | `OnEnter` | `0x140a93e00` | `virtual void OnEnter(int nPrevState)` |
+| 0 | own | `~ChromaEffectBase` | `0x140a93d50` | `virtual`<br>`~ChromaEffectBase()` |
+| 1 | own | `GetInterval` | `0x140a94360` | `virtual DWORD`<br>`GetInterval()` |
+| 2 | own | `OnEnter` | `0x140a93e00` | `virtual void OnEnter(`<br>`int nPrevState)` |
 | 3 | own | `Clear` | `0x140a93e20` | `virtual void Clear()` |
-| 4 | own | `Create` | - | `virtual void Create() = 0` |
+| 4 | own | `Create` | - | `virtual void Create() =`<br>`0` |
 | 5 | own | `Play` | `0x140a93ee0` | `virtual void Play()` |
 
 ### Vftable `0x142dce890` · subobject +0x0 · 6 slots
@@ -635,7 +635,7 @@ RTTI `ChromaEffectCharacter` · TD `0x143a6ba48` · 1 RTTI vftables, 6 slots · 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `ChromaSDK::ChromaEffectBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `ChromaSDK::`<br>`ChromaEffectBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
@@ -643,9 +643,9 @@ RTTI `ChromaEffectCharacter` · TD `0x143a6ba48` · 1 RTTI vftables, 6 slots · 
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~ChromaEffectCharacter` | `0x140a948a0` | `virtual ~ChromaEffectCharacter()` |
-| 1 | own | `GetInterval` | `0x140a95420` | `virtual DWORD GetInterval()` |
-| 2 | own | `Create` | `0x140a948d0` | `virtual void Create()` |
+| 0 | own | `~ChromaEffectCharacter` | `0x140a948a0` | `virtual`<br>`~ChromaEffectCharacter(`<br>`)` |
+| 1 | own | `GetInterval` | `0x140a95420` | `virtual DWORD`<br>`GetInterval()` |
+| 2 | own | `Create` | `0x140a948d0` | `virtual void Create(`<br>`)` |
 | 3 | own | `Play` | `0x140a94b30` | `virtual void Play()` |
 
 ### Vftable `0x142dce8f0` · subobject +0x0 · 6 slots
@@ -654,8 +654,8 @@ COL `0x14325b8e0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140a953e0` | `ChromaEffectCharacter::ChromaSDK::~ChromaSDK` | - |
-| 1 | `0x140a95420` | `ChromaSDK::ChromaEffectCharacter::GetInterval` | yes |
+| 0 | `0x140a953e0` | `ChromaEffectCharacter::ChromaSDK::`<br>`~ChromaSDK` | - |
+| 1 | `0x140a95420` | `ChromaSDK::ChromaEffectCharacter::`<br>`GetInterval` | yes |
 | 2 | `0x140a93e00` | `ChromaSDK::ChromaEffectBase::OnEnter` | yes |
 | 3 | `0x140a93e20` | `ChromaSDK::ChromaEffectBase::Clear` | yes |
 | 4 | `0x140a948d0` | `ChromaSDK::ChromaEffectCharacter::Create` | yes |
@@ -673,13 +673,13 @@ RTTI `ChromaEffectCinematic` · TD `0x143a6ba80` · 1 RTTI vftables, 6 slots · 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `ChromaSDK::ChromaEffectBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `ChromaSDK::`<br>`ChromaEffectBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~ChromaEffectCinematic` | `0x140a95870` | `virtual ~ChromaEffectCinematic()` |
-| 1 | own | `GetInterval` | `0x140a95a40` | `virtual DWORD GetInterval()` |
-| 2 | own | `Create` | `0x140a958a0` | `virtual void Create()` |
+| 0 | own | `~ChromaEffectCinematic` | `0x140a95870` | `virtual`<br>`~ChromaEffectCinematic(`<br>`)` |
+| 1 | own | `GetInterval` | `0x140a95a40` | `virtual DWORD`<br>`GetInterval()` |
+| 2 | own | `Create` | `0x140a958a0` | `virtual void Create(`<br>`)` |
 
 ### Vftable `0x142dce928` · subobject +0x0 · 6 slots
 
@@ -687,8 +687,8 @@ COL `0x14325b960` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140a95a00` | `ChromaEffectCinematic::ChromaSDK::~ChromaSDK` | - |
-| 1 | `0x140a95a40` | `ChromaSDK::ChromaEffectCinematic::GetInterval` | yes |
+| 0 | `0x140a95a00` | `ChromaEffectCinematic::ChromaSDK::`<br>`~ChromaSDK` | - |
+| 1 | `0x140a95a40` | `ChromaSDK::ChromaEffectCinematic::`<br>`GetInterval` | yes |
 | 2 | `0x140a93e00` | `ChromaSDK::ChromaEffectBase::OnEnter` | yes |
 | 3 | `0x140a93e20` | `ChromaSDK::ChromaEffectBase::Clear` | yes |
 | 4 | `0x140a958a0` | `ChromaSDK::ChromaEffectCinematic::Create` | yes |
@@ -706,7 +706,7 @@ RTTI `ChromaEffectDClear` · TD `0x143a6bab8` · 1 RTTI vftables, 6 slots · fla
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `ChromaSDK::ChromaEffectBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `ChromaSDK::`<br>`ChromaEffectBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
@@ -715,8 +715,8 @@ RTTI `ChromaEffectDClear` · TD `0x143a6bab8` · 1 RTTI vftables, 6 slots · fla
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~ChromaEffectDClear` | `0x140a95ab0` | `virtual ~ChromaEffectDClear()` |
-| 1 | own | `OnEnter` | `0x140a95ae0` | `virtual void OnEnter(int nPrevState)` |
+| 0 | own | `~ChromaEffectDClear` | `0x140a95ab0` | `virtual`<br>`~ChromaEffectDClear()` |
+| 1 | own | `OnEnter` | `0x140a95ae0` | `virtual void OnEnter(`<br>`int nPrevState)` |
 | 2 | own | `Create` | `0x140a95b20` | `virtual void Create()` |
 | 3 | own | `Play` | `0x140a95da0` | `virtual void Play()` |
 
@@ -745,7 +745,7 @@ RTTI `ChromaEffectDeath` · TD `0x143a6baf0` · 1 RTTI vftables, 6 slots · flag
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `ChromaSDK::ChromaEffectBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `ChromaSDK::`<br>`ChromaEffectBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
@@ -755,8 +755,8 @@ RTTI `ChromaEffectDeath` · TD `0x143a6baf0` · 1 RTTI vftables, 6 slots · flag
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~ChromaEffectDeath` | `0x140a95ed0` | `virtual ~ChromaEffectDeath()` |
-| 1 | own | `OnEnter` | `0x140a95f00` | `virtual void OnEnter(int nPrevState)` |
+| 0 | own | `~ChromaEffectDeath` | `0x140a95ed0` | `virtual`<br>`~ChromaEffectDeath()` |
+| 1 | own | `OnEnter` | `0x140a95f00` | `virtual void OnEnter(`<br>`int nPrevState)` |
 | 2 | own | `Create` | `0x140a95f40` | `virtual void Create()` |
 | 3 | own | `Play` | `0x140a96210` | `virtual void Play()` |
 
@@ -785,7 +785,7 @@ RTTI `ChromaEffectLoading` · TD `0x143a6bb28` · 1 RTTI vftables, 6 slots · fl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `ChromaSDK::ChromaEffectBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `ChromaSDK::`<br>`ChromaEffectBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
@@ -793,9 +793,9 @@ RTTI `ChromaEffectLoading` · TD `0x143a6bb28` · 1 RTTI vftables, 6 slots · fl
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~ChromaEffectLoading` | `0x140a96330` | `virtual ~ChromaEffectLoading()` |
-| 1 | own | `GetInterval` | `0x140a96710` | `virtual DWORD GetInterval()` |
-| 2 | own | `Create` | `0x140a96360` | `virtual void Create()` |
+| 0 | own | `~ChromaEffectLoading` | `0x140a96330` | `virtual`<br>`~ChromaEffectLoading(`<br>`)` |
+| 1 | own | `GetInterval` | `0x140a96710` | `virtual DWORD`<br>`GetInterval()` |
+| 2 | own | `Create` | `0x140a96360` | `virtual void Create(`<br>`)` |
 | 3 | own | `Play` | `0x140a96680` | `virtual void Play()` |
 
 ### Vftable `0x142dce9d0` · subobject +0x0 · 6 slots
@@ -805,7 +805,7 @@ COL `0x14325bae0` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x140a96980` | `ChromaEffectLoading::ChromaSDK::~ChromaSDK` | - |
-| 1 | `0x140a96710` | `ChromaSDK::ChromaEffectLoading::GetInterval` | yes |
+| 1 | `0x140a96710` | `ChromaSDK::ChromaEffectLoading::`<br>`GetInterval` | yes |
 | 2 | `0x140a93e00` | `ChromaSDK::ChromaEffectBase::OnEnter` | yes |
 | 3 | `0x140a93e20` | `ChromaSDK::ChromaEffectBase::Clear` | yes |
 | 4 | `0x140a96360` | `ChromaSDK::ChromaEffectLoading::Create` | yes |
@@ -823,12 +823,12 @@ RTTI `ChromaEffectLogo` · TD `0x143a6bb60` · 1 RTTI vftables, 6 slots · flags
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `ChromaSDK::ChromaEffectBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `ChromaSDK::`<br>`ChromaEffectBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~ChromaEffectLogo` | `0x140a96a20` | `virtual ~ChromaEffectLogo()` |
-| 1 | own | `GetInterval` | `0x140a96cd0` | `virtual DWORD GetInterval()` |
+| 0 | own | `~ChromaEffectLogo` | `0x140a96a20` | `virtual`<br>`~ChromaEffectLogo()` |
+| 1 | own | `GetInterval` | `0x140a96cd0` | `virtual DWORD`<br>`GetInterval()` |
 | 2 | own | `Create` | `0x140a96a50` | `virtual void Create()` |
 | 3 | own | `Play` | `0x140a96c30` | `virtual void Play()` |
 
@@ -857,7 +857,7 @@ RTTI `ChromaEffectPlaying` · TD `0x143a6bc00` · 1 RTTI vftables, 6 slots · fl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `ChromaSDK::ChromaEffectBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `ChromaSDK::`<br>`ChromaEffectBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
@@ -872,14 +872,14 @@ RTTI `ChromaEffectPlaying` · TD `0x143a6bc00` · 1 RTTI vftables, 6 slots · fl
 | +0x50 | `bool` | `m_bPressed[KEY_COUNT]` |  |
 | +0xe4 | `Cooldown` | `m_cooldowns[COOLDOWN_COUNT]` |  |
 | +0x1ac | `RZEFFECTID` | `m_effectId` |  |
-| +0x1c0 | `std::set<unsigned>` | `m_set1c0` | unused (0x20-byte nodes,<br>allocate 0x140a99d50) |
-| +0x1d0 | `std::map<unsigned,`<br>`unsigned __int64>` | `m_map1d0` | unused (0x30-byte nodes,<br>allocate 0x140a99d20) |
+| +0x1c0 | `std::set<unsigned>` | `m_set1c0` | unused (0x20-byte<br>nodes, allocate<br>0x140a99d50) |
+| +0x1d0 | `std::map<unsigned,`<br>`unsigned __int64>` | `m_map1d0` | unused (0x30-byte<br>nodes, allocate<br>0x140a99d20) |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~ChromaEffectPlaying` | `0x140a96de0` | `virtual ~ChromaEffectPlaying()` |
-| 1 | own | `GetInterval` | `0x140a985e0` | `virtual DWORD GetInterval()` |
-| 2 | own | `Create` | `0x140a97300` | `virtual void Create()` |
+| 0 | own | `~ChromaEffectPlaying` | `0x140a96de0` | `virtual`<br>`~ChromaEffectPlaying(`<br>`)` |
+| 1 | own | `GetInterval` | `0x140a985e0` | `virtual DWORD`<br>`GetInterval()` |
+| 2 | own | `Create` | `0x140a97300` | `virtual void Create(`<br>`)` |
 | 3 | own | `Play` | `0x140a979f0` | `virtual void Play()` |
 
 ### Vftable `0x142dced60` · subobject +0x0 · 6 slots
@@ -889,7 +889,7 @@ COL `0x14325bbe0` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x140a985a0` | `ChromaEffectPlaying::ChromaSDK::~ChromaSDK` | - |
-| 1 | `0x140a985e0` | `ChromaSDK::ChromaEffectPlaying::GetInterval` | yes |
+| 1 | `0x140a985e0` | `ChromaSDK::ChromaEffectPlaying::`<br>`GetInterval` | yes |
 | 2 | `0x140a93e00` | `ChromaSDK::ChromaEffectBase::OnEnter` | yes |
 | 3 | `0x140a93e20` | `ChromaSDK::ChromaEffectBase::Clear` | yes |
 | 4 | `0x140a97300` | `ChromaSDK::ChromaEffectPlaying::Create` | yes |
@@ -909,7 +909,7 @@ RTTI `ChromaEffectResurrection` · TD `0x143a6bc38` · 1 RTTI vftables, 6 slots 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `ChromaSDK::ChromaEffectBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `ChromaSDK::`<br>`ChromaEffectBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
@@ -918,9 +918,9 @@ RTTI `ChromaEffectResurrection` · TD `0x143a6bc38` · 1 RTTI vftables, 6 slots 
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~ChromaEffectResurrection` | `0x140a9a510` | `virtual ~ChromaEffectResurrection()` |
-| 1 | own | `OnEnter` | `0x140a9a540` | `virtual void OnEnter(int`<br>`nPrevState)` |
-| 2 | own | `Create` | `0x140a9a580` | `virtual void Create()` |
+| 0 | own | `~ChromaEffectResurrection` | `0x140a9a510` | `virtual`<br>`~ChromaEffectResurrection(`<br>`)` |
+| 1 | own | `OnEnter` | `0x140a9a540` | `virtual void OnEnter(`<br>`int nPrevState)` |
+| 2 | own | `Create` | `0x140a9a580` | `virtual void Create(`<br>`)` |
 | 3 | own | `Play` | `0x140a9a800` | `virtual void Play()` |
 
 ### Vftable `0x142dcee70` · subobject +0x0 · 6 slots
@@ -929,11 +929,11 @@ COL `0x14325bc60` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140a9a890` | `ChromaEffectResurrection::ChromaSDK::~ChromaSDK` | - |
+| 0 | `0x140a9a890` | `ChromaEffectResurrection::ChromaSDK::`<br>`~ChromaSDK` | - |
 | 1 | `0x140a94360` | `ChromaSDK::ChromaEffectBase::GetInterval` | yes |
-| 2 | `0x140a9a540` | `ChromaSDK::ChromaEffectResurrection::OnEnter` | yes |
+| 2 | `0x140a9a540` | `ChromaSDK::ChromaEffectResurrection::`<br>`OnEnter` | yes |
 | 3 | `0x140a93e20` | `ChromaSDK::ChromaEffectBase::Clear` | yes |
-| 4 | `0x140a9a580` | `ChromaSDK::ChromaEffectResurrection::Create` | yes |
+| 4 | `0x140a9a580` | `ChromaSDK::ChromaEffectResurrection::`<br>`Create` | yes |
 | 5 | `0x140a9a800` | `ChromaSDK::ChromaEffectResurrection::Play` | yes |
 
 Vftable symbol(s): `??_7ChromaEffectResurrection@ChromaSDK@@6B@`
@@ -948,7 +948,7 @@ RTTI `ChromaEffectRipple` · TD `0x143a6bc78` · 1 RTTI vftables, 6 slots · fla
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `ChromaSDK::ChromaEffectBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `ChromaSDK::`<br>`ChromaEffectBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
@@ -958,8 +958,8 @@ RTTI `ChromaEffectRipple` · TD `0x143a6bc78` · 1 RTTI vftables, 6 slots · fla
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~ChromaEffectRipple` | `0x140a9a940` | `virtual ~ChromaEffectRipple()` |
-| 1 | own | `OnEnter` | `0x140a9a970` | `virtual void OnEnter(int nPrevState)` |
+| 0 | own | `~ChromaEffectRipple` | `0x140a9a940` | `virtual`<br>`~ChromaEffectRipple()` |
+| 1 | own | `OnEnter` | `0x140a9a970` | `virtual void OnEnter(`<br>`int nPrevState)` |
 | 2 | own | `Create` | `0x140a9a9c0` | `virtual void Create()` |
 | 3 | own | `Play` | `0x140a9ad10` | `virtual void Play()` |
 
@@ -988,14 +988,14 @@ RTTI `ChromaEffectSurviveWinner` · TD `0x143a6bcb0` · 1 RTTI vftables, 6 slots
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `ChromaSDK::ChromaEffectBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `ChromaSDK::`<br>`ChromaEffectBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~ChromaEffectSurviveWinner` | `0x140a9ae20` | `virtual`<br>`~ChromaEffectSurviveWinner()` |
-| 1 | own | `GetInterval` | `0x140a9b080` | `virtual DWORD GetInterval()` |
-| 2 | own | `OnEnter` | `0x140a9ae50` | `virtual void OnEnter(int`<br>`nPrevState)` |
-| 3 | own | `Create` | `0x140a9ae90` | `virtual void Create()` |
+| 0 | own | `~ChromaEffectSurviveWinner` | `0x140a9ae20` | `virtual`<br>`~ChromaEffectSurviveWinner(`<br>`)` |
+| 1 | own | `GetInterval` | `0x140a9b080` | `virtual DWORD`<br>`GetInterval()` |
+| 2 | own | `OnEnter` | `0x140a9ae50` | `virtual void OnEnter(`<br>`int nPrevState)` |
+| 3 | own | `Create` | `0x140a9ae90` | `virtual void Create(`<br>`)` |
 | 4 | own | `Play` | `0x140a9af40` | `virtual void Play()` |
 
 ### Vftable `0x142dceee0` · subobject +0x0 · 6 slots
@@ -1004,12 +1004,12 @@ COL `0x14325bd60` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140a9b040` | `ChromaEffectSurviveWinner::ChromaSDK::~ChromaSDK` | - |
-| 1 | `0x140a9b080` | `ChromaSDK::ChromaEffectSurviveWinner::GetInterval` | yes |
-| 2 | `0x140a9ae50` | `ChromaSDK::ChromaEffectSurviveWinner::OnEnter` | yes |
+| 0 | `0x140a9b040` | `ChromaEffectSurviveWinner::ChromaSDK::`<br>`~ChromaSDK` | - |
+| 1 | `0x140a9b080` | `ChromaSDK::ChromaEffectSurviveWinner::`<br>`GetInterval` | yes |
+| 2 | `0x140a9ae50` | `ChromaSDK::ChromaEffectSurviveWinner::`<br>`OnEnter` | yes |
 | 3 | `0x140a93e20` | `ChromaSDK::ChromaEffectBase::Clear` | yes |
-| 4 | `0x140a9ae90` | `ChromaSDK::ChromaEffectSurviveWinner::Create` | yes |
-| 5 | `0x140a9af40` | `ChromaSDK::ChromaEffectSurviveWinner::Play` | yes |
+| 4 | `0x140a9ae90` | `ChromaSDK::ChromaEffectSurviveWinner::`<br>`Create` | yes |
+| 5 | `0x140a9af40` | `ChromaSDK::ChromaEffectSurviveWinner::`<br>`Play` | yes |
 
 Vftable symbol(s): `??_7ChromaEffectSurviveWinner@ChromaSDK@@6B@`
 
@@ -1023,13 +1023,13 @@ RTTI `ChromaEffectTalking` · TD `0x143a6bcf0` · 1 RTTI vftables, 6 slots · fl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `ChromaSDK::ChromaEffectBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `ChromaSDK::`<br>`ChromaEffectBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~ChromaEffectTalking` | `0x140a9b0d0` | `virtual ~ChromaEffectTalking()` |
-| 1 | own | `GetInterval` | `0x140a9b410` | `virtual DWORD GetInterval()` |
-| 2 | own | `Create` | `0x140a9b100` | `virtual void Create()` |
+| 0 | own | `~ChromaEffectTalking` | `0x140a9b0d0` | `virtual`<br>`~ChromaEffectTalking(`<br>`)` |
+| 1 | own | `GetInterval` | `0x140a9b410` | `virtual DWORD`<br>`GetInterval()` |
+| 2 | own | `Create` | `0x140a9b100` | `virtual void Create(`<br>`)` |
 
 ### Vftable `0x142dcef18` · subobject +0x0 · 6 slots
 
@@ -1038,7 +1038,7 @@ COL `0x14325bde0` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x140a9b3d0` | `ChromaEffectTalking::ChromaSDK::~ChromaSDK` | - |
-| 1 | `0x140a9b410` | `ChromaSDK::ChromaEffectTalking::GetInterval` | yes |
+| 1 | `0x140a9b410` | `ChromaSDK::ChromaEffectTalking::`<br>`GetInterval` | yes |
 | 2 | `0x140a93e00` | `ChromaSDK::ChromaEffectBase::OnEnter` | yes |
 | 3 | `0x140a93e20` | `ChromaSDK::ChromaEffectBase::Clear` | yes |
 | 4 | `0x140a9b100` | `ChromaSDK::ChromaEffectTalking::Create` | yes |
@@ -1067,12 +1067,12 @@ RTTI `ChromaManagerDummy` · TD `0x143a6bd70` · 1 RTTI vftables, 29 slots · fl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `ChromaSDK::IChromaManager` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `ChromaSDK::`<br>`IChromaManager` | 0 | -1 | 0 | 0 | 64 | - |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~ChromaManagerDummy` | `0x140aaa710` | `virtual ~ChromaManagerDummy()` |
-| 1 | own | `Initialize` | `0x140aaa740` | `virtual bool Initialize()` |
+| 0 | own | `~ChromaManagerDummy` | `0x140aaa710` | `virtual`<br>`~ChromaManagerDummy()` |
+| 1 | own | `Initialize` | `0x140aaa740` | `virtual bool`<br>`Initialize()` |
 
 ### Vftable `0x142dcfb50` · subobject +0x0 · 29 slots
 
@@ -1083,32 +1083,32 @@ COL `0x14325c000` · cdOffset 0
 | 0 | `0x140aaa8c0` | `ChromaManagerDummy::ChromaSDK::~ChromaSDK` | - |
 | 1 | `0x140aaa740` | `ChromaSDK::ChromaManagerDummy::Initialize` | yes |
 | 2 | `0x140aaa8b0` | `ChromaSDK::ChromaManagerDummy::Finalize` | - |
-| 3 | `0x140aaaac0` | `ChromaSDK::ChromaManagerDummy::GetKeyboardKey` | - |
-| 4 | `0x140aaaa80` | `ChromaSDK::ChromaManagerDummy::DeleteReservedEffects` | - |
-| 5 | `0x140aaab10` | `ChromaSDK::ChromaManagerDummy::ReserveDeleteEffect` | - |
+| 3 | `0x140aaaac0` | `ChromaSDK::ChromaManagerDummy::`<br>`GetKeyboardKey` | - |
+| 4 | `0x140aaaa80` | `ChromaSDK::ChromaManagerDummy::`<br>`DeleteReservedEffects` | - |
+| 5 | `0x140aaab10` | `ChromaSDK::ChromaManagerDummy::`<br>`ReserveDeleteEffect` | - |
 | 6 | `0x140aaa900` | `ChromaSDK::ChromaManagerDummy::OnKeyName` | - |
 | 7 | `0x140aaa910` | `ChromaSDK::ChromaManagerDummy::OnKeySkill` | - |
 | 8 | `0x140aaaa30` | `ChromaSDK::ChromaManagerDummy::ResetKeys` | - |
-| 9 | `0x140aaab00` | `ChromaSDK::ChromaManagerDummy::RefreshKeys` | - |
+| 9 | `0x140aaab00` | `ChromaSDK::ChromaManagerDummy::`<br>`RefreshKeys` | - |
 | 10 | `0x140aaa920` | `ChromaSDK::ChromaManagerDummy::SetState` | - |
 | 11 | `0x140aaaab0` | `ChromaSDK::ChromaManagerDummy::GetState` | - |
 | 12 | `0x140aaaae0` | `ChromaSDK::ChromaManagerDummy::Pause` | - |
 | 13 | `0x140aaab30` | `ChromaSDK::ChromaManagerDummy::Resume` | - |
-| 14 | `0x140aaaaf0` | `ChromaSDK::ChromaManagerDummy::SetColorMode` | - |
+| 14 | `0x140aaaaf0` | `ChromaSDK::ChromaManagerDummy::`<br>`SetColorMode` | - |
 | 15 | `0x140aaaad0` | `ChromaSDK::ChromaManagerDummy::GetColor` | - |
-| 16 | `0x140aaaa50` | `ChromaSDK::ChromaManagerDummy::SetCooldown` | - |
-| 17 | `0x140aaaa40` | `ChromaSDK::ChromaManagerDummy::ResetCooldown` | - |
-| 18 | `0x140aaa950` | `ChromaSDK::ChromaManagerDummy::CreateEffect` | - |
-| 19 | `0x140aaa930` | `ChromaSDK::ChromaManagerDummy::CreateChromaLinkEffect` | - |
-| 20 | `0x140aaa970` | `ChromaSDK::ChromaManagerDummy::CreateHeadsetEffect` | - |
-| 21 | `0x140aaa990` | `ChromaSDK::ChromaManagerDummy::CreateKeyboardEffect` | - |
-| 22 | `0x140aaa9b0` | `ChromaSDK::ChromaManagerDummy::CreateKeypadEffect` | - |
-| 23 | `0x140aaa9d0` | `ChromaSDK::ChromaManagerDummy::CreateMouseEffect` | - |
-| 24 | `0x140aaa9f0` | `ChromaSDK::ChromaManagerDummy::CreateMousepadEffect` | - |
+| 16 | `0x140aaaa50` | `ChromaSDK::ChromaManagerDummy::`<br>`SetCooldown` | - |
+| 17 | `0x140aaaa40` | `ChromaSDK::ChromaManagerDummy::`<br>`ResetCooldown` | - |
+| 18 | `0x140aaa950` | `ChromaSDK::ChromaManagerDummy::`<br>`CreateEffect` | - |
+| 19 | `0x140aaa930` | `ChromaSDK::ChromaManagerDummy::`<br>`CreateChromaLinkEffect` | - |
+| 20 | `0x140aaa970` | `ChromaSDK::ChromaManagerDummy::`<br>`CreateHeadsetEffect` | - |
+| 21 | `0x140aaa990` | `ChromaSDK::ChromaManagerDummy::`<br>`CreateKeyboardEffect` | - |
+| 22 | `0x140aaa9b0` | `ChromaSDK::ChromaManagerDummy::`<br>`CreateKeypadEffect` | - |
+| 23 | `0x140aaa9d0` | `ChromaSDK::ChromaManagerDummy::`<br>`CreateMouseEffect` | - |
+| 24 | `0x140aaa9f0` | `ChromaSDK::ChromaManagerDummy::`<br>`CreateMousepadEffect` | - |
 | 25 | `0x140aaaa20` | `ChromaSDK::ChromaManagerDummy::SetEffect` | - |
-| 26 | `0x140aaaa10` | `ChromaSDK::ChromaManagerDummy::DeleteEffect` | - |
+| 26 | `0x140aaaa10` | `ChromaSDK::ChromaManagerDummy::`<br>`DeleteEffect` | - |
 | 27 | `0x140aaab20` | `ChromaSDK::ChromaManagerDummy::PlayEffect` | - |
-| 28 | `0x140aaaa70` | `ChromaSDK::ChromaManagerDummy::RemoveEffect` | - |
+| 28 | `0x140aaaa70` | `ChromaSDK::ChromaManagerDummy::`<br>`RemoveEffect` | - |
 
 Vftable symbol(s): `??_7ChromaManagerDummy@ChromaSDK@@6B@`
 
@@ -1123,7 +1123,7 @@ RTTI `ChromaManagerImpl` · TD `0x143a6bbc8` · 2 RTTI vftables, 61 slots · fla
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `UIStatusEventListener` | 0 | -1 | 0 | 0 | 64 | yes |
-| 2 | `ChromaSDK::IChromaManager` | 8 | -1 | 0 | 0 | 64 | - |
+| 2 | `ChromaSDK::`<br>`IChromaManager` | 8 | -1 | 0 | 0 | 64 | - |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
@@ -1146,10 +1146,10 @@ RTTI `ChromaManagerImpl` · TD `0x143a6bbc8` · 2 RTTI vftables, 61 slots · fla
 | +0x88 | `uintptr_t` | `m_hThread` |  |
 | +0x90 | `ChromaEffectBase*` | `m_effects[STATE_COUNT]` |  |
 | +0xf0 | `ChromaLinkEffect` | `m_linkEffect` |  |
-| +0x110 | `std::vector<RZEFFECTID>` | `m_reservedDeletes` |  |
+| +0x110 | `std::vector<`<br>`RZEFFECTID>` | `m_reservedDeletes` |  |
 | +0x128 | `int` | `m_keySkills[KEY_SKILL_COUNT]` |  |
-| +0x370 | `std::map<int, Keyboard::`<br>`RZKEY>` | `m_keyboardKeys` | DirectInput key -> key |
-| +0x380 | `std::map<EChromaSDKMouseLED,`<br>`Mouse::RZLED2>` | `m_mouseLeds` |  |
+| +0x370 | `std::map<int,`<br>`Keyboard::RZKEY>` | `m_keyboardKeys` | DirectInput key -> key |
+| +0x380 | `std::map<`<br>`EChromaSDKMouseLED,`<br>`Mouse::RZLED2>` | `m_mouseLeds` |  |
 | +0x390 | `bool` | `m_bPaused` |  |
 | +0x391 | `bool` | `m_bKeyLock` |  |
 | +0x398 | `ChromaColorTable*` | `m_pColorTable` |  |
@@ -1157,37 +1157,37 @@ RTTI `ChromaManagerImpl` · TD `0x143a6bbc8` · 2 RTTI vftables, 61 slots · fla
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~ChromaManagerImpl` | `0x140a9b9f0` | `virtual ~ChromaManagerImpl()` |
-| 1 | own | `vfunc_oa0_3` | `0x140a9bc10` | `virtual void vfunc_oa0_3(int nHp, int`<br>`nMaxHp)` |
-| 2 | own | `vfunc_oa0_4` | `0x140a9bc70` | `virtual void vfunc_oa0_4(int nSp, int`<br>`nMaxSp)` |
-| 3 | own | `vfunc_oa0_9` | `0x140a9bcd0` | `virtual void vfunc_oa0_9(unsigned`<br>`short nFieldType)` |
-| 4 | own | `Initialize` | `0x140a9c8d0` | `virtual bool Initialize()` |
-| 5 | own | `Finalize` | `0x140a9cee0` | `virtual void Finalize()` |
-| 6 | own | `GetKeyboardKey` | `0x140a9bf30` | `virtual int GetKeyboardKey(int nKey)` |
-| 7 | own | `DeleteReservedEffects` | `0x140a9bfb0` | `virtual void DeleteReservedEffects()` |
-| 8 | own | `ReserveDeleteEffect` | `0x140a9c070` | `virtual void ReserveDeleteEffect(`<br>`RZEFFECTID effectId)` |
-| 9 | own | `OnKeyName` | `0x140a9c140` | `virtual void OnKeyName(const CStringW&`<br>`strName)` |
-| 10 | own | `OnKeySkill` | `0x140a9c0b0` | `virtual void OnKeySkill(int nSkill,`<br>`bool bKeep)` |
-| 11 | own | `ResetKeys` | `0x140a9c1a0` | `virtual void ResetKeys(bool bForce)` |
-| 12 | own | `RefreshKeys` | `0x140a9c210` | `virtual void RefreshKeys()` |
-| 13 | own | `SetState` | `0x140a9ba90` | `virtual void SetState(int nState)` |
+| 0 | own | `~ChromaManagerImpl` | `0x140a9b9f0` | `virtual`<br>`~ChromaManagerImpl()` |
+| 1 | own | `vfunc_oa0_3` | `0x140a9bc10` | `virtual void`<br>`vfunc_oa0_3(int nHp,`<br>`int nMaxHp)` |
+| 2 | own | `vfunc_oa0_4` | `0x140a9bc70` | `virtual void`<br>`vfunc_oa0_4(int nSp,`<br>`int nMaxSp)` |
+| 3 | own | `vfunc_oa0_9` | `0x140a9bcd0` | `virtual void`<br>`vfunc_oa0_9(unsigned`<br>`short nFieldType)` |
+| 4 | own | `Initialize` | `0x140a9c8d0` | `virtual bool`<br>`Initialize()` |
+| 5 | own | `Finalize` | `0x140a9cee0` | `virtual void Finalize(`<br>`)` |
+| 6 | own | `GetKeyboardKey` | `0x140a9bf30` | `virtual int`<br>`GetKeyboardKey(int`<br>`nKey)` |
+| 7 | own | `DeleteReservedEffects` | `0x140a9bfb0` | `virtual void`<br>`DeleteReservedEffects(`<br>`)` |
+| 8 | own | `ReserveDeleteEffect` | `0x140a9c070` | `virtual void`<br>`ReserveDeleteEffect(`<br>`RZEFFECTID effectId)` |
+| 9 | own | `OnKeyName` | `0x140a9c140` | `virtual void`<br>`OnKeyName(const`<br>`CStringW& strName)` |
+| 10 | own | `OnKeySkill` | `0x140a9c0b0` | `virtual void`<br>`OnKeySkill(int`<br>`nSkill, bool bKeep)` |
+| 11 | own | `ResetKeys` | `0x140a9c1a0` | `virtual void`<br>`ResetKeys(bool`<br>`bForce)` |
+| 12 | own | `RefreshKeys` | `0x140a9c210` | `virtual void`<br>`RefreshKeys()` |
+| 13 | own | `SetState` | `0x140a9ba90` | `virtual void SetState(`<br>`int nState)` |
 | 14 | own | `Pause` | `0x140a9bde0` | `virtual void Pause()` |
-| 15 | own | `Resume` | `0x140a9be00` | `virtual void Resume()` |
-| 16 | own | `SetColorMode` | `0x140a9c260` | `virtual void SetColorMode(int nMode)` |
-| 17 | own | `GetColor` | `0x140a9c380` | `virtual COLORREF GetColor(int nIndex)` |
-| 18 | own | `SetCooldown` | `0x140a9bd20` | `virtual void SetCooldown(int nSlot,`<br>`int a2, __int64 a3, float fTime)` |
-| 19 | own | `ResetCooldown` | `0x140a9bd90` | `virtual void ResetCooldown(int nSlot)` |
-| 20 | own | `CreateEffect` | `0x140a9c430` | `virtual RZRESULT CreateEffect(`<br>`RZDEVICEID DeviceId, ChromaSDK::`<br>`EFFECT_TYPE Effect, PRZPARAM pParam,`<br>`RZEFFECTID* pEffectId)` |
-| 21 | own | `CreateChromaLinkEffect` | `0x140a9c4a0` | `virtual RZRESULT`<br>`CreateChromaLinkEffect(int Effect,`<br>`PRZPARAM pParam, RZEFFECTID*`<br>`pEffectId)` |
-| 22 | own | `CreateHeadsetEffect` | `0x140a9c4f0` | `virtual RZRESULT CreateHeadsetEffect(`<br>`int Effect, PRZPARAM pParam,`<br>`RZEFFECTID* pEffectId)` |
-| 23 | own | `CreateKeyboardEffect` | `0x140a9c540` | `virtual RZRESULT CreateKeyboardEffect(`<br>`int Effect, PRZPARAM pParam,`<br>`RZEFFECTID* pEffectId)` |
-| 24 | own | `CreateKeypadEffect` | `0x140a9c590` | `virtual RZRESULT CreateKeypadEffect(`<br>`int Effect, PRZPARAM pParam,`<br>`RZEFFECTID* pEffectId)` |
-| 25 | own | `CreateMouseEffect` | `0x140a9c5e0` | `virtual RZRESULT CreateMouseEffect(int`<br>`Effect, PRZPARAM pParam, RZEFFECTID*`<br>`pEffectId)` |
-| 26 | own | `CreateMousepadEffect` | `0x140a9c630` | `virtual RZRESULT CreateMousepadEffect(`<br>`int Effect, PRZPARAM pParam,`<br>`RZEFFECTID* pEffectId)` |
-| 27 | own | `SetEffect` | `0x140a9c680` | `virtual RZRESULT SetEffect(RZEFFECTID`<br>`EffectId)` |
-| 28 | own | `DeleteEffect` | `0x140a9c6e0` | `virtual RZRESULT DeleteEffect(`<br>`RZEFFECTID EffectId)` |
-| 29 | own | `PlayEffect` | `0x140a9e9e0` | `virtual RZRESULT PlayEffect(RZEFFECTID`<br>`EffectId)` |
-| 30 | own | `RemoveEffect` | `0x140a9ea40` | `virtual RZRESULT RemoveEffect(`<br>`RZEFFECTID EffectId)` |
+| 15 | own | `Resume` | `0x140a9be00` | `virtual void Resume(`<br>`)` |
+| 16 | own | `SetColorMode` | `0x140a9c260` | `virtual void`<br>`SetColorMode(int`<br>`nMode)` |
+| 17 | own | `GetColor` | `0x140a9c380` | `virtual COLORREF`<br>`GetColor(int nIndex)` |
+| 18 | own | `SetCooldown` | `0x140a9bd20` | `virtual void`<br>`SetCooldown(int`<br>`nSlot, int a2, __int64`<br>`a3, float fTime)` |
+| 19 | own | `ResetCooldown` | `0x140a9bd90` | `virtual void`<br>`ResetCooldown(int`<br>`nSlot)` |
+| 20 | own | `CreateEffect` | `0x140a9c430` | `virtual RZRESULT`<br>`CreateEffect(`<br>`RZDEVICEID DeviceId,`<br>`ChromaSDK::`<br>`EFFECT_TYPE Effect,`<br>`PRZPARAM pParam,`<br>`RZEFFECTID* pEffectId)` |
+| 21 | own | `CreateChromaLinkEffect` | `0x140a9c4a0` | `virtual RZRESULT`<br>`CreateChromaLinkEffect(`<br>`int Effect, PRZPARAM`<br>`pParam, RZEFFECTID*`<br>`pEffectId)` |
+| 22 | own | `CreateHeadsetEffect` | `0x140a9c4f0` | `virtual RZRESULT`<br>`CreateHeadsetEffect(`<br>`int Effect, PRZPARAM`<br>`pParam, RZEFFECTID*`<br>`pEffectId)` |
+| 23 | own | `CreateKeyboardEffect` | `0x140a9c540` | `virtual RZRESULT`<br>`CreateKeyboardEffect(`<br>`int Effect, PRZPARAM`<br>`pParam, RZEFFECTID*`<br>`pEffectId)` |
+| 24 | own | `CreateKeypadEffect` | `0x140a9c590` | `virtual RZRESULT`<br>`CreateKeypadEffect(`<br>`int Effect, PRZPARAM`<br>`pParam, RZEFFECTID*`<br>`pEffectId)` |
+| 25 | own | `CreateMouseEffect` | `0x140a9c5e0` | `virtual RZRESULT`<br>`CreateMouseEffect(`<br>`int Effect, PRZPARAM`<br>`pParam, RZEFFECTID*`<br>`pEffectId)` |
+| 26 | own | `CreateMousepadEffect` | `0x140a9c630` | `virtual RZRESULT`<br>`CreateMousepadEffect(`<br>`int Effect, PRZPARAM`<br>`pParam, RZEFFECTID*`<br>`pEffectId)` |
+| 27 | own | `SetEffect` | `0x140a9c680` | `virtual RZRESULT`<br>`SetEffect(RZEFFECTID`<br>`EffectId)` |
+| 28 | own | `DeleteEffect` | `0x140a9c6e0` | `virtual RZRESULT`<br>`DeleteEffect(`<br>`RZEFFECTID EffectId)` |
+| 29 | own | `PlayEffect` | `0x140a9e9e0` | `virtual RZRESULT`<br>`PlayEffect(RZEFFECTID`<br>`EffectId)` |
+| 30 | own | `RemoveEffect` | `0x140a9ea40` | `virtual RZRESULT`<br>`RemoveEffect(`<br>`RZEFFECTID EffectId)` |
 
 ### Vftable `0x142dcf918` · subobject +0x0 · 32 slots
 
@@ -1237,9 +1237,9 @@ COL `0x14325bfb0` · cdOffset 0
 | 0 | `0x140aa6bec` | `ChromaManagerImpl::ChromaSDK::~ChromaSDK` | - |
 | 1 | `0x140a9c8d0` | `ChromaSDK::ChromaManagerImpl::Initialize` | yes |
 | 2 | `0x140a9cee0` | `ChromaSDK::ChromaManagerImpl::Finalize` | yes |
-| 3 | `0x140a9bf30` | `ChromaSDK::ChromaManagerImpl::GetKeyboardKey` | yes |
-| 4 | `0x140a9bfb0` | `ChromaSDK::ChromaManagerImpl::DeleteReservedEffects` | yes |
-| 5 | `0x140a9c070` | `ChromaSDK::ChromaManagerImpl::ReserveDeleteEffect` | yes |
+| 3 | `0x140a9bf30` | `ChromaSDK::ChromaManagerImpl::`<br>`GetKeyboardKey` | yes |
+| 4 | `0x140a9bfb0` | `ChromaSDK::ChromaManagerImpl::`<br>`DeleteReservedEffects` | yes |
+| 5 | `0x140a9c070` | `ChromaSDK::ChromaManagerImpl::`<br>`ReserveDeleteEffect` | yes |
 | 6 | `0x140a9c140` | `ChromaSDK::ChromaManagerImpl::OnKeyName` | yes |
 | 7 | `0x140a9c0b0` | `ChromaSDK::ChromaManagerImpl::OnKeySkill` | yes |
 | 8 | `0x140a9c1a0` | `ChromaSDK::ChromaManagerImpl::ResetKeys` | yes |
@@ -1248,21 +1248,21 @@ COL `0x14325bfb0` · cdOffset 0
 | 11 | `0x140aa6d20` | `ChromaSDK::ChromaManagerImpl::GetState` | - |
 | 12 | `0x140a9bde0` | `ChromaSDK::ChromaManagerImpl::Pause` | yes |
 | 13 | `0x140a9be00` | `ChromaSDK::ChromaManagerImpl::Resume` | yes |
-| 14 | `0x140a9c260` | `ChromaSDK::ChromaManagerImpl::SetColorMode` | yes |
+| 14 | `0x140a9c260` | `ChromaSDK::ChromaManagerImpl::`<br>`SetColorMode` | yes |
 | 15 | `0x140a9c380` | `ChromaSDK::ChromaManagerImpl::GetColor` | yes |
 | 16 | `0x140a9bd20` | `ChromaSDK::ChromaManagerImpl::SetCooldown` | yes |
-| 17 | `0x140a9bd90` | `ChromaSDK::ChromaManagerImpl::ResetCooldown` | yes |
-| 18 | `0x140a9c430` | `ChromaSDK::ChromaManagerImpl::CreateEffect` | yes |
-| 19 | `0x140a9c4a0` | `ChromaSDK::ChromaManagerImpl::CreateChromaLinkEffect` | yes |
-| 20 | `0x140a9c4f0` | `ChromaSDK::ChromaManagerImpl::CreateHeadsetEffect` | yes |
-| 21 | `0x140a9c540` | `ChromaSDK::ChromaManagerImpl::CreateKeyboardEffect` | yes |
-| 22 | `0x140a9c590` | `ChromaSDK::ChromaManagerImpl::CreateKeypadEffect` | yes |
-| 23 | `0x140a9c5e0` | `ChromaSDK::ChromaManagerImpl::CreateMouseEffect` | yes |
-| 24 | `0x140a9c630` | `ChromaSDK::ChromaManagerImpl::CreateMousepadEffect` | yes |
+| 17 | `0x140a9bd90` | `ChromaSDK::ChromaManagerImpl::`<br>`ResetCooldown` | yes |
+| 18 | `0x140a9c430` | `ChromaSDK::ChromaManagerImpl::`<br>`CreateEffect` | yes |
+| 19 | `0x140a9c4a0` | `ChromaSDK::ChromaManagerImpl::`<br>`CreateChromaLinkEffect` | yes |
+| 20 | `0x140a9c4f0` | `ChromaSDK::ChromaManagerImpl::`<br>`CreateHeadsetEffect` | yes |
+| 21 | `0x140a9c540` | `ChromaSDK::ChromaManagerImpl::`<br>`CreateKeyboardEffect` | yes |
+| 22 | `0x140a9c590` | `ChromaSDK::ChromaManagerImpl::`<br>`CreateKeypadEffect` | yes |
+| 23 | `0x140a9c5e0` | `ChromaSDK::ChromaManagerImpl::`<br>`CreateMouseEffect` | yes |
+| 24 | `0x140a9c630` | `ChromaSDK::ChromaManagerImpl::`<br>`CreateMousepadEffect` | yes |
 | 25 | `0x140a9c680` | `ChromaSDK::ChromaManagerImpl::SetEffect` | yes |
-| 26 | `0x140a9c6e0` | `ChromaSDK::ChromaManagerImpl::DeleteEffect` | yes |
+| 26 | `0x140a9c6e0` | `ChromaSDK::ChromaManagerImpl::`<br>`DeleteEffect` | yes |
 | 27 | `0x140a9e9e0` | `ChromaSDK::ChromaManagerImpl::PlayEffect` | yes |
-| 28 | `0x140a9ea40` | `ChromaSDK::ChromaManagerImpl::RemoveEffect` | yes |
+| 28 | `0x140a9ea40` | `ChromaSDK::ChromaManagerImpl::`<br>`RemoveEffect` | yes |
 
 Vftable symbol(s): `??_7ChromaManagerImpl@ChromaSDK@@6BUIStatusEventListener@@@`, `??_7ChromaManagerImpl@ChromaSDK@@6BIChromaManager@1@@`
 
@@ -1278,12 +1278,12 @@ RTTI `CItemLockManager` · TD `0x143a5fb78` · 1 RTTI vftables, 1 slots · flags
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `TSingleton<class CItemLockManager>` | 0 | -1 | 0 | 0 | 64 | yes |
+| 1 | `TSingleton<class`<br>`CItemLockManager>` | 0 | -1 | 0 | 0 | 64 | yes |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x08 | `ATL::CAtlArray<unsigned __int64>` | `m_locked` | item uids in the lock slots (0x12<br>slots) |
-| +0x28 | `ATL::CAtlArray<unsigned __int64>` | `m_pending` | uids already sent for unlocking |
+| +0x08 | `ATL::CAtlArray<unsigned`<br>`__int64>` | `m_locked` | item uids in the lock slots<br>(0x12 slots) |
+| +0x28 | `ATL::CAtlArray<unsigned`<br>`__int64>` | `m_pending` | uids already sent for<br>unlocking |
 | +0x48 | `int` | `m_mode` |  |
 | - | `int` | `m_pad_4c` |  |
 
@@ -1326,11 +1326,11 @@ RTTI `name` · TD `0x143a6c4c0` · 1 RTTI vftables, 1 slots · flags: rtti-vftab
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `TSingleton<class CMouseController>` | 0 | -1 | 0 | 0 | 64 | yes |
+| 1 | `TSingleton<class`<br>`CMouseController>` | 0 | -1 | 0 | 0 | 64 | yes |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x08 | `int` | `m_nMode` | 0 off, 1 idle, 2 moving, 3<br>button held |
+| +0x08 | `int` | `m_nMode` | 0 off, 1 idle, 2<br>moving, 3 button held |
 | +0x0c | `Vector3` | `m_vMove` |  |
 | +0x18 | `Vector3` | `m_vDown` | clicked point |
 | +0x24 | `Vector3` | `m_vDir` |  |
@@ -1340,12 +1340,12 @@ RTTI `name` · TD `0x143a6c4c0` · 1 RTTI vftables, 1 slots · flags: rtti-vftab
 | +0x40 | `Unk_IntervalTimer` | `m_tmHold` |  |
 | +0x48 | `Unk_IntervalTimer` | `m_tmPick` |  |
 | +0x50 | `MS2Ptr<CMouseInteract>` | `m_spCurrent` |  |
-| +0x60 | `ATL::CAtlArray<MS2Ptr<`<br>`CMouseInteract> >` | `m_arrInteract` |  |
+| +0x60 | `ATL::CAtlArray<`<br>`MS2Ptr<CMouseInteract>`<br>`>` | `m_arrInteract` |  |
 | +0x80 | `int` | `m_nIgnoreRelease` |  |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CMouseController` | `0x140ad1d20` | `virtual ~CMouseController()` |
+| 0 | own | `~CMouseController` | `0x140ad1d20` | `virtual`<br>`~CMouseController()` |
 
 ### Vftable `0x142dd4748` · subobject +0x0 · 1 slots
 
@@ -1506,7 +1506,7 @@ TD `0x143a91468` · 1 RTTI vftables, 12 slots · flags: unit-local-view, no-fiel
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMWSAssocSerialKeyEvent` | - | `virtual ~CNMWSAssocSerialKeyEvent()` |
+| 0 | own | `~CNMWSAssocSerialKeyEvent` | - | `virtual`<br>`~CNMWSAssocSerialKeyEvent(`<br>`)` |
 
 ### Vftable `0x142f43098` · subobject +0x0 · 12 slots
 
@@ -1684,7 +1684,7 @@ RTTI `name` · TD `0x143a6ccf0` · 1 RTTI vftables, 1 slots · flags: offsets-in
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CoupleEffectSystem` | `0x140b0e730` | `virtual ~CoupleEffectSystem()` |
+| 0 | own | `~CoupleEffectSystem` | `0x140b0e730` | `virtual`<br>`~CoupleEffectSystem()` |
 
 ### Vftable `0x142dd93e8` · subobject +0x0 · 1 slots
 
@@ -1769,7 +1769,7 @@ COL `0x1432ae118` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x14164cc30` | `cPhysXTriangleMeshWrapper::~cPhysXTriangleMeshWrapper` | - |
+| 0 | `0x14164cc30` | `cPhysXTriangleMeshWrapper::`<br>`~cPhysXTriangleMeshWrapper` | - |
 | 1 | `0x14164ca30` | `cPhysXTriangleMeshWrapper::vfunc_1` | yes |
 | 2 | `0x14164ca60` | `cPhysXTriangleMeshWrapper::vfunc_2` | yes |
 | 3 | `0x14164ca90` | `cPhysXTriangleMeshWrapper::vfunc_3` | yes |
@@ -1809,7 +1809,7 @@ flags: unit-local-view, size-unknown
 | 6 | own | `v6` | - | `virtual void v6()` |
 | 7 | own | `v7` | - | `virtual void v7()` |
 | 8 | own | `v8` | - | `virtual void v8()` |
-| 9 | own | `GetMaxExponent` | - | `virtual CppInteger* GetMaxExponent(CppInteger*`<br>`out) const` |
+| 9 | own | `GetMaxExponent` | - | `virtual CppInteger*`<br>`GetMaxExponent(CppInteger* out)`<br>`const` |
 
 ## CppAssignHelper
 
@@ -1926,10 +1926,10 @@ flags: unit-local-view, size-unknown, offsets-incomplete
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `GetAbstractGroupParameters` | - | `virtual CppAbstractGroupParams*`<br>`GetAbstractGroupParameters()` |
+| 0 | own | `GetAbstractGroupParameters` | - | `virtual`<br>`CppAbstractGroupParams*`<br>`GetAbstractGroupParameters(`<br>`)` |
 | 1 | own | `v1` | - | `virtual void v1()` |
 | 2 | own | `v2` | - | `virtual void v2()` |
-| 3 | own | `SetPrivateExponent` | - | `virtual void SetPrivateExponent(const`<br>`CppInteger* x)` |
+| 3 | own | `SetPrivateExponent` | - | `virtual void`<br>`SetPrivateExponent(`<br>`const CppInteger* x)` |
 
 ## CppNameValuePairs
 
@@ -1940,7 +1940,7 @@ flags: unit-local-view, size-unknown
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `v0` | - | `virtual void v0()` |
-| 1 | own | `GetVoidValue` | - | `virtual bool GetVoidValue(const char* name, const`<br>`std::type_info& valueType, void* pValue) const` |
+| 1 | own | `GetVoidValue` | - | `virtual bool GetVoidValue(const`<br>`char* name, const std::type_info&`<br>`valueType, void* pValue) const` |
 
 ## CppOneBlock
 
@@ -2047,11 +2047,11 @@ RTTI `CPremiumProductLimitInfo` · TD `0x143a55580` · 1 RTTI vftables, 1 slots 
 | +0x18 | `CLockCriticalSection` | `m_lock` |  |
 | +0x48 | `int` | `m_nProductId` |  |
 | +0x4c | `int` | `m_nTotal` |  |
-| +0x50 | `ATL::CAtlList<MS2Ptr<CUserLimitHistory> >` | `m_list` |  |
+| +0x50 | `ATL::CAtlList<MS2Ptr<CUserLimitHistory>`<br>`>` | `m_list` |  |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CPremiumProductLimitInfo` | `0x140269970` | `virtual ~CPremiumProductLimitInfo()` |
+| 0 | own | `~CPremiumProductLimitInfo` | `0x140269970` | `virtual`<br>`~CPremiumProductLimitInfo(`<br>`)` |
 
 ### Vftable `0x142d15ad0` · subobject +0x0 · 1 slots
 
@@ -2091,13 +2091,13 @@ RTTI `CPVPCameraMode` · TD `0x143a94370` · 1 RTTI vftables, 40 slots · flags:
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CPVPCameraMode` | `0x1416c4ee0` | `virtual ~CPVPCameraMode()` |
-| 6 | own | `vfunc_6` | - | `virtual void vfunc_6(int n)` |
-| 8 | own | `vfunc_8` | - | `virtual void vfunc_8(double fTime)` |
-| 24 | own | `vfunc_24` | - | `virtual void vfunc_24(Unk_CameraTargetEntity*`<br>`p, int n)` |
+| 0 | own | `~CPVPCameraMode` | `0x1416c4ee0` | `virtual ~CPVPCameraMode(`<br>`)` |
+| 6 | own | `vfunc_6` | - | `virtual void vfunc_6(int`<br>`n)` |
+| 8 | own | `vfunc_8` | - | `virtual void vfunc_8(`<br>`double fTime)` |
+| 24 | own | `vfunc_24` | - | `virtual void vfunc_24(`<br>`Unk_CameraTargetEntity*`<br>`p, int n)` |
 | 27 | own | `vfunc_27` | - | `virtual float vfunc_27()` |
 | 31 | own | `vfunc_31` | - | `virtual BOOL vfunc_31()` |
-| 39 | own | `vfunc_39` | - | `virtual void vfunc_39(double fTime)` |
+| 39 | own | `vfunc_39` | - | `virtual void vfunc_39(`<br>`double fTime)` |
 
 ### Vftable `0x142f54ff0` · subobject +0x0 · 40 slots
 
@@ -2166,7 +2166,7 @@ TD `0x143aa1d00` · flags: unit-local-view, size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `AssignFrom` | - | `virtual void AssignFrom(const NameValuePairs& source)` |
+| 0 | own | `AssignFrom` | - | `virtual void AssignFrom(const`<br>`NameValuePairs& source)` |
 
 ## CryptoPP::PolynomialMod2
 
@@ -2203,13 +2203,13 @@ RTTI `CStreamCryptor` · TD `0x143a916d8` · 1 RTTI vftables, 7 slots · 7 recov
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CStreamCryptor` | `0x1415f9310` | `virtual ~CStreamCryptor()` |
-| 1 | own | `vfunc_1` | - | `virtual void vfunc_1() = 0` |
-| 2 | own | `vfunc_2` | - | `virtual void vfunc_2() = 0` |
-| 3 | own | `vfunc_3` | - | `virtual void vfunc_3() = 0` |
-| 4 | own | `vfunc_4` | - | `virtual void vfunc_4() = 0` |
-| 5 | own | `vfunc_5` | - | `virtual void vfunc_5() = 0` |
-| 6 | own | `vfunc_6` | - | `virtual void vfunc_6() = 0` |
+| 0 | own | `~CStreamCryptor` | `0x1415f9310` | `virtual ~CStreamCryptor(`<br>`)` |
+| 1 | own | `vfunc_1` | - | `virtual void vfunc_1() =`<br>`0` |
+| 2 | own | `vfunc_2` | - | `virtual void vfunc_2() =`<br>`0` |
+| 3 | own | `vfunc_3` | - | `virtual void vfunc_3() =`<br>`0` |
+| 4 | own | `vfunc_4` | - | `virtual void vfunc_4() =`<br>`0` |
+| 5 | own | `vfunc_5` | - | `virtual void vfunc_5() =`<br>`0` |
+| 6 | own | `vfunc_6` | - | `virtual void vfunc_6() =`<br>`0` |
 
 ### Vftable `0x142f435f8` · subobject +0x0 · 7 slots
 
@@ -2243,7 +2243,7 @@ RTTI `CStreamCryptor_v0` · TD `0x143a91700` · 1 RTTI vftables, 7 slots · flag
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CStreamCryptor_v0` | `0x1415f9350` | `virtual ~CStreamCryptor_v0()` |
+| 0 | own | `~CStreamCryptor_v0` | `0x1415f9350` | `virtual`<br>`~CStreamCryptor_v0()` |
 | 1 | own | `vfunc_1` | - | `virtual void vfunc_1()` |
 | 2 | own | `vfunc_2` | - | `virtual void vfunc_2()` |
 | 3 | own | `vfunc_3` | - | `virtual void vfunc_3()` |
@@ -2283,7 +2283,7 @@ RTTI `CStreamCryptor_v1` · TD `0x143a91728` · 1 RTTI vftables, 7 slots · flag
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CStreamCryptor_v1` | `0x1415f9390` | `virtual ~CStreamCryptor_v1()` |
+| 0 | own | `~CStreamCryptor_v1` | `0x1415f9390` | `virtual`<br>`~CStreamCryptor_v1()` |
 | 1 | own | `vfunc_1` | - | `virtual void vfunc_1()` |
 | 2 | own | `vfunc_2` | - | `virtual void vfunc_2()` |
 | 3 | own | `vfunc_3` | - | `virtual void vfunc_3()` |
@@ -2338,7 +2338,7 @@ RTTI `ElapsedTimeUpdate` · TD `0x143a8c3e8` · 1 RTTI vftables, 3 slots · flag
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `TakeSample` | `0x1414bc3a0` | `virtual float TakeSample(float fTime)` |
+| 0 | own | `TakeSample` | `0x1414bc3a0` | `virtual float TakeSample(float`<br>`fTime)` |
 
 ### Vftable `0x142f200a0` · subobject +0x0 · 3 slots
 
@@ -2347,7 +2347,7 @@ COL `0x14329dfe8` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x1414bc560` | `ElapsedTimeUpdate::~ElapsedTimeUpdate` | - |
-| 1 | `0x1414bc680` | `NiVisualTracker::GraphCallbackObject::TakeSample` | - |
+| 1 | `0x1414bc680` | `NiVisualTracker::GraphCallbackObject::`<br>`TakeSample` | - |
 | 2 | `0x1414bc3a0` | `ElapsedTimeUpdate::TakeSample` | yes |
 
 Vftable symbol(s): `??_7ElapsedTimeUpdate@@6B@`
@@ -2390,7 +2390,7 @@ RTTI `FrameEventUpdate` · TD `0x143a8c410` · 1 RTTI vftables, 3 slots · flags
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `TakeSample` | `0x1414bc430` | `virtual float TakeSample(float fTime)` |
+| 0 | own | `TakeSample` | `0x1414bc430` | `virtual float TakeSample(float`<br>`fTime)` |
 
 ### Vftable `0x142f200c0` · subobject +0x0 · 3 slots
 
@@ -2399,7 +2399,7 @@ COL `0x14329e070` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x1414bc5c0` | `FrameEventUpdate::~FrameEventUpdate` | - |
-| 1 | `0x1414bc680` | `NiVisualTracker::GraphCallbackObject::TakeSample` | - |
+| 1 | `0x1414bc680` | `NiVisualTracker::GraphCallbackObject::`<br>`TakeSample` | - |
 | 2 | `0x1414bc430` | `FrameEventUpdate::TakeSample` | yes |
 
 Vftable symbol(s): `??_7FrameEventUpdate@@6B@`
@@ -2429,7 +2429,7 @@ COL `0x1432d14d8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1422f3920` | `GFxMovieHeadUpDisplay::~GFxMovieHeadUpDisplay` | - |
+| 0 | `0x1422f3920` | `GFxMovieHeadUpDisplay::`<br>`~GFxMovieHeadUpDisplay` | - |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
 | 2 | `0x1422f3980` | `GFxMovieHeadUpDisplay::vfunc_2` | - |
 | 3 | `0x1422bd350` | `GFxMovie::vfunc_3` | yes |
@@ -2754,14 +2754,14 @@ RTTI `iFaceVertexMesh` · TD `0x143a927c0` · 1 RTTI vftables, 8 slots · flags:
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~iFaceVertexMesh` | `0x14164b2a0` | `virtual ~iFaceVertexMesh()` |
-| 1 | own | `vfunc_1` | - | `virtual unsigned __int64 vfunc_1() = 0` |
-| 2 | own | `vfunc_2` | - | `virtual unsigned __int64 vfunc_2() = 0` |
-| 3 | own | `vfunc_3` | - | `virtual int vfunc_3(int, int) = 0` |
-| 4 | own | `vfunc_4` | - | `virtual int vfunc_4(int) = 0` |
-| 5 | own | `vfunc_5` | - | `virtual int vfunc_5(int) = 0` |
-| 6 | own | `vfunc_6` | - | `virtual float vfunc_6(int) = 0` |
-| 7 | own | `vfunc_7` | - | `virtual int vfunc_7(int, int) = 0` |
+| 0 | own | `~iFaceVertexMesh` | `0x14164b2a0` | `virtual ~iFaceVertexMesh(`<br>`)` |
+| 1 | own | `vfunc_1` | - | `virtual unsigned __int64`<br>`vfunc_1() = 0` |
+| 2 | own | `vfunc_2` | - | `virtual unsigned __int64`<br>`vfunc_2() = 0` |
+| 3 | own | `vfunc_3` | - | `virtual int vfunc_3(int,`<br>`int) = 0` |
+| 4 | own | `vfunc_4` | - | `virtual int vfunc_4(int)`<br>`= 0` |
+| 5 | own | `vfunc_5` | - | `virtual int vfunc_5(int)`<br>`= 0` |
+| 6 | own | `vfunc_6` | - | `virtual float vfunc_6(`<br>`int) = 0` |
+| 7 | own | `vfunc_7` | - | `virtual int vfunc_7(int,`<br>`int) = 0` |
 
 ### Vftable `0x142f49818` · subobject +0x0 · 8 slots
 
@@ -2834,7 +2834,7 @@ COL `0x143268e98` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140c5e730` | `LapenshardEquipSlotPanel::~LapenshardEquipSlotPanel` | - |
+| 0 | `0x140c5e730` | `LapenshardEquipSlotPanel::`<br>`~LapenshardEquipSlotPanel` | - |
 | 1 | `0x140c5d620` | `LapenshardEquipSlotPanel::vfunc_1` | yes |
 | 2 | `0x140c5d650` | `LapenshardEquipSlotPanel::vfunc_2` | yes |
 | 3 | `0x140c5d680` | `LapenshardEquipSlotPanel::vfunc_3` | yes |
@@ -2872,7 +2872,7 @@ RTTI `LapenshardIngredientItemSlotBagPanel` · TD `0x143a72a20` · 1 RTTI vftabl
 | 3 | own | `vfunc_3` | `0x140c63d40` | `virtual void vfunc_3()` |
 | 4 | own | `vfunc_4` | `0x140c64160` | `virtual void vfunc_4()` |
 | 5 | own | `vfunc_5` | `0x140c64200` | `virtual void vfunc_5(int nEvent)` |
-| 8 | own | `vfunc_8` | `0x140c642b0` | `virtual int vfunc_8(const char* szMethod, const`<br>`Scaleform::GFx::Value* pArgs, unsigned int nArgs)` |
+| 8 | own | `vfunc_8` | `0x140c642b0` | `virtual int vfunc_8(const char*`<br>`szMethod, const Scaleform::GFx::`<br>`Value* pArgs, unsigned int nArgs)` |
 
 ### Vftable `0x142e0d318` · subobject +0x0 · 9 slots
 
@@ -2881,14 +2881,14 @@ COL `0x1432693c0` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x140c6a480` | `LapenshardIngredientItemSlotBagPanel::`<br>`~LapenshardIngredientItemSlotBagPanel` | - |
-| 1 | `0x140c63ce0` | `LapenshardIngredientItemSlotBagPanel::vfunc_1` | yes |
-| 2 | `0x140c63d10` | `LapenshardIngredientItemSlotBagPanel::vfunc_2` | yes |
-| 3 | `0x140c63d40` | `LapenshardIngredientItemSlotBagPanel::vfunc_3` | yes |
-| 4 | `0x140c64160` | `LapenshardIngredientItemSlotBagPanel::vfunc_4` | yes |
-| 5 | `0x140c64200` | `LapenshardIngredientItemSlotBagPanel::vfunc_5` | yes |
+| 1 | `0x140c63ce0` | `LapenshardIngredientItemSlotBagPanel::`<br>`vfunc_1` | yes |
+| 2 | `0x140c63d10` | `LapenshardIngredientItemSlotBagPanel::`<br>`vfunc_2` | yes |
+| 3 | `0x140c63d40` | `LapenshardIngredientItemSlotBagPanel::`<br>`vfunc_3` | yes |
+| 4 | `0x140c64160` | `LapenshardIngredientItemSlotBagPanel::`<br>`vfunc_4` | yes |
+| 5 | `0x140c64200` | `LapenshardIngredientItemSlotBagPanel::`<br>`vfunc_5` | yes |
 | 6 | `0x140c5ed00` | `LapenshardSystemTabPanelBase::vfunc_6` | yes |
 | 7 | `0x140c5ec20` | `LapenshardSystemTabPanelBase::vfunc_7` | yes |
-| 8 | `0x140c642b0` | `LapenshardIngredientItemSlotBagPanel::vfunc_8` | yes |
+| 8 | `0x140c642b0` | `LapenshardIngredientItemSlotBagPanel::`<br>`vfunc_8` | yes |
 
 Vftable symbol(s): `??_7LapenshardIngredientItemSlotBagPanel@@6B@`
 
@@ -2924,7 +2924,7 @@ COL `0x143268e10` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140c5e770` | `LapenshardItemSlotBagPanel::~LapenshardItemSlotBagPanel` | - |
+| 0 | `0x140c5e770` | `LapenshardItemSlotBagPanel::`<br>`~LapenshardItemSlotBagPanel` | - |
 | 1 | `0x140c5d290` | `LapenshardItemSlotBagPanel::vfunc_1` | yes |
 | 2 | `0x140c5d2c0` | `LapenshardItemSlotBagPanel::vfunc_2` | yes |
 | 3 | `0x140c5d2f0` | `LapenshardItemSlotBagPanel::vfunc_3` | yes |
@@ -2962,7 +2962,7 @@ RTTI `LapenshardSourceItemSlotBagPanel` · TD `0x143a729e8` · 1 RTTI vftables, 
 | 3 | own | `vfunc_3` | `0x140c637e0` | `virtual void vfunc_3()` |
 | 4 | own | `vfunc_4` | `0x140c63a00` | `virtual void vfunc_4()` |
 | 5 | own | `vfunc_5` | `0x140c63a70` | `virtual void vfunc_5(int nEvent)` |
-| 8 | own | `vfunc_8` | `0x140c63ad0` | `virtual int vfunc_8(const char* szMethod, const`<br>`Scaleform::GFx::Value* pArgs, unsigned int nArgs)` |
+| 8 | own | `vfunc_8` | `0x140c63ad0` | `virtual int vfunc_8(const char*`<br>`szMethod, const Scaleform::GFx::`<br>`Value* pArgs, unsigned int nArgs)` |
 
 ### Vftable `0x142e0d2c8` · subobject +0x0 · 9 slots
 
@@ -2996,18 +2996,18 @@ RTTI `LapenshardSystemTabContents` · TD `0x143a725c8` · 1 RTTI vftables, 12 sl
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~LapenshardSystemTabContents` | `0x140c5e5f0` | `virtual`<br>`~LapenshardSystemTabContents()` |
-| 1 | own | `vfunc_1` | `0x140c5ec30` | `virtual void vfunc_1()` |
-| 2 | own | `vfunc_2` | `0x140c5ed50` | `virtual void vfunc_2(int nEvent)` |
-| 3 | own | `vfunc_3` | - | `virtual void vfunc_3(MS2Ptr<`<br>`ASUIComponent> ui) = 0` |
-| 4 | own | `vfunc_4` | `0x140c5ec90` | `virtual void vfunc_4()` |
-| 5 | own | `vfunc_5` | `0x140c5ed30` | `virtual void vfunc_5(void* a1,`<br>`void* a2, void* a3)` |
-| 6 | own | `vfunc_6` | `0x140c5ec50` | `virtual int vfunc_6(const char*`<br>`szMethod, const Scaleform::GFx::`<br>`Value* pArgs, unsigned int`<br>`nArgs)` |
-| 7 | own | `vfunc_7` | `0x140c5ecb0` | `virtual void vfunc_7(void* a1,`<br>`TPtr<Unk_UISwfEntity_25> a2,`<br>`void* a3, void* a4)` |
-| 8 | own | `vfunc_8` | - | `virtual int vfunc_8() = 0` |
-| 9 | own | `vfunc_9` | `0x140c5ece0` | `virtual void vfunc_9(CInPacket&`<br>`packet)` |
-| 10 | own | `vfunc_10` | `0x140c5ecf0` | `virtual void vfunc_10(void* a1,`<br>`bool b)` |
-| 11 | own | `vfunc_11` | `0x140c608f0` | `virtual class MyPC* vfunc_11()` |
+| 0 | own | `~LapenshardSystemTabContents` | `0x140c5e5f0` | `virtual`<br>`~LapenshardSystemTabContents(`<br>`)` |
+| 1 | own | `vfunc_1` | `0x140c5ec30` | `virtual void vfunc_1(`<br>`)` |
+| 2 | own | `vfunc_2` | `0x140c5ed50` | `virtual void vfunc_2(`<br>`int nEvent)` |
+| 3 | own | `vfunc_3` | - | `virtual void vfunc_3(`<br>`MS2Ptr<ASUIComponent>`<br>`ui) = 0` |
+| 4 | own | `vfunc_4` | `0x140c5ec90` | `virtual void vfunc_4(`<br>`)` |
+| 5 | own | `vfunc_5` | `0x140c5ed30` | `virtual void vfunc_5(`<br>`void* a1, void* a2,`<br>`void* a3)` |
+| 6 | own | `vfunc_6` | `0x140c5ec50` | `virtual int vfunc_6(`<br>`const char* szMethod,`<br>`const Scaleform::`<br>`GFx::Value* pArgs,`<br>`unsigned int nArgs)` |
+| 7 | own | `vfunc_7` | `0x140c5ecb0` | `virtual void vfunc_7(`<br>`void* a1, TPtr<`<br>`Unk_UISwfEntity_25>`<br>`a2, void* a3, void* a4)` |
+| 8 | own | `vfunc_8` | - | `virtual int vfunc_8(`<br>`) = 0` |
+| 9 | own | `vfunc_9` | `0x140c5ece0` | `virtual void vfunc_9(`<br>`CInPacket& packet)` |
+| 10 | own | `vfunc_10` | `0x140c5ecf0` | `virtual void vfunc_10(`<br>`void* a1, bool b)` |
+| 11 | own | `vfunc_11` | `0x140c608f0` | `virtual class MyPC*`<br>`vfunc_11()` |
 
 ### Vftable `0x142e0b6f8` · subobject +0x0 · 12 slots
 
@@ -3015,7 +3015,7 @@ COL `0x143268c88` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140c5e7b0` | `LapenshardSystemTabContents::~LapenshardSystemTabContents` | yes |
+| 0 | `0x140c5e7b0` | `LapenshardSystemTabContents::`<br>`~LapenshardSystemTabContents` | yes |
 | 1 | `0x140c5ec30` | `LapenshardSystemTabContents::vfunc_1` | yes |
 | 2 | `0x140c5ed50` | `LapenshardSystemTabContents::vfunc_2` | yes |
 | 3 | `0x14280ef52` | `Unk_CMISAnchorSvc::DecRefCount` | - |
@@ -3048,15 +3048,15 @@ RTTI `LapenshardSystemTabPanelBase` · TD `0x143a72600` · 1 RTTI vftables, 9 sl
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~LapenshardSystemTabPanelBase` | `0x140c5e620` | `virtual`<br>`~LapenshardSystemTabPanelBase()` |
-| 1 | own | `vfunc_1` | `0x140c5ec40` | `virtual void vfunc_1()` |
-| 2 | own | `vfunc_2` | `0x140c5eca0` | `virtual void vfunc_2()` |
-| 3 | own | `vfunc_3` | `0x140c5e900` | `virtual void vfunc_3()` |
-| 4 | own | `vfunc_4` | `0x140c5e8f0` | `virtual void vfunc_4()` |
-| 5 | own | `vfunc_5` | `0x140c5ed60` | `virtual void vfunc_5(int`<br>`nEvent)` |
-| 6 | own | `vfunc_6` | `0x140c5ed00` | `virtual void vfunc_6(MS2Ptr<`<br>`CItem> spA, MS2Ptr<CItem> spB)` |
-| 7 | own | `vfunc_7` | `0x140c5ec20` | `virtual void vfunc_7(int a1)` |
-| 8 | own | `vfunc_8` | `0x140c5ec70` | `virtual int vfunc_8(const char*`<br>`szMethod, const Scaleform::GFx:`<br>`:Value* pArgs, unsigned int`<br>`nArgs)` |
+| 0 | own | `~LapenshardSystemTabPanelBase` | `0x140c5e620` | `virtual`<br>`~LapenshardSystemTabPanelBase(`<br>`)` |
+| 1 | own | `vfunc_1` | `0x140c5ec40` | `virtual void vfunc_1(`<br>`)` |
+| 2 | own | `vfunc_2` | `0x140c5eca0` | `virtual void vfunc_2(`<br>`)` |
+| 3 | own | `vfunc_3` | `0x140c5e900` | `virtual void vfunc_3(`<br>`)` |
+| 4 | own | `vfunc_4` | `0x140c5e8f0` | `virtual void vfunc_4(`<br>`)` |
+| 5 | own | `vfunc_5` | `0x140c5ed60` | `virtual void vfunc_5(`<br>`int nEvent)` |
+| 6 | own | `vfunc_6` | `0x140c5ed00` | `virtual void vfunc_6(`<br>`MS2Ptr<CItem> spA,`<br>`MS2Ptr<CItem> spB)` |
+| 7 | own | `vfunc_7` | `0x140c5ec20` | `virtual void vfunc_7(`<br>`int a1)` |
+| 8 | own | `vfunc_8` | `0x140c5ec70` | `virtual int vfunc_8(`<br>`const char* szMethod,`<br>`const Scaleform::`<br>`GFx::Value* pArgs,`<br>`unsigned int nArgs)` |
 
 ### Vftable `0x142e0b760` · subobject +0x0 · 9 slots
 
@@ -3064,7 +3064,7 @@ COL `0x143268d08` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140c5e7f0` | `LapenshardSystemTabPanelBase::~LapenshardSystemTabPanelBase` | yes |
+| 0 | `0x140c5e7f0` | `LapenshardSystemTabPanelBase::`<br>`~LapenshardSystemTabPanelBase` | yes |
 | 1 | `0x140c5ec40` | `LapenshardSystemTabPanelBase::vfunc_1` | yes |
 | 2 | `0x140c5eca0` | `LapenshardSystemTabPanelBase::vfunc_2` | yes |
 | 3 | `0x140c5e900` | `LapenshardSystemTabPanelBase::vfunc_3` | yes |
@@ -3097,7 +3097,7 @@ RTTI `LapenshardUpgradeSlotPanel` · TD `0x143a72a60` · 1 RTTI vftables, 9 slot
 | +0x40 | `ATL::CAtlArray<CString>` | `m_slotNames` |  |
 | +0x60 | `UILapenshardUpgradeTab*` | `m_pTab` |  |
 | +0x68 | `MS2Ptr<CItem>` | `m_spSource` |  |
-| +0x78 | `ATL::CAtlArray<MS2Ptr<CItem> >` | `m_items` | the ingredient items |
+| +0x78 | `ATL::CAtlArray<MS2Ptr<`<br>`CItem> >` | `m_items` | the ingredient items |
 | +0x98 | `LapenshardKindArray` | `m_kinds` | their kinds |
 | +0xb8 | `MS2Ptr<ASUIComponent>` | `m_body` | "m_body" |
 
@@ -3115,7 +3115,7 @@ COL `0x143269448` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140c6a500` | `LapenshardUpgradeSlotPanel::~LapenshardUpgradeSlotPanel` | - |
+| 0 | `0x140c6a500` | `LapenshardUpgradeSlotPanel::`<br>`~LapenshardUpgradeSlotPanel` | - |
 | 1 | `0x140c64e50` | `LapenshardUpgradeSlotPanel::vfunc_1` | yes |
 | 2 | `0x140c64e80` | `LapenshardUpgradeSlotPanel::vfunc_2` | yes |
 | 3 | `0x140c64eb0` | `LapenshardUpgradeSlotPanel::vfunc_3` | yes |
@@ -3155,7 +3155,7 @@ flags: unit-local-view, size-unknown, offsets-incomplete
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| - | `float m_fLeft, m_fRight, m_fTop, m_fBottom, m_fNear,` | `m_fFar` |  |
+| - | `float m_fLeft, m_fRight, m_fTop, m_fBottom,`<br>`m_fNear,` | `m_fFar` |  |
 | - | `bool` | `m_bOrtho` |  |
 
 ## NiGFxOverlayClick
@@ -3344,8 +3344,8 @@ RTTI `NotifyDebugMode` · TD `0x143a82e20` · 1 RTTI vftables, 2 slots · flags:
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~NotifyDebugMode` | `0x14116df30` | `virtual ~NotifyDebugMode() = default` |
-| 1 | own | `GetTypeName` | `0x140db4c70` | `virtual CStringW GetTypeName()` |
+| 0 | own | `~NotifyDebugMode` | `0x14116df30` | `virtual ~NotifyDebugMode(`<br>`) = default` |
+| 1 | own | `GetTypeName` | `0x140db4c70` | `virtual CStringW`<br>`GetTypeName()` |
 
 ### Vftable `0x142eb4868` · subobject +0x0 · 2 slots
 
@@ -3414,7 +3414,7 @@ flags: unit-local-view, size-unknown, offsets-incomplete
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| - | `int i0, i1, i2, i3, i4, i5, i6, i7, i8, j0, j1,` | `j2` | M (3x3), then t at j0 |
+| - | `int i0, i1, i2, i3, i4, i5, i6, i7, i8,`<br>`j0, j1,` | `j2` | M (3x3), then t at j0 |
 
 ## NxTriangleMeshDesc
 
@@ -3487,7 +3487,7 @@ RTTI `RemakeOptionContext` · TD `0x143a55448` · 1 RTTI vftables, 1 slots · fl
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~RemakeOptionContext` | - | `virtual ~RemakeOptionContext()` |
+| 0 | own | `~RemakeOptionContext` | - | `virtual`<br>`~RemakeOptionContext()` |
 
 ### Vftable `0x142d15a38` · subobject +0x0 · 1 slots
 
@@ -3592,17 +3592,17 @@ RTTI `StateTreeWatering` · TD `0x143a6c550` · 2 RTTI vftables, 38 slots · fla
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~StateTreeWatering` | `0x140ad54c0` | `virtual ~StateTreeWatering()` |
-| 1 | own | `vfunc_1` | `0x140ad5de0` | `virtual int vfunc_1()` |
-| 3 | own | `vfunc_3` | `0x140ad57b0` | `virtual void vfunc_3(double fTime)` |
-| 4 | own | `vfunc_4` | `0x140ad5510` | `virtual void vfunc_4(StateData* pData)` |
-| 5 | own | `vfunc_5` | `0x140ad5830` | `virtual void vfunc_5(int n)` |
-| 6 | own | `vfunc_6` | `0x140ad5be0` | `virtual void vfunc_6()` |
-| 7 | own | `vfunc_7` | `0x140ad5730` | `virtual void vfunc_7(int n)` |
-| 8 | own | `vfunc_8` | `0x140ad58a0` | `virtual void vfunc_8(double fTime)` |
-| 9 | own | `vfunc_9` | `0x140ad5a80` | `virtual void vfunc_9(double fTime)` |
-| 27 | own | `vfunc_27` | `0x140ad5d40` | `virtual MS2Ptr<StateData> vfunc_27()` |
-| 0 | listener | `OnCastingFinished` | `0x140ad5c30` | `virtual void OnCastingFinished()` |
+| 0 | own | `~StateTreeWatering` | `0x140ad54c0` | `virtual`<br>`~StateTreeWatering()` |
+| 1 | own | `vfunc_1` | `0x140ad5de0` | `virtual int vfunc_1(`<br>`)` |
+| 3 | own | `vfunc_3` | `0x140ad57b0` | `virtual void vfunc_3(`<br>`double fTime)` |
+| 4 | own | `vfunc_4` | `0x140ad5510` | `virtual void vfunc_4(`<br>`StateData* pData)` |
+| 5 | own | `vfunc_5` | `0x140ad5830` | `virtual void vfunc_5(`<br>`int n)` |
+| 6 | own | `vfunc_6` | `0x140ad5be0` | `virtual void vfunc_6(`<br>`)` |
+| 7 | own | `vfunc_7` | `0x140ad5730` | `virtual void vfunc_7(`<br>`int n)` |
+| 8 | own | `vfunc_8` | `0x140ad58a0` | `virtual void vfunc_8(`<br>`double fTime)` |
+| 9 | own | `vfunc_9` | `0x140ad5a80` | `virtual void vfunc_9(`<br>`double fTime)` |
+| 27 | own | `vfunc_27` | `0x140ad5d40` | `virtual MS2Ptr<`<br>`StateData> vfunc_27(`<br>`)` |
+| 0 | listener | `OnCastingFinished` | `0x140ad5c30` | `virtual void`<br>`OnCastingFinished()` |
 
 ### Vftable `0x142dd4918` · subobject +0x0 · 36 slots
 
@@ -3677,9 +3677,9 @@ RTTI `StateTreeWateringData` · TD `0x143a6c520` · 1 RTTI vftables, 3 slots · 
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~StateTreeWateringData` | `0x140ad52f0` | `virtual ~StateTreeWateringData()` |
-| 1 | own | `vfunc_1` | `0x140ad5330` | `virtual void vfunc_1(Unk_StateDataArg*`<br>`p)` |
-| 2 | own | `vfunc_2` | `0x140ad5380` | `virtual void vfunc_2(Unk_StateDataArg*`<br>`p)` |
+| 0 | own | `~StateTreeWateringData` | `0x140ad52f0` | `virtual`<br>`~StateTreeWateringData(`<br>`)` |
+| 1 | own | `vfunc_1` | `0x140ad5330` | `virtual void vfunc_1(`<br>`Unk_StateDataArg* p)` |
+| 2 | own | `vfunc_2` | `0x140ad5380` | `virtual void vfunc_2(`<br>`Unk_StateDataArg* p)` |
 
 ### Vftable `0x142dd48f8` · subobject +0x0 · 3 slots
 
@@ -3687,7 +3687,7 @@ COL `0x14325d358` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140ad5d00` | `StateTreeWateringData::~StateTreeWateringData` | yes |
+| 0 | `0x140ad5d00` | `StateTreeWateringData::`<br>`~StateTreeWateringData` | yes |
 | 1 | `0x140ad5330` | `StateTreeWateringData::vfunc_1` | yes |
 | 2 | `0x140ad5380` | `StateTreeWateringData::vfunc_2` | yes |
 
@@ -3806,7 +3806,7 @@ TD `0x143a76158` · 3 RTTI vftables, 90 slots · flags: rtti-vftables
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0x1a0 | `Unk_AdEntityMap` | `m_entities` | id -> entity |
-| +0x1d0 | `Unk_AdEntityMap` | `m_pending` | entities waiting for the saved state |
+| +0x1d0 | `Unk_AdEntityMap` | `m_pending` | entities waiting for the<br>saved state |
 | +0x200 | `TiXmlDocument` | `m_xmlLoaded` |  |
 | +0x270 | `TiXmlDocument` | `m_xmlSave` |  |
 | +0x2e0 | `TiXmlDocument` | `m_xmlAccountLoaded` |  |
@@ -3819,15 +3819,15 @@ TD `0x143a76158` · 3 RTTI vftables, 90 slots · flags: rtti-vftables
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIAdPushDialog` | `0x140e3f140` | `virtual ~UIAdPushDialog()` |
-| 1 | own | `GetTypeName` | - | `virtual CString GetTypeName()` |
-| 2 | own | `OnLoadComplete` | - | `virtual void OnLoadComplete()` |
+| 0 | own | `~UIAdPushDialog` | `0x140e3f140` | `virtual ~UIAdPushDialog(`<br>`)` |
+| 1 | own | `GetTypeName` | - | `virtual CString`<br>`GetTypeName()` |
+| 2 | own | `OnLoadComplete` | - | `virtual void`<br>`OnLoadComplete()` |
 | 4 | own | `vfunc_4` | - | `virtual int vfunc_4()` |
 | 5 | own | `vfunc_5` | - | `virtual int vfunc_5()` |
 | 26 | own | `vfunc_26` | - | `virtual void vfunc_26()` |
 | 43 | own | `vfunc_43` | - | `virtual void vfunc_43()` |
-| 44 | own | `vfunc_44` | - | `virtual void vfunc_44(int a1, int a2, int a3,`<br>`int* pWidth, int* pHeight)` |
-| 49 | own | `vfunc_49` | - | `virtual void vfunc_49(Scaleform::GFx::Value*`<br>`pValue, ASData* pData)` |
+| 44 | own | `vfunc_44` | - | `virtual void vfunc_44(int`<br>`a1, int a2, int a3, int*`<br>`pWidth, int* pHeight)` |
+| 49 | own | `vfunc_49` | - | `virtual void vfunc_49(`<br>`Scaleform::GFx::Value*`<br>`pValue, ASData* pData)` |
 | 65 | own | `vfunc_65` | - | `virtual int vfunc_65()` |
 | 67 | own | `vfunc_67` | - | `virtual void vfunc_67()` |
 | 72 | own | `vfunc_72` | - | `virtual void vfunc_72()` |
@@ -3967,16 +3967,16 @@ RTTI `UIAdventureLevelExpBar` · TD `0x143a6ed88` · 3 RTTI vftables, 85 slots �
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIAdventureLevelExpBar` | `0x140ba6ba0` | `virtual ~UIAdventureLevelExpBar()` |
-| 1 | own | `GetTypeName` | `0x140ba6c00` | `virtual CString GetTypeName()` |
-| 2 | own | `vfunc_2` | `0x140ba6c50` | `virtual void vfunc_2()` |
-| 3 | own | `vfunc_3` | `0x140ba6c90` | `virtual void vfunc_3()` |
-| 4 | own | `vfunc_oa0_20` | - | `virtual void vfunc_oa0_20(int a1)` |
-| 22 | own | `OnLoadComplete` | `0x140ba72b0` | `virtual void OnLoadComplete()` |
-| 28 | own | `vfunc_28` | `0x140ba7660` | `virtual int vfunc_28(const char*`<br>`szMethod, const Scaleform::GFx::`<br>`Value* pArgs, unsigned int nArgs)` |
-| 41 | own | `vfunc_41` | `0x140ba7710` | `virtual void vfunc_41(const`<br>`Scaleform::GFx::Value& root)` |
-| 43 | own | `vfunc_43` | `0x140ba7360` | `virtual void vfunc_43()` |
-| 45 | own | `vfunc_45` | `0x140ba74a0` | `virtual void vfunc_45(Scaleform::GFx:`<br>`:Value* pRetVal, const CString&`<br>`strMethod, ASData* pArgs)` |
+| 0 | own | `~UIAdventureLevelExpBar` | `0x140ba6ba0` | `virtual`<br>`~UIAdventureLevelExpBar(`<br>`)` |
+| 1 | own | `GetTypeName` | `0x140ba6c00` | `virtual CString`<br>`GetTypeName()` |
+| 2 | own | `vfunc_2` | `0x140ba6c50` | `virtual void vfunc_2(`<br>`)` |
+| 3 | own | `vfunc_3` | `0x140ba6c90` | `virtual void vfunc_3(`<br>`)` |
+| 4 | own | `vfunc_oa0_20` | - | `virtual void`<br>`vfunc_oa0_20(int a1)` |
+| 22 | own | `OnLoadComplete` | `0x140ba72b0` | `virtual void`<br>`OnLoadComplete()` |
+| 28 | own | `vfunc_28` | `0x140ba7660` | `virtual int vfunc_28(`<br>`const char* szMethod,`<br>`const Scaleform::`<br>`GFx::Value* pArgs,`<br>`unsigned int nArgs)` |
+| 41 | own | `vfunc_41` | `0x140ba7710` | `virtual void vfunc_41(`<br>`const Scaleform::`<br>`GFx::Value& root)` |
+| 43 | own | `vfunc_43` | `0x140ba7360` | `virtual void vfunc_43(`<br>`)` |
+| 45 | own | `vfunc_45` | `0x140ba74a0` | `virtual void vfunc_45(`<br>`Scaleform::GFx::`<br>`Value* pRetVal, const`<br>`CString& strMethod,`<br>`ASData* pArgs)` |
 
 ### Vftable `0x142dec000` · subobject +0x0 · 52 slots
 
@@ -3984,7 +3984,7 @@ COL `0x143263890` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140ba7c20` | `UIAdventureLevelExpBar::~UIAdventureLevelExpBar` | yes |
+| 0 | `0x140ba7c20` | `UIAdventureLevelExpBar::`<br>`~UIAdventureLevelExpBar` | yes |
 | 1 | `0x140ba6c00` | `UIAdventureLevelExpBar::GetTypeName` | yes |
 | 2 | `0x140ba6c50` | `UIAdventureLevelExpBar::vfunc_2` | yes |
 | 3 | `0x140ba6c90` | `UIAdventureLevelExpBar::vfunc_3` | yes |
@@ -4051,7 +4051,7 @@ COL `0x143263988` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140ba7c10` | `UIAdventureLevelExpBar::~UIAdventureLevelExpBar` | yes |
+| 0 | `0x140ba7c10` | `UIAdventureLevelExpBar::`<br>`~UIAdventureLevelExpBar` | yes |
 | 1 | `0x141b0cc40` | `UIStatusEventListener::vfunc_oa0_1` | yes |
 | 2 | `0x140aa6d70` | `UIStatusEventListener::vfunc_oa0_2` | yes |
 | 3 | `0x140ba4fc0` | `UIStatusEventListener::vfunc_oa0_3` | - |
@@ -4107,8 +4107,8 @@ RTTI `UIBuffBalloon` · TD `0x143a856b8` · 2 RTTI vftables, 53 slots · flags: 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~UIBuffBalloon` | `0x14128eeb0` | `virtual ~UIBuffBalloon()` |
-| 1 | own | `GetTypeName` | `0x14128eef0` | `virtual CString GetTypeName()` |
-| 22 | own | `OnLoadComplete` | `0x14128ef40` | `virtual void OnLoadComplete()` |
+| 1 | own | `GetTypeName` | `0x14128eef0` | `virtual CString`<br>`GetTypeName()` |
+| 22 | own | `OnLoadComplete` | `0x14128ef40` | `virtual void OnLoadComplete(`<br>`)` |
 
 ### Vftable `0x142ed2020` · subobject +0x0 · 52 slots
 
@@ -4206,10 +4206,10 @@ RTTI `UIChangeJobDialog` · TD `0x143a70050` · 2 RTTI vftables, 85 slots · fla
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIChangeJobDialog` | `0x140bd7eb0` | `virtual ~UIChangeJobDialog()` |
-| 1 | own | `GetTypeName` | `0x140bd7f00` | `virtual CString GetTypeName()` |
-| 22 | own | `OnLoadComplete` | `0x140bd7f50` | `virtual void OnLoadComplete()` |
-| 28 | own | `vfunc_28` | `0x140bd7fa0` | `virtual int vfunc_28(const char* szMethod,`<br>`const Scaleform::GFx::Value* pArgs,`<br>`unsigned int nArgs)` |
+| 0 | own | `~UIChangeJobDialog` | `0x140bd7eb0` | `virtual`<br>`~UIChangeJobDialog()` |
+| 1 | own | `GetTypeName` | `0x140bd7f00` | `virtual CString`<br>`GetTypeName()` |
+| 22 | own | `OnLoadComplete` | `0x140bd7f50` | `virtual void`<br>`OnLoadComplete()` |
+| 28 | own | `vfunc_28` | `0x140bd7fa0` | `virtual int vfunc_28(`<br>`const char* szMethod,`<br>`const Scaleform::GFx:`<br>`:Value* pArgs, unsigned`<br>`int nArgs)` |
 | 48 | own | `vfunc_48` | `0x140bd8b70` | `virtual int vfunc_48()` |
 
 ### Vftable `0x142df3458` · subobject +0x0 · 84 slots
@@ -4335,12 +4335,12 @@ TD `0x143a71568` · 2 RTTI vftables, 85 slots · flags: rtti-vftables
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIHomeSaveSlotDialog` | `0x140fa9f20` | `virtual ~UIHomeSaveSlotDialog()` |
-| 1 | own | `GetTypeName` | - | `virtual CString GetTypeName()` |
-| 22 | own | `OnLoadComplete` | `0x140fa9fb0` | `virtual void OnLoadComplete()` |
-| 28 | own | `vfunc_28` | `0x140faa070` | `virtual int vfunc_28(const char*`<br>`szMethod, const Scaleform::GFx::Value*`<br>`pArgs, unsigned int nArgs)` |
-| 48 | own | `vfunc_48` | `0x140fac7b0` | `virtual int vfunc_48()` |
-| 79 | own | `vfunc_79` | `0x140faa010` | `virtual void vfunc_79(void* p)` |
+| 0 | own | `~UIHomeSaveSlotDialog` | `0x140fa9f20` | `virtual`<br>`~UIHomeSaveSlotDialog(`<br>`)` |
+| 1 | own | `GetTypeName` | - | `virtual CString`<br>`GetTypeName()` |
+| 22 | own | `OnLoadComplete` | `0x140fa9fb0` | `virtual void`<br>`OnLoadComplete()` |
+| 28 | own | `vfunc_28` | `0x140faa070` | `virtual int vfunc_28(`<br>`const char* szMethod,`<br>`const Scaleform::`<br>`GFx::Value* pArgs,`<br>`unsigned int nArgs)` |
+| 48 | own | `vfunc_48` | `0x140fac7b0` | `virtual int vfunc_48(`<br>`)` |
+| 79 | own | `vfunc_79` | `0x140faa010` | `virtual void vfunc_79(`<br>`void* p)` |
 
 ### Vftable `0x142e8d0c0` · subobject +0x0 · 84 slots
 
@@ -4469,13 +4469,13 @@ RTTI `UIHomeSummonDialog` · TD `0x143a84808` · 2 RTTI vftables, 85 slots · fl
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIHomeSummonDialog` | `0x141299700` | `virtual ~UIHomeSummonDialog()` |
-| 1 | own | `GetTypeName` | `0x141299780` | `virtual CString GetTypeName()` |
-| 13 | own | `vfunc_13` | `0x141299af0` | `virtual int vfunc_13()` |
-| 22 | own | `OnLoadComplete` | `0x141299880` | `virtual void OnLoadComplete()` |
-| 26 | own | `vfunc_26` | `0x141299ab0` | `virtual void vfunc_26()` |
-| 43 | own | `vfunc_43` | `0x1412997d0` | `virtual void vfunc_43()` |
-| 0 | IMessageListener | `OnMessage` | `0x141299dd0` | `virtual int OnMessage(`<br>`UISwfEntity* pSender, UIMsg*`<br>`pMsg)` |
+| 0 | own | `~UIHomeSummonDialog` | `0x141299700` | `virtual`<br>`~UIHomeSummonDialog(`<br>`)` |
+| 1 | own | `GetTypeName` | `0x141299780` | `virtual CString`<br>`GetTypeName()` |
+| 13 | own | `vfunc_13` | `0x141299af0` | `virtual int`<br>`vfunc_13()` |
+| 22 | own | `OnLoadComplete` | `0x141299880` | `virtual void`<br>`OnLoadComplete(`<br>`)` |
+| 26 | own | `vfunc_26` | `0x141299ab0` | `virtual void`<br>`vfunc_26()` |
+| 43 | own | `vfunc_43` | `0x1412997d0` | `virtual void`<br>`vfunc_43()` |
+| 0 | IMessageListener | `OnMessage` | `0x141299dd0` | `virtual int`<br>`OnMessage(`<br>`UISwfEntity*`<br>`pSender, UIMsg*`<br>`pMsg)` |
 
 ### Vftable `0x142ed4028` · subobject +0x0 · 84 slots
 
@@ -4605,14 +4605,14 @@ RTTI `UIHouseDemolishDialog` · TD `0x143a82920` · 2 RTTI vftables, 86 slots ·
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIHouseDemolishDialog` | `0x14134fd40` | `virtual ~UIHouseDemolishDialog()` |
-| 1 | own | `GetTypeName` | `0x14134fd80` | `virtual CString GetTypeName()` |
-| 15 | own | `vfunc_15` | `0x141350320` | `virtual void vfunc_15()` |
-| 22 | own | `OnLoadComplete` | `0x1413500a0` | `virtual void OnLoadComplete()` |
-| 26 | own | `vfunc_26` | `0x14134fe70` | `virtual void vfunc_26()` |
-| 43 | own | `vfunc_43` | `0x141350260` | `virtual void vfunc_43()` |
-| 67 | own | `vfunc_67` | `0x141350080` | `virtual void vfunc_67()` |
-| 84 | own | `vfunc_84` | `0x14134fdd0` | `virtual int vfunc_84()` |
+| 0 | own | `~UIHouseDemolishDialog` | `0x14134fd40` | `virtual`<br>`~UIHouseDemolishDialog(`<br>`)` |
+| 1 | own | `GetTypeName` | `0x14134fd80` | `virtual CString`<br>`GetTypeName()` |
+| 15 | own | `vfunc_15` | `0x141350320` | `virtual void vfunc_15(`<br>`)` |
+| 22 | own | `OnLoadComplete` | `0x1413500a0` | `virtual void`<br>`OnLoadComplete()` |
+| 26 | own | `vfunc_26` | `0x14134fe70` | `virtual void vfunc_26(`<br>`)` |
+| 43 | own | `vfunc_43` | `0x141350260` | `virtual void vfunc_43(`<br>`)` |
+| 67 | own | `vfunc_67` | `0x141350080` | `virtual void vfunc_67(`<br>`)` |
+| 84 | own | `vfunc_84` | `0x14134fdd0` | `virtual int vfunc_84(`<br>`)` |
 
 ### Vftable `0x142ef2988` · subobject +0x0 · 85 slots
 
@@ -4620,7 +4620,7 @@ COL `0x143293338` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x141350b70` | `UIHouseDemolishDialog::~UIHouseDemolishDialog` | yes |
+| 0 | `0x141350b70` | `UIHouseDemolishDialog::`<br>`~UIHouseDemolishDialog` | yes |
 | 1 | `0x14134fd80` | `UIHouseDemolishDialog::GetTypeName` | yes |
 | 2 | `0x1422db6c0` | `UISwfEntity::vfunc_2` | - |
 | 3 | `0x1422db6d0` | `UISwfEntity::vfunc_3` | - |
@@ -4737,14 +4737,14 @@ RTTI `IIGuideMovieDialog` · TD `0x143a862f0` · 2 RTTI vftables, 85 slots · fl
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIIGuideMovieDialog` | `0x1412c3b50` | `virtual ~UIIGuideMovieDialog()` |
-| 1 | own | `GetTypeName` | `0x1412c3b90` | `virtual CString GetTypeName()` |
-| 13 | own | `vfunc_13` | `0x1412c3d60` | `virtual int vfunc_13()` |
-| 22 | own | `OnLoadComplete` | `0x1412c3c80` | `virtual void OnLoadComplete()` |
-| 28 | own | `vfunc_28` | `0x1412c3dc0` | `virtual int vfunc_28(const char*`<br>`szMethod, const Scaleform::GFx::Value*`<br>`pArgs, unsigned int nArgs)` |
-| 65 | own | `vfunc_65` | `0x1412c3be0` | `virtual int vfunc_65()` |
-| 67 | own | `vfunc_67` | `0x1412c3c00` | `virtual void vfunc_67()` |
-| 69 | own | `vfunc_69` | `0x1412c3c20` | `virtual void vfunc_69()` |
+| 0 | own | `~UIIGuideMovieDialog` | `0x1412c3b50` | `virtual`<br>`~UIIGuideMovieDialog(`<br>`)` |
+| 1 | own | `GetTypeName` | `0x1412c3b90` | `virtual CString`<br>`GetTypeName()` |
+| 13 | own | `vfunc_13` | `0x1412c3d60` | `virtual int vfunc_13(`<br>`)` |
+| 22 | own | `OnLoadComplete` | `0x1412c3c80` | `virtual void`<br>`OnLoadComplete()` |
+| 28 | own | `vfunc_28` | `0x1412c3dc0` | `virtual int vfunc_28(`<br>`const char* szMethod,`<br>`const Scaleform::`<br>`GFx::Value* pArgs,`<br>`unsigned int nArgs)` |
+| 65 | own | `vfunc_65` | `0x1412c3be0` | `virtual int vfunc_65(`<br>`)` |
+| 67 | own | `vfunc_67` | `0x1412c3c00` | `virtual void vfunc_67(`<br>`)` |
+| 69 | own | `vfunc_69` | `0x1412c3c20` | `virtual void vfunc_69(`<br>`)` |
 
 ### Vftable `0x142edcce8` · subobject +0x0 · 84 slots
 
@@ -4869,12 +4869,12 @@ TD `0x143a72638` · 1 RTTI vftables, 12 slots · flags: rtti-vftables
 |---|---|---|---|---|
 | 1 | own | `vfunc_1` | `0x140c5dd20` | `virtual void vfunc_1()` |
 | 2 | own | `vfunc_2` | `0x140c5dee0` | `virtual void vfunc_2(int nEvent)` |
-| 3 | own | `vfunc_3` | `0x140c5dfd0` | `virtual void vfunc_3(MS2Ptr<ASUIComponent> ui)` |
+| 3 | own | `vfunc_3` | `0x140c5dfd0` | `virtual void vfunc_3(MS2Ptr<`<br>`ASUIComponent> ui)` |
 | 4 | own | `vfunc_4` | `0x140c5de10` | `virtual void vfunc_4()` |
-| 6 | own | `vfunc_6` | `0x140c5e140` | `virtual int vfunc_6(const char* szMethod, const`<br>`Scaleform::GFx::Value* pArgs, unsigned int nArgs)` |
+| 6 | own | `vfunc_6` | `0x140c5e140` | `virtual int vfunc_6(const char*`<br>`szMethod, const Scaleform::GFx:`<br>`:Value* pArgs, unsigned int nArgs)` |
 | 8 | own | `vfunc_8` | `0x140c5e290` | `virtual int vfunc_8()` |
-| 9 | own | `vfunc_9` | `0x140c5e2b0` | `virtual void vfunc_9(CInPacket& packet)` |
-| 10 | own | `vfunc_10` | `0x140c5e370` | `virtual void vfunc_10(void* a1, bool b)` |
+| 9 | own | `vfunc_9` | `0x140c5e2b0` | `virtual void vfunc_9(CInPacket&`<br>`packet)` |
+| 10 | own | `vfunc_10` | `0x140c5e370` | `virtual void vfunc_10(void* a1,`<br>`bool b)` |
 
 ### Vftable `0x142e0b850` · subobject +0x0 · 12 slots
 
@@ -4915,7 +4915,7 @@ TD `0x143a68830` · 3 RTTI vftables, 59 slots · flags: rtti-vftables
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0x78 | `MS2Ptr<Unk_LsBuff>` | `m_spBuff` |  |
-| +0x88 | `int` | `m_nPending` | the buff changed, "open" is due |
+| +0x88 | `int` | `m_nPending` | the buff changed, "open" is<br>due |
 | +0x90 | `CString` | `m_strBind` | the skill slot's bind id |
 | +0x98 | `Unk_IntervalTimer` | `m_tick` |  |
 | +0xa0 | `int` | `m_bImpending` |  |
@@ -4923,15 +4923,15 @@ TD `0x143a68830` · 3 RTTI vftables, 59 slots · flags: rtti-vftables
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UILapenshardShieldBar` | `0x140c5f090` | `virtual ~UILapenshardShieldBar()` |
-| 1 | own | `GetTypeName` | `0x140c5f120` | `virtual CString GetTypeName()` |
-| 3 | own | `vfunc_3` | `0x140c5f5b0` | `virtual void vfunc_3()` |
-| 15 | own | `vfunc_15` | `0x140c5f610` | `virtual void vfunc_15()` |
-| 20 | own | `OnLoadInit` | `0x140c5f170` | `virtual void OnLoadInit()` |
-| 22 | own | `OnLoadComplete` | `0x140c5f1d0` | `virtual void OnLoadComplete()` |
-| 26 | own | `vfunc_26` | `0x140c5f200` | `virtual void vfunc_26()` |
-| 28 | own | `vfunc_28` | `0x140c5f870` | `virtual int vfunc_28(const char*`<br>`szMethod, const Scaleform::GFx::Value*`<br>`pArgs, unsigned int nArgs)` |
-| 43 | own | `vfunc_43` | `0x140c5f2a0` | `virtual void vfunc_43()` |
+| 0 | own | `~UILapenshardShieldBar` | `0x140c5f090` | `virtual`<br>`~UILapenshardShieldBar(`<br>`)` |
+| 1 | own | `GetTypeName` | `0x140c5f120` | `virtual CString`<br>`GetTypeName()` |
+| 3 | own | `vfunc_3` | `0x140c5f5b0` | `virtual void vfunc_3(`<br>`)` |
+| 15 | own | `vfunc_15` | `0x140c5f610` | `virtual void vfunc_15(`<br>`)` |
+| 20 | own | `OnLoadInit` | `0x140c5f170` | `virtual void`<br>`OnLoadInit()` |
+| 22 | own | `OnLoadComplete` | `0x140c5f1d0` | `virtual void`<br>`OnLoadComplete()` |
+| 26 | own | `vfunc_26` | `0x140c5f200` | `virtual void vfunc_26(`<br>`)` |
+| 28 | own | `vfunc_28` | `0x140c5f870` | `virtual int vfunc_28(`<br>`const char* szMethod,`<br>`const Scaleform::`<br>`GFx::Value* pArgs,`<br>`unsigned int nArgs)` |
+| 43 | own | `vfunc_43` | `0x140c5f2a0` | `virtual void vfunc_43(`<br>`)` |
 
 ### Vftable `0x142e0bb90` · subobject +0x0 · 52 slots
 
@@ -4939,7 +4939,7 @@ COL `0x143268f20` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140c60770` | `UILapenshardShieldBar::~UILapenshardShieldBar` | yes |
+| 0 | `0x140c60770` | `UILapenshardShieldBar::`<br>`~UILapenshardShieldBar` | yes |
 | 1 | `0x140c5f120` | `UILapenshardShieldBar::GetTypeName` | yes |
 | 2 | `0x141986cc0` | `UIHeadUpDisplay::vfunc_2` | yes |
 | 3 | `0x140c5f5b0` | `UILapenshardShieldBar::vfunc_3` | yes |
@@ -5006,7 +5006,7 @@ COL `0x143269068` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140c6075c` | `UILapenshardShieldBar::~UILapenshardShieldBar` | yes |
+| 0 | `0x140c6075c` | `UILapenshardShieldBar::`<br>`~UILapenshardShieldBar` | yes |
 | 1 | `0x141930750` | `UIEntityEventListener::vfunc_1` | yes |
 | 2 | `0x141930770` | `UIEntityEventListener::vfunc_o70_2` | yes |
 | 3 | `0x141930790` | `UIEntityEventListener::vfunc_3` | yes |
@@ -5041,17 +5041,17 @@ TD `0x143a6b058` · 3 RTTI vftables, 120 slots · flags: rtti-vftables
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 1 | own | `GetTypeName` | `0x140c612a0` | `virtual CString GetTypeName()` |
-| 3 | own | `vfunc_3` | - | `virtual void vfunc_3(void* pItem, bool b)` |
-| 22 | own | `OnLoadComplete` | `0x140c61870` | `virtual void OnLoadComplete()` |
-| 25 | own | `vfunc_25` | `0x140c61de0` | `virtual void vfunc_25(void* p1, TPtr<`<br>`Unk_UISwfEntity_25> p2, void* p3, void* p4)` |
-| 28 | own | `vfunc_28` | `0x140c61be0` | `virtual int vfunc_28(const char* szMethod,`<br>`const Scaleform::GFx::Value* pArgs, unsigned`<br>`int nArgs)` |
-| 45 | own | `vfunc_45` | `0x140c61b50` | `virtual void vfunc_45(Scaleform::GFx::Value*`<br>`pRetVal, const CString& strMethod, ASData*`<br>`pArgs)` |
+| 1 | own | `GetTypeName` | `0x140c612a0` | `virtual CString`<br>`GetTypeName()` |
+| 3 | own | `vfunc_3` | - | `virtual void vfunc_3(void*`<br>`pItem, bool b)` |
+| 22 | own | `OnLoadComplete` | `0x140c61870` | `virtual void OnLoadComplete(`<br>`)` |
+| 25 | own | `vfunc_25` | `0x140c61de0` | `virtual void vfunc_25(`<br>`void* p1, TPtr<`<br>`Unk_UISwfEntity_25> p2,`<br>`void* p3, void* p4)` |
+| 28 | own | `vfunc_28` | `0x140c61be0` | `virtual int vfunc_28(const`<br>`char* szMethod, const`<br>`Scaleform::GFx::Value*`<br>`pArgs, unsigned int nArgs)` |
+| 45 | own | `vfunc_45` | `0x140c61b50` | `virtual void vfunc_45(`<br>`Scaleform::GFx::Value*`<br>`pRetVal, const CString&`<br>`strMethod, ASData* pArgs)` |
 | 65 | own | `vfunc_65` | `0x140c612f0` | `virtual int vfunc_65()` |
 | 67 | own | `vfunc_67` | `0x140c616f0` | `virtual void vfunc_67()` |
 | 73 | own | `vfunc_73` | `0x140c62000` | `virtual int vfunc_73()` |
 | 75 | own | `vfunc_75` | `0x140c62390` | `virtual bool vfunc_75()` |
-| 79 | own | `vfunc_79` | `0x140c61f00` | `virtual void vfunc_79(void* p)` |
+| 79 | own | `vfunc_79` | `0x140c61f00` | `virtual void vfunc_79(`<br>`void* p)` |
 | 82 | own | `vfunc_82` | `0x140c61ea0` | `virtual int vfunc_82()` |
 
 ### Vftable `0x142e0c2b8` · subobject +0x0 · 84 slots
@@ -5060,7 +5060,7 @@ COL `0x143269090` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140c62e10` | `UILapenshardSystemDialog::~UILapenshardSystemDialog` | - |
+| 0 | `0x140c62e10` | `UILapenshardSystemDialog::`<br>`~UILapenshardSystemDialog` | - |
 | 1 | `0x140c612a0` | `UILapenshardSystemDialog::GetTypeName` | yes |
 | 2 | `0x1422db6c0` | `UISwfEntity::vfunc_2` | - |
 | 3 | `0x1422db6d0` | `UISwfEntity::vfunc_3` | - |
@@ -5159,7 +5159,7 @@ COL `0x143269190` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140c62d80` | `UILapenshardSystemDialog::~UILapenshardSystemDialog` | - |
+| 0 | `0x140c62d80` | `UILapenshardSystemDialog::`<br>`~UILapenshardSystemDialog` | - |
 | 1 | `0x1419cad60` | `UIItemEventListener::vfunc_il1` | yes |
 | 2 | `0x140be5490` | `UIItemEventListener::vfunc_2` | - |
 | 3 | `0x140c61f60` | `UILapenshardSystemDialog::vfunc_3` | yes |
@@ -5218,7 +5218,7 @@ TD `0x143a729b8` · 1 RTTI vftables, 12 slots · flags: rtti-vftables
 | +0x48 | `int` | `m_nState` |  |
 | +0x50 | `MS2Ptr<ASUIComponent>` | `m_ui` |  |
 | +0x60 | `MS2Ptr<CItem>` | `m_spSource` |  |
-| +0x70 | `ATL::CAtlMap<unsigned __int64, int>` | `m_ingredients` | item uid -> count |
+| +0x70 | `ATL::CAtlMap<unsigned`<br>`__int64, int>` | `m_ingredients` | item uid -> count |
 | +0xb8 | `int` | `m_nTotal` |  |
 | +0xbc | `int` | `m_n_bc` |  |
 | +0xc0 | `int` | `m_n_c0` |  |
@@ -5227,12 +5227,12 @@ TD `0x143a729b8` · 1 RTTI vftables, 12 slots · flags: rtti-vftables
 |---|---|---|---|---|
 | 1 | own | `vfunc_1` | `0x140c68090` | `virtual void vfunc_1()` |
 | 2 | own | `vfunc_2` | `0x140c68260` | `virtual void vfunc_2(int nEvent)` |
-| 3 | own | `vfunc_3` | `0x140c68390` | `virtual void vfunc_3(MS2Ptr<ASUIComponent> ui)` |
+| 3 | own | `vfunc_3` | `0x140c68390` | `virtual void vfunc_3(MS2Ptr<`<br>`ASUIComponent> ui)` |
 | 4 | own | `vfunc_4` | `0x140c68190` | `virtual void vfunc_4()` |
-| 6 | own | `vfunc_6` | `0x140c68500` | `virtual int vfunc_6(const char* szMethod, const`<br>`Scaleform::GFx::Value* pArgs, unsigned int nArgs)` |
+| 6 | own | `vfunc_6` | `0x140c68500` | `virtual int vfunc_6(const char*`<br>`szMethod, const Scaleform::GFx:`<br>`:Value* pArgs, unsigned int nArgs)` |
 | 8 | own | `vfunc_8` | `0x140c68860` | `virtual int vfunc_8()` |
-| 9 | own | `vfunc_9` | `0x140c68870` | `virtual void vfunc_9(CInPacket& packet)` |
-| 10 | own | `vfunc_10` | `0x140c68a30` | `virtual void vfunc_10(void* a1, bool b)` |
+| 9 | own | `vfunc_9` | `0x140c68870` | `virtual void vfunc_9(CInPacket&`<br>`packet)` |
+| 10 | own | `vfunc_10` | `0x140c68a30` | `virtual void vfunc_10(void* a1,`<br>`bool b)` |
 
 ### Vftable `0x142e0d3b8` · subobject +0x0 · 12 slots
 
@@ -5240,7 +5240,7 @@ COL `0x1432692b0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140c6a540` | `UILapenshardUpgradeTab::~UILapenshardUpgradeTab` | - |
+| 0 | `0x140c6a540` | `UILapenshardUpgradeTab::`<br>`~UILapenshardUpgradeTab` | - |
 | 1 | `0x140c68090` | `UILapenshardUpgradeTab::vfunc_1` | yes |
 | 2 | `0x140c68260` | `UILapenshardUpgradeTab::vfunc_2` | yes |
 | 3 | `0x140c68390` | `UILapenshardUpgradeTab::vfunc_3` | yes |
@@ -5274,9 +5274,9 @@ RTTI `UILightDialog` · TD `0x143a8add0` · 2 RTTI vftables, 85 slots · flags: 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~UILightDialog` | `0x141448be0` | `virtual ~UILightDialog()` |
-| 1 | own | `GetTypeName` | `0x141448c20` | `virtual CString GetTypeName()` |
-| 22 | own | `OnLoadComplete` | `0x141448c90` | `virtual void OnLoadComplete()` |
-| 28 | own | `vfunc_28` | - | `virtual int vfunc_28(const char* szMethod,`<br>`const Scaleform::GFx::Value* pArgs, unsigned`<br>`int nArgs)` |
+| 1 | own | `GetTypeName` | `0x141448c20` | `virtual CString`<br>`GetTypeName()` |
+| 22 | own | `OnLoadComplete` | `0x141448c90` | `virtual void OnLoadComplete(`<br>`)` |
+| 28 | own | `vfunc_28` | - | `virtual int vfunc_28(const`<br>`char* szMethod, const`<br>`Scaleform::GFx::Value*`<br>`pArgs, unsigned int nArgs)` |
 | 67 | own | `vfunc_67` | `0x141448c70` | `virtual void vfunc_67()` |
 
 ### Vftable `0x142f13e80` · subobject +0x0 · 84 slots
@@ -5422,10 +5422,10 @@ RTTI `UIStanceBar` · TD `0x143a68758` · 2 RTTI vftables, 53 slots · flags: rt
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~UIStanceBar` | `0x140ba2220` | `virtual ~UIStanceBar()` |
-| 1 | own | `GetTypeName` | `0x140ba2290` | `virtual CString GetTypeName()` |
+| 1 | own | `GetTypeName` | `0x140ba2290` | `virtual CString GetTypeName(`<br>`)` |
 | 3 | own | `vfunc_3` | `0x140ba22e0` | `virtual void vfunc_3()` |
 | 15 | own | `vfunc_15` | `0x140ba2380` | `virtual void vfunc_15()` |
-| 28 | own | `vfunc_28` | `0x140ba2330` | `virtual int vfunc_28(const char* szMethod, const`<br>`Scaleform::GFx::Value* pArgs, unsigned int`<br>`nArgs)` |
+| 28 | own | `vfunc_28` | `0x140ba2330` | `virtual int vfunc_28(const`<br>`char* szMethod, const`<br>`Scaleform::GFx::Value*`<br>`pArgs, unsigned int nArgs)` |
 
 ### Vftable `0x142deab50` · subobject +0x0 · 52 slots
 
@@ -5514,11 +5514,11 @@ TD `0x143a9e308` · 2 RTTI vftables, 85 slots · flags: unit-local-view, no-fiel
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIVisualTrackerListDialog` | `0x141b72fb0` | `virtual`<br>`~UIVisualTrackerListDialog()` |
-| 1 | own | `GetTypeName` | `0x141b72ff0` | `virtual CString GetTypeName()` |
-| 22 | own | `OnLoadComplete` | `0x141b73040` | `virtual void OnLoadComplete()` |
-| 28 | own | `vfunc_28` | - | `virtual int vfunc_28(const char*`<br>`szMethod, const Scaleform::GFx::`<br>`Value* pArgs, unsigned int nArgs)` |
-| 48 | own | `vfunc_48` | `0x141b732b0` | `virtual int vfunc_48()` |
+| 0 | own | `~UIVisualTrackerListDialog` | `0x141b72fb0` | `virtual`<br>`~UIVisualTrackerListDialog(`<br>`)` |
+| 1 | own | `GetTypeName` | `0x141b72ff0` | `virtual CString`<br>`GetTypeName()` |
+| 22 | own | `OnLoadComplete` | `0x141b73040` | `virtual void`<br>`OnLoadComplete()` |
+| 28 | own | `vfunc_28` | - | `virtual int vfunc_28(`<br>`const char* szMethod,`<br>`const Scaleform::`<br>`GFx::Value* pArgs,`<br>`unsigned int nArgs)` |
+| 48 | own | `vfunc_48` | `0x141b732b0` | `virtual int vfunc_48(`<br>`)` |
 
 ### Vftable `0x142ff41b0` · subobject +0x0 · 84 slots
 
@@ -5526,7 +5526,7 @@ COL `0x1432cb020` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x141b73270` | `UIVisualTrackerListDialog::~UIVisualTrackerListDialog` | yes |
+| 0 | `0x141b73270` | `UIVisualTrackerListDialog::`<br>`~UIVisualTrackerListDialog` | yes |
 | 1 | `0x141b72ff0` | `UIVisualTrackerListDialog::GetTypeName` | yes |
 | 2 | `0x1422db6c0` | `UISwfEntity::vfunc_2` | - |
 | 3 | `0x1422db6d0` | `UISwfEntity::vfunc_3` | - |

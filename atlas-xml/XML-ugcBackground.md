@@ -20,18 +20,18 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `unsigned` | `nId` |  |  | `LoadBg` 0x140b684a0 | 192 |
-| `path` | `CString` | `strPath` |  |  | `LoadBg` 0x140b684a0 | 194 |
-| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710` 0x14028f710 | 1048 |
-| `feature` | `CStringW` | `strFeatureA` |  |  | `FUN_14036e160` 0x14036e160 | 1058 |
-| `feature` | `CStringW` | `strFeatureB` |  |  | `FUN_14036e160` 0x14036e160 | 1059 |
-| `locale` | `CStringW` | `strLocaleA` |  |  | `FUN_14036e160` 0x14036e160 | 1070 |
-| `locale` | `CStringW` | `strLocaleB` |  |  | `FUN_14036e160` 0x14036e160 | 1071 |
+| `id` | `unsigned` | `nId` |  |  | `LoadBg`<br>0x140b684a0 | 192 |
+| `path` | `CString` | `strPath` |  |  | `LoadBg`<br>0x140b684a0 | 194 |
+| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710`<br>0x14028f710 | 1048 |
+| `feature` | `CStringW` | `strFeatureA` |  |  | `FUN_14036e160`<br>0x14036e160 | 1058 |
+| `feature` | `CStringW` | `strFeatureB` |  |  | `FUN_14036e160`<br>0x14036e160 | 1059 |
+| `locale` | `CStringW` | `strLocaleA` |  |  | `FUN_14036e160`<br>0x14036e160 | 1070 |
+| `locale` | `CStringW` | `strLocaleB` |  |  | `FUN_14036e160`<br>0x14036e160 | 1071 |
 
 ## Element `ms2 > key`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `CString` | `strId` |  |  | `FUN_141813f10` 0x141813f10 | 1069 |
-| `name` | `CStringW` | `strText` |  |  | `FUN_141813f10` 0x141813f10 | 1070 |
-| `id` | `int` | `nId` |  |  | `FUN_141814310` 0x141814310 | 1105 |
+| `id` | `CString` | `strId` |  |  | `FUN_141813f10`<br>0x141813f10 | 1069 |
+| `name` | `CStringW` | `strText` |  |  | `FUN_141813f10`<br>0x141813f10 | 1070 |
+| `id` | `int` | `nId` |  |  | `FUN_141814310`<br>0x141814310 | 1105 |

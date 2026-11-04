@@ -20,4 +20,4 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `interpolationTime` | `float` | `m_fInterpolationTime` |  |  | `Load` 0x140943890 | 94 |
+| `interpolationTime` | `float` | `m_fInterpolationTime` |  |  | `Load`<br>0x140943890 | 94 |

@@ -14,7 +14,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `texturePath` | `CString` | `m_strTexturePath` |  |  | `vfunc_1` 0x141701410 | 126 |
-| `nifPath` | `CString` | `m_strNifPath` |  |  | `vfunc_1` 0x141701410 | 127 |
-| `width` | `float` | `m_fWidth` |  |  | `vfunc_1` 0x141701410 | 128 |
-| `quality` | `int` | `m_nQuality` |  |  | `vfunc_1` 0x141701410 | 129 |
+| `texturePath` | `CString` | `m_strTexturePath` |  |  | `vfunc_1`<br>0x141701410 | 126 |
+| `nifPath` | `CString` | `m_strNifPath` |  |  | `vfunc_1`<br>0x141701410 | 127 |
+| `width` | `float` | `m_fWidth` |  |  | `vfunc_1`<br>0x141701410 | 128 |
+| `quality` | `int` | `m_nQuality` |  |  | `vfunc_1`<br>0x141701410 | 129 |

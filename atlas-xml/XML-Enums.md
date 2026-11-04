@@ -1555,11 +1555,11 @@ Enum types referenced by XML attributes. Only enums whose values survive in `src
 | `Heap_Lv4_PageShift` | 40 |
 | `Heap_Lv5_PageShift` | 52 |
 | `Heap_Lv6_PageShift` | 64 |
-| `Heap_Lv1_TableSize` | 1 << (Heap_Lv2_PageShift - Heap_Lv1_PageShift) |
-| `Heap_Lv2_TableSize` | 1 << (Heap_Lv3_PageShift - Heap_Lv2_PageShift) |
-| `Heap_Lv3_TableSize` | 1 << (Heap_Lv4_PageShift - Heap_Lv3_PageShift) |
-| `Heap_Lv4_TableSize` | 1 << (Heap_Lv5_PageShift - Heap_Lv4_PageShift) |
-| `Heap_Lv5_TableSize` | 1 << (Heap_Lv6_PageShift - Heap_Lv5_PageShift) |
+| `Heap_Lv1_TableSize` | 1 << (Heap_Lv2_PageShift -<br>Heap_Lv1_PageShift) |
+| `Heap_Lv2_TableSize` | 1 << (Heap_Lv3_PageShift -<br>Heap_Lv2_PageShift) |
+| `Heap_Lv3_TableSize` | 1 << (Heap_Lv4_PageShift -<br>Heap_Lv3_PageShift) |
+| `Heap_Lv4_TableSize` | 1 << (Heap_Lv5_PageShift -<br>Heap_Lv4_PageShift) |
+| `Heap_Lv5_TableSize` | 1 << (Heap_Lv6_PageShift -<br>Heap_Lv5_PageShift) |
 | `Heap_Root_TableSize` | Heap_Lv5_TableSize |
 | `Heap_Root_PageShift` | Heap_Lv5_PageShift |
 | `Heap_PageShift` | Heap_Lv1_PageShift |
@@ -2181,7 +2181,7 @@ Enum types referenced by XML attributes. Only enums whose values survive in `src
 | `MUS_PrevFrame` | 2 |
 | `MUS_ThisFrame` | 3 |
 | `MUS_InUse` | 4 |
-| `MUS_Pinned` | 5   // (appended for sfr_render_07o) a text mesh held by its primitive bundle |
+| `MUS_Pinned` | 5   // (appended for sfr_render_07o) a text mesh held by its<br>primitive bundle |
 
 ## ModeConstants
 

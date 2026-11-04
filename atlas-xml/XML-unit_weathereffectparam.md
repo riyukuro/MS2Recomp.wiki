@@ -14,4 +14,4 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `fallType` | `unsigned` | `m_nFallType` |  |  | `vfunc_1` 0x141b772a0 | 25 |
+| `fallType` | `unsigned` | `m_nFallType` |  |  | `vfunc_1`<br>0x141b772a0 | 25 |

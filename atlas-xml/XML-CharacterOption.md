@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `CharacterOption.xml` |
 | Source unit | `src/ms2/client/ms2/gameoption.cpp` |
-| Loader | `LoadCharacterOption` (0x141242990) in `src/ms2/client/ms2/gameoption.cpp` |
+| Loader | `LoadCharacterOption` (0x141242990) in `src/ms2/client/ms2/`<br>`gameoption.cpp` |
 | Category | client |
 | Attributes | 1 (0 partial) |
 
@@ -20,4 +20,4 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `version` | `int` | `nVersion` |  |  | `FUN_141243f50` 0x141243f50 | 2055 |
+| `version` | `int` | `nVersion` |  |  | `FUN_141243f50`<br>0x141243f50 | 2055 |

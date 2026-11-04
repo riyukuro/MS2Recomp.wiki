@@ -14,9 +14,9 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `cueID` | `int` | `m_nCueID` |  |  | `vfunc_1` 0x14178fdb0 | 78 |
-| `paramID` | `int` | `m_nParamID` |  |  | `vfunc_1` 0x14178fdb0 | 79 |
-| `paramValue` | `float` | `m_fParamValue` |  |  | `vfunc_1` 0x14178fdb0 | 80 |
-| `priority` | `int` | `m_nPriority` |  |  | `vfunc_1` 0x14178fdb0 | 81 |
-| `volume` | `float` | `m_fVolume` |  |  | `vfunc_1` 0x14178fdb0 | 82 |
-| `reverb` | `CString` | `m_strReverb` |  |  | `vfunc_1` 0x14178fdb0 | 83 |
+| `cueID` | `int` | `m_nCueID` |  |  | `vfunc_1`<br>0x14178fdb0 | 78 |
+| `paramID` | `int` | `m_nParamID` |  |  | `vfunc_1`<br>0x14178fdb0 | 79 |
+| `paramValue` | `float` | `m_fParamValue` |  |  | `vfunc_1`<br>0x14178fdb0 | 80 |
+| `priority` | `int` | `m_nPriority` |  |  | `vfunc_1`<br>0x14178fdb0 | 81 |
+| `volume` | `float` | `m_fVolume` |  |  | `vfunc_1`<br>0x14178fdb0 | 82 |
+| `reverb` | `CString` | `m_strReverb` |  |  | `vfunc_1`<br>0x14178fdb0 | 83 |

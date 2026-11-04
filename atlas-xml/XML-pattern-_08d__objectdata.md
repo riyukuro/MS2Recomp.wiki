@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `%08d.xml` |
 | Source unit | `src/ms2/commonfiles/objectdata.cpp` |
-| Loader | `FUN_140704ec0` (0x140704ec0) in `src/ms2/commonfiles/objectdata.cpp` |
+| Loader | `FUN_140704ec0` (0x140704ec0) in `src/ms2/commonfiles/`<br>`objectdata.cpp` |
 | Category | common |
 | Attributes | 53 (0 partial) |
 
@@ -55,7 +55,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
 | `firstAdditionalEffectID` | `int` | `m_cube.m_firstEffect.m_nEffectId` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 291 |
-| `firstAdditionalEffectLevel` | `unsigned short` | `m_cube.m_firstEffect.m_nLevel` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 292 |
+| `firstAdditionalEffectLevel` | `unsigned`<br>`short` | `m_cube.m_firstEffect.m_nLevel` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 292 |
 | `firstAdditionalTarget` | `int` | `m_cube.m_firstEffect.m_nTarget` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 293 |
 | `firstAdditionalRange` | `float` | `m_cube.m_firstEffect.m_fRange` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 294 |
 | `firstAdditionalPopup` | `bool` | `m_cube.m_firstEffect.m_bPopup` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 295 |
@@ -64,10 +64,10 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `firstUsePCMove` | `int` | `m_cube.m_firstAnimation.m_nUsePcMove` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 271 |
-| `firstEmotionID` | `CString` | `m_cube.m_firstAnimation.m_strEmotionId` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 283 |
-| `firstEffectStart` | `CString` | `m_cube.m_firstAnimation.m_strEffectStart` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 284 |
-| `firstEffectEnd` | `CString` | `m_cube.m_firstAnimation.m_strEffectEnd` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 285 |
+| `firstUsePCMove` | `int` | `m_cube.m_firs`<br>`tAnimation.m_`<br>`nUsePcMove` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 271 |
+| `firstEmotionID` | `CString` | `m_cube.m_firs`<br>`tAnimation.m_`<br>`strEmotionId` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 283 |
+| `firstEffectStart` | `CString` | `m_cube.m_firs`<br>`tAnimation.m_`<br>`strEffectStar`<br>`t` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 284 |
+| `firstEffectEnd` | `CString` | `m_cube.m_firs`<br>`tAnimation.m_`<br>`strEffectEnd` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 285 |
 
 ## Element `ms2 > FunctionCube > fittingdoll`
 
@@ -107,12 +107,12 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `pluralNpcID` | `ATL::CAtlArray<`<br>`unsigned>` | `list` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 326 |
+| `pluralNpcID` | `ATL::`<br>`CAtlArray<`<br>`unsigned>` | `list` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 326 |
 | `nurturingQuestTag` | `CStringW` | `m_cube.m_nurturing.m_strQuestTag` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 336 |
-| `rewardItemByFeeding` | `ATL::CAtlArray<`<br>`unsigned>` | `list` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 337 |
-| `rewardItem` | `ATL::CAtlArray<`<br>`unsigned>` | `list` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 347 |
-| `requiredGrowth` | `ATL::CAtlArray<`<br>`unsigned>` | `list` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 357 |
-| `rewardItemByGrowth` | `ATL::CAtlArray<`<br>`unsigned>` | `list` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 367 |
+| `rewardItemByFeeding` | `ATL::`<br>`CAtlArray<`<br>`unsigned>` | `list` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 337 |
+| `rewardItem` | `ATL::`<br>`CAtlArray<`<br>`unsigned>` | `list` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 347 |
+| `requiredGrowth` | `ATL::`<br>`CAtlArray<`<br>`unsigned>` | `list` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 357 |
+| `rewardItemByGrowth` | `ATL::`<br>`CAtlArray<`<br>`unsigned>` | `list` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 367 |
 
 ## Element `ms2 > FunctionCube > openWeb`
 

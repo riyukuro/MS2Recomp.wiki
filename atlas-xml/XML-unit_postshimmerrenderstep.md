@@ -14,8 +14,8 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `blendingMin` | `float` | `m_fBlendingMin` |  |  | `vfunc_1` 0x140c8fa20 | 227 |
-| `blendingMax` | `float` | `m_fBlendingMax` |  |  | `vfunc_1` 0x140c8fa20 | 228 |
-| `moveX` | `float` | `m_fMoveX` |  |  | `vfunc_1` 0x140c8fa20 | 229 |
-| `moveY` | `float` | `m_fMoveY` |  |  | `vfunc_1` 0x140c8fa20 | 230 |
-| `texture` | `CString` | `m_strTexture` |  |  | `vfunc_1` 0x140c8fa20 | 231 |
+| `blendingMin` | `float` | `m_fBlendingMin` |  |  | `vfunc_1`<br>0x140c8fa20 | 227 |
+| `blendingMax` | `float` | `m_fBlendingMax` |  |  | `vfunc_1`<br>0x140c8fa20 | 228 |
+| `moveX` | `float` | `m_fMoveX` |  |  | `vfunc_1`<br>0x140c8fa20 | 229 |
+| `moveY` | `float` | `m_fMoveY` |  |  | `vfunc_1`<br>0x140c8fa20 | 230 |
+| `texture` | `CString` | `m_strTexture` |  |  | `vfunc_1`<br>0x140c8fa20 | 231 |

@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `masteryDifferentialFactor.xml` |
 | Source unit | `src/ms2/commonfiles/masterytable.cpp` |
-| Loader | `LoadDifferentials` (0x14066a740) in `src/ms2/commonfiles/masterytable.cpp` |
+| Loader | `LoadDifferentials` (0x14066a740) in `src/ms2/commonfiles/`<br>`masterytable.cpp` |
 | Category | common |
 | Attributes | 3 (0 partial) |
 
@@ -20,6 +20,6 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `differential` | `int` | `nDifference` |  |  | `LoadDifferentials` 0x14066a740 | 279 |
-| `factor` | `unsigned` | `m_nFactor` |  |  | `LoadDifferentials` 0x14066a740 | 280 |
-| `icon` | `CString` | `m_strIcon` |  |  | `LoadDifferentials` 0x14066a740 | 281 |
+| `differential` | `int` | `nDifference` |  |  | `LoadDifferentials`<br>0x14066a740 | 279 |
+| `factor` | `unsigned` | `m_nFactor` |  |  | `LoadDifferentials`<br>0x14066a740 | 280 |
+| `icon` | `CString` | `m_strIcon` |  |  | `LoadDifferentials`<br>0x14066a740 | 281 |

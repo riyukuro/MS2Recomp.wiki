@@ -20,5 +20,5 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `unsigned __int64` | `nId` |  |  | `Load` 0x141020ce0 | 87 |
-| `name` | `CStringW` | `strName` |  |  | `Load` 0x141020ce0 | 88 |
+| `id` | `unsigned`<br>`__int64` | `nId` |  |  | `Load`<br>0x141020ce0 | 87 |
+| `name` | `CStringW` | `strName` |  |  | `Load`<br>0x141020ce0 | 88 |

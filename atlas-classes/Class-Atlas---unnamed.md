@@ -91,7 +91,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CPremiumProductLimitInfo](Class-Atlas---unnamed-%280-9-U%29#cpremiumproductlimitinfo) | 0x80 (pin) | CPtred | source |
 | [CPVPCameraMode](Class-Atlas---unnamed-%280-9-U%29#cpvpcameramode) | 0x130 (pin) | CTargetCameraMode | source |
 | [CResultObj](Class-Atlas---unnamed-%280-9-U%29#cresultobj) | - | - | source |
-| [CryptoPP::DL_GroupParameters_IntegerBased](Class-Atlas---unnamed-%280-9-U%29#cryptoppdl_groupparameters_integerbased) | - | - | source |
+| [CryptoPP::DL_<br>GroupParameters_<br>IntegerBased](Class-Atlas---unnamed-%280-9-U%29#cryptoppdl_groupparameters_integerbased) | - | - | source |
 | [CryptoPP::PolynomialMod2](Class-Atlas---unnamed-%280-9-U%29#cryptopppolynomialmod2) | - | - | source |
 | [CryptoPPOutputProxyCx13](Class-Atlas---unnamed-%280-9-U%29#cryptoppoutputproxycx13) | - | - | source |
 | [CStreamCryptor](Class-Atlas---unnamed-%280-9-U%29#cstreamcryptor) | 0x8 (pin) | - | source |
@@ -141,7 +141,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [RijndaelLocalsCx13](Class-Atlas---unnamed-%280-9-U%29#rijndaellocalscx13) | - | - | source |
 | [SceneNodeFunctor](Class-Atlas---unnamed-%280-9-U%29#scenenodefunctor) | - | - | source |
 | [ShadowCullingProcess](Class-Atlas---unnamed-%280-9-U%29#shadowcullingprocess) | 0xd8 (scan) | NiTerrainCullingProcess | source |
-| [StateTreeWatering](Class-Atlas---unnamed-%280-9-U%29#statetreewatering) | 0x60 (pin) | State, ICastingEventListener | source |
+| [StateTreeWatering](Class-Atlas---unnamed-%280-9-U%29#statetreewatering) | 0x60 (pin) | State,<br>ICastingEventListener | source |
 | [StateTreeWateringData](Class-Atlas---unnamed-%280-9-U%29#statetreewateringdata) | 0x20 (pin) | StateData | source |
 | [swig_cast_info](Class-Atlas---unnamed-%280-9-U%29#swig_cast_info) | - | - | source |
 | [swig_lua_class](Class-Atlas---unnamed-%280-9-U%29#swig_lua_class) | - | - | source |
@@ -542,7 +542,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [Unk_PetFoodBook](Class-Atlas---unnamed-%28U%29#unk_petfoodbook) | - | - | source |
 | [Unk_PetFoodRule](Class-Atlas---unnamed-%28U%29#unk_petfoodrule) | - | - | source |
 | [Unk_PetSkillLevel](Class-Atlas---unnamed-%28U%29#unk_petskilllevel) | - | CPtred | source |
-| [Unk_PhysXSDKManagerStatics](Class-Atlas---unnamed-%28U%29#unk_physxsdkmanagerstatics) | - | efdPhysX::PhysXSDKManager | source |
+| [Unk_<br>PhysXSDKManagerStatics](Class-Atlas---unnamed-%28U%29#unk_physxsdkmanagerstatics) | - | efdPhysX::PhysXSDKManager | source |
 | [Unk_PlaneDst](Class-Atlas---unnamed-%28U%29#unk_planedst) | - | - | source |
 | [Unk_PlaneSet](Class-Atlas---unnamed-%28U%29#unk_planeset) | - | - | source |
 | [Unk_PlayerActor](Class-Atlas---unnamed-%28U%29#unk_playeractor) | - | - | source |
@@ -568,7 +568,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [Unk_ScreenKey](Class-Atlas---unnamed-%28U%29#unk_screenkey) | 0x8 (pin) | - | source |
 | [Unk_ScreenKeyTraits](Class-Atlas---unnamed-%28U%29#unk_screenkeytraits) | - | ATL::CElementTraitsBase<Unk_ScreenKey> | source |
 | [Unk_SecondaryDtorBase](Class-Atlas---unnamed-%28U%29#unk_secondarydtorbase) | - | - | source |
-| [Unk_SecondaryDtorSingleton](Class-Atlas---unnamed-%28U%29#unk_secondarydtorsingleton) | - | Unk_PrimaryBase,<br>Unk_SecondaryDtorBase | source |
+| [Unk_<br>SecondaryDtorSingleton](Class-Atlas---unnamed-%28U%29#unk_secondarydtorsingleton) | - | Unk_PrimaryBase,<br>Unk_SecondaryDtorBase | source |
 | [Unk_SeedCbc](Class-Atlas---unnamed-%28U%29#unk_seedcbc) | 0xbc (pin) | - | source |
 | [Unk_ServiceManagerView](Class-Atlas---unnamed-%28U%29#unk_servicemanagerview) | - | - | source |
 | [Unk_ShActor](Class-Atlas---unnamed-%28U%29#unk_shactor) | - | - | source |

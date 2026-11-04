@@ -23,22 +23,22 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `MaidID` | `int` | `maidId` |  |  | `Load` 0x14067f320 | 485 |
-| `Specialty` | `CStringW` | `specialty` |  |  | `Load` 0x14067f320 | 486 |
-| `Title` | `CStringW` | `title` |  |  | `Load` 0x14067f320 | 487 |
-| `Name` | `CStringW` | `name` |  |  | `Load` 0x14067f320 | 488 |
-| `BirthDay` | `CStringW` | `birthDay` |  |  | `Load` 0x14067f320 | 489 |
-| `Constellation` | `CStringW` | `constellation` |  |  | `Load` 0x14067f320 | 490 |
-| `Height` | `CStringW` | `height` |  |  | `Load` 0x14067f320 | 491 |
-| `Weight` | `unsigned` | `weight` |  |  | `Load` 0x14067f320 | 492 |
-| `SpecialDetail` | `CStringW` | `specialDetail` |  |  | `Load` 0x14067f320 | 493 |
-| `Like` | `CStringW` | `like` |  |  | `Load` 0x14067f320 | 494 |
-| `Hate` | `CStringW` | `hate` |  |  | `Load` 0x14067f320 | 495 |
-| `Hobby` | `CStringW` | `hobby` |  |  | `Load` 0x14067f320 | 496 |
-| `OwnerName` | `CStringW` | `ownerName` |  |  | `Load` 0x14067f320 | 497 |
-| `BelongTo` | `CStringW` | `belongTo` |  |  | `Load` 0x14067f320 | 498 |
-| `SpecialTitle` | `CStringW` | `specialTitle` |  |  | `Load` 0x14067f320 | 499 |
-| `Background` | `CStringW` | `background` |  |  | `Load` 0x14067f320 | 500 |
+| `MaidID` | `int` | `maidId` |  |  | `Load`<br>0x14067f320 | 485 |
+| `Specialty` | `CStringW` | `specialty` |  |  | `Load`<br>0x14067f320 | 486 |
+| `Title` | `CStringW` | `title` |  |  | `Load`<br>0x14067f320 | 487 |
+| `Name` | `CStringW` | `name` |  |  | `Load`<br>0x14067f320 | 488 |
+| `BirthDay` | `CStringW` | `birthDay` |  |  | `Load`<br>0x14067f320 | 489 |
+| `Constellation` | `CStringW` | `constellation` |  |  | `Load`<br>0x14067f320 | 490 |
+| `Height` | `CStringW` | `height` |  |  | `Load`<br>0x14067f320 | 491 |
+| `Weight` | `unsigned` | `weight` |  |  | `Load`<br>0x14067f320 | 492 |
+| `SpecialDetail` | `CStringW` | `specialDetail` |  |  | `Load`<br>0x14067f320 | 493 |
+| `Like` | `CStringW` | `like` |  |  | `Load`<br>0x14067f320 | 494 |
+| `Hate` | `CStringW` | `hate` |  |  | `Load`<br>0x14067f320 | 495 |
+| `Hobby` | `CStringW` | `hobby` |  |  | `Load`<br>0x14067f320 | 496 |
+| `OwnerName` | `CStringW` | `ownerName` |  |  | `Load`<br>0x14067f320 | 497 |
+| `BelongTo` | `CStringW` | `belongTo` |  |  | `Load`<br>0x14067f320 | 498 |
+| `SpecialTitle` | `CStringW` | `specialTitle` |  |  | `Load`<br>0x14067f320 | 499 |
+| `Background` | `CStringW` | `background` |  |  | `Load`<br>0x14067f320 | 500 |
 
 ## Element `ms2 > Exp`
 
@@ -51,19 +51,19 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `MaidID` | `int` | `maidId` |  |  | `Load` 0x14067f920 | 549 |
-| `SelectItem` | `CStringW` | `selectItem` |  |  | `Load` 0x14067f920 | 550 |
-| `CraftRequest` | `CStringW` | `craftRequest` |  |  | `Load` 0x14067f920 | 552 |
-| `CraftCancel` | `CStringW` | `craftCancel` |  |  | `Load` 0x14067f920 | 554 |
-| `RecieveItem` | `CStringW` | `receiveItem` |  |  | `Load` 0x14067f920 | 556 |
-| `RecieveJackpot` | `CStringW` | `receiveJackpot` |  |  | `Load` 0x14067f920 | 558 |
-| `NotEnoughIgd` | `CStringW` | `notEnoughIgd` |  |  | `Load` 0x14067f920 | 560 |
-| `Expired` | `CStringW` | `expired` |  |  | `Load` 0x14067f920 | 562 |
+| `MaidID` | `int` | `maidId` |  |  | `Load`<br>0x14067f920 | 549 |
+| `SelectItem` | `CStringW` | `selectItem` |  |  | `Load`<br>0x14067f920 | 550 |
+| `CraftRequest` | `CStringW` | `craftRequest` |  |  | `Load`<br>0x14067f920 | 552 |
+| `CraftCancel` | `CStringW` | `craftCancel` |  |  | `Load`<br>0x14067f920 | 554 |
+| `RecieveItem` | `CStringW` | `receiveItem` |  |  | `Load`<br>0x14067f920 | 556 |
+| `RecieveJackpot` | `CStringW` | `receiveJackpot` |  |  | `Load`<br>0x14067f920 | 558 |
+| `NotEnoughIgd` | `CStringW` | `notEnoughIgd` |  |  | `Load`<br>0x14067f920 | 560 |
+| `Expired` | `CStringW` | `expired` |  |  | `Load`<br>0x14067f920 | 562 |
 
 ## Element `ms2 > Property`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `MaidID` | `int` | `maidId` |  |  | `Load` 0x14067ee90 | 435 |
-| `RecipeGroupID` | `int` | `recipeGroupId` |  |  | `Load` 0x14067ee90 | 436 |
-| `NPCID` | `unsigned` | `npcId` |  |  | `Load` 0x14067ee90 | 437 |
+| `MaidID` | `int` | `maidId` |  |  | `Load`<br>0x14067ee90 | 435 |
+| `RecipeGroupID` | `int` | `recipeGroupId` |  |  | `Load`<br>0x14067ee90 | 436 |
+| `NPCID` | `unsigned` | `npcId` |  |  | `Load`<br>0x14067ee90 | 437 |

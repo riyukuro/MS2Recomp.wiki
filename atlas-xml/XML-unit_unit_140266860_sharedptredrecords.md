@@ -14,4 +14,4 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `icon` | `CStringW` | `name` |  |  | `FUN_140266aa0` 0x140266aa0 | 143 |
+| `icon` | `CStringW` | `name` |  |  | `FUN_140266aa0`<br>0x140266aa0 | 143 |

@@ -19,11 +19,11 @@ Back to [XML Tables Index](XML-Tables-Index).
 | `feature` | `CStringW` | `strFeatureB` |  |  | `FUN_14036e160`<br>0x14036e160 | 1059 |
 | `locale` | `CStringW` | `strLocaleA` |  |  | `FUN_14036e160`<br>0x14036e160 | 1070 |
 | `locale` | `CStringW` | `strLocaleB` |  |  | `FUN_14036e160`<br>0x14036e160 | 1071 |
-| `fieldWarID` | `unsigned` | `m_fieldWarID` |  |  | `Load` 0x1403821a0 | 55 |
-| `fieldWarGroupID` | `unsigned` | `m_fieldWarGroupID` |  |  | `Load` 0x1403821a0 | 56 |
-| `pickWeight` | `unsigned` | `m_pickWeight` |  |  | `Load` 0x1403821a0 | 57 |
-| `fieldID` | `unsigned` | `m_fieldID` |  |  | `Load` 0x1403821a0 | 58 |
-| `rewardID` | `unsigned` | `m_rewardID` |  |  | `Load` 0x1403821a0 | 59 |
-| `uiFieldID` | `unsigned` | `m_uiFieldID` |  |  | `Load` 0x1403821a0 | 60 |
-| `isChangeMaxUser` | `bool` | `m_isChangeMaxUser` |  |  | `Load` 0x1403821a0 | 61 |
-| `playerCountFactorID` | `unsigned` | `m_playerCountFactorID` |  |  | `Load` 0x1403821a0 | 62 |
+| `fieldWarID` | `unsigned` | `m_fieldWarID` |  |  | `Load`<br>0x1403821a0 | 55 |
+| `fieldWarGroupID` | `unsigned` | `m_fieldWarGroupID` |  |  | `Load`<br>0x1403821a0 | 56 |
+| `pickWeight` | `unsigned` | `m_pickWeight` |  |  | `Load`<br>0x1403821a0 | 57 |
+| `fieldID` | `unsigned` | `m_fieldID` |  |  | `Load`<br>0x1403821a0 | 58 |
+| `rewardID` | `unsigned` | `m_rewardID` |  |  | `Load`<br>0x1403821a0 | 59 |
+| `uiFieldID` | `unsigned` | `m_uiFieldID` |  |  | `Load`<br>0x1403821a0 | 60 |
+| `isChangeMaxUser` | `bool` | `m_isChangeMaxUser` |  |  | `Load`<br>0x1403821a0 | 61 |
+| `playerCountFactorID` | `unsigned` | `m_playerCountFactorID` |  |  | `Load`<br>0x1403821a0 | 62 |

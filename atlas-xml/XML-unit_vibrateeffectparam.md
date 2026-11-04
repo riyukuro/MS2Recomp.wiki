@@ -14,7 +14,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `freq` | `float` | `m_fFreq` |  |  | `vfunc_1` 0x141b72690 | 69 |
-| `amp` | `float` | `m_fAmp` |  |  | `vfunc_1` 0x141b72690 | 70 |
-| `damping` | `float` | `m_fDamping` |  |  | `vfunc_1` 0x141b72690 | 71 |
-| `dampingTime` | `float` | `m_fDampingTime` |  |  | `vfunc_1` 0x141b72690 | 72 |
+| `freq` | `float` | `m_fFreq` |  |  | `vfunc_1`<br>0x141b72690 | 69 |
+| `amp` | `float` | `m_fAmp` |  |  | `vfunc_1`<br>0x141b72690 | 70 |
+| `damping` | `float` | `m_fDamping` |  |  | `vfunc_1`<br>0x141b72690 | 71 |
+| `dampingTime` | `float` | `m_fDampingTime` |  |  | `vfunc_1`<br>0x141b72690 | 72 |

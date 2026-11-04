@@ -14,5 +14,5 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `dialogName` | `CString` | `m_strDialogName` |  |  | `LoadXml` 0x141b81b70 | 38 |
-| `webUrl` | `CString` | `m_strWebUrl` |  |  | `LoadXml` 0x141b81b70 | 39 |
+| `dialogName` | `CString` | `m_strDialogName` |  |  | `LoadXml`<br>0x141b81b70 | 38 |
+| `webUrl` | `CString` | `m_strWebUrl` |  |  | `LoadXml`<br>0x141b81b70 | 39 |

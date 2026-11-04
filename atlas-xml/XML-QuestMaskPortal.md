@@ -22,24 +22,24 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710` 0x14028f710 | 1048 |
+| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710`<br>0x14028f710 | 1048 |
 
 ## Element `ms2 > field`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `fieldID` | `int` | `nFieldId` |  |  | `LoadFile` 0x140765080 | 330 |
+| `fieldID` | `int` | `nFieldId` |  |  | `LoadFile`<br>0x140765080 | 330 |
 
 ## Element `ms2 > field > key`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `int` | `nKey` |  |  | `LoadFile` 0x140765080 | 343 |
-| `enableInMask` | `int` | `m_nEnable` |  |  | `LoadFile` 0x140765080 | 348 |
+| `id` | `int` | `nKey` |  |  | `LoadFile`<br>0x140765080 | 343 |
+| `enableInMask` | `int` | `m_nEnable` |  |  | `LoadFile`<br>0x140765080 | 348 |
 
 ## Element `ms2 > field > key > mask`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `startQuestID` | `__int64` | `range.a` |  |  | `LoadFile` 0x140765080 | 355 |
-| `endQuestID` | `__int64` | `range.b` |  |  | `LoadFile` 0x140765080 | 357 |
+| `startQuestID` | `__int64` | `range.a` |  |  | `LoadFile`<br>0x140765080 | 355 |
+| `endQuestID` | `__int64` | `range.b` |  |  | `LoadFile`<br>0x140765080 | 357 |

@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `./Data/Xml/ExportedUGCMap/%s.xml` |
 | Source unit | `src/ms2/commonfiles/ugcmappackageinfo.cpp` |
-| Loader | `LoadExportedUGCMap` (0x1408b9cb0) in `src/ms2/commonfiles/ugcmappackageinfo.cpp` |
+| Loader | `LoadExportedUGCMap` (0x1408b9cb0) in `src/ms2/commonfiles/`<br>`ugcmappackageinfo.cpp` |
 | Category | common |
 | Attributes | 6 (0 partial) |
 

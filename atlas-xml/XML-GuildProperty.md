@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `GuildProperty.xml` |
 | Source unit | `src/ms2/commonfiles/guilddef_2.cpp` |
-| Loader | `LoadGuildProperty` (0x1404d5a50) in `src/ms2/commonfiles/guilddef_2.cpp` |
+| Loader | `LoadGuildProperty` (0x1404d5a50) in `src/ms2/commonfiles/`<br>`guilddef_2.cpp` |
 | Category | common |
 | Attributes | 24 (0 partial) |
 
@@ -29,12 +29,12 @@ Back to [XML Tables Index](XML-Tables-Index).
 | `loseMiniGameGuildExp` | `int` | `f3c` |  |  | `FUN_1404d4990`<br>0x1404d4990 | 342 |
 | `raidGuildExp` | `void*` | `f40` |  |  | `FUN_1404d4990`<br>0x1404d4990 | 343 |
 | `attendGuildFund` | `int` | `f44` |  |  | `FUN_1404d4990`<br>0x1404d4990 | 344 |
-| `winMiniGameGuildFund` | `Unk_CMISTree<257>` | `f48` |  |  | `FUN_1404d4990`<br>0x1404d4990 | 345 |
+| `winMiniGameGuildFund` | `Unk_CMISTree<`<br>`257>` | `f48` |  |  | `FUN_1404d4990`<br>0x1404d4990 | 345 |
 | `loseMiniGameGuildFund` | `int` | `f4c` |  |  | `FUN_1404d4990`<br>0x1404d4990 | 346 |
 | `raidGuildFund` | `int` | `f50` |  |  | `FUN_1404d4990`<br>0x1404d4990 | 347 |
 | `attendUserExpFactor` | `float` | `f54` |  |  | `FUN_1404d4990`<br>0x1404d4990 | 348 |
-| `donationUserExpFactor` | `Unk_CMISTree<258>` | `f58` |  |  | `FUN_1404d4990`<br>0x1404d4990 | 349 |
+| `donationUserExpFactor` | `Unk_CMISTree<`<br>`258>` | `f58` |  |  | `FUN_1404d4990`<br>0x1404d4990 | 349 |
 | `attendGuildCoin` | `int` | `f5c` |  |  | `FUN_1404d4990`<br>0x1404d4990 | 350 |
 | `winMiniGameGuildCoin` | `int` | `f64` |  |  | `FUN_1404d4990`<br>0x1404d4990 | 351 |
-| `donateGuildCoin` | `ATL::CAtlArray<`<br>`Unk_PayloadPtr<`<br>`CGuildStroageHistory>`<br>`>` | `f60` |  |  | `FUN_1404d4990`<br>0x1404d4990 | 352 |
-| `loseMiniGameGuildCoin` | `Unk_CMISTree<256>` | `f68` |  |  | `FUN_1404d4990`<br>0x1404d4990 | 353 |
+| `donateGuildCoin` | `ATL::`<br>`CAtlArray<`<br>`Unk_PayloadPtr<`<br>`CGuildStroageHistory>`<br>`>` | `f60` |  |  | `FUN_1404d4990`<br>0x1404d4990 | 352 |
+| `loseMiniGameGuildCoin` | `Unk_CMISTree<`<br>`256>` | `f68` |  |  | `FUN_1404d4990`<br>0x1404d4990 | 353 |

@@ -24,7 +24,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [BlueMarbleEventContext](Class-Atlas---commonfiles-%280-9-C%29#bluemarbleeventcontext) | 0x80 (pin) | CPtred | source |
 | [BonusGameBlueMarbleSlot](Class-Atlas---commonfiles-%280-9-C%29#bonusgamebluemarbleslot) | 0x28 (pin) | CPtred | source |
 | [BurningLevelupContext](Class-Atlas---commonfiles-%280-9-C%29#burninglevelupcontext) | 0xb8 (pin) | CPtred | source |
-| [CAchieve](Class-Atlas---commonfiles-%280-9-C%29#cachieve) | 0xe0 (pin) | CObjectCount<CAchieve>, CPtred | source |
+| [CAchieve](Class-Atlas---commonfiles-%280-9-C%29#cachieve) | 0xe0 (pin) | CObjectCount<CAchieve>,<br>CPtred | source |
 | [CAchieveCondition](Class-Atlas---commonfiles-%280-9-C%29#cachievecondition) | 0x30 (pin) | CObjectCount<CAchieveCondition>,<br>CConditionCommon | source |
 | [CAchieveData](Class-Atlas---commonfiles-%280-9-C%29#cachievedata) | 0xf8 (pin) | CObjectCount<CAchieveData>,<br>CCacheData,<br>CValidData<CAchieveData> | source |
 | [CAchieveGradeData](Class-Atlas---commonfiles-%280-9-C%29#cachievegradedata) | 0x90 (pin) | CPtred | source |
@@ -98,7 +98,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CFameTable](Class-Atlas---commonfiles-%280-9-C%29#cfametable) | 0x390 (pin) | TSingleton<CFameTable>,<br>CValidData<CFameTable> | source |
 | [CFeatureManager](Class-Atlas---commonfiles-%280-9-C%29#cfeaturemanager) | 0x100 (pin) | TSingleton<CFeatureManager>,<br>CValidData<CFeatureManager> | source |
 | [CFeatureTable](Class-Atlas---commonfiles-%280-9-C%29#cfeaturetable) | 0x50 (pin) | TSingleton<CFeatureTable> | source |
-| [CFieldData](Class-Atlas---commonfiles-%280-9-C%29#cfielddata) | 0x160 (pin) | CObjectCount<CFieldData>, CPtred | source |
+| [CFieldData](Class-Atlas---commonfiles-%280-9-C%29#cfielddata) | 0x160 (pin) | CObjectCount<CFieldData>,<br>CPtred | source |
 | [CFieldFeatureChecker](Class-Atlas---commonfiles-%280-9-C%29#cfieldfeaturechecker) | 0x20 (pin) | CPtred,<br>CValidData<CFieldFeatureChecker> | source |
 | [CFieldMetaTable](Class-Atlas---commonfiles-%280-9-C%29#cfieldmetatable) | 0x3b0 (pin) | TSingleton<CFieldMetaTable>,<br>CValidData<CFieldMetaTable> | source |
 | [CFieldMissionReward](Class-Atlas---commonfiles-%280-9-C%29#cfieldmissionreward) | 0x58 (pin) | CPtred | source |
@@ -232,7 +232,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CLocaleLanguage](Class-Atlas---commonfiles-%28C%29#clocalelanguage) | 0x28 (pin) | TSingleton<CLocaleLanguage> | source |
 | [CLocaleLanguageData](Class-Atlas---commonfiles-%28C%29#clocalelanguagedata) | 0x80 (pin) | CPtred | source |
 | [CLogCustomGroup](Class-Atlas---commonfiles-%28C%29#clogcustomgroup) | 0x58 (pin) | CPtred | source |
-| [CLogString](Class-Atlas---commonfiles-%28C%29#clogstring) | 0x188 (pin) | CThread, TSingleton<CLogString> | source |
+| [CLogString](Class-Atlas---commonfiles-%28C%29#clogstring) | 0x188 (pin) | CThread,<br>TSingleton<CLogString> | source |
 | [CLogStringCtx](Class-Atlas---commonfiles-%28C%29#clogstringctx) | 0x38 (pin) | CPtred | source |
 | [CLua](Class-Atlas---commonfiles-%28C%29#clua) | 0x70 (pin) | - | source |
 | [CLua::CLuaContext](Class-Atlas---commonfiles-%28C%29#cluacluacontext) | 0x60 (pin) | CPtred | source |
@@ -253,7 +253,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CMasteryReceipe](Class-Atlas---commonfiles-%28C%29#cmasteryreceipe) | 0xc0 (pin) | CPtred | source |
 | [CMasteryTable](Class-Atlas---commonfiles-%28C%29#cmasterytable) | 0x328 (pin) | TSingleton<CMasteryTable>,<br>CValidData<CMasteryTable> | source |
 | [CMD5Checksum](Class-Atlas---commonfiles-%28C%29#cmd5checksum) | 0x60 (scan) | - | source |
-| [CMentor](Class-Atlas---commonfiles-%28C%29#cmentor) | 0x60 (pin) | CPtred, CInOutStreamInterface | source |
+| [CMentor](Class-Atlas---commonfiles-%28C%29#cmentor) | 0x60 (pin) | CPtred,<br>CInOutStreamInterface | source |
 | [CMentorPairModePacket](Class-Atlas---commonfiles-%28C%29#cmentorpairmodepacket) | - | - | source |
 | [CMeratMarketBasketInfo](Class-Atlas---commonfiles-%28C%29#cmeratmarketbasketinfo) | 0x60 (pin) | CPtred | source |
 | [CMeratMarketPacket::BuyPacket](Class-Atlas---commonfiles-%28C%29#cmeratmarketpacketbuypacket) | 0x90 (pin) | CPtred | source |
@@ -341,7 +341,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CSystemMailContent](Class-Atlas---commonfiles-%28C%29#csystemmailcontent) | 0x50 (pin) | CCacheData,<br>CValidData<CSystemMailContent> | source |
 | [CTableCrypter](Class-Atlas---commonfiles-%28C%29#ctablecrypter) | - | IBufferCrypter | source |
 | [CTailEffectDataTable](Class-Atlas---commonfiles-%28C%29#ctaileffectdatatable) | 0x78 (pin) | TSingleton<CTailEffectDataTable> | source |
-| [CTalkScript](Class-Atlas---commonfiles-%28C%29#ctalkscript) | 0x90 (pin) | CPtred, CValidData<CTalkScript> | source |
+| [CTalkScript](Class-Atlas---commonfiles-%28C%29#ctalkscript) | 0x90 (pin) | CPtred,<br>CValidData<CTalkScript> | source |
 | [CTitle](Class-Atlas---commonfiles-%28C%29#ctitle) | 0x30 (pin) | CPtred | source |
 | [CTitleTable](Class-Atlas---commonfiles-%28C%29#ctitletable) | 0x98 (pin) | TSingleton<CTitleTable> | source |
 | [CTrafficOptimizer](Class-Atlas---commonfiles-%28C%29#ctrafficoptimizer) | 0x50 (pin) | TSingleton<CTrafficOptimizer> | source |
@@ -593,7 +593,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [ItemBoxEventContext](Class-Atlas---commonfiles-%28G-T%29#itemboxeventcontext) | 0x40 (pin) | CPtred | source |
 | [ItemBreakCommon::BreakItem](Class-Atlas---commonfiles-%28G-T%29#itembreakcommonbreakitem) | 0x28 (pin) | CPtred | source |
 | [ItemBreakCommon::BreakPreview](Class-Atlas---commonfiles-%28G-T%29#itembreakcommonbreakpreview) | 0x20 (pin) | CPtred | source |
-| [ItemBreakCommon::Unk_PreviewAmount](Class-Atlas---commonfiles-%28G-T%29#itembreakcommonunk_previewamount) | - | - | source |
+| [ItemBreakCommon::Unk_<br>PreviewAmount](Class-Atlas---commonfiles-%28G-T%29#itembreakcommonunk_previewamount) | - | - | source |
 | [ItemColorEx](Class-Atlas---commonfiles-%28G-T%29#itemcolorex) | 0x48 (pin) | CPtred | source |
 | [ItemDropContext](Class-Atlas---commonfiles-%28G-T%29#itemdropcontext) | 0x38 (pin) | - | source |
 | [ItemDropCount](Class-Atlas---commonfiles-%28G-T%29#itemdropcount) | 0x8 (pin) | - | source |
@@ -961,7 +961,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [Unk_False](Class-Atlas---commonfiles-%28T-W%29#unk_false) | - | - | source |
 | [Unk_FieldNewTag](Class-Atlas---commonfiles-%28T-W%29#unk_fieldnewtag) | - | - | source |
 | [Unk_FieldObjectDropContext](Class-Atlas---commonfiles-%28T-W%29#unk_fieldobjectdropcontext) | 0x80 (pin) | CPtred | source |
-| [Unk_FieldObjectDropListContext](Class-Atlas---commonfiles-%28T-W%29#unk_fieldobjectdroplistcontext) | 0x98 (pin) | CPtred | source |
+| [Unk_<br>FieldObjectDropListContext](Class-Atlas---commonfiles-%28T-W%29#unk_fieldobjectdroplistcontext) | 0x98 (pin) | CPtred | source |
 | [Unk_FieldPtr](Class-Atlas---commonfiles-%28T-W%29#unk_fieldptr) | 0x10 (comment) | - | source |
 | [Unk_FieldTaxi](Class-Atlas---commonfiles-%28T-W%29#unk_fieldtaxi) | 0x8 (pin) | - | source |
 | [Unk_FieldTimeSpan](Class-Atlas---commonfiles-%28T-W%29#unk_fieldtimespan) | 0x10 (pin) | - | source |
@@ -986,10 +986,10 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [Unk_GameEventValue88](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvalue88) | 0x38 (pin) | - | source |
 | [Unk_GameEventValueC50](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvaluec50) | 0x48 (pin) | - | source |
 | [Unk_GameEventValueDayItem](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvaluedayitem) | 0x78 (pin) | - | source |
-| [Unk_GameEventValueDungeonGroup](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvaluedungeongroup) | 0x40 (pin) | - | source |
-| [Unk_GameEventValueFieldObjectDrop](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvaluefieldobjectdrop) | 0x78 (pin) | - | source |
-| [Unk_GameEventValueFieldObjectDropList](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvaluefieldobjectdroplist) | 0x78 (pin) | - | source |
-| [Unk_GameEventValueFieldObjectDropList2](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvaluefieldobjectdroplist2) | 0x78 (pin) | Unk_GameEventValueFieldObjectDropList | source |
+| [Unk_<br>GameEventValueDungeonGroup](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvaluedungeongroup) | 0x40 (pin) | - | source |
+| [Unk_<br>GameEventValueFieldObjectDrop](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvaluefieldobjectdrop) | 0x78 (pin) | - | source |
+| [Unk_<br>GameEventValueFieldObjectDropList](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvaluefieldobjectdroplist) | 0x78 (pin) | - | source |
+| [Unk_<br>GameEventValueFieldObjectDropList2](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvaluefieldobjectdroplist2) | 0x78 (pin) | Unk_GameEventValueFieldObjectDropList | source |
 | [Unk_GameEventValueIdLists](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvalueidlists) | 0x78 (pin) | - | source |
 | [Unk_GameEventValueIdSet](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvalueidset) | 0x40 (pin) | - | source |
 | [Unk_GameEventValueSum](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvaluesum) | 0x48 (pin) | - | source |
@@ -1007,7 +1007,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [Unk_GiftItem](Class-Atlas---commonfiles-%28T-W%29#unk_giftitem) | - | CItemData | source |
 | [Unk_GiftOutput](Class-Atlas---commonfiles-%28T-W%29#unk_giftoutput) | - | - | source |
 | [Unk_GuildArr3](Class-Atlas---commonfiles-%28T-W%29#unk_guildarr3) | - | - | source |
-| [Unk_GuildArray](Class-Atlas---commonfiles-%28T-W%29#unk_guildarray) | 0x20 (pin) | ATL::CAtlArray<unsigned char> | source |
+| [Unk_GuildArray](Class-Atlas---commonfiles-%28T-W%29#unk_guildarray) | 0x20 (pin) | ATL::CAtlArray<unsigned<br>char> | source |
 | [Unk_GuildBlob](Class-Atlas---commonfiles-%28T-W%29#unk_guildblob) | - | - | source |
 | [Unk_GuildCharacter](Class-Atlas---commonfiles-%28T-W%29#unk_guildcharacter) | - | - | source |
 | [Unk_GuildHist](Class-Atlas---commonfiles-%28T-W%29#unk_guildhist) | - | - | source |

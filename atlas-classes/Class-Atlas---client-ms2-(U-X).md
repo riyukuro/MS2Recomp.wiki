@@ -54,7 +54,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 39 | own | `vfunc_39` | - | `virtual void vfunc_39()` |
 | 40 | own | `vfunc_40` | - | `virtual void vfunc_40()` |
 | 41 | own | `vfunc_41` | - | `virtual void vfunc_41()` |
-| 42 | own | `SetAlpha` | - | `virtual void SetAlpha(float alpha, bool flag)` |
+| 42 | own | `SetAlpha` | - | `virtual void SetAlpha(float alpha,`<br>`bool flag)` |
 
 ## Unk_WsD_FieldObj
 
@@ -66,8 +66,8 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 |---|---|---|---|---|
 | 0 | own | `vfunc_0` | - | `virtual void vfunc_0()` |
 | 1 | own | `vfunc_1` | - | `virtual void vfunc_1()` |
-| 2 | own | `ContainsPoint` | - | `virtual int ContainsPoint(Vector3 pt)` |
-| 3 | own | `DistanceTo` | - | `virtual float DistanceTo(Vector3 pt)` |
+| 2 | own | `ContainsPoint` | - | `virtual int ContainsPoint(Vector3`<br>`pt)` |
+| 3 | own | `DistanceTo` | - | `virtual float DistanceTo(Vector3`<br>`pt)` |
 
 ## Unk_WsD_FlagObj
 
@@ -274,7 +274,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 88 | own | `vfunc_88` | - | `virtual void vfunc_88()` |
 | 89 | own | `vfunc_89` | - | `virtual void vfunc_89()` |
 | 90 | own | `vfunc_90` | - | `virtual void vfunc_90()` |
-| 91 | own | `Create` | - | `virtual int Create(unsigned id, CWnd* parent)` |
+| 91 | own | `Create` | - | `virtual int Create(unsigned id, CWnd*`<br>`parent)` |
 
 ## Unk_WsD_MountPtr
 
@@ -369,9 +369,9 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 37 | own | `vfunc_37` | - | `virtual void vfunc_37()` |
 | 38 | own | `vfunc_38` | - | `virtual void vfunc_38()` |
 | 39 | own | `vfunc_39` | - | `virtual void vfunc_39()` |
-| 40 | own | `Notify` | - | `virtual void Notify(float a, float b, float c, float`<br>`d)` |
+| 40 | own | `Notify` | - | `virtual void Notify(float a, float b,`<br>`float c, float d)` |
 | 41 | own | `vfunc_41` | - | `virtual void vfunc_41()` |
-| 42 | own | `FadeOut` | - | `virtual void FadeOut(float alpha, int flag)` |
+| 42 | own | `FadeOut` | - | `virtual void FadeOut(float alpha, int`<br>`flag)` |
 
 ## Unk_WsD_Npc
 
@@ -399,7 +399,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 15 | own | `vfunc_15` | - | `virtual void vfunc_15()` |
 | 16 | own | `vfunc_16` | - | `virtual void vfunc_16()` |
 | 17 | own | `vfunc_17` | - | `virtual void vfunc_17()` |
-| 18 | own | `GetPosition` | - | `virtual Vector3* GetPosition(Vector3* out)` |
+| 18 | own | `GetPosition` | - | `virtual Vector3* GetPosition(`<br>`Vector3* out)` |
 | 19 | own | `vfunc_19` | - | `virtual void vfunc_19()` |
 | 20 | own | `vfunc_20` | - | `virtual void vfunc_20()` |
 | 21 | own | `vfunc_21` | - | `virtual void vfunc_21()` |
@@ -423,7 +423,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 39 | own | `vfunc_39` | - | `virtual void vfunc_39()` |
 | 40 | own | `vfunc_40` | - | `virtual void vfunc_40()` |
 | 41 | own | `vfunc_41` | - | `virtual void vfunc_41()` |
-| 42 | own | `SetAlpha` | - | `virtual void SetAlpha(float alpha, int flag)` |
+| 42 | own | `SetAlpha` | - | `virtual void SetAlpha(float alpha,`<br>`int flag)` |
 
 ## Unk_WsD_NpcPos
 
@@ -637,21 +637,21 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0x18 | `egf::EntityID` | `m_entityId` | id of the egf entity (0 = none) |
-| +0x20 | `int` | `m_id` | field object id (m_350 key; entity prop 0x60f82816) |
-| +0x24 | `int` | `m_visible` | entity prop 0xa0b6b179; FUN_141bc30a0 arg |
-| +0x28 | `int` | `m_enabled` | entity prop 0x14969c28; FUN_141bc3000 arg |
+| +0x20 | `int` | `m_id` | field object id (m_350 key;<br>entity prop 0x60f82816) |
+| +0x24 | `int` | `m_visible` | entity prop 0xa0b6b179;<br>FUN_141bc30a0 arg |
+| +0x28 | `int` | `m_enabled` | entity prop 0x14969c28;<br>FUN_141bc3000 arg |
 | +0x2c | `Vector3` | `m_pos` | entity prop 0xfd95ca52 |
 | +0x38 | `Vector3` | `m_scale` | entity prop 0x68c7c29d |
 | +0x44 | `Vector3` | `m_rot` | entity prop 0xfb190620 |
 | +0x50 | `Placement` | `m_placement` |  |
 | +0x148 | `int` | `m_mapType` | entity prop 0xa162d321 |
 | +0x14c | `int` | `m_proxyId` | copied to the proxy at +0x38 |
-| +0x150 | `int` | `m_portalTarget` | entity prop 0x1b8b1161 (types 4 and 0xb) |
-| +0x154 | `int` | `m_hidden` | nonzero -> entity prop 0xe084c8de |
+| +0x150 | `int` | `m_portalTarget` | entity prop 0x1b8b1161 (types 4<br>and 0xb) |
+| +0x154 | `int` | `m_hidden` | nonzero -> entity prop<br>0xe084c8de |
 | - | `unsigned char` | `m_pad158[8]` |  |
 | +0x160 | `int` | `m_type` | object type |
 | - | `unsigned char` | `m_pad164[0x1c]` |  |
-| +0x180 | `CStringA` | `m_model` | asset name (entity prop 0x770e5fc6) |
+| +0x180 | `CStringA` | `m_model` | asset name (entity prop<br>0x770e5fc6) |
 
 *Nested types:* `Placement`
 
@@ -1085,8 +1085,8 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `vf00` | - | `virtual void vf00()` |
-| 1 | own | `AddRef` | - | `virtual unsigned long AddRef()` |
-| 2 | own | `Release` | - | `virtual unsigned long Release()` |
+| 1 | own | `AddRef` | - | `virtual unsigned long`<br>`AddRef()` |
+| 2 | own | `Release` | - | `virtual unsigned long`<br>`Release()` |
 | 3 | own | `vf03` | - | `virtual void vf03()` |
 | 4 | own | `vf04` | - | `virtual void vf04()` |
 | 5 | own | `vf05` | - | `virtual void vf05()` |
@@ -1102,7 +1102,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 15 | own | `vf15` | - | `virtual void vf15()` |
 | 16 | own | `vf16` | - | `virtual void vf16()` |
 | 17 | own | `vf17` | - | `virtual void vf17()` |
-| 18 | own | `GetPosition` | - | `virtual Vector3 GetPosition()` |
+| 18 | own | `GetPosition` | - | `virtual Vector3`<br>`GetPosition()` |
 | 19 | own | `vf19` | - | `virtual void vf19()` |
 | 20 | own | `vf20` | - | `virtual void vf20()` |
 | 21 | own | `vf21` | - | `virtual void vf21()` |
@@ -1129,8 +1129,8 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 42 | own | `vf42` | - | `virtual void vf42()` |
 | 43 | own | `vf43` | - | `virtual void vf43()` |
 | 44 | own | `vf44` | - | `virtual void vf44()` |
-| 45 | own | `SetDistanceToFocus` | - | `virtual void SetDistanceToFocus(float fDist)` |
-| 46 | own | `SetCameraPosition` | - | `virtual void SetCameraPosition(const`<br>`Vector3& pos)` |
+| 45 | own | `SetDistanceToFocus` | - | `virtual void`<br>`SetDistanceToFocus(float`<br>`fDist)` |
+| 46 | own | `SetCameraPosition` | - | `virtual void`<br>`SetCameraPosition(const`<br>`Vector3& pos)` |
 
 ## Unk_WsG_App
 
@@ -1254,7 +1254,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 18 | own | `vf18` | - | `virtual void vf18()` |
 | 19 | own | `GetCurrent` | - | `virtual float GetCurrent()` |
 | 20 | own | `vf20` | - | `virtual void vf20()` |
-| 21 | own | `Reset` | - | `virtual void Reset(float fValue, int nFlags)` |
+| 21 | own | `Reset` | - | `virtual void Reset(float fValue, int`<br>`nFlags)` |
 
 ## Unk_WsG_Constants
 
@@ -1488,7 +1488,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 29 | own | `vf29` | - | `virtual void vf29()` |
 | 30 | own | `vf30` | - | `virtual void vf30()` |
 | 31 | own | `vf31` | - | `virtual void vf31()` |
-| 32 | own | `OnSpecialActorRefreshed` | - | `virtual void OnSpecialActorRefreshed(int`<br>`nClassId, int nActorId)` |
+| 32 | own | `OnSpecialActorRefreshed` | - | `virtual void`<br>`OnSpecialActorRefreshed(`<br>`int nClassId, int`<br>`nActorId)` |
 
 ## Unk_WsG_Task
 
@@ -1662,7 +1662,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 0 | own | `Unk_Slot0` | - | `virtual void Unk_Slot0()` |
 | 1 | own | `Unk_Slot1` | - | `virtual void Unk_Slot1()` |
 | 2 | own | `Unk_Slot2` | - | `virtual void Unk_Slot2()` |
-| 3 | own | `OnWorldStateChange` | - | `virtual void OnWorldStateChange(int arg)` |
+| 3 | own | `OnWorldStateChange` | - | `virtual void`<br>`OnWorldStateChange(int arg)` |
 
 ## Unk_WsI_AttachObj
 
@@ -1678,7 +1678,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 3 | own | `vfunc_3` | - | `virtual void vfunc_3()` |
 | 4 | own | `vfunc_4` | - | `virtual void vfunc_4()` |
 | 5 | own | `vfunc_5` | - | `virtual void vfunc_5()` |
-| 6 | own | `GetDefinition` | - | `virtual unsigned* GetDefinition()` |
+| 6 | own | `GetDefinition` | - | `virtual unsigned* GetDefinition(`<br>`)` |
 
 ## Unk_WsI_Bound
 
@@ -1689,7 +1689,7 @@ flags: placeholder-name, unit-local-view, no-fields
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `vfunc_0` | - | `virtual void vfunc_0()` |
-| 1 | own | `InitFromEntity` | - | `virtual int InitFromEntity(egf::Entity* pEntity)` |
+| 1 | own | `InitFromEntity` | - | `virtual int InitFromEntity(egf:`<br>`:Entity* pEntity)` |
 
 ## Unk_WsI_CameraSetup
 
@@ -1751,8 +1751,8 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `vfunc_0` | - | `virtual void vfunc_0()` |
-| 1 | own | `AddRef` | - | `virtual unsigned long AddRef()` |
-| 2 | own | `Release` | - | `virtual unsigned long Release()` |
+| 1 | own | `AddRef` | - | `virtual unsigned long AddRef(`<br>`)` |
+| 2 | own | `Release` | - | `virtual unsigned long Release(`<br>`)` |
 | 3 | own | `vfunc_3` | - | `virtual void vfunc_3()` |
 | 4 | own | `vfunc_4` | - | `virtual void vfunc_4()` |
 | 5 | own | `vfunc_5` | - | `virtual void vfunc_5()` |
@@ -1761,7 +1761,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 8 | own | `vfunc_8` | - | `virtual void vfunc_8()` |
 | 9 | own | `vfunc_9` | - | `virtual void vfunc_9()` |
 | 10 | own | `OnEntityAdded` | - | `virtual void OnEntityAdded()` |
-| 11 | own | `OnEntityAddedPost` | - | `virtual void OnEntityAddedPost()` |
+| 11 | own | `OnEntityAddedPost` | - | `virtual void OnEntityAddedPost(`<br>`)` |
 
 ## Unk_WsI_IdValue
 
@@ -2124,7 +2124,7 @@ flags: placeholder-name
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x00 | `ATL::CRBMap<egf::EntityID, efd::SmartPointer<CProxyObject> >` | `m_proxies` |  |
+| +0x00 | `ATL::CRBMap<egf::EntityID, efd::`<br>`SmartPointer<CProxyObject> >` | `m_proxies` |  |
 | +0x30 | `int` | `m_nEnabled` |  |
 
 ## Unk_WsProxyMgr
@@ -2135,7 +2135,7 @@ flags: placeholder-name
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x00 | `ATL::CRBMap<egf::EntityID, efd::SmartPointer<CProxyObject> >` | `m_proxies` |  |
+| +0x00 | `ATL::CRBMap<egf::EntityID, efd::`<br>`SmartPointer<CProxyObject> >` | `m_proxies` |  |
 | +0x30 | `int` | `m_nEnabled` |  |
 
 ## Unk_WsPtred
@@ -2153,19 +2153,19 @@ flags: placeholder-name, size-unknown, offsets-incomplete
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | - | `unsigned char` | `m_pad18[0x5c - 0x18]` |  |
-| - | `int` | `m_5c` | 0: the map needs the housing service's<br>check before a guild-house move<br>(CGuildManager::FUN_1413ba4b0 |
+| - | `int` | `m_5c` | 0: the map needs the<br>housing service's check<br>before a guild-house move<br>(CGuildManager::FUN_1413ba4b0 |
 | - | `unsigned char` | `m_pad60[0x1c8 - 0x60]` |  |
-| - | `int` | `m_1c8` | passed to a manager setter by<br>FUN_141bcda90 |
+| - | `int` | `m_1c8` | passed to a manager setter<br>by FUN_141bcda90 |
 | - | `unsigned char` | `m_pad1cc[0x1e4 - 0x1cc]` |  |
 | - | `int` | `m_1e4` | ditto |
 | - | `unsigned char` | `m_pad1e8[0x1f0 - 0x1e8]` |  |
 | - | `char` | `m_1f0` |  |
 | - | `unsigned char` | `m_pad1f1[3]` |  |
-| - | `float` | `m_1f4` | base value of a speed/range scale<br>(FUN_141bcfc50) |
+| - | `float` | `m_1f4` | base value of a<br>speed/range scale<br>(FUN_141bcfc50) |
 | - | `unsigned char` | `m_pad1f8[0x23c - 0x1f8]` |  |
-| - | `float` | `m_23c` | camera distance (exe 0x141bbbdde movss<br>xmm1) |
+| - | `float` | `m_23c` | camera distance (exe<br>0x141bbbdde movss xmm1) |
 | - | `unsigned char` | `m_pad240[0x24c - 0x240]` |  |
-| - | `char` | `m_24c` | flag tested at the end of FUN_141bcda90 |
+| - | `char` | `m_24c` | flag tested at the end of<br>FUN_141bcda90 |
 | - | `unsigned char` | `m_pad24d[0x254 - 0x24d]` |  |
 | - | `int` | `m_254` | passed to FUN_1416105a0 |
 | - | `int` | `m_258` |  |
@@ -2827,7 +2827,7 @@ flags: placeholder-name, unit-local-view, size-unknown
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `WS_VSLOT10` | - | `WS_VSLOT10() WS_VSLOT10(1) WS_VSLOT10(2) WS_VSLOT10(3)`<br>`WS_VSLOT10(4) WS_VSLOT10(5) WS_VSLOT10(6) WS_VSLOT10(`<br>`7) WS_VSLOT10(8) WS_VSLOT10(9) WS_VSLOT10(10)`<br>`WS_VSLOT10(11) WS_VSLOT10(` |
+| 0 | own | `WS_VSLOT10` | - | `WS_VSLOT10() WS_VSLOT10(1)`<br>`WS_VSLOT10(2) WS_VSLOT10(3)`<br>`WS_VSLOT10(4) WS_VSLOT10(5)`<br>`WS_VSLOT10(6) WS_VSLOT10(7)`<br>`WS_VSLOT10(8) WS_VSLOT10(9)`<br>`WS_VSLOT10(10) WS_VSLOT10(11)`<br>`WS_VSLOT10(` |
 
 ## Unk_XmlDeclLocal
 
@@ -2879,14 +2879,14 @@ RTTI `UpdateAffectsFunctor` · TD `0x143a69498` · 2 RTTI vftables, 4 slots · f
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `ecr::SceneGraphService::`<br>`EntitySceneGraphFunctor` | 0 | -1 | 0 | 0 | 64 | yes |
-| 2 | `ecr::SceneGraphService::`<br>`HandleSceneGraphFunctor` | 8 | -1 | 0 | 0 | 64 | yes |
+| 1 | `ecr::`<br>`SceneGraphService::`<br>`EntitySceneGraphFunctor` | 0 | -1 | 0 | 0 | 64 | yes |
+| 2 | `ecr::`<br>`SceneGraphService::`<br>`HandleSceneGraphFunctor` | 8 | -1 | 0 | 0 | 64 | yes |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UpdateAffectsFunctor` | `0x1409a7d30` | `virtual ~UpdateAffectsFunctor()` |
-| 1 | own | `operator` | `0x1409a84d0` | `virtual efd::Bool operator()(const egf:`<br>`:Entity* pEntity, const efd::vector<`<br>`NiObjectPtr>& objects)` |
-| 2 | own | `operator` | `0x1409a8470` | `virtual efd::Bool operator()(const ecr:`<br>`:SceneGraphService::SceneGraphHandle`<br>`handle, const efd::vector<NiObjectPtr>&`<br>`objects)` |
+| 0 | own | `~UpdateAffectsFunctor` | `0x1409a7d30` | `virtual`<br>`~UpdateAffectsFunctor(`<br>`)` |
+| 1 | own | `operator` | `0x1409a84d0` | `virtual efd::Bool`<br>`operator()(const`<br>`egf::Entity*`<br>`pEntity, const efd::`<br>`vector<NiObjectPtr>`<br>`& objects)` |
+| 2 | own | `operator` | `0x1409a8470` | `virtual efd::Bool`<br>`operator()(const`<br>`ecr::`<br>`SceneGraphService::`<br>`SceneGraphHandle`<br>`handle, const efd::`<br>`vector<NiObjectPtr>`<br>`& objects)` |
 
 ### Vftable `0x142db5b80` · subobject +0x0 · 2 slots
 
@@ -2920,7 +2920,7 @@ RTTI `UpdateSceneTProc` · TD `0x143a776d8` · 1 RTTI vftables, 3 slots · flags
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `efd::LoopedThreadProcedure` | 0 | -1 | 0 | 2 | 64 | yes |
+| 1 | `efd::`<br>`LoopedThreadProcedure` | 0 | -1 | 0 | 2 | 64 | yes |
 | 2 | `efd::ThreadFunctor` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
@@ -2928,14 +2928,14 @@ RTTI `UpdateSceneTProc` · TD `0x143a776d8` · 1 RTTI vftables, 3 slots · flags
 |---|---|---|---|
 | +0x08 | `unsigned int` | `m_nFirst` |  |
 | +0x0c | `unsigned int` | `m_nCount` |  |
-| +0x10 | `int` | `m_eOrder` | , eSU_Max (6) until assigned |
+| +0x10 | `int` | `m_eOrder` | , eSU_Max (6) until<br>assigned |
 | +0x18 | `NiSPWorkflowManager` | `m_kWorkflow` |  |
 | +0x50 | `NiBatchedUpdateProcess` | `m_kProcess` |  |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UpdateSceneTProc` | `0x140d9ec30` | `virtual ~UpdateSceneTProc()` |
-| 1 | own | `LoopedProcedure` | `0x140d9e650` | `virtual bool LoopedProcedure(efd::Thread*`<br>`pArg)` |
+| 0 | own | `~UpdateSceneTProc` | `0x140d9ec30` | `virtual`<br>`~UpdateSceneTProc()` |
+| 1 | own | `LoopedProcedure` | `0x140d9e650` | `virtual bool`<br>`LoopedProcedure(efd::`<br>`Thread* pArg)` |
 
 ### Vftable `0x142e340b8` · subobject +0x0 · 3 slots
 
@@ -2965,7 +2965,7 @@ flags: offsets-incomplete
 | - | `MS2Ptr<ASUIComponent>` | `m_clip` |  |
 | - | `MS2Ptr<ASMovieClip>` | `m_gauge` |  |
 | +0x40 | `ATL::CAtlMap<int,MS2Ptr<Unk_AsBuff> >` | `m_pending` |  |
-| +0x88 | `ATL::CAtlMap<unsigned,MS2Ptr<ASEffectManager> >` | `m_buffs` |  |
+| +0x88 | `ATL::CAtlMap<unsigned,MS2Ptr<`<br>`ASEffectManager> >` | `m_buffs` |  |
 
 ## ViewCubeMapProfileAction
 
@@ -2990,7 +2990,7 @@ COL `0x143253270` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140966540` | `ViewCubeMapProfileAction::~ViewCubeMapProfileAction` | - |
+| 0 | `0x140966540` | `ViewCubeMapProfileAction::`<br>`~ViewCubeMapProfileAction` | - |
 | 1 | `0x140959710` | `ViewCubeMapProfileAction::vfunc_1` | - |
 | 2 | `0x140959720` | `ViewCubeMapProfileAction::vfunc_2` | - |
 | 3 | `0x140954ff0` | `ActionKeyObject::vfunc_3` | yes |
@@ -3028,8 +3028,8 @@ RTTI `WeaponAttachTransformNode` · TD `0x143a9e420` · 1 RTTI vftables, 42 slot
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| static | `const NiRTTI` | `ms_RTTI` | (constructed in unit_14011fb10) |
-| +0x138 | `NiAVObject*` | `m_pFollow` | the node whose world rotation turns the<br>base offset |
+| static | `const NiRTTI` | `ms_RTTI` | (constructed in<br>unit_14011fb10) |
+| +0x138 | `NiAVObject*` | `m_pFollow` | the node whose world<br>rotation turns the base<br>offset |
 | +0x140 | `MS2Ptr<INodeMovement>` | `m_spMovement` |  |
 | +0x150 | `int` | `m_nMode` | 0 = plain child node |
 | +0x154 | `int` | `m_bUseMovement` |  |
@@ -3038,10 +3038,10 @@ RTTI `WeaponAttachTransformNode` · TD `0x143a9e420` · 1 RTTI vftables, 42 slot
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~WeaponAttachTransformNode` | `0x141b76d50` | `virtual`<br>`~WeaponAttachTransformNode()` |
-| 1 | own | `GetRTTI` | `0x141b77240` | `virtual const NiRTTI* GetRTTI()`<br>`const` |
-| 2 | own | `CreateClone` | `0x141b76a90` | `virtual NiObject* CreateClone(`<br>`NiCloningProcess& kCloning)` |
-| 3 | own | `UpdateWorldData` | `0x141b76dc0` | `virtual void UpdateWorldData()` |
+| 0 | own | `~WeaponAttachTransformNode` | `0x141b76d50` | `virtual`<br>`~WeaponAttachTransformNode(`<br>`)` |
+| 1 | own | `GetRTTI` | `0x141b77240` | `virtual const NiRTTI*`<br>`GetRTTI() const` |
+| 2 | own | `CreateClone` | `0x141b76a90` | `virtual NiObject*`<br>`CreateClone(`<br>`NiCloningProcess&`<br>`kCloning)` |
+| 3 | own | `UpdateWorldData` | `0x141b76dc0` | `virtual void`<br>`UpdateWorldData()` |
 
 ### Vftable `0x142ff47d8` · subobject +0x0 · 42 slots
 
@@ -3049,7 +3049,7 @@ COL `0x1432cb388` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x141b771e0` | `WeaponAttachTransformNode::~WeaponAttachTransformNode` | yes |
+| 0 | `0x141b771e0` | `WeaponAttachTransformNode::`<br>`~WeaponAttachTransformNode` | yes |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
 | 2 | `0x141b77240` | `WeaponAttachTransformNode::GetRTTI` | yes |
 | 3 | `0x141b76a90` | `WeaponAttachTransformNode::CreateClone` | yes |
@@ -3114,7 +3114,7 @@ RTTI `WeatherEffect` · TD `0x143a9e480` · 1 RTTI vftables, 13 slots · flags: 
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 3 | own | `vfunc_3` | `0x141b773d0` | `virtual bool vfunc_3(const CEffectParam* pParam,`<br>`Unk_EffectTarget* pTarget)` |
+| 3 | own | `vfunc_3` | `0x141b773d0` | `virtual bool vfunc_3(const`<br>`CEffectParam* pParam,`<br>`Unk_EffectTarget* pTarget)` |
 | 4 | own | `vfunc_4` | `0x141b77430` | `virtual void vfunc_4()` |
 | 7 | own | `vfunc_7` | `0x141b77470` | `virtual void vfunc_7()` |
 | 12 | own | `vfunc_12` | `0x141b774a0` | `virtual int vfunc_12()` |
@@ -3160,7 +3160,7 @@ RTTI `WeatherEffectParam` · TD `0x143a9e450` · 1 RTTI vftables, 8 slots · fla
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 1 | own | `vfunc_1` | `0x141b772a0` | `virtual void vfunc_1(Unk_140165cf0* pNode)` |
+| 1 | own | `vfunc_1` | `0x141b772a0` | `virtual void vfunc_1(`<br>`Unk_140165cf0* pNode)` |
 | 6 | own | `vfunc_6` | `0x141b772f0` | `virtual CEffectPtr vfunc_6()` |
 
 ### Vftable `0x142ff4978` · subobject +0x0 · 8 slots
@@ -3206,12 +3206,12 @@ RTTI `name` · TD `0x143a942f0` · 1 RTTI vftables, 23 slots · flags: offsets-i
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~WorldFadeOutRenderStep` | `0x1416bada0` | `virtual ~WorldFadeOutRenderStep()` |
-| 1 | own | `GetRTTI` | `0x1416bb2b0` | `virtual const NiRTTI* GetRTTI() const` |
-| 13 | own | `vfunc_13` | `0x1416bb2d0` | `virtual bool vfunc_13()` |
-| 14 | own | `vfunc_14` | `0x1416bb2c0` | `virtual bool vfunc_14()` |
-| 15 | own | `vfunc_15` | `0x1416bae20` | `virtual bool vfunc_15(unsigned int a,`<br>`void* b)` |
-| 19 | own | `vfunc_19` | `0x1416bb0a0` | `virtual void vfunc_19()` |
+| 0 | own | `~WorldFadeOutRenderStep` | `0x1416bada0` | `virtual`<br>`~WorldFadeOutRenderStep(`<br>`)` |
+| 1 | own | `GetRTTI` | `0x1416bb2b0` | `virtual const NiRTTI*`<br>`GetRTTI() const` |
+| 13 | own | `vfunc_13` | `0x1416bb2d0` | `virtual bool vfunc_13(`<br>`)` |
+| 14 | own | `vfunc_14` | `0x1416bb2c0` | `virtual bool vfunc_14(`<br>`)` |
+| 15 | own | `vfunc_15` | `0x1416bae20` | `virtual bool vfunc_15(`<br>`unsigned int a, void*`<br>`b)` |
+| 19 | own | `vfunc_19` | `0x1416bb0a0` | `virtual void vfunc_19(`<br>`)` |
 
 ### Vftable `0x142f53c98` · subobject +0x0 · 23 slots
 
@@ -3219,11 +3219,11 @@ COL `0x1432b1570` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1416bb250` | `WorldFadeOutRenderStep::~WorldFadeOutRenderStep` | yes |
+| 0 | `0x1416bb250` | `WorldFadeOutRenderStep::`<br>`~WorldFadeOutRenderStep` | yes |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
 | 2 | `0x1416bb2b0` | `WorldFadeOutRenderStep::GetRTTI` | yes |
-| 3 | `0x141d44560` | `NiClickRenderStep::SetOutputRenderTargetGroup` | - |
-| 4 | `0x141d44380` | `NiClickRenderStep::GetOutputRenderTargetGroup` | - |
+| 3 | `0x141d44560` | `NiClickRenderStep::`<br>`SetOutputRenderTargetGroup` | - |
+| 4 | `0x141d44380` | `NiClickRenderStep::`<br>`GetOutputRenderTargetGroup` | - |
 | 5 | `0x141d44370` | `NiClickRenderStep::GetNumObjectsDrawn` | - |
 | 6 | `0x141d44360` | `NiClickRenderStep::GetCullTime` | - |
 | 7 | `0x141d443e0` | `NiClickRenderStep::GetRenderTime` | - |
@@ -3260,7 +3260,7 @@ RTTI `WorldService` · TD `0x143a9ec68` · 3 RTTI vftables, 18 slots · flags: v
 | 1 | `efd::ISystemService` | 0 | -1 | 0 | 2 | 64 | yes |
 | 2 | `efd::IBase` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
-| 4 | `TSingleton<class WorldService>` | 24 | -1 | 0 | 0 | 64 | yes |
+| 4 | `TSingleton<class`<br>`WorldService>` | 24 | -1 | 0 | 0 | 64 | yes |
 | 5 | `IMessageListener` | 32 | -1 | 0 | 0 | 64 | yes |
 
 | Offset | Type | Name | Notes |
@@ -3268,35 +3268,35 @@ RTTI `WorldService` · TD `0x143a9ec68` · 3 RTTI vftables, 18 slots · flags: v
 | +0x30 | `efd::Category` | `m_category` | own globally unique<br>category (OnInit) |
 | +0x38 | `efd::Category` | `m_038` |  |
 | +0x40 | `int` | `m_040` |  |
-| +0x48 | `std::set<void*>` | `m_048` | ctor 0x141bf32d0 / dtor<br>0x141bf5ed0 TYPE? |
-| +0x58 | `ATL::CAtlList<Unk_WsV058>` | `m_058` | 0x141bef200 / 0x141bf4960 |
-| +0x88 | `std::list<Unk_WsElem>` | `m_088` | 0x141bf2fa0 / 0x141bf5c60<br>TYPE? |
-| +0x98 | `std::list<Unk_WsElem>` | `m_098` | same type as m_088 |
-| +0xa8 | `Vector3` | `m_0a8` | copy of DAT_143b01a60 (a<br>point constant) |
+| +0x48 | `std::set<void*>` | `m_048` | ctor 0x141bf32d0 /<br>dtor 0x141bf5ed0 TYPE? |
+| +0x58 | `ATL::CAtlList<`<br>`Unk_WsV058>` | `m_058` | 0x141bef200 /<br>0x141bf4960 |
+| +0x88 | `std::list<`<br>`Unk_WsElem>` | `m_088` | 0x141bf2fa0 /<br>0x141bf5c60 TYPE? |
+| +0x98 | `std::list<`<br>`Unk_WsElem>` | `m_098` | same type as m_088 |
+| +0xa8 | `Vector3` | `m_0a8` | copy of DAT_143b01a60<br>(a point constant) |
 | +0xb4 | `float` | `m_0b4` | 3000.0f |
-| +0xb8 | `ATL::CRBMap<unsigned`<br>`__int64, Unk_WsV0b8>` | `m_0b8` | 0x141beff50 / 0x141bf4d50 |
-| +0xe8 | `ATL::CRBMap<unsigned,`<br>`Unk_WsV0e8>` | `m_0e8` | 0x141befd10 / 0x141bf4bd0 |
-| +0x118 | `ATL::CRBMap<unsigned,`<br>`Unk_WsV118>` | `m_118` | 0x141befd40 / 0x141bf4bf0 |
-| +0x148 | `ATL::CRBMap<unsigned,`<br>`Unk_WsV148>` | `m_148` | 0x141befce0 / 0x141bf4bb0 |
-| +0x178 | `ATL::CAtlList<efd::`<br>`SmartPointer<GameObject> >` | `m_178` | 0x140963ae0 / 0x1409647c0<br>(shared; the dtor releases<br>the objects) |
-| +0x1a8 | `ATL::CRBMap<unsigned,`<br>`Unk_WsV1a8>` | `m_1a8` | 0x141befcb0 / 0x141bf4b90 |
-| +0x1d8 | `std::map<unsigned __int64,`<br>`Unk_WsV1d8>` | `m_1d8` | 0x141bf30e0 / 0x141bf5d50 |
-| +0x1e8 | `std::map<int, std::set<`<br>`unsigned __int64> >` | `m_1e8` | 0x141bf2ff0 / 0x141bf5cb0 |
-| +0x1f8 | `std::map<int, Unk_WsV1f8>` | `m_1f8` | 0x141bf2fc0 / 0x141bf5c90 |
-| +0x208 | `ATL::CAtlMap<unsigned,`<br>`Unk_WsV208>` | `m_208` | 0x141bef530 / 0x141bf4a10 |
+| +0xb8 | `ATL::CRBMap<`<br>`unsigned __int64,`<br>`Unk_WsV0b8>` | `m_0b8` | 0x141beff50 /<br>0x141bf4d50 |
+| +0xe8 | `ATL::CRBMap<`<br>`unsigned, Unk_WsV0e8>` | `m_0e8` | 0x141befd10 /<br>0x141bf4bd0 |
+| +0x118 | `ATL::CRBMap<`<br>`unsigned, Unk_WsV118>` | `m_118` | 0x141befd40 /<br>0x141bf4bf0 |
+| +0x148 | `ATL::CRBMap<`<br>`unsigned, Unk_WsV148>` | `m_148` | 0x141befce0 /<br>0x141bf4bb0 |
+| +0x178 | `ATL::CAtlList<efd:`<br>`:SmartPointer<`<br>`GameObject> >` | `m_178` | 0x140963ae0 /<br>0x1409647c0 (shared;<br>the dtor releases the<br>objects) |
+| +0x1a8 | `ATL::CRBMap<`<br>`unsigned, Unk_WsV1a8>` | `m_1a8` | 0x141befcb0 /<br>0x141bf4b90 |
+| +0x1d8 | `std::map<unsigned`<br>`__int64, Unk_WsV1d8>` | `m_1d8` | 0x141bf30e0 /<br>0x141bf5d50 |
+| +0x1e8 | `std::map<int, std:`<br>`:set<unsigned`<br>`__int64> >` | `m_1e8` | 0x141bf2ff0 /<br>0x141bf5cb0 |
+| +0x1f8 | `std::map<int,`<br>`Unk_WsV1f8>` | `m_1f8` | 0x141bf2fc0 /<br>0x141bf5c90 |
+| +0x208 | `ATL::CAtlMap<`<br>`unsigned, Unk_WsV208>` | `m_208` | 0x141bef530 /<br>0x141bf4a10 |
 | +0x250 | `CString` | `m_250` |  |
 | +0x258 | `CString` | `m_258` |  |
 | +0x260 | `int` | `m_state` | = 7 |
 | +0x264 | `int` | `m_prevState` | = 7 |
-| +0x268 | `efd::SmartPointer<egf::`<br>`EntityManager>` | `m_268` | GetSystemServiceAs<EntityManager><br>(OnInit, 0x07001000) |
-| +0x270 | `efd::SmartPointer<efd::`<br>`MessageService>` | `m_spMessageService` |  |
-| +0x278 | `egf::Scheduler*` | `m_278` | GetSystemServiceAs<Scheduler><br>(OnInit, 0x07001002), not<br>ref-counted |
+| +0x268 | `efd::SmartPointer<`<br>`egf::EntityManager>` | `m_268` | GetSystemServiceAs<EntityManager><br>(OnInit, 0x07001000) |
+| +0x270 | `efd::SmartPointer<`<br>`efd::MessageService>` | `m_spMessageService` |  |
+| +0x278 | `egf::Scheduler*` | `m_278` | GetSystemServiceAs<Scheduler><br>(OnInit, 0x07001002),<br>not ref-counted |
 | +0x280 | `bool` | `m_280` |  |
 | +0x284 | `int` | `m_284` |  |
 | +0x288 | `int` | `m_288` |  |
 | +0x28c | `int` | `m_28c` | = 1 |
 | +0x290 | `CStringW` | `m_290` |  |
-| +0x298 | `MS2Ptr<CFieldDataCli>` | `m_298` | the current field<br>(CFieldDataCli::Find);<br>WorldService views it as<br>Unk_WsPtred298 |
+| +0x298 | `MS2Ptr<`<br>`CFieldDataCli>` | `m_298` | the current field<br>(CFieldDataCli::Find);<br>WorldService views it<br>as Unk_WsPtred298 |
 | +0x2a8 | `int` | `m_2a8` | = 1 |
 | +0x2ac | `int` | `m_2ac` |  |
 | +0x2b0 | `int` | `m_2b0` |  |
@@ -3306,46 +3306,46 @@ RTTI `WorldService` · TD `0x143a9ec68` · 3 RTTI vftables, 18 slots · flags: v
 | +0x2c0 | `int` | `m_2c0` |  |
 | +0x2c8 | `void*` | `m_2c8` |  |
 | +0x2d0 | `int` | `m_2d0` |  |
-| +0x2d8 | `efd::SmartPointer<efd::`<br>`ISystemService>` | `m_2d8` | dtor 0x140dc13f0 TYPE? |
+| +0x2d8 | `efd::SmartPointer<`<br>`efd::ISystemService>` | `m_2d8` | dtor 0x140dc13f0 TYPE? |
 | +0x2e0 | `bool` | `m_2e0` |  |
-| +0x2e8 | `std::map<unsigned __int64,`<br>`Unk_WsV2e8>` | `m_2e8` | 0x141bf30b0 / 0x141bf5d30 |
-| +0x2f8 | `ATL::CAtlMap<unsigned`<br>`__int64, Unk_WsV2f8>` | `m_2f8` | 0x141befad0 / 0x141bf4b30 |
-| +0x340 | `Unk_WsNiPtr<`<br>`CWireframeManager>` | `m_340` | 0x141bf1020 / 0x141bf54e0<br>(OnInit: new<br>CWireframeManager) |
-| +0x348 | `Unk_WsNiPtr<Unk_WsElem>` | `m_348` | 0x141bf0f90 / 0x141bf5470<br>TYPE? |
-| +0x350 | `ATL::CAtlMap<unsigned,`<br>`Unk_WsV350>` | `m_350` | 0x141bef260 / 0x141bf4980 |
+| +0x2e8 | `std::map<unsigned`<br>`__int64, Unk_WsV2e8>` | `m_2e8` | 0x141bf30b0 /<br>0x141bf5d30 |
+| +0x2f8 | `ATL::CAtlMap<`<br>`unsigned __int64,`<br>`Unk_WsV2f8>` | `m_2f8` | 0x141befad0 /<br>0x141bf4b30 |
+| +0x340 | `Unk_WsNiPtr<`<br>`CWireframeManager>` | `m_340` | 0x141bf1020 /<br>0x141bf54e0 (OnInit:<br>new CWireframeManager) |
+| +0x348 | `Unk_WsNiPtr<`<br>`Unk_WsElem>` | `m_348` | 0x141bf0f90 /<br>0x141bf5470 TYPE? |
+| +0x350 | `ATL::CAtlMap<`<br>`unsigned, Unk_WsV350>` | `m_350` | 0x141bef260 /<br>0x141bf4980 |
 | +0x398 | `int` | `m_398` |  |
-| +0x3a0 | `ATL::CAtlMap<unsigned,`<br>`Unk_WsV3a0>` | `m_3a0` | 0x141bef710 / 0x141bf4a70 |
+| +0x3a0 | `ATL::CAtlMap<`<br>`unsigned, Unk_WsV3a0>` | `m_3a0` | 0x141bef710 /<br>0x141bf4a70 |
 | +0x3e8 | `CGlobalKeyTextCallback` | `m_3e8` |  |
-| +0x3f0 | `ATL::CRBMap<Unk_WsP16,`<br>`Unk_WsP16>` | `m_3f0` | 0x141234580 / 0x141234d30<br>(shared) |
-| +0x420 | `ATL::CAtlMap<unsigned`<br>`__int64, Unk_WsV420>` | `m_420` | 0x141bef9e0 / 0x141bf4b00 |
-| +0x468 | `ATL::CAtlMap<unsigned`<br>`__int64, Unk_WsV468>` | `m_468` | 0x141befbc0 / 0x141bf4b60 |
-| +0x4b0 | `ATL::CRBMap<CString,`<br>`Unk_WsV4b0>` | `m_4b0` | 0x141befe60 / 0x141bf4cb0 |
-| +0x4e0 | `ATL::CRBMap<unsigned`<br>`__int64, Unk_WsV4e0>` | `m_4e0` | 0x141befdd0 / 0x141bf4c50 |
-| +0x510 | `ATL::CRBMap<CString,`<br>`Unk_WsV510>` | `m_510` | 0x141befec0 / 0x141bf4cf0 |
-| +0x540 | `ATL::CRBMap<int,`<br>`Unk_WsV540>` | `m_540` | 0x141beff80 / 0x141bf4d70 |
-| +0x570 | `ATL::CRBMap<int,`<br>`Unk_WsV570>` | `m_570` | 0x141beffb0 / 0x141bf4d90 |
-| +0x5a0 | `ATL::CAtlMap<unsigned`<br>`__int64, Unk_WsV5a0>` | `m_5a0` | 0x141bef8f0 / 0x141bf4ad0 |
-| +0x5e8 | `ATL::CRBMap<CString,`<br>`Unk_WsV5e8>` | `m_5e8` | 0x141befe30 / 0x141bf4c90 |
-| +0x618 | `ATL::CRBMap<CString,`<br>`Unk_WsV5e8>` | `m_618` | same type as m_5e8 |
-| +0x648 | `ATL::CRBMap<unsigned`<br>`__int64, Unk_WsPod8>` | `m_648` | 0x140cb6ab0 / 0x140cb6cd0<br>(shared) |
-| +0x678 | `ATL::CRBMap<CString,`<br>`Unk_WsV678>` | `m_678` | 0x141befe90 / 0x141bf4cd0 |
-| +0x6a8 | `ATL::CRBMap<unsigned`<br>`__int64, Unk_WsV6a8>` | `m_6a8` | 0x141befef0 / 0x141bf4d10 |
-| +0x6d8 | `ATL::CRBMap<unsigned`<br>`__int64, Unk_WsV6d8>` | `m_6d8` | 0x141befda0 / 0x141bf4c30 |
-| +0x708 | `ATL::CRBMap<unsigned,`<br>`Unk_WsV708>` | `m_708` | 0x141befd70 / 0x141bf4c10 |
-| +0x738 | `ATL::CAtlMap<unsigned,`<br>`Unk_WsV738>` | `m_738` | 0x141bef350 / 0x141bf49b0 |
-| +0x780 | `ATL::CAtlMap<unsigned,`<br>`Unk_WsV780>` | `m_780` | 0x141bef800 / 0x141bf4aa0 |
-| +0x7c8 | `ATL::CRBMap<CString,`<br>`Unk_WsV7c8>` | `m_7c8` | 0x141befe00 / 0x141bf4c70 |
-| +0x7f8 | `__int64` | `m_7f8` | never touched by the CU<br>(padding or unused) |
+| +0x3f0 | `ATL::CRBMap<`<br>`Unk_WsP16, Unk_WsP16>` | `m_3f0` | 0x141234580 /<br>0x141234d30 (shared) |
+| +0x420 | `ATL::CAtlMap<`<br>`unsigned __int64,`<br>`Unk_WsV420>` | `m_420` | 0x141bef9e0 /<br>0x141bf4b00 |
+| +0x468 | `ATL::CAtlMap<`<br>`unsigned __int64,`<br>`Unk_WsV468>` | `m_468` | 0x141befbc0 /<br>0x141bf4b60 |
+| +0x4b0 | `ATL::CRBMap<`<br>`CString, Unk_WsV4b0>` | `m_4b0` | 0x141befe60 /<br>0x141bf4cb0 |
+| +0x4e0 | `ATL::CRBMap<`<br>`unsigned __int64,`<br>`Unk_WsV4e0>` | `m_4e0` | 0x141befdd0 /<br>0x141bf4c50 |
+| +0x510 | `ATL::CRBMap<`<br>`CString, Unk_WsV510>` | `m_510` | 0x141befec0 /<br>0x141bf4cf0 |
+| +0x540 | `ATL::CRBMap<int,`<br>`Unk_WsV540>` | `m_540` | 0x141beff80 /<br>0x141bf4d70 |
+| +0x570 | `ATL::CRBMap<int,`<br>`Unk_WsV570>` | `m_570` | 0x141beffb0 /<br>0x141bf4d90 |
+| +0x5a0 | `ATL::CAtlMap<`<br>`unsigned __int64,`<br>`Unk_WsV5a0>` | `m_5a0` | 0x141bef8f0 /<br>0x141bf4ad0 |
+| +0x5e8 | `ATL::CRBMap<`<br>`CString, Unk_WsV5e8>` | `m_5e8` | 0x141befe30 /<br>0x141bf4c90 |
+| +0x618 | `ATL::CRBMap<`<br>`CString, Unk_WsV5e8>` | `m_618` | same type as m_5e8 |
+| +0x648 | `ATL::CRBMap<`<br>`unsigned __int64,`<br>`Unk_WsPod8>` | `m_648` | 0x140cb6ab0 /<br>0x140cb6cd0 (shared) |
+| +0x678 | `ATL::CRBMap<`<br>`CString, Unk_WsV678>` | `m_678` | 0x141befe90 /<br>0x141bf4cd0 |
+| +0x6a8 | `ATL::CRBMap<`<br>`unsigned __int64,`<br>`Unk_WsV6a8>` | `m_6a8` | 0x141befef0 /<br>0x141bf4d10 |
+| +0x6d8 | `ATL::CRBMap<`<br>`unsigned __int64,`<br>`Unk_WsV6d8>` | `m_6d8` | 0x141befda0 /<br>0x141bf4c30 |
+| +0x708 | `ATL::CRBMap<`<br>`unsigned, Unk_WsV708>` | `m_708` | 0x141befd70 /<br>0x141bf4c10 |
+| +0x738 | `ATL::CAtlMap<`<br>`unsigned, Unk_WsV738>` | `m_738` | 0x141bef350 /<br>0x141bf49b0 |
+| +0x780 | `ATL::CAtlMap<`<br>`unsigned, Unk_WsV780>` | `m_780` | 0x141bef800 /<br>0x141bf4aa0 |
+| +0x7c8 | `ATL::CRBMap<`<br>`CString, Unk_WsV7c8>` | `m_7c8` | 0x141befe00 /<br>0x141bf4c70 |
+| +0x7f8 | `__int64` | `m_7f8` | never touched by the<br>CU (padding or unused) |
 | +0x800 | `int` | `m_800` |  |
 | +0x804 | `int` | `m_804` |  |
 | +0x808 | `int` | `m_808` |  |
-| +0x810 | `Unk_WsNiPtr<`<br>`TextureLayerManager>` | `m_spTextureLayerManager` | 0x141bf1130 / 0x141bf5540 |
-| +0x818 | `Unk_WsNiPtr<`<br>`ChaosLightEffectLayerManager>` | `m_spChaosLightEffectLayerManager` | 0x141bf1060 / 0x141bf5510 |
+| +0x810 | `Unk_WsNiPtr<`<br>`TextureLayerManager>` | `m_spTextureLayerManager` | 0x141bf1130 /<br>0x141bf5540 |
+| +0x818 | `Unk_WsNiPtr<`<br>`ChaosLightEffectLayerManager>` | `m_spChaosLightEffectLayerManager` | 0x141bf1060 /<br>0x141bf5510 |
 | +0x820 | `Vector3` | `m_boundsMin` | (FLT_MAX x3) |
 | +0x82c | `Vector3` | `m_boundsMax` | (-FLT_MAX x3) |
-| +0x838 | `std::set<egf::EntityID>` | `m_838` | 0x140a15e30 / 0x140a16650<br>(shared) |
-| +0x848 | `ATL::CAtlMap<unsigned,`<br>`Unk_WsV848>` | `m_848` | 0x141bef440 / 0x141bf49e0 |
-| +0x890 | `Unk_WsProxies` | `m_890` | (0x38) ctor 0x1416c3150,<br>dtor 0x1416c3190 |
+| +0x838 | `std::set<egf::`<br>`EntityID>` | `m_838` | 0x140a15e30 /<br>0x140a16650 (shared) |
+| +0x848 | `ATL::CAtlMap<`<br>`unsigned, Unk_WsV848>` | `m_848` | 0x141bef440 /<br>0x141bf49e0 |
+| +0x890 | `Unk_WsProxies` | `m_890` | (0x38) ctor<br>0x1416c3150, dtor<br>0x1416c3190 |
 | +0x8c8 | `Unk_WsDeletable*` | `m_8c8` | owned, deleted in<br>OnShutdown |
 | +0x8d0 | `Unk_WsDeletable*` | `m_8d0` | owned, deleted in<br>OnShutdown |
 | +0x8d8 | `Vector3` | `m_8d8` | (0,0,0) |
@@ -3353,7 +3353,7 @@ RTTI `WorldService` · TD `0x143a9ec68` · 3 RTTI vftables, 18 slots · flags: v
 | +0x8f0 | `bool` | `m_8f0` | = true |
 | +0x8f4 | `int` | `m_8f4` |  |
 | +0x8f8 | `int` | `m_8f8` |  |
-| +0x900 | `std::map<unsigned __int64,`<br>`int>` | `m_900` | 0x1413e86d0 / 0x1413e91c0<br>(shared); value = flag<br>word (insert(make_pair(id,<br>0))) |
+| +0x900 | `std::map<unsigned`<br>`__int64, int>` | `m_900` | 0x1413e86d0 /<br>0x1413e91c0 (shared);<br>value = flag word<br>(insert(make_pair(id,<br>0))) |
 | +0x910 | `int` | `m_910` |  |
 | +0x914 | `bool` | `m_914` |  |
 | +0x915 | `bool` | `m_915` |  |
@@ -3361,33 +3361,33 @@ RTTI `WorldService` · TD `0x143a9ec68` · 3 RTTI vftables, 18 slots · flags: v
 | +0x91c | `bool` | `m_91c` | = true |
 | +0x920 | `CString` | `m_920` |  |
 | +0x928 | `int` | `m_928` |  |
-| +0x930 | `ATL::CAtlMap<unsigned,`<br>`Unk_WsV930>` | `m_930` | 0x141bef620 / 0x141bf4a40 |
+| +0x930 | `ATL::CAtlMap<`<br>`unsigned, Unk_WsV930>` | `m_930` | 0x141bef620 /<br>0x141bf4a40 |
 | +0x978 | `int` | `m_978` |  |
 | +0x97c | `int` | `m_97c` |  |
-| +0x980 | `std::map<unsigned __int64,`<br>`Unk_WsV980>` | `m_980` | 0x141bf3080 / 0x141bf5d10 |
-| +0x990 | `std::map<unsigned __int64,`<br>`Unk_WsV990>` | `m_990` | 0x141bf3050 / 0x141bf5cf0 |
-| +0x9a0 | `std::vector<Unk_WsV9a0>` | `m_9a0` | 0x141bf3390 / 0x141bf5f80 |
+| +0x980 | `std::map<unsigned`<br>`__int64, Unk_WsV980>` | `m_980` | 0x141bf3080 /<br>0x141bf5d10 |
+| +0x990 | `std::map<unsigned`<br>`__int64, Unk_WsV990>` | `m_990` | 0x141bf3050 /<br>0x141bf5cf0 |
+| +0x9a0 | `std::vector<`<br>`Unk_WsV9a0>` | `m_9a0` | 0x141bf3390 /<br>0x141bf5f80 |
 | +0x9b8 | `int` | `m_9b8` |  |
 | +0x9bc | `int` | `m_9bc` |  |
 | +0x9c0 | `float` | `m_9c0` | = 1.0f |
 | +0x9c4 | `float` | `m_9c4` | = 1.0f |
 | +0x9c8 | `int` | `m_9c8` |  |
-| +0x9d0 | `ATL::CRBMap<int, int>` | `m_9d0` | 0x141beff20 / 0x141bf4d30 |
-| +0xa00 | `std::vector<Unk_WsVa00>` | `m_a00` | 0x141bf3330 / 0x141bf5f20 |
-| +0xa18 | `std::vector<Unk_WsVa18>` | `m_a18` | 0x141bf3360 / 0x141bf5f50 |
+| +0x9d0 | `ATL::CRBMap<int,`<br>`int>` | `m_9d0` | 0x141beff20 /<br>0x141bf4d30 |
+| +0xa00 | `std::vector<`<br>`Unk_WsVa00>` | `m_a00` | 0x141bf3330 /<br>0x141bf5f20 |
+| +0xa18 | `std::vector<`<br>`Unk_WsVa18>` | `m_a18` | 0x141bf3360 /<br>0x141bf5f50 |
 | +0xa30 | `CLockCriticalSection` | `m_lock` |  |
 | +0xa60 | `CString` | `m_a60` | = "" |
 | +0xa68 | `CString` | `m_a68` |  |
-| +0xa70 | `int` | `m_a70` | interval (ms) for the 0xa5<br>packet toggle |
+| +0xa70 | `int` | `m_a70` | interval (ms) for the<br>0xa5 packet toggle |
 | +0xa74 | `int` | `m_a74` | next tick |
 | +0xa78 | `bool` | `m_a78` |  |
-| +0xa80 | `MS2Ptr<Unk_WsPtreda80>` | `m_a80` | 0x141bf1750 / 0x141bf5600<br>TYPE? |
-| +0xa90 | `Unk_WsOptional<float>` | `m_a90` | ctor 0x141bf0e70, reset<br>0x141c2ed00, set<br>0x141bf68b0 |
+| +0xa80 | `MS2Ptr<`<br>`Unk_WsPtreda80>` | `m_a80` | 0x141bf1750 /<br>0x141bf5600 TYPE? |
+| +0xa90 | `Unk_WsOptional<`<br>`float>` | `m_a90` | ctor 0x141bf0e70,<br>reset 0x141c2ed00, set<br>0x141bf68b0 |
 | +0xa98 | `bool` | `m_a98` |  |
-| +0xaa0 | `MS2Ptr<Unk_WsPtredaa0>` | `m_aa0` | 0x141bf1650(0) /<br>0x141bf55d0 TYPE? |
-| +0xab0 | `std::map<unsigned __int64,`<br>`Unk_WsVab0>` | `m_ab0` | 0x141bf3110 / 0x141bf5d70 |
-| +0xac0 | `std::map<unsigned,`<br>`Unk_WsVac0>` | `m_ac0` | 0x141bf3020 / 0x141bf5cd0 |
-| +0xad0 | `std::map<unsigned __int64,`<br>`Unk_WsVad0>` | `m_ad0` | 0x141bf3140 / 0x141bf5d90 |
+| +0xaa0 | `MS2Ptr<`<br>`Unk_WsPtredaa0>` | `m_aa0` | 0x141bf1650(0) /<br>0x141bf55d0 TYPE? |
+| +0xab0 | `std::map<unsigned`<br>`__int64, Unk_WsVab0>` | `m_ab0` | 0x141bf3110 /<br>0x141bf5d70 |
+| +0xac0 | `std::map<unsigned,`<br>`Unk_WsVac0>` | `m_ac0` | 0x141bf3020 /<br>0x141bf5cd0 |
+| +0xad0 | `std::map<unsigned`<br>`__int64, Unk_WsVad0>` | `m_ad0` | 0x141bf3140 /<br>0x141bf5d90 |
 | +0xae0 | `int` | `m_ae0` |  |
 | +0xae4 | `int` | `m_ae4` |  |
 | +0xae8 | `int` | `m_ae8` |  |

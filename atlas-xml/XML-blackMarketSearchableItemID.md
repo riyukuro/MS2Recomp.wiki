@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `blackMarketSearchableItemID.xml` |
 | Source unit | `src/ms2/commonfiles/itemdatatable.cpp` |
-| Loader | `LoadBlackMarketSearchable` (0x140557050) in `src/ms2/commonfiles/`<br>`itemdatatable.cpp` |
+| Loader | `LoadBlackMarketSearchable` (0x140557050) in `src/ms2/`<br>`commonfiles/itemdatatable.cpp` |
 | Category | common |
 | Attributes | 5 (0 partial) |
 
@@ -21,15 +21,15 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710` 0x14028f710 | 1048 |
+| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710`<br>0x14028f710 | 1048 |
 
 ## Element `ms2 > key`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `CString` | `strId` |  |  | `FUN_141813f10` 0x141813f10 | 1069 |
-| `name` | `CStringW` | `strText` |  |  | `FUN_141813f10` 0x141813f10 | 1070 |
-| `id` | `int` | `nId` |  |  | `FUN_141814310` 0x141814310 | 1105 |
+| `id` | `CString` | `strId` |  |  | `FUN_141813f10`<br>0x141813f10 | 1069 |
+| `name` | `CStringW` | `strText` |  |  | `FUN_141813f10`<br>0x141813f10 | 1070 |
+| `id` | `int` | `nId` |  |  | `FUN_141814310`<br>0x141814310 | 1105 |
 
 ## Element `ms2 > v`
 

@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `NpcDataTable.cpp:Init : File not found NpcRegionSpawnData.xml` |
 | Source unit | `src/ms2/commonfiles/npcdata.cpp` |
-| Loader | `LoadRegionSpawn` (0x1406ce6d0) in `src/ms2/commonfiles/npcdata.cpp` |
+| Loader | `LoadRegionSpawn` (0x1406ce6d0) in `src/ms2/commonfiles/`<br>`npcdata.cpp` |
 | Category | common |
 | Attributes | 6 (0 partial) |
 

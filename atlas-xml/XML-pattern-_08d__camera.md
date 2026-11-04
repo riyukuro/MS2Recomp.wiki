@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `%s/%08d.xml` |
 | Source unit | `src/ms2/client/ms2/camera.cpp` |
-| Loader | `LoadMapLocalTargetCamera` (0x140aec0e0) in `src/ms2/client/ms2/camera.cpp`;<br>`LoadMapCamera` (0x140aebb30) in `src/ms2/client/ms2/camera.cpp` |
+| Loader | `LoadMapLocalTargetCamera` (0x140aec0e0) in `src/ms2/client/`<br>`ms2/camera.cpp`; `LoadMapCamera` (0x140aebb30) in `src/ms2/`<br>`client/ms2/camera.cpp` |
 | Category | client |
 | Attributes | 18 (0 partial) |
 
@@ -40,6 +40,6 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 |---|---|---|---|---|---|---:|
 | `id` | `DWORD` | `nId` |  |  | `LoadMapLocalTargetCamera`<br>0x140aec0e0 | 1781 |
 | `fov` | `void*` | `setup.m_setting.m_0` |  |  | `LoadMapLocalTargetCamera`<br>0x140aec0e0 | 1800 |
-| `rotation` | `efd::Point3` | `setup.m_setting.m_18` |  |  | `LoadMapLocalTargetCamera`<br>0x140aec0e0 | 1801 |
+| `rotation` | `efd::`<br>`Point3` | `setup.m_setting.m_18` |  |  | `LoadMapLocalTargetCamera`<br>0x140aec0e0 | 1801 |
 | `targetDistance` | `int` | `setup.m_38` |  |  | `LoadMapLocalTargetCamera`<br>0x140aec0e0 | 1802 |
-| `offsetPosition` | `efd::Point3` | `setup.m_40` |  |  | `LoadMapLocalTargetCamera`<br>0x140aec0e0 | 1803 |
+| `offsetPosition` | `efd::`<br>`Point3` | `setup.m_40` |  |  | `LoadMapLocalTargetCamera`<br>0x140aec0e0 | 1803 |

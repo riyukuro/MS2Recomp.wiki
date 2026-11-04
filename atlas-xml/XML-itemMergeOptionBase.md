@@ -25,15 +25,15 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 | `feature` | `CStringW` | `strFeatureB` |  |  | `FUN_14036e160`<br>0x14036e160 | 1059 |
 | `locale` | `CStringW` | `strLocaleA` |  |  | `FUN_14036e160`<br>0x14036e160 | 1070 |
 | `locale` | `CStringW` | `strLocaleB` |  |  | `FUN_14036e160`<br>0x14036e160 | 1071 |
-| `probVer` | `unsigned int` | `m_nProbVer` |  |  | `Load` 0x1405bf470 | 294 |
-| `part` | `int` | `m_nId` |  |  | `Load` 0x1405bf470 | 295 |
-| `partLimit` | `ATL::CAtlArray<`<br>`unsigned>` | `m_aPartLimit` |  |  | `Load` 0x1405bf470 | 296 |
+| `probVer` | `unsigned`<br>`int` | `m_nProbVer` |  |  | `Load`<br>0x1405bf470 | 294 |
+| `part` | `int` | `m_nId` |  |  | `Load`<br>0x1405bf470 | 295 |
+| `partLimit` | `ATL::`<br>`CAtlArray<`<br>`unsigned>` | `m_aPartLimit` |  |  | `Load`<br>0x1405bf470 | 296 |
 | `id` | `int` | `nItemType` |  |  | `LoadItemMergeOptionBase`<br>0x1405bfc70 | 416 |
 
 ## Element `option`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `optionName` | `CString` | `strName` |  |  | `Load` 0x1405bf470 | 303 |
-| `min` | `unsigned int` | `nPrev` |  |  | `Load` 0x1405bf470 | 304 |
-| `idx{0}_max` | `unsigned int` | `nMax` |  |  | `Load` 0x1405bf470 | 325 |
+| `optionName` | `CString` | `strName` |  |  | `Load`<br>0x1405bf470 | 303 |
+| `min` | `unsigned int` | `nPrev` |  |  | `Load`<br>0x1405bf470 | 304 |
+| `idx{0}_max` | `unsigned int` | `nMax` |  |  | `Load`<br>0x1405bf470 | 325 |

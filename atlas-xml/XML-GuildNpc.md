@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `GuildNpc.xml` |
 | Source unit | `src/ms2/commonfiles/guilddef_2.cpp` |
-| Loader | `LoadGuildNpc` (0x1404d64c0) in `src/ms2/commonfiles/guilddef_2.cpp` |
+| Loader | `LoadGuildNpc` (0x1404d64c0) in `src/ms2/commonfiles/`<br>`guilddef_2.cpp` |
 | Category | common |
 | Attributes | 10 (0 partial) |
 

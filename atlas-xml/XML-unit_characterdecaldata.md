@@ -20,4 +20,4 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `texture` | `CString` | `unknown18` |  |  | `FUN_1401e4090` 0x1401e4090 | 33 |
+| `texture` | `CString` | `unknown18` |  |  | `FUN_1401e4090`<br>0x1401e4090 | 33 |

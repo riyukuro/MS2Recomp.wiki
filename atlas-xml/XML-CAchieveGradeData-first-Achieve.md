@@ -21,15 +21,15 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `int` | `m_nId` |  |  | `Load` 0x14015c270 | 898 |
-| `noticePercent` | `int` | `m_nNoticePercent` |  |  | `Load` 0x14015c270 | 899 |
-| `account` | `int` | `m_nAccount` |  |  | `Load` 0x14015c270 | 900 |
-| `feature` | `CStringW` | `m_strFeature` |  |  | `Load` 0x14015c270 | 901 |
-| `locale` | `CString` | `m_strLocale` |  |  | `Load` 0x14015c270 | 902 |
-| `locking` | `int` | `m_nLocking` |  |  | `Load` 0x14015c270 | 903 |
-| `contentsTag` | `CStringA` | `m_strContentsTag` |  |  | `Load` 0x14015c270 | 904 |
-| `categoryTag` | `CStringA` | `m_strCategoryTag` |  |  | `Load` 0x14015c270 | 905 |
-| `icon` | `CString` | `m_strIcon` | `(empty)` |  | `Load` 0x14015c270 | 914 |
+| `id` | `int` | `m_nId` |  |  | `Load`<br>0x14015c270 | 898 |
+| `noticePercent` | `int` | `m_nNoticePercent` |  |  | `Load`<br>0x14015c270 | 899 |
+| `account` | `int` | `m_nAccount` |  |  | `Load`<br>0x14015c270 | 900 |
+| `feature` | `CStringW` | `m_strFeature` |  |  | `Load`<br>0x14015c270 | 901 |
+| `locale` | `CString` | `m_strLocale` |  |  | `Load`<br>0x14015c270 | 902 |
+| `locking` | `int` | `m_nLocking` |  |  | `Load`<br>0x14015c270 | 903 |
+| `contentsTag` | `CStringA` | `m_strContentsTag` |  |  | `Load`<br>0x14015c270 | 904 |
+| `categoryTag` | `CStringA` | `m_strCategoryTag` |  |  | `Load`<br>0x14015c270 | 905 |
+| `icon` | `CString` | `m_strIcon` | `(empty)` |  | `Load`<br>0x14015c270 | 914 |
 | `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710`<br>0x14028f710 | 1048 |
 | `feature` | `CStringW` | `strFeatureA` |  |  | `FUN_14036e160`<br>0x14036e160 | 1058 |
 | `feature` | `CStringW` | `strFeatureB` |  |  | `FUN_14036e160`<br>0x14036e160 | 1059 |
@@ -46,7 +46,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `code` | `unsigned` | `m_reward.m_nCode` |  |  | `Load` 0x14015c270 | 934 |
-| `value` | `int` | `m_reward.m_nValue` |  |  | `Load` 0x14015c270 | 935 |
-| `subJobLevel` | `int` | `nSubJob` |  |  | `Load` 0x14015c270 | 938 |
-| `extra` | `CString` | `strExtra` |  |  | `Load` 0x14015c270 | 944 |
+| `code` | `unsigned` | `m_reward.m_nCode` |  |  | `Load`<br>0x14015c270 | 934 |
+| `value` | `int` | `m_reward.m_nValue` |  |  | `Load`<br>0x14015c270 | 935 |
+| `subJobLevel` | `int` | `nSubJob` |  |  | `Load`<br>0x14015c270 | 938 |
+| `extra` | `CString` | `strExtra` |  |  | `Load`<br>0x14015c270 | 944 |

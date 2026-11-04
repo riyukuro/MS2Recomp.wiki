@@ -21,12 +21,12 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `offsetX` | `int` | `nOffsetX` |  |  | `FUN_1422e6960` 0x1422e6960 | 164 |
-| `offsetY` | `int` | `nOffsetY` |  |  | `FUN_1422e6960` 0x1422e6960 | 166 |
-| `alignType` | `int` | `nAlignType` |  |  | `FUN_1422e6960` 0x1422e6960 | 168 |
+| `offsetX` | `int` | `nOffsetX` |  |  | `FUN_1422e6960`<br>0x1422e6960 | 164 |
+| `offsetY` | `int` | `nOffsetY` |  |  | `FUN_1422e6960`<br>0x1422e6960 | 166 |
+| `alignType` | `int` | `nAlignType` |  |  | `FUN_1422e6960`<br>0x1422e6960 | 168 |
 
 ## Element `ms2 > widget > entity`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `name` | `CString` | `strName` |  |  | `FUN_1422e6960` 0x1422e6960 | 176 |
+| `name` | `CString` | `strName` |  |  | `FUN_1422e6960`<br>0x1422e6960 | 176 |

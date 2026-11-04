@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `characterCreateSelect.xml` |
 | Source unit | `src/ms2/client/ms2/uicharactercreateselectdialog.cpp` |
-| Loader | `LoadCharacterCreateSelect` (0x140f2ef10) in `src/ms2/client/ms2/`<br>`uicharactercreateselectdialog.cpp` |
+| Loader | `LoadCharacterCreateSelect` (0x140f2ef10) in `src/ms2/client/`<br>`ms2/uicharactercreateselectdialog.cpp` |
 | Category | client |
 | Attributes | 15 (0 partial) |
 
@@ -22,11 +22,11 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `order` | `ATL::CAtlArray<`<br>`int>` | `arrOrder` |  |  | `LoadCharacterCreateSelect`<br>0x140f2ef10 | 338 |
-| `disableJobCode` | `ATL::CAtlArray<`<br>`int>` | `arrDisable` |  |  | `LoadCharacterCreateSelect`<br>0x140f2ef10 | 340 |
+| `order` | `ATL::`<br>`CAtlArray<`<br>`int>` | `arrOrder` |  |  | `LoadCharacterCreateSelect`<br>0x140f2ef10 | 338 |
+| `disableJobCode` | `ATL::`<br>`CAtlArray<`<br>`int>` | `arrDisable` |  |  | `LoadCharacterCreateSelect`<br>0x140f2ef10 | 340 |
 | `selectJobCode` | `int` | `nSelectJob` |  |  | `LoadCharacterCreateSelect`<br>0x140f2ef10 | 342 |
 | `randomselectJobCode` | `CStringA` | `strRandom` |  |  | `LoadCharacterCreateSelect`<br>0x140f2ef10 | 344 |
-| `eventJobCode` | `ATL::CAtlArray<`<br>`int>` | `arrEvent` |  |  | `LoadCharacterCreateSelect`<br>0x140f2ef10 | 347 |
+| `eventJobCode` | `ATL::`<br>`CAtlArray<`<br>`int>` | `arrEvent` |  |  | `LoadCharacterCreateSelect`<br>0x140f2ef10 | 347 |
 | `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710`<br>0x14028f710 | 1048 |
 
 ## Element `group`
@@ -49,6 +49,6 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `CString` | `strId` |  |  | `FUN_141813f10` 0x141813f10 | 1069 |
-| `name` | `CStringW` | `strText` |  |  | `FUN_141813f10` 0x141813f10 | 1070 |
-| `id` | `int` | `nId` |  |  | `FUN_141814310` 0x141814310 | 1105 |
+| `id` | `CString` | `strId` |  |  | `FUN_141813f10`<br>0x141813f10 | 1069 |
+| `name` | `CStringW` | `strText` |  |  | `FUN_141813f10`<br>0x141813f10 | 1070 |
+| `id` | `int` | `nId` |  |  | `FUN_141814310`<br>0x141814310 | 1105 |

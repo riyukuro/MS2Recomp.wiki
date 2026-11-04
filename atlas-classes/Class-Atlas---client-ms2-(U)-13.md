@@ -175,7 +175,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 21 | own | `vfunc_21` | - | `virtual void vfunc_21()` |
 | 22 | own | `vfunc_22` | - | `virtual void vfunc_22()` |
 | 23 | own | `vfunc_23` | - | `virtual void vfunc_23()` |
-| 24 | own | `vfunc_24` | - | `virtual void vfunc_24(bool bRefresh)` |
+| 24 | own | `vfunc_24` | - | `virtual void vfunc_24(bool`<br>`bRefresh)` |
 
 ## Unk_ASDialogSlots
 
@@ -256,7 +256,7 @@ flags: placeholder-name, unit-local-view, offsets-incomplete
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | - | `efd::SmartPointer<`<br>`NiTexturingProperty>` | `m_spTexturing` | +0 |
-| - | `efd::map<NiMesh*, Unk_UVRect>` | `m_kPlacement` | +8; keyed by NiMesh*: its tree<br>calls the NiMesh-map comparator<br>copy 0x14106a370,<br>set<NiAVObject*> ca |
+| - | `efd::map<NiMesh*,`<br>`Unk_UVRect>` | `m_kPlacement` | +8; keyed by NiMesh*: its<br>tree calls the NiMesh-map<br>comparator copy<br>0x14106a370,<br>set<NiAVObject*> ca |
 
 *Other unit-local views:* `src/ms2/unnamed/unit_141073440_charactermeshmergercomdattail.cpp:176`, `src/ms2/unnamed/unit_1410799d0_charactermeshmergercomdattail2.cpp:50`
 
@@ -884,8 +884,8 @@ flags: placeholder-name, unit-local-view, size-unknown
 |---|---|---|---|---|
 | 0 | own | `vfunc_0` | - | `virtual void vfunc_0()` |
 | 1 | own | `vfunc_1` | - | `virtual void vfunc_1()` |
-| 2 | own | `vfunc_2` | - | `virtual void vfunc_2(NiPoint3 kPos, const NiMatrix3&`<br>`kRot, float fScale)` |
-| 3 | own | `vfunc_3` | - | `virtual void vfunc_3(NiPoint3 kPos, efd::Point3 kRot,`<br>`float fScale)` |
+| 2 | own | `vfunc_2` | - | `virtual void vfunc_2(NiPoint3 kPos,`<br>`const NiMatrix3& kRot, float fScale)` |
+| 3 | own | `vfunc_3` | - | `virtual void vfunc_3(NiPoint3 kPos,`<br>`efd::Point3 kRot, float fScale)` |
 
 ## Unk_BdActor
 
@@ -1031,9 +1031,9 @@ flags: placeholder-name, size-unknown, offsets-incomplete
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | - | `char` | `m_pad_00[0x10]` |  |
-| +0x10 | `void*` | `m_hNode` | handle of the owner's scene node |
+| +0x10 | `void*` | `m_hNode` | handle of the owner's<br>scene node |
 | - | `char` | `m_pad_18[0x10]` |  |
-| +0x28 | `ATL::CAtlArray<Vector3>*` | `m_pPoints` | the points of the beam (first and last<br>are the end points) |
+| +0x28 | `ATL::CAtlArray<`<br>`Vector3>*` | `m_pPoints` | the points of the beam<br>(first and last are the<br>end points) |
 
 ## Unk_BgComPtr
 
@@ -1125,8 +1125,8 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 57 | own | `vfunc_57` | - | `virtual void vfunc_57()` |
 | 58 | own | `vfunc_58` | - | `virtual void vfunc_58()` |
 | 59 | own | `vfunc_59` | - | `virtual void vfunc_59()` |
-| 60 | own | `vfunc_60` | - | `virtual void vfunc_60(MS2Ptr<AScript> spScript)` |
-| 61 | own | `vfunc_61` | - | `virtual void vfunc_61(MS2Ptr<AScript> spScript, const`<br>`Scaleform::GFx::Value* pArgs, unsigned nArgs)` |
+| 60 | own | `vfunc_60` | - | `virtual void vfunc_60(MS2Ptr<AScript>`<br>`spScript)` |
+| 61 | own | `vfunc_61` | - | `virtual void vfunc_61(MS2Ptr<AScript>`<br>`spScript, const Scaleform::GFx::`<br>`Value* pArgs, unsigned nArgs)` |
 
 ## Unk_BgServiceCell
 
@@ -1191,7 +1191,7 @@ flags: placeholder-name, offsets-incomplete
 |---|---|---|---|
 | - | `__int64` | `m_nAccount` |  |
 | - | `unsigned` | `m_nType` |  |
-| - | `void*` | `m_pCharacter` | the own character id (stored as a pointer-size value) |
+| - | `void*` | `m_pCharacter` | the own character id (stored as a<br>pointer-size value) |
 | - | `__int64` | `m_n18` |  |
 
 *Other unit-local views:* `src/ms2/client/ms2/asbilldata.cpp:70`, `src/ms2/client/ms2/uimeratmarketdialog.cpp:378`, `src/ms2/client/ms2/uimeratmarketregisterdialog.cpp:93`
@@ -1366,7 +1366,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 0 | own | `vfunc_0` | - | `virtual void vfunc_0()` |
 | 1 | own | `vfunc_1` | - | `virtual void vfunc_1()` |
 | 2 | own | `vfunc_2` | - | `virtual void vfunc_2()` |
-| 3 | own | `vfunc_3` | - | `virtual void vfunc_3(NiPoint3 ptPos, NiPoint3 ptDir,`<br>`float fScale)` |
+| 3 | own | `vfunc_3` | - | `virtual void vfunc_3(NiPoint3 ptPos,`<br>`NiPoint3 ptDir, float fScale)` |
 
 ## Unk_BootyMovie
 
@@ -6631,7 +6631,7 @@ flags: placeholder-name, assumed-names, size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 1 | own | `vfunc_1` | - | `virtual bool vfunc_1(int nOwnerId, int nTargetId, int`<br>`nParam)` |
+| 1 | own | `vfunc_1` | - | `virtual bool vfunc_1(int nOwnerId, int`<br>`nTargetId, int nParam)` |
 | 2 | own | `vfunc_2` | - | `virtual void vfunc_2()` |
 | 3 | own | `vfunc_3` | - | `virtual bool vfunc_3()` |
 | 4 | own | `vfunc_4` | - | `virtual void vfunc_4()` |
@@ -6655,7 +6655,7 @@ flags: placeholder-name
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0x00 | `NiActorManager*` | `m_pManager` |  |
-| +0x08 | `NiActorManager::SequenceID` | `m_eSequenceID` |  |
+| +0x08 | `NiActorManager::`<br>`SequenceID` | `m_eSequenceID` |  |
 | +0x10 | `NiFixedString` | `m_kTextKey` |  |
 | +0x18 | `const NiTextKeyMatch*` | `m_pMatch` |  |
 | +0x20 | `NiControllerSequence*` | `m_pSequence` |  |
@@ -6729,7 +6729,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 34 | own | `s34` | - | `virtual void s34()` |
 | 35 | own | `s35` | - | `virtual void s35()` |
 | 36 | own | `s36` | - | `virtual void s36()` |
-| 37 | own | `s37` | - | `virtual Unk_BrushHandle* s37(Unk_BrushHandle* pOut,`<br>`NiMeshHWInstance* pInstance)` |
+| 37 | own | `s37` | - | `virtual Unk_BrushHandle* s37(`<br>`Unk_BrushHandle* pOut, NiMeshHWInstance*`<br>`pInstance)` |
 | 38 | own | `s38` | - | `virtual void s38()` |
 | 39 | own | `s39` | - | `virtual void s39()` |
 | 40 | own | `s40` | - | `virtual void s40()` |
@@ -6896,7 +6896,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 | - | `char` | `m_pad_18[0x24 - 0x18]` |  |
 | +0x24 | `int` | `m_achieve` | achieve required to use the colour |
 | +0x28 | `int` | `m_grade` | grade of that achieve |
-| +0x2c | `int` | `m_nameId` | name string (0x48 table; 0x49: description) |
+| +0x2c | `int` | `m_nameId` | name string (0x48 table; 0x49:<br>description) |
 
 *Other unit-local views:* `src/ms2/client/ms2/uibeautyshopstyledialog.cpp:154`
 
@@ -6909,14 +6909,14 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | - | `char` | `m_pad_0[0x64b8]` |  |
-| +0x64b8 | `Unk_BSConstI64` | `m_extendPrice` | merets per slot extension |
-| - | `char` | `m_pad_6510[0x6518 - 0x6510]` |  |
+| +0x64b8 | `Unk_BSConstI64` | `m_extendPrice` | merets per slot<br>extension |
+| - | `char` | `m_pad_6510[0x6518 -`<br>`0x6510]` |  |
 | +0x6518 | `Unk_BSConstInt` | `m_extendCount` | slots per extension |
 | +0x6570 | `Unk_BSConstInt` | `m_baseSlots` | free slots |
-| +0x65c8 | `Unk_BSConstUInt` | `m_maxExtend` | extra slots that can be<br>bought |
-| - | `char` | `m_pad_6620[0xccb0 - 0x6620]` |  |
+| +0x65c8 | `Unk_BSConstUInt` | `m_maxExtend` | extra slots that can<br>be bought |
+| - | `char` | `m_pad_6620[0xccb0 -`<br>`0x6620]` |  |
 | +0xccb0 | `Unk_StringOptionEntry` | `m_hairGuide` | the hair guide movie |
-| - | `char` | `m_pad_cd08[0xcd10 - 0xcd08]` |  |
+| - | `char` | `m_pad_cd08[0xcd10 -`<br>`0xcd08]` |  |
 | +0xcd10 | `Unk_StringOptionEntry` | `m_makeUpGuide` | the makeup guide movie |
 
 *Other unit-local views:* `src/ms2/client/ms2/uibeautyshopstyledialog.cpp:281`
@@ -7381,7 +7381,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 40 | own | `vfunc_40` | - | `virtual void vfunc_40()` |
 | 41 | own | `vfunc_41` | - | `virtual void vfunc_41()` |
 | 42 | own | `vfunc_42` | - | `virtual void vfunc_42()` |
-| 43 | own | `vfunc_43` | - | `virtual void vfunc_43(int nEvent, int a2, int nDelay)` |
+| 43 | own | `vfunc_43` | - | `virtual void vfunc_43(int nEvent, int`<br>`a2, int nDelay)` |
 
 *Other unit-local views:* `src/ms2/client/ms2/uibeautyshopstyledialog.cpp:264`
 
@@ -7744,7 +7744,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~Unk_C2NodeOwner` | - | `virtual ~Unk_C2NodeOwner()` |
+| 0 | own | `~Unk_C2NodeOwner` | - | `virtual ~Unk_C2NodeOwner(`<br>`)` |
 | 1 | own | `vfunc_1` | - | `virtual void vfunc_1()` |
 | 2 | own | `vfunc_2` | - | `virtual void vfunc_2()` |
 | 3 | own | `vfunc_3` | - | `virtual void vfunc_3()` |
@@ -7781,7 +7781,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 34 | own | `vfunc_34` | - | `virtual void vfunc_34()` |
 | 35 | own | `vfunc_35` | - | `virtual void vfunc_35()` |
 | 36 | own | `vfunc_36` | - | `virtual void vfunc_36()` |
-| 37 | own | `vfunc_37` | `0x1405a85c0` | `virtual efd::SmartPointer<NiAVObject>`<br>`vfunc_37(void* pNode)` |
+| 37 | own | `vfunc_37` | `0x1405a85c0` | `virtual efd::`<br>`SmartPointer<NiAVObject>`<br>`vfunc_37(void* pNode)` |
 
 ## Unk_C2Reason
 

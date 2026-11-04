@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `commonExpTable.xml` |
 | Source unit | `src/ms2/commonfiles/exptable.cpp` |
-| Loader | `LoadCommonExp` (0x140352ba0) in `src/ms2/commonfiles/exptable.cpp` |
+| Loader | `LoadCommonExp` (0x140352ba0) in `src/ms2/commonfiles/`<br>`exptable.cpp` |
 | Category | common |
 | Attributes | 3 (0 partial) |
 
@@ -20,11 +20,11 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710` 0x14028f710 | 1048 |
+| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710`<br>0x14028f710 | 1048 |
 
 ## Element `ms2 > exp`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `expTableID` | `int` | `nTableId` |  |  | `LoadCommonExp` 0x140352ba0 | 286 |
-| `tableType` | `CStringA` | `strTableType` | `(empty)` |  | `LoadCommonExp` 0x140352ba0 | 287 |
+| `expTableID` | `int` | `nTableId` |  |  | `LoadCommonExp`<br>0x140352ba0 | 286 |
+| `tableType` | `CStringA` | `strTableType` | `(empty)` |  | `LoadCommonExp`<br>0x140352ba0 | 287 |

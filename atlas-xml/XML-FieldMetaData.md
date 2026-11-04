@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `FieldMetaData.xml` |
 | Source unit | `src/ms2/commonfiles/fieldmetatable.cpp` |
-| Loader | `LoadFieldMetaData` (0x1406f9dd0) in `src/ms2/commonfiles/fieldmetatable.cpp` |
+| Loader | `LoadFieldMetaData` (0x1406f9dd0) in `src/ms2/commonfiles/`<br>`fieldmetatable.cpp` |
 | Category | common |
 | Attributes | 19 (0 partial) |
 
@@ -18,7 +18,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 | `id` | `unsigned` | `nFieldId` |  |  | `LoadFieldMetaData`<br>0x1406f9dd0 | 201 |
 | `startTime` | `CString` | `strStart` |  |  | `LoadFieldMetaData`<br>0x1406f9dd0 | 220 |
 | `endTime` | `CString` | `strEnd` |  |  | `LoadFieldMetaData`<br>0x1406f9dd0 | 221 |
-| `field` | `unsigned long` | `nField` |  |  | `LoadFieldMetaData`<br>0x1406f9dd0 | 239 |
+| `field` | `unsigned`<br>`long` | `nField` |  |  | `LoadFieldMetaData`<br>0x1406f9dd0 | 239 |
 | `IsHomePrivilege` | `bool` | `bHomePrivilege` |  |  | `LoadFieldMetaData`<br>0x1406f9dd0 | 241 |
 | `indoor` | `int` | `nIndoor` |  |  | `LoadFieldMetaData`<br>0x1406f9dd0 | 254 |
 | `field` | `unsigned` | `nField` |  |  | `LoadFieldMetaData`<br>0x1406f9dd0 | 255 |

@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `(path passed in)` |
 | Source unit | `src/ms2/commonfiles/itemdatatable.cpp` |
-| Loader | no single loader; readers: `LoadModelFile` (0x14055f970), `LoadItemFile`<br>(0x140558060) |
+| Loader | no single loader; readers: `LoadModelFile` (0x14055f970),<br>`LoadItemFile` (0x140558060) |
 | Category | common |
 | Attributes | 2 (0 partial) |
 
@@ -21,10 +21,10 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `unsigned int` | `nId` |  |  | `LoadModelFile` 0x14055f970 | 1588 |
+| `id` | `unsigned int` | `nId` |  |  | `LoadModelFile`<br>0x14055f970 | 1588 |
 
 ## Element `ms2 > item`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `unsigned int` | `nId` |  |  | `LoadItemFile` 0x140558060 | 732 |
+| `id` | `unsigned int` | `nId` |  |  | `LoadItemFile`<br>0x140558060 | 732 |

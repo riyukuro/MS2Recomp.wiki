@@ -14,9 +14,9 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `imageSize` | `int` | `m_nImageSize` |  |  | `vfunc_1` 0x140987520 | 44 |
-| `lightenMode` | `bool` | `m_bLightenMode` |  |  | `vfunc_1` 0x140987520 | 46 |
-| `color` | `CString` | `strColor` |  |  | `vfunc_1` 0x140987520 | 49 |
-| `timeLife` | `float` | `fTimeLife` |  |  | `vfunc_1` 0x140987520 | 59 |
-| `timeInterval` | `float` | `fTimeInterval` |  |  | `vfunc_1` 0x140987520 | 63 |
-| `moveInterval` | `float` | `m_fMoveInterval` |  |  | `vfunc_1` 0x140987520 | 66 |
+| `imageSize` | `int` | `m_nImageSize` |  |  | `vfunc_1`<br>0x140987520 | 44 |
+| `lightenMode` | `bool` | `m_bLightenMode` |  |  | `vfunc_1`<br>0x140987520 | 46 |
+| `color` | `CString` | `strColor` |  |  | `vfunc_1`<br>0x140987520 | 49 |
+| `timeLife` | `float` | `fTimeLife` |  |  | `vfunc_1`<br>0x140987520 | 59 |
+| `timeInterval` | `float` | `fTimeInterval` |  |  | `vfunc_1`<br>0x140987520 | 63 |
+| `moveInterval` | `float` | `m_fMoveInterval` |  |  | `vfunc_1`<br>0x140987520 | 66 |

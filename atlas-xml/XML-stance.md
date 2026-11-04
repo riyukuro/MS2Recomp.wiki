@@ -14,7 +14,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `level` | `unsigned short` | `m_nLevel` |  |  | `Load`<br>0x140829150 | 48 |
+| `level` | `unsigned`<br>`short` | `m_nLevel` |  |  | `Load`<br>0x140829150 | 48 |
 | `hitCount` | `unsigned` | `m_nHitCount` |  |  | `Load`<br>0x140829150 | 49 |
 | `multiplyDamageRate` | `unsigned` | `m_nMultiplyDamageRate` |  |  | `Load`<br>0x140829150 | 50 |
 | `maxAccDamageRate` | `unsigned` | `m_nMaxAccDamageRate` |  |  | `Load`<br>0x140829150 | 51 |

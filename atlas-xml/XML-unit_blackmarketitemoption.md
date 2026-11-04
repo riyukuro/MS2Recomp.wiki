@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `(path passed in)` |
 | Source unit | `src/ms2/commonfiles/blackmarketitemoption.cpp` |
-| Loader | no single loader; readers: `Load` (0x1401c3da0), `ReadTabs` (0x1401c4670) |
+| Loader | no single loader; readers: `Load` (0x1401c3da0), `ReadTabs`<br>(0x1401c4670) |
 | Category | common |
 | Attributes | 11 (0 partial) |
 

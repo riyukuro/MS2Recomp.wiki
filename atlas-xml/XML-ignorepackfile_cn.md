@@ -65,16 +65,16 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 | `locale` | `CStringW` | `strLocaleA` |  |  | `FUN_14036e160`<br>0x14036e160 | 1070 |
 | `locale` | `CStringW` | `strLocaleB` |  |  | `FUN_14036e160`<br>0x14036e160 | 1071 |
 | `locale` | `CString` | `m_strLocale` | `(empty)` |  | `vfunc_1`<br>0x140374530 | 654 |
-| `probVer` | `unsigned int` | `m_nProbVer` |  |  | `Load`<br>0x1405bf470 | 294 |
+| `probVer` | `unsigned`<br>`int` | `m_nProbVer` |  |  | `Load`<br>0x1405bf470 | 294 |
 | `part` | `int` | `m_nId` |  |  | `Load`<br>0x1405bf470 | 295 |
-| `partLimit` | `ATL::CAtlArray<`<br>`unsigned>` | `m_aPartLimit` |  |  | `Load`<br>0x1405bf470 | 296 |
+| `partLimit` | `ATL::`<br>`CAtlArray<`<br>`unsigned>` | `m_aPartLimit` |  |  | `Load`<br>0x1405bf470 | 296 |
 | `id` | `int` | `nItemType` |  |  | `LoadItemMergeOptionBase`<br>0x1405bfc70 | 416 |
-| `id` | `unsigned short` | `m_nId` |  |  | `Load`<br>0x1406c54d0 | 151 |
+| `id` | `unsigned`<br>`short` | `m_nId` |  |  | `Load`<br>0x1406c54d0 | 151 |
 | `icon` | `CString` | `m_strIcon` |  |  | `Load`<br>0x1406c54d0 | 152 |
-| `code` | `unsigned int` | `m_nCode` |  |  | `Load`<br>0x1406c54d0 | 154 |
+| `code` | `unsigned`<br>`int` | `m_nCode` |  |  | `Load`<br>0x1406c54d0 | 154 |
 | `hideSymbol` | `int` | `m_nHideSymbol` |  |  | `Load`<br>0x1406c54d0 | 155 |
-| `buffID` | `unsigned int` | `m_nBuffId` |  |  | `Load`<br>0x1406c54d0 | 156 |
-| `buffLv` | `unsigned short` | `m_nBuffLv` |  |  | `Load`<br>0x1406c54d0 | 157 |
+| `buffID` | `unsigned`<br>`int` | `m_nBuffId` |  |  | `Load`<br>0x1406c54d0 | 156 |
+| `buffLv` | `unsigned`<br>`short` | `m_nBuffLv` |  |  | `Load`<br>0x1406c54d0 | 157 |
 | `pushSymbol` | `int` | `m_nPushSymbol` |  |  | `Load`<br>0x1406c54d0 | 158 |
 | `id` | `int` | `nId` |  |  | `LoadStatNames`<br>0x14082e5b0 | 165 |
 | `name` | `CStringW` | `strName` |  |  | `LoadStatNames`<br>0x14082e5b0 | 166 |
@@ -98,55 +98,55 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `value` | `?` | `DAT_143ae2b58` |  |  | `LoadOptimization` 0x14161c490 | 408 |
+| `value` | `?` | `DAT_143ae2b58` |  |  | `LoadOptimization`<br>0x14161c490 | 408 |
 
 ## Element `IndoorInstancing`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `value` | `?` | `DAT_143ae2b3c` |  |  | `LoadOptimization` 0x14161c490 | 394 |
+| `value` | `?` | `DAT_143ae2b3c` |  |  | `LoadOptimization`<br>0x14161c490 | 394 |
 
 ## Element `MS2KFM`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `value` | `?` | `DAT_143ae2b48` |  |  | `LoadOptimization` 0x14161c490 | 400 |
+| `value` | `?` | `DAT_143ae2b48` |  |  | `LoadOptimization`<br>0x14161c490 | 400 |
 
 ## Element `MeshMergeItem`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `value` | `?` | `DAT_143ae2b54` |  |  | `LoadOptimization` 0x14161c490 | 406 |
+| `value` | `?` | `DAT_143ae2b54` |  |  | `LoadOptimization`<br>0x14161c490 | 406 |
 
 ## Element `MeshMergeSkin`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `value` | `?` | `DAT_143ae2b50` |  |  | `LoadOptimization` 0x14161c490 | 404 |
+| `value` | `?` | `DAT_143ae2b50` |  |  | `LoadOptimization`<br>0x14161c490 | 404 |
 
 ## Element `Piece`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `value` | `?` | `DAT_143ae2b4c` |  |  | `LoadOptimization` 0x14161c490 | 402 |
+| `value` | `?` | `DAT_143ae2b4c` |  |  | `LoadOptimization`<br>0x14161c490 | 402 |
 
 ## Element `ProgressiveLoading`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `value` | `?` | `DAT_143ae2b40` |  |  | `LoadOptimization` 0x14161c490 | 396 |
+| `value` | `?` | `DAT_143ae2b40` |  |  | `LoadOptimization`<br>0x14161c490 | 396 |
 
 ## Element `RemoveShadowEntity`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `value` | `?` | `DAT_143ae2b44` |  |  | `LoadOptimization` 0x14161c490 | 398 |
+| `value` | `?` | `DAT_143ae2b44` |  |  | `LoadOptimization`<br>0x14161c490 | 398 |
 
 ## Element `camera`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `hangle` | `float` | `m_fCameraHAngle` |  |  | `vfunc_1` 0x140374530 | 733 |
+| `hangle` | `float` | `m_fCameraHAngle` |  |  | `vfunc_1`<br>0x140374530 | 733 |
 
 ## Element `cashCall`
 
@@ -164,26 +164,26 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 |---|---|---|---|---|---|---:|
 | `maplevel` | `unsigned` | `m_nMapLevel` |  |  | `vfunc_1`<br>0x140374530 | 725 |
 | `dropRank` | `unsigned` | `m_nDropRank` |  |  | `vfunc_1`<br>0x140374530 | 726 |
-| `globalDropBoxID` | `std::vector<`<br>`unsigned>` | `m_globalDropBoxIds` |  |  | `vfunc_1`<br>0x140374530 | 727 |
+| `globalDropBoxID` | `std::`<br>`vector<`<br>`unsigned>` | `m_globalDropBoxIds` |  |  | `vfunc_1`<br>0x140374530 | 727 |
 
 ## Element `element`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `viewDistance` | `float` | `fView` |  |  | `LoadElements` 0x1411b92f0 | 297 |
+| `viewDistance` | `float` | `fView` |  |  | `LoadElements`<br>0x1411b92f0 | 297 |
 
 ## Element `environment`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `feature` | `CStringW` | `strFeature` |  |  | `FUN_14028f8d0` 0x14028f8d0 | 1070 |
-| `locale` | `CString` | `strLocale` |  |  | `FUN_14028f8d0` 0x14028f8d0 | 1071 |
+| `feature` | `CStringW` | `strFeature` |  |  | `FUN_14028f8d0`<br>0x14028f8d0 | 1070 |
+| `locale` | `CString` | `strLocale` |  |  | `FUN_14028f8d0`<br>0x14028f8d0 | 1071 |
 
 ## Element `exceptItemRender`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `value` | `?` | `DAT_143ae2b38` |  |  | `LoadOptimization` 0x14161c490 | 392 |
+| `value` | `?` | `DAT_143ae2b38` |  |  | `LoadOptimization`<br>0x14161c490 | 392 |
 
 ## Element `indoor`
 
@@ -195,41 +195,41 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `baseframe` | `int` | `m_nBaseFrame` |  |  | `LoadLimitCount` 0x1411b8d20 | 232 |
+| `baseframe` | `int` | `m_nBaseFrame` |  |  | `LoadLimitCount`<br>0x1411b8d20 | 232 |
 
 ## Element `ms2 > default`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `maxcount` | `int` | `m_nMaxCount` |  |  | `LoadLimitCount` 0x1411b8d20 | 228 |
+| `maxcount` | `int` | `m_nMaxCount` |  |  | `LoadLimitCount`<br>0x1411b8d20 | 228 |
 
 ## Element `ms2 > e`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `p` | `CString` | `strName` |  |  | `LoadBenchmark` 0x1411b9900 | 379 |
-| `t` | `int` | `nTime` |  |  | `LoadBenchmark` 0x1411b9900 | 380 |
+| `p` | `CString` | `strName` |  |  | `LoadBenchmark`<br>0x1411b9900 | 379 |
+| `t` | `int` | `nTime` |  |  | `LoadBenchmark`<br>0x1411b9900 | 380 |
 
 ## Element `ms2 > effects > unit`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `CString` | `strName` |  |  | `LoadLimitCount` 0x1411b8d20 | 243 |
-| `count` | `int` | `nCount` |  |  | `LoadLimitCount` 0x1411b8d20 | 244 |
+| `id` | `CString` | `strName` |  |  | `LoadLimitCount`<br>0x1411b8d20 | 243 |
+| `count` | `int` | `nCount` |  |  | `LoadLimitCount`<br>0x1411b8d20 | 244 |
 
 ## Element `ms2 > fieldData`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `unsigned` | `id` |  |  | `LoadFieldData` 0x140373d50 | 582 |
+| `id` | `unsigned` | `id` |  |  | `LoadFieldData`<br>0x140373d50 | 582 |
 
 ## Element `ms2 > key`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `CString` | `strId` |  |  | `FUN_141813f10` 0x141813f10 | 1069 |
-| `name` | `CStringW` | `strText` |  |  | `FUN_141813f10` 0x141813f10 | 1070 |
-| `id` | `int` | `nId` |  |  | `FUN_141814310` 0x141814310 | 1105 |
+| `id` | `CString` | `strId` |  |  | `FUN_141813f10`<br>0x141813f10 | 1069 |
+| `name` | `CStringW` | `strText` |  |  | `FUN_141813f10`<br>0x141813f10 | 1070 |
+| `id` | `int` | `nId` |  |  | `FUN_141814310`<br>0x141814310 | 1105 |
 | `id` | `int` | `nId` |  |  | `LoadSpecialAbilityStringTable`<br>0x14081ccd0 | 190 |
 | `option` | `CStringA` | `strOption` |  |  | `LoadSpecialAbilityStringTable`<br>0x14081ccd0 | 191 |
 | `valueType` | `int` | `nValueType` |  |  | `LoadSpecialAbilityStringTable`<br>0x14081ccd0 | 192 |
@@ -251,22 +251,22 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `mission` | `int` | `nRound` |  |  | `Load` 0x14037c010 | 111 |
-| `value` | `CStringW` | `strValue` |  |  | `Load` 0x14037c010 | 116 |
-| `value` | `int` | `m_nValue` |  |  | `Load` 0x14037c010 | 121 |
-| `subJobLevel` | `int` | `nSubJob` |  |  | `Load` 0x14037c010 | 123 |
+| `mission` | `int` | `nRound` |  |  | `Load`<br>0x14037c010 | 111 |
+| `value` | `CStringW` | `strValue` |  |  | `Load`<br>0x14037c010 | 116 |
+| `value` | `int` | `m_nValue` |  |  | `Load`<br>0x14037c010 | 121 |
+| `subJobLevel` | `int` | `nSubJob` |  |  | `Load`<br>0x14037c010 | 123 |
 
 ## Element `ms2 > shop`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `shopID` | `unsigned` | `nShopId` |  |  | `FUN_1406e56d0` 0x1406e56d0 | 2187 |
+| `shopID` | `unsigned` | `nShopId` |  |  | `FUN_1406e56d0`<br>0x1406e56d0 | 2187 |
 
 ## Element `ms2 > shop > item`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `unsigned` | `nItemId` |  |  | `FUN_1406e56d0` 0x1406e56d0 | 2197 |
+| `id` | `unsigned` | `nItemId` |  |  | `FUN_1406e56d0`<br>0x1406e56d0 | 2197 |
 
 ## Element `ms2 > skillTier`
 
@@ -279,7 +279,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `int` | `nId` |  |  | `LoadMagicPath` 0x14145c4d0 | 319 |
+| `id` | `int` | `nId` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 319 |
 
 ## Element `ms2 > type > move`
 
@@ -305,7 +305,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 | `traceTargetOffsetPos` | `int` | `m_nTraceTargetOffsetPos` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 349 |
 | `ignorePhysxTestInitPosition` | `int` | `m_nIgnorePhysxTestInitPosition` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 350 |
 | `piercingAttackInterval` | `unsigned` | `m_nPiercingAttackInterval` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 351 |
-| `piercingAttackMaxTargetCount` | `unsigned char` | `m_nPiercingAttackMaxTargetCount` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 352 |
+| `piercingAttackMaxTargetCount` | `unsigned`<br>`char` | `m_nPiercingAttackMaxTargetCount` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 352 |
 | `moveEndHoldDuration` | `unsigned` | `m_nMoveEndHoldDuration` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 353 |
 
 ## Element `ms2 > v`
@@ -318,15 +318,15 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `value` | `?` | `DAT_143ae2b30` |  |  | `LoadOptimization` 0x14161c490 | 388 |
+| `value` | `?` | `DAT_143ae2b30` |  |  | `LoadOptimization`<br>0x14161c490 | 388 |
 
 ## Element `option`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `optionName` | `CString` | `strName` |  |  | `Load` 0x1405bf470 | 303 |
-| `min` | `unsigned int` | `nPrev` |  |  | `Load` 0x1405bf470 | 304 |
-| `idx{0}_max` | `unsigned int` | `nMax` |  |  | `Load` 0x1405bf470 | 325 |
+| `optionName` | `CString` | `strName` |  |  | `Load`<br>0x1405bf470 | 303 |
+| `min` | `unsigned int` | `nPrev` |  |  | `Load`<br>0x1405bf470 | 304 |
+| `idx{0}_max` | `unsigned int` | `nMax` |  |  | `Load`<br>0x1405bf470 | 325 |
 
 ## Element `property`
 
@@ -367,8 +367,8 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 | `minimapPing` | `bool` | `m_bMinimapPing` |  |  | `vfunc_1`<br>0x140374530 | 704 |
 | `popupMenu` | `bool` | `m_bPopupMenu` |  |  | `vfunc_1`<br>0x140374530 | 705 |
 | `gemSystem` | `bool` | `m_bGemSystem` |  |  | `vfunc_1`<br>0x140374530 | 706 |
-| `skillUseDisable` | `ATL::CAtlArray<`<br>`unsigned>` | `disabled` |  |  | `vfunc_1`<br>0x140374530 | 708 |
-| `enteranceBuffIDs` | `std::vector<`<br>`unsigned>` | `m_enteranceBuffIds` |  |  | `vfunc_1`<br>0x140374530 | 712 |
+| `skillUseDisable` | `ATL::`<br>`CAtlArray<`<br>`unsigned>` | `disabled` |  |  | `vfunc_1`<br>0x140374530 | 708 |
+| `enteranceBuffIDs` | `std::`<br>`vector<`<br>`unsigned>` | `m_enteranceBuffIds` |  |  | `vfunc_1`<br>0x140374530 | 712 |
 | `setItemRestrainID` | `unsigned` | `m_nSetItemRestrainId` |  |  | `vfunc_1`<br>0x140374530 | 718 |
 | `bigDataCharacterSkillUseLog` | `bool` | `m_bBigDataCharacterSkillUseLog` |  |  | `vfunc_1`<br>0x140374530 | 721 |
 
@@ -376,24 +376,24 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `value` | `?` | `DAT_143ae2b34` |  |  | `LoadOptimization` 0x14161c490 | 390 |
+| `value` | `?` | `DAT_143ae2b34` |  |  | `LoadOptimization`<br>0x14161c490 | 390 |
 
 ## Element `shader`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `ver` | `int` | `nVersion` |  |  | `PrepareShaderCache` 0x14148a9a0 | 802 |
+| `ver` | `int` | `nVersion` |  |  | `PrepareShaderCache`<br>0x14148a9a0 | 802 |
 
 ## Element `split`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `globalSplit` | `int` | `m_nGlobalSplit` |  |  | `vfunc_1` 0x140374530 | 731 |
+| `globalSplit` | `int` | `m_nGlobalSplit` |  |  | `vfunc_1`<br>0x140374530 | 731 |
 
 ## Element `xblock`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `name` | `CString` | `m_strXBlock` |  |  | `vfunc_1` 0x140374530 | 657 |
+| `name` | `CString` | `m_strXBlock` |  |  | `vfunc_1`<br>0x140374530 | 657 |
 
 > 11 attribute(s) on this page have an unresolved C++ type (`?`). They are still listed with their XML name and output field.

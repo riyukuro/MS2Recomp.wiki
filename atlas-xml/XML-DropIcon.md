@@ -20,6 +20,6 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `int` | `nRowId` |  |  | `Get` 0x1411929e0 | 80 |
-| `shadowscale` | `float` | `m_shadow.m_fScale` |  |  | `Get` 0x1411929e0 | 82 |
-| `shadowbias` | `float` | `m_shadow.m_fBias` |  |  | `Get` 0x1411929e0 | 83 |
+| `id` | `int` | `nRowId` |  |  | `Get`<br>0x1411929e0 | 80 |
+| `shadowscale` | `float` | `m_shadow.m_fScale` |  |  | `Get`<br>0x1411929e0 | 82 |
+| `shadowbias` | `float` | `m_shadow.m_fBias` |  |  | `Get`<br>0x1411929e0 | 83 |

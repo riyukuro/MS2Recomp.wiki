@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `UnlimitedEnchantOption.xml` |
 | Source unit | `src/ms2/commonfiles/unlimitedenchantoption.cpp` |
-| Loader | `Load` (0x1408c37f0) in `src/ms2/commonfiles/unlimitedenchantoption.cpp` |
+| Loader | `Load` (0x1408c37f0) in `src/ms2/commonfiles/`<br>`unlimitedenchantoption.cpp` |
 | Category | common |
 | Attributes | 8 (0 partial) |
 
@@ -20,7 +20,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710` 0x14028f710 | 1048 |
+| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710`<br>0x14028f710 | 1048 |
 
 ## Element `option`
 

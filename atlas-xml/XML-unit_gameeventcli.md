@@ -14,9 +14,9 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `fieldID` | `int` | `m_nFieldId` |  |  | `Load` 0x140cea090 | 1424 |
-| `iconFrame` | `CStringW` | `m_strIconFrame` |  |  | `Load` 0x140cea090 | 1425 |
-| `eventStr` | `CStringW` | `m_strEventStr` |  |  | `Load` 0x140cea090 | 1426 |
-| `offsetX` | `int` | `m_nOffsetX` |  |  | `Load` 0x140cea090 | 1427 |
-| `offsetY` | `int` | `m_nOffsetY` |  |  | `Load` 0x140cea090 | 1428 |
-| `scale` | `float` | `m_fScale` |  |  | `Load` 0x140cea090 | 1429 |
+| `fieldID` | `int` | `m_nFieldId` |  |  | `Load`<br>0x140cea090 | 1424 |
+| `iconFrame` | `CStringW` | `m_strIconFrame` |  |  | `Load`<br>0x140cea090 | 1425 |
+| `eventStr` | `CStringW` | `m_strEventStr` |  |  | `Load`<br>0x140cea090 | 1426 |
+| `offsetX` | `int` | `m_nOffsetX` |  |  | `Load`<br>0x140cea090 | 1427 |
+| `offsetY` | `int` | `m_nOffsetY` |  |  | `Load`<br>0x140cea090 | 1428 |
+| `scale` | `float` | `m_fScale` |  |  | `Load`<br>0x140cea090 | 1429 |

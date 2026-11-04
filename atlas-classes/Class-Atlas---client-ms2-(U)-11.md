@@ -32,18 +32,18 @@ RTTI `UIWeddingHallReservationDialog` · TD `0x143a807d8` · 2 RTTI vftables, 85
 | +0x1b8 | `int` | `m_nHall` | the hall id |
 | +0x1c0 | `__int64` | `m_nTime` | the reserved time |
 | +0x1c8 | `bool` | `m_bNight` |  |
-| +0x1cc | `int` | `m_nMode` | 0 reserve, 1 change, 2 cancel |
+| +0x1cc | `int` | `m_nMode` | 0 reserve, 1 change, 2<br>cancel |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~UIWeddingHallReservationDialog` | `0x140fdb460` | `virtual`<br>`~UIWeddingHallReservationDialog(`<br>`)` |
 | 1 | own | `GetTypeName` | `0x140fdb4f0` | `virtual CString`<br>`GetTypeName()` |
-| 22 | own | `OnLoadComplete` | `0x140fdb620` | `virtual void`<br>`OnLoadComplete()` |
-| 28 | own | `vfunc_28` | - | `virtual int vfunc_28(`<br>`const char* szMethod,`<br>`const Scaleform::GFx::`<br>`Value* pArgs, unsigned`<br>`int nArgs)` |
-| 43 | own | `vfunc_43` | `0x140fdb860` | `virtual void vfunc_43()` |
-| 65 | own | `vfunc_65` | `0x140fdb540` | `virtual int vfunc_65()` |
-| 67 | own | `vfunc_67` | `0x140fdb5f0` | `virtual void vfunc_67()` |
-| 0 | IMessageListener | `OnMessage` | `0x140fdbe20` | `virtual int OnMessage(`<br>`UISwfEntity* pSender,`<br>`UIMsg* pMsg)` |
+| 22 | own | `OnLoadComplete` | `0x140fdb620` | `virtual void`<br>`OnLoadComplete(`<br>`)` |
+| 28 | own | `vfunc_28` | - | `virtual int`<br>`vfunc_28(const`<br>`char* szMethod,`<br>`const Scaleform:`<br>`:GFx::Value*`<br>`pArgs, unsigned`<br>`int nArgs)` |
+| 43 | own | `vfunc_43` | `0x140fdb860` | `virtual void`<br>`vfunc_43()` |
+| 65 | own | `vfunc_65` | `0x140fdb540` | `virtual int`<br>`vfunc_65()` |
+| 67 | own | `vfunc_67` | `0x140fdb5f0` | `virtual void`<br>`vfunc_67()` |
+| 0 | IMessageListener | `OnMessage` | `0x140fdbe20` | `virtual int`<br>`OnMessage(`<br>`UISwfEntity*`<br>`pSender, UIMsg*`<br>`pMsg)` |
 
 ### Vftable `0x142e954e8` · subobject +0x0 · 84 slots
 
@@ -52,7 +52,7 @@ COL `0x1432843b8` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x140fe0530` | `UIWeddingHallReservationDialog::`<br>`~UIWeddingHallReservationDialog` | yes |
-| 1 | `0x140fdb4f0` | `UIWeddingHallReservationDialog::GetTypeName` | yes |
+| 1 | `0x140fdb4f0` | `UIWeddingHallReservationDialog::`<br>`GetTypeName` | yes |
 | 2 | `0x1422db6c0` | `UISwfEntity::vfunc_2` | - |
 | 3 | `0x1422db6d0` | `UISwfEntity::vfunc_3` | - |
 | 4 | `0x1419237c0` | `UIDialog::vfunc_4` | yes |
@@ -73,7 +73,7 @@ COL `0x1432843b8` · cdOffset 0
 | 19 | `0x1422dc580` | `UISwfEntity::vfunc_19` | - |
 | 20 | `0x14131eae0` | `UIObject::OnLoadInit` | yes |
 | 21 | `0x1422dc620` | `UISwfEntity::vfunc_21` | - |
-| 22 | `0x140fdb620` | `UIWeddingHallReservationDialog::OnLoadComplete` | yes |
+| 22 | `0x140fdb620` | `UIWeddingHallReservationDialog::`<br>`OnLoadComplete` | yes |
 | 23 | `0x1422dc680` | `UISwfEntity::vfunc_23` | - |
 | 24 | `0x1422dc6a0` | `UISwfEntity::vfunc_24` | - |
 | 25 | `0x1422dc6c0` | `UISwfEntity::vfunc_25` | - |
@@ -167,19 +167,19 @@ RTTI `UIWeddingHallReservationPage` · TD `0x143a80810` · 1 RTTI vftables, 13 s
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIWeddingHallReservationPage` | `0x140fe21c0` | `virtual`<br>`~UIWeddingHallReservationPage()` |
-| 1 | own | `vfunc_1` | `0x140fe2200` | `virtual bool vfunc_1()` |
-| 2 | own | `vfunc_2` | `0x140fe2360` | `virtual void vfunc_2()` |
-| 3 | own | `vfunc_3` | `0x140fe2390` | `virtual void vfunc_3(__int64`<br>`a1, __int64 a2, __int64 a3)` |
-| 4 | own | `vfunc_4` | `0x140fe23b0` | `virtual bool vfunc_4(__int64`<br>`a1, __int64 a2, int a3)` |
-| 5 | own | `vfunc_5` | `0x140fe23d0` | `virtual void vfunc_5()` |
-| 6 | own | `vfunc_6` | `0x140fe23e0` | `virtual void vfunc_6()` |
-| 7 | own | `vfunc_7` | `0x140fe23f0` | `virtual void vfunc_7()` |
-| 8 | own | `vfunc_8` | - | `virtual CString vfunc_8() = 0` |
-| 9 | own | `vfunc_9` | - | `virtual CStringW vfunc_9() = 0` |
-| 10 | own | `vfunc_10` | - | `virtual CStringW vfunc_10(bool`<br>`bStart) = 0` |
-| 11 | own | `vfunc_11` | `0x140fe2400` | `virtual bool vfunc_11(bool a1)` |
-| 12 | own | `vfunc_12` | `0x140fe2420` | `virtual bool vfunc_12()` |
+| 0 | own | `~UIWeddingHallReservationPage` | `0x140fe21c0` | `virtual`<br>`~UIWeddingHallReservationPage(`<br>`)` |
+| 1 | own | `vfunc_1` | `0x140fe2200` | `virtual bool vfunc_1(`<br>`)` |
+| 2 | own | `vfunc_2` | `0x140fe2360` | `virtual void vfunc_2(`<br>`)` |
+| 3 | own | `vfunc_3` | `0x140fe2390` | `virtual void vfunc_3(`<br>`__int64 a1, __int64`<br>`a2, __int64 a3)` |
+| 4 | own | `vfunc_4` | `0x140fe23b0` | `virtual bool vfunc_4(`<br>`__int64 a1, __int64`<br>`a2, int a3)` |
+| 5 | own | `vfunc_5` | `0x140fe23d0` | `virtual void vfunc_5(`<br>`)` |
+| 6 | own | `vfunc_6` | `0x140fe23e0` | `virtual void vfunc_6(`<br>`)` |
+| 7 | own | `vfunc_7` | `0x140fe23f0` | `virtual void vfunc_7(`<br>`)` |
+| 8 | own | `vfunc_8` | - | `virtual CString`<br>`vfunc_8() = 0` |
+| 9 | own | `vfunc_9` | - | `virtual CStringW`<br>`vfunc_9() = 0` |
+| 10 | own | `vfunc_10` | - | `virtual CStringW`<br>`vfunc_10(bool bStart)`<br>`= 0` |
+| 11 | own | `vfunc_11` | `0x140fe2400` | `virtual bool vfunc_11(`<br>`bool a1)` |
+| 12 | own | `vfunc_12` | `0x140fe2420` | `virtual bool vfunc_12(`<br>`)` |
 
 ### Vftable `0x142e95800` · subobject +0x0 · 13 slots
 
@@ -187,7 +187,7 @@ COL `0x143284480` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140fe2490` | `UIWeddingHallReservationPage::~UIWeddingHallReservationPage` | yes |
+| 0 | `0x140fe2490` | `UIWeddingHallReservationPage::`<br>`~UIWeddingHallReservationPage` | yes |
 | 1 | `0x140fe2200` | `UIWeddingHallReservationPage::vfunc_1` | yes |
 | 2 | `0x140fe2360` | `UIWeddingHallReservationPage::vfunc_2` | yes |
 | 3 | `0x140fe2390` | `UIWeddingHallReservationPage::vfunc_3` | yes |
@@ -216,14 +216,14 @@ TD `0x143a80848` · 1 RTTI vftables, 13 slots · flags: unit-local-view, no-fiel
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIWeddingHallReservationPageCancel` | `0x140fe2510` | `virtual`<br>`~UIWeddingHallReservationPageCancel(`<br>`)` |
-| 1 | own | `vfunc_1` | `0x140fe2540` | `virtual bool vfunc_1()` |
-| 2 | own | `vfunc_2` | `0x140fe2620` | `virtual void vfunc_2()` |
-| 5 | own | `vfunc_5` | `0x140fe2640` | `virtual void vfunc_5()` |
-| 6 | own | `vfunc_6` | `0x140fe2690` | `virtual void vfunc_6()` |
-| 8 | own | `vfunc_8` | `0x140fe26d0` | `virtual CString vfunc_8()` |
-| 9 | own | `vfunc_9` | `0x140fe2720` | `virtual CStringW vfunc_9()` |
-| 10 | own | `vfunc_10` | `0x140fe2790` | `virtual CStringW vfunc_10(bool`<br>`bStart)` |
+| 0 | own | `~UIWeddingHallReservati`<br>`onPageCancel` | `0x140fe2510` | `virtual`<br>`~UIWeddingHallReservati`<br>`onPageCancel()` |
+| 1 | own | `vfunc_1` | `0x140fe2540` | `virtual bool vfunc_1(`<br>`)` |
+| 2 | own | `vfunc_2` | `0x140fe2620` | `virtual void vfunc_2(`<br>`)` |
+| 5 | own | `vfunc_5` | `0x140fe2640` | `virtual void vfunc_5(`<br>`)` |
+| 6 | own | `vfunc_6` | `0x140fe2690` | `virtual void vfunc_6(`<br>`)` |
+| 8 | own | `vfunc_8` | `0x140fe26d0` | `virtual CString`<br>`vfunc_8()` |
+| 9 | own | `vfunc_9` | `0x140fe2720` | `virtual CStringW`<br>`vfunc_9()` |
+| 10 | own | `vfunc_10` | `0x140fe2790` | `virtual CStringW`<br>`vfunc_10(bool bStart)` |
 
 ### Vftable `0x142e959d8` · subobject +0x0 · 13 slots
 
@@ -232,16 +232,16 @@ COL `0x143284500` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x140fe2840` | `UIWeddingHallReservationPageCancel::`<br>`~UIWeddingHallReservationPageCancel` | yes |
-| 1 | `0x140fe2540` | `UIWeddingHallReservationPageCancel::vfunc_1` | yes |
-| 2 | `0x140fe2620` | `UIWeddingHallReservationPageCancel::vfunc_2` | yes |
+| 1 | `0x140fe2540` | `UIWeddingHallReservationPageCancel::`<br>`vfunc_1` | yes |
+| 2 | `0x140fe2620` | `UIWeddingHallReservationPageCancel::`<br>`vfunc_2` | yes |
 | 3 | `0x140fe2390` | `UIWeddingHallReservationPage::vfunc_3` | yes |
 | 4 | `0x140fe23b0` | `UIWeddingHallReservationPage::vfunc_4` | yes |
-| 5 | `0x140fe2640` | `UIWeddingHallReservationPageCancel::vfunc_5` | yes |
-| 6 | `0x140fe2690` | `UIWeddingHallReservationPageCancel::vfunc_6` | yes |
+| 5 | `0x140fe2640` | `UIWeddingHallReservationPageCancel::`<br>`vfunc_5` | yes |
+| 6 | `0x140fe2690` | `UIWeddingHallReservationPageCancel::`<br>`vfunc_6` | yes |
 | 7 | `0x140fe23f0` | `UIWeddingHallReservationPage::vfunc_7` | yes |
-| 8 | `0x140fe26d0` | `UIWeddingHallReservationPageCancel::vfunc_8` | yes |
-| 9 | `0x140fe2720` | `UIWeddingHallReservationPageCancel::vfunc_9` | yes |
-| 10 | `0x140fe2790` | `UIWeddingHallReservationPageCancel::vfunc_10` | yes |
+| 8 | `0x140fe26d0` | `UIWeddingHallReservationPageCancel::`<br>`vfunc_8` | yes |
+| 9 | `0x140fe2720` | `UIWeddingHallReservationPageCancel::`<br>`vfunc_9` | yes |
+| 10 | `0x140fe2790` | `UIWeddingHallReservationPageCancel::`<br>`vfunc_10` | yes |
 | 11 | `0x140fe2400` | `UIWeddingHallReservationPage::vfunc_11` | yes |
 | 12 | `0x140fe2420` | `UIWeddingHallReservationPage::vfunc_12` | yes |
 
@@ -262,14 +262,14 @@ TD `0x143a80888` · 1 RTTI vftables, 13 slots · flags: unit-local-view, no-fiel
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIWeddingHallReservationPageChange` | `0x140fe28c0` | `virtual`<br>`~UIWeddingHallReservationPageChange(`<br>`)` |
-| 1 | own | `vfunc_1` | `0x140fe28f0` | `virtual bool vfunc_1()` |
-| 2 | own | `vfunc_2` | `0x140fe29d0` | `virtual void vfunc_2()` |
-| 5 | own | `vfunc_5` | `0x140fe29f0` | `virtual void vfunc_5()` |
-| 6 | own | `vfunc_6` | `0x140fe2b30` | `virtual void vfunc_6()` |
-| 8 | own | `vfunc_8` | `0x140fe2b70` | `virtual CString vfunc_8()` |
-| 9 | own | `vfunc_9` | `0x140fe2bc0` | `virtual CStringW vfunc_9()` |
-| 10 | own | `vfunc_10` | `0x140fe2c30` | `virtual CStringW vfunc_10(bool`<br>`bStart)` |
+| 0 | own | `~UIWeddingHallReservati`<br>`onPageChange` | `0x140fe28c0` | `virtual`<br>`~UIWeddingHallReservati`<br>`onPageChange()` |
+| 1 | own | `vfunc_1` | `0x140fe28f0` | `virtual bool vfunc_1(`<br>`)` |
+| 2 | own | `vfunc_2` | `0x140fe29d0` | `virtual void vfunc_2(`<br>`)` |
+| 5 | own | `vfunc_5` | `0x140fe29f0` | `virtual void vfunc_5(`<br>`)` |
+| 6 | own | `vfunc_6` | `0x140fe2b30` | `virtual void vfunc_6(`<br>`)` |
+| 8 | own | `vfunc_8` | `0x140fe2b70` | `virtual CString`<br>`vfunc_8()` |
+| 9 | own | `vfunc_9` | `0x140fe2bc0` | `virtual CStringW`<br>`vfunc_9()` |
+| 10 | own | `vfunc_10` | `0x140fe2c30` | `virtual CStringW`<br>`vfunc_10(bool bStart)` |
 
 ### Vftable `0x142e95cb0` · subobject +0x0 · 13 slots
 
@@ -278,16 +278,16 @@ COL `0x143284588` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x140fe2ce0` | `UIWeddingHallReservationPageChange::`<br>`~UIWeddingHallReservationPageChange` | yes |
-| 1 | `0x140fe28f0` | `UIWeddingHallReservationPageChange::vfunc_1` | yes |
-| 2 | `0x140fe29d0` | `UIWeddingHallReservationPageChange::vfunc_2` | yes |
+| 1 | `0x140fe28f0` | `UIWeddingHallReservationPageChange::`<br>`vfunc_1` | yes |
+| 2 | `0x140fe29d0` | `UIWeddingHallReservationPageChange::`<br>`vfunc_2` | yes |
 | 3 | `0x140fe2390` | `UIWeddingHallReservationPage::vfunc_3` | yes |
 | 4 | `0x140fe23b0` | `UIWeddingHallReservationPage::vfunc_4` | yes |
-| 5 | `0x140fe29f0` | `UIWeddingHallReservationPageChange::vfunc_5` | yes |
-| 6 | `0x140fe2b30` | `UIWeddingHallReservationPageChange::vfunc_6` | yes |
+| 5 | `0x140fe29f0` | `UIWeddingHallReservationPageChange::`<br>`vfunc_5` | yes |
+| 6 | `0x140fe2b30` | `UIWeddingHallReservationPageChange::`<br>`vfunc_6` | yes |
 | 7 | `0x140fe23f0` | `UIWeddingHallReservationPage::vfunc_7` | yes |
-| 8 | `0x140fe2b70` | `UIWeddingHallReservationPageChange::vfunc_8` | yes |
-| 9 | `0x140fe2bc0` | `UIWeddingHallReservationPageChange::vfunc_9` | yes |
-| 10 | `0x140fe2c30` | `UIWeddingHallReservationPageChange::vfunc_10` | yes |
+| 8 | `0x140fe2b70` | `UIWeddingHallReservationPageChange::`<br>`vfunc_8` | yes |
+| 9 | `0x140fe2bc0` | `UIWeddingHallReservationPageChange::`<br>`vfunc_9` | yes |
+| 10 | `0x140fe2c30` | `UIWeddingHallReservationPageChange::`<br>`vfunc_10` | yes |
 | 11 | `0x140fe2400` | `UIWeddingHallReservationPage::vfunc_11` | yes |
 | 12 | `0x140fe2420` | `UIWeddingHallReservationPage::vfunc_12` | yes |
 
@@ -319,18 +319,18 @@ COL `0x143284610` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x140fe3360` | `UIWeddingHallReservationPageConfirm::`<br>`~UIWeddingHallReservationPageConfirm` | - |
-| 1 | `0x140fe2db0` | `UIWeddingHallReservationPageConfirm::vfunc_1` | - |
-| 2 | `0x140fe2ff0` | `UIWeddingHallReservationPageConfirm::vfunc_2` | - |
+| 1 | `0x140fe2db0` | `UIWeddingHallReservationPageConfirm::`<br>`vfunc_1` | - |
+| 2 | `0x140fe2ff0` | `UIWeddingHallReservationPageConfirm::`<br>`vfunc_2` | - |
 | 3 | `0x140fe2390` | `UIWeddingHallReservationPage::vfunc_3` | yes |
 | 4 | `0x140fe23b0` | `UIWeddingHallReservationPage::vfunc_4` | yes |
-| 5 | `0x140fe3010` | `UIWeddingHallReservationPageConfirm::vfunc_5` | - |
-| 6 | `0x140fe3040` | `UIWeddingHallReservationPageConfirm::vfunc_6` | - |
+| 5 | `0x140fe3010` | `UIWeddingHallReservationPageConfirm::`<br>`vfunc_5` | - |
+| 6 | `0x140fe3040` | `UIWeddingHallReservationPageConfirm::`<br>`vfunc_6` | - |
 | 7 | `0x140fe23f0` | `UIWeddingHallReservationPage::vfunc_7` | yes |
-| 8 | `0x140fe31a0` | `UIWeddingHallReservationPageConfirm::vfunc_8` | yes |
-| 9 | `0x140fe31f0` | `UIWeddingHallReservationPageConfirm::vfunc_9` | yes |
-| 10 | `0x140fe3260` | `UIWeddingHallReservationPageConfirm::vfunc_10` | yes |
+| 8 | `0x140fe31a0` | `UIWeddingHallReservationPageConfirm::`<br>`vfunc_8` | yes |
+| 9 | `0x140fe31f0` | `UIWeddingHallReservationPageConfirm::`<br>`vfunc_9` | yes |
+| 10 | `0x140fe3260` | `UIWeddingHallReservationPageConfirm::`<br>`vfunc_10` | yes |
 | 11 | `0x140fe2400` | `UIWeddingHallReservationPage::vfunc_11` | yes |
-| 12 | `0x140fe3320` | `UIWeddingHallReservationPageConfirm::vfunc_12` | - |
+| 12 | `0x140fe3320` | `UIWeddingHallReservationPageConfirm::`<br>`vfunc_12` | - |
 
 *Other unit-local views:* `src/ms2/client/ms2/uiweddinghallreservationpageconfirm.cpp:60`
 
@@ -355,17 +355,17 @@ TD `0x143a80908` · 1 RTTI vftables, 13 slots · flags: unit-local-view, rtti-vf
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIWeddingHallReservationPageSchedule` | `0x140fe3410` | `virtual`<br>`~UIWeddingHallReservationPageSchedule(`<br>`)` |
-| 1 | own | `vfunc_1` | `0x140fe3440` | `virtual bool vfunc_1()` |
-| 2 | own | `vfunc_2` | `0x140fe3670` | `virtual void vfunc_2()` |
-| 4 | own | `vfunc_4` | `0x140fe3690` | `virtual bool vfunc_4(__int64`<br>`a1, __int64 a2, int a3)` |
-| 5 | own | `vfunc_5` | `0x140fe3950` | `virtual void vfunc_5()` |
-| 6 | own | `vfunc_6` | `0x140fe3980` | `virtual void vfunc_6()` |
-| 7 | own | `vfunc_7` | `0x140fe3a20` | `virtual void vfunc_7()` |
-| 8 | own | `vfunc_8` | `0x140fe3a90` | `virtual CString vfunc_8()` |
-| 9 | own | `vfunc_9` | `0x140fe3ae0` | `virtual CStringW vfunc_9()` |
-| 10 | own | `vfunc_10` | `0x140fe3b50` | `virtual CStringW vfunc_10(bool`<br>`bStart)` |
-| 12 | own | `vfunc_12` | `0x140fe3c10` | `virtual bool vfunc_12()` |
+| 0 | own | `~UIWeddingHallReservati`<br>`onPageSchedule` | `0x140fe3410` | `virtual`<br>`~UIWeddingHallReservati`<br>`onPageSchedule()` |
+| 1 | own | `vfunc_1` | `0x140fe3440` | `virtual bool vfunc_1(`<br>`)` |
+| 2 | own | `vfunc_2` | `0x140fe3670` | `virtual void vfunc_2(`<br>`)` |
+| 4 | own | `vfunc_4` | `0x140fe3690` | `virtual bool vfunc_4(`<br>`__int64 a1, __int64`<br>`a2, int a3)` |
+| 5 | own | `vfunc_5` | `0x140fe3950` | `virtual void vfunc_5(`<br>`)` |
+| 6 | own | `vfunc_6` | `0x140fe3980` | `virtual void vfunc_6(`<br>`)` |
+| 7 | own | `vfunc_7` | `0x140fe3a20` | `virtual void vfunc_7(`<br>`)` |
+| 8 | own | `vfunc_8` | `0x140fe3a90` | `virtual CString`<br>`vfunc_8()` |
+| 9 | own | `vfunc_9` | `0x140fe3ae0` | `virtual CStringW`<br>`vfunc_9()` |
+| 10 | own | `vfunc_10` | `0x140fe3b50` | `virtual CStringW`<br>`vfunc_10(bool bStart)` |
+| 12 | own | `vfunc_12` | `0x140fe3c10` | `virtual bool vfunc_12(`<br>`)` |
 
 ### Vftable `0x142e963f0` · subobject +0x0 · 13 slots
 
@@ -374,18 +374,18 @@ COL `0x143284698` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x140fe4500` | `UIWeddingHallReservationPageSchedule::`<br>`~UIWeddingHallReservationPageSchedule` | yes |
-| 1 | `0x140fe3440` | `UIWeddingHallReservationPageSchedule::vfunc_1` | yes |
-| 2 | `0x140fe3670` | `UIWeddingHallReservationPageSchedule::vfunc_2` | yes |
+| 1 | `0x140fe3440` | `UIWeddingHallReservationPageSchedule::`<br>`vfunc_1` | yes |
+| 2 | `0x140fe3670` | `UIWeddingHallReservationPageSchedule::`<br>`vfunc_2` | yes |
 | 3 | `0x140fe2390` | `UIWeddingHallReservationPage::vfunc_3` | yes |
-| 4 | `0x140fe3690` | `UIWeddingHallReservationPageSchedule::vfunc_4` | yes |
-| 5 | `0x140fe3950` | `UIWeddingHallReservationPageSchedule::vfunc_5` | yes |
-| 6 | `0x140fe3980` | `UIWeddingHallReservationPageSchedule::vfunc_6` | yes |
-| 7 | `0x140fe3a20` | `UIWeddingHallReservationPageSchedule::vfunc_7` | yes |
-| 8 | `0x140fe3a90` | `UIWeddingHallReservationPageSchedule::vfunc_8` | yes |
-| 9 | `0x140fe3ae0` | `UIWeddingHallReservationPageSchedule::vfunc_9` | yes |
-| 10 | `0x140fe3b50` | `UIWeddingHallReservationPageSchedule::vfunc_10` | yes |
+| 4 | `0x140fe3690` | `UIWeddingHallReservationPageSchedule::`<br>`vfunc_4` | yes |
+| 5 | `0x140fe3950` | `UIWeddingHallReservationPageSchedule::`<br>`vfunc_5` | yes |
+| 6 | `0x140fe3980` | `UIWeddingHallReservationPageSchedule::`<br>`vfunc_6` | yes |
+| 7 | `0x140fe3a20` | `UIWeddingHallReservationPageSchedule::`<br>`vfunc_7` | yes |
+| 8 | `0x140fe3a90` | `UIWeddingHallReservationPageSchedule::`<br>`vfunc_8` | yes |
+| 9 | `0x140fe3ae0` | `UIWeddingHallReservationPageSchedule::`<br>`vfunc_9` | yes |
+| 10 | `0x140fe3b50` | `UIWeddingHallReservationPageSchedule::`<br>`vfunc_10` | yes |
 | 11 | `0x140fe2400` | `UIWeddingHallReservationPage::vfunc_11` | yes |
-| 12 | `0x140fe3c10` | `UIWeddingHallReservationPageSchedule::vfunc_12` | yes |
+| 12 | `0x140fe3c10` | `UIWeddingHallReservationPageSchedule::`<br>`vfunc_12` | yes |
 
 *Other unit-local views:* `src/ms2/client/ms2/uiweddinghallreservationdialog.cpp:48`
 
@@ -410,18 +410,18 @@ TD `0x143a80948` · 1 RTTI vftables, 13 slots · flags: unit-local-view, offsets
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIWeddingHallReservationPageSelect` | `0x140fe46e0` | `virtual`<br>`~UIWeddingHallReservationPageSelect(`<br>`)` |
-| 1 | own | `vfunc_1` | `0x140fe4720` | `virtual bool vfunc_1()` |
-| 2 | own | `vfunc_2` | `0x140fe4b60` | `virtual void vfunc_2()` |
-| 4 | own | `vfunc_4` | `0x140fe4b90` | `virtual bool vfunc_4(__int64`<br>`a1, __int64 a2, int a3)` |
-| 5 | own | `vfunc_5` | `0x140fe4ca0` | `virtual void vfunc_5()` |
-| 6 | own | `vfunc_6` | `0x140fe4cd0` | `virtual void vfunc_6()` |
-| 7 | own | `vfunc_7` | `0x140fe4d70` | `virtual void vfunc_7()` |
-| 8 | own | `vfunc_8` | `0x140fe4d90` | `virtual CString vfunc_8()` |
-| 9 | own | `vfunc_9` | `0x140fe4de0` | `virtual CStringW vfunc_9()` |
-| 10 | own | `vfunc_10` | `0x140fe4e50` | `virtual CStringW vfunc_10(bool`<br>`bStart)` |
-| 11 | own | `vfunc_11` | `0x140fe4f10` | `virtual bool vfunc_11(bool a1)` |
-| 12 | own | `vfunc_12` | `0x140fe4f50` | `virtual bool vfunc_12()` |
+| 0 | own | `~UIWeddingHallReservati`<br>`onPageSelect` | `0x140fe46e0` | `virtual`<br>`~UIWeddingHallReservati`<br>`onPageSelect()` |
+| 1 | own | `vfunc_1` | `0x140fe4720` | `virtual bool vfunc_1(`<br>`)` |
+| 2 | own | `vfunc_2` | `0x140fe4b60` | `virtual void vfunc_2(`<br>`)` |
+| 4 | own | `vfunc_4` | `0x140fe4b90` | `virtual bool vfunc_4(`<br>`__int64 a1, __int64`<br>`a2, int a3)` |
+| 5 | own | `vfunc_5` | `0x140fe4ca0` | `virtual void vfunc_5(`<br>`)` |
+| 6 | own | `vfunc_6` | `0x140fe4cd0` | `virtual void vfunc_6(`<br>`)` |
+| 7 | own | `vfunc_7` | `0x140fe4d70` | `virtual void vfunc_7(`<br>`)` |
+| 8 | own | `vfunc_8` | `0x140fe4d90` | `virtual CString`<br>`vfunc_8()` |
+| 9 | own | `vfunc_9` | `0x140fe4de0` | `virtual CStringW`<br>`vfunc_9()` |
+| 10 | own | `vfunc_10` | `0x140fe4e50` | `virtual CStringW`<br>`vfunc_10(bool bStart)` |
+| 11 | own | `vfunc_11` | `0x140fe4f10` | `virtual bool vfunc_11(`<br>`bool a1)` |
+| 12 | own | `vfunc_12` | `0x140fe4f50` | `virtual bool vfunc_12(`<br>`)` |
 
 ### Vftable `0x142e96710` · subobject +0x0 · 13 slots
 
@@ -430,18 +430,18 @@ COL `0x143284720` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x140fe5600` | `UIWeddingHallReservationPageSelect::`<br>`~UIWeddingHallReservationPageSelect` | yes |
-| 1 | `0x140fe4720` | `UIWeddingHallReservationPageSelect::vfunc_1` | yes |
-| 2 | `0x140fe4b60` | `UIWeddingHallReservationPageSelect::vfunc_2` | yes |
+| 1 | `0x140fe4720` | `UIWeddingHallReservationPageSelect::`<br>`vfunc_1` | yes |
+| 2 | `0x140fe4b60` | `UIWeddingHallReservationPageSelect::`<br>`vfunc_2` | yes |
 | 3 | `0x140fe2390` | `UIWeddingHallReservationPage::vfunc_3` | yes |
-| 4 | `0x140fe4b90` | `UIWeddingHallReservationPageSelect::vfunc_4` | yes |
-| 5 | `0x140fe4ca0` | `UIWeddingHallReservationPageSelect::vfunc_5` | yes |
-| 6 | `0x140fe4cd0` | `UIWeddingHallReservationPageSelect::vfunc_6` | yes |
-| 7 | `0x140fe4d70` | `UIWeddingHallReservationPageSelect::vfunc_7` | yes |
-| 8 | `0x140fe4d90` | `UIWeddingHallReservationPageSelect::vfunc_8` | yes |
-| 9 | `0x140fe4de0` | `UIWeddingHallReservationPageSelect::vfunc_9` | yes |
-| 10 | `0x140fe4e50` | `UIWeddingHallReservationPageSelect::vfunc_10` | yes |
-| 11 | `0x140fe4f10` | `UIWeddingHallReservationPageSelect::vfunc_11` | yes |
-| 12 | `0x140fe4f50` | `UIWeddingHallReservationPageSelect::vfunc_12` | yes |
+| 4 | `0x140fe4b90` | `UIWeddingHallReservationPageSelect::`<br>`vfunc_4` | yes |
+| 5 | `0x140fe4ca0` | `UIWeddingHallReservationPageSelect::`<br>`vfunc_5` | yes |
+| 6 | `0x140fe4cd0` | `UIWeddingHallReservationPageSelect::`<br>`vfunc_6` | yes |
+| 7 | `0x140fe4d70` | `UIWeddingHallReservationPageSelect::`<br>`vfunc_7` | yes |
+| 8 | `0x140fe4d90` | `UIWeddingHallReservationPageSelect::`<br>`vfunc_8` | yes |
+| 9 | `0x140fe4de0` | `UIWeddingHallReservationPageSelect::`<br>`vfunc_9` | yes |
+| 10 | `0x140fe4e50` | `UIWeddingHallReservationPageSelect::`<br>`vfunc_10` | yes |
+| 11 | `0x140fe4f10` | `UIWeddingHallReservationPageSelect::`<br>`vfunc_11` | yes |
+| 12 | `0x140fe4f50` | `UIWeddingHallReservationPageSelect::`<br>`vfunc_12` | yes |
 
 *Other unit-local views:* `src/ms2/client/ms2/uiweddinghallreservationdialog.cpp:41`
 
@@ -469,13 +469,13 @@ RTTI `UIWeddingInvitationDialog` · TD `0x143a806e8` · 2 RTTI vftables, 85 slot
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIWeddingInvitationDialog` | `0x140fe5810` | `virtual`<br>`~UIWeddingInvitationDialog()` |
-| 1 | own | `GetTypeName` | `0x140fe5860` | `virtual CString GetTypeName()` |
-| 22 | own | `OnLoadComplete` | `0x140fe5a70` | `virtual void OnLoadComplete()` |
-| 28 | own | `vfunc_28` | - | `virtual int vfunc_28(const char*`<br>`szMethod, const Scaleform::GFx::`<br>`Value* pArgs, unsigned int nArgs)` |
-| 43 | own | `vfunc_43` | `0x140fe5940` | `virtual void vfunc_43()` |
-| 65 | own | `vfunc_65` | `0x140fe58b0` | `virtual int vfunc_65()` |
-| 67 | own | `vfunc_67` | `0x140fe58e0` | `virtual void vfunc_67()` |
+| 0 | own | `~UIWeddingInvitationDialog` | `0x140fe5810` | `virtual`<br>`~UIWeddingInvitationDialog(`<br>`)` |
+| 1 | own | `GetTypeName` | `0x140fe5860` | `virtual CString`<br>`GetTypeName()` |
+| 22 | own | `OnLoadComplete` | `0x140fe5a70` | `virtual void`<br>`OnLoadComplete()` |
+| 28 | own | `vfunc_28` | - | `virtual int vfunc_28(`<br>`const char* szMethod,`<br>`const Scaleform::`<br>`GFx::Value* pArgs,`<br>`unsigned int nArgs)` |
+| 43 | own | `vfunc_43` | `0x140fe5940` | `virtual void vfunc_43(`<br>`)` |
+| 65 | own | `vfunc_65` | `0x140fe58b0` | `virtual int vfunc_65(`<br>`)` |
+| 67 | own | `vfunc_67` | `0x140fe58e0` | `virtual void vfunc_67(`<br>`)` |
 
 ### Vftable `0x142e96ae0` · subobject +0x0 · 84 slots
 
@@ -483,7 +483,7 @@ COL `0x1432847a8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140fe6f40` | `UIWeddingInvitationDialog::~UIWeddingInvitationDialog` | yes |
+| 0 | `0x140fe6f40` | `UIWeddingInvitationDialog::`<br>`~UIWeddingInvitationDialog` | yes |
 | 1 | `0x140fe5860` | `UIWeddingInvitationDialog::GetTypeName` | yes |
 | 2 | `0x1422db6c0` | `UISwfEntity::vfunc_2` | - |
 | 3 | `0x1422db6d0` | `UISwfEntity::vfunc_3` | - |
@@ -594,7 +594,7 @@ RTTI `UIWeddingPage` · TD `0x143a80ac8` · 1 RTTI vftables, 8 slots · flags: r
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x18 | `MS2Ptr<AScript>` | `m_pScript` | the page movie clip ("m_currentPage") |
+| +0x18 | `MS2Ptr<AScript>` | `m_pScript` | the page movie clip<br>("m_currentPage") |
 | +0x28 | `UIWeddingDialog*` | `m_28` | the owner |
 
 | Slot | Vtable | Function | Address | Signature |
@@ -602,11 +602,11 @@ RTTI `UIWeddingPage` · TD `0x143a80ac8` · 1 RTTI vftables, 8 slots · flags: r
 | 0 | own | `~UIWeddingPage` | `0x140fe98c0` | `virtual ~UIWeddingPage()` |
 | 1 | own | `vfunc_1` | `0x140fe7440` | `virtual bool vfunc_1()` |
 | 2 | own | `vfunc_2` | `0x140fe75a0` | `virtual void vfunc_2()` |
-| 3 | own | `vfunc_3` | `0x140fe75d0` | `virtual bool vfunc_3(const char* szMethod,`<br>`const Scaleform::GFx::Value* pArgs, unsigned`<br>`int nArgs)` |
+| 3 | own | `vfunc_3` | `0x140fe75d0` | `virtual bool vfunc_3(const`<br>`char* szMethod, const`<br>`Scaleform::GFx::Value*`<br>`pArgs, unsigned int nArgs)` |
 | 4 | own | `vfunc_4` | `0x140fe75f0` | `virtual void vfunc_4()` |
-| 5 | own | `vfunc_5` | `0x140fe7600` | `virtual void vfunc_5(Scaleform::GFx::Value*`<br>`pRetVal, ASData* pArgs)` |
-| 6 | own | `vfunc_6` | - | `virtual CString vfunc_6() = 0` |
-| 7 | own | `vfunc_7` | - | `virtual CStringW vfunc_7() = 0` |
+| 5 | own | `vfunc_5` | `0x140fe7600` | `virtual void vfunc_5(`<br>`Scaleform::GFx::Value*`<br>`pRetVal, ASData* pArgs)` |
+| 6 | own | `vfunc_6` | - | `virtual CString vfunc_6()`<br>`= 0` |
+| 7 | own | `vfunc_7` | - | `virtual CStringW vfunc_7(`<br>`) = 0` |
 
 ### Vftable `0x142e974d0` · subobject +0x0 · 8 slots
 
@@ -639,7 +639,7 @@ TD `0x143a80af0` · 1 RTTI vftables, 8 slots · flags: no-fields, rtti-vftables
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 1 | own | `vfunc_1` | - | `virtual bool vfunc_1()` |
-| 3 | own | `vfunc_3` | - | `virtual bool vfunc_3(const char* szMethod, const`<br>`Scaleform::GFx::Value* pArgs, unsigned int nArgs)` |
+| 3 | own | `vfunc_3` | - | `virtual bool vfunc_3(const char*`<br>`szMethod, const Scaleform::GFx::`<br>`Value* pArgs, unsigned int nArgs)` |
 | 6 | own | `vfunc_6` | - | `virtual CString vfunc_6()` |
 | 7 | own | `vfunc_7` | - | `virtual CStringW vfunc_7()` |
 
@@ -680,11 +680,11 @@ TD `0x143a80b50` · 2 RTTI vftables, 21 slots · flags: rtti-vftables
 |---|---|---|---|---|
 | 1 | own | `vfunc_1` | - | `virtual bool vfunc_1()` |
 | 2 | own | `vfunc_2` | - | `virtual void vfunc_2()` |
-| 3 | own | `vfunc_3` | - | `virtual bool vfunc_3(const char* szMethod,`<br>`const Scaleform::GFx::Value* pArgs, unsigned`<br>`int nArgs)` |
-| 5 | own | `vfunc_5` | - | `virtual void vfunc_5(Scaleform::GFx::Value*`<br>`pRetVal, ASData* pArgs)` |
+| 3 | own | `vfunc_3` | - | `virtual bool vfunc_3(const`<br>`char* szMethod, const`<br>`Scaleform::GFx::Value*`<br>`pArgs, unsigned int nArgs)` |
+| 5 | own | `vfunc_5` | - | `virtual void vfunc_5(`<br>`Scaleform::GFx::Value*`<br>`pRetVal, ASData* pArgs)` |
 | 6 | own | `vfunc_6` | - | `virtual CString vfunc_6()` |
 | 7 | own | `vfunc_7` | - | `virtual CStringW vfunc_7()` |
-| 12 | own | `vfunc_o178_12` | `0x140fe8e20` | `virtual void vfunc_o178_12(void* pQuest)` |
+| 12 | own | `vfunc_o178_12` | `0x140fe8e20` | `virtual void vfunc_o178_12(`<br>`void* pQuest)` |
 
 ### Vftable `0x142e975a8` · subobject +0x0 · 8 slots
 
@@ -737,8 +737,8 @@ TD `0x143a80b20` · 1 RTTI vftables, 8 slots · flags: no-fields, rtti-vftables
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 1 | own | `vfunc_1` | - | `virtual bool vfunc_1()` |
-| 3 | own | `vfunc_3` | - | `virtual bool vfunc_3(const char* szMethod, const`<br>`Scaleform::GFx::Value* pArgs, unsigned int nArgs)` |
-| 5 | own | `vfunc_5` | - | `virtual void vfunc_5(Scaleform::GFx::Value* pRetVal,`<br>`ASData* pArgs)` |
+| 3 | own | `vfunc_3` | - | `virtual bool vfunc_3(const char*`<br>`szMethod, const Scaleform::GFx::`<br>`Value* pArgs, unsigned int nArgs)` |
+| 5 | own | `vfunc_5` | - | `virtual void vfunc_5(Scaleform::GFx:`<br>`:Value* pRetVal, ASData* pArgs)` |
 | 6 | own | `vfunc_6` | - | `virtual CString vfunc_6()` |
 | 7 | own | `vfunc_7` | - | `virtual CStringW vfunc_7()` |
 
@@ -778,22 +778,22 @@ RTTI `UIWhisperNotifyDialog` · TD `0x143a7ba40` · 3 RTTI vftables, 93 slots ·
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x180 | `ATL::CAtlMap<unsigned __int64, int>` | `m_whisperTimes` | sender id -> time |
-| +0x1c8 | `ATL::CAtlMap<int, int>` | `m_systemTimes` | system sender id -> time |
+| +0x180 | `ATL::CAtlMap<unsigned`<br>`__int64, int>` | `m_whisperTimes` | sender id -> time |
+| +0x1c8 | `ATL::CAtlMap<int,`<br>`int>` | `m_systemTimes` | system sender id -> time |
 | +0x210 | `unsigned` | `m_nCooldown` | (client constant) |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIWhisperNotifyDialog` | `0x141b52f30` | `virtual ~UIWhisperNotifyDialog() =`<br>`default` |
-| 1 | own | `GetTypeName` | `0x141b518b0` | `virtual CString GetTypeName()` |
-| 1 | own | `vfunc_ugc_1` | `0x141b51b80` | `virtual void vfunc_ugc_1(void* pId,`<br>`CString strPath)` |
-| 2 | own | `vfunc_ugc_2` | `0x141b51cd0` | `virtual void vfunc_ugc_2(void* pId,`<br>`CString strName)` |
-| 13 | own | `vfunc_13` | `0x141b51b00` | `virtual int vfunc_13()` |
-| 20 | own | `OnLoadInit` | `0x141b519d0` | `virtual void OnLoadInit()` |
-| 28 | own | `vfunc_28` | - | `virtual int vfunc_28(const char*`<br>`szMethod, const Scaleform::GFx::Value*`<br>`pArgs, unsigned int nArgs)` |
-| 43 | own | `vfunc_43` | `0x141b51a90` | `virtual void vfunc_43()` |
-| 65 | own | `vfunc_65` | `0x141b51900` | `virtual int vfunc_65()` |
-| 67 | own | `vfunc_67` | `0x141b51960` | `virtual void vfunc_67()` |
+| 0 | own | `~UIWhisperNotifyDialog` | `0x141b52f30` | `virtual`<br>`~UIWhisperNotifyDialog(`<br>`) = default` |
+| 1 | own | `GetTypeName` | `0x141b518b0` | `virtual CString`<br>`GetTypeName()` |
+| 1 | own | `vfunc_ugc_1` | `0x141b51b80` | `virtual void`<br>`vfunc_ugc_1(void*`<br>`pId, CString strPath)` |
+| 2 | own | `vfunc_ugc_2` | `0x141b51cd0` | `virtual void`<br>`vfunc_ugc_2(void*`<br>`pId, CString strName)` |
+| 13 | own | `vfunc_13` | `0x141b51b00` | `virtual int vfunc_13(`<br>`)` |
+| 20 | own | `OnLoadInit` | `0x141b519d0` | `virtual void`<br>`OnLoadInit()` |
+| 28 | own | `vfunc_28` | - | `virtual int vfunc_28(`<br>`const char* szMethod,`<br>`const Scaleform::`<br>`GFx::Value* pArgs,`<br>`unsigned int nArgs)` |
+| 43 | own | `vfunc_43` | `0x141b51a90` | `virtual void vfunc_43(`<br>`)` |
+| 65 | own | `vfunc_65` | `0x141b51900` | `virtual int vfunc_65(`<br>`)` |
+| 67 | own | `vfunc_67` | `0x141b51960` | `virtual void vfunc_67(`<br>`)` |
 
 ### Vftable `0x142ff0b10` · subobject +0x0 · 84 slots
 
@@ -801,7 +801,7 @@ COL `0x1432cac48` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x141b52f90` | `UIWhisperNotifyDialog::~UIWhisperNotifyDialog` | yes |
+| 0 | `0x141b52f90` | `UIWhisperNotifyDialog::`<br>`~UIWhisperNotifyDialog` | yes |
 | 1 | `0x141b518b0` | `UIWhisperNotifyDialog::GetTypeName` | yes |
 | 2 | `0x1422db6c0` | `UISwfEntity::vfunc_2` | - |
 | 3 | `0x1422db6d0` | `UISwfEntity::vfunc_3` | - |
@@ -900,7 +900,7 @@ COL `0x1432cad18` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x141b52f84` | `UIWhisperNotifyDialog::~UIWhisperNotifyDialog` | yes |
+| 0 | `0x141b52f84` | `UIWhisperNotifyDialog::`<br>`~UIWhisperNotifyDialog` | yes |
 | 1 | `0x141b51b80` | `UIWhisperNotifyDialog::vfunc_ugc_1` | yes |
 | 2 | `0x141b51cd0` | `UIWhisperNotifyDialog::vfunc_ugc_2` | yes |
 | 3 | `0x1413391e0` | `UIUGCEventListener::vfunc_ugc_3` | - |
@@ -932,21 +932,21 @@ TD `0x143a80d88` · 2 RTTI vftables, 85 slots · flags: offsets-incomplete, rtti
 | +0x178 | `unsigned` | `m_season` |  |
 | +0x180 | `CMsTime` | `m_start` |  |
 | - | `CMsTime` | `m_end` |  |
-| - | `unsigned char m_step, m_maxStep, m_selected,`<br>`m_page,` | `m_maxPage` |  |
+| - | `unsigned char m_step, m_maxStep,`<br>`m_selected, m_page,` | `m_maxPage` |  |
 | +0x1a8 | `int` | `m_field` |  |
 | +0x1b0 | `std::vector<unsigned int>` | `m_rewardVector` |  |
-| - | `std::vector<MS2Ptr<ASMovieClip>>` | `m_stepSlotVecotr` |  |
-| - | `std::vector<MS2Ptr<ASButton>>` | `m_stepSlotButtonVecotr` |  |
-| - | `MS2Ptr<ASButton> m_prev, m_next,` | `m_move` |  |
+| - | `std::vector<MS2Ptr<`<br>`ASMovieClip>>` | `m_stepSlotVecotr` |  |
+| - | `std::vector<MS2Ptr<ASButton>`<br>`>` | `m_stepSlotButtonVecotr` |  |
+| - | `MS2Ptr<ASButton> m_prev,`<br>`m_next,` | `m_move` |  |
 | +0x228 | `MS2Ptr<Unk_WcTitle>` | `m_title` |  |
 | - | `MS2Ptr<ASMovieClip>` | `m_area` |  |
-| +0x248 | `std::vector<MS2Ptr<ASItemSlot>>` | `m_items` |  |
+| +0x248 | `std::vector<MS2Ptr<`<br>`ASItemSlot>>` | `m_items` |  |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIWorldChampionRewardDialog` | - | `virtual`<br>`~UIWorldChampionRewardDialog()` |
-| 1 | own | `GetTypeName` | - | `virtual CString GetTypeName()` |
-| 2 | own | `OnLoadComplete` | - | `virtual void OnLoadComplete()` |
+| 0 | own | `~UIWorldChampionRewardDialog` | - | `virtual`<br>`~UIWorldChampionRewardDialog(`<br>`)` |
+| 1 | own | `GetTypeName` | - | `virtual CString`<br>`GetTypeName()` |
+| 2 | own | `OnLoadComplete` | - | `virtual void`<br>`OnLoadComplete()` |
 | 26 | own | `vfunc_26` | - | `virtual void vfunc_26()` |
 
 ### Vftable `0x142e98608` · subobject +0x0 · 84 slots
@@ -955,7 +955,7 @@ COL `0x143284bb8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140fed4b0` | `UIWorldChampionRewardDialog::~UIWorldChampionRewardDialog` | yes |
+| 0 | `0x140fed4b0` | `UIWorldChampionRewardDialog::`<br>`~UIWorldChampionRewardDialog` | yes |
 | 1 | `0x140fea0f0` | `UIWorldChampionRewardDialog::GetTypeName` | yes |
 | 2 | `0x1422db6c0` | `UISwfEntity::vfunc_2` | - |
 | 3 | `0x1422db6d0` | `UISwfEntity::vfunc_3` | - |
@@ -977,7 +977,7 @@ COL `0x143284bb8` · cdOffset 0
 | 19 | `0x1422dc580` | `UISwfEntity::vfunc_19` | - |
 | 20 | `0x14131eae0` | `UIObject::OnLoadInit` | yes |
 | 21 | `0x1422dc620` | `UISwfEntity::vfunc_21` | - |
-| 22 | `0x140fea140` | `UIWorldChampionRewardDialog::OnLoadComplete` | yes |
+| 22 | `0x140fea140` | `UIWorldChampionRewardDialog::`<br>`OnLoadComplete` | yes |
 | 23 | `0x1422dc680` | `UISwfEntity::vfunc_23` | - |
 | 24 | `0x1422dc6a0` | `UISwfEntity::vfunc_24` | - |
 | 25 | `0x1422dc6c0` | `UISwfEntity::vfunc_25` | - |
@@ -1071,42 +1071,42 @@ RTTI `UIWorldMapDialog` · TD `0x143a68208` · 2 RTTI vftables, 85 slots · flag
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0x178 | `int` | `m_nWorld` | the selected world |
-| +0x17c | `int` | `m_nField` | the field the map is centred on |
-| +0x180 | `MS2Ptr<UIWorldMap::MapTile>` | `m_spTile` | the current tile |
+| +0x17c | `int` | `m_nField` | the field the map is<br>centred on |
+| +0x180 | `MS2Ptr<UIWorldMap::`<br>`MapTile>` | `m_spTile` | the current tile |
 | +0x190 | `int` | `m_190` | the taxi target field<br>("OnTaxi") |
 | +0x194 | `int` | `m_194` |  |
 | +0x198 | `int` | `m_198` | the portal target field<br>("OnPortal") |
 | +0x19c | `int` | `m_nMode` | the radio button mode<br>("setInitalRadioBtn") |
-| +0x1a0 | `std::set<unsigned int>` | `m_1a0` |  |
-| +0x1b0 | `std::list<MS2Ptr<UIWorldMap::`<br>`MapTile> >` | `m_tiles` | the tiles queued for the movie |
+| +0x1a0 | `std::set<unsigned`<br>`int>` | `m_1a0` |  |
+| +0x1b0 | `std::list<MS2Ptr<`<br>`UIWorldMap::MapTile>`<br>`>` | `m_tiles` | the tiles queued for<br>the movie |
 | +0x1c0 | `int` | `m_1c0` |  |
 | +0x1c4 | `int` | `m_1c4` |  |
-| +0x1c8 | `int` | `m_1c8` | the pending field to select |
+| +0x1c8 | `int` | `m_1c8` | the pending field to<br>select |
 | +0x1d0 | `CStringW` | `m_strSearch` | the pending search text |
-| +0x1d8 | `UIWorldMap::DisplaySetting` | `m_display` |  |
+| +0x1d8 | `UIWorldMap::`<br>`DisplaySetting` | `m_display` |  |
 | +0x208 | `int` | `m_islandIndex[2]` | "getCachedIslandIndex" |
 | +0x210 | `int` | `m_210` | the field mission mode |
 | +0x214 | `int` | `m_214` | the mission attack mode<br>("missionAttack") |
 | +0x218 | `int` | `m_218` | the sky fortress mode |
-| +0x220 | `ATL::CAtlArray<unsigned int>` | `m_npcIds` | WorldmapSpecialFunctionNpcID |
-| +0x240 | `ATL::CAtlArray<CString>` | `m_npcFrames` | WorldmapSpecialFunctionNpcFrame |
-| +0x260 | `ATL::CAtlArray<CString>` | `m_npcTooltips` | WorldmapSpecialFunctionNpcTooltip |
+| +0x220 | `ATL::CAtlArray<`<br>`unsigned int>` | `m_npcIds` | WorldmapSpecialFunctionNpcID |
+| +0x240 | `ATL::CAtlArray<`<br>`CString>` | `m_npcFrames` | WorldmapSpecialFunctionNpcFrame |
+| +0x260 | `ATL::CAtlArray<`<br>`CString>` | `m_npcTooltips` | WorldmapSpecialFunctionNpcTooltip |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIWorldMapDialog` | `0x141b54250` | `virtual ~UIWorldMapDialog()` |
-| 1 | own | `GetTypeName` | `0x141b54350` | `virtual CString GetTypeName()` |
-| 13 | own | `vfunc_13` | `0x141b54650` | `virtual int vfunc_13()` |
-| 22 | own | `OnLoadComplete` | `0x141b54920` | `virtual void OnLoadComplete()` |
-| 28 | own | `vfunc_28` | `0x141b55300` | `virtual int vfunc_28(const char*`<br>`szMethod, const Scaleform::GFx::`<br>`Value* pArgs, unsigned int nArgs)` |
-| 53 | own | `vfunc_53` | `0x141b55120` | `virtual int vfunc_53(void* pCfg)` |
-| 54 | own | `vfunc_54` | `0x141b551c0` | `virtual int vfunc_54(void* pCfg)` |
-| 65 | own | `vfunc_65` | `0x141b543a0` | `virtual int vfunc_65()` |
-| 67 | own | `vfunc_67` | `0x141b54430` | `virtual void vfunc_67()` |
-| 72 | own | `vfunc_72` | `0x141b54620` | `virtual void vfunc_72()` |
-| 79 | own | `vfunc_79` | `0x141b54d50` | `virtual void vfunc_79(void* p)` |
-| 80 | own | `vfunc_80` | `0x141b54f00` | `virtual void vfunc_80(void* p)` |
-| 0 | IMessageListener | `OnMessage` | `0x141b56a20` | `virtual int OnMessage(`<br>`UISwfEntity* pSender, UIMsg*`<br>`pMsg)` |
+| 0 | own | `~UIWorldMapDialog` | `0x141b54250` | `virtual`<br>`~UIWorldMapDialog(`<br>`)` |
+| 1 | own | `GetTypeName` | `0x141b54350` | `virtual CString`<br>`GetTypeName()` |
+| 13 | own | `vfunc_13` | `0x141b54650` | `virtual int`<br>`vfunc_13()` |
+| 22 | own | `OnLoadComplete` | `0x141b54920` | `virtual void`<br>`OnLoadComplete(`<br>`)` |
+| 28 | own | `vfunc_28` | `0x141b55300` | `virtual int`<br>`vfunc_28(const`<br>`char* szMethod,`<br>`const Scaleform:`<br>`:GFx::Value*`<br>`pArgs, unsigned`<br>`int nArgs)` |
+| 53 | own | `vfunc_53` | `0x141b55120` | `virtual int`<br>`vfunc_53(void*`<br>`pCfg)` |
+| 54 | own | `vfunc_54` | `0x141b551c0` | `virtual int`<br>`vfunc_54(void*`<br>`pCfg)` |
+| 65 | own | `vfunc_65` | `0x141b543a0` | `virtual int`<br>`vfunc_65()` |
+| 67 | own | `vfunc_67` | `0x141b54430` | `virtual void`<br>`vfunc_67()` |
+| 72 | own | `vfunc_72` | `0x141b54620` | `virtual void`<br>`vfunc_72()` |
+| 79 | own | `vfunc_79` | `0x141b54d50` | `virtual void`<br>`vfunc_79(void*`<br>`p)` |
+| 80 | own | `vfunc_80` | `0x141b54f00` | `virtual void`<br>`vfunc_80(void*`<br>`p)` |
+| 0 | IMessageListener | `OnMessage` | `0x141b56a20` | `virtual int`<br>`OnMessage(`<br>`UISwfEntity*`<br>`pSender, UIMsg*`<br>`pMsg)` |
 
 ### Vftable `0x142ff3368` · subobject +0x0 · 84 slots
 
@@ -1232,7 +1232,7 @@ RTTI `UIWriteMusicDialog` · TD `0x143a75668` · 2 RTTI vftables, 85 slots · fl
 | +0x178 | `bool` | `m_bPlaying` |  |
 | +0x17c | `unsigned` | `m_nEndTick` |  |
 | +0x180 | `int` | `m_nStartTick` |  |
-| +0x184 | `int` | `m_nRemoveTab` | the tab asked to be removed<br>(-1) |
+| +0x184 | `int` | `m_nRemoveTab` | the tab asked to be<br>removed (-1) |
 | +0x188 | `MS2Ptr<CItem>` | `m_spItem` | the score item |
 | +0x198 | `MS2Ptr<ASTextField>` | `m_spTimer` | "m_playingMusic.m_timer" |
 | +0x1a8 | `MS2Ptr<ASTextField>` | `m_spTotalTimer` | "m_playingMusic.m_totalTimer" |
@@ -1244,22 +1244,22 @@ RTTI `UIWriteMusicDialog` · TD `0x143a75668` · 2 RTTI vftables, 85 slots · fl
 | +0x1f8 | `CString` | `m_strPlayMml` | the MML being previewed |
 | +0x200 | `CString` | `m_strText` | the viewed score's MML |
 | +0x208 | `Unk_WmScore` | `m_score` |  |
-| +0x230 | `std::map<unsigned __int64,`<br>`CString>` | `m_texts` | score item uid -> MML |
+| +0x230 | `std::map<unsigned`<br>`__int64, CString>` | `m_texts` | score item uid -> MML |
 | +0x240 | `int` | `m_nPage` | the piano roll page |
 | +0x248 | `PageNotes` | `m_pages` |  |
-| +0x258 | `std::vector<MS2Ptr<`<br>`ASUIComponent> >` | `m_notes` | the note clips of the page |
+| +0x258 | `std::vector<MS2Ptr<`<br>`ASUIComponent> >` | `m_notes` | the note clips of the<br>page |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~UIWriteMusicDialog` | `0x140fedbb0` | `virtual ~UIWriteMusicDialog()` |
-| 1 | own | `GetTypeName` | `0x140fedd90` | `virtual CString GetTypeName()` |
-| 22 | own | `OnLoadComplete` | `0x140fedde0` | `virtual void OnLoadComplete()` |
-| 26 | own | `vfunc_26` | `0x140fee700` | `virtual void vfunc_26()` |
-| 28 | own | `vfunc_28` | `0x140fee900` | `virtual int vfunc_28(const`<br>`char* szMethod, const`<br>`Scaleform::GFx::Value* pArgs,`<br>`unsigned int nArgs)` |
-| 67 | own | `vfunc_67` | `0x140fee720` | `virtual void vfunc_67()` |
-| 71 | own | `vfunc_71` | `0x140fef5d0` | `virtual int vfunc_71()` |
-| 72 | own | `vfunc_72` | `0x140fef6c0` | `virtual void vfunc_72()` |
-| 0 | IMessageListener | `OnMessage` | `0x140fef2f0` | `virtual int OnMessage(`<br>`UISwfEntity* pSender, UIMsg*`<br>`pMsg)` |
+| 0 | own | `~UIWriteMusicDialog` | `0x140fedbb0` | `virtual`<br>`~UIWriteMusicDialog(`<br>`)` |
+| 1 | own | `GetTypeName` | `0x140fedd90` | `virtual CString`<br>`GetTypeName()` |
+| 22 | own | `OnLoadComplete` | `0x140fedde0` | `virtual void`<br>`OnLoadComplete(`<br>`)` |
+| 26 | own | `vfunc_26` | `0x140fee700` | `virtual void`<br>`vfunc_26()` |
+| 28 | own | `vfunc_28` | `0x140fee900` | `virtual int`<br>`vfunc_28(const`<br>`char* szMethod,`<br>`const Scaleform:`<br>`:GFx::Value*`<br>`pArgs, unsigned`<br>`int nArgs)` |
+| 67 | own | `vfunc_67` | `0x140fee720` | `virtual void`<br>`vfunc_67()` |
+| 71 | own | `vfunc_71` | `0x140fef5d0` | `virtual int`<br>`vfunc_71()` |
+| 72 | own | `vfunc_72` | `0x140fef6c0` | `virtual void`<br>`vfunc_72()` |
+| 0 | IMessageListener | `OnMessage` | `0x140fef2f0` | `virtual int`<br>`OnMessage(`<br>`UISwfEntity*`<br>`pSender, UIMsg*`<br>`pMsg)` |
 
 ### Vftable `0x142e9ad30` · subobject +0x0 · 84 slots
 

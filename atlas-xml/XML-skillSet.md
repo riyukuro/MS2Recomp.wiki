@@ -20,17 +20,17 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710` 0x14028f710 | 1048 |
+| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710`<br>0x14028f710 | 1048 |
 
 ## Element `ms2 > skillSet`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `int` | `m_nId` |  |  | `Load` 0x140809930 | 152 |
-| `version` | `int` | `m_nVersion` |  |  | `Load` 0x140809930 | 153 |
-| `slotLock` | `int` | `m_nSlotLock` |  |  | `Load` 0x140809930 | 154 |
-| `skillIDs` | `CString` | `strSkillIds` | `(empty)` |  | `Load` 0x140809930 | 155 |
-| `skillLevels` | `CString` | `strSkillLevels` | `(empty)` |  | `Load` 0x140809930 | 156 |
-| `learnSkillIDs` | `CString` | `strLearnIds` | `(empty)` |  | `Load` 0x140809930 | 157 |
-| `learnSkillLevels` | `CString` | `strLearnLevels` | `(empty)` |  | `Load` 0x140809930 | 158 |
-| `itemIDs` | `CString` | `strItemIds` | `(empty)` |  | `Load` 0x140809930 | 159 |
+| `id` | `int` | `m_nId` |  |  | `Load`<br>0x140809930 | 152 |
+| `version` | `int` | `m_nVersion` |  |  | `Load`<br>0x140809930 | 153 |
+| `slotLock` | `int` | `m_nSlotLock` |  |  | `Load`<br>0x140809930 | 154 |
+| `skillIDs` | `CString` | `strSkillIds` | `(empty)` |  | `Load`<br>0x140809930 | 155 |
+| `skillLevels` | `CString` | `strSkillLevels` | `(empty)` |  | `Load`<br>0x140809930 | 156 |
+| `learnSkillIDs` | `CString` | `strLearnIds` | `(empty)` |  | `Load`<br>0x140809930 | 157 |
+| `learnSkillLevels` | `CString` | `strLearnLevels` | `(empty)` |  | `Load`<br>0x140809930 | 158 |
+| `itemIDs` | `CString` | `strItemIds` | `(empty)` |  | `Load`<br>0x140809930 | 159 |

@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `timeEventData.xml` |
 | Source unit | `src/ms2/client/ms2/tableexporter.cpp` |
-| Loader | `FUN_1418226b0` (0x1418226b0) in `src/ms2/client/ms2/tableexporter.cpp` |
+| Loader | `FUN_1418226b0` (0x1418226b0) in `src/ms2/client/ms2/`<br>`tableexporter.cpp` |
 | Category | client |
 | Attributes | 81 (5 partial) |
 
@@ -28,7 +28,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `unsigned int` | `nFieldId` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 720 |
+| `id` | `unsigned`<br>`int` | `nFieldId` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 720 |
 | `id` | `int` | `nEventId` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 862 |
 | `type` | `int` | `nType` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 863 |
 | `targetFields` | `CString` | `strFields` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 867 |
@@ -36,7 +36,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 | `targetFields` | `CString` | `strFields` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 883 |
 | `interactID` | `int` | `nInteract` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 884 |
 | `value1` | `CStringW` | `strNpcFile` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 910 |
-| `npcID` | `unsigned int` | `nNpcId` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 919 |
+| `npcID` | `unsigned`<br>`int` | `nNpcId` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 919 |
 | `fieldID` | `int` | `npc.m_nFieldId` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 920 |
 | `eventStart` | `CString` | `npc.m_strStart` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 921 |
 | `eventEnd` | `CStringW` | `npc.m_strEnd` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 922 |
@@ -60,7 +60,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `hangle` | `float` | `m_fCameraHAngle` |  |  | `vfunc_1` 0x140374530 | 733 |
+| `hangle` | `float` | `m_fCameraHAngle` |  |  | `vfunc_1`<br>0x140374530 | 733 |
 
 ## Element `cashCall`
 
@@ -78,14 +78,14 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 |---|---|---|---|---|---|---:|
 | `maplevel` | `unsigned` | `m_nMapLevel` |  |  | `vfunc_1`<br>0x140374530 | 725 |
 | `dropRank` | `unsigned` | `m_nDropRank` |  |  | `vfunc_1`<br>0x140374530 | 726 |
-| `globalDropBoxID` | `std::vector<`<br>`unsigned>` | `m_globalDropBoxIds` |  |  | `vfunc_1`<br>0x140374530 | 727 |
+| `globalDropBoxID` | `std::`<br>`vector<`<br>`unsigned>` | `m_globalDropBoxIds` |  |  | `vfunc_1`<br>0x140374530 | 727 |
 
 ## Element `environment`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `feature` | `CStringW` | `strFeature` |  |  | `FUN_14028f8d0` 0x14028f8d0 | 1070 |
-| `locale` | `CString` | `strLocale` |  |  | `FUN_14028f8d0` 0x14028f8d0 | 1071 |
+| `feature` | `CStringW` | `strFeature` |  |  | `FUN_14028f8d0`<br>0x14028f8d0 | 1070 |
+| `locale` | `CString` | `strLocale` |  |  | `FUN_14028f8d0`<br>0x14028f8d0 | 1071 |
 
 ## Element `indoor`
 
@@ -97,7 +97,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `unsigned` | `id` |  |  | `LoadFieldData` 0x140373d50 | 582 |
+| `id` | `unsigned` | `id` |  |  | `LoadFieldData`<br>0x140373d50 | 582 |
 
 ## Element `property`
 
@@ -138,8 +138,8 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 | `minimapPing` | `bool` | `m_bMinimapPing` |  |  | `vfunc_1`<br>0x140374530 | 704 |
 | `popupMenu` | `bool` | `m_bPopupMenu` |  |  | `vfunc_1`<br>0x140374530 | 705 |
 | `gemSystem` | `bool` | `m_bGemSystem` |  |  | `vfunc_1`<br>0x140374530 | 706 |
-| `skillUseDisable` | `ATL::CAtlArray<`<br>`unsigned>` | `disabled` |  |  | `vfunc_1`<br>0x140374530 | 708 |
-| `enteranceBuffIDs` | `std::vector<`<br>`unsigned>` | `m_enteranceBuffIds` |  |  | `vfunc_1`<br>0x140374530 | 712 |
+| `skillUseDisable` | `ATL::`<br>`CAtlArray<`<br>`unsigned>` | `disabled` |  |  | `vfunc_1`<br>0x140374530 | 708 |
+| `enteranceBuffIDs` | `std::`<br>`vector<`<br>`unsigned>` | `m_enteranceBuffIds` |  |  | `vfunc_1`<br>0x140374530 | 712 |
 | `setItemRestrainID` | `unsigned` | `m_nSetItemRestrainId` |  |  | `vfunc_1`<br>0x140374530 | 718 |
 | `bigDataCharacterSkillUseLog` | `bool` | `m_bBigDataCharacterSkillUseLog` |  |  | `vfunc_1`<br>0x140374530 | 721 |
 
@@ -147,12 +147,12 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `globalSplit` | `int` | `m_nGlobalSplit` |  |  | `vfunc_1` 0x140374530 | 731 |
+| `globalSplit` | `int` | `m_nGlobalSplit` |  |  | `vfunc_1`<br>0x140374530 | 731 |
 
 ## Element `xblock`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `name` | `CString` | `m_strXBlock` |  |  | `vfunc_1` 0x140374530 | 657 |
+| `name` | `CString` | `m_strXBlock` |  |  | `vfunc_1`<br>0x140374530 | 657 |
 
 > 5 attribute(s) on this page have an unresolved C++ type (`?`). They are still listed with their XML name and output field.

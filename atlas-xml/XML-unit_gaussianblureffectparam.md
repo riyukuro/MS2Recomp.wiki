@@ -14,5 +14,5 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `offsetMin` | `float` | `m_fOffsetMin` |  |  | `vfunc_1` 0x140cfd300 | 49 |
-| `offsetMax` | `float` | `m_fOffsetMax` |  |  | `vfunc_1` 0x140cfd300 | 50 |
+| `offsetMin` | `float` | `m_fOffsetMin` |  |  | `vfunc_1`<br>0x140cfd300 | 49 |
+| `offsetMax` | `float` | `m_fOffsetMax` |  |  | `vfunc_1`<br>0x140cfd300 | 50 |

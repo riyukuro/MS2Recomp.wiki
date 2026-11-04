@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `./Data/Xml/Table/benchmarkOption.xml` |
 | Source unit | `src/ms2/client/ms2/gameoption.cpp` |
-| Loader | `FUN_1412438f0` (0x1412438f0) in `src/ms2/client/ms2/gameoption.cpp` |
+| Loader | `FUN_1412438f0` (0x1412438f0) in `src/ms2/client/ms2/`<br>`gameoption.cpp` |
 | Category | client |
 | Attributes | 5 (0 partial) |
 
@@ -20,8 +20,8 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `level` | `int` | `nLevel` |  |  | `FUN_1412438f0` 0x1412438f0 | 1957 |
-| `bandWidth` | `int` | `nBandWidth` |  |  | `FUN_1412438f0` 0x1412438f0 | 1959 |
-| `value` | `int` | `nValue` |  |  | `FUN_1412438f0` 0x1412438f0 | 1993 |
-| `level` | `int` | `nLevel` |  |  | `FUN_1412438f0` 0x1412438f0 | 2011 |
-| `value` | `int` | `nLevelValue` |  |  | `FUN_1412438f0` 0x1412438f0 | 2013 |
+| `level` | `int` | `nLevel` |  |  | `FUN_1412438f0`<br>0x1412438f0 | 1957 |
+| `bandWidth` | `int` | `nBandWidth` |  |  | `FUN_1412438f0`<br>0x1412438f0 | 1959 |
+| `value` | `int` | `nValue` |  |  | `FUN_1412438f0`<br>0x1412438f0 | 1993 |
+| `level` | `int` | `nLevel` |  |  | `FUN_1412438f0`<br>0x1412438f0 | 2011 |
+| `value` | `int` | `nLevelValue` |  |  | `FUN_1412438f0`<br>0x1412438f0 | 2013 |

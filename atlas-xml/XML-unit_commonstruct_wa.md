@@ -14,6 +14,6 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `itemID` | `__int64` | `m_itemId` |  |  | `vfunc_2` 0x14026ae40 | 61 |
-| `grade` | `int` | `m_rank` |  |  | `vfunc_2` 0x14026ae40 | 62 |
-| `count` | `int` | `m_count` |  |  | `vfunc_2` 0x14026ae40 | 63 |
+| `itemID` | `__int64` | `m_itemId` |  |  | `vfunc_2`<br>0x14026ae40 | 61 |
+| `grade` | `int` | `m_rank` |  |  | `vfunc_2`<br>0x14026ae40 | 62 |
+| `count` | `int` | `m_count` |  |  | `vfunc_2`<br>0x14026ae40 | 63 |

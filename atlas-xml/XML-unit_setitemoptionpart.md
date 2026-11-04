@@ -15,8 +15,8 @@ Back to [XML Tables Index](XML-Tables-Index).
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
 | `count` | `int` | `m_nCount` |  |  | `Load`<br>0x1407bc580 | 33 |
-| `additionalEffectID` | `ATL::CAtlArray<`<br>`unsigned int>` | `m_effectIds` |  |  | `Load`<br>0x1407bc580 | 39 |
-| `additionalEffectLevel` | `ATL::CAtlArray<`<br>`unsigned short>` | `m_effectLevels` |  |  | `Load`<br>0x1407bc580 | 40 |
+| `additionalEffectID` | `ATL::`<br>`CAtlArray<`<br>`unsigned`<br>`int>` | `m_effectIds` |  |  | `Load`<br>0x1407bc580 | 39 |
+| `additionalEffectLevel` | `ATL::`<br>`CAtlArray<`<br>`unsigned`<br>`short>` | `m_effectLevels` |  |  | `Load`<br>0x1407bc580 | 40 |
 | `animationPrefix` | `CStringA` | `m_animationPrefix` |  |  | `Load`<br>0x1407bc580 | 46 |
 | `setEffect` | `CStringA` | `m_setEffect` |  |  | `Load`<br>0x1407bc580 | 47 |
 | `groundAttribute` | `CStringA` | `m_groundAttribute` |  |  | `Load`<br>0x1407bc580 | 48 |

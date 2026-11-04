@@ -12,9 +12,9 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 20 | own | `MS2_FD_SLOTS` | - | `#define MS2_FD_SLOTS(a, b, c, d, e) virtual void`<br>`vfunc_##a(); virtual void vfunc_##b(); virtual`<br>`void vfunc_##c(); \ virtual void vfunc_##d();`<br>`virtual void vfunc_##e(); MS2_FD_SLOTS` |
+| 20 | own | `MS2_FD_SLOTS` | - | `#define MS2_FD_SLOTS(a, b, c,`<br>`d, e) virtual void vfunc_##a(`<br>`); virtual void vfunc_##b();`<br>`virtual void vfunc_##c(); \`<br>`virtual void vfunc_##d();`<br>`virtual void vfunc_##e();`<br>`MS2_FD_SLOTS` |
 | 21 | own | `vfunc_21` | - | `virtual void vfunc_21()` |
-| 22 | own | `vfunc_22` | `0x14123c3a0` | `virtual void vfunc_22(efd::Point3 kPos)` |
+| 22 | own | `vfunc_22` | `0x14123c3a0` | `virtual void vfunc_22(efd::`<br>`Point3 kPos)` |
 
 ## Unk_FallPointSlots
 
@@ -24,9 +24,9 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 20 | own | `MS2_FALL_SLOTS` | - | `#define MS2_FALL_SLOTS(a, b, c, d, e) virtual`<br>`void vfunc_##a(); virtual void vfunc_##b();`<br>`virtual void vfunc_##c(); \ virtual void`<br>`vfunc_##d(); virtual void vfunc_##e();`<br>`MS2_FALL_S` |
+| 20 | own | `MS2_FALL_SLOTS` | - | `#define MS2_FALL_SLOTS(a,`<br>`b, c, d, e) virtual void`<br>`vfunc_##a(); virtual void`<br>`vfunc_##b(); virtual void`<br>`vfunc_##c(); \ virtual`<br>`void vfunc_##d(); virtual`<br>`void vfunc_##e();`<br>`MS2_FALL_S` |
 | 21 | own | `vfunc_21` | - | `virtual void vfunc_21()` |
-| 22 | own | `vfunc_22` | `0x14123c3a0` | `virtual void vfunc_22(efd::Point3 kPos)` |
+| 22 | own | `vfunc_22` | `0x14123c3a0` | `virtual void vfunc_22(efd:`<br>`:Point3 kPos)` |
 
 ## Unk_FallRow
 
@@ -120,7 +120,7 @@ flags: placeholder-name, unit-local-view, size-unknown
 | 0 | own | `vfunc_0` | - | `virtual void vfunc_0()` |
 | 1 | own | `vfunc_1` | - | `virtual void vfunc_1()` |
 | 2 | own | `vfunc_2` | - | `virtual void vfunc_2()` |
-| 3 | own | `vfunc_3` | `0x140ada620` | `virtual void vfunc_3(Unk_FcVec3 ptPos, Unk_FcVec3`<br>`ptDir, float fScale)` |
+| 3 | own | `vfunc_3` | `0x140ada620` | `virtual void vfunc_3(Unk_FcVec3`<br>`ptPos, Unk_FcVec3 ptDir, float`<br>`fScale)` |
 
 ## Unk_FcCellFloat
 
@@ -172,12 +172,12 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 |---|---|---|---|
 | - | `char` | `m_pad_00[0x13f8]` |  |
 | +0x13f8 | `Unk_FcConstF` | `m_range` |  |
-| - | `char` | `m_pad_1400[0x93f8 - 0x1400]` |  |
+| - | `char` | `m_pad_1400[0x93f8 -`<br>`0x1400]` |  |
 | +0x93f8 | `Unk_FcCellInt` | `m_eat` | feedings per day |
 | +0x9450 | `Unk_FcCellInt` | `m_play` | plays per day |
 | +0x94a8 | `Unk_FcCellStr` | `m_owner` |  |
-| - | `char` | `m_pad_9500[0xdfe0 - 0x9500]` |  |
-| +0xdfe0 | `Unk_FcCellFloat` | `m_near` | distance of the pet notice |
+| - | `char` | `m_pad_9500[0xdfe0 -`<br>`0x9500]` |  |
+| +0xdfe0 | `Unk_FcCellFloat` | `m_near` | distance of the pet<br>notice |
 
 ## Unk_FcEquipData
 
@@ -223,7 +223,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x18 | `__int64` | `m_18` | (the store id OpenObjectStore resets) |
+| +0x18 | `__int64` | `m_18` | (the store id<br>OpenObjectStore resets) |
 | - | `char` | `m_pad_20[0xe0]` |  |
 | +0x100 | `MS2Ptr<Unk_FcItemText>` | `m_spText` |  |
 
@@ -333,12 +333,12 @@ flags: placeholder-name, size-unknown, offsets-incomplete
 | +0x30 | `int` | `m_n30` |  |
 | +0x34 | `int` | `m_n84` |  |
 | - | `char` | `m_pad_38[8]` |  |
-| +0x40 | `Unk_FcStrList` | `m_anims` | one animation name per state |
-| +0x60 | `Unk_FcStrList` | `m_sounds` | one sound name per state |
+| +0x40 | `Unk_FcStrList` | `m_anims` | one animation name per<br>state |
+| +0x60 | `Unk_FcStrList` | `m_sounds` | one sound name per<br>state |
 | +0x80 | `int` | `m_aAnim[3]` |  |
 | - | `char` | `m_pad_8c[0xa4 - 0x8c]` |  |
 | +0xa4 | `int` | `m_nA4` | animation table id<br>(breeding) |
-| - | `char` | `m_pad_a8[0x108 - 0xa8]` |  |
+| - | `char` | `m_pad_a8[0x108 -`<br>`0xa8]` |  |
 | +0x108 | `int` | `m_n108` |  |
 | - | `char` | `m_pad_10c[4]` |  |
 | +0x110 | `CString` | `m_strModel` |  |
@@ -353,7 +353,7 @@ flags: placeholder-name, size-unknown, offsets-incomplete
 | +0x170 | `int` | `m_n170` |  |
 | - | `char` | `m_pad_174[4]` |  |
 | +0x178 | `CString` | `m_str178` |  |
-| +0x180 | `CObjectData::Nurturing` | `m_objData` |  |
+| +0x180 | `CObjectData::`<br>`Nurturing` | `m_objData` |  |
 | - | `char` | `m_pad_278[8]` |  |
 | +0x280 | `Unk_FcSkillText` | `m_skill` |  |
 | +0x298 | `Unk_FcNotice` | `m_notice` |  |
@@ -562,7 +562,7 @@ flags: placeholder-name, unit-local-view, offsets-incomplete
 | +0x18 | `Unk_MagicEntity*` | `m_pOwner` | the caster |
 | +0x20 | `Vector3` | `m_ptOwner` | the caster's position |
 | - | `char` | `m_pad2c[4]` |  |
-| +0x30 | `char` | `m_aHits[0x20]` | CAtlArray<Unk_MagicHitRef> of the picked entities |
+| +0x30 | `char` | `m_aHits[0x20]` | CAtlArray<Unk_MagicHitRef> of<br>the picked entities |
 | +0x50 | `Unk_MagicSrcPtr` | `m_spSrc` | the skill source |
 | - | `int` | `m_n60` |  |
 | +0x64 | `int` | `m_nSrcLevel` |  |
@@ -635,15 +635,15 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 20 | own | `MS2_SF_SLOTS` | - | `#define MS2_SF_SLOTS(a, b, c, d, e) virtual void`<br>`vfunc_##a(); virtual void vfunc_##b(); virtual`<br>`void vfunc_##c(); \ virtual void vfunc_##d();`<br>`virtual void vfunc_##e(); MS2_SF_SLOTS` |
+| 20 | own | `MS2_SF_SLOTS` | - | `#define MS2_SF_SLOTS(a, b, c,`<br>`d, e) virtual void vfunc_##a(`<br>`); virtual void vfunc_##b();`<br>`virtual void vfunc_##c(); \`<br>`virtual void vfunc_##d();`<br>`virtual void vfunc_##e();`<br>`MS2_SF_SLOTS` |
 | 21 | own | `vfunc_21` | - | `virtual void vfunc_21()` |
-| 22 | own | `vfunc_22` | `0x14123c3a0` | `virtual void vfunc_22(Vector3 kPos)` |
+| 22 | own | `vfunc_22` | `0x14123c3a0` | `virtual void vfunc_22(Vector3`<br>`kPos)` |
 | 23 | own | `vfunc_23` | - | `virtual void vfunc_23()` |
 | 24 | own | `vfunc_24` | - | `virtual void vfunc_24()` |
-| 65 | own | `MS2_SF_SLOTS` | - | `MS2_SF_SLOTS(25, 26, 27, 28, 29) MS2_SF_SLOTS(`<br>`30, 31, 32, 33, 34) MS2_SF_SLOTS(35, 36, 37, 38,`<br>`39) MS2_SF_SLOTS(40, 41, 42, 43, 44)`<br>`MS2_SF_SLOTS(45, 46, 47, 48, 49) MS2_SF_SLOTS(50` |
+| 65 | own | `MS2_SF_SLOTS` | - | `MS2_SF_SLOTS(25, 26, 27, 28,`<br>`29) MS2_SF_SLOTS(30, 31, 32,`<br>`33, 34) MS2_SF_SLOTS(35, 36,`<br>`37, 38, 39) MS2_SF_SLOTS(40,`<br>`41, 42, 43, 44) MS2_SF_SLOTS(`<br>`45, 46, 47, 48, 49)`<br>`MS2_SF_SLOTS(50` |
 | 66 | own | `vfunc_66` | - | `virtual void vfunc_66()` |
 | 67 | own | `vfunc_67` | - | `virtual void vfunc_67()` |
-| 68 | own | `vfunc_68` | `0x14166e100` | `virtual bool vfunc_68(Vector3 kMove, double`<br>`fTime, int b, unsigned c, int d)` |
+| 68 | own | `vfunc_68` | `0x14166e100` | `virtual bool vfunc_68(Vector3`<br>`kMove, double fTime, int b,`<br>`unsigned c, int d)` |
 
 *Other unit-local views:* `src/ms2/client/ms2/stateskillmagiccontrol.cpp:31`
 
@@ -659,8 +659,8 @@ flags: placeholder-name, offsets-incomplete
 | +0x04 | `float` | `m_fDuration` |  |
 | +0x08 | `Unk_CameraSetting` | `m_from` |  |
 | +0x30 | `Unk_CameraSetting` | `m_to` |  |
-| +0x58 | `float m_r58, m_r5c, m_r60, m_r64,` | `m_r68` | the return Unk_CameraSetting, not<br>constructed |
-| - | `float m_r6c, m_r70, m_r74, m_r78,` | `m_r7c` |  |
+| +0x58 | `float m_r58, m_r5c, m_r60,`<br>`m_r64,` | `m_r68` | the return<br>Unk_CameraSetting, not<br>constructed |
+| - | `float m_r6c, m_r70, m_r74,`<br>`m_r78,` | `m_r7c` |  |
 
 ## Unk_FmBase
 
@@ -675,7 +675,7 @@ flags: placeholder-name, unit-local-view, size-unknown
 | 2 | own | `vfunc_2` | - | `virtual void vfunc_2()` |
 | 3 | own | `vfunc_3` | - | `virtual void vfunc_3()` |
 | 4 | own | `vfunc_4` | - | `virtual void vfunc_4()` |
-| 5 | own | `TypeCast` | - | `virtual bool TypeCast(unsigned id, void** ppValue)` |
+| 5 | own | `TypeCast` | - | `virtual bool TypeCast(unsigned id,`<br>`void** ppValue)` |
 
 ## Unk_FmCastingBar
 
@@ -752,7 +752,7 @@ flags: placeholder-name, unit-local-view, size-unknown
 | 11 | own | `vfunc_11` | - | `virtual void vfunc_11()` |
 | 12 | own | `vfunc_12` | - | `virtual void vfunc_12()` |
 | 13 | own | `vfunc_13` | - | `virtual void vfunc_13()` |
-| 14 | own | `GetSystemService` | - | `virtual Unk_FmBase* GetSystemService(unsigned`<br>`id)` |
+| 14 | own | `GetSystemService` | - | `virtual Unk_FmBase*`<br>`GetSystemService(unsigned id)` |
 
 ## Unk_FmWorld
 
@@ -832,20 +832,20 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 15 | own | `MS2_FS_SLOTS` | - | `#define MS2_FS_SLOTS(a, b, c, d, e) virtual void`<br>`vfunc_##a(); virtual void vfunc_##b(); virtual`<br>`void vfunc_##c(); \ virtual void vfunc_##d();`<br>`virtual void vfunc_##e(); MS2_FS_SLOTS` |
+| 15 | own | `MS2_FS_SLOTS` | - | `#define MS2_FS_SLOTS(a, b, c,`<br>`d, e) virtual void vfunc_##a(`<br>`); virtual void vfunc_##b();`<br>`virtual void vfunc_##c(); \`<br>`virtual void vfunc_##d();`<br>`virtual void vfunc_##e();`<br>`MS2_FS_SLOTS` |
 | 16 | own | `vfunc_16` | - | `virtual void vfunc_16()` |
 | 17 | own | `vfunc_17` | - | `virtual void vfunc_17()` |
-| 18 | own | `vfunc_18` | - | `virtual efd::Point3 vfunc_18()` |
+| 18 | own | `vfunc_18` | - | `virtual efd::Point3 vfunc_18(`<br>`)` |
 | 19 | own | `vfunc_19` | - | `virtual void vfunc_19()` |
 | 20 | own | `vfunc_20` | - | `virtual void vfunc_20()` |
 | 21 | own | `vfunc_21` | - | `virtual void vfunc_21()` |
-| 22 | own | `vfunc_22` | `0x14123c3a0` | `virtual void vfunc_22(efd::Point3 kPos)` |
+| 22 | own | `vfunc_22` | `0x14123c3a0` | `virtual void vfunc_22(efd::`<br>`Point3 kPos)` |
 | 23 | own | `vfunc_23` | - | `virtual void vfunc_23()` |
 | 24 | own | `vfunc_24` | - | `virtual void vfunc_24()` |
-| 65 | own | `MS2_FS_SLOTS` | - | `MS2_FS_SLOTS(25, 26, 27, 28, 29) MS2_FS_SLOTS(`<br>`30, 31, 32, 33, 34) MS2_FS_SLOTS(35, 36, 37, 38,`<br>`39) MS2_FS_SLOTS(40, 41, 42, 43, 44)`<br>`MS2_FS_SLOTS(45, 46, 47, 48, 49) MS2_FS_SLOTS(50` |
+| 65 | own | `MS2_FS_SLOTS` | - | `MS2_FS_SLOTS(25, 26, 27, 28,`<br>`29) MS2_FS_SLOTS(30, 31, 32,`<br>`33, 34) MS2_FS_SLOTS(35, 36,`<br>`37, 38, 39) MS2_FS_SLOTS(40,`<br>`41, 42, 43, 44) MS2_FS_SLOTS(`<br>`45, 46, 47, 48, 49)`<br>`MS2_FS_SLOTS(50` |
 | 66 | own | `vfunc_66` | - | `virtual void vfunc_66()` |
 | 67 | own | `vfunc_67` | - | `virtual void vfunc_67()` |
-| 68 | own | `vfunc_68` | `0x14166e100` | `#undef MS2_FS_SLOTS virtual bool vfunc_68(efd::`<br>`Point3 kMove, double fTime, int b, unsigned c,`<br>`int d)` |
+| 68 | own | `vfunc_68` | `0x14166e100` | `#undef MS2_FS_SLOTS virtual`<br>`bool vfunc_68(efd::Point3`<br>`kMove, double fTime, int b,`<br>`unsigned c, int d)` |
 
 ## Unk_FsPC
 
@@ -858,8 +858,8 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 124 | own | `vfunc_124` | - | `virtual void vfunc_124()` |
 | 125 | own | `vfunc_125` | - | `virtual void vfunc_125()` |
 | 126 | own | `vfunc_126` | - | `virtual void vfunc_126()` |
-| 127 | own | `vfunc_127` | - | `virtual void vfunc_127(CItem* pItem, int n)` |
-| 128 | own | `vfunc_128` | - | `virtual void vfunc_128(CItem* pItem, int n)` |
+| 127 | own | `vfunc_127` | - | `virtual void vfunc_127(CItem* pItem,`<br>`int n)` |
+| 128 | own | `vfunc_128` | - | `virtual void vfunc_128(CItem* pItem,`<br>`int n)` |
 
 ## Unk_FsSpeed
 
@@ -1321,20 +1321,20 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 15 | own | `MS2_GL_SLOTS` | - | `#define MS2_GL_SLOTS(a, b, c, d, e) virtual void`<br>`vfunc_##a(); virtual void vfunc_##b(); virtual`<br>`void vfunc_##c(); \ virtual void vfunc_##d();`<br>`virtual void vfunc_##e(); MS2_GL_SLOTS` |
+| 15 | own | `MS2_GL_SLOTS` | - | `#define MS2_GL_SLOTS(a, b, c,`<br>`d, e) virtual void vfunc_##a(`<br>`); virtual void vfunc_##b();`<br>`virtual void vfunc_##c(); \`<br>`virtual void vfunc_##d();`<br>`virtual void vfunc_##e();`<br>`MS2_GL_SLOTS` |
 | 16 | own | `vfunc_16` | - | `virtual void vfunc_16()` |
 | 17 | own | `vfunc_17` | - | `virtual void vfunc_17()` |
-| 18 | own | `vfunc_18` | - | `virtual efd::Point3 vfunc_18()` |
+| 18 | own | `vfunc_18` | - | `virtual efd::Point3 vfunc_18(`<br>`)` |
 | 19 | own | `vfunc_19` | - | `virtual void vfunc_19()` |
 | 20 | own | `vfunc_20` | - | `virtual void vfunc_20()` |
 | 21 | own | `vfunc_21` | - | `virtual void vfunc_21()` |
-| 22 | own | `vfunc_22` | - | `virtual void vfunc_22(efd::Point3 kDir)` |
+| 22 | own | `vfunc_22` | - | `virtual void vfunc_22(efd::`<br>`Point3 kDir)` |
 | 23 | own | `vfunc_23` | - | `virtual void vfunc_23()` |
 | 24 | own | `vfunc_24` | - | `virtual void vfunc_24()` |
-| 65 | own | `MS2_GL_SLOTS` | - | `MS2_GL_SLOTS(25, 26, 27, 28, 29) MS2_GL_SLOTS(`<br>`30, 31, 32, 33, 34) MS2_GL_SLOTS(35, 36, 37, 38,`<br>`39) MS2_GL_SLOTS(40, 41, 42, 43, 44)`<br>`MS2_GL_SLOTS(45, 46, 47, 48, 49) MS2_GL_SLOTS(50` |
+| 65 | own | `MS2_GL_SLOTS` | - | `MS2_GL_SLOTS(25, 26, 27, 28,`<br>`29) MS2_GL_SLOTS(30, 31, 32,`<br>`33, 34) MS2_GL_SLOTS(35, 36,`<br>`37, 38, 39) MS2_GL_SLOTS(40,`<br>`41, 42, 43, 44) MS2_GL_SLOTS(`<br>`45, 46, 47, 48, 49)`<br>`MS2_GL_SLOTS(50` |
 | 66 | own | `vfunc_66` | - | `virtual void vfunc_66()` |
 | 67 | own | `vfunc_67` | - | `virtual void vfunc_67()` |
-| 68 | own | `vfunc_68` | `0x14166e100` | `#undef MS2_GL_SLOTS virtual bool vfunc_68(efd::`<br>`Point3 kMove, double fTime, int b, unsigned c,`<br>`int d)` |
+| 68 | own | `vfunc_68` | `0x14166e100` | `#undef MS2_GL_SLOTS virtual`<br>`bool vfunc_68(efd::Point3`<br>`kMove, double fTime, int b,`<br>`unsigned c, int d)` |
 
 ## Unk_GlueNode
 
@@ -1589,7 +1589,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 144 | own | `vfunc_144` | - | `virtual void vfunc_144() = 0` |
 | 145 | own | `vfunc_145` | - | `virtual void vfunc_145() = 0` |
 | 146 | own | `vfunc_146` | - | `virtual void vfunc_146() = 0` |
-| 147 | own | `vfunc_147` | - | `virtual void vfunc_147(Unk_GmSlot* p) = 0` |
+| 147 | own | `vfunc_147` | - | `virtual void vfunc_147(Unk_GmSlot* p)`<br>`= 0` |
 
 ## Unk_GmFileSystem
 
@@ -1637,21 +1637,21 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x00 | `char` | `m_pad_00[0x18]` | CPtred header (vtable, reference count) |
+| +0x00 | `char` | `m_pad_00[0x18]` | CPtred header (vtable,<br>reference count) |
 | +0x18 | `int` | `m_18` | the menu id |
 | - | `char` | `m_pad_1c[0x20 - 0x1c]` |  |
-| +0x20 | `CString` | `m_strName` | the menu name (also the flash layer name) |
+| +0x20 | `CString` | `m_strName` | the menu name (also the<br>flash layer name) |
 | +0x28 | `int` | `m_28` | big flag |
 | - | `char` | `m_pad_2c[0x30 - 0x2c]` |  |
 | +0x30 | `Unk_GmAction` | `m_action` |  |
-| +0x38 | `Unk_GmMenuRange` | `m_eventPeriod` | active: the name gets the "_event" suffix<br>(0x14193ae90) |
-| +0x40 | `Unk_GmMenuRange` | `m_period` | the event period (0x14193a7b0) |
+| +0x38 | `Unk_GmMenuRange` | `m_eventPeriod` | active: the name gets the<br>"_event" suffix<br>(0x14193ae90) |
+| +0x40 | `Unk_GmMenuRange` | `m_period` | the event period<br>(0x14193a7b0) |
 | +0x48 | `CStringW` | `m_strTip` |  |
 | +0x50 | `CStringW` | `m_strTipOff` |  |
 | +0x58 | `int` | `m_58` | tooltip id |
 | - | `char` | `m_pad_5c[0x60 - 0x5c]` |  |
-| +0x60 | `CString` | `m_strCaption` | the "$s_..." caption key (0x14193a7b0<br>looks it up) |
-| +0x68 | `int` | `m_nOpenUi` | dialog opened by the entry |
+| +0x60 | `CString` | `m_strCaption` | the "$s_..." caption key<br>(0x14193a7b0 looks it up) |
+| +0x68 | `int` | `m_nOpenUi` | dialog opened by the<br>entry |
 
 ## Unk_GmMenuRange
 
@@ -2056,7 +2056,7 @@ flags: placeholder-name, unit-local-view, size-unknown
 | 1 | own | `vfunc_1` | - | `virtual void vfunc_1()` |
 | 2 | own | `vfunc_2` | - | `virtual int vfunc_2(NiPoint3 kPos)` |
 | 3 | own | `vfunc_3` | - | `virtual void vfunc_3()` |
-| 4 | own | `vfunc_4` | - | `virtual NiPoint3 vfunc_4(const NiPoint3& kPos)` |
+| 4 | own | `vfunc_4` | - | `virtual NiPoint3 vfunc_4(const`<br>`NiPoint3& kPos)` |
 
 *Other unit-local views:* `src/ms2/client/ms2/worldservice_1.cpp:172`, `src/ms2/client/ms2/worldservice_3.cpp:417`, `src/ms2/client/ms2/worldservice_4.cpp:212`
 
@@ -2221,7 +2221,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 13 | own | `vfunc_13` | - | `virtual void vfunc_13()` |
 | 14 | own | `vfunc_14` | - | `virtual void vfunc_14()` |
 | 15 | own | `vfunc_15` | - | `virtual void vfunc_15()` |
-| 16 | own | `vfunc_16` | - | `virtual ecr::PickService::PickRecord* vfunc_16(const`<br>`efd::Point3& kOrigin, const efd::Point3& kDir,`<br>`NiAVObject* pRoot, bool b, bool b2, bool b3)` |
+| 16 | own | `vfunc_16` | - | `virtual ecr::PickService::`<br>`PickRecord* vfunc_16(const efd::`<br>`Point3& kOrigin, const efd::Point3&`<br>`kDir, NiAVObject* pRoot, bool b, bool b2,`<br>`bool b3)` |
 
 ## Unk_GoRadio
 
@@ -2495,7 +2495,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 24 | own | `GRM_V` | - | `#define GRM_V(n) virtual void vfunc_##n(); GRM_V(16)`<br>`GRM_V(17) GRM_V(18) GRM_V(19) GRM_V(20) GRM_V(21) GRM_V(`<br>`22) GRM_V(23) #undef GRM_V virtual void vfunc_24(bool b)` |
+| 24 | own | `GRM_V` | - | `#define GRM_V(n) virtual void vfunc_##n(`<br>`); GRM_V(16) GRM_V(17) GRM_V(18) GRM_V(`<br>`19) GRM_V(20) GRM_V(21) GRM_V(22) GRM_V(`<br>`23) #undef GRM_V virtual void vfunc_24(`<br>`bool b)` |
 
 ## Unk_GrmKeys
 
@@ -2697,7 +2697,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | - | `__int64` | `m_unk_00` |  |
-| +0x08 | `void*` | `m_info` | the info sub-object (an Unk_GsFoundInfo; its vfptr) |
+| +0x08 | `void*` | `m_info` | the info sub-object (an Unk_GsFoundInfo; its<br>vfptr) |
 
 ## Unk_GsFoundInfo
 
@@ -2912,7 +2912,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 56 | own | `vfunc_56` | - | `virtual void vfunc_56()` |
 | 57 | own | `vfunc_57` | - | `virtual void vfunc_57()` |
 | 58 | own | `vfunc_58` | - | `virtual void vfunc_58()` |
-| 59 | own | `vfunc_59` | - | `virtual void vfunc_59(int a, int b, int c, int d)` |
+| 59 | own | `vfunc_59` | - | `virtual void vfunc_59(int a, int b, int`<br>`c, int d)` |
 | 60 | own | `vfunc_60` | - | `virtual void vfunc_60()` |
 | 61 | own | `vfunc_61` | - | `virtual void vfunc_61()` |
 | 62 | own | `vfunc_62` | - | `virtual void vfunc_62()` |
@@ -3018,7 +3018,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | - | `char` | `m_pad_000[0x1e0]` |  |
-| +0x1e0 | `CString` | `m_strGuideModel` | (CConstructionGuideObject ctor) |
+| +0x1e0 | `CString` | `m_strGuideModel` | (CConstructionGuideObject<br>ctor) |
 | - | `CString` | `m_str1e8` |  |
 | - | `CString` | `m_str1f0` |  |
 | - | `CString` | `m_str1f8` |  |
@@ -3263,15 +3263,15 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 20 | own | `MS2_HC_SLOTS` | - | `#define MS2_HC_SLOTS(a, b, c, d, e) virtual void`<br>`vfunc_##a(); virtual void vfunc_##b(); virtual`<br>`void vfunc_##c(); \ virtual void vfunc_##d();`<br>`virtual void vfunc_##e(); MS2_HC_SLOTS` |
+| 20 | own | `MS2_HC_SLOTS` | - | `#define MS2_HC_SLOTS(a, b, c,`<br>`d, e) virtual void vfunc_##a(`<br>`); virtual void vfunc_##b();`<br>`virtual void vfunc_##c(); \`<br>`virtual void vfunc_##d();`<br>`virtual void vfunc_##e();`<br>`MS2_HC_SLOTS` |
 | 21 | own | `vfunc_21` | - | `virtual void vfunc_21()` |
-| 22 | own | `vfunc_22` | `0x14123c3a0` | `virtual void vfunc_22(efd::Point3 kPos)` |
+| 22 | own | `vfunc_22` | `0x14123c3a0` | `virtual void vfunc_22(efd::`<br>`Point3 kPos)` |
 | 23 | own | `vfunc_23` | - | `virtual void vfunc_23()` |
 | 24 | own | `vfunc_24` | - | `virtual void vfunc_24()` |
-| 65 | own | `MS2_HC_SLOTS` | - | `MS2_HC_SLOTS(25, 26, 27, 28, 29) MS2_HC_SLOTS(`<br>`30, 31, 32, 33, 34) MS2_HC_SLOTS(35, 36, 37, 38,`<br>`39) MS2_HC_SLOTS(40, 41, 42, 43, 44)`<br>`MS2_HC_SLOTS(45, 46, 47, 48, 49) MS2_HC_SLOTS(50` |
+| 65 | own | `MS2_HC_SLOTS` | - | `MS2_HC_SLOTS(25, 26, 27, 28,`<br>`29) MS2_HC_SLOTS(30, 31, 32,`<br>`33, 34) MS2_HC_SLOTS(35, 36,`<br>`37, 38, 39) MS2_HC_SLOTS(40,`<br>`41, 42, 43, 44) MS2_HC_SLOTS(`<br>`45, 46, 47, 48, 49)`<br>`MS2_HC_SLOTS(50` |
 | 66 | own | `vfunc_66` | - | `virtual void vfunc_66()` |
 | 67 | own | `vfunc_67` | - | `virtual void vfunc_67()` |
-| 68 | own | `vfunc_68` | `0x14166e100` | `virtual bool vfunc_68(efd::Point3 kMove, double`<br>`fTime, int b, unsigned c, int d)` |
+| 68 | own | `vfunc_68` | `0x14166e100` | `virtual bool vfunc_68(efd::`<br>`Point3 kMove, double fTime, int`<br>`b, unsigned c, int d)` |
 
 ## Unk_HiButton
 
@@ -3687,7 +3687,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 51 | own | `vfunc_51` | - | `virtual void vfunc_51() = 0` |
 | 52 | own | `vfunc_52` | - | `virtual void vfunc_52() = 0` |
 | 53 | own | `vfunc_53` | - | `virtual void vfunc_53() = 0` |
-| 54 | own | `vfunc_54` | - | `virtual int vfunc_54(CStringW strOwner, CStringW`<br>`strName, int nType, CStringW strUrl) = 0` |
+| 54 | own | `vfunc_54` | - | `virtual int vfunc_54(CStringW`<br>`strOwner, CStringW strName, int nType,`<br>`CStringW strUrl) = 0` |
 
 ## Unk_HmPc
 
@@ -3742,9 +3742,9 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 20 | own | `MS2_HM_SLOTS` | - | `#define MS2_HM_SLOTS(a, b, c, d, e) virtual void`<br>`vfunc_##a(); virtual void vfunc_##b(); virtual void`<br>`vfunc_##c(); \ virtual void vfunc_##d(); virtual`<br>`void vfunc_##e(); MS2_HM_SLOTS` |
+| 20 | own | `MS2_HM_SLOTS` | - | `#define MS2_HM_SLOTS(a, b, c, d, e)`<br>`virtual void vfunc_##a(); virtual`<br>`void vfunc_##b(); virtual void`<br>`vfunc_##c(); \ virtual void`<br>`vfunc_##d(); virtual void`<br>`vfunc_##e(); MS2_HM_SLOTS` |
 | 21 | own | `vfunc_21` | - | `virtual void vfunc_21()` |
-| 22 | own | `vfunc_22` | - | `virtual void vfunc_22(Vector3 kPos)` |
+| 22 | own | `vfunc_22` | - | `virtual void vfunc_22(Vector3`<br>`kPos)` |
 
 ## Unk_HmUseInfo
 
@@ -3898,11 +3898,11 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 | - | `char` | `m_pad_0000[0x1240]` |  |
 | - | `Unk_HouseMarkCfgInt` | `m_1240` | the view distance |
 | - | `char` | `m_pad_1298[0x8]` |  |
-| +0x1298 | `Unk_HouseMarkCfgFloat` | `m_1298` | the height below the player |
-| +0x12f0 | `Unk_HouseMarkCfgFloat` | `m_12f0` | the height above the player |
-| - | `char` | `m_pad_1348[0x4180 - 0x1348]` |  |
+| +0x1298 | `Unk_HouseMarkCfgFloat` | `m_1298` | the height below the<br>player |
+| +0x12f0 | `Unk_HouseMarkCfgFloat` | `m_12f0` | the height above the<br>player |
+| - | `char` | `m_pad_1348[0x4180 -`<br>`0x1348]` |  |
 | +0x4180 | `Unk_HouseMarkCfgValue` | `m_4180` | the waiting time |
-| - | `char` | `m_pad_41d8[0x4390 - 0x41d8]` |  |
+| - | `char` | `m_pad_41d8[0x4390 -`<br>`0x41d8]` |  |
 | +0x4390 | `Unk_HouseMarkCfgInt` | `m_4390` | the popup time |
 
 ## Unk_HouseMarkCfgFloat
@@ -4020,7 +4020,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 12 | own | `vfunc_12` | - | `virtual void vfunc_12()` |
 | 13 | own | `vfunc_13` | - | `virtual void vfunc_13()` |
 | 14 | own | `vfunc_14` | - | `virtual void vfunc_14()` |
-| 15 | own | `vfunc_15` | - | `virtual void vfunc_15(const CString& strLabel)` |
+| 15 | own | `vfunc_15` | - | `virtual void vfunc_15(const CString&`<br>`strLabel)` |
 
 ## Unk_HpNpc
 
@@ -4070,7 +4070,7 @@ flags: placeholder-name, size-unknown, offsets-incomplete
 | - | `char` | `m_pad_00[0x48]` |  |
 | +0x48 | `int` | `m_nIndex` |  |
 | - | `char` | `m_pad_4c[0xc]` |  |
-| +0x58 | `std::vector<MS2Ptr<ItemCustom> >` | `m_customs` | the per-row <custom> nodes |
+| +0x58 | `std::vector<MS2Ptr<`<br>`ItemCustom> >` | `m_customs` | the per-row <custom><br>nodes |
 | - | `char` | `m_pad_70[0x48]` |  |
 | +0xb8 | `Unk_KfmPonyTail` | `m_aJoints[4]` | name, soft, axis x/y/z |
 
@@ -4336,8 +4336,8 @@ flags: placeholder-name, assumed-names, size-unknown
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0xc8 | `bool` | `m_bCaching` |  |
-| +0xd0 | `efd::map<unsigned, Unk_PropertyCacheEntry>` | `m_mapCache` |  |
-| +0xe0 | `efd::map<unsigned, efd::map<efd::utf8string,`<br>`Unk_PropertyCacheEntry> >` | `m_mapKeyedCache` |  |
+| +0xd0 | `efd::map<unsigned,`<br>`Unk_PropertyCacheEntry>` | `m_mapCache` |  |
+| +0xe0 | `efd::map<unsigned, efd::map<efd::`<br>`utf8string, Unk_PropertyCacheEntry> >` | `m_mapKeyedCache` |  |
 
 ## Unk_HwiCreated
 
@@ -4360,12 +4360,12 @@ flags: placeholder-name, offsets-incomplete
 |---|---|---|---|
 | - | `bool` | `m_bLoaded` | +0 |
 | - | `int` | `m_nCellSize` | +4 |
-| - | `size_t` | `m_nVisited` | +8 entries of m_mapExcluded<br>marked visited |
-| +0x10 | `std::list<Unk_HwiNearby>` | `m_listNearby` |  |
-| +0x20 | `std::map<egf::EntityID, int>` | `m_mapExcluded` | entities kept out of the<br>instancing |
-| +0x30 | `std::list<MeshInstancing*>` | `m_listInstancings` | owned |
-| +0x40 | `std::map<efd::UInt64,`<br>`MeshInstancing*>` | `m_mapByValue` | entity id value -> instancing |
-| +0x50 | `std::map<egf::EntityID,`<br>`MeshInstancing*>` | `m_mapDynamic` | entity id -> DynamicInstancing |
+| - | `size_t` | `m_nVisited` | +8 entries of<br>m_mapExcluded marked<br>visited |
+| +0x10 | `std::list<`<br>`Unk_HwiNearby>` | `m_listNearby` |  |
+| +0x20 | `std::map<egf::`<br>`EntityID, int>` | `m_mapExcluded` | entities kept out of<br>the instancing |
+| +0x30 | `std::list<`<br>`MeshInstancing*>` | `m_listInstancings` | owned |
+| +0x40 | `std::map<efd::`<br>`UInt64,`<br>`MeshInstancing*>` | `m_mapByValue` | entity id value -><br>instancing |
+| +0x50 | `std::map<egf::`<br>`EntityID,`<br>`MeshInstancing*>` | `m_mapDynamic` | entity id -><br>DynamicInstancing |
 
 ## Unk_HwiNearby
 
@@ -4388,7 +4388,7 @@ flags: placeholder-name, offsets-incomplete
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | - | `egf::EntityID` | `m_id` | +0 |
-| - | `NiTransform*` | `m_pTransform` | +8 EE_ALLOC'd by the requester, EE_FREE'd here |
+| - | `NiTransform*` | `m_pTransform` | +8 EE_ALLOC'd by the requester,<br>EE_FREE'd here |
 | +0x10 | `int` | `m_nArg10` |  |
 | +0x14 | `int` | `m_nArg14` |  |
 
@@ -4428,7 +4428,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 24 | own | `INV_V` | - | `INV_V(16) INV_V(17) INV_V(18) INV_V(19) INV_V(20) INV_V(`<br>`21) INV_V(22) INV_V(23) virtual void vfunc_24(bool`<br>`bRefresh)` |
+| 24 | own | `INV_V` | - | `INV_V(16) INV_V(17) INV_V(18) INV_V(19)`<br>`INV_V(20) INV_V(21) INV_V(22) INV_V(23)`<br>`virtual void vfunc_24(bool bRefresh)` |
 
 ## Unk_IbHome
 
@@ -4456,8 +4456,8 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | - | `char` | `m_pad_0000[0x2ce0]` |  |
-| - | `Unk_ICCConfigFloat` | `m_2ce0` | highlight scale of the hair mesh "HR1:1" |
-| - | `Unk_ICCConfigFloat` | `m_2d38` | highlight scale of the other meshes |
+| - | `Unk_ICCConfigFloat` | `m_2ce0` | highlight scale of the<br>hair mesh "HR1:1" |
+| - | `Unk_ICCConfigFloat` | `m_2d38` | highlight scale of the<br>other meshes |
 
 ## Unk_ICCConfigFloat
 
@@ -4750,7 +4750,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 40 | own | `vfunc_40` | - | `virtual void vfunc_40()` |
 | 41 | own | `vfunc_41` | - | `virtual void vfunc_41()` |
 | 42 | own | `vfunc_42` | - | `virtual void vfunc_42()` |
-| 43 | own | `vfunc_43` | - | `virtual void vfunc_43(int nEvent, int a2, int nDelay)` |
+| 43 | own | `vfunc_43` | - | `virtual void vfunc_43(int nEvent, int`<br>`a2, int nDelay)` |
 
 ## Unk_IcPlayer
 
@@ -5053,7 +5053,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 56 | own | `vfunc_56` | - | `virtual void vfunc_56()` |
 | 57 | own | `vfunc_57` | - | `virtual void vfunc_57()` |
 | 58 | own | `vfunc_58` | - | `virtual void vfunc_58()` |
-| 59 | own | `vfunc_59` | - | `virtual void vfunc_59(int nState, int a2, int a3, int`<br>`a4)` |
+| 59 | own | `vfunc_59` | - | `virtual void vfunc_59(int nState, int`<br>`a2, int a3, int a4)` |
 
 ## Unk_IesChild
 
@@ -5093,7 +5093,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 18 | own | `IM_V` | - | `#define IM_V(n) virtual void vfunc_##n(); IM_V(0) IM_V(`<br>`1) IM_V(2) IM_V(3) IM_V(4) IM_V(5) IM_V(6) IM_V(7) IM_V(`<br>`8) IM_V(9) IM_V(10) IM_V(11) IM_V(12) IM_V(13) IM_V(14)`<br>`IM_V(15) IM_V` |
+| 18 | own | `IM_V` | - | `#define IM_V(n) virtual void vfunc_##n(`<br>`); IM_V(0) IM_V(1) IM_V(2) IM_V(3) IM_V(`<br>`4) IM_V(5) IM_V(6) IM_V(7) IM_V(8) IM_V(`<br>`9) IM_V(10) IM_V(11) IM_V(12) IM_V(13)`<br>`IM_V(14) IM_V(15) IM_V` |
 
 ## Unk_ImAutoPlayPane
 
@@ -5137,7 +5137,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 0 | own | `vfunc_0` | - | `virtual void vfunc_0()` |
 | 1 | own | `vfunc_1` | - | `virtual void vfunc_1()` |
 | 2 | own | `vfunc_2` | - | `virtual void vfunc_2()` |
-| 3 | own | `vfunc_3` | - | `virtual void vfunc_3(CItem* pItem, int n)` |
+| 3 | own | `vfunc_3` | - | `virtual void vfunc_3(CItem* pItem, int`<br>`n)` |
 
 ## Unk_ImNullableInt
 
@@ -5160,8 +5160,8 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 52 | own | `IM_V` | - | `#define IM_V(n) virtual void vfunc_##n(); IM_V(0) IM_V(`<br>`1) IM_V(2) IM_V(3) IM_V(4) IM_V(5) IM_V(6) IM_V(7) IM_V(`<br>`8) IM_V(9) IM_V(10) IM_V(11) IM_V(12) IM_V(13) IM_V(14)`<br>`IM_V(15) IM_V` |
-| 53 | own | `vfunc_53` | - | `virtual void vfunc_53(__int64 nScoreUid, int bRemote)` |
+| 52 | own | `IM_V` | - | `#define IM_V(n) virtual void vfunc_##n(`<br>`); IM_V(0) IM_V(1) IM_V(2) IM_V(3)`<br>`IM_V(4) IM_V(5) IM_V(6) IM_V(7) IM_V(`<br>`8) IM_V(9) IM_V(10) IM_V(11) IM_V(12)`<br>`IM_V(13) IM_V(14) IM_V(15) IM_V` |
+| 53 | own | `vfunc_53` | - | `virtual void vfunc_53(__int64`<br>`nScoreUid, int bRemote)` |
 
 ## Unk_ImResource
 
@@ -5535,10 +5535,10 @@ flags: placeholder-name, unit-local-view, offsets-incomplete
 | - | `unsigned __int64` | `tick` |  |
 | - | `unsigned serial,` | `unknown14` |  |
 | +0x18 | `NiPoint3` | `origin` |  |
-| +0x24 | `float directionX, directionY,` | `directionZ` | (no array: the exe frame has no GS<br>cookie) |
+| +0x24 | `float directionX,`<br>`directionY,` | `directionZ` | (no array: the exe frame<br>has no GS cookie) |
 | +0x30 | `float` | `fValue` | (the pc's speed scale) |
 | - | `unsigned` | `unknown34` |  |
-| - | `bool remap, suppressDispatch,` | `itemUse` |  |
+| - | `bool remap,`<br>`suppressDispatch,` | `itemUse` |  |
 | - | `__int64` | `item` |  |
 
 *Other unit-local views:* `src/ms2/client/ms2/inventory.cpp:244`, `src/ms2/client/ms2/mypc.cpp:551`, `src/ms2/client/ms2/pcbase.cpp:462`, `src/ms2/client/ms2/petmanager.cpp:80`, `src/ms2/client/ms2/scenestategame.cpp:756`, `src/ms2/client/ms2/skillrecord.h:30`, `src/ms2/client/ms2/stateholddata.cpp:72`, `src/ms2/client/ms2/statewaitingselect.cpp:28`, `src/ms2/client/ms2/uimessagebox.cpp:300`
@@ -5585,7 +5585,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 24 | own | `INV_V` | - | `INV_V(16) INV_V(17) INV_V(18) INV_V(19) INV_V(20) INV_V(`<br>`21) INV_V(22) INV_V(23) virtual void vfunc_24(bool`<br>`bRefresh)` |
+| 24 | own | `INV_V` | - | `INV_V(16) INV_V(17) INV_V(18) INV_V(19)`<br>`INV_V(20) INV_V(21) INV_V(22) INV_V(23)`<br>`virtual void vfunc_24(bool bRefresh)` |
 
 ## Unk_InvGroupEntry
 
@@ -5632,8 +5632,8 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 24 | own | `INV_V` | - | `#define INV_V(n) virtual void vfunc_##n(); INV_V(16)`<br>`INV_V(17) INV_V(18) INV_V(19) INV_V(20) INV_V(21) INV_V(`<br>`22) INV_V(23) virtual void vfunc_24(bool bRefresh)` |
-| 25 | own | `vfunc_25` | - | `virtual void vfunc_25(const Scaleform::GFx::Value&`<br>`provider)` |
+| 24 | own | `INV_V` | - | `#define INV_V(n) virtual void`<br>`vfunc_##n(); INV_V(16) INV_V(17)`<br>`INV_V(18) INV_V(19) INV_V(20) INV_V(`<br>`21) INV_V(22) INV_V(23) virtual void`<br>`vfunc_24(bool bRefresh)` |
+| 25 | own | `vfunc_25` | - | `virtual void vfunc_25(const Scaleform:`<br>`:GFx::Value& provider)` |
 
 ## Unk_InvItemUsedThunk
 
@@ -5655,9 +5655,9 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 37 | own | `INV_P` | - | `#define INV_P(n) virtual void vfunc_##n(); INV_P(0)`<br>`INV_P(1) INV_P(2) INV_P(3) INV_P(4) INV_P(5) INV_P(6)`<br>`INV_P(7) INV_P(8) INV_P(9) INV_P(10) INV_P(11) INV_P(12)`<br>`INV_P(13) INV_P(1` |
-| 40 | own | `INV_P` | - | `INV_P(38) INV_P(39) virtual bool vfunc_40(__int64`<br>`nPrice)` |
-| 43 | own | `INV_P` | - | `INV_P(41) INV_P(42) virtual void vfunc_43(int a1, int`<br>`a2, int a3)` |
+| 37 | own | `INV_P` | - | `#define INV_P(n) virtual void vfunc_##n(`<br>`); INV_P(0) INV_P(1) INV_P(2) INV_P(3)`<br>`INV_P(4) INV_P(5) INV_P(6) INV_P(7)`<br>`INV_P(8) INV_P(9) INV_P(10) INV_P(11)`<br>`INV_P(12) INV_P(13) INV_P(1` |
+| 40 | own | `INV_P` | - | `INV_P(38) INV_P(39) virtual bool`<br>`vfunc_40(__int64 nPrice)` |
+| 43 | own | `INV_P` | - | `INV_P(41) INV_P(42) virtual void`<br>`vfunc_43(int a1, int a2, int a3)` |
 
 ## Unk_InvSwfManager
 
@@ -5794,7 +5794,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 56 | own | `vf56` | - | `virtual void vf56() = 0` |
 | 57 | own | `vf57` | - | `virtual void vf57() = 0` |
 | 58 | own | `vf58` | - | `virtual void vf58() = 0` |
-| 59 | own | `SendState` | - | `virtual void SendState(int nKind, void* pData, int`<br>`nMsg, int nZero) = 0` |
+| 59 | own | `SendState` | - | `virtual void SendState(int nKind,`<br>`void* pData, int nMsg, int nZero) = 0` |
 
 ## Unk_IoPosterHolder
 
@@ -5838,7 +5838,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 20 | own | `vf20` | - | `virtual void vf20() = 0` |
 | 21 | own | `vf21` | - | `virtual void vf21() = 0` |
 | 22 | own | `vf22` | - | `virtual void vf22() = 0` |
-| 23 | own | `CheckMask` | - | `virtual int CheckMask(const QuestMask* pMask) = 0` |
+| 23 | own | `CheckMask` | - | `virtual int CheckMask(const QuestMask*`<br>`pMask) = 0` |
 
 ## Unk_IoQuestMgr
 
@@ -5921,7 +5921,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 24 | own | `IP_V` | - | `#define IP_V(n) virtual void vfunc_##n(); IP_V(0) IP_V(`<br>`1) IP_V(2) IP_V(3) IP_V(4) IP_V(5) IP_V(6) IP_V(7) IP_V(`<br>`8) IP_V(9) IP_V(10) IP_V(11) IP_V(12) IP_V(13) IP_V(14)`<br>`IP_V(15) IP_V` |
+| 24 | own | `IP_V` | - | `#define IP_V(n) virtual void vfunc_##n(`<br>`); IP_V(0) IP_V(1) IP_V(2) IP_V(3) IP_V(`<br>`4) IP_V(5) IP_V(6) IP_V(7) IP_V(8) IP_V(`<br>`9) IP_V(10) IP_V(11) IP_V(12) IP_V(13)`<br>`IP_V(14) IP_V(15) IP_V` |
 
 ## Unk_IpAvatarSlots
 
@@ -5931,7 +5931,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 28 | own | `IP_V` | - | `#define IP_V(n) virtual void vfunc_##n(); IP_V(0) IP_V(`<br>`1) IP_V(2) IP_V(3) IP_V(4) IP_V(5) IP_V(6) IP_V(7) IP_V(`<br>`8) IP_V(9) IP_V(10) IP_V(11) IP_V(12) IP_V(13) IP_V(14)`<br>`IP_V(15) IP_V` |
+| 28 | own | `IP_V` | - | `#define IP_V(n) virtual void vfunc_##n(`<br>`); IP_V(0) IP_V(1) IP_V(2) IP_V(3) IP_V(`<br>`4) IP_V(5) IP_V(6) IP_V(7) IP_V(8) IP_V(`<br>`9) IP_V(10) IP_V(11) IP_V(12) IP_V(13)`<br>`IP_V(14) IP_V(15) IP_V` |
 
 ## Unk_IpPreview
 
@@ -5975,7 +5975,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `vfunc_0` | - | `virtual void vfunc_0()` |
-| 1 | own | `vfunc_1` | - | `virtual MS2Ptr<SkillLevelData> vfunc_1(unsigned`<br>`nSkillId)` |
+| 1 | own | `vfunc_1` | - | `virtual MS2Ptr<SkillLevelData>`<br>`vfunc_1(unsigned nSkillId)` |
 
 ## Unk_ItemCustomizeListener
 
@@ -5985,7 +5985,7 @@ flags: placeholder-name, assumed-names, size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `vfunc_0` | - | `virtual void vfunc_0(CItemCustomizeController*`<br>`pController, int nValue) = 0` |
+| 0 | own | `vfunc_0` | - | `virtual void vfunc_0(`<br>`CItemCustomizeController* pController,`<br>`int nValue) = 0` |
 
 ## Unk_ItemDataIntView
 
@@ -6049,7 +6049,7 @@ flags: placeholder-name
 |---|---|---|---|
 | +0x00 | `CString` | `m_strFile` |  |
 | +0x08 | `TiXmlDocument` | `m_doc` |  |
-| +0x78 | `ATL::CRBMultiMap<unsigned, MS2Ptr<`<br>`ItemOptionDebug> >` | `m_mapItems` | (item id -> rolls per rank) |
+| +0x78 | `ATL::CRBMultiMap<`<br>`unsigned, MS2Ptr<`<br>`ItemOptionDebug> >` | `m_mapItems` | (item id -> rolls per rank) |
 
 ## Unk_ItemOwnerRef
 
@@ -6217,16 +6217,16 @@ flags: placeholder-name, size-unknown
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0x00 | `char` | `m_pad_00[8]` |  |
-| +0x08 | `CString` | `m_strNodeSet` | node-set name (FUN_141422110 key) |
+| +0x08 | `CString` | `m_strNodeSet` | node-set name<br>(FUN_141422110 key) |
 | +0x10 | `char` | `m_pad_10[0x14]` |  |
 | +0x24 | `int` | `m_bPhysics` | pony-tail physics enabled |
 | +0x28 | `char` | `m_pad_28[4]` |  |
-| +0x2c | `int` | `m_bHead` | head model (bone-attached nodes) |
+| +0x2c | `int` | `m_bHead` | head model (bone-attached<br>nodes) |
 | +0x30 | `char` | `m_pad_30[0x14]` |  |
 | +0x44 | `float` | `m_fScale` |  |
-| +0x48 | `int` | `m_nIndex` | row index in the pos / rot tables |
+| +0x48 | `int` | `m_nIndex` | row index in the pos /<br>rot tables |
 | +0x4c | `char` | `m_pad_4c[0x54]` |  |
-| +0xa0 | `std::vector<CString>` | `m_arrAnimNames` | animation names (index -> "0", "1", ...<br>property key) |
+| +0xa0 | `std::vector<CString>` | `m_arrAnimNames` | animation names (index -><br>"0", "1", ... property<br>key) |
 | +0xb8 | `Unk_KfmPonyTail` | `m_aPonyTail[4]` |  |
 
 ## Unk_KfmEntityAccess
@@ -6253,13 +6253,13 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 20 | own | `MS2_KFM_SLOTS` | - | `#define MS2_KFM_SLOTS(a, b, c, d, e) virtual`<br>`void vfunc_##a(); virtual void vfunc_##b();`<br>`virtual void vfunc_##c(); \ virtual void`<br>`vfunc_##d(); virtual void vfunc_##e();`<br>`MS2_KFM_SLO` |
+| 20 | own | `MS2_KFM_SLOTS` | - | `#define MS2_KFM_SLOTS(a, b,`<br>`c, d, e) virtual void`<br>`vfunc_##a(); virtual void`<br>`vfunc_##b(); virtual void`<br>`vfunc_##c(); \ virtual void`<br>`vfunc_##d(); virtual void`<br>`vfunc_##e(); MS2_KFM_SLO` |
 | 21 | own | `vfunc_21` | - | `virtual void vfunc_21()` |
 | 22 | own | `vfunc_22` | - | `virtual void vfunc_22()` |
 | 23 | own | `vfunc_23` | - | `virtual void vfunc_23()` |
-| 24 | own | `vfunc_24` | `0x14143f9f0` | `virtual void vfunc_24(NiPoint3 p)` |
+| 24 | own | `vfunc_24` | `0x14143f9f0` | `virtual void vfunc_24(`<br>`NiPoint3 p)` |
 | 25 | own | `vfunc_25` | - | `virtual void vfunc_25()` |
-| 26 | own | `vfunc_26` | `0x14143fa80` | `virtual void vfunc_26(NiPoint3 p)` |
+| 26 | own | `vfunc_26` | `0x14143fa80` | `virtual void vfunc_26(`<br>`NiPoint3 p)` |
 
 ## Unk_KfmPhysics
 
@@ -6279,7 +6279,7 @@ flags: placeholder-name
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x00 | `CString` | `m_strBone` | bone / joint name the pony-tail joint hangs on |
+| +0x00 | `CString` | `m_strBone` | bone / joint name the pony-tail joint hangs<br>on |
 | +0x08 | `float` | `m_fDamping` | (SetPonyTailDamping) |
 | +0x0c | `float` | `m_fX` | (SetPonyTailOffset) |
 | +0x10 | `float` | `m_fY` |  |
@@ -6295,7 +6295,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 |---|---|---|---|---|
 | 0 | own | `vfunc_0` | - | `virtual void vfunc_0()` |
 | 1 | own | `vfunc_1` | - | `virtual void vfunc_1()` |
-| 2 | own | `GetClassInfoPtr` | - | `virtual void* GetClassInfoPtr()` |
+| 2 | own | `GetClassInfoPtr` | - | `virtual void* GetClassInfoPtr(`<br>`)` |
 
 ## Unk_KfmVec3
 
@@ -6405,18 +6405,18 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 11 | own | `MS2_LADDER_SLOTS` | - | `#define MS2_LADDER_SLOTS(a, b, c, d, e, f,`<br>`g, h, i, j, k) virtual void vfunc_##a();`<br>`virtual void vfunc_##b(); \ virtual void`<br>`vfunc_##c(); virtual void vfunc_##d();`<br>`virtual void vfu` |
+| 11 | own | `MS2_LADDER_SLOTS` | - | `#define MS2_LADDER_SLOTS(`<br>`a, b, c, d, e, f, g, h, i,`<br>`j, k) virtual void`<br>`vfunc_##a(); virtual`<br>`void vfunc_##b(); \`<br>`virtual void vfunc_##c(`<br>`); virtual void vfunc_##d(`<br>`); virtual void vfu` |
 | 12 | own | `vfunc_12` | - | `virtual void vfunc_12()` |
 | 13 | own | `vfunc_13` | - | `virtual void vfunc_13()` |
 | 14 | own | `vfunc_14` | - | `virtual void vfunc_14()` |
 | 15 | own | `vfunc_15` | - | `virtual void vfunc_15()` |
 | 16 | own | `vfunc_16` | - | `virtual void vfunc_16()` |
 | 17 | own | `vfunc_17` | - | `virtual void vfunc_17()` |
-| 18 | own | `vfunc_18` | `0x14123c120` | `virtual efd::Point3 vfunc_18()` |
+| 18 | own | `vfunc_18` | `0x14123c120` | `virtual efd::Point3`<br>`vfunc_18()` |
 | 19 | own | `vfunc_19` | - | `virtual void vfunc_19()` |
 | 20 | own | `vfunc_20` | - | `virtual void vfunc_20()` |
 | 21 | own | `vfunc_21` | - | `virtual void vfunc_21()` |
-| 22 | own | `vfunc_22` | `0x14123c3a0` | `virtual void vfunc_22(efd::Point3 kDir)` |
+| 22 | own | `vfunc_22` | `0x14123c3a0` | `virtual void vfunc_22(`<br>`efd::Point3 kDir)` |
 
 ## Unk_LadderStep
 
@@ -6445,7 +6445,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 22 | own | `MS2_LAND_SLOTS` | `0x14123c3a0` | `#define MS2_LAND_SLOTS(a, b, c, d, e, f, g, h,`<br>`i, j, k) virtual void vfunc_##a(); virtual`<br>`void vfunc_##b(); \ virtual void vfunc_##c();`<br>`virtual void vfunc_##d(); virtual void vfunc` |
+| 22 | own | `MS2_LAND_SLOTS` | `0x14123c3a0` | `#define MS2_LAND_SLOTS(a,`<br>`b, c, d, e, f, g, h, i, j, k)`<br>`virtual void vfunc_##a();`<br>`virtual void vfunc_##b();`<br>`\ virtual void vfunc_##c(`<br>`); virtual void vfunc_##d(`<br>`); virtual void vfunc` |
 
 ## Unk_LayerBits
 
@@ -6628,7 +6628,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 20 | own | `vfunc_20` | - | `virtual void vfunc_20()` |
 | 21 | own | `vfunc_21` | - | `virtual void vfunc_21()` |
 | 22 | own | `vfunc_22` | - | `virtual void vfunc_22()` |
-| 23 | own | `vfunc_23` | - | `virtual void vfunc_23(int nId, const char* szName)` |
+| 23 | own | `vfunc_23` | - | `virtual void vfunc_23(int nId, const`<br>`char* szName)` |
 
 ## Unk_LgPlayerState
 

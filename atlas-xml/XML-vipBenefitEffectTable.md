@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `vipBenefitEffectTable.xml` |
 | Source unit | `src/ms2/commonfiles/vipgoods.cpp` |
-| Loader | `LoadBenefitEffects` (0x1408f68b0) in `src/ms2/commonfiles/vipgoods.cpp` |
+| Loader | `LoadBenefitEffects` (0x1408f68b0) in `src/ms2/commonfiles/`<br>`vipgoods.cpp` |
 | Category | common |
 | Attributes | 7 (0 partial) |
 
@@ -19,5 +19,5 @@ Back to [XML Tables Index](XML-Tables-Index).
 | `feature` | `CStringW` | `strFeatureB` |  |  | `FUN_14036e160`<br>0x14036e160 | 1059 |
 | `locale` | `CStringW` | `strLocaleA` |  |  | `FUN_14036e160`<br>0x14036e160 | 1070 |
 | `locale` | `CStringW` | `strLocaleB` |  |  | `FUN_14036e160`<br>0x14036e160 | 1071 |
-| `effectID` | `unsigned int` | `m_nEffectId` |  |  | `LoadBenefitEffects`<br>0x1408f68b0 | 306 |
-| `effectLevel` | `unsigned short` | `m_nEffectLevel` |  |  | `LoadBenefitEffects`<br>0x1408f68b0 | 307 |
+| `effectID` | `unsigned`<br>`int` | `m_nEffectId` |  |  | `LoadBenefitEffects`<br>0x1408f68b0 | 306 |
+| `effectLevel` | `unsigned`<br>`short` | `m_nEffectLevel` |  |  | `LoadBenefitEffects`<br>0x1408f68b0 | 307 |

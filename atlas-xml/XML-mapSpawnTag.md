@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `./data/xml/table/mapSpawnTag.xml` |
 | Source unit | `src/ms2/commonfiles/fielddata.cpp` |
-| Loader | `LoadMapSpawnTag` (0x140373340) in `src/ms2/commonfiles/fielddata.cpp` |
+| Loader | `LoadMapSpawnTag` (0x140373340) in `src/ms2/commonfiles/`<br>`fielddata.cpp` |
 | Category | common |
 | Attributes | 14 (5 partial) |
 

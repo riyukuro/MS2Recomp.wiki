@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `ItemGemProperty_tomb.xml` |
 | Source unit | `src/ms2/commonfiles/itemgempropertytable.cpp` |
-| Loader | `Load` (0x1405abe50) in `src/ms2/commonfiles/itemgempropertytable.cpp` |
+| Loader | `Load` (0x1405abe50) in `src/ms2/commonfiles/`<br>`itemgempropertytable.cpp` |
 | Category | common |
 | Attributes | 12 (0 partial) |
 

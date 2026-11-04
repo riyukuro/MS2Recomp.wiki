@@ -14,10 +14,10 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `texturePath` | `CString` | `m_strTexturePath` |  |  | `vfunc_1` 0x14181d010 | 210 |
-| `nifPath` | `CString` | `m_strNifPath` |  |  | `vfunc_1` 0x14181d010 | 211 |
-| `node1` | `CString` | `m_strNode1` |  |  | `vfunc_1` 0x14181d010 | 212 |
-| `node2` | `CString` | `m_strNode2` |  |  | `vfunc_1` 0x14181d010 | 213 |
-| `length` | `float` | `m_fLength` |  |  | `vfunc_1` 0x14181d010 | 214 |
-| `quality` | `int` | `m_nQuality` |  |  | `vfunc_1` 0x14181d010 | 215 |
-| `sampling` | `int` | `m_nSampling` |  |  | `vfunc_1` 0x14181d010 | 216 |
+| `texturePath` | `CString` | `m_strTexturePath` |  |  | `vfunc_1`<br>0x14181d010 | 210 |
+| `nifPath` | `CString` | `m_strNifPath` |  |  | `vfunc_1`<br>0x14181d010 | 211 |
+| `node1` | `CString` | `m_strNode1` |  |  | `vfunc_1`<br>0x14181d010 | 212 |
+| `node2` | `CString` | `m_strNode2` |  |  | `vfunc_1`<br>0x14181d010 | 213 |
+| `length` | `float` | `m_fLength` |  |  | `vfunc_1`<br>0x14181d010 | 214 |
+| `quality` | `int` | `m_nQuality` |  |  | `vfunc_1`<br>0x14181d010 | 215 |
+| `sampling` | `int` | `m_nSampling` |  |  | `vfunc_1`<br>0x14181d010 | 216 |

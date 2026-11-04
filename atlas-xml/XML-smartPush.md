@@ -21,25 +21,25 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710` 0x14028f710 | 1048 |
+| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710`<br>0x14028f710 | 1048 |
 
 ## Element `ms2 > package`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `content` | `CStringW` | `m_strContent` |  |  | `LoadPackages` 0x140810d30 | 166 |
-| `id` | `int` | `m_nId` |  |  | `LoadPackages` 0x140810d30 | 167 |
-| `duration` | `unsigned` | `m_nDuration` |  |  | `LoadPackages` 0x140810d30 | 168 |
-| `merat` | `__int64` | `m_nMerat` |  |  | `LoadPackages` 0x140810d30 | 169 |
-| `meso` | `__int64` | `m_nMeso` |  |  | `LoadPackages` 0x140810d30 | 170 |
+| `content` | `CStringW` | `m_strContent` |  |  | `LoadPackages`<br>0x140810d30 | 166 |
+| `id` | `int` | `m_nId` |  |  | `LoadPackages`<br>0x140810d30 | 167 |
+| `duration` | `unsigned` | `m_nDuration` |  |  | `LoadPackages`<br>0x140810d30 | 168 |
+| `merat` | `__int64` | `m_nMerat` |  |  | `LoadPackages`<br>0x140810d30 | 169 |
+| `meso` | `__int64` | `m_nMeso` |  |  | `LoadPackages`<br>0x140810d30 | 170 |
 
 ## Element `ms2 > push`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `int` | `m_nId` |  |  | `Load` 0x140810730 | 121 |
-| `content` | `CStringW` | `m_strContent` |  |  | `Load` 0x140810730 | 122 |
-| `actionValue` | `unsigned` | `m_nActionValue` |  |  | `Load` 0x140810730 | 124 |
-| `requireMerat` | `__int64` | `m_nRequireMerat` |  |  | `Load` 0x140810730 | 125 |
-| `imgPath` | `CStringA` | `m_strImgPath` |  |  | `Load` 0x140810730 | 126 |
-| `requireItem` | `CString` | `strItem` |  |  | `Load` 0x140810730 | 128 |
+| `id` | `int` | `m_nId` |  |  | `Load`<br>0x140810730 | 121 |
+| `content` | `CStringW` | `m_strContent` |  |  | `Load`<br>0x140810730 | 122 |
+| `actionValue` | `unsigned` | `m_nActionValue` |  |  | `Load`<br>0x140810730 | 124 |
+| `requireMerat` | `__int64` | `m_nRequireMerat` |  |  | `Load`<br>0x140810730 | 125 |
+| `imgPath` | `CStringA` | `m_strImgPath` |  |  | `Load`<br>0x140810730 | 126 |
+| `requireItem` | `CString` | `strItem` |  |  | `Load`<br>0x140810730 | 128 |

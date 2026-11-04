@@ -14,4 +14,4 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `category` | `CStringA` | `m_strCategory` |  |  | `vfunc_1` 0x1418010a0 | 104 |
+| `category` | `CStringA` | `m_strCategory` |  |  | `vfunc_1`<br>0x1418010a0 | 104 |

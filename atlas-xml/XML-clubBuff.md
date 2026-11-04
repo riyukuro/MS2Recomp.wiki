@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `clubBuff.xml` |
 | Source unit | `src/ms2/commonfiles/clubcommon.cpp` |
-| Loader | `LoadClubBuff` (0x1402113f0) in `src/ms2/commonfiles/clubcommon.cpp` |
+| Loader | `LoadClubBuff` (0x1402113f0) in `src/ms2/commonfiles/`<br>`clubcommon.cpp` |
 | Category | common |
 | Attributes | 3 (0 partial) |
 

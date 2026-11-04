@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `(path passed in)` |
 | Source unit | `src/ms2/client/ms2/guideaction.cpp` |
-| Loader | no single loader; readers: `vfunc_2` (0x141382ea0), `vfunc_2` (0x141383000),<br>`vfunc_2` (0x1413831b0), `vfunc_2` (0x141383910), `vfunc_2` (0x141383cb0) |
+| Loader | no single loader; readers: `vfunc_2` (0x141382ea0), `vfunc_2`<br>(0x141383000), `vfunc_2` (0x1413831b0), `vfunc_2` (0x141383910),<br>`vfunc_2` (0x141383cb0) |
 | Category | client |
 | Attributes | 38 (0 partial) |
 
@@ -22,8 +22,8 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `v` | `int` | `nValue` |  |  | `ReadValueList` 0x141386ab0 | 201 |
-| `v` | `CStringA` | `strValue` |  |  | `ReadValueList` 0x141386b50 | 214 |
+| `v` | `int` | `nValue` |  |  | `ReadValueList`<br>0x141386ab0 | 201 |
+| `v` | `CStringA` | `strValue` |  |  | `ReadValueList`<br>0x141386b50 | 214 |
 
 ## Element `(function parameter / root)`
 
@@ -32,7 +32,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 | `isOn` | `int` | `m_isOn` |  |  | `vfunc_2`<br>0x141382ea0 | 328 |
 | `dialogID` | `unsigned` | `m_dialogID` |  |  | `vfunc_2`<br>0x141383000 | 371 |
 | `dialogName` | `CStringA` | `m_dialogName` |  |  | `vfunc_2`<br>0x141383000 | 372 |
-| `path` | `ATL::CAtlArray<`<br>`CString>` | `m_path` |  |  | `vfunc_2`<br>0x1413831b0 | 416 |
+| `path` | `ATL::`<br>`CAtlArray<`<br>`CString>` | `m_path` |  |  | `vfunc_2`<br>0x1413831b0 | 416 |
 | `dialogName` | `CStringA` | `m_dialogName` |  |  | `vfunc_2`<br>0x141383910 | 554 |
 | `entityId` | `int` | `m_entityId` |  |  | `vfunc_2`<br>0x141383cb0 | 620 |
 | `entityId` | `int` | `m_entityId` |  |  | `vfunc_2`<br>0x141384130 | 705 |
@@ -59,7 +59,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 | `usm` | `CStringA` | `m_usm` |  |  | `vfunc_2`<br>0x141386250 | 1369 |
 | `scriptID` | `unsigned` | `m_scriptID` |  |  | `vfunc_2`<br>0x141386250 | 1370 |
 | `illust` | `CStringA` | `m_illust` |  |  | `vfunc_2`<br>0x141386250 | 1371 |
-| `duration` | `unsigned long` | `m_duration` |  |  | `vfunc_2`<br>0x141386250 | 1372 |
+| `duration` | `unsigned`<br>`long` | `m_duration` |  |  | `vfunc_2`<br>0x141386250 | 1372 |
 | `voice` | `CStringA` | `m_voice` |  |  | `vfunc_2`<br>0x141386250 | 1373 |
 | `sound` | `int` | `m_sound` |  |  | `vfunc_2`<br>0x141386250 | 1374 |
 
@@ -67,11 +67,11 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `scale` | `float` | `cube.m_scale` |  |  | `vfunc_2` 0x1413831b0 | 426 |
+| `scale` | `float` | `cube.m_scale` |  |  | `vfunc_2`<br>0x1413831b0 | 426 |
 
 ## Element `text`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `textId` | `unsigned` | `step.m_textId` |  |  | `vfunc_2` 0x141383cb0 | 624 |
-| `waitTick` | `unsigned` | `step.m_waitTick` |  |  | `vfunc_2` 0x141383cb0 | 625 |
+| `textId` | `unsigned` | `step.m_textId` |  |  | `vfunc_2`<br>0x141383cb0 | 624 |
+| `waitTick` | `unsigned` | `step.m_waitTick` |  |  | `vfunc_2`<br>0x141383cb0 | 625 |

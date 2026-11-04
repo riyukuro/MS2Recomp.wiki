@@ -20,7 +20,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `emotionSkillID` | `int` | `data.m_nEmotionSkillId` |  |  | `LoadXml` 0x140c9fc90 | 192 |
-| `setID` | `int` | `data.m_nSetId` |  |  | `LoadXml` 0x140c9fc90 | 193 |
-| `skillID` | `int` | `data.m_nSkillId` |  |  | `LoadXml` 0x140c9fc90 | 194 |
-| `gender` | `int` | `data.m_nGender` |  |  | `LoadXml` 0x140c9fc90 | 195 |
+| `emotionSkillID` | `int` | `data.m_nEmotionSkillId` |  |  | `LoadXml`<br>0x140c9fc90 | 192 |
+| `setID` | `int` | `data.m_nSetId` |  |  | `LoadXml`<br>0x140c9fc90 | 193 |
+| `skillID` | `int` | `data.m_nSkillId` |  |  | `LoadXml`<br>0x140c9fc90 | 194 |
+| `gender` | `int` | `data.m_nGender` |  |  | `LoadXml`<br>0x140c9fc90 | 195 |

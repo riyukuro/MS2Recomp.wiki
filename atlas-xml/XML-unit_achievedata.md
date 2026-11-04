@@ -21,27 +21,27 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `int` | `m_nId` |  |  | `LoadClient` 0x14015cff0 | 1000 |
-| `noticePercent` | `int` | `m_nNoticePercent` |  |  | `LoadClient` 0x14015cff0 | 1001 |
-| `account` | `int` | `m_nAccount` |  |  | `LoadClient` 0x14015cff0 | 1002 |
-| `feature` | `CStringW` | `m_strFeature` |  |  | `LoadClient` 0x14015cff0 | 1003 |
-| `locale` | `CString` | `m_strLocale` |  |  | `LoadClient` 0x14015cff0 | 1004 |
-| `locking` | `int` | `m_nLocking` |  |  | `LoadClient` 0x14015cff0 | 1005 |
-| `contentsTag` | `CStringA` | `m_strContentsTag` |  |  | `LoadClient` 0x14015cff0 | 1006 |
-| `categoryTag` | `CStringA` | `m_strCategoryTag` |  |  | `LoadClient` 0x14015cff0 | 1007 |
-| `icon` | `CString` | `m_strIcon` | `(empty)` |  | `LoadClient` 0x14015cff0 | 1016 |
+| `id` | `int` | `m_nId` |  |  | `LoadClient`<br>0x14015cff0 | 1000 |
+| `noticePercent` | `int` | `m_nNoticePercent` |  |  | `LoadClient`<br>0x14015cff0 | 1001 |
+| `account` | `int` | `m_nAccount` |  |  | `LoadClient`<br>0x14015cff0 | 1002 |
+| `feature` | `CStringW` | `m_strFeature` |  |  | `LoadClient`<br>0x14015cff0 | 1003 |
+| `locale` | `CString` | `m_strLocale` |  |  | `LoadClient`<br>0x14015cff0 | 1004 |
+| `locking` | `int` | `m_nLocking` |  |  | `LoadClient`<br>0x14015cff0 | 1005 |
+| `contentsTag` | `CStringA` | `m_strContentsTag` |  |  | `LoadClient`<br>0x14015cff0 | 1006 |
+| `categoryTag` | `CStringA` | `m_strCategoryTag` |  |  | `LoadClient`<br>0x14015cff0 | 1007 |
+| `icon` | `CString` | `m_strIcon` | `(empty)` |  | `LoadClient`<br>0x14015cff0 | 1016 |
 
 ## Element `grade`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `value` | `int` | `m_nGrade` |  |  | `LoadClient` 0x14015cff0 | 1021 |
+| `value` | `int` | `m_nGrade` |  |  | `LoadClient`<br>0x14015cff0 | 1021 |
 
 ## Element `grade > reward`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `code` | `unsigned` | `m_reward.m_nCode` |  |  | `LoadClient` 0x14015cff0 | 1036 |
-| `value` | `int` | `m_reward.m_nValue` |  |  | `LoadClient` 0x14015cff0 | 1037 |
-| `subJobLevel` | `int` | `nSubJob` |  |  | `LoadClient` 0x14015cff0 | 1040 |
-| `extra` | `CString` | `strExtra` |  |  | `LoadClient` 0x14015cff0 | 1046 |
+| `code` | `unsigned` | `m_reward.m_nCode` |  |  | `LoadClient`<br>0x14015cff0 | 1036 |
+| `value` | `int` | `m_reward.m_nValue` |  |  | `LoadClient`<br>0x14015cff0 | 1037 |
+| `subJobLevel` | `int` | `nSubJob` |  |  | `LoadClient`<br>0x14015cff0 | 1040 |
+| `extra` | `CString` | `strExtra` |  |  | `LoadClient`<br>0x14015cff0 | 1046 |

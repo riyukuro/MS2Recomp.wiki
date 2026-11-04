@@ -30,15 +30,15 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710` 0x14028f710 | 1048 |
+| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710`<br>0x14028f710 | 1048 |
 
 ## Element `AdditionalEffect`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `CString` | `strIds` | `(empty)` |  | `FUN_140549c00` 0x140549c00 | 1692 |
-| `level` | `CString` | `strLevels` | `(empty)` |  | `FUN_140549c00` 0x140549c00 | 1694 |
-| `dropEffect` | `int` | `dropEffect` |  |  | `FUN_140549c00` 0x140549c00 | 1696 |
+| `id` | `CString` | `strIds` | `(empty)` |  | `FUN_140549c00`<br>0x140549c00 | 1692 |
+| `level` | `CString` | `strLevels` | `(empty)` |  | `FUN_140549c00`<br>0x140549c00 | 1694 |
+| `dropEffect` | `int` | `dropEffect` |  |  | `FUN_140549c00`<br>0x140549c00 | 1696 |
 
 ## Element `PCBang`
 
@@ -50,22 +50,22 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `originID` | `int` | `originID` |  |  | `Load` 0x14053b830 | 334 |
-| `stringTag` | `CString` | `strStringTag` |  |  | `Load` 0x14053b830 | 336 |
+| `originID` | `int` | `originID` |  |  | `Load`<br>0x14053b830 | 334 |
+| `stringTag` | `CString` | `strStringTag` |  |  | `Load`<br>0x14053b830 | 336 |
 
 ## Element `environment`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `feature` | `CStringW` | `strFeature` |  |  | `FUN_14028f8d0` 0x14028f8d0 | 1070 |
-| `locale` | `CString` | `strLocale` |  |  | `FUN_14028f8d0` 0x14028f8d0 | 1071 |
+| `feature` | `CStringW` | `strFeature` |  |  | `FUN_14028f8d0`<br>0x14028f8d0 | 1070 |
+| `locale` | `CString` | `strLocale` |  |  | `FUN_14028f8d0`<br>0x14028f8d0 | 1071 |
 
 ## Element `material`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `ui` | `int` | `unknown0` |  |  | `FUN_1405473c0` 0x1405473c0 | 1091 |
-| `attack` | `int` | `attack` |  |  | `FUN_1405473c0` 0x1405473c0 | 1092 |
+| `ui` | `int` | `unknown0` |  |  | `FUN_1405473c0`<br>0x1405473c0 | 1091 |
+| `attack` | `int` | `attack` |  |  | `FUN_1405473c0`<br>0x1405473c0 | 1092 |
 
 ## Element `ms2 > $strBeauty`
 
@@ -83,16 +83,16 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `unsigned int` | `nId` |  |  | `LoadItemDataFile` 0x140558260 | 762 |
+| `id` | `unsigned int` | `nId` |  |  | `LoadItemDataFile`<br>0x140558260 | 762 |
 
 ## Element `option`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `constantID` | `int` | `constantID` |  |  | `Load` 0x14053b830 | 367 |
-| `randomID` | `int` | `randomID` |  |  | `Load` 0x14053b830 | 368 |
-| `optionLevel` | `int` | `optionLevel` |  |  | `Load` 0x14053b830 | 369 |
-| `optionLevelFactor` | `int` | `optionLevelFactor` |  |  | `Load` 0x14053b830 | 370 |
+| `constantID` | `int` | `constantID` |  |  | `Load`<br>0x14053b830 | 367 |
+| `randomID` | `int` | `randomID` |  |  | `Load`<br>0x14053b830 | 368 |
+| `optionLevel` | `int` | `optionLevel` |  |  | `Load`<br>0x14053b830 | 369 |
+| `optionLevelFactor` | `int` | `optionLevelFactor` |  |  | `Load`<br>0x14053b830 | 370 |
 
 ## Element `property`
 
@@ -106,4 +106,4 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `itemPreset` | `int` | `itemPreset` |  |  | `Load` 0x14053b830 | 363 |
+| `itemPreset` | `int` | `itemPreset` |  |  | `Load`<br>0x14053b830 | 363 |

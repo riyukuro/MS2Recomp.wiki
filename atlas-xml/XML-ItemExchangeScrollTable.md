@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `ItemExchangeScrollTable.xml` |
 | Source unit | `src/ms2/commonfiles/itemexchangescrolltable.cpp` |
-| Loader | `Load` (0x1405951f0) in `src/ms2/commonfiles/itemexchangescrolltable.cpp` |
+| Loader | `Load` (0x1405951f0) in `src/ms2/commonfiles/`<br>`itemexchangescrolltable.cpp` |
 | Category | common |
 | Attributes | 12 (0 partial) |
 
@@ -25,29 +25,29 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710` 0x14028f710 | 1048 |
+| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710`<br>0x14028f710 | 1048 |
 
 ## Element `ms2 > exchange`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `int` | `nId` |  |  | `Load` 0x1405951f0 | 105 |
-| `maxGrade` | `int` | `m_nMaxGrade` |  |  | `Load` 0x1405951f0 | 109 |
-| `tradableCountDeduction` | `int` | `m_nTradableCountDeduction` |  |  | `Load` 0x1405951f0 | 110 |
+| `id` | `int` | `nId` |  |  | `Load`<br>0x1405951f0 | 105 |
+| `maxGrade` | `int` | `m_nMaxGrade` |  |  | `Load`<br>0x1405951f0 | 109 |
+| `tradableCountDeduction` | `int` | `m_nTradableCountDeduction` |  |  | `Load`<br>0x1405951f0 | 110 |
 
 ## Element `ms2 > exchange > exchange`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `int` | `m_exchange.m_nId` |  |  | `Load` 0x1405951f0 | 121 |
-| `count` | `int` | `m_exchange.m_nCount` |  |  | `Load` 0x1405951f0 | 123 |
+| `id` | `int` | `m_exchange.m_nId` |  |  | `Load`<br>0x1405951f0 | 121 |
+| `count` | `int` | `m_exchange.m_nCount` |  |  | `Load`<br>0x1405951f0 | 123 |
 
 ## Element `ms2 > exchange > receipe`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `int` | `m_receipe.m_nId` |  |  | `Load` 0x1405951f0 | 114 |
-| `count` | `int` | `m_receipe.m_nCount` |  |  | `Load` 0x1405951f0 | 116 |
+| `id` | `int` | `m_receipe.m_nId` |  |  | `Load`<br>0x1405951f0 | 114 |
+| `count` | `int` | `m_receipe.m_nCount` |  |  | `Load`<br>0x1405951f0 | 116 |
 
 ## Element `ms2 > exchange > require`
 
@@ -65,5 +65,5 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `int` | `m_requireEquip.m_nId` |  |  | `Load` 0x1405951f0 | 128 |
-| `count` | `int` | `m_requireEquip.m_nCount` |  |  | `Load` 0x1405951f0 | 130 |
+| `id` | `int` | `m_requireEquip.m_nId` |  |  | `Load`<br>0x1405951f0 | 128 |
+| `count` | `int` | `m_requireEquip.m_nCount` |  |  | `Load`<br>0x1405951f0 | 130 |

@@ -14,9 +14,9 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `gender` | `int` | `gender` |  |  | `Load` 0x140314350 | 38 |
-| `sequence` | `CString` | `sequence` |  |  | `Load` 0x140314350 | 39 |
-| `targetnode` | `CString` | `targetnode` |  |  | `Load` 0x140314350 | 40 |
-| `worldmode` | `bool` | `worldmode` |  |  | `Load` 0x140314350 | 41 |
-| `worldlerp` | `bool` | `worldlerp` |  |  | `Load` 0x140314350 | 42 |
-| `step` | `float` | `step` |  |  | `Load` 0x140314350 | 43 |
+| `gender` | `int` | `gender` |  |  | `Load`<br>0x140314350 | 38 |
+| `sequence` | `CString` | `sequence` |  |  | `Load`<br>0x140314350 | 39 |
+| `targetnode` | `CString` | `targetnode` |  |  | `Load`<br>0x140314350 | 40 |
+| `worldmode` | `bool` | `worldmode` |  |  | `Load`<br>0x140314350 | 41 |
+| `worldlerp` | `bool` | `worldlerp` |  |  | `Load`<br>0x140314350 | 42 |
+| `step` | `float` | `step` |  |  | `Load`<br>0x140314350 | 43 |

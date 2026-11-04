@@ -14,6 +14,6 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `texturePath` | `ATL::CAtlArray<`<br>`CString>` | `m_arrTexturePath` |  |  | `vfunc_1`<br>0x140a0c3a0 | 91 |
+| `texturePath` | `ATL::`<br>`CAtlArray<`<br>`CString>` | `m_arrTexturePath` |  |  | `vfunc_1`<br>0x140a0c3a0 | 91 |
 | `width` | `float` | `m_fWidth` |  |  | `vfunc_1`<br>0x140a0c3a0 | 94 |
 | `quality` | `int` | `m_nQuality` |  |  | `vfunc_1`<br>0x140a0c3a0 | 95 |

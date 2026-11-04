@@ -14,5 +14,5 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `type` | `CStringA` | `strType` |  |  | `LoadXml` 0x140269d30 | 47 |
-| `amount` | `__int64` | `m_amount` |  |  | `LoadXml` 0x140269d30 | 48 |
+| `type` | `CStringA` | `strType` |  |  | `LoadXml`<br>0x140269d30 | 47 |
+| `amount` | `__int64` | `m_amount` |  |  | `LoadXml`<br>0x140269d30 | 48 |

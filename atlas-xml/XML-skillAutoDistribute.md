@@ -40,5 +40,5 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `unsigned` | `nId` |  |  | `LoadAutoDistribute` 0x140eccf50 | 1924 |
-| `point` | `unsigned` | `nPoint` |  |  | `LoadAutoDistribute` 0x140eccf50 | 1925 |
+| `id` | `unsigned` | `nId` |  |  | `LoadAutoDistribute`<br>0x140eccf50 | 1924 |
+| `point` | `unsigned` | `nPoint` |  |  | `LoadAutoDistribute`<br>0x140eccf50 | 1925 |

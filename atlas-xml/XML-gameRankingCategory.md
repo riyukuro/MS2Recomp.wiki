@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `gameRankingCategory.xml` |
 | Source unit | `src/ms2/client/ms2/uigamerankingdialog.cpp` |
-| Loader | `LoadGameRankingCategory` (0x140e2e1d0) in `src/ms2/client/ms2/`<br>`uigamerankingdialog.cpp` |
+| Loader | `LoadGameRankingCategory` (0x140e2e1d0) in `src/ms2/client/`<br>`ms2/uigamerankingdialog.cpp` |
 | Category | client |
 | Attributes | 8 (0 partial) |
 
@@ -21,7 +21,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710` 0x14028f710 | 1048 |
+| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710`<br>0x14028f710 | 1048 |
 
 ## Element `ms2 > gameRankingCategory`
 
@@ -36,6 +36,6 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `CString` | `strId` |  |  | `FUN_141813f10` 0x141813f10 | 1069 |
-| `name` | `CStringW` | `strText` |  |  | `FUN_141813f10` 0x141813f10 | 1070 |
-| `id` | `int` | `nId` |  |  | `FUN_141814310` 0x141814310 | 1105 |
+| `id` | `CString` | `strId` |  |  | `FUN_141813f10`<br>0x141813f10 | 1069 |
+| `name` | `CStringW` | `strText` |  |  | `FUN_141813f10`<br>0x141813f10 | 1070 |
+| `id` | `int` | `nId` |  |  | `FUN_141814310`<br>0x141814310 | 1105 |

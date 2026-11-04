@@ -14,4 +14,4 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `lev` | `int` | `nLevel` |  |  | `LoadUserStats` 0x14082eb80 | 233 |
+| `lev` | `int` | `nLevel` |  |  | `LoadUserStats`<br>0x14082eb80 | 233 |

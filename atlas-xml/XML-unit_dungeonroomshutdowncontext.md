@@ -20,4 +20,4 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `unsigned` | `nId` |  |  | `FUN_140343eb0` 0x140343eb0 | 61 |
+| `id` | `unsigned` | `nId` |  |  | `FUN_140343eb0`<br>0x140343eb0 | 61 |

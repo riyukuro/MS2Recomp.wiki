@@ -21,23 +21,23 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710` 0x14028f710 | 1048 |
+| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710`<br>0x14028f710 | 1048 |
 
 ## Element `ms2 > chatCommand`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `?` | `stringId` |  |  | `Load` 0x141362920 | 744 |
-| `function` | `ItemFunction` | `function` |  |  | `Load` 0x141362920 | 751 |
-| `stringOrder` | `int` | `order` |  |  | `Load` 0x141362920 | 759 |
-| `stringSuffix` | `CStringW` | `suffix` |  |  | `Load` 0x141362920 | 762 |
+| `id` | `?` | `stringId` |  |  | `Load`<br>0x141362920 | 744 |
+| `function` | `ItemFunction` | `function` |  |  | `Load`<br>0x141362920 | 751 |
+| `stringOrder` | `int` | `order` |  |  | `Load`<br>0x141362920 | 759 |
+| `stringSuffix` | `CStringW` | `suffix` |  |  | `Load`<br>0x141362920 | 762 |
 
 ## Element `ms2 > key`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `CString` | `strId` |  |  | `FUN_141813f10` 0x141813f10 | 1069 |
-| `name` | `CStringW` | `strText` |  |  | `FUN_141813f10` 0x141813f10 | 1070 |
-| `id` | `int` | `nId` |  |  | `FUN_141814310` 0x141814310 | 1105 |
+| `id` | `CString` | `strId` |  |  | `FUN_141813f10`<br>0x141813f10 | 1069 |
+| `name` | `CStringW` | `strText` |  |  | `FUN_141813f10`<br>0x141813f10 | 1070 |
+| `id` | `int` | `nId` |  |  | `FUN_141814310`<br>0x141814310 | 1105 |
 
 > 1 attribute(s) on this page have an unresolved C++ type (`?`). They are still listed with their XML name and output field.

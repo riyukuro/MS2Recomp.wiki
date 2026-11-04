@@ -14,4 +14,4 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `minimize` | `bool` | `bMinimize` |  |  | `FUN_140e01f10` 0x140e01f10 | 871 |
+| `minimize` | `bool` | `bMinimize` |  |  | `FUN_140e01f10`<br>0x140e01f10 | 871 |

@@ -17,4 +17,4 @@ Back to [XML Tables Index](XML-Tables-Index).
 | `id` | `int` | `m_nId` |  |  | `Load`<br>0x1407ad2f0 | 42 |
 | `showEffectIfItsSetItemMotion` | `bool` | `m_bShowEffect` |  |  | `Load`<br>0x1407ad2f0 | 43 |
 | `isDisableTooltip` | `bool` | `m_bDisableTooltip` |  |  | `Load`<br>0x1407ad2f0 | 44 |
-| `itemIDs` | `ATL::CAtlArray<`<br>`MS2Ptr<CItem> >` | `m_items` |  |  | `Load`<br>0x1407ad2f0 | 45 |
+| `itemIDs` | `ATL::`<br>`CAtlArray<`<br>`MS2Ptr<`<br>`CItem> >` | `m_items` |  |  | `Load`<br>0x1407ad2f0 | 45 |

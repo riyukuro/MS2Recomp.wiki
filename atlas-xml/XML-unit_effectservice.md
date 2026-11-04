@@ -19,7 +19,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 | `lodSkipLevel` | `int` | `m_nLodSkipLevel` |  |  | `vfunc_1`<br>0x1411a0290 | 655 |
 | `loop` | `bool` | `m_b30` |  |  | `vfunc_1`<br>0x1411a0290 | 656 |
 | `gender` | `int` | `m_nGender` |  |  | `vfunc_1`<br>0x1411a0290 | 657 |
-| `jobCode` | `unsigned int` | `m_nJobCode` |  |  | `vfunc_1`<br>0x1411a0290 | 658 |
+| `jobCode` | `unsigned`<br>`int` | `m_nJobCode` |  |  | `vfunc_1`<br>0x1411a0290 | 658 |
 | `offSkip` | `bool` | `m_bOffSkip` |  |  | `vfunc_1`<br>0x1411a0290 | 659 |
 | `onlyCasterMyPC` | `bool` | `m_bOnlyCasterMyPC` |  |  | `vfunc_1`<br>0x1411a0290 | 660 |
 | `onlyTargetMyPC` | `bool` | `m_bOnlyTargetMyPC` |  |  | `vfunc_1`<br>0x1411a0290 | 661 |

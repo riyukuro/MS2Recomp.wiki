@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `./Data/Xml/MapXblock/%s.xml` |
 | Source unit | `src/ms2/client/ms2/fielddatacli.cpp` |
-| Loader | `LoadXBlock` (0x140a56690) in `src/ms2/client/ms2/fielddatacli.cpp` |
+| Loader | `LoadXBlock` (0x140a56690) in `src/ms2/client/ms2/`<br>`fielddatacli.cpp` |
 | Category | client |
 | Attributes | 21 (0 partial) |
 
@@ -26,7 +26,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `zoomfactor` | `float` | `m_fZoomFactor` |  |  | `FUN_140a55df0` 0x140a55df0 | 382 |
+| `zoomfactor` | `float` | `m_fZoomFactor` |  |  | `FUN_140a55df0`<br>0x140a55df0 | 382 |
 
 ## Element `frustum`
 
@@ -52,14 +52,14 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `bgDay` | `CString` | `m_strBgDay` |  |  | `LoadXBlock` 0x140a56690 | 429 |
+| `bgDay` | `CString` | `m_strBgDay` |  |  | `LoadXBlock`<br>0x140a56690 | 429 |
 
 ## Element `ms2 > fog`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `near` | `float` | `m_fFogNear` |  |  | `LoadXBlock` 0x140a56690 | 407 |
-| `far` | `float` | `m_fFogFar` |  |  | `LoadXBlock` 0x140a56690 | 408 |
+| `near` | `float` | `m_fFogNear` |  |  | `LoadXBlock`<br>0x140a56690 | 407 |
+| `far` | `float` | `m_fFogFar` |  |  | `LoadXBlock`<br>0x140a56690 | 408 |
 
 ## Element `ms2 > heightfog`
 

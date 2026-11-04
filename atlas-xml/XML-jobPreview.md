@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `jobPreview.xml` |
 | Source unit | `src/ms2/client/ms2/uijobchangedialog.cpp` |
-| Loader | `LoadJobPreview` (0x1419db630) in `src/ms2/client/ms2/uijobchangedialog.cpp` |
+| Loader | `LoadJobPreview` (0x1419db630) in `src/ms2/client/ms2/`<br>`uijobchangedialog.cpp` |
 | Category | client |
 | Attributes | 4 (0 partial) |
 
@@ -21,12 +21,12 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `code` | `int` | `nJob` |  |  | `LoadJobPreview` 0x1419db630 | 223 |
-| `difficulty` | `int` | `nDifficulty` |  |  | `LoadJobPreview` 0x1419db630 | 224 |
+| `code` | `int` | `nJob` |  |  | `LoadJobPreview`<br>0x1419db630 | 223 |
+| `difficulty` | `int` | `nDifficulty` |  |  | `LoadJobPreview`<br>0x1419db630 | 224 |
 
 ## Element `ms2 > job > skill`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `int` | `nSkill` |  |  | `LoadJobPreview` 0x1419db630 | 232 |
-| `level` | `int` | `nLevel` |  |  | `LoadJobPreview` 0x1419db630 | 233 |
+| `id` | `int` | `nSkill` |  |  | `LoadJobPreview`<br>0x1419db630 | 232 |
+| `level` | `int` | `nLevel` |  |  | `LoadJobPreview`<br>0x1419db630 | 233 |

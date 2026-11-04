@@ -20,12 +20,12 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `target` | `CString` | `m_strNodeName` |  |  | `FUN_141851db0` 0x141851db0 | 84 |
+| `target` | `CString` | `m_strNodeName` |  |  | `FUN_141851db0`<br>0x141851db0 | 84 |
 
 ## Element `weight`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `value` | `float` | `fValue` |  |  | `FUN_141851db0` 0x141851db0 | 91 |
-| `delay` | `int` | `nDelay` |  |  | `FUN_141851db0` 0x141851db0 | 94 |
-| `loop` | `int` | `nLoop` |  |  | `FUN_141851db0` 0x141851db0 | 97 |
+| `value` | `float` | `fValue` |  |  | `FUN_141851db0`<br>0x141851db0 | 91 |
+| `delay` | `int` | `nDelay` |  |  | `FUN_141851db0`<br>0x141851db0 | 94 |
+| `loop` | `int` | `nLoop` |  |  | `FUN_141851db0`<br>0x141851db0 | 97 |

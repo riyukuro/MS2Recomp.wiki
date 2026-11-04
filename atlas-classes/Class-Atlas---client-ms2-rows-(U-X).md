@@ -286,8 +286,8 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [Unk_InventoryPlayer](Class-Atlas---client-ms2-%28U%29-15#unk_inventoryplayer) | - | MyPC | source |
 | [Unk_InventorySkillLevel](Class-Atlas---client-ms2-%28U%29-15#unk_inventoryskilllevel) | - | CPtred | source |
 | [Unk_InventorySkillRequest](Class-Atlas---client-ms2-%28U%29-15#unk_inventoryskillrequest) | 0x48 (pin) | - | source |
-| [Unk_InventoryStackIdentity](Class-Atlas---client-ms2-%28U%29-15#unk_inventorystackidentity) | 0x38 (pin) | - | source |
-| [Unk_InventoryUnequipPacket](Class-Atlas---client-ms2-%28U%29-15#unk_inventoryunequippacket) | 0x8 (pin) | - | source |
+| [Unk_<br>InventoryStackIdentity](Class-Atlas---client-ms2-%28U%29-15#unk_inventorystackidentity) | 0x38 (pin) | - | source |
+| [Unk_<br>InventoryUnequipPacket](Class-Atlas---client-ms2-%28U%29-15#unk_inventoryunequippacket) | 0x8 (pin) | - | source |
 | [Unk_InventoryUsePacket](Class-Atlas---client-ms2-%28U%29-15#unk_inventoryusepacket) | 0x10 (pin) | - | source |
 | [Unk_InvExpandLabel](Class-Atlas---client-ms2-%28U%29-15#unk_invexpandlabel) | - | ASUIComponent | source |
 | [Unk_InvGroupEntry](Class-Atlas---client-ms2-%28U%29-15#unk_invgroupentry) | 0x28 (pin) | - | source |
@@ -1053,7 +1053,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [Unk_PsdChatWindow](Class-Atlas---client-ms2-%28U%29-17#unk_psdchatwindow) | - | - | source |
 | [Unk_PsdConfig](Class-Atlas---client-ms2-%28U%29-17#unk_psdconfig) | - | - | source |
 | [Unk_PsdKeyBase](Class-Atlas---client-ms2-%28U%29-17#unk_psdkeybase) | - | - | source |
-| [Unk_PsdKeyEvent](Class-Atlas---client-ms2-%28U%29-17#unk_psdkeyevent) | - | Unk_PsdKeyBase, Unk_PsdKeyState | source |
+| [Unk_PsdKeyEvent](Class-Atlas---client-ms2-%28U%29-17#unk_psdkeyevent) | - | Unk_PsdKeyBase,<br>Unk_PsdKeyState | source |
 | [Unk_PsdKeys](Class-Atlas---client-ms2-%28U%29-17#unk_psdkeys) | - | CInputKeyHandler | source |
 | [Unk_PsdKeyState](Class-Atlas---client-ms2-%28U%29-17#unk_psdkeystate) | - | - | source |
 | [Unk_PsKeys](Class-Atlas---client-ms2-%28U%29-17#unk_pskeys) | - | CInputKeyHandler | source |
@@ -1117,7 +1117,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [Unk_QuestDebugAccess](Class-Atlas---client-ms2-%28U%29-17#unk_questdebugaccess) | - | CInputKeyHandler | source |
 | [Unk_QuestDebugGlobal](Class-Atlas---client-ms2-%28U%29-17#unk_questdebugglobal) | - | - | source |
 | [Unk_QuestDebugHandle](Class-Atlas---client-ms2-%28U%29-17#unk_questdebughandle) | - | - | source |
-| [Unk_QuestDebugMap](Class-Atlas---client-ms2-%28U%29-17#unk_questdebugmap) | - | ATL::CAtlMap<CString, CString,<br>ATL::CStringElementTraitsI<CString>> | source |
+| [Unk_QuestDebugMap](Class-Atlas---client-ms2-%28U%29-17#unk_questdebugmap) | - | ATL::CAtlMap<CString,<br>CString,<br>ATL::CStringElementTraitsI<CString>> | source |
 | [Unk_QuestDebugSort](Class-Atlas---client-ms2-%28U%29-17#unk_questdebugsort) | - | - | source |
 | [Unk_QuestItemLink](Class-Atlas---client-ms2-%28U%29-17#unk_questitemlink) | 0xc (pin) | - | source |
 | [Unk_QuestSkill](Class-Atlas---client-ms2-%28U%29-17#unk_questskill) | - | CPtred | source |
@@ -1158,14 +1158,14 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [Unk_ReObj](Class-Atlas---client-ms2-%28U%29-17#unk_reobj) | - | ASObj | source |
 | [Unk_ReportBlindManager](Class-Atlas---client-ms2-%28U%29-17#unk_reportblindmanager) | - | BlindManager | source |
 | [Unk_ReportDelegateImpl](Class-Atlas---client-ms2-%28U%29-17#unk_reportdelegateimpl) | - | Unk_ReportDelegateImplBase | source |
-| [Unk_ReportDelegateImplBase](Class-Atlas---client-ms2-%28U%29-17#unk_reportdelegateimplbase) | - | - | source |
+| [Unk_<br>ReportDelegateImplBase](Class-Atlas---client-ms2-%28U%29-17#unk_reportdelegateimplbase) | - | - | source |
 | [Unk_ReportDialogAccess](Class-Atlas---client-ms2-%28U%29-17#unk_reportdialogaccess) | - | UIDialog | source |
 | [Unk_ReportId](Class-Atlas---client-ms2-%28U%29-17#unk_reportid) | 0x10 (pin) | - | source |
 | [Unk_ReportOwner](Class-Atlas---client-ms2-%28U%29-17#unk_reportowner) | - | - | source |
 | [Unk_ReportScript](Class-Atlas---client-ms2-%28U%29-17#unk_reportscript) | - | CPtred | source |
 | [Unk_ReportTarget](Class-Atlas---client-ms2-%28U%29-17#unk_reporttarget) | 0x10 (comment) | - | source |
 | [Unk_ReservationDialogView](Class-Atlas---client-ms2-%28U%29-17#unk_reservationdialogview) | - | UIDialog | source |
-| [Unk_ReservationDialogView2](Class-Atlas---client-ms2-%28U%29-17#unk_reservationdialogview2) | - | UIDialog | source |
+| [Unk_<br>ReservationDialogView2](Class-Atlas---client-ms2-%28U%29-17#unk_reservationdialogview2) | - | UIDialog | source |
 | [Unk_ResourceMgr](Class-Atlas---client-ms2-%28U%29-17#unk_resourcemgr) | - | CNifLoadingService | source |
 | [Unk_RevConsts](Class-Atlas---client-ms2-%28U%29-17#unk_revconsts) | - | - | source |
 | [Unk_RevEntity](Class-Atlas---client-ms2-%28U%29-17#unk_reventity) | - | ASGameEntity | source |
@@ -1200,7 +1200,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [Unk_RNAchieve](Class-Atlas---client-ms2-%28U%29-17#unk_rnachieve) | - | CAchieve | source |
 | [Unk_RNConfig](Class-Atlas---client-ms2-%28U%29-17#unk_rnconfig) | - | - | source |
 | [Unk_RNNotice](Class-Atlas---client-ms2-%28U%29-17#unk_rnnotice) | - | - | source |
-| [Unk_RoomPacket](Class-Atlas---client-ms2-%28U%29-17#unk_roompacket) | 0x10 (pin) | Unk_RoomPacketPrefix, Unk_OSInput | source |
+| [Unk_RoomPacket](Class-Atlas---client-ms2-%28U%29-17#unk_roompacket) | 0x10 (pin) | Unk_RoomPacketPrefix,<br>Unk_OSInput | source |
 | [Unk_RoomPacketPrefix](Class-Atlas---client-ms2-%28U%29-17#unk_roompacketprefix) | - | - | source |
 | [Unk_RoomPtr](Class-Atlas---client-ms2-%28U%29-17#unk_roomptr) | - | - | source |
 | [Unk_RouletteSpin](Class-Atlas---client-ms2-%28U%29-17#unk_roulettespin) | 0x10 (pin) | - | source |
@@ -1337,7 +1337,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [Unk_SlScript](Class-Atlas---client-ms2-%28U%29-17#unk_slscript) | - | AScript | source |
 | [Unk_SlUIMgr](Class-Atlas---client-ms2-%28U%29-17#unk_sluimgr) | - | CUIService | source |
 | [Unk_SmallObjectAllocator](Class-Atlas---client-ms2-%28U%29-17#unk_smallobjectallocator) | - | - | source |
-| [Unk_SmallObjectAllocatorRef](Class-Atlas---client-ms2-%28U%29-17#unk_smallobjectallocatorref) | - | - | source |
+| [Unk_<br>SmallObjectAllocatorRef](Class-Atlas---client-ms2-%28U%29-17#unk_smallobjectallocatorref) | - | - | source |
 | [Unk_SMBlk180](Class-Atlas---client-ms2-%28U%29-17#unk_smblk180) | - | - | source |
 | [Unk_SmBody](Class-Atlas---client-ms2-%28U%29-17#unk_smbody) | - | - | source |
 | [Unk_SMClassDef](Class-Atlas---client-ms2-%28U%29-17#unk_smclassdef) | - | - | source |
@@ -1541,8 +1541,8 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [Unk_T14IBase](Class-Atlas---client-ms2-%28U%29-18#unk_t14ibase) | - | - | source |
 | [Unk_T14ISystemService](Class-Atlas---client-ms2-%28U%29-18#unk_t14isystemservice) | - | Unk_T14IBase | source |
 | [Unk_T14Service](Class-Atlas---client-ms2-%28U%29-18#unk_t14service) | - | Unk_T14ISystemService | source |
-| [Unk_TableExporter::_NpcInfo](Class-Atlas---client-ms2-%28U%29-18#unk_tableexporter_npcinfo) | - | - | source |
-| [Unk_TableExporter::PortalInfo](Class-Atlas---client-ms2-%28U%29-18#unk_tableexporterportalinfo) | - | - | source |
+| [Unk_TableExporter::_<br>NpcInfo](Class-Atlas---client-ms2-%28U%29-18#unk_tableexporter_npcinfo) | - | - | source |
+| [Unk_<br>TableExporter::PortalInfo](Class-Atlas---client-ms2-%28U%29-18#unk_tableexporterportalinfo) | - | - | source |
 | [Unk_TalkNpcData](Class-Atlas---client-ms2-%28U%29-18#unk_talknpcdata) | - | - | source |
 | [Unk_TalkUi](Class-Atlas---client-ms2-%28U%29-18#unk_talkui) | - | - | source |
 | [Unk_TamingActor](Class-Atlas---client-ms2-%28U%29-18#unk_tamingactor) | - | PCBase | source |
@@ -1758,7 +1758,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [Unk_VibrateEffectFactory](Class-Atlas---client-ms2-%28U%29-18#unk_vibrateeffectfactory) | - | - | source |
 | [Unk_VibXform](Class-Atlas---client-ms2-%28U%29-18#unk_vibxform) | 0x34 (pin) | - | source |
 | [Unk_VibZone](Class-Atlas---client-ms2-%28U%29-18#unk_vibzone) | - | - | source |
-| [Unk_VibZoneMap](Class-Atlas---client-ms2-%28U%29-18#unk_vibzonemap) | - | ATL::CRBMap<CString, CString> | source |
+| [Unk_VibZoneMap](Class-Atlas---client-ms2-%28U%29-18#unk_vibzonemap) | - | ATL::CRBMap<CString,<br>CString> | source |
 | [Unk_VtmActor](Class-Atlas---client-ms2-%28U%29-18#unk_vtmactor) | - | Unk_VtmSlots16 | source |
 | [Unk_VtmCaches](Class-Atlas---client-ms2-%28U%29-18#unk_vtmcaches) | - | - | source |
 | [Unk_VtmCameraMgr](Class-Atlas---client-ms2-%28U%29-18#unk_vtmcameramgr) | - | CameraMgr | source |
@@ -2049,7 +2049,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [Unk_WsI_Iter](Class-Atlas---client-ms2-%28U-X%29#unk_wsi_iter) | - | - | source |
 | [Unk_WsI_NodePtr](Class-Atlas---client-ms2-%28U-X%29#unk_wsi_nodeptr) | - | - | source |
 | [Unk_WsI_Visible](Class-Atlas---client-ms2-%28U-X%29#unk_wsi_visible) | - | Unk_WsV1d8 | source |
-| [Unk_WsK_InteractDisplayImage](Class-Atlas---client-ms2-%28U-X%29#unk_wsk_interactdisplayimage) | - | Unk_WsB_Prop | source |
+| [Unk_WsK_<br>InteractDisplayImage](Class-Atlas---client-ms2-%28U-X%29#unk_wsk_interactdisplayimage) | - | Unk_WsB_Prop | source |
 | [Unk_WsK_LockGuard](Class-Atlas---client-ms2-%28U-X%29#unk_wsk_lockguard) | - | - | source |
 | [Unk_WsK_Rank](Class-Atlas---client-ms2-%28U-X%29#unk_wsk_rank) | - | CPtred | source |
 | [Unk_WsK_Utf8](Class-Atlas---client-ms2-%28U-X%29#unk_wsk_utf8) | - | efd::utf8string | source |
@@ -2146,7 +2146,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [Unk_WsV980](Class-Atlas---client-ms2-%28U-X%29#unk_wsv980) | - | - | source |
 | [Unk_WsV990](Class-Atlas---client-ms2-%28U-X%29#unk_wsv990) | - | - | source |
 | [Unk_WsV9a0](Class-Atlas---client-ms2-%28U-X%29#unk_wsv9a0) | - | - | source |
-| [Unk_WsVa00](Class-Atlas---client-ms2-%28U-X%29#unk_wsva00) | - | std::pair<CStringA, CStringW> | source |
+| [Unk_WsVa00](Class-Atlas---client-ms2-%28U-X%29#unk_wsva00) | - | std::pair<CStringA,<br>CStringW> | source |
 | [Unk_WsVa18](Class-Atlas---client-ms2-%28U-X%29#unk_wsva18) | - | std::pair<CStringA,<br>MS2Ptr<Unk_WsK_Rank> > | source |
 | [Unk_WsVab0](Class-Atlas---client-ms2-%28U-X%29#unk_wsvab0) | - | - | source |
 | [Unk_WsVac0](Class-Atlas---client-ms2-%28U-X%29#unk_wsvac0) | - | - | source |

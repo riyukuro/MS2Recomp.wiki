@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `(path passed in)` |
 | Source unit | `src/ms2/client/ms2/soundeventmgr.cpp` |
-| Loader | no single loader; readers: `vfunc_1` (0x141775af0), `FUN_141776330` (0x141776330),<br>`FUN_1417764c0` (0x1417764c0) |
+| Loader | no single loader; readers: `vfunc_1` (0x141775af0), `FUN_141776330`<br>(0x141776330), `FUN_1417764c0` (0x1417764c0) |
 | Category | client |
 | Attributes | 12 (0 partial) |
 
