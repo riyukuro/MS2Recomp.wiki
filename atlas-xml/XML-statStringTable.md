@@ -1,0 +1,23 @@
+# XML table `statStringTable.xml`
+
+Back to [[XML Tables Index]].
+
+| | |
+|---|---|
+| Data file | `statStringTable.xml` |
+| Source unit | `src/ms2/commonfiles/stat.cpp` |
+| Loader | `LoadStatDefinitions` (0x14082e7b0) in `src/ms2/commonfiles/stat.cpp` |
+| Category | common |
+| Attributes | 7 (0 partial) |
+
+## Element `(function parameter / root)`
+
+| Attribute | C++ type | Field | Default | Enum | Reader | Line |
+|---|---|---|---|---|---|---:|
+| `id` | `int` | `nId` |  |  | `LoadStatNames` 0x14082e5b0 | 165 |
+| `name` | `CStringW` | `strName` |  |  | `LoadStatNames` 0x14082e5b0 | 166 |
+| `id` | `int` | `nId` |  |  | `LoadStatDefinitions` 0x14082e7b0 | 193 |
+| `option` | `CStringA` | `strOption` |  |  | `LoadStatDefinitions` 0x14082e7b0 | 194 |
+| `valueType` | `int` | `nValueType` |  |  | `LoadStatDefinitions` 0x14082e7b0 | 195 |
+| `commonStringID` | `int` | `nCommonId` |  |  | `LoadStatDefinitions` 0x14082e7b0 | 196 |
+| `valueStringID` | `int` | `nValueId` |  |  | `LoadStatDefinitions` 0x14082e7b0 | 197 |

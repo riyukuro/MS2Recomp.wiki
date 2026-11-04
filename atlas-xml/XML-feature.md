@@ -1,0 +1,17 @@
+# XML table `feature.xml`
+
+Back to [[XML Tables Index]].
+
+| | |
+|---|---|
+| Data file | `feature.xml` |
+| Source unit | `src/ms2/commonfiles/featuremanager.cpp` |
+| Loader | `LoadFeature` (0x14036d040) in `src/ms2/commonfiles/featuremanager.cpp` |
+| Category | common |
+| Attributes | 1 (0 partial) |
+
+## Element `(function parameter / root)`
+
+| Attribute | C++ type | Field | Default | Enum | Reader | Line |
+|---|---|---|---|---|---|---:|
+| `name` | `CStringW` | `strName` |  |  | `LoadFeature` 0x14036d040 | 804 |

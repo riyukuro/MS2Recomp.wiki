@@ -1,0 +1,22 @@
+# XML table `AttendGiftData.xml`
+
+Back to [[XML Tables Index]].
+
+| | |
+|---|---|
+| Data file | `AttendGiftData.xml` |
+| Source unit | `src/ms2/commonfiles/attendgiftdatagroup.cpp` |
+| Loader | `Load` (0x1401ae2f0) in `src/ms2/commonfiles/attendgiftdatagroup.cpp` |
+| Category | common |
+| Attributes | 6 (0 partial) |
+
+## Element `(function parameter / root)`
+
+| Attribute | C++ type | Field | Default | Enum | Reader | Line |
+|---|---|---|---|---|---|---:|
+| `giftID` | `unsigned` | `m_nGiftId` |  |  | `Load` 0x1401ae040 | 66 |
+| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710` 0x14028f710 | 1048 |
+| `feature` | `CStringW` | `strFeatureA` |  |  | `FUN_14036e160` 0x14036e160 | 1058 |
+| `feature` | `CStringW` | `strFeatureB` |  |  | `FUN_14036e160` 0x14036e160 | 1059 |
+| `locale` | `CStringW` | `strLocaleA` |  |  | `FUN_14036e160` 0x14036e160 | 1070 |
+| `locale` | `CStringW` | `strLocaleB` |  |  | `FUN_14036e160` 0x14036e160 | 1071 |

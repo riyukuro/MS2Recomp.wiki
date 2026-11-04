@@ -1,0 +1,35 @@
+# XML table `keySetting.xml`
+
+Back to [[XML Tables Index]].
+
+| | |
+|---|---|
+| Data file | `keySetting.xml` |
+| Source unit | `src/ms2/client/ms2/keytable.cpp` |
+| Loader | `LoadKeySettingTable` (0x14142fff0) in `src/ms2/client/ms2/keytable.cpp` |
+| Category | client |
+| Attributes | 8 (0 partial) |
+
+## Element nesting
+
+Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` marks a loop/helper variable that could not be resolved to a literal.
+
+- `ms2 > key`
+
+## Element `(function parameter / root)`
+
+| Attribute | C++ type | Field | Default | Enum | Reader | Line |
+|---|---|---|---|---|---|---:|
+| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710` 0x14028f710 | 1048 |
+
+## Element `ms2 > key`
+
+| Attribute | C++ type | Field | Default | Enum | Reader | Line |
+|---|---|---|---|---|---|---:|
+| `locale` | `CStringW` | `strLocale` |  |  | `LoadKeySettingTable` 0x14142fff0 | 2163 |
+| `type` | `int` | `nType` |  |  | `LoadKeySettingTable` 0x14142fff0 | 2170 |
+| `category` | `int` | `nCategory` |  |  | `LoadKeySettingTable` 0x14142fff0 | 2171 |
+| `keyGuid` | `int` | `nKeyGuid` |  |  | `LoadKeySettingTable` 0x14142fff0 | 2172 |
+| `disableprimary` | `int` | `m_nPrimaryLocked` |  |  | `LoadKeySettingTable` 0x14142fff0 | 2173 |
+| `disablesecondary` | `int` | `m_nSecondaryLocked` |  |  | `LoadKeySettingTable` 0x14142fff0 | 2174 |
+| `disablethirdly` | `int` | `m_nThirdlyLocked` |  |  | `LoadKeySettingTable` 0x14142fff0 | 2175 |

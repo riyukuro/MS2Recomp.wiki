@@ -1,0 +1,32 @@
+# XML table `jobPreview.xml`
+
+Back to [[XML Tables Index]].
+
+| | |
+|---|---|
+| Data file | `jobPreview.xml` |
+| Source unit | `src/ms2/client/ms2/uijobchangedialog.cpp` |
+| Loader | `LoadJobPreview` (0x1419db630) in `src/ms2/client/ms2/uijobchangedialog.cpp` |
+| Category | client |
+| Attributes | 4 (0 partial) |
+
+## Element nesting
+
+Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` marks a loop/helper variable that could not be resolved to a literal.
+
+- `ms2 > job`
+- `ms2 > job > skill`
+
+## Element `ms2 > job`
+
+| Attribute | C++ type | Field | Default | Enum | Reader | Line |
+|---|---|---|---|---|---|---:|
+| `code` | `int` | `nJob` |  |  | `LoadJobPreview` 0x1419db630 | 223 |
+| `difficulty` | `int` | `nDifficulty` |  |  | `LoadJobPreview` 0x1419db630 | 224 |
+
+## Element `ms2 > job > skill`
+
+| Attribute | C++ type | Field | Default | Enum | Reader | Line |
+|---|---|---|---|---|---|---:|
+| `id` | `int` | `nSkill` |  |  | `LoadJobPreview` 0x1419db630 | 232 |
+| `level` | `int` | `nLevel` |  |  | `LoadJobPreview` 0x1419db630 | 233 |

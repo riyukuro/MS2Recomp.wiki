@@ -1,0 +1,67 @@
+# XML table `MaidRecipe.xml`
+
+Back to [[XML Tables Index]].
+
+| | |
+|---|---|
+| Data file | `MaidRecipe.xml` |
+| Source unit | `src/ms2/commonfiles/maidgradejockpottable.cpp` |
+| Loader | `Load` (0x140684ea0) in `src/ms2/commonfiles/maidgradejockpottable.cpp` |
+| Category | common |
+| Attributes | 28 (0 partial) |
+
+## Element nesting
+
+Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` marks a loop/helper variable that could not be resolved to a literal.
+
+- `ms2 > Grade`
+- `ms2 > group`
+- `ms2 > recipe`
+
+## Element `(function parameter / root)`
+
+| Attribute | C++ type | Field | Default | Enum | Reader | Line |
+|---|---|---|---|---|---|---:|
+| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710` 0x14028f710 | 1048 |
+
+## Element `ms2 > Grade`
+
+| Attribute | C++ type | Field | Default | Enum | Reader | Line |
+|---|---|---|---|---|---|---:|
+| `Grade` | `int` | `nGrade` |  |  | `Load` 0x1406847c0 | 111 |
+| `JackpotRate` | `double` | `dJackpot` |  |  | `Load` 0x1406847c0 | 112 |
+| `FeelNormalRate` | `double` | `dNormal` |  |  | `Load` 0x1406847c0 | 116 |
+| `FeelGoodRate` | `double` | `dGood` |  |  | `Load` 0x1406847c0 | 119 |
+| `FeelVeryGoodRate` | `double` | `dVeryGood` |  |  | `Load` 0x1406847c0 | 122 |
+
+## Element `ms2 > group`
+
+| Attribute | C++ type | Field | Default | Enum | Reader | Line |
+|---|---|---|---|---|---|---:|
+| `locale` | `CStringW` | `strLocale` |  |  | `Load` 0x140685760 | 316 |
+| `GroupID` | `int` | `nGroupId` |  |  | `Load` 0x140685760 | 320 |
+| `RecipeIDs` | `CStringA` | `strRecipeIds` |  |  | `Load` 0x140685760 | 323 |
+| `RequireLevels` | `CStringA` | `strLevels` |  |  | `Load` 0x140685760 | 327 |
+
+## Element `ms2 > recipe`
+
+| Attribute | C++ type | Field | Default | Enum | Reader | Line |
+|---|---|---|---|---|---|---:|
+| `locale` | `CStringW` | `strLocale` |  |  | `Load` 0x140684ea0 | 219 |
+| `Id` | `int` | `id` |  |  | `Load` 0x140684ea0 | 223 |
+| `FirstIngredientItemID` | `CStringA` | `strItem` |  |  | `Load` 0x140684ea0 | 226 |
+| `FirstIngredientCount` | `unsigned` | `count` |  |  | `Load` 0x140684ea0 | 227 |
+| `SecondIngredientItemID` | `CStringA` | `strItem` |  |  | `Load` 0x140684ea0 | 232 |
+| `SecondIngredientCount` | `unsigned` | `count` |  |  | `Load` 0x140684ea0 | 233 |
+| `ThirdIngredientItemID` | `CStringA` | `strItem` |  |  | `Load` 0x140684ea0 | 238 |
+| `ThirdIngredientCount` | `unsigned` | `count` |  |  | `Load` 0x140684ea0 | 239 |
+| `WorkbenchType` | `int` | `workbenchType` |  |  | `Load` 0x140684ea0 | 243 |
+| `LeadTimeNormal` | `unsigned` | `leadTimes` |  |  | `Load` 0x140684ea0 | 244 |
+| `LeadTimeGood` | `unsigned` | `leadTimes` |  |  | `Load` 0x140684ea0 | 245 |
+| `LeadTimeVeryGood` | `unsigned` | `leadTimes` |  |  | `Load` 0x140684ea0 | 246 |
+| `MaidExp` | `int` | `maidExp` |  |  | `Load` 0x140684ea0 | 247 |
+| `MaidMood` | `int` | `maidMood` |  |  | `Load` 0x140684ea0 | 248 |
+| `ProductItemID` | `unsigned` | `productItemId` |  |  | `Load` 0x140684ea0 | 249 |
+| `ProductCount` | `int` | `productCount` |  |  | `Load` 0x140684ea0 | 250 |
+| `ProductsocketDataID` | `unsigned` | `productSocketDataId` |  |  | `Load` 0x140684ea0 | 251 |
+| `ProductRank` | `int` | `nRank` |  |  | `Load` 0x140684ea0 | 253 |

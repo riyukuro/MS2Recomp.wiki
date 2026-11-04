@@ -1,0 +1,22 @@
+# XML unit dungeonmatch
+
+Back to [[XML Tables Index]].
+
+| | |
+|---|---|
+| Data file | `(path passed in)` |
+| Source unit | `src/ms2/commonfiles/dungeonmatch.cpp` |
+| Loader | no single loader; readers: `Load` (0x140314350) |
+| Category | common |
+| Attributes | 6 (0 partial) |
+
+## Element `(function parameter / root)`
+
+| Attribute | C++ type | Field | Default | Enum | Reader | Line |
+|---|---|---|---|---|---|---:|
+| `gender` | `int` | `gender` |  |  | `Load` 0x140314350 | 38 |
+| `sequence` | `CString` | `sequence` |  |  | `Load` 0x140314350 | 39 |
+| `targetnode` | `CString` | `targetnode` |  |  | `Load` 0x140314350 | 40 |
+| `worldmode` | `bool` | `worldmode` |  |  | `Load` 0x140314350 | 41 |
+| `worldlerp` | `bool` | `worldlerp` |  |  | `Load` 0x140314350 | 42 |
+| `step` | `float` | `step` |  |  | `Load` 0x140314350 | 43 |

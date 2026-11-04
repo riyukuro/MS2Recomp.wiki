@@ -1,0 +1,34 @@
+# XML table `CharacterAbility.xml`
+
+Back to [[XML Tables Index]].
+
+| | |
+|---|---|
+| Data file | `CharacterAbility.xml` |
+| Source unit | `src/ms2/commonfiles/characterability.cpp` |
+| Loader | `LoadCharacterAbility` (0x1401dfd40) in `src/ms2/commonfiles/characterability.cpp` |
+| Category | common |
+| Attributes | 7 (0 partial) |
+
+## Element nesting
+
+Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` marks a loop/helper variable that could not be resolved to a literal.
+
+- `ms2 > ability`
+
+## Element `(function parameter / root)`
+
+| Attribute | C++ type | Field | Default | Enum | Reader | Line |
+|---|---|---|---|---|---|---:|
+| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710` 0x14028f710 | 1048 |
+
+## Element `ms2 > ability`
+
+| Attribute | C++ type | Field | Default | Enum | Reader | Line |
+|---|---|---|---|---|---|---:|
+| `locale` | `CStringW` | `strLocale` |  |  | `LoadCharacterAbility` 0x1401dfd40 | 187 |
+| `id` | `int` | `m_nId` |  |  | `LoadCharacterAbility` 0x1401dfd40 | 192 |
+| `categoryID` | `int` | `m_nCategoryId` |  |  | `LoadCharacterAbility` 0x1401dfd40 | 193 |
+| `requireLevel` | `unsigned short` | `m_nRequireLevel` |  |  | `LoadCharacterAbility` 0x1401dfd40 | 194 |
+| `additionalEffectID` | `unsigned int` | `m_nAdditionalEffectId` |  |  | `LoadCharacterAbility` 0x1401dfd40 | 195 |
+| `additionalEffectLevel` | `unsigned short` | `m_nAdditionalEffectLevel` |  |  | `LoadCharacterAbility` 0x1401dfd40 | 196 |
