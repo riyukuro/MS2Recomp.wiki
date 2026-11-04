@@ -12,7 +12,15 @@ Machine-readable data: [atlas-xml.json](https://raw.githubusercontent.com/wiki/r
 
 ## Network packets
 
-In progress: the opcode list of this client (send and receive) with the field layout each handler reads or writes.
+Start at [[Packet Atlas]]. It lists this client's 495 opcodes (306 received, 189 sent) with their GMS2 values and Maple2 names. Pages group opcodes by name. For each opcode it names the handler or sender in the source and lists the read or write calls in source order.
+
+- 429 opcodes have a handler or send site. 66 have none mapped yet.
+- 8 layouts are complete, 421 partial. In a partial layout, the handler calls helpers (`Decode*`, `FUN_`/`Unk_` functions) whose fields are not followed yet.
+- Many names come from matching against GMS2 and Maple2, not from confirmation. The Opcode status line shows which ones. "shift" is the KMS2-to-GMS2 opcode offset.
+
+Known limits: handlers reached through vtables, data tables or callbacks are not resolved. When a helper name is used by more than one function, the wrong one can be picked.
+
+Raw data: [atlas-packets.json](https://raw.githubusercontent.com/wiki/riyukuro/MS2Recomp/data/atlas-packets.json).
 
 ## Classes and structs
 
