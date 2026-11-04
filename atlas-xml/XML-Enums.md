@@ -1,6 +1,6 @@
 # XML enum values
 
-Back to [[XML Tables Index]].
+Back to [XML Tables Index](XML-Tables-Index).
 
 Enum types referenced by XML attributes. Only enums whose values survive in `src/` are listed; many table enums are placeholders with no recovered members.
 

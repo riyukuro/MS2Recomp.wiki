@@ -1,6 +1,6 @@
 # Client gameplay (src/ms2/client/ms2) (U - U)
 
-[[Class Atlas]] · [[Class Atlas - client-ms2]] · 19 classes.
+[Class Atlas](Class-Atlas) · [Class Atlas - client-ms2](Class-Atlas---client-ms2) · 19 classes.
 
 The vftable tables are the exe RTTI slot tables, one per subobject offset. `In source` is yes when the target VA is an explicit source slot address or the symbol names a virtual declared by the source class. Source virtual declarations are kept on their own table; inherited slots are not repeated.
 
@@ -1395,5 +1395,5 @@ flags: placeholder-name, size-unknown, offsets-incomplete
 *Other unit-local views:* `src/ms2/client/ms2/addresstable.cpp:65`, `src/ms2/client/ms2/decoeditservice_statics.h:7`, `src/ms2/client/ms2/equipmodel.cpp:1473`, `src/ms2/client/ms2/gameoption.cpp:103`, `src/ms2/client/ms2/gameoptionstruct.cpp:84`, `src/ms2/client/ms2/rpgcameramode.cpp:30`, `src/ms2/client/ms2/scenestatemulti.cpp:66`, `src/ms2/client/ms2/soundservice.cpp:178`, `src/ms2/client/ms2/uicameraeditdialog.cpp:104`, `src/ms2/client/ms2/uifittingdolldialog.cpp:43`, `src/ms2/client/ms2/worldservice_1.cpp:286`, `src/ms2/unnamed/unit_140107420_globalheaderstatics.cpp:47`
 
 ---
-[[Class Atlas]] · [[Class Atlas - client-ms2]]
+[Class Atlas](Class-Atlas) · [Class Atlas - client-ms2](Class-Atlas---client-ms2)
 

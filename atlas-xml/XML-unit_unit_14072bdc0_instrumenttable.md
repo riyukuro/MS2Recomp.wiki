@@ -1,6 +1,6 @@
 # XML unit unit_14072bdc0_instrumenttable
 
-Back to [[XML Tables Index]].
+Back to [XML Tables Index](XML-Tables-Index).
 
 | | |
 |---|---|

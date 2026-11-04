@@ -1,6 +1,6 @@
 # XML table `NpcDataTable.cpp:Init : File not found NpcRegionSpawnData.xml`
 
-Back to [[XML Tables Index]].
+Back to [XML Tables Index](XML-Tables-Index).
 
 | | |
 |---|---|

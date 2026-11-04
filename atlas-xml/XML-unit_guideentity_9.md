@@ -1,6 +1,6 @@
 # XML unit guideentity_9
 
-Back to [[XML Tables Index]].
+Back to [XML Tables Index](XML-Tables-Index).
 
 | | |
 |---|---|

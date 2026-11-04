@@ -1,6 +1,6 @@
 # SDK / third-party (RTTI only) (C - N)
 
-[[Class Atlas]] · [[Class Atlas - sdk]] · 210 classes.
+[Class Atlas](Class-Atlas) · [Class Atlas - sdk](Class-Atlas---sdk) · 210 classes.
 
 The vftable tables are the exe RTTI slot tables, one per subobject offset. `In source` is yes when the target VA is an explicit source slot address or the symbol names a virtual declared by the source class. Source virtual declarations are kept on their own table; inherited slots are not repeated.
 
@@ -5092,5 +5092,5 @@ RTTI `NiKeyBasedInterpolator` · TD `0x143a6a7a8` · flags: rtti-only, sdk, no-v
 *No vftable and no source view: this type is known only from the exe RTTI.*
 
 ---
-[[Class Atlas]] · [[Class Atlas - sdk]]
+[Class Atlas](Class-Atlas) · [Class Atlas - sdk](Class-Atlas---sdk)
 

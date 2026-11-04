@@ -1,6 +1,6 @@
 # Unnamed/recovery units (src/ms2/unnamed) (0-9 - U)
 
-[[Class Atlas]] · [[Class Atlas - unnamed]] · 199 classes.
+[Class Atlas](Class-Atlas) · [Class Atlas - unnamed](Class-Atlas---unnamed) · 199 classes.
 
 The vftable tables are the exe RTTI slot tables, one per subobject offset. `In source` is yes when the target VA is an explicit source slot address or the symbol names a virtual declared by the source class. Source virtual declarations are kept on their own table; inherited slots are not repeated.
 
@@ -6057,5 +6057,5 @@ flags: placeholder-name, size-unknown, offsets-incomplete
 | - | `char` | `m_pad_00[0x18]` |  |
 
 ---
-[[Class Atlas]] · [[Class Atlas - unnamed]]
+[Class Atlas](Class-Atlas) · [Class Atlas - unnamed](Class-Atlas---unnamed)
 

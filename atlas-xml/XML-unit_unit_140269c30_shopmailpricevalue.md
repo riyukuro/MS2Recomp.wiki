@@ -1,6 +1,6 @@
 # XML unit unit_140269c30_shopmailpricevalue
 
-Back to [[XML Tables Index]].
+Back to [XML Tables Index](XML-Tables-Index).
 
 | | |
 |---|---|

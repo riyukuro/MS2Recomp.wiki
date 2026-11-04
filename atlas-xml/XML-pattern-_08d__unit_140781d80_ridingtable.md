@@ -1,6 +1,6 @@
 # XML file pattern `./Data/Xml/Riding/%08d.xml`
 
-Back to [[XML Tables Index]].
+Back to [XML Tables Index](XML-Tables-Index).
 
 | | |
 |---|---|

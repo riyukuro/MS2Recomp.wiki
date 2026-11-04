@@ -1,6 +1,6 @@
 # XML table `fishingSpot.xml`
 
-Back to [[XML Tables Index]].
+Back to [XML Tables Index](XML-Tables-Index).
 
 | | |
 |---|---|

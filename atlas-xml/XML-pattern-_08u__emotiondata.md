@@ -1,6 +1,6 @@
 # XML file pattern `%s/%08u.xml`
 
-Back to [[XML Tables Index]].
+Back to [XML Tables Index](XML-Tables-Index).
 
 | | |
 |---|---|

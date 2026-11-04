@@ -1,6 +1,6 @@
 # XML unit unit_1408d5040_usereventcoreloader
 
-Back to [[XML Tables Index]].
+Back to [XML Tables Index](XML-Tables-Index).
 
 | | |
 |---|---|

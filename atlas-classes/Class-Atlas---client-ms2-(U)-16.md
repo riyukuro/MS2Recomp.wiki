@@ -1,6 +1,6 @@
 # Client gameplay (src/ms2/client/ms2) (U - U)
 
-[[Class Atlas]] · [[Class Atlas - client-ms2]] · 561 classes.
+[Class Atlas](Class-Atlas) · [Class Atlas - client-ms2](Class-Atlas---client-ms2) · 561 classes.
 
 The vftable tables are the exe RTTI slot tables, one per subobject offset. `In source` is yes when the target VA is an explicit source slot address or the symbol names a virtual declared by the source class. Source virtual declarations are kept on their own table; inherited slots are not repeated.
 
@@ -6925,5 +6925,5 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 | +0xa0 | `CString` | `m_strMarkServer` | passed to the guild mark URL builder |
 
 ---
-[[Class Atlas]] · [[Class Atlas - client-ms2]]
+[Class Atlas](Class-Atlas) · [Class Atlas - client-ms2](Class-Atlas---client-ms2)
 

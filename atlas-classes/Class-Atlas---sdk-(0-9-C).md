@@ -1,6 +1,6 @@
 # SDK / third-party (RTTI only) (0-9 - C)
 
-[[Class Atlas]] · [[Class Atlas - sdk]] · 181 classes.
+[Class Atlas](Class-Atlas) · [Class Atlas - sdk](Class-Atlas---sdk) · 181 classes.
 
 The vftable tables are the exe RTTI slot tables, one per subobject offset. `In source` is yes when the target VA is an explicit source slot address or the symbol names a virtual declared by the source class. Source virtual declarations are kept on their own table; inherited slots are not repeated.
 
@@ -4783,5 +4783,5 @@ RTTI `CryptoPP::CryptoMaterial` · TD `0x143aa2698` · flags: rtti-only, nested-
 *No vftable and no source view: this type is known only from the exe RTTI.*
 
 ---
-[[Class Atlas]] · [[Class Atlas - sdk]]
+[Class Atlas](Class-Atlas) · [Class Atlas - sdk](Class-Atlas---sdk)
 

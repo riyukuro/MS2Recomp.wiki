@@ -1,6 +1,6 @@
 # XML unit unit_140266860_sharedptredrecords
 
-Back to [[XML Tables Index]].
+Back to [XML Tables Index](XML-Tables-Index).
 
 | | |
 |---|---|

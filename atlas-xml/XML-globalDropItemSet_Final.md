@@ -1,6 +1,6 @@
 # XML table `globalDropItemSet_Final.xml`
 
-Back to [[XML Tables Index]].
+Back to [XML Tables Index](XML-Tables-Index).
 
 | | |
 |---|---|

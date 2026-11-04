@@ -1,6 +1,6 @@
 # XML table `shop_specialRandom_new.xml`
 
-Back to [[XML Tables Index]].
+Back to [XML Tables Index](XML-Tables-Index).
 
 | | |
 |---|---|

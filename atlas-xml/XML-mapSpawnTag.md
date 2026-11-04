@@ -1,6 +1,6 @@
 # XML table `./data/xml/table/mapSpawnTag.xml`
 
-Back to [[XML Tables Index]].
+Back to [XML Tables Index](XML-Tables-Index).
 
 | | |
 |---|---|

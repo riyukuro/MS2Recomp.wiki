@@ -1,6 +1,6 @@
 # XML unit unit_1413a9df0
 
-Back to [[XML Tables Index]].
+Back to [XML Tables Index](XML-Tables-Index).
 
 | | |
 |---|---|

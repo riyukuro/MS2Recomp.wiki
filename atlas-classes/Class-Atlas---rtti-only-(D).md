@@ -1,6 +1,6 @@
 # RTTI only (game types with no source view) (D - D)
 
-[[Class Atlas]] · [[Class Atlas - rtti-only]] · 209 classes.
+[Class Atlas](Class-Atlas) · [Class Atlas - rtti-only](Class-Atlas---rtti-only) · 209 classes.
 
 The vftable tables are the exe RTTI slot tables, one per subobject offset. `In source` is yes when the target VA is an explicit source slot address or the symbol names a virtual declared by the source class. Source virtual declarations are kept on their own table; inherited slots are not repeated.
 
@@ -4746,5 +4746,5 @@ COL `0x143282b70` · cdOffset 0
 | 3 | `0x140fa84c0` | `DelegateImpl::vfunc_3` | - |
 
 ---
-[[Class Atlas]] · [[Class Atlas - rtti-only]]
+[Class Atlas](Class-Atlas) · [Class Atlas - rtti-only](Class-Atlas---rtti-only)
 

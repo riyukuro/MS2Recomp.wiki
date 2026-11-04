@@ -1,6 +1,6 @@
 # Shared game data (src/ms2/commonfiles)
 
-[[Class Atlas]] · 1293 classes/structs · 947 with a size · 677 with a vftable · 758 RTTI vftables · 2617 RTTI slots.
+[Class Atlas](Class-Atlas) · 1293 classes/structs · 947 with a size · 677 with a vftable · 758 RTTI vftables · 2617 RTTI slots.
 
 Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but not a recovered source class; **(scan)** size comes from the RTTI dump, not an `MS2_CHECK_SIZE` pin. Class names link to the detail pages.
 
@@ -8,1310 +8,1310 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 
 | Class | Size | Base(s) | Data |
 |---|---:|---|---|
-| [[Class Atlas - commonfiles (0-9-C)#_ctaxipathinfo|_CTaxiPathInfo]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#adbannerdata|AdBannerData]] | 0x60 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#additionalactionadditional|AdditionalActionAdditional]] | 0x150 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#additionalactionskill|AdditionalActionSkill]] | 0x48 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#additionaldata|AdditionalData]] | 0x50 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#additionalleveldata|AdditionalLevelData]] | 0x6b0 (pin) | CObjectCount<AdditionalLevelData>, CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#arcadeopencontext|ArcadeOpenContext]] | 0x40 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#attendgiftdata|AttendGiftData]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#attendgiftdatagroup|AttendGiftDataGroup]] | 0x30 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#bannedworddata|BannedWordData]] | 0x30 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#bantestmask|BanTestMask]] | - | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#bantestword|BanTestWord]] | - | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#bingocontext|BingoContext]] | 0x88 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#bluemarbleeventcontext|BlueMarbleEventContext]] | 0x80 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#bonusgamebluemarbleslot|BonusGameBlueMarbleSlot]] | 0x28 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#burninglevelupcontext|BurningLevelupContext]] | 0xb8 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cachieve|CAchieve]] | 0xe0 (pin) | CObjectCount<CAchieve>, CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cachievecondition|CAchieveCondition]] | 0x30 (pin) | CObjectCount<CAchieveCondition>, CConditionCommon | source |
-| [[Class Atlas - commonfiles (0-9-C)#cachievedata|CAchieveData]] | 0xf8 (pin) | CObjectCount<CAchieveData>, CCacheData, CValidData<CAchieveData> | source |
-| [[Class Atlas - commonfiles (0-9-C)#cachievegradedata|CAchieveGradeData]] | 0x90 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cadbannermanager|CAdBannerManager]] | 0x68 (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cadventurelevelability|CAdventureLevelAbility]] | 0x1c (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cadventurelevelmission|CAdventureLevelMission]] | 0x14 (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cadventurelevelreward|CAdventureLevelReward]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cadventureleveltable|CAdventureLevelTable]] | 0x90 (pin) | TSingleton<CAdventureLevelTable>, CValidData<CAdventureLevelTable> | source |
-| [[Class Atlas - commonfiles (0-9-C)#cadventureleveltablehelper|CAdventureLevelTableHelper]] | 0x10 (pin) | TSingleton<CAdventureLevelTableHelper> | source |
-| [[Class Atlas - commonfiles (0-9-C)#cbankdata|CBankData]] | 0x48 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cbankitemdefine|CBankItemDefine]] | 0x28 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cbanktable|CBankTable]] | 0xa8 (pin) | TSingleton<CBankTable>, CValidData<CBankTable> | source |
-| [[Class Atlas - commonfiles (0-9-C)#cbannedwordfilter|CBannedWordFilter]] | 0xc8 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cbantextchecker|CBanTextChecker]] | 0x3e8 (pin) | CPtred, CValidData<CBanTextChecker> | source |
-| [[Class Atlas - commonfiles (0-9-C)#cbeautyshopdata|CBeautyShopData]] | 0xb8 (pin) | CBeautyShopDataCommon | source |
-| [[Class Atlas - commonfiles (0-9-C)#cbeautyshopdatacommon|CBeautyShopDataCommon]] | 0xa8 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cbeautyshopitem|CBeautyShopItem]] | 0x68 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cbeautyshopitemgroup|CBeautyShopItemGroup]] | 0x78 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cbeautyshopitemgroups|CBeautyShopItemGroups]] | 0x28 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cblackmarketitemoption|CBlackMarketItemOption]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cblackmarketproduct|CBlackMarketProduct]] | 0x90 (scan) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cblackmarketschcond|CBlackMarketSchCond]] | 0x80 (scan) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cblackmarkettable|CBlackMarketTable]] | 0x120 (pin) | TSingleton<CBlackMarketTable>, CCacheData, CValidData<CBlackMarketTable> | source |
-| [[Class Atlas - commonfiles (0-9-C)#cblackmarketutil|CBlackMarketUtil]] | - | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cblockchecker|CBlockChecker]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cbytebuffer|CByteBuffer]] | 0x40 (pin) | CIOBuffer, CInputStream, COutputStream | source |
-| [[Class Atlas - commonfiles (0-9-C)#ccashinventoryproduct|CCashInventoryProduct]] | 0xc0 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#ccashproductdata|CCashProductData]] | 0x80 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#ccashsaleproduct|CCashSaleProduct]] | 0xa0 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cchangeablehistoryinfo|CChangeableHistoryInfo]] | 0x68 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cchangebeautydata|CChangeBeautyData]] | 0x50 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cchangejobtable|CChangeJobTable]] | 0x50 (pin) | TSingleton<CChangeJobTable> | source |
-| [[Class Atlas - commonfiles (0-9-C)#cchapterbookdata|CChapterBookData]] | 0x50 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cchapterbooktable|CChapterBookTable]] | 0xa8 (pin) | TSingleton<CChapterBookTable> | source |
-| [[Class Atlas - commonfiles (0-9-C)#ccharacterability|CCharacterAbility]] | 0x30 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#ccharacterabilitycategory|CCharacterAbilityCategory]] | 0x78 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#ccharacterabilitytable|CCharacterAbilityTable]] | 0xf0 (pin) | TSingleton<CCharacterAbilityTable>, CValidData<CCharacterAbilityTable> | source |
-| [[Class Atlas - commonfiles (0-9-C)#cchatballoncontent|CChatballonContent]] | 0x30 (scan) | CScriptContent | source |
-| [[Class Atlas - commonfiles (0-9-C)#cchatemoticontable|CChatEmoticonTable]] | 0x20 (pin) | TSingleton<CChatEmoticonTable>, CValidData<CChatEmoticonTable> | source |
-| [[Class Atlas - commonfiles (0-9-C)#ccinematicdistractor|CCinematicDistractor]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#ccinematiceventscript|CCinematicEventScript]] | 0x40 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cclub|CClub]] | 0xd8 (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cclubcli|CClubCli]] | 0xf0 (pin) | CClub, CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cclubdatatable|CClubDataTable]] | 0x68 (pin) | TSingleton<CClubDataTable> | source |
-| [[Class Atlas - commonfiles (0-9-C)#cclubmember|CClubMember]] | 0xf8 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cclubmemberproxy|CClubMemberProxy]] | 0xa8 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#ccolorpaletteinfo|CColorPaletteInfo]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#ccompactcontrolskill|CCompactControlSkill]] | 0x20 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#ccontentshutdown|CContentShutdown]] | 0x1d4 (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#ccontinentregiontable|CContinentRegionTable]] | 0x58 (pin) | TSingleton<CContinentRegionTable>, CValidData<CContinentRegionTable> | source |
-| [[Class Atlas - commonfiles (0-9-C)#ccrashmanager|CCrashManager]] | 0x68 (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cdbblackmarketproductinfo|CDBBlackMarketProductInfo]] | 0x98 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cdbmarketbuylimithistory|CDBMarketBuyLimitHistory]] | 0x40 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cdbpremiumproduct|CDBPremiumProduct]] | 0x1c8 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cdynamicactiondata|CDynamicActionData]] | 0x58 (pin) | CCacheData, CValidData<CDynamicActionData> | source |
-| [[Class Atlas - commonfiles (0-9-C)#cdynamicbanwordmanager|CDynamicBanWordManager]] | 0x58 (pin) | TSingleton<CDynamicBanWordManager> | source |
-| [[Class Atlas - commonfiles (0-9-C)#cenchantscrolldata|CEnchantScrollData]] | 0xc0 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cenchantscrollrecipe|CEnchantScrollRecipe]] | 0xb8 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cenchantscrolltable|CEnchantScrollTable]] | 0x98 (pin) | TSingleton<CEnchantScrollTable> | source |
-| [[Class Atlas - commonfiles (0-9-C)#cenchanttransformdata|CEnchantTransformData]] | 0x80 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cexchangeiteminfo|CExchangeItemInfo]] | 0x90 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cexptable|CExpTable]] | 0x2450 (pin) | TSingleton<CExpTable>, CValidData<CExpTable> | source |
-| [[Class Atlas - commonfiles (0-9-C)#cextractioniteminfo|CExtractionItemInfo]] | 0x28 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cfamedef|CFameDef]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cfamegradedata|CFameGradeData]] | 0x30 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cfamelimitdata|CFameLimitData]] | 0x68 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cfamelogdata|CFameLogData]] | 0x28 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cfamepickalliance|CFamePickAlliance]] | 0x20 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cfamepickmethod|CFamePickMethod]] | 0x78 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cfameseasondef|CFameSeasonDef]] | 0x30 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cfametable|CFameTable]] | 0x390 (pin) | TSingleton<CFameTable>, CValidData<CFameTable> | source |
-| [[Class Atlas - commonfiles (0-9-C)#cfeaturemanager|CFeatureManager]] | 0x100 (pin) | TSingleton<CFeatureManager>, CValidData<CFeatureManager> | source |
-| [[Class Atlas - commonfiles (0-9-C)#cfeaturetable|CFeatureTable]] | 0x50 (pin) | TSingleton<CFeatureTable> | source |
-| [[Class Atlas - commonfiles (0-9-C)#cfielddata|CFieldData]] | 0x160 (pin) | CObjectCount<CFieldData>, CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cfieldfeaturechecker|CFieldFeatureChecker]] | 0x20 (pin) | CPtred, CValidData<CFieldFeatureChecker> | source |
-| [[Class Atlas - commonfiles (0-9-C)#cfieldmetatable|CFieldMetaTable]] | 0x3b0 (pin) | TSingleton<CFieldMetaTable>, CValidData<CFieldMetaTable> | source |
-| [[Class Atlas - commonfiles (0-9-C)#cfieldmissionreward|CFieldMissionReward]] | 0x58 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cfieldmissiontable|CFieldMissionTable]] | 0x38 (pin) | TSingleton<CFieldMissionTable> | source |
-| [[Class Atlas - commonfiles (0-9-C)#cfilebuffer|CFileBuffer]] | 0x48 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cfilelogger|CFileLogger]] | 0x8 (pin) | TSingleton<CFileLogger> | source |
-| [[Class Atlas - commonfiles (0-9-C)#cfilesystem|CFileSystem]] | 0x1c8 (pin) | TSingleton<CFileSystem> | source |
-| [[Class Atlas - commonfiles (0-9-C)#cfishdata|CFishData]] | 0x58 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cfishingroddata|CFishingRodData]] | 0x40 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cfishingspotdata|CFishingSpotData]] | 0x48 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cfishingtable|CFishingTable]] | 0x130 (pin) | TSingleton<CFishingTable>, CValidData<CFishingTable> | source |
-| [[Class Atlas - commonfiles (0-9-C)#cfishsimultedata|CFishSimulteData]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgameeventvaluearcadeopen|CGameEventValueArcadeOpen]] | 0x40 (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgameeventvaluebattlepetspawn|CGameEventValueBattlePetSpawn]] | 0x140 (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgameeventvaluebingo|CGameEventValueBingo]] | 0x40 (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgameeventvalueburninglevelup|CGameEventValueBurningLevelup]] | 0x40 (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgameeventvaluecollectitemgroup|CGameEventValueCollectItemGroup]] | 0x40 (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgameeventvaluecoupledance|CGameEventValueCoupleDance]] | 0x40 (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgameeventvaluedungeonbuff|CGameEventValueDungeonBuff]] | 0x50 (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgameeventvaluedungeonhelperbonus|CGameEventValueDungeonHelperBonus]] | 0x38 (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgameeventvaluedungeonopenperiod|CGameEventValueDungeonOpenPeriod]] | 0x78 (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgameeventvalueeventshopnpc|CGameEventValueEventShopNpc]] | 0x50 (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgameeventvalueexchangescrollsale|CGameEventValueExchangeScrollSale]] | 0x78 (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgameeventvaluefestival|CGameEventValueFestival]] | 0x78 (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgameeventvaluefieldeffect|CGameEventValueFieldEffect]] | 0x40 (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgameeventvalueidipevent|CGameEventValueIDIPEvent]] | 0x78 (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgameeventvalueitembox|CGameEventValueItemBox]] | 0x40 (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgameeventvalueitemtraderestriction|CGameEventValueItemTradeRestriction]] | 0x60 (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgameeventvaluelimitedquantity|CGameEventValueLimitedQuantity]] | 0x50 (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgameeventvaluemasteryreduce|CGameEventValueMasteryReduce]] | 0x4 (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgameeventvaluemasteryreward|CGameEventValueMasteryReward]] | 0x40 (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgameeventvaluementoring|CGameEventValueMentoring]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgameeventvaluemeratmarketopentab|CGameEventValueMeratMarketOpenTab]] | 0x38 (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgameeventvaluenpcshopgivepoint|CGameEventValueNpcShopGivePoint]] | 0x78 (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgameeventvaluenpcshopresetpricesale|CGameEventValueNpcShopResetPriceSale]] | 0x78 (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgameeventvaluenpcshoptalk|CGameEventValueNpcShopTalk]] | 0x78 (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgameeventvaluepublictest|CGameEventValuePublicTest]] | 0x4 (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgameeventvaluesaleitemsrestricted|CGameEventValueSaleItemsRestricted]] | 0x80 (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgameeventvaluestarshop|CGameEventValueStarShop]] | 0x38 (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgamerule|CGameRule]] | 0xf58 (pin) | TSingleton<CGameRule> | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgemautomastery|CGemAutoMastery]] | 0x20 (pin) | CGemBase | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgembase|CGemBase]] | 0x20 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgemchareffect|CGemCharEffect]] | 0x68 (pin) | CGemBase | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgemchareffectdata|CGemCharEffectData]] | 0x48 (pin) | CGemDataBase | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgemchatballoon|CGemChatBalloon]] | 0x20 (pin) | CGemBase | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgemdamagefont|CGemDamageFont]] | 0x20 (pin) | CGemBase | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgemdatabase|CGemDataBase]] | 0x20 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgemeffect|CGemEffect]] | 0x38 (pin) | CGemBase | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgemeffectdata|CGemEffectData]] | 0x28 (pin) | CGemDataBase | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgemfishing|CGemFishing]] | 0x28 (pin) | CGemBase | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgemmeta|CGemMeta]] | 0x20 (pin) | CGemBase | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgemnametag|CGemNametag]] | 0x20 (pin) | CGemBase | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgempetskin|CGemPetSkin]] | 0x28 (pin) | CGemBase | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgemswim|CGemSwim]] | 0x38 (pin) | CGemBase | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgemswimdata|CGemSwimData]] | 0x40 (pin) | CGemDataBase | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgemtombstone|CGemTombStone]] | 0x38 (pin) | CGemBase | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgemtombstonedata|CGemTombStoneData]] | 0xb0 (pin) | CGemDataBase | source |
-| [[Class Atlas - commonfiles (0-9-C)#cgemtransparency|CGemTransparency]] | 0x48 (pin) | CGemBase | source |
-| [[Class Atlas - commonfiles (0-9-C)#cguildcustomevent|CGuildCustomEvent]] | 0x28 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cguildgrade|CGuildGrade]] | 0x30 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cguildinfo|CGuildInfo]] | 0x370 (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cguildinviteinfo|CGuildInviteInfo]] | 0x40 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cguildjoinrequestforchar|CGuildJoinRequestForChar]] | 0x78 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cguildjoinrequestforguild|CGuildJoinRequestForGuild]] | 0x68 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cguildjoinrequestschcond|CGuildJoinRequestSchCond]] | 0x20 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cguildmember|CGuildMember]] | 0x160 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cguildmemberraid|CGuildMemberRaid]] | 0x58 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cguildnameinfo|CGuildNameInfo]] | 0x30 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cguildnpc|CGuildNpc]] | 0x20 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cguildnpcshop|CGuildNpcShop]] | 0x48 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cguildnpcshopmgr|CGuildNpcShopMgr]] | 0x28 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cguildpvphistorydata|CGuildPVPHistoryData]] | 0xc0 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cguildskill|CGuildSkill]] | 0x28 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cguildstorage|CGuildStorage]] | 0x80 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#changeableproductinfo|ChangeableProductInfo]] | 0x60 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#changejobdata|ChangeJobData]] | 0x80 (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#chatemoticoncacheddata|ChatEmoticonCachedData]] | 0x68 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#chatemoticoncategorydata|ChatEmoticonCategoryData]] | 0x28 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#chatemoticondata|ChatEmoticonData]] | 0x48 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#chyperlinkdata|CHyperLinkData]] | 0x20 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cimagehttpclient|CImageHttpClient]] | 0x78 (pin) | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cingredientcontainer|CIngredientContainer]] | 0x30 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cingredientinfo|CIngredientInfo]] | 0x28 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#cinoutstreaminterface|CInOutStreamInterface]] | - | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#cinputstream|CInputStream]] | - | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#ciobuffer|CIOBuffer]] | - | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#citembreakingredienttable|CItemBreakIngredientTable]] | 0xd8 (pin) | TSingleton<CItemBreakIngredientTable> | source |
-| [[Class Atlas - commonfiles (0-9-C)#citembreakmanager|CItemBreakManager]] | 0x50 (pin) | TSingleton<CItemBreakManager> | source |
-| [[Class Atlas - commonfiles (0-9-C)#citemchangebeautytable|CItemChangeBeautyTable]] | 0xa8 (pin) | TSingleton<CItemChangeBeautyTable>, CValidData<CItemChangeBeautyTable> | source |
-| [[Class Atlas - commonfiles (0-9-C)#citemcoupleinfo|CItemCoupleInfo]] | 0x30 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#citemcustommusicscore|CItemCustomMusicScore]] | 0x78 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#citemdatatable|CItemDataTable]] | 0x4f0 (pin) | CCacheData, TSingleton<CItemDataTable>, CValidData<CItemDataTable> | source |
-| [[Class Atlas - commonfiles (0-9-C)#citemdefaultdata|CItemDefaultData]] | - | - | source |
-| [[Class Atlas - commonfiles (0-9-C)#citemenchantinfo|CItemEnchantInfo]] | 0x98 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#citemenchantlimittable|CItemEnchantLimitTable]] | 0x58 (scan) | TSingleton<CItemEnchantLimitTable>, CValidData<CItemEnchantLimitTable> | source |
-| [[Class Atlas - commonfiles (0-9-C)#citemenchanttransformtable|CItemEnchantTransformTable]] | 0xe0 (pin) | TSingleton<CItemEnchantTransformTable>, CValidData<CItemEnchantTransformTable> | source |
-| [[Class Atlas - commonfiles (0-9-C)#citemexchangescrolltable|CItemExchangeScrollTable]] | 0x58 (pin) | TSingleton<CItemExchangeScrollTable>, CValidData<CItemExchangeScrollTable> | source |
-| [[Class Atlas - commonfiles (0-9-C)#citemextractiontable|CItemExtractionTable]] | 0x80 (scan) | CCacheData, TSingleton<CItemExtractionTable>, CValidData<CItemExtractionTable> | source |
-| [[Class Atlas - commonfiles (0-9-C)#citemgem|CItemGem]] | 0x28 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#citemgemstonedata|CItemGemStoneData]] | 0x60 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#citemgemstoneupgradetable|CItemGemStoneUpgradeTable]] | 0xb0 (pin) | TSingleton<CItemGemStoneUpgradeTable>, CCacheData, CValidData<CItemGemStoneUpgradeTable> | source |
-| [[Class Atlas - commonfiles (0-9-C)#citemlapensharddata|CItemLapenshardData]] | 0x48 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (0-9-C)#citemlapenshardtable|CItemLapenshardTable]] | 0x1b8 (pin) | TSingleton<CItemLapenshardTable>, CCacheData, CValidData<CItemLapenshardTable> | source |
-| [[Class Atlas - commonfiles (0-9-C)#citemlinkdata|CItemLinkData]] | 0x28 (pin) | CHyperLinkData | source |
-| [[Class Atlas - commonfiles (0-9-C)#citemoption|CItemOption]] | 0x2f8 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#citemoptiontable|CItemOptionTable]] | 0x118 (pin) | TSingleton<CItemOptionTable>, CValidData<CItemOptionTable> | source |
-| [[Class Atlas - commonfiles (C)#citemrepackingscrolldata|CItemRePackingScrollData]] | 0x68 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#citemrepackingscrolltable|CItemRePackingScrollTable]] | 0xb0 (pin) | TSingleton<CItemRePackingScrollTable>, CCacheData, CValidData<CItemRePackingScrollTable> | source |
-| [[Class Atlas - commonfiles (C)#citemsocket|CItemSocket]] | 0xf0 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#citemsocketdata|CItemSocketData]] | 0x30 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#citemsocketdatacontainer|CItemSocketDataContainer]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#citemsocketscrolldata|CItemSocketScrollData]] | 0x70 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#citemsocketscrolldataserver|CItemSocketScrollDataServer]] | 0x90 (scan) | CItemSocketScrollData | source |
-| [[Class Atlas - commonfiles (C)#citemsocketscrolltable|CItemSocketScrollTable]] | 0xb0 (pin) | TSingleton<CItemSocketScrollTable>, CCacheData, CValidData<CItemSocketScrollTable> | source |
-| [[Class Atlas - commonfiles (C)#citemsocketsystemutilenablesocketunlockfunction|CItemSocketSystemUtil::EnableSocketUnlockFunction]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#citemsockettable|CItemSocketTable]] | 0xa8 (pin) | TSingleton<CItemSocketTable>, CCacheData | source |
-| [[Class Atlas - commonfiles (C)#citemstatus|CItemStatus]] | 0x48 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#citemtabnametable|CItemTabNameTable]] | 0x198 (pin) | - | source |
-| [[Class Atlas - commonfiles (C)#citemtransfercitembinding|CItemTransfer::CItemBinding]] | 0x28 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#citemugc|CItemUgc]] | 0xd8 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cjobconditiontable|CJobConditionTable]] | 0x88 (pin) | TSingleton<CJobConditionTable>, CValidData<CJobConditionTable> | source |
-| [[Class Atlas - commonfiles (C)#clearningquestdata|CLearningQuestData]] | 0x48 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#clearningquesttable|CLearningQuestTable]] | 0x38 (pin) | TSingleton<CLearningQuestTable> | source |
-| [[Class Atlas - commonfiles (C)#clinkachieveid|CLinkAchieveID]] | 0x20 (pin) | CHyperLinkData | source |
-| [[Class Atlas - commonfiles (C)#clinkblackmarketsn|CLinkBlackMarketSN]] | 0x30 (pin) | CItemLinkData | source |
-| [[Class Atlas - commonfiles (C)#clinkcashsaleproduct|CLinkCashSaleProduct]] | 0x20 (pin) | CHyperLinkData | source |
-| [[Class Atlas - commonfiles (C)#clinkitemguid|CLinkItemGUID]] | 0x30 (pin) | CItemLinkData | source |
-| [[Class Atlas - commonfiles (C)#clinkitemid|CLinkItemID]] | 0x30 (pin) | CItemLinkData | source |
-| [[Class Atlas - commonfiles (C)#clinkmeratmarketproduct|CLinkMeratMarketProduct]] | 0x38 (pin) | CItemLinkData | source |
-| [[Class Atlas - commonfiles (C)#clinkserialid|CLinkSerialID]] | 0x30 (pin) | CItemLinkData | source |
-| [[Class Atlas - commonfiles (C)#clocalelanguage|CLocaleLanguage]] | 0x28 (pin) | TSingleton<CLocaleLanguage> | source |
-| [[Class Atlas - commonfiles (C)#clocalelanguagedata|CLocaleLanguageData]] | 0x80 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#clogcustomgroup|CLogCustomGroup]] | 0x58 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#clogstring|CLogString]] | 0x188 (pin) | CThread, TSingleton<CLogString> | source |
-| [[Class Atlas - commonfiles (C)#clogstringctx|CLogStringCtx]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#clua|CLua]] | 0x70 (pin) | - | source |
-| [[Class Atlas - commonfiles (C)#cluacluacontext|CLua::CLuaContext]] | 0x60 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#clubpacketinvite|Club::PacketInvite]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#clubsavemember|Club::SaveMember]] | 0x48 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cmaid|CMaid]] | 0xf8 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cmaiddesctable|CMaidDescTable]] | 0x40 (pin) | TSingleton<CMaidDescTable>, CValidData<CMaidDescTable> | source |
-| [[Class Atlas - commonfiles (C)#cmaidexptable|CMaidExpTable]] | 0x40 (pin) | TSingleton<CMaidExpTable>, CValidData<CMaidExpTable> | source |
-| [[Class Atlas - commonfiles (C)#cmaidgradejockpottable|CMaidGradeJockpotTable]] | 0x70 (pin) | TSingleton<CMaidGradeJockpotTable>, CValidData<CMaidGradeJockpotTable> | source |
-| [[Class Atlas - commonfiles (C)#cmaidinfotable|CMaidInfoTable]] | 0x40 (pin) | TSingleton<CMaidInfoTable>, CValidData<CMaidInfoTable> | source |
-| [[Class Atlas - commonfiles (C)#cmaidmanufacturemsgtable|CMaidManufactureMsgTable]] | 0x40 (pin) | TSingleton<CMaidManufactureMsgTable>, CValidData<CMaidManufactureMsgTable> | source |
-| [[Class Atlas - commonfiles (C)#cmaidrecipe|CMaidRecipe]] | 0x60 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cmaidrecipegrouptable|CMaidRecipeGroupTable]] | 0x40 (pin) | TSingleton<CMaidRecipeGroupTable>, CValidData<CMaidRecipeGroupTable> | source |
-| [[Class Atlas - commonfiles (C)#cmaidrecipetable|CMaidRecipeTable]] | 0x40 (pin) | TSingleton<CMaidRecipeTable>, CValidData<CMaidRecipeTable> | source |
-| [[Class Atlas - commonfiles (C)#cmanufacture|CManufacture]] | 0x40 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cmarketbuylimithistory|CMarketBuyLimitHistory]] | 0x58 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cmasteryinteriortable|CMasteryInteriorTable]] | 0xe0 (pin) | TSingleton<CMasteryInteriorTable> | source |
-| [[Class Atlas - commonfiles (C)#cmasteryreceipe|CMasteryReceipe]] | 0xc0 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cmasterytable|CMasteryTable]] | 0x328 (pin) | TSingleton<CMasteryTable>, CValidData<CMasteryTable> | source |
-| [[Class Atlas - commonfiles (C)#cmd5checksum|CMD5Checksum]] | 0x60 (scan) | - | source |
-| [[Class Atlas - commonfiles (C)#cmentor|CMentor]] | 0x60 (pin) | CPtred, CInOutStreamInterface | source |
-| [[Class Atlas - commonfiles (C)#cmentorpairmodepacket|CMentorPairModePacket]] | - | - | source |
-| [[Class Atlas - commonfiles (C)#cmeratmarketbasketinfo|CMeratMarketBasketInfo]] | 0x60 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cmeratmarketpacketbuypacket|CMeratMarketPacket::BuyPacket]] | 0x90 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cmeratmarketpacketerrorpacket|CMeratMarketPacket::ErrorPacket]] | 0x40 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cmeratmarketpremium|CMeratMarketPremium]] | 0x130 (pin) | TSingleton<CMeratMarketPremium>, CCacheData | source |
-| [[Class Atlas - commonfiles (C)#cmeratmarketpremiumproduct|CMeratMarketPremiumProduct]] | 0x238 (pin) | CDBPremiumProduct | source |
-| [[Class Atlas - commonfiles (C)#cmeratmarketproduct|CMeratMarketProduct]] | 0x4b0 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cmeratmarketrandomsaledata|CMeratMarketRandomSaleData]] | 0x30 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cms2filestring|CMS2FileString]] | 0x30 (pin) | - | source |
-| [[Class Atlas - commonfiles (C)#cnametagsymboldata|CNametagSymbolData]] | 0x40 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cnametagsymboltable|CNametagSymbolTable]] | 0x60 (pin) | TSingleton<CNametagSymbolTable>, CValidData<CNametagSymbolTable> | source |
-| [[Class Atlas - commonfiles (C)#cnpcdata|CNpcData]] | 0x520 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cnpcdatatable|CNpcDataTable]] | 0x118 (pin) | - | source |
-| [[Class Atlas - commonfiles (C)#cnpcregionspawndata|CNpcRegionSpawnData]] | 0x70 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cnpcshopdata|CNpcShopData]] | 0x138 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cnpcshopgivepointcontextbase|CNpcShopGivePointContextBase]] | 0x20 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cnpcshopgivepointcontextcnspring|CNpcShopGivePointContextCNSpring]] | 0x28 (pin) | CNpcShopGivePointContextBase | source |
-| [[Class Atlas - commonfiles (C)#cnpcshopitem|CNpcShopItem]] | 0xb8 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cnpcshopmeratitemsvr|CNpcShopMeratItemSvr]] | 0x40 (pin) | CNpcShopMeratItemBase | source |
-| [[Class Atlas - commonfiles (C)#cnpcshopproductproxy|CNpcShopProductProxy]] | 0x28 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cobjectdata|CObjectData]] | 0x2e0 (pin) | CCacheData | source |
-| [[Class Atlas - commonfiles (C)#cobjectdatatable|CObjectDataTable]] | 0xf0 (pin) | CCacheData, TSingleton<CObjectDataTable>, CValidData<CObjectDataTable> | source |
-| [[Class Atlas - commonfiles (C)#collectitemgroupcontext|CollectItemGroupContext]] | 0x90 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#commonstring|CommonString]] | 0xf8 (pin) | CCacheData, TSingleton<CommonString>, CValidData<CommonString> | source |
-| [[Class Atlas - commonfiles (C)#commonusereventdtrewardeventcontext|CommonUserEvent::DTRewardEventContext]] | 0x58 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#continentinfo|ContinentInfo]] | 0x28 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cosinfo|COSInfo]] | 0x18 (pin) | TSingleton<COSInfo> | source |
-| [[Class Atlas - commonfiles (C)#coupledancecontext|CoupleDanceContext]] | 0xa0 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#coutpacketbuffer|COutPacketBuffer]] | 0xf8 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#coutputstream|COutputStream]] | - | - | source |
-| [[Class Atlas - commonfiles (C)#cpackbuffer|CPackBuffer]] | - | ATL::CAtlArray<BYTE> | source |
-| [[Class Atlas - commonfiles (C)#cpackencodeflags|CPackEncodeFlags]] | 0x4 (pin) | - | source |
-| [[Class Atlas - commonfiles (C)#cpacketlogger|CPacketLogger]] | 0xe0 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cpackfile|CPackFile]] | 0x128 (pin) | - | source |
-| [[Class Atlas - commonfiles (C)#cpackfileheaderver1|CPackFileHeaderVer1]] | 0x38 (pin) | - | source |
-| [[Class Atlas - commonfiles (C)#cpackfileheaderver1data|CPackFileHeaderVer1Data]] | 0x30 (pin) | - | source |
-| [[Class Atlas - commonfiles (C)#cpackfileheaderver2|CPackFileHeaderVer2]] | 0x30 (pin) | - | source |
-| [[Class Atlas - commonfiles (C)#cpackfileheaderver2data|CPackFileHeaderVer2Data]] | 0x24 (pin) | - | source |
-| [[Class Atlas - commonfiles (C)#cpackfileheaderver3|CPackFileHeaderVer3]] | 0x30 (pin) | - | source |
-| [[Class Atlas - commonfiles (C)#cpackfileheaderver3data|CPackFileHeaderVer3Data]] | 0x28 (pin) | - | source |
-| [[Class Atlas - commonfiles (C)#cpackfileheaderverbase|CPackFileHeaderVerBase]] | 0x8 (pin) | - | source |
-| [[Class Atlas - commonfiles (C)#cpackstreamver1|CPackStreamVer1]] | 0x48 (pin) | - | source |
-| [[Class Atlas - commonfiles (C)#cpackstreamver1data|CPackStreamVer1Data]] | 0x3c (pin) | - | source |
-| [[Class Atlas - commonfiles (C)#cpackstreamver2|CPackStreamVer2]] | 0x40 (pin) | - | source |
-| [[Class Atlas - commonfiles (C)#cpackstreamver2data|CPackStreamVer2Data]] | 0x34 (pin) | - | source |
-| [[Class Atlas - commonfiles (C)#cpackstreamver3|CPackStreamVer3]] | 0x40 (pin) | - | source |
-| [[Class Atlas - commonfiles (C)#cpackstreamver3data|CPackStreamVer3Data]] | 0x38 (pin) | - | source |
-| [[Class Atlas - commonfiles (C)#cpackstreamverbase|CPackStreamVerBase]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (C)#cpcdata|CPCData]] | 0x440 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cpcdatapack|CPCDataPack]] | 0xf0 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cpetcollecttable|CPetCollectTable]] | 0x38 (pin) | - | source |
-| [[Class Atlas - commonfiles (C)#cportaldata|CPortalData]] | 0x120 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cportalhistorydata|CPortalHistoryData]] | 0x140 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cportaltable|CPortalTable]] | 0x28 (pin) | TSingleton<CPortalTable> | source |
-| [[Class Atlas - commonfiles (C)#cpricetable|CPriceTable]] | 0xc8 (pin) | CCacheData, TSingleton<CPriceTable>, CValidData<CPriceTable> | source |
-| [[Class Atlas - commonfiles (C)#cpvpinfo|CPvPInfo]] | 0x40 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cquestmasktable|CQuestMaskTable]] | 0x98 (pin) | TSingleton<CQuestMaskTable> | source |
-| [[Class Atlas - commonfiles (C)#crankingarenadatatable|CRankingArenaDataTable]] | 0x1d0 (pin) | TSingleton<CRankingArenaDataTable>, CValidData<CRankingArenaDataTable> | source |
-| [[Class Atlas - commonfiles (C)#crankugcmarketbuy|CRankUgcMarketBuy]] | 0x48 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#crankviewer|CRankViewer]] | 0x78 (pin) | TSingleton<CRankViewer> | source |
-| [[Class Atlas - commonfiles (C)#creactordatatable|CReactorDataTable]] | 0x110 (scan) | TSingleton<CReactorDataTable>, CValidData<ReactorData> | source |
-| [[Class Atlas - commonfiles (C)#crearrangecrypter|CRearrangeCrypter]] | - | IBufferCrypter | source |
-| [[Class Atlas - commonfiles (C)#cregionspawnprob|CRegionSpawnProb]] | 0x30 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cregionspawnresult|CRegionSpawnResult]] | 0x50 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#csearchguildjoin|CSearchGuildJoin]] | 0x60 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cseasoncontentsname|CSeasonContentsName]] | 0x48 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cseasondata|CSeasonData]] | 0x70 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cseasondatacurrent|CSeasonDataCurrent]] | 0x30 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cseasondatatable|CSeasonDataTable]] | 0x148 (pin) | TSingleton<CSeasonDataTable> | source |
-| [[Class Atlas - commonfiles (C)#cseasonreward|CSeasonReward]] | 0x60 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cseasonrewarddata|CSeasonRewardData]] | 0xa8 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#csereduceskillgroupcooltime|CSEReduceSkillGroupCooltime]] | 0x18 (pin) | CSpecialEffectFunction | source |
-| [[Class Atlas - commonfiles (C)#cshopcategorytable|CShopCategoryTable]] | 0xa0 (pin) | TSingleton<CShopCategoryTable>, CValidData<CShopCategoryTable>, CCacheData | source |
-| [[Class Atlas - commonfiles (C)#cskillbooktreetabconfig|CSkillBookTreeTabConfig]] | 0x70 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cskillcompactcontrolconfig|CSkillCompactControlConfig]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cskillcompactcontroltable|CSkillCompactControlTable]] | 0x10 (pin) | TSingleton<CSkillCompactControlTable>, CValidData<CSkillCompactControlTable> | source |
-| [[Class Atlas - commonfiles (C)#csounddataentry|CSoundDataEntry]] | 0x18 (pin) | - | source |
-| [[Class Atlas - commonfiles (C)#csounddatatable|CSoundDataTable]] | 0x40 (pin) | TSingleton<CSoundDataTable> | source |
-| [[Class Atlas - commonfiles (C)#cspawnnpcguaranteeinfo|CSpawnNpcGuaranteeInfo]] | 0x30 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cspecialeffectfunction|CSpecialEffectFunction]] | 0x18 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cspecialeffectfunctionmanager|CSpecialEffectFunctionManager]] | 0x50 (pin) | TSingleton<CSpecialEffectFunctionManager> | source |
-| [[Class Atlas - commonfiles (C)#cstopwatch|CStopWatch]] | 0x20 (pin) | - | source |
-| [[Class Atlas - commonfiles (C)#cstopwatchex|CStopWatchEx]] | 0x60 (pin) | CStopWatch | source |
-| [[Class Atlas - commonfiles (C)#cstringtostringmap|CStringToStringMap]] | - | - | source |
-| [[Class Atlas - commonfiles (C)#csystemmailcontent|CSystemMailContent]] | 0x50 (pin) | CCacheData, CValidData<CSystemMailContent> | source |
-| [[Class Atlas - commonfiles (C)#ctablecrypter|CTableCrypter]] | - | IBufferCrypter | source |
-| [[Class Atlas - commonfiles (C)#ctaileffectdatatable|CTailEffectDataTable]] | 0x78 (pin) | TSingleton<CTailEffectDataTable> | source |
-| [[Class Atlas - commonfiles (C)#ctalkscript|CTalkScript]] | 0x90 (pin) | CPtred, CValidData<CTalkScript> | source |
-| [[Class Atlas - commonfiles (C)#ctitle|CTitle]] | 0x30 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#ctitletable|CTitleTable]] | 0x98 (pin) | TSingleton<CTitleTable> | source |
-| [[Class Atlas - commonfiles (C)#ctrafficoptimizer|CTrafficOptimizer]] | 0x50 (pin) | TSingleton<CTrafficOptimizer> | source |
-| [[Class Atlas - commonfiles (C)#cubeowner|CubeOwner]] | 0x30 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cubesalable|CubeSalable]] | 0x78 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cugcbanneremptyproxy|CUgcBannerEmptyProxy]] | 0x18 (pin) | IUgcProxy | source |
-| [[Class Atlas - commonfiles (C)#cugcbannerpost|CUgcBannerPost]] | 0x50 (pin) | CUgcBannerProxy | source |
-| [[Class Atlas - commonfiles (C)#cugcbannerproxy|CUgcBannerProxy]] | 0x20 (pin) | IUgcProxy | source |
-| [[Class Atlas - commonfiles (C)#cugcbannerreserve|CUgcBannerReserve]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cugcbannerrollingimage|CUgcBannerRollingImage]] | 0x80 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cugcbannerrollingimageproxy|CUgcBannerRollingImageProxy]] | 0x30 (pin) | IUgcProxy | source |
-| [[Class Atlas - commonfiles (C)#cugcblueprintimageproxy|CUgcBlueprintImageProxy]] | 0x38 (pin) | IUgcProxy | source |
-| [[Class Atlas - commonfiles (C)#cugcbookmark|CUgcBookMark]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cugcbuildvalidator|CUGCBuildValidator]] | 0x40 (pin) | - | source |
-| [[Class Atlas - commonfiles (C)#cugcbuildvalidatorcli|CUGCBuildValidatorCli]] | 0x48 (pin) | CUGCBuildValidator | source |
-| [[Class Atlas - commonfiles (C)#cugccharbookmark|CUgcCharBookMark]] | 0x78 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cugcdesigndata|CUGCDesignData]] | 0x58 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cugcdesigntable|CUGCDesignTable]] | 0xb0 (pin) | TSingleton<CUGCDesignTable>, CCacheData, CValidData<CUGCDesignTable> | source |
-| [[Class Atlas - commonfiles (C)#cugcguildmarkproxy|CUgcGuildMarkProxy]] | 0x28 (pin) | IUgcProxy | source |
-| [[Class Atlas - commonfiles (C)#cugcguildposterproxy|CUgcGuildPosterProxy]] | 0x30 (pin) | IUgcProxy | source |
-| [[Class Atlas - commonfiles (C)#cugcitemcube|CUgcItemCube]] | 0x50 (pin) | CUgcItemProxy | source |
-| [[Class Atlas - commonfiles (C)#cugcitemiconpc|CUgcItemIconPC]] | 0x98 (pin) | CUgcItemProxy | source |
-| [[Class Atlas - commonfiles (C)#cugcitemmusicnote|CUgcItemMusicNote]] | 0x60 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cugcitempc|CUgcItemPC]] | 0x50 (pin) | CUgcItemProxy | source |
-| [[Class Atlas - commonfiles (C)#cugcitemproxy|CUgcItemProxy]] | 0x48 (pin) | IUgcProxy | source |
-| [[Class Atlas - commonfiles (C)#cugcitemridee|CUgcItemRidee]] | 0x50 (pin) | CUgcItemProxy | source |
-| [[Class Atlas - commonfiles (C)#cugcmapdata|CUGCMapData]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cugcmappackagedata|CUGCMapPackageData]] | 0x50 (pin) | CCacheData | source |
-| [[Class Atlas - commonfiles (C)#cugcmapsetitemdata|CUGCMapSetItemData]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cugcmapsetiteminfo|CUGCMapSetItemInfo]] | 0x40 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cugcmapsetitemtable|CUGCMapSetItemTable]] | 0x90 (pin) | CCacheData, TSingleton<CUGCMapSetItemTable> | source |
-| [[Class Atlas - commonfiles (C)#cugcmarketproduct|CUgcMarketProduct]] | 0x248 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cugcmarketschcond|CUgcMarketSchCond]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cugcmarketseller|CUgcMarketSeller]] | 0x98 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cugcpremiumproduct|CUgcPremiumProduct]] | 0x28 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cugcprereserve|CUgcPreReserve]] | 0x50 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cugcregistbanner|CUgcRegistBanner]] | 0xf0 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cugcshopbannerproxy|CUgcShopBannerProxy]] | 0x28 (pin) | IUgcProxy | source |
-| [[Class Atlas - commonfiles (C)#cugcupload|CUgcUpload]] | 0x98 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cugcuploadproxy|CUgcUploadProxy]] | 0x38 (pin) | IUgcProxy | source |
-| [[Class Atlas - commonfiles (C)#cugcuserproxy|CUgcUserProxy]] | 0x40 (pin) | IUgcProxy | source |
-| [[Class Atlas - commonfiles (C)#cuserchangeableitemhistory|CUserChangeableItemHistory]] | 0x50 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cuserconditioneventdata|CUserConditionEventData]] | 0xb8 (pin) | CCacheData, CValidData<CUserConditionEventData> | source |
-| [[Class Atlas - commonfiles (C)#cusermail|CUserMail]] | 0xe0 (pin) | - | source |
-| [[Class Atlas - commonfiles (C)#cvipbenefiteffect|CVIPBenefitEffect]] | 0x20 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cvipbenefititem|CVIPBenefitItem]] | 0x30 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cvipgoods|CVIPGoods]] | 0xf0 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (C)#cviptable|CVIPTable]] | 0x140 (pin) | TSingleton<CVIPTable>, CValidData<CVIPTable> | source |
-| [[Class Atlas - commonfiles (C)#cxorcrypter|CXORCrypter]] | - | IBufferCrypter | source |
-| [[Class Atlas - commonfiles (D-G)#damagecalculatorinfo|DamageCalculatorInfo]] | 0x178 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (D-G)#defaultitemdata|DefaultItemData]] | 0x28 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (D-G)#dropnifdata|DropNifData]] | 0x20 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (D-G)#dungeonbonusrewardctx|DungeonBonusRewardCtx]] | 0x48 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (D-G)#dungeonbuffeventctx|DungeonBuffEventCtx]] | 0x40 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (D-G)#dungeonextrarewardcountctx|DungeonExtraRewardCountCtx]] | 0x30 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (D-G)#dungeonlobbyctx|DungeonLobbyCtx]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (D-G)#dungeonmissiondata|DungeonMissionData]] | 0x30 (pin) | ClassObject | source |
-| [[Class Atlas - commonfiles (D-G)#dungeonmissiondatadamagebyskill|DungeonMissionDataDamageBySkill]] | 0x50 (pin) | DungeonMissionData | source |
-| [[Class Atlas - commonfiles (D-G)#dungeonmissiondatadamagetonpc|DungeonMissionDataDamageToNpc]] | 0x50 (pin) | DungeonMissionData | source |
-| [[Class Atlas - commonfiles (D-G)#dungeonmissiondatagainbuff|DungeonMissionDataGainBuff]] | 0x40 (pin) | DungeonMissionData | source |
-| [[Class Atlas - commonfiles (D-G)#dungeonmissiondatakillnpc|DungeonMissionDataKillNpc]] | 0x48 (pin) | DungeonMissionData | source |
-| [[Class Atlas - commonfiles (D-G)#dungeonmissiondatalasthitnpc|DungeonMissionDataLastHitNpc]] | 0x40 (pin) | DungeonMissionData | source |
-| [[Class Atlas - commonfiles (D-G)#dungeonmissiondatalimitusercount|DungeonMissionDataLimitUserCount]] | 0x38 (pin) | DungeonMissionData | source |
-| [[Class Atlas - commonfiles (D-G)#dungeonmissiondataplaytime|DungeonMissionDataPlayTime]] | 0x38 (pin) | DungeonMissionData | source |
-| [[Class Atlas - commonfiles (D-G)#dungeonmissiondatatable|DungeonMissionDataTable]] | 0x18 (pin) | TSingleton<DungeonMissionDataTable> | source |
-| [[Class Atlas - commonfiles (D-G)#dungeonmissiondatatrigger|DungeonMissionDataTrigger]] | 0x30 (pin) | DungeonMissionData | source |
-| [[Class Atlas - commonfiles (D-G)#dungeonmissiondatauseinteractobject|DungeonMissionDataUseInteractObject]] | 0x38 (pin) | DungeonMissionData | source |
-| [[Class Atlas - commonfiles (D-G)#dungeonmissiondatauseskill|DungeonMissionDataUseSkill]] | 0x38 (pin) | DungeonMissionData | source |
-| [[Class Atlas - commonfiles (D-G)#dungeonrankrequire|DungeonRankRequire]] | 0x20 (pin) | - | source |
-| [[Class Atlas - commonfiles (D-G)#dungeonrankreward|DungeonRankReward]] | 0x28 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (D-G)#dungeonrankrewardbase|DungeonRankRewardBase]] | 0x40 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (D-G)#dungeonrankrewarditem|DungeonRankRewardItem]] | - | - | source |
-| [[Class Atlas - commonfiles (D-G)#dungeonrecord|DungeonRecord]] | 0x88 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (D-G)#dungeonrewardcoupon|DungeonRewardCoupon]] | 0x50 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (D-G)#dungeonrewardinfo|DungeonRewardInfo]] | 0x40 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (D-G)#dungeonroom|DungeonRoom]] | 0x208 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (D-G)#dungeonroomless|DungeonRoomLess]] | - | - | source |
-| [[Class Atlas - commonfiles (D-G)#dungeonroomtable|DungeonRoomTable]] | 0x108 (pin) | TSingleton<DungeonRoomTable>, CValidData<DungeonRoomTable> | source |
-| [[Class Atlas - commonfiles (D-G)#dungeonrounddata|DungeonRoundData]] | 0x20 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (D-G)#dungeonroundgroup|DungeonRoundGroup]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (D-G)#dungeonseason|DungeonSeason]] | 0x68 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (D-G)#dungeonseasonitemgift|DungeonSeasonItemGift]] | 0x38 (pin) | ItemGift | source |
-| [[Class Atlas - commonfiles (D-G)#dungeonunitedweeklyreward|DungeonUnitedWeeklyReward]] | 0x28 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (D-G)#easeincalculator|EaseInCalculator]] | - | IDistanceCalculator | source |
-| [[Class Atlas - commonfiles (D-G)#easeoutcalculator|EaseOutCalculator]] | - | IDistanceCalculator | source |
-| [[Class Atlas - commonfiles (D-G)#enchantrateeventcontext|EnchantRateEventContext]] | 0x28 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (D-G)#epicrestartcontext|EpicRestartContext]] | 0x80 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (D-G)#eventquestcontext|EventQuestContext]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (D-G)#eventshopnpccontext|EventShopNpcContext]] | 0x28 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (D-G)#eventstructdtreward|EventStruct::DTReward]] | 0x48 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (D-G)#eventtimelimitdungeoncontext|EventTimeLimitDungeonContext]] | 0x28 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (D-G)#exception|Exception]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (D-G)#extendareainfo|ExtendAreaInfo]] | 0x30 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (D-G)#extendheightinfo|ExtendHeightInfo]] | 0x28 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (D-G)#festivalcontext|FestivalContext]] | 0x40 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (D-G)#fieldeffectcontext|FieldEffectContext]] | 0x40 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (D-G)#fieldproperty|FieldProperty]] | 0x18 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (D-G)#fieldpropertyambientlight|FieldPropertyAmbientLight]] | 0x20 (pin) | FieldProperty | source |
-| [[Class Atlas - commonfiles (D-G)#fieldpropertydirectionallight|FieldPropertyDirectionalLight]] | 0x28 (pin) | FieldProperty | source |
-| [[Class Atlas - commonfiles (D-G)#fieldpropertyenablelocalcamera|FieldPropertyEnableLocalCamera]] | 0x20 (pin) | FieldProperty | source |
-| [[Class Atlas - commonfiles (D-G)#fieldpropertygravity|FieldPropertyGravity]] | 0x20 (pin) | FieldProperty | source |
-| [[Class Atlas - commonfiles (D-G)#fieldpropertyhidemypc|FieldPropertyHideMyPC]] | 0x18 (pin) | FieldProperty | source |
-| [[Class Atlas - commonfiles (D-G)#fieldpropertylockmypc|FieldPropertyLockMyPC]] | 0x18 (pin) | FieldProperty | source |
-| [[Class Atlas - commonfiles (D-G)#fieldpropertymusicconcert|FieldPropertyMusicConcert]] | 0x28 (pin) | FieldProperty | source |
-| [[Class Atlas - commonfiles (D-G)#fieldpropertyphotostudio|FieldPropertyPhotoStudio]] | 0x20 (pin) | FieldProperty | source |
-| [[Class Atlas - commonfiles (D-G)#fieldpropertysightrange|FieldPropertySightRange]] | 0x30 (pin) | FieldProperty | source |
-| [[Class Atlas - commonfiles (D-G)#fieldpropertyusertagsymbol|FieldPropertyUserTagSymbol]] | 0x28 (pin) | FieldProperty | source |
-| [[Class Atlas - commonfiles (D-G)#fieldpropertyweather|FieldPropertyWeather]] | 0x20 (pin) | FieldProperty | source |
-| [[Class Atlas - commonfiles (D-G)#fieldwardata|FieldWarData]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (D-G)#fieldwardatatable|FieldWarDataTable]] | 0x40 (pin) | TSingleton<FieldWarDataTable>, CValidData<FieldWarDataTable> | source |
-| [[Class Atlas - commonfiles (D-G)#fieldwargroup|FieldWarGroup]] | 0x50 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (D-G)#gachaboxdata|GachaBoxData]] | 0x60 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (D-G)#gallerycontext|GalleryContext]] | 0x78 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (D-G)#gameevent|GameEvent]] | 0xd0 (pin) | ClassObject | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventadventurelevelbonusexprate|GameEventAdventureLevelBonusExpRate]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventarcadeopen|GameEventArcadeOpen]] | 0xe8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventattendgift|GameEventAttendGift]] | 0x128 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventbattlepetspawn|GameEventBattlePetSpawn]] | 0xe0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventbingoevent|GameEventBingoEvent]] | 0xe0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventblackmarketfeediscount|GameEventBlackMarketFeeDiscount]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventbluemarble|GameEventBlueMarble]] | 0xe0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventburninglevelup|GameEventBurningLevelup]] | 0xe0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventcashattend|GameEventCashAttend]] | 0xf0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventcharactercountrestricted|GameEventCharacterCountRestricted]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventchatfiltering|GameEventChatFiltering]] | 0xf0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventcollectitemgroup|GameEventCollectItemGroup]] | 0xe0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventconstructshowitem|GameEventConstructShowItem]] | 0x110 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventcoupledance|GameEventCoupleDance]] | 0xe0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventcustomtriggerstring|GameEventCustomTriggerString]] | 0x100 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventdeleteurlcache|GameEventDeleteUrlCache]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventdtreward|GameEventDTReward]] | 0xf0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventdungeonbonusreward|GameEventDungeonBonusReward]] | 0xe0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventdungeonentertimelimit|GameEventDungeonEnterTimeLimit]] | 0xe8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventdungeonextrareward|GameEventDungeonExtraReward]] | 0x118 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventdungeonopenperiod|GameEventDungeonOpenPeriod]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventdungeonroomshutdown|GameEventDungeonRoomShutdown]] | 0xe0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventenchantrate|GameEventEnchantRate]] | 0xe0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventepicrestart|GameEventEpicRestart]] | 0xe8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventeventfieldpopup|GameEventEventFieldPopup]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventexchangescrollsale|GameEventExchangeScrollSale]] | 0xf8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventfestival|GameEventFestival]] | 0xe0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventfieldeffect|GameEventFieldEffect]] | 0xe0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventfieldshutdown|GameEventFieldShutdown]] | 0xe0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventfinddungeonhelperbonus|GameEventFindDungeonHelperBonus]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventfinishpayback|GameEventFinishPayback]] | 0xd0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventfreeairtaxi|GameEventFreeAirTaxi]] | 0xd0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventgallery|GameEventGallery]] | 0xe0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventgamemenupopup|GameEventGameMenuPopup]] | 0xe0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventguildchampionship|GameEventGuildChampionship]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventguildcoin|GameEventGuildCoin]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventguildeventfund|GameEventGuildEventFund]] | 0xd0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventguildexp|GameEventGuildExp]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventguildfund|GameEventGuildFund]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventguildpersonalskillsale|GameEventGuildPersonalSkillSale]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventguildskillsale|GameEventGuildSkillSale]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventguildvsgameopen|GameEventGuildVsGameOpen]] | 0xd0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventignoreconstructionlockevent|GameEventIgnoreConstructionLockEvent]] | 0xf0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventitembox|GameEventItemBox]] | 0xe8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventitembuff|GameEventItemBuff]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventitemtraderestriction|GameEventItemTradeRestriction]] | 0x118 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventleveluppackage|GameEventLevelUpPackage]] | 0xe0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventlobbymap|GameEventLobbyMap]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventloginnotice|GameEventLoginNotice]] | 0xd0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventlongtermattendgift|GameEventLongTermAttendGift]] | 0xe8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventmassiveconstructionevent|GameEventMassiveConstructionEvent]] | 0x118 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventmasteryreduce|GameEventMasteryReduce]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventmasteryreward|GameEventMasteryReward]] | 0xe0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventmeratmarketnotice|GameEventMeratMarketNotice]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventmeratmarketopentab|GameEventMeratMarketOpenTab]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventmesorevival|GameEventMesoRevival]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventnpceventdrop|GameEventNpcEventDrop]] | 0xe0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventnpcshopgivepoint|GameEventNpcShopGivePoint]] | 0xe0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventnpcshopresetpricesale|GameEventNpcShopResetPriceSale]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventnpcshoptalk|GameEventNpcShopTalk]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventonlinepatch|GameEventOnlinePatch]] | 0xd0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventontime|GameEventOntime]] | 0xe0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventpcbangsahottime|GameEventPCBangSAHotTime]] | 0xf0 (pin) | GameEventSAHotTime | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventpetbattleexp|GameEventPetBattleExp]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventpetcomposesale|GameEventPetComposeSale]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventpetmastery|GameEventPetMastery]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventpremiummarketsale|GameEventPremiumMarketSale]] | 0xf0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventpublictest|GameEventPublicTest]] | 0xd0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventquestadditionalreward|GameEventQuestAdditionalReward]] | 0xe8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventquesttag|GameEventQuestTag]] | 0xe0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventrankduel|GameEventRankDuel]] | 0xe0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventreactor|GameEventReactor]] | 0xe0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventreturnuser|GameEventReturnUser]] | 0xf0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventrps|GameEventRps]] | 0xe0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventsahottime|GameEventSAHotTime]] | 0xf0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventsale|GameEventSale]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventsaleautofishing|GameEventSaleAutoFishing]] | 0xe0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventsaleautoplayinstrument|GameEventSaleAutoPlayInstrument]] | 0xe0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventsalebeautyshop|GameEventSaleBeautyShop]] | 0xe0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventsalechat|GameEventSaleChat]] | 0xe0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventsaleenchant|GameEventSaleEnchant]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventsalegemstoneupgrade|GameEventSaleGemStoneUpgrade]] | 0xd8 (pin) | GameEventSale | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventsalehousing|GameEventSaleHousing]] | 0x100 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventsaleitemsrestricted|GameEventSaleItemsRestricted]] | 0xf0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventsalelapenshardupgradergb|GameEventSaleLapenshardUpgradeRGB]] | 0xd8 (pin) | GameEventSale | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventsalepetcrystal|GameEventSalePetCrystal]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (D-G)#gameeventsaleremake|GameEventSaleRemake]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (G-T)#gameeventsaleskillupgrade|GameEventSaleSkillUpgrade]] | 0xf0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (G-T)#gameeventsaleugcdesign|GameEventSaleUGCDesign]] | 0xd8 (pin) | GameEventSale | source |
-| [[Class Atlas - commonfiles (G-T)#gameeventshutdown|GameEventShutdown]] | 0xf8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (G-T)#gameeventshutdownbillboard|GameEventShutdownBillboard]] | 0xd0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (G-T)#gameeventshutdowndummy|GameEventShutdownDummy]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (G-T)#gameeventshutdowndungeonmatch|GameEventShutdownDungeonMatch]] | 0xf8 (pin) | GameEventShutdown | source |
-| [[Class Atlas - commonfiles (G-T)#gameeventshutdownfunctionitem|GameEventShutdownFunctionItem]] | 0xe0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (G-T)#gameeventshutdowninteractobjectid|GameEventShutdownInteractObjectId]] | 0xe0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (G-T)#gameeventshutdownnoparam|GameEventShutdownNoParam]] | 0xf8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (G-T)#gameeventshutdownskillitem|GameEventShutdownSkillItem]] | 0xe0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (G-T)#gameeventshutdownugcbanner|GameEventShutdownUGCBanner]] | 0xd0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (G-T)#gameeventshutdownugcdownload|GameEventShutdownUGCDownload]] | 0xf8 (pin) | GameEventShutdown | source |
-| [[Class Atlas - commonfiles (G-T)#gameeventshutdownugcupload|GameEventShutdownUGCUpload]] | 0xf8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (G-T)#gameeventsnowman|GameEventSnowman]] | 0xe8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (G-T)#gameeventstampevent|GameEventStampEvent]] | 0xe8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (G-T)#gameeventstampeventchar|GameEventStampEventChar]] | 0xe8 (pin) | GameEventStampEvent | source |
-| [[Class Atlas - commonfiles (G-T)#gameeventstarshop|GameEventStarShop]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (G-T)#gameeventstringboard|GameEventStringBoard]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (G-T)#gameeventstringboardlink|GameEventStringBoardLink]] | 0xd0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (G-T)#gameeventtimerunevent|GameEventTimeRunEvent]] | 0xe0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (G-T)#gameeventtrafficoptimizer|GameEventTrafficOptimizer]] | 0xd0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (G-T)#gameeventtransferitembound|GameEventTransferItemBound]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (G-T)#gameeventtreewatering|GameEventTreeWatering]] | 0xf8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (G-T)#gameeventugcmapcommendationgm|GameEventUgcMapCommendationGM]] | 0xe8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (G-T)#gameeventugcmapcontractsale|GameEventUGCMapContractSale]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (G-T)#gameeventugcmapextensionsale|GameEventUGCMapExtensionSale]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (G-T)#gameeventugcmapsalecoupon|GameEventUGCMapSaleCoupon]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (G-T)#gameeventupdatestring|GameEventUpdateString]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (G-T)#gameeventusercondition|GameEventUserCondition]] | 0xe0 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (G-T)#gameeventuservalue|GameEventUserValue]] | 0x48 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#gameeventvariable|GameEventVariable]] | 0x40 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#gameeventworldmapicon|GameEventWorldmapIcon]] | 0xd8 (pin) | GameEvent | source |
-| [[Class Atlas - commonfiles (G-T)#hideandseekinfo|HideAndSeek::Info]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#hideandseekobjectdata|HideAndSeek::ObjectData]] | 0x28 (pin) | CCacheData | source |
-| [[Class Atlas - commonfiles (G-T)#homeblockinfo|HomeBlockInfo]] | 0x58 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#ibuffercrypter|IBufferCrypter]] | - | - | source |
-| [[Class Atlas - commonfiles (G-T)#imagejsonallocator|ImageJsonAllocator]] | 0x28 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#imagejsonbuffer|ImageJsonBuffer]] | 0x30 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#imagejsoncrtallocator|ImageJsonCrtAllocator]] | - | - | source |
-| [[Class Atlas - commonfiles (G-T)#imagejsondocument|ImageJsonDocument]] | 0x58 (pin) | ImageJsonValue | source |
-| [[Class Atlas - commonfiles (G-T)#imagejsonreader|ImageJsonReader]] | 0x140 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#imagejsonstack|ImageJsonStack]] | - | - | source |
-| [[Class Atlas - commonfiles (G-T)#imagejsonstringstream|ImageJsonStringStream]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#imagejsonvalue|ImageJsonValue]] | 0x14 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#imagejsonwriter|ImageJsonWriter]] | 0x38 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#interiorpointreward|InteriorPointReward]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#itemable|ItemAble]] | 0x8 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#itemboxeventcontext|ItemBoxEventContext]] | 0x40 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#itembreakcommonbreakitem|ItemBreakCommon::BreakItem]] | 0x28 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#itembreakcommonbreakpreview|ItemBreakCommon::BreakPreview]] | 0x20 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#itembreakcommonunk_previewamount|ItemBreakCommon::Unk_PreviewAmount]] | - | - | source |
-| [[Class Atlas - commonfiles (G-T)#itemcolorex|ItemColorEx]] | 0x48 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#itemdropcontext|ItemDropContext]] | 0x38 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#itemdropcount|ItemDropCount]] | 0x8 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#itemdropdata|ItemDropData]] | 0x80 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#itemdropdataglobal|ItemDropDataGlobal]] | 0x88 (pin) | ItemDropData | source |
-| [[Class Atlas - commonfiles (G-T)#itemdropdataindividual|ItemDropDataIndividual]] | 0x90 (pin) | ItemDropData | source |
-| [[Class Atlas - commonfiles (G-T)#itemdropeffect|ItemDropEffect]] | 0x88 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#itemdropfilter|ItemDropFilter]] | - | - | source |
-| [[Class Atlas - commonfiles (G-T)#itemdropglobalbox|ItemDropGlobalBox]] | 0x48 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#itemdropglobalboxgroup|ItemDropGlobalBoxGroup]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#itemdropglobalgroup|ItemDropGlobalGroup]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#itemdropindividualbox|ItemDropIndividualBox]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#itemdropindividualgroup|ItemDropIndividualGroup]] | 0x78 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#itemdropitemlife|ItemDropItemLife]] | 0x30 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#itemdroppicker|ItemDropPicker]] | - | - | source |
-| [[Class Atlas - commonfiles (G-T)#itemdropresult|ItemDropResult]] | 0x70 (pin) | ItemAble, CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#itemdroptable|ItemDropTable]] | 0x110 (pin) | TSingleton<ItemDropTable>, CValidData<ItemDropTable> | source |
-| [[Class Atlas - commonfiles (G-T)#itemdummyinfo|ItemDummyInfo]] | 0x38 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#itementity|ItemEntity]] | 0x30 (pin) | CPtred, ItemAble | source |
-| [[Class Atlas - commonfiles (G-T)#itemgachaboxtable|ItemGachaBoxTable]] | 0x18 (pin) | TSingleton<ItemGachaBoxTable> | source |
-| [[Class Atlas - commonfiles (G-T)#itemgift|ItemGift]] | 0x30 (pin) | ItemEntity | source |
-| [[Class Atlas - commonfiles (G-T)#itemgiftpcbang|ItemGiftPcBang]] | 0x38 (pin) | ItemGift | source |
-| [[Class Atlas - commonfiles (G-T)#itemmodeldata|ItemModelData]] | 0xe0 (pin) | CCacheData | source |
-| [[Class Atlas - commonfiles (G-T)#itemmodelhead|ItemModelHead]] | 0x50 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#itemoptionconstant|ItemOptionConstant]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#itemoptionrandom|ItemOptionRandom]] | 0x48 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#itemoptionrandomcontext|ItemOptionRandomContext]] | 0x58 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#itemoptionvalue|ItemOptionValue]] | 0x28 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#itemoptionvaluerandom|ItemOptionValueRandom]] | 0x28 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#itemoptionvalueref|ItemOptionValueRef]] | 0x30 (pin) | ItemOptionValue | source |
-| [[Class Atlas - commonfiles (G-T)#itemoptionvariationdata|ItemOptionVariationData]] | 0x58 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#iugcproxy|IUgcProxy]] | 0x18 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#jobdata|JobData]] | 0x78 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#jobskill|JobSkill]] | 0x48 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#jobskilldata|JobSkillData]] | 0xb0 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#jobsystem|JobSystem]] | 0xb0 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#jobtable|JobTable]] | 0x50 (pin) | TSingleton<JobTable>, CValidData<JobTable> | source |
-| [[Class Atlas - commonfiles (G-T)#limitedquantitycontext|LimitedQuantityContext]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#linearcalculator|LinearCalculator]] | - | IDistanceCalculator | source |
-| [[Class Atlas - commonfiles (G-T)#loginbgbgmdata|LoginBgBgmData]] | 0x40 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#loginbgbgmtable|LoginBgBgmTable]] | 0x30 (pin) | TSingleton<LoginBgBgmTable>, CValidData<LoginBgBgmTable> | source |
-| [[Class Atlas - commonfiles (G-T)#longtermattendgiftcontext|LongTermAttendGiftContext]] | 0x88 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#maiddesc|MaidDesc]] | 0x80 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#maidinfo|MaidInfo]] | 0x14 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#maidingredient|MaidIngredient]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#maidmanufacturemsg|MaidManufactureMsg]] | 0x40 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#maidprofile|MaidProfile]] | 0x68 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#mailtext|MailText]] | 0x40 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#mailtextparagraph|MailTextParagraph]] | 0x38 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#mailtextvalue|MailTextValue]] | 0x18 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#masteryinteriorinfo|MasteryInteriorInfo]] | 0x40 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#mentoringcontext|MentoringContext]] | 0x50 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#mesorevivaleventcontext|MesoRevivalEventContext]] | 0x20 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#modelfloatlist|ModelFloatList]] | 0x28 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#modelgroup|ModelGroup]] | 0x38 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#modelnamedcolor|ModelNamedColor]] | 0x18 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#modelnameentry|ModelNameEntry]] | 0x38 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#modelpart|ModelPart]] | 0x158 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#mstransform|MsTransform]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#noticecubeinfo|NoticeCubeInfo]] | 0x28 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#npceventdropeventcontext|NpcEventDropEventContext]] | 0x60 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#npcshopitemlife|NpcShopItemLife]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#objectweaponinfo|ObjectWeaponInfo]] | 0x58 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#ontimeeventcontext|OntimeEventContext]] | 0x60 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#packfileheader|PackFileHeader]] | - | CPackFileHeaderVerBase, T | source |
-| [[Class Atlas - commonfiles (G-T)#packfilestream|PackFileStream]] | - | CPackStreamVerBase, T | source |
-| [[Class Atlas - commonfiles (G-T)#petgroupinfo|PetGroupInfo]] | 0x20 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#playbonusitemgift|PlayBonusItemGift]] | 0x48 (pin) | ItemGiftPcBang | source |
-| [[Class Atlas - commonfiles (G-T)#portalrandomtarget|PortalRandomTarget]] | 0xc (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#portalrandomtargetdata|PortalRandomTargetData]] | 0x40 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#preminmmarketsaleeventcontext|PreminmMarketSaleEventContext]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#probabilitylogcontext|Probability::LogContext]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#questadditionalrewardcontext|QuestAdditionalRewardContext]] | 0x80 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#questdatatable|QuestDataTable]] | 0x440 (pin) | TSingleton<QuestDataTable>, CValidData<QuestDataTable> | source |
-| [[Class Atlas - commonfiles (G-T)#questmask|QuestMask]] | 0x40 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#rankingarenadata|RankingArenaData]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#reactorcondition|ReactorCondition]] | 0x20 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#reactorconditionitem|ReactorConditionItem]] | 0x30 (pin) | ReactorCondition | source |
-| [[Class Atlas - commonfiles (G-T)#reactorcontext|ReactorContext]] | 0x50 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#reactordata|ReactorData]] | 0xb8 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#reactorstatedata|ReactorStateData]] | 0x80 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#recipelevel|RecipeLevel]] | 0x8 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#reservebannerinfo|ReserveBannerInfo]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#rewardcontents|RewardContents]] | 0x40 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#rewardcontentsitem|RewardContentsItem]] | 0x38 (pin) | ItemEntity | source |
-| [[Class Atlas - commonfiles (G-T)#rewardcontentsitemgroup|RewardContentsItemGroup]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#rewardcontentsitemtable|RewardContentsItemTable]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#rewardcontentstable|RewardContentsTable]] | 0x38 (pin) | TSingleton<RewardContentsTable> | source |
-| [[Class Atlas - commonfiles (G-T)#rideeiteminfo|RideeItemInfo]] | 0x90 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#rideoffaction|RideOffAction]] | 0x28 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#rideoffactionadditionaleffect|RideOffActionAdditionalEffect]] | 0x28 (pin) | RideOffAction | source |
-| [[Class Atlas - commonfiles (G-T)#rideoffactionautoclimb|RideOffActionAutoClimb]] | 0x28 (pin) | RideOffAction | source |
-| [[Class Atlas - commonfiles (G-T)#rideoffactionautointeraction|RideOffActionAutoInteraction]] | 0x38 (pin) | RideOffAction | source |
-| [[Class Atlas - commonfiles (G-T)#rideoffactionbeautyshop|RideOffActionBeautyShop]] | 0x28 (pin) | RideOffAction | source |
-| [[Class Atlas - commonfiles (G-T)#rideoffactioncashcall|RideOffActionCashCall]] | 0x38 (pin) | RideOffAction | source |
-| [[Class Atlas - commonfiles (G-T)#rideoffactioncoupleemotion|RideOffActionCoupleEmotion]] | 0x38 (pin) | RideOffAction | source |
-| [[Class Atlas - commonfiles (G-T)#rideoffactiondead|RideOffActionDead]] | 0x28 (pin) | RideOffAction | source |
-| [[Class Atlas - commonfiles (G-T)#rideoffactiondisablefield|RideOffActionDisableField]] | 0x28 (pin) | RideOffAction | source |
-| [[Class Atlas - commonfiles (G-T)#rideoffactiongroggy|RideOffActionGroggy]] | 0x28 (pin) | RideOffAction | source |
-| [[Class Atlas - commonfiles (G-T)#rideoffactionhideandseek|RideOffActionHideAndSeek]] | 0x28 (pin) | RideOffAction | source |
-| [[Class Atlas - commonfiles (G-T)#rideoffactionhold|RideOffActionHold]] | 0x28 (pin) | RideOffAction | source |
-| [[Class Atlas - commonfiles (G-T)#rideoffactionhomeconvenient|RideOffActionHomeConvenient]] | 0x30 (pin) | RideOffAction | source |
-| [[Class Atlas - commonfiles (G-T)#rideoffactionhomemade|RideOffActionHomemade]] | 0x40 (pin) | RideOffAction | source |
-| [[Class Atlas - commonfiles (G-T)#rideoffactioninteract|RideOffActionInteract]] | 0x38 (pin) | RideOffAction | source |
-| [[Class Atlas - commonfiles (G-T)#rideoffactionnurturing|RideOffActionNurturing]] | 0x38 (pin) | RideOffAction | source |
-| [[Class Atlas - commonfiles (G-T)#rideoffactionreact|RideOffActionReact]] | 0x38 (pin) | RideOffAction | source |
-| [[Class Atlas - commonfiles (G-T)#rideoffactionrecall|RideOffActionRecall]] | 0x30 (pin) | RideOffAction | source |
-| [[Class Atlas - commonfiles (G-T)#rideoffactionridingui|RideOffActionRidingUI]] | 0x28 (pin) | RideOffAction | source |
-| [[Class Atlas - commonfiles (G-T)#rideoffactionsummonpeton|RideOffActionSummonPetOn]] | 0x38 (pin) | RideOffAction | source |
-| [[Class Atlas - commonfiles (G-T)#rideoffactionsummonpettransfer|RideOffActionSummonPetTransfer]] | 0x30 (pin) | RideOffAction | source |
-| [[Class Atlas - commonfiles (G-T)#rideoffactiontakelr|RideOffActionTakeLR]] | 0x30 (pin) | RideOffAction | source |
-| [[Class Atlas - commonfiles (G-T)#rideoffactiontaxi|RideOffActionTaxi]] | 0x30 (pin) | RideOffAction | source |
-| [[Class Atlas - commonfiles (G-T)#rideoffactionunrideskill|RideOffActionUnRideSkill]] | 0x28 (pin) | RideOffAction | source |
-| [[Class Atlas - commonfiles (G-T)#rideoffactionusefunctionitem|RideOffActionUseFunctionItem]] | 0x38 (pin) | RideOffAction | source |
-| [[Class Atlas - commonfiles (G-T)#rideoffactionuseglideitem|RideOffActionUseGlideItem]] | 0x38 (pin) | RideOffAction | source |
-| [[Class Atlas - commonfiles (G-T)#rideoffactionuseskill|RideOffActionUseSkill]] | 0x38 (pin) | RideOffAction | source |
-| [[Class Atlas - commonfiles (G-T)#rideonaction|RideOnAction]] | 0x30 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#rideonactionadditionaleffect|RideOnActionAdditionalEffect]] | 0x38 (pin) | RideOnAction | source |
-| [[Class Atlas - commonfiles (G-T)#rideonactionhideandseek|RideOnActionHideAndSeek]] | 0x30 (pin) | RideOnAction | source |
-| [[Class Atlas - commonfiles (G-T)#rideonactionuseitem|RideOnActionUseItem]] | 0xa8 (pin) | RideOnAction | source |
-| [[Class Atlas - commonfiles (G-T)#rpscontext|RpsContext]] | 0x68 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#rpsgamedata|RpsGameData]] | 0x110 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#sahottimeeventcontext|SAHotTimeEventContext]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#salecube|SaleCube]] | 0x28 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#setiteminfo|SetItemInfo]] | 0x88 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#setitemoptionpart|SetItemOptionPart]] | 0xf8 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#sfilestringinfo|SFileStringInfo]] | 0x28 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#singletonobject|SingletonObject]] | 0x8 (scan) | - | source |
-| [[Class Atlas - commonfiles (G-T)#skillactionadditional|SkillActionAdditional]] | 0x70 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#skillactionskill|SkillActionSkill]] | 0xb0 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#skillarrow|SkillArrow]] | 0x68 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#skillattackdata|SkillAttackData]] | 0x280 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#skillbegincondition|SkillBeginCondition]] | 0x38 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#skillchain|SkillChain]] | 0x8 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#skillcondition|SkillCondition]] | 0xa0 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#skilldamage|SkillDamage]] | 0xb0 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#skilldata|SkillData]] | 0x2d8 (pin) | CCacheData | source |
-| [[Class Atlas - commonfiles (G-T)#skilldatatable|SkillDataTable]] | 0x140 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#skillglidedata|SkillGlideData]] | 0x80 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#skillhasbuffcondition|SkillHasBuffCondition]] | 0x14 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#skillleveldata|SkillLevelData]] | 0xc0 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#skillmotiondata|SkillMotionData]] | 0x110 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#skilloverlapcompare|SkillOverlapCompare]] | 0x58 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#skillpause|SkillPause]] | 0xc (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#skillupgradesaleeventcontext|SkillUpgradeSaleEventContext]] | 0x28 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#snowmancontext|SnowmanContext]] | 0x50 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#socketreconnectioninfo|SocketReconnectionInfo]] | 0x28 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#specialabilityinfo|SpecialAbilityInfo]] | 0x20 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#stampeventcontext|StampEventContext]] | 0xa8 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#stancedata|StanceData]] | 0x58 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#stanceleveldata|StanceLevelData]] | 0x28 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#stancetable|StanceTable]] | 0x38 (pin) | TSingleton<StanceTable> | source |
-| [[Class Atlas - commonfiles (G-T)#statdefinition|StatDefinition]] | 0x28 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#statesyncobjectcoupleemotion|StateSyncObjectCoupleEmotion]] | 0xe0 (pin) | Unk_StateArg22 | source |
-| [[Class Atlas - commonfiles (G-T)#statesyncobjectmicrogamecoupledance|StateSyncObjectMicroGameCoupleDance]] | 0xc8 (pin) | Unk_StateArg22 | source |
-| [[Class Atlas - commonfiles (G-T)#statesyncobjectmicrogamerps|StateSyncObjectMicroGameRps]] | 0xd0 (pin) | Unk_StateArg22 | source |
-| [[Class Atlas - commonfiles (G-T)#statesyncobjectweddingemotion|StateSyncObjectWeddingEmotion]] | 0xc8 (pin) | Unk_StateArg22 | source |
-| [[Class Atlas - commonfiles (G-T)#statlevelvalues|StatLevelValues]] | - | - | source |
-| [[Class Atlas - commonfiles (G-T)#stdhash|std::hash]] | - | - | source |
-| [[Class Atlas - commonfiles (G-T)#taileffectdata|TailEffectData]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#textfilterunit|TextFilterUnit]] | 0x78 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#timer|Timer]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#timerange|TimeRange]] | 0x20 (pin) | - | source |
-| [[Class Atlas - commonfiles (G-T)#timeruneventcontext|TimeRunEventContext]] | 0xd8 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (G-T)#tixmlattribute|TiXmlAttribute]] | 0x40 (scan) | TiXmlBase | source |
-| [[Class Atlas - commonfiles (G-T)#tixmlattributeset|TiXmlAttributeSet]] | - | - | source |
-| [[Class Atlas - commonfiles (G-T)#tixmlbase|TiXmlBase]] | 0x18 (scan) | - | source |
-| [[Class Atlas - commonfiles (G-T)#tixmlcursor|TiXmlCursor]] | - | - | source |
-| [[Class Atlas - commonfiles (G-T)#tixmldeclaration|TiXmlDeclaration]] | 0x68 (pin) | TiXmlNode | source |
-| [[Class Atlas - commonfiles (G-T)#tixmlelement|TiXmlElement]] | 0x90 (pin) | TiXmlNode, TiXmlBase | source |
-| [[Class Atlas - commonfiles (G-T)#tixmlhandle|TiXmlHandle]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#tixmlnode|TiXmlNode]] | 0x50 (scan) | TiXmlBase | source |
-| [[Class Atlas - commonfiles (T-W)#tixmloutstream|TiXmlOutStream]] | - | TiXmlString | source |
-| [[Class Atlas - commonfiles (T-W)#tixmlparsingdata|TiXmlParsingData]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#tixmltext|TiXmlText]] | 0x58 (scan) | TiXmlNode | source |
-| [[Class Atlas - commonfiles (T-W)#tixmlunknown|TiXmlUnknown]] | 0x50 (scan) | TiXmlNode | source |
-| [[Class Atlas - commonfiles (T-W)#tptr|TPtr]] | 0x10 (comment) | - | source |
-| [[Class Atlas - commonfiles (T-W)#treewatering_emotionday|TreeWatering_EmotionDay]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#treewatering_treeresource|TreeWatering_TreeResource]] | 0x28 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#treewatering_treestep|TreeWatering_TreeStep]] | 0x40 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#treewateringcontext|TreeWateringContext]] | 0x120 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#tshoppaymentattr|TShopPaymentAttr]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#tsocketgemstonebind|TSocketGemStoneBind]] | 0x28 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#tsocketgemstoneinfo|TSocketGemStoneInfo]] | 0x48 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#tsocketgemstonelock|TSocketGemStoneLock]] | 0x28 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#tugcgetcostinfo|TUgcGetCostInfo]] | 0x30 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#ugccubecategorytable|UGCCubeCategoryTable]] | 0x140 (scan) | TSingleton<UGCCubeCategoryTable>, CValidData<UGCCubeCategoryTable>, CCacheData | source |
-| [[Class Atlas - commonfiles (T-W)#ugcitemiconcallbackdata|UgcItemIcon::CallBackData]] | 0x40 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#ugcmapblock|UGCMapBlock]] | 0x40 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#ugcmapblueprintinfo|UGCMapBlueprintInfo]] | 0x30 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#ugcmapcommendationgmevent|UgcMapCommendationGMEvent]] | 0x30 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#ugcmapdesigninfo|UGCMapDesignInfo]] | 0x30 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#ugcmapenterblockinfo|UGCMapEnterBlockInfo]] | 0x28 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#ugcmapoptions|UGCMapOptions]] | 0x80 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#ugcmappackageinfo|UGCMapPackageInfo]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#unk_140166410|Unk_140166410]] | - | CFeatureManager | source |
-| [[Class Atlas - commonfiles (T-W)#unk_140166430|Unk_140166430]] | - | CItemOptionTable | source |
-| [[Class Atlas - commonfiles (T-W)#unk_1401a9d70|Unk_1401a9d70]] | - | CStringTable | source |
-| [[Class Atlas - commonfiles (T-W)#unk_140203550|Unk_140203550]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_140277000|Unk_140277000]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_140277690|Unk_140277690]] | 0x18 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_1402c41d0|Unk_1402c41d0]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_1402c4220|Unk_1402c4220]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_1402c4270|Unk_1402c4270]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_1402c42c0|Unk_1402c42c0]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_1402c4310|Unk_1402c4310]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_1402c4360|Unk_1402c4360]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_1402c43a0|Unk_1402c43a0]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_1402c43f0|Unk_1402c43f0]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_1402c4450|Unk_1402c4450]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_1402c44b0|Unk_1402c44b0]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_1402c4510|Unk_1402c4510]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_1402c4570|Unk_1402c4570]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_1402c45d0|Unk_1402c45d0]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_1402c4630|Unk_1402c4630]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_1402c4690|Unk_1402c4690]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_1402c46f0|Unk_1402c46f0]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_1403ed190|Unk_1403ed190]] | - | CGameEventValueExchangeScrollSale | source |
-| [[Class Atlas - commonfiles (T-W)#unk_1405e74c0|Unk_1405e74c0]] | - | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#unk_1406583d0|Unk_1406583d0]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_1406aeee0|Unk_1406aeee0]] | - | Unk_LaunchOptions | source |
-| [[Class Atlas - commonfiles (T-W)#unk_140801790|Unk_140801790]] | 0x80 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_a28|Unk_A28]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_abin|Unk_AbIn]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_about|Unk_AbOut]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_achievereward|Unk_AchieveReward]] | 0x60 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_adbarray|Unk_AdbArray]] | - | ATL::CAtlArray<Unk_AdbPtr> | source |
-| [[Class Atlas - commonfiles (T-W)#unk_adbptr|Unk_AdbPtr]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_additionalflags|Unk_AdditionalFlags]] | - | StanceTable | source |
-| [[Class Atlas - commonfiles (T-W)#unk_additionalowner|Unk_AdditionalOwner]] | 0xc (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_additionalstate|Unk_AdditionalState]] | 0x18 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_additionalvalue|Unk_AdditionalValue]] | 0x8 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_alvalue|Unk_ALValue]] | 0x30 (comment) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_arr|Unk_Arr]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_arr24|Unk_Arr24]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_asout|Unk_AsOut]] | - | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#unk_at10|Unk_At10]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_at8|Unk_At8]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_attendgiftdatagroup|Unk_AttendGiftDataGroup]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_attendptr|Unk_AttendPtr]] | 0x10 (comment) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_backouta|Unk_BackoutA]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_backoutb|Unk_BackoutB]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_backoutc|Unk_BackoutC]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_backoutd|Unk_BackoutD]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_backoute|Unk_BackoutE]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_backupitem|Unk_BackUpItem]] | - | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#unk_banchange|Unk_BanChange]] | 0x38 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_banconfig|Unk_BanConfig]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_banconsttable|Unk_BanConstTable]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_bannercfg|Unk_BannerCfg]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_bannersn|Unk_BannerSN]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_bannersn2|Unk_BannerSN2]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_banptr|Unk_BanPtr]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_banreader|Unk_BanReader]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_banwriter|Unk_BanWriter]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_basketnode|Unk_BasketNode]] | - | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#unk_beautygroupref|Unk_BeautyGroupRef]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_bindhost|Unk_BindHost]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_bindhostptr|Unk_BindHostPtr]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_bingonewtag|Unk_BingoNewTag]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_blockptr|Unk_BlockPtr]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_blockrecord|Unk_BlockRecord]] | - | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#unk_bmboxptr|Unk_BmBoxPtr]] | 0x18 (comment) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_bmitemdata|Unk_BmItemData]] | - | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#unk_bmnewtag|Unk_BmNewTag]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_bmpricemgr|Unk_BmPriceMgr]] | - | CLua | source |
-| [[Class Atlas - commonfiles (T-W)#unk_bmptr|Unk_BmPtr]] | 0x10 (comment) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_breakenhance|Unk_BreakEnhance]] | - | CItemSocket | source |
-| [[Class Atlas - commonfiles (T-W)#unk_breakflags|Unk_BreakFlags]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_breakingredient|Unk_BreakIngredient]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_breakingredients|Unk_BreakIngredients]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_breakinput|Unk_BreakInput]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_breakoutput|Unk_BreakOutput]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_breakpacket|Unk_BreakPacket]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_breakptr|Unk_BreakPtr]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_breakrecipe|Unk_BreakRecipe]] | - | CLua | source |
-| [[Class Atlas - commonfiles (T-W)#unk_breaktemplate|Unk_BreakTemplate]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_bstrblock|Unk_BstrBlock]] | 0x18 (comment) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_bstrholder|Unk_BstrHolder]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_bstrholderref|Unk_BstrHolderRef]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_buddyinputbase|Unk_BuddyInputBase]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_buddyreadstream|Unk_BuddyReadStream]] | - | CInputStream | source |
-| [[Class Atlas - commonfiles (T-W)#unk_buffptrview|Unk_BuffPtrView]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_cachedataarray|Unk_CacheDataArray]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_cachelistener|Unk_CacheListener]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_cachelistenerptr|Unk_CacheListenerPtr]] | 0x8 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_cashattendentry|Unk_CashAttendEntry]] | - | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#unk_cashenumtable|Unk_CashEnumTable]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_cashreader|Unk_CashReader]] | - | CIOBuffer, CInputStream | source |
-| [[Class Atlas - commonfiles (T-W)#unk_caslot|Unk_CaSlot]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_castate|Unk_CaState]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_caswitches|Unk_CaSwitches]] | - | CFeatureManager | source |
-| [[Class Atlas - commonfiles (T-W)#unk_chapterreward|Unk_ChapterReward]] | 0x40 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_charbookmarkowner|Unk_CharBookMarkOwner]] | - | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#unk_charuploadsns|Unk_CharUploadSNs]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_commonbytes4|Unk_CommonBytes4]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_commoncachedpacket|Unk_CommonCachedPacket]] | 0x18 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_commonfourints|Unk_CommonFourInts]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_commonintpair|Unk_CommonIntPair]] | 0x8 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_commonlog|Unk_CommonLog]] | - | CLogString | source |
-| [[Class Atlas - commonfiles (T-W)#unk_commonowner|Unk_CommonOwner]] | 0x18 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_commonpacket|Unk_CommonPacket]] | 0x38 (pin) | COutPacket | source |
-| [[Class Atlas - commonfiles (T-W)#unk_commonprice|Unk_CommonPrice]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_commonpricelist|Unk_CommonPriceList]] | 0x20 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_commonpricerecord|Unk_CommonPriceRecord]] | 0x18 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_commonpricerecordlist|Unk_CommonPriceRecordList]] | 0x20 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_commonresendqueue|Unk_CommonResendQueue]] | 0x68 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_commontimedmap|Unk_CommonTimedMap]] | 0x50 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_commonvec2|Unk_CommonVec2]] | 0x8 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_commonvec3|Unk_CommonVec3]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_commonwirerecord|Unk_CommonWireRecord]] | 0x20 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_comparestat|Unk_CompareStat]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_compressedstream|Unk_CompressedStream]] | 0x88 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_constraintpoint|Unk_ConstraintPoint]] | 0xc (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_constructionkey|Unk_ConstructionKey]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_constval|Unk_ConstVal]] | 0x58 (comment) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_countedcontainer|Unk_CountedContainer]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_crc32|Unk_Crc32]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_crslog|Unk_CrsLog]] | - | CLogString | source |
-| [[Class Atlas - commonfiles (T-W)#unk_csingval|Unk_CsIngVal]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_csvecview|Unk_CsVecView]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_cuarrayview|Unk_CuArrayView]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_cubeboxptr|Unk_CubeBoxPtr]] | 0x18 (comment) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_cubenewtag|Unk_CubeNewTag]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_cubeptr|Unk_CubePtr]] | 0x10 (comment) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_dayitemcontext|Unk_DayItemContext]] | 0x88 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#unk_daytime|Unk_DayTime]] | 0x4 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_defensescore|Unk_DefenseScore]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_dropitemdata|Unk_DropItemData]] | - | CItemData | source |
-| [[Class Atlas - commonfiles (T-W)#unk_dta30|Unk_DtA30]] | - | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#unk_dtarr20|Unk_DtArr20]] | - | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#unk_dtarr38|Unk_DtArr38]] | - | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#unk_dtctxarg|Unk_DTCtxArg]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_dtctxptr|Unk_DTCtxPtr]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_dtsk20|Unk_DtSk20]] | - | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#unk_dtsk28|Unk_DtSk28]] | - | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#unk_dtw30|Unk_DtW30]] | - | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#unk_dungeontimedvalue|Unk_DungeonTimedValue]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_dynsetref|Unk_DynSetRef]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_e16|Unk_E16]] | 0x10 (comment) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_e24|Unk_E24]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_enchanthistory|Unk_EnchantHistory]] | 0x18 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_enchantitemdata|Unk_EnchantItemData]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_enchantkeytraits|Unk_EnchantKeyTraits]] | - | ATL::CElementTraits<int> | source |
-| [[Class Atlas - commonfiles (T-W)#unk_enchantptr|Unk_EnchantPtr]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_enchantrates|Unk_EnchantRates]] | - | CItemEnchantUtil | source |
-| [[Class Atlas - commonfiles (T-W)#unk_enchantread|Unk_EnchantRead]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_enchantstatset|Unk_EnchantStatSet]] | - | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#unk_enchantwrite|Unk_EnchantWrite]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_epicrestartrange|Unk_EpicRestartRange]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_eventbase|Unk_EventBase]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_eventcore|Unk_EventCore]] | 0x50 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_eventcounters|Unk_EventCounters]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_eventextra|Unk_EventExtra]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_eventholder|Unk_EventHolder]] | - | CPtred, Unk_EventPayload | source |
-| [[Class Atlas - commonfiles (T-W)#unk_eventitem|Unk_EventItem]] | 0x18 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_eventpayload|Unk_EventPayload]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_eventptr|Unk_EventPtr]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_eventreward40|Unk_EventReward40]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_eventrewardlist|Unk_EventRewardList]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_eventrewards|Unk_EventRewards]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_exchangeitemref|Unk_ExchangeItemRef]] | 0xc (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_expbase|Unk_ExpBase]] | 0x28 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_expcurve|Unk_ExpCurve]] | 0x20 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_false|Unk_False]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_fieldnewtag|Unk_FieldNewTag]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_fieldobjectdropcontext|Unk_FieldObjectDropContext]] | 0x80 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#unk_fieldobjectdroplistcontext|Unk_FieldObjectDropListContext]] | 0x98 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#unk_fieldptr|Unk_FieldPtr]] | 0x10 (comment) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_fieldtaxi|Unk_FieldTaxi]] | 0x8 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_fieldtimespan|Unk_FieldTimeSpan]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_filearchive|Unk_FileArchive]] | 0x128 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_filearchiveentry|Unk_FileArchiveEntry]] | 0x28 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_filearchiveindex|Unk_FileArchiveIndex]] | 0x30 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_filefailure|Unk_FileFailure]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_fishrange|Unk_FishRange]] | 0x8 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_fmtbuf|Unk_FmtBuf]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_fmtbufbase|Unk_FmtBufBase]] | 0x210 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_fmtstringref|Unk_FmtStringRef]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_fmtval|Unk_FmtVal]] | - | fmt::internal::Value | source |
-| [[Class Atlas - commonfiles (T-W)#unk_fmtwriter|Unk_FmtWriter]] | - | Unk_FmtWriterBase | source |
-| [[Class Atlas - commonfiles (T-W)#unk_fmtwriterbase|Unk_FmtWriterBase]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_gachaless|Unk_GachaLess]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_gameeventintrange|Unk_GameEventIntRange]] | 0x8 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_gameeventstrpair|Unk_GameEventStrPair]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_gameeventtokenid|Unk_GameEventTokenId]] | 0x4 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_gameeventvalue258|Unk_GameEventValue258]] | 0x38 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_gameeventvalue408|Unk_GameEventValue408]] | 0x8 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_gameeventvalue8|Unk_GameEventValue8]] | 0x38 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_gameeventvalue88|Unk_GameEventValue88]] | 0x38 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_gameeventvaluec50|Unk_GameEventValueC50]] | 0x48 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_gameeventvaluedayitem|Unk_GameEventValueDayItem]] | 0x78 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_gameeventvaluedungeongroup|Unk_GameEventValueDungeonGroup]] | 0x40 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_gameeventvaluefieldobjectdrop|Unk_GameEventValueFieldObjectDrop]] | 0x78 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_gameeventvaluefieldobjectdroplist|Unk_GameEventValueFieldObjectDropList]] | 0x78 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_gameeventvaluefieldobjectdroplist2|Unk_GameEventValueFieldObjectDropList2]] | 0x78 (pin) | Unk_GameEventValueFieldObjectDropList | source |
-| [[Class Atlas - commonfiles (T-W)#unk_gameeventvalueidlists|Unk_GameEventValueIdLists]] | 0x78 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_gameeventvalueidset|Unk_GameEventValueIdSet]] | 0x40 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_gameeventvaluesum|Unk_GameEventValueSum]] | 0x48 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_gamerulec00context|Unk_GameRuleC00Context]] | - | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#unk_gameruleratemap|Unk_GameRuleRateMap]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_geboxptr|Unk_GEBoxPtr]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_gein|Unk_GEIn]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_gemanagera|Unk_GEManagerA]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_gemanagerb|Unk_GEManagerB]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_gemitemdataflags|Unk_GemItemDataFlags]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_geout|Unk_GEOut]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_gereader|Unk_GEReader]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_gfrecord|Unk_GFRecord]] | 0x18 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_giftinput|Unk_GiftInput]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_giftitem|Unk_GiftItem]] | - | CItemData | source |
-| [[Class Atlas - commonfiles (T-W)#unk_giftoutput|Unk_GiftOutput]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_guildarr3|Unk_GuildArr3]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_guildarray|Unk_GuildArray]] | 0x20 (pin) | ATL::CAtlArray<unsigned char> | source |
-| [[Class Atlas - commonfiles (T-W)#unk_guildblob|Unk_GuildBlob]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_guildcharacter|Unk_GuildCharacter]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_guildhist|Unk_GuildHist]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_guildhisttext|Unk_GuildHistText]] | 0x18 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_guildmaplock|Unk_GuildMapLock]] | 0x8 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_guildmemberdata|Unk_GuildMemberData]] | 0x90 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_guildnamelock|Unk_GuildNameLock]] | 0x8 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_guildpair|Unk_GuildPair]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_guildprofile|Unk_GuildProfile]] | 0xf0 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_guildref|Unk_GuildRef]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_guildseason|Unk_GuildSeason]] | 0x50 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_guildshopoffer|Unk_GuildShopOffer]] | 0x30 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#unk_guildstrentry|Unk_GuildStrEntry]] | 0x18 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_guildstrrec|Unk_GuildStrRec]] | 0x18 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_histlist|Unk_HistList]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_histref|Unk_HistRef]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_holder10|Unk_Holder10]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_holder10r|Unk_Holder10R]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_ingcontref|Unk_IngContRef]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_ingholder|Unk_IngHolder]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_ingref|Unk_IngRef]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_ingvec|Unk_IngVec]] | 0x18 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_innera|Unk_InnerA]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_innerb|Unk_InnerB]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_int3|Unk_Int3]] | 0xc (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_intarr|Unk_IntArr]] | 0x20 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_intbox|Unk_IntBox]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_intholder|Unk_IntHolder]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_intoptionentry|Unk_IntOptionEntry]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_inttriple|Unk_IntTriple]] | 0xc (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_it|Unk_It]] | 0x8 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_itemabletwin|Unk_ItemAbleTwin]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_itemoptionpicker|Unk_ItemOptionPicker]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_itemoptionpreset|Unk_ItemOptionPreset]] | - | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#unk_itemtagrewardcontext|Unk_ItemTagRewardContext]] | 0x40 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#unk_itemvec|Unk_ItemVec]] | 0x18 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_jobnewtag|Unk_JobNewTag]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_jobptr|Unk_JobPtr]] | 0x10 (comment) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_lapenaddfodder|Unk_LapenAddFodder]] | - | Unk_LapenItem | source |
-| [[Class Atlas - commonfiles (T-W)#unk_lapenequip|Unk_LapenEquip]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_lapenequipped|Unk_LapenEquipped]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_lapeningiter|Unk_LapenIngIter]] | - | Unk_LapenIngIterBase | source |
-| [[Class Atlas - commonfiles (T-W)#unk_lapeningiterbase|Unk_LapenIngIterBase]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_lapenitem|Unk_LapenItem]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_lapenpreview|Unk_LapenPreview]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_lapenunequip|Unk_LapenUnequip]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_lapenupgrade|Unk_LapenUpgrade]] | - | Unk_LapenItem | source |
-| [[Class Atlas - commonfiles (T-W)#unk_lapenupgraderesult|Unk_LapenUpgradeResult]] | - | Unk_LapenItem | source |
-| [[Class Atlas - commonfiles (T-W)#unk_list|Unk_List]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_lista|Unk_ListA]] | - | Unk_List | source |
-| [[Class Atlas - commonfiles (T-W)#unk_listb|Unk_ListB]] | - | Unk_List | source |
-| [[Class Atlas - commonfiles (T-W)#unk_listbox|Unk_ListBox]] | - | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#unk_logina|Unk_LoginA]] | 0x40 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_loginb|Unk_LoginB]] | 0x38 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_loginc|Unk_LoginC]] | 0x78 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_logind|Unk_LoginD]] | 0x48 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_loginenter|Unk_LoginEnter]] | 0x20 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_loginhello|Unk_LoginHello]] | 0xc (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_loginmachineid|Unk_LoginMachineId]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_loginpacket|Unk_LogInPacket]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_loginping|Unk_LoginPing]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_logoutpacket|Unk_LogOutPacket]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_luastate|Unk_LuaState]] | - | CLua | source |
-| [[Class Atlas - commonfiles (T-W)#unk_maidlimitslot|Unk_MaidLimitSlot]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_maidrule|Unk_MaidRule]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_mailptr|Unk_MailPtr]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_mentordetailpacket|Unk_MentorDetailPacket]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_mentoremptypacket|Unk_MentorEmptyPacket]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_mentoridpacket|Unk_MentorIdPacket]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_mentorlistpacket|Unk_MentorListPacket]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_mentornamepacket|Unk_MentorNamePacket]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_mentorreader|Unk_MentorReader]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_mentorresultpacket|Unk_MentorResultPacket]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_mentortwoidpacket|Unk_MentorTwoIdPacket]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_mentortwovaluepacket|Unk_MentorTwoValuePacket]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_mentorvaluepacket|Unk_MentorValuePacket]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_mentorwriter|Unk_MentorWriter]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_meratconfig|Unk_MeratConfig]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_meratdefaulticon|Unk_MeratDefaultIcon]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_merathomelayout|Unk_MeratHomeLayout]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_meratitemowner|Unk_MeratItemOwner]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_meratitemugc|Unk_MeratItemUgc]] | - | CItemUgc | source |
-| [[Class Atlas - commonfiles (T-W)#unk_meratjoblimit|Unk_MeratJobLimit]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_meratlog|Unk_MeratLog]] | - | CLogString | source |
-| [[Class Atlas - commonfiles (T-W)#unk_meratmusicscore|Unk_MeratMusicScore]] | - | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#unk_meratpricetable|Unk_MeratPriceTable]] | - | CLua | source |
-| [[Class Atlas - commonfiles (T-W)#unk_meratproductkey|Unk_MeratProductKey]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_minbytes|Unk_MinBytes]] | 0x4 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_minutf8|Unk_MinUtf8]] | 0x4 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_minwide|Unk_MinWide]] | 0x4 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_mmsalectx|Unk_MmSaleCtx]] | - | PreminmMarketSaleEventContext | source |
-| [[Class Atlas - commonfiles (T-W)#unk_musicnoteblock|Unk_MusicNoteBlock]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_musicscoreinfo|Unk_MusicScoreInfo]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_musicsrcview|Unk_MusicSrcView]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_mv30|Unk_Mv30]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_nametagactor|Unk_NametagActor]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_nametagchar|Unk_NametagChar]] | - | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#unk_nametagflags|Unk_NametagFlags]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_nametagscore|Unk_NametagScore]] | - | Unk_IntTriple | source |
-| [[Class Atlas - commonfiles (T-W)#unk_narrowlimit|Unk_NarrowLimit]] | 0x4 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_narrowmaximum|Unk_NarrowMaximum]] | 0x4 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_npccapsule|Unk_NpcCapsule]] | 0xc (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_npccorpse|Unk_NpcCorpse]] | 0x58 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_npcdead|Unk_NpcDead]] | 0x58 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_npcdrop|Unk_NpcDrop]] | 0x88 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_npceffect|Unk_NpcEffect]] | 0x98 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_npcinteract|Unk_NpcInteract]] | 0x20 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_npclookat|Unk_NpcLookAt]] | 0xc (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_npcmodel|Unk_NpcModel]] | 0x20 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_npcnormal|Unk_NpcNormal]] | 0x28 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_npcpush|Unk_NpcPush]] | 0xc (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_npcrecord|Unk_NpcRecord]] | - | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#unk_npcshape|Unk_NpcShape]] | 0x20 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_npcshoplog|Unk_NpcShopLog]] | - | CLogString | source |
-| [[Class Atlas - commonfiles (T-W)#unk_npcskill|Unk_NpcSkill]] | 0x48 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_npcstat|Unk_NpcStat]] | 0x138 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_offensescore|Unk_OffenseScore]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_optionmgr|Unk_OptionMgr]] | - | CItemOptionTable | source |
-| [[Class Atlas - commonfiles (T-W)#unk_osdata|Unk_OSData]] | 0xe0 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_osinput|Unk_OSInput]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_osnumber|Unk_OSNumber]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_p8|Unk_P8]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_pairholder|Unk_PairHolder]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_pairi64b|Unk_PairI64B]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_pairmember|Unk_PairMember]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_pairu32|Unk_PairU32]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_payloadreader|Unk_PayloadReader]] | - | Unk_SPDReader | source |
-| [[Class Atlas - commonfiles (T-W)#unk_petgroupptr|Unk_PetGroupPtr]] | 0x10 (comment) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_petlock|Unk_PetLock]] | 0x8 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_pktin|Unk_PktIn]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_pktnewtag|Unk_PktNewTag]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_pktout|Unk_PktOut]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_pktptr|Unk_PktPtr]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_pktserializable|Unk_PktSerializable]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_pktstream|Unk_PktStream]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_positionconstraint|Unk_PositionConstraint]] | 0x18 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_priceholder|Unk_PriceHolder]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_pricehousing|Unk_PriceHousing]] | 0x18 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_pricesalary|Unk_PriceSalary]] | 0x8 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_prodref|Unk_ProdRef]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_proxyinput|Unk_ProxyInput]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_proxypacketprefix|Unk_ProxyPacketPrefix]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_proxystaticmap|Unk_ProxyStaticMap]] | 0x30 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_proxystatictreea|Unk_ProxyStaticTreeA]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_proxystatictreeb|Unk_ProxyStaticTreeB]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_q8|Unk_Q8]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_qmchecker|Unk_QmChecker]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_qmplayer|Unk_QmPlayer]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_qmplayerstate|Unk_QmPlayerState]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_qmportal|Unk_QmPortal]] | 0x148 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_qmrange|Unk_QmRange]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_quadint|Unk_QuadInt]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_queryobj|Unk_QueryObj]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_questcondition|Unk_QuestCondition]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_questidis|Unk_QuestIdIs]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_questidorder|Unk_QuestIdOrder]] | - | Unk_BinaryFunction | source |
-| [[Class Atlas - commonfiles (T-W)#unk_questidsptrview|Unk_QuestIdsPtrView]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_questlevelabove|Unk_QuestLevelAbove]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_questlevelabove2|Unk_QuestLevelAbove2]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_questlevelfree|Unk_QuestLevelFree]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_questmaskrange|Unk_QuestMaskRange]] | - | Unk_Z16i | source |
-| [[Class Atlas - commonfiles (T-W)#unk_questmaskview|Unk_QuestMaskView]] | 0x40 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_questprevis|Unk_QuestPrevIs]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_questrewardcalc|Unk_QuestRewardCalc]] | 0x18 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_rangebytes|Unk_RangeBytes]] | 0x8 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_rangeproperty|Unk_RangeProperty]] | 0x78 (pin) | Unk_RangeShape | source |
-| [[Class Atlas - commonfiles (T-W)#unk_rangeshape|Unk_RangeShape]] | 0x40 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_rangeutf8|Unk_RangeUtf8]] | 0x8 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_rec48|Unk_Rec48]] | 0x48 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_reca|Unk_RecA]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_recb|Unk_RecB]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_ref16|Unk_Ref16]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_refrec|Unk_RefRec]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_reft|Unk_RefT]] | - | Unk_Ref16 | source |
-| [[Class Atlas - commonfiles (T-W)#unk_regiontaghit|Unk_RegionTagHit]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_rewardmap|Unk_RewardMap]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_rewardpair|Unk_RewardPair]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_rgb3b|Unk_Rgb3b]] | 0x3 (comment) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_ruaux|Unk_RuAux]] | - | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#unk_rumanager|Unk_RuManager]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_salectxptrview|Unk_SaleCtxPtrView]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_sarow|Unk_SaRow]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_satypeinfo|Unk_SATypeInfo]] | 0x20 (comment) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_scriptchoice|Unk_ScriptChoice]] | 0x18 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_scriptptr|Unk_ScriptPtr]] | 0x10 (comment) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_serverclock|Unk_ServerClock]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_shopliferef|Unk_ShopLifeRef]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_shutdowninput|Unk_ShutdownInput]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_shutdownoutput|Unk_ShutdownOutput]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_skillblock150|Unk_SkillBlock150]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_skillblock160|Unk_SkillBlock160]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_skillblock170|Unk_SkillBlock170]] | 0x8 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_skillblocka4|Unk_SkillBlockA4]] | 0xc (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_skillblockb0|Unk_SkillBlockB0]] | 0xa0 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_skillflags|Unk_SkillFlags]] | - | StanceTable | source |
-| [[Class Atlas - commonfiles (T-W)#unk_skilloverlapcondition|Unk_SkillOverlapCondition]] | 0x18 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_skillsensor|Unk_SkillSensor]] | 0x60 (pin) | Unk_RangeShape | source |
-| [[Class Atlas - commonfiles (T-W)#unk_skillweapon|Unk_SkillWeapon]] | 0x8 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_sockitemmsg|Unk_SockItemMsg]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_sockitemone|Unk_SockItemOne]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_sockitempair|Unk_SockItemPair]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_sockmsg|Unk_SockMsg]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_sockmsgf|Unk_SockMsgF]] | - | Unk_SockMsg | source |
-| [[Class Atlas - commonfiles (T-W)#unk_sockmsggem|Unk_SockMsgGem]] | - | Unk_SockMsg | source |
-| [[Class Atlas - commonfiles (T-W)#unk_sockmsgi64|Unk_SockMsgI64]] | - | Unk_SockMsg | source |
-| [[Class Atlas - commonfiles (T-W)#unk_sockuidcountslot|Unk_SockUidCountSlot]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_sockuidintbyte|Unk_SockUidIntByte]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_sockuidlist|Unk_SockUidList]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_sockuidpair|Unk_SockUidPair]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_spd0|Unk_SPD0]] | 0x20 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_spda|Unk_SPDA]] | 0x28 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_spdb|Unk_SPDB]] | 0x38 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_spdbyterange|Unk_SPDByteRange]] | 0x2 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_spdc|Unk_SPDC]] | 0x14 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_spde|Unk_SPDE]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_spdf|Unk_SPDF]] | 0x58 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_spdg|Unk_SPDG]] | 0x20 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_spdh|Unk_SPDH]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_spdi|Unk_SPDI]] | 0x30 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_spdj|Unk_SPDJ]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_spdk|Unk_SPDK]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_spdreader|Unk_SPDReader]] | - | CIOBuffer, CInputStream | source |
-| [[Class Atlas - commonfiles (T-W)#unk_statoptptr|Unk_StatOptPtr]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_stltag|Unk_StlTag]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_stopwatchcallback|Unk_StopWatchCallback]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_str16|Unk_Str16]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_streamtest|Unk_StreamTest]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_streamwrapper|Unk_StreamWrapper]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_stringmgr|Unk_StringMgr]] | - | CommonString | source |
-| [[Class Atlas - commonfiles (T-W)#unk_stringoptionentry|Unk_StringOptionEntry]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_strvec|Unk_StrVec]] | 0x18 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_talkcontentptr|Unk_TalkContentPtr]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_timeformat|Unk_TimeFormat]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_timerange|Unk_TimeRange]] | 0x10 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_titer|Unk_TIter]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_titerbool|Unk_TIterBool]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_tixmlattribute|Unk_TiXmlAttribute]] | 0x40 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_tixmlattributeset|Unk_TiXmlAttributeSet]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_tnode|Unk_TNode]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_toentity|Unk_TOEntity]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_tofield|Unk_TOField]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_tolist|Unk_TOList]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_toptr|Unk_TOPtr]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_torecord|Unk_TORecord]] | 0x20 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_totraits|Unk_TOTraits]] | - | ATL::CElementTraits<unsigned int> | source |
-| [[Class Atlas - commonfiles (T-W)#unk_treelayout|Unk_TreeLayout]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_treevalue|Unk_TreeValue]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_trigpvpa|Unk_TrigPvpA]] | 0x40 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_trigpvpb|Unk_TrigPvpB]] | 0x48 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_trophykey|Unk_TrophyKey]] | 0x8 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_tup8|Unk_Tup8]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_tval|Unk_TVal]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_uceattachment|Unk_UceAttachment]] | 0x14 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_ucemail|Unk_UceMail]] | 0x38 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_ucenotify|Unk_UceNotify]] | 0x38 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_ugcfloor|Unk_UGCFloor]] | 0x8 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_ugcgroup|Unk_UGCGroup]] | 0xc0 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_ugciteminfoview|Unk_UgcItemInfoView]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_ugcmusicinfo|Unk_UgcMusicInfo]] | 0x20 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_ugcnullkey|Unk_UgcNullKey]] | 0x8 (comment) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_ugcphyssvc|Unk_UgcPhysSvc]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_ugcrideemgr|Unk_UgcRideeMgr]] | - | Unk_SingletonObj | source |
-| [[Class Atlas - commonfiles (T-W)#unk_uintarr|Unk_UIntArr]] | 0x20 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_uipair|Unk_UIPair]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_userproxy|Unk_UserProxy]] | 0x350 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_userproxybits|Unk_UserProxyBits]] | 0x1 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_userproxyclubpacket|Unk_UserProxyClubPacket]] | 0x68 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_userproxycolor|Unk_UserProxyColor]] | 0xc (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_userproxyconstlock|Unk_UserProxyConstLock]] | 0x8 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_userproxyflagspacket|Unk_UserProxyFlagsPacket]] | 0x18 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_userproxyitemdata|Unk_UserProxyItemData]] | - | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#unk_userproxylabel|Unk_UserProxyLabel]] | 0x20 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_userproxyptr|Unk_UserProxyPtr]] | 0x10 (comment) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_userproxystatspacket|Unk_UserProxyStatsPacket]] | 0x18 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_userproxysummarypacket|Unk_UserProxySummaryPacket]] | 0xa8 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_userproxytriggertext|Unk_UserProxyTriggerText]] | 0x18 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_v3|Unk_V3]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_vdtor|Unk_VDtor]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_vec3f|Unk_Vec3f]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_vftableemittag|Unk_VftableEmitTag]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_wcit|Unk_WcIt]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_wcptrfn|Unk_WcPtrFn]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_wcptrpair|Unk_WcPtrPair]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_wcself|Unk_WcSelf]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_widemaximum|Unk_WideMaximum]] | 0x4 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_widerange|Unk_WideRange]] | 0x8 (pin) | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_z16|Unk_Z16]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_z16i|Unk_Z16i]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unk_z24|Unk_Z24]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#unlimitedenchantoption|UnlimitedEnchantOption]] | 0x38 (pin) | CPtred | source |
-| [[Class Atlas - commonfiles (T-W)#unlimitedenchanttable|UnlimitedEnchantTable]] | 0x68 (pin) | TSingleton<UnlimitedEnchantTable>, CValidData<UnlimitedEnchantTable> | source |
-| [[Class Atlas - commonfiles (T-W)#usereventcontext|UserEventContext]] | - | - | source |
-| [[Class Atlas - commonfiles (T-W)#weddinghallreservationfee|WeddingHallReservationFee]] | 0x40 (pin) | CPtred | source |
+| [_CTaxiPathInfo](Class-Atlas---commonfiles-%280-9-C%29#_ctaxipathinfo) | 0x38 (pin) | CPtred | source |
+| [AdBannerData](Class-Atlas---commonfiles-%280-9-C%29#adbannerdata) | 0x60 (pin) | CPtred | source |
+| [AdditionalActionAdditional](Class-Atlas---commonfiles-%280-9-C%29#additionalactionadditional) | 0x150 (pin) | CPtred | source |
+| [AdditionalActionSkill](Class-Atlas---commonfiles-%280-9-C%29#additionalactionskill) | 0x48 (pin) | CPtred | source |
+| [AdditionalData](Class-Atlas---commonfiles-%280-9-C%29#additionaldata) | 0x50 (pin) | CPtred | source |
+| [AdditionalLevelData](Class-Atlas---commonfiles-%280-9-C%29#additionalleveldata) | 0x6b0 (pin) | CObjectCount<AdditionalLevelData>, CPtred | source |
+| [ArcadeOpenContext](Class-Atlas---commonfiles-%280-9-C%29#arcadeopencontext) | 0x40 (pin) | CPtred | source |
+| [AttendGiftData](Class-Atlas---commonfiles-%280-9-C%29#attendgiftdata) | 0x38 (pin) | CPtred | source |
+| [AttendGiftDataGroup](Class-Atlas---commonfiles-%280-9-C%29#attendgiftdatagroup) | 0x30 (pin) | CPtred | source |
+| [BannedWordData](Class-Atlas---commonfiles-%280-9-C%29#bannedworddata) | 0x30 (pin) | CPtred | source |
+| [BanTestMask](Class-Atlas---commonfiles-%280-9-C%29#bantestmask) | - | - | source |
+| [BanTestWord](Class-Atlas---commonfiles-%280-9-C%29#bantestword) | - | - | source |
+| [BingoContext](Class-Atlas---commonfiles-%280-9-C%29#bingocontext) | 0x88 (pin) | CPtred | source |
+| [BlueMarbleEventContext](Class-Atlas---commonfiles-%280-9-C%29#bluemarbleeventcontext) | 0x80 (pin) | CPtred | source |
+| [BonusGameBlueMarbleSlot](Class-Atlas---commonfiles-%280-9-C%29#bonusgamebluemarbleslot) | 0x28 (pin) | CPtred | source |
+| [BurningLevelupContext](Class-Atlas---commonfiles-%280-9-C%29#burninglevelupcontext) | 0xb8 (pin) | CPtred | source |
+| [CAchieve](Class-Atlas---commonfiles-%280-9-C%29#cachieve) | 0xe0 (pin) | CObjectCount<CAchieve>, CPtred | source |
+| [CAchieveCondition](Class-Atlas---commonfiles-%280-9-C%29#cachievecondition) | 0x30 (pin) | CObjectCount<CAchieveCondition>, CConditionCommon | source |
+| [CAchieveData](Class-Atlas---commonfiles-%280-9-C%29#cachievedata) | 0xf8 (pin) | CObjectCount<CAchieveData>, CCacheData, CValidData<CAchieveData> | source |
+| [CAchieveGradeData](Class-Atlas---commonfiles-%280-9-C%29#cachievegradedata) | 0x90 (pin) | CPtred | source |
+| [CAdBannerManager](Class-Atlas---commonfiles-%280-9-C%29#cadbannermanager) | 0x68 (pin) | - | source |
+| [CAdventureLevelAbility](Class-Atlas---commonfiles-%280-9-C%29#cadventurelevelability) | 0x1c (pin) | - | source |
+| [CAdventureLevelMission](Class-Atlas---commonfiles-%280-9-C%29#cadventurelevelmission) | 0x14 (pin) | - | source |
+| [CAdventureLevelReward](Class-Atlas---commonfiles-%280-9-C%29#cadventurelevelreward) | 0x10 (pin) | - | source |
+| [CAdventureLevelTable](Class-Atlas---commonfiles-%280-9-C%29#cadventureleveltable) | 0x90 (pin) | TSingleton<CAdventureLevelTable>, CValidData<CAdventureLevelTable> | source |
+| [CAdventureLevelTableHelper](Class-Atlas---commonfiles-%280-9-C%29#cadventureleveltablehelper) | 0x10 (pin) | TSingleton<CAdventureLevelTableHelper> | source |
+| [CBankData](Class-Atlas---commonfiles-%280-9-C%29#cbankdata) | 0x48 (pin) | CPtred | source |
+| [CBankItemDefine](Class-Atlas---commonfiles-%280-9-C%29#cbankitemdefine) | 0x28 (pin) | CPtred | source |
+| [CBankTable](Class-Atlas---commonfiles-%280-9-C%29#cbanktable) | 0xa8 (pin) | TSingleton<CBankTable>, CValidData<CBankTable> | source |
+| [CBannedWordFilter](Class-Atlas---commonfiles-%280-9-C%29#cbannedwordfilter) | 0xc8 (pin) | CPtred | source |
+| [CBanTextChecker](Class-Atlas---commonfiles-%280-9-C%29#cbantextchecker) | 0x3e8 (pin) | CPtred, CValidData<CBanTextChecker> | source |
+| [CBeautyShopData](Class-Atlas---commonfiles-%280-9-C%29#cbeautyshopdata) | 0xb8 (pin) | CBeautyShopDataCommon | source |
+| [CBeautyShopDataCommon](Class-Atlas---commonfiles-%280-9-C%29#cbeautyshopdatacommon) | 0xa8 (pin) | CPtred | source |
+| [CBeautyShopItem](Class-Atlas---commonfiles-%280-9-C%29#cbeautyshopitem) | 0x68 (pin) | CPtred | source |
+| [CBeautyShopItemGroup](Class-Atlas---commonfiles-%280-9-C%29#cbeautyshopitemgroup) | 0x78 (pin) | CPtred | source |
+| [CBeautyShopItemGroups](Class-Atlas---commonfiles-%280-9-C%29#cbeautyshopitemgroups) | 0x28 (pin) | CPtred | source |
+| [CBlackMarketItemOption](Class-Atlas---commonfiles-%280-9-C%29#cblackmarketitemoption) | 0x38 (pin) | CPtred | source |
+| [CBlackMarketProduct](Class-Atlas---commonfiles-%280-9-C%29#cblackmarketproduct) | 0x90 (scan) | CPtred | source |
+| [CBlackMarketSchCond](Class-Atlas---commonfiles-%280-9-C%29#cblackmarketschcond) | 0x80 (scan) | CPtred | source |
+| [CBlackMarketTable](Class-Atlas---commonfiles-%280-9-C%29#cblackmarkettable) | 0x120 (pin) | TSingleton<CBlackMarketTable>, CCacheData, CValidData<CBlackMarketTable> | source |
+| [CBlackMarketUtil](Class-Atlas---commonfiles-%280-9-C%29#cblackmarketutil) | - | - | source |
+| [CBlockChecker](Class-Atlas---commonfiles-%280-9-C%29#cblockchecker) | 0x38 (pin) | CPtred | source |
+| [CByteBuffer](Class-Atlas---commonfiles-%280-9-C%29#cbytebuffer) | 0x40 (pin) | CIOBuffer, CInputStream, COutputStream | source |
+| [CCashInventoryProduct](Class-Atlas---commonfiles-%280-9-C%29#ccashinventoryproduct) | 0xc0 (pin) | CPtred | source |
+| [CCashProductData](Class-Atlas---commonfiles-%280-9-C%29#ccashproductdata) | 0x80 (pin) | CPtred | source |
+| [CCashSaleProduct](Class-Atlas---commonfiles-%280-9-C%29#ccashsaleproduct) | 0xa0 (pin) | CPtred | source |
+| [CChangeableHistoryInfo](Class-Atlas---commonfiles-%280-9-C%29#cchangeablehistoryinfo) | 0x68 (pin) | CPtred | source |
+| [CChangeBeautyData](Class-Atlas---commonfiles-%280-9-C%29#cchangebeautydata) | 0x50 (pin) | CPtred | source |
+| [CChangeJobTable](Class-Atlas---commonfiles-%280-9-C%29#cchangejobtable) | 0x50 (pin) | TSingleton<CChangeJobTable> | source |
+| [CChapterBookData](Class-Atlas---commonfiles-%280-9-C%29#cchapterbookdata) | 0x50 (pin) | CPtred | source |
+| [CChapterBookTable](Class-Atlas---commonfiles-%280-9-C%29#cchapterbooktable) | 0xa8 (pin) | TSingleton<CChapterBookTable> | source |
+| [CCharacterAbility](Class-Atlas---commonfiles-%280-9-C%29#ccharacterability) | 0x30 (pin) | CPtred | source |
+| [CCharacterAbilityCategory](Class-Atlas---commonfiles-%280-9-C%29#ccharacterabilitycategory) | 0x78 (pin) | CPtred | source |
+| [CCharacterAbilityTable](Class-Atlas---commonfiles-%280-9-C%29#ccharacterabilitytable) | 0xf0 (pin) | TSingleton<CCharacterAbilityTable>, CValidData<CCharacterAbilityTable> | source |
+| [CChatballonContent](Class-Atlas---commonfiles-%280-9-C%29#cchatballoncontent) | 0x30 (scan) | CScriptContent | source |
+| [CChatEmoticonTable](Class-Atlas---commonfiles-%280-9-C%29#cchatemoticontable) | 0x20 (pin) | TSingleton<CChatEmoticonTable>, CValidData<CChatEmoticonTable> | source |
+| [CCinematicDistractor](Class-Atlas---commonfiles-%280-9-C%29#ccinematicdistractor) | 0x38 (pin) | CPtred | source |
+| [CCinematicEventScript](Class-Atlas---commonfiles-%280-9-C%29#ccinematiceventscript) | 0x40 (pin) | CPtred | source |
+| [CClub](Class-Atlas---commonfiles-%280-9-C%29#cclub) | 0xd8 (pin) | - | source |
+| [CClubCli](Class-Atlas---commonfiles-%280-9-C%29#cclubcli) | 0xf0 (pin) | CClub, CPtred | source |
+| [CClubDataTable](Class-Atlas---commonfiles-%280-9-C%29#cclubdatatable) | 0x68 (pin) | TSingleton<CClubDataTable> | source |
+| [CClubMember](Class-Atlas---commonfiles-%280-9-C%29#cclubmember) | 0xf8 (pin) | CPtred | source |
+| [CClubMemberProxy](Class-Atlas---commonfiles-%280-9-C%29#cclubmemberproxy) | 0xa8 (pin) | CPtred | source |
+| [CColorPaletteInfo](Class-Atlas---commonfiles-%280-9-C%29#ccolorpaletteinfo) | 0x38 (pin) | CPtred | source |
+| [CCompactControlSkill](Class-Atlas---commonfiles-%280-9-C%29#ccompactcontrolskill) | 0x20 (pin) | CPtred | source |
+| [CContentShutdown](Class-Atlas---commonfiles-%280-9-C%29#ccontentshutdown) | 0x1d4 (pin) | - | source |
+| [CContinentRegionTable](Class-Atlas---commonfiles-%280-9-C%29#ccontinentregiontable) | 0x58 (pin) | TSingleton<CContinentRegionTable>, CValidData<CContinentRegionTable> | source |
+| [CCrashManager](Class-Atlas---commonfiles-%280-9-C%29#ccrashmanager) | 0x68 (pin) | - | source |
+| [CDBBlackMarketProductInfo](Class-Atlas---commonfiles-%280-9-C%29#cdbblackmarketproductinfo) | 0x98 (pin) | CPtred | source |
+| [CDBMarketBuyLimitHistory](Class-Atlas---commonfiles-%280-9-C%29#cdbmarketbuylimithistory) | 0x40 (pin) | CPtred | source |
+| [CDBPremiumProduct](Class-Atlas---commonfiles-%280-9-C%29#cdbpremiumproduct) | 0x1c8 (pin) | CPtred | source |
+| [CDynamicActionData](Class-Atlas---commonfiles-%280-9-C%29#cdynamicactiondata) | 0x58 (pin) | CCacheData, CValidData<CDynamicActionData> | source |
+| [CDynamicBanWordManager](Class-Atlas---commonfiles-%280-9-C%29#cdynamicbanwordmanager) | 0x58 (pin) | TSingleton<CDynamicBanWordManager> | source |
+| [CEnchantScrollData](Class-Atlas---commonfiles-%280-9-C%29#cenchantscrolldata) | 0xc0 (pin) | CPtred | source |
+| [CEnchantScrollRecipe](Class-Atlas---commonfiles-%280-9-C%29#cenchantscrollrecipe) | 0xb8 (pin) | CPtred | source |
+| [CEnchantScrollTable](Class-Atlas---commonfiles-%280-9-C%29#cenchantscrolltable) | 0x98 (pin) | TSingleton<CEnchantScrollTable> | source |
+| [CEnchantTransformData](Class-Atlas---commonfiles-%280-9-C%29#cenchanttransformdata) | 0x80 (pin) | CPtred | source |
+| [CExchangeItemInfo](Class-Atlas---commonfiles-%280-9-C%29#cexchangeiteminfo) | 0x90 (pin) | CPtred | source |
+| [CExpTable](Class-Atlas---commonfiles-%280-9-C%29#cexptable) | 0x2450 (pin) | TSingleton<CExpTable>, CValidData<CExpTable> | source |
+| [CExtractionItemInfo](Class-Atlas---commonfiles-%280-9-C%29#cextractioniteminfo) | 0x28 (pin) | CPtred | source |
+| [CFameDef](Class-Atlas---commonfiles-%280-9-C%29#cfamedef) | 0x38 (pin) | CPtred | source |
+| [CFameGradeData](Class-Atlas---commonfiles-%280-9-C%29#cfamegradedata) | 0x30 (pin) | CPtred | source |
+| [CFameLimitData](Class-Atlas---commonfiles-%280-9-C%29#cfamelimitdata) | 0x68 (pin) | CPtred | source |
+| [CFameLogData](Class-Atlas---commonfiles-%280-9-C%29#cfamelogdata) | 0x28 (pin) | CPtred | source |
+| [CFamePickAlliance](Class-Atlas---commonfiles-%280-9-C%29#cfamepickalliance) | 0x20 (pin) | CPtred | source |
+| [CFamePickMethod](Class-Atlas---commonfiles-%280-9-C%29#cfamepickmethod) | 0x78 (pin) | CPtred | source |
+| [CFameSeasonDef](Class-Atlas---commonfiles-%280-9-C%29#cfameseasondef) | 0x30 (pin) | CPtred | source |
+| [CFameTable](Class-Atlas---commonfiles-%280-9-C%29#cfametable) | 0x390 (pin) | TSingleton<CFameTable>, CValidData<CFameTable> | source |
+| [CFeatureManager](Class-Atlas---commonfiles-%280-9-C%29#cfeaturemanager) | 0x100 (pin) | TSingleton<CFeatureManager>, CValidData<CFeatureManager> | source |
+| [CFeatureTable](Class-Atlas---commonfiles-%280-9-C%29#cfeaturetable) | 0x50 (pin) | TSingleton<CFeatureTable> | source |
+| [CFieldData](Class-Atlas---commonfiles-%280-9-C%29#cfielddata) | 0x160 (pin) | CObjectCount<CFieldData>, CPtred | source |
+| [CFieldFeatureChecker](Class-Atlas---commonfiles-%280-9-C%29#cfieldfeaturechecker) | 0x20 (pin) | CPtred, CValidData<CFieldFeatureChecker> | source |
+| [CFieldMetaTable](Class-Atlas---commonfiles-%280-9-C%29#cfieldmetatable) | 0x3b0 (pin) | TSingleton<CFieldMetaTable>, CValidData<CFieldMetaTable> | source |
+| [CFieldMissionReward](Class-Atlas---commonfiles-%280-9-C%29#cfieldmissionreward) | 0x58 (pin) | CPtred | source |
+| [CFieldMissionTable](Class-Atlas---commonfiles-%280-9-C%29#cfieldmissiontable) | 0x38 (pin) | TSingleton<CFieldMissionTable> | source |
+| [CFileBuffer](Class-Atlas---commonfiles-%280-9-C%29#cfilebuffer) | 0x48 (pin) | CPtred | source |
+| [CFileLogger](Class-Atlas---commonfiles-%280-9-C%29#cfilelogger) | 0x8 (pin) | TSingleton<CFileLogger> | source |
+| [CFileSystem](Class-Atlas---commonfiles-%280-9-C%29#cfilesystem) | 0x1c8 (pin) | TSingleton<CFileSystem> | source |
+| [CFishData](Class-Atlas---commonfiles-%280-9-C%29#cfishdata) | 0x58 (pin) | CPtred | source |
+| [CFishingRodData](Class-Atlas---commonfiles-%280-9-C%29#cfishingroddata) | 0x40 (pin) | CPtred | source |
+| [CFishingSpotData](Class-Atlas---commonfiles-%280-9-C%29#cfishingspotdata) | 0x48 (pin) | CPtred | source |
+| [CFishingTable](Class-Atlas---commonfiles-%280-9-C%29#cfishingtable) | 0x130 (pin) | TSingleton<CFishingTable>, CValidData<CFishingTable> | source |
+| [CFishSimulteData](Class-Atlas---commonfiles-%280-9-C%29#cfishsimultedata) | 0x38 (pin) | CPtred | source |
+| [CGameEventValueArcadeOpen](Class-Atlas---commonfiles-%280-9-C%29#cgameeventvaluearcadeopen) | 0x40 (pin) | - | source |
+| [CGameEventValueBattlePetSpawn](Class-Atlas---commonfiles-%280-9-C%29#cgameeventvaluebattlepetspawn) | 0x140 (pin) | - | source |
+| [CGameEventValueBingo](Class-Atlas---commonfiles-%280-9-C%29#cgameeventvaluebingo) | 0x40 (pin) | - | source |
+| [CGameEventValueBurningLevelup](Class-Atlas---commonfiles-%280-9-C%29#cgameeventvalueburninglevelup) | 0x40 (pin) | - | source |
+| [CGameEventValueCollectItemGroup](Class-Atlas---commonfiles-%280-9-C%29#cgameeventvaluecollectitemgroup) | 0x40 (pin) | - | source |
+| [CGameEventValueCoupleDance](Class-Atlas---commonfiles-%280-9-C%29#cgameeventvaluecoupledance) | 0x40 (pin) | - | source |
+| [CGameEventValueDungeonBuff](Class-Atlas---commonfiles-%280-9-C%29#cgameeventvaluedungeonbuff) | 0x50 (pin) | - | source |
+| [CGameEventValueDungeonHelperBonus](Class-Atlas---commonfiles-%280-9-C%29#cgameeventvaluedungeonhelperbonus) | 0x38 (pin) | - | source |
+| [CGameEventValueDungeonOpenPeriod](Class-Atlas---commonfiles-%280-9-C%29#cgameeventvaluedungeonopenperiod) | 0x78 (pin) | - | source |
+| [CGameEventValueEventShopNpc](Class-Atlas---commonfiles-%280-9-C%29#cgameeventvalueeventshopnpc) | 0x50 (pin) | - | source |
+| [CGameEventValueExchangeScrollSale](Class-Atlas---commonfiles-%280-9-C%29#cgameeventvalueexchangescrollsale) | 0x78 (pin) | - | source |
+| [CGameEventValueFestival](Class-Atlas---commonfiles-%280-9-C%29#cgameeventvaluefestival) | 0x78 (pin) | - | source |
+| [CGameEventValueFieldEffect](Class-Atlas---commonfiles-%280-9-C%29#cgameeventvaluefieldeffect) | 0x40 (pin) | - | source |
+| [CGameEventValueIDIPEvent](Class-Atlas---commonfiles-%280-9-C%29#cgameeventvalueidipevent) | 0x78 (pin) | - | source |
+| [CGameEventValueItemBox](Class-Atlas---commonfiles-%280-9-C%29#cgameeventvalueitembox) | 0x40 (pin) | - | source |
+| [CGameEventValueItemTradeRestriction](Class-Atlas---commonfiles-%280-9-C%29#cgameeventvalueitemtraderestriction) | 0x60 (pin) | - | source |
+| [CGameEventValueLimitedQuantity](Class-Atlas---commonfiles-%280-9-C%29#cgameeventvaluelimitedquantity) | 0x50 (pin) | - | source |
+| [CGameEventValueMasteryReduce](Class-Atlas---commonfiles-%280-9-C%29#cgameeventvaluemasteryreduce) | 0x4 (pin) | - | source |
+| [CGameEventValueMasteryReward](Class-Atlas---commonfiles-%280-9-C%29#cgameeventvaluemasteryreward) | 0x40 (pin) | - | source |
+| [CGameEventValueMentoring](Class-Atlas---commonfiles-%280-9-C%29#cgameeventvaluementoring) | 0x10 (pin) | - | source |
+| [CGameEventValueMeratMarketOpenTab](Class-Atlas---commonfiles-%280-9-C%29#cgameeventvaluemeratmarketopentab) | 0x38 (pin) | - | source |
+| [CGameEventValueNpcShopGivePoint](Class-Atlas---commonfiles-%280-9-C%29#cgameeventvaluenpcshopgivepoint) | 0x78 (pin) | - | source |
+| [CGameEventValueNpcShopResetPriceSale](Class-Atlas---commonfiles-%280-9-C%29#cgameeventvaluenpcshopresetpricesale) | 0x78 (pin) | - | source |
+| [CGameEventValueNpcShopTalk](Class-Atlas---commonfiles-%280-9-C%29#cgameeventvaluenpcshoptalk) | 0x78 (pin) | - | source |
+| [CGameEventValuePublicTest](Class-Atlas---commonfiles-%280-9-C%29#cgameeventvaluepublictest) | 0x4 (pin) | - | source |
+| [CGameEventValueSaleItemsRestricted](Class-Atlas---commonfiles-%280-9-C%29#cgameeventvaluesaleitemsrestricted) | 0x80 (pin) | - | source |
+| [CGameEventValueStarShop](Class-Atlas---commonfiles-%280-9-C%29#cgameeventvaluestarshop) | 0x38 (pin) | - | source |
+| [CGameRule](Class-Atlas---commonfiles-%280-9-C%29#cgamerule) | 0xf58 (pin) | TSingleton<CGameRule> | source |
+| [CGemAutoMastery](Class-Atlas---commonfiles-%280-9-C%29#cgemautomastery) | 0x20 (pin) | CGemBase | source |
+| [CGemBase](Class-Atlas---commonfiles-%280-9-C%29#cgembase) | 0x20 (pin) | CPtred | source |
+| [CGemCharEffect](Class-Atlas---commonfiles-%280-9-C%29#cgemchareffect) | 0x68 (pin) | CGemBase | source |
+| [CGemCharEffectData](Class-Atlas---commonfiles-%280-9-C%29#cgemchareffectdata) | 0x48 (pin) | CGemDataBase | source |
+| [CGemChatBalloon](Class-Atlas---commonfiles-%280-9-C%29#cgemchatballoon) | 0x20 (pin) | CGemBase | source |
+| [CGemDamageFont](Class-Atlas---commonfiles-%280-9-C%29#cgemdamagefont) | 0x20 (pin) | CGemBase | source |
+| [CGemDataBase](Class-Atlas---commonfiles-%280-9-C%29#cgemdatabase) | 0x20 (pin) | CPtred | source |
+| [CGemEffect](Class-Atlas---commonfiles-%280-9-C%29#cgemeffect) | 0x38 (pin) | CGemBase | source |
+| [CGemEffectData](Class-Atlas---commonfiles-%280-9-C%29#cgemeffectdata) | 0x28 (pin) | CGemDataBase | source |
+| [CGemFishing](Class-Atlas---commonfiles-%280-9-C%29#cgemfishing) | 0x28 (pin) | CGemBase | source |
+| [CGemMeta](Class-Atlas---commonfiles-%280-9-C%29#cgemmeta) | 0x20 (pin) | CGemBase | source |
+| [CGemNametag](Class-Atlas---commonfiles-%280-9-C%29#cgemnametag) | 0x20 (pin) | CGemBase | source |
+| [CGemPetSkin](Class-Atlas---commonfiles-%280-9-C%29#cgempetskin) | 0x28 (pin) | CGemBase | source |
+| [CGemSwim](Class-Atlas---commonfiles-%280-9-C%29#cgemswim) | 0x38 (pin) | CGemBase | source |
+| [CGemSwimData](Class-Atlas---commonfiles-%280-9-C%29#cgemswimdata) | 0x40 (pin) | CGemDataBase | source |
+| [CGemTombStone](Class-Atlas---commonfiles-%280-9-C%29#cgemtombstone) | 0x38 (pin) | CGemBase | source |
+| [CGemTombStoneData](Class-Atlas---commonfiles-%280-9-C%29#cgemtombstonedata) | 0xb0 (pin) | CGemDataBase | source |
+| [CGemTransparency](Class-Atlas---commonfiles-%280-9-C%29#cgemtransparency) | 0x48 (pin) | CGemBase | source |
+| [CGuildCustomEvent](Class-Atlas---commonfiles-%280-9-C%29#cguildcustomevent) | 0x28 (pin) | CPtred | source |
+| [CGuildGrade](Class-Atlas---commonfiles-%280-9-C%29#cguildgrade) | 0x30 (pin) | CPtred | source |
+| [CGuildInfo](Class-Atlas---commonfiles-%280-9-C%29#cguildinfo) | 0x370 (pin) | - | source |
+| [CGuildInviteInfo](Class-Atlas---commonfiles-%280-9-C%29#cguildinviteinfo) | 0x40 (pin) | CPtred | source |
+| [CGuildJoinRequestForChar](Class-Atlas---commonfiles-%280-9-C%29#cguildjoinrequestforchar) | 0x78 (pin) | CPtred | source |
+| [CGuildJoinRequestForGuild](Class-Atlas---commonfiles-%280-9-C%29#cguildjoinrequestforguild) | 0x68 (pin) | CPtred | source |
+| [CGuildJoinRequestSchCond](Class-Atlas---commonfiles-%280-9-C%29#cguildjoinrequestschcond) | 0x20 (pin) | CPtred | source |
+| [CGuildMember](Class-Atlas---commonfiles-%280-9-C%29#cguildmember) | 0x160 (pin) | CPtred | source |
+| [CGuildMemberRaid](Class-Atlas---commonfiles-%280-9-C%29#cguildmemberraid) | 0x58 (pin) | CPtred | source |
+| [CGuildNameInfo](Class-Atlas---commonfiles-%280-9-C%29#cguildnameinfo) | 0x30 (pin) | CPtred | source |
+| [CGuildNpc](Class-Atlas---commonfiles-%280-9-C%29#cguildnpc) | 0x20 (pin) | CPtred | source |
+| [CGuildNpcShop](Class-Atlas---commonfiles-%280-9-C%29#cguildnpcshop) | 0x48 (pin) | CPtred | source |
+| [CGuildNpcShopMgr](Class-Atlas---commonfiles-%280-9-C%29#cguildnpcshopmgr) | 0x28 (pin) | CPtred | source |
+| [CGuildPVPHistoryData](Class-Atlas---commonfiles-%280-9-C%29#cguildpvphistorydata) | 0xc0 (pin) | CPtred | source |
+| [CGuildSkill](Class-Atlas---commonfiles-%280-9-C%29#cguildskill) | 0x28 (pin) | CPtred | source |
+| [CGuildStorage](Class-Atlas---commonfiles-%280-9-C%29#cguildstorage) | 0x80 (pin) | CPtred | source |
+| [ChangeableProductInfo](Class-Atlas---commonfiles-%280-9-C%29#changeableproductinfo) | 0x60 (pin) | CPtred | source |
+| [ChangeJobData](Class-Atlas---commonfiles-%280-9-C%29#changejobdata) | 0x80 (pin) | - | source |
+| [ChatEmoticonCachedData](Class-Atlas---commonfiles-%280-9-C%29#chatemoticoncacheddata) | 0x68 (pin) | CPtred | source |
+| [ChatEmoticonCategoryData](Class-Atlas---commonfiles-%280-9-C%29#chatemoticoncategorydata) | 0x28 (pin) | CPtred | source |
+| [ChatEmoticonData](Class-Atlas---commonfiles-%280-9-C%29#chatemoticondata) | 0x48 (pin) | CPtred | source |
+| [CHyperLinkData](Class-Atlas---commonfiles-%280-9-C%29#chyperlinkdata) | 0x20 (pin) | CPtred | source |
+| [CImageHttpClient](Class-Atlas---commonfiles-%280-9-C%29#cimagehttpclient) | 0x78 (pin) | - | source |
+| [CIngredientContainer](Class-Atlas---commonfiles-%280-9-C%29#cingredientcontainer) | 0x30 (pin) | CPtred | source |
+| [CIngredientInfo](Class-Atlas---commonfiles-%280-9-C%29#cingredientinfo) | 0x28 (pin) | CPtred | source |
+| [CInOutStreamInterface](Class-Atlas---commonfiles-%280-9-C%29#cinoutstreaminterface) | - | - | source |
+| [CInputStream](Class-Atlas---commonfiles-%280-9-C%29#cinputstream) | - | - | source |
+| [CIOBuffer](Class-Atlas---commonfiles-%280-9-C%29#ciobuffer) | - | - | source |
+| [CItemBreakIngredientTable](Class-Atlas---commonfiles-%280-9-C%29#citembreakingredienttable) | 0xd8 (pin) | TSingleton<CItemBreakIngredientTable> | source |
+| [CItemBreakManager](Class-Atlas---commonfiles-%280-9-C%29#citembreakmanager) | 0x50 (pin) | TSingleton<CItemBreakManager> | source |
+| [CItemChangeBeautyTable](Class-Atlas---commonfiles-%280-9-C%29#citemchangebeautytable) | 0xa8 (pin) | TSingleton<CItemChangeBeautyTable>, CValidData<CItemChangeBeautyTable> | source |
+| [CItemCoupleInfo](Class-Atlas---commonfiles-%280-9-C%29#citemcoupleinfo) | 0x30 (pin) | CPtred | source |
+| [CItemCustomMusicScore](Class-Atlas---commonfiles-%280-9-C%29#citemcustommusicscore) | 0x78 (pin) | CPtred | source |
+| [CItemDataTable](Class-Atlas---commonfiles-%280-9-C%29#citemdatatable) | 0x4f0 (pin) | CCacheData, TSingleton<CItemDataTable>, CValidData<CItemDataTable> | source |
+| [CItemDefaultData](Class-Atlas---commonfiles-%280-9-C%29#citemdefaultdata) | - | - | source |
+| [CItemEnchantInfo](Class-Atlas---commonfiles-%280-9-C%29#citemenchantinfo) | 0x98 (pin) | CPtred | source |
+| [CItemEnchantLimitTable](Class-Atlas---commonfiles-%280-9-C%29#citemenchantlimittable) | 0x58 (scan) | TSingleton<CItemEnchantLimitTable>, CValidData<CItemEnchantLimitTable> | source |
+| [CItemEnchantTransformTable](Class-Atlas---commonfiles-%280-9-C%29#citemenchanttransformtable) | 0xe0 (pin) | TSingleton<CItemEnchantTransformTable>, CValidData<CItemEnchantTransformTable> | source |
+| [CItemExchangeScrollTable](Class-Atlas---commonfiles-%280-9-C%29#citemexchangescrolltable) | 0x58 (pin) | TSingleton<CItemExchangeScrollTable>, CValidData<CItemExchangeScrollTable> | source |
+| [CItemExtractionTable](Class-Atlas---commonfiles-%280-9-C%29#citemextractiontable) | 0x80 (scan) | CCacheData, TSingleton<CItemExtractionTable>, CValidData<CItemExtractionTable> | source |
+| [CItemGem](Class-Atlas---commonfiles-%280-9-C%29#citemgem) | 0x28 (pin) | CPtred | source |
+| [CItemGemStoneData](Class-Atlas---commonfiles-%280-9-C%29#citemgemstonedata) | 0x60 (pin) | CPtred | source |
+| [CItemGemStoneUpgradeTable](Class-Atlas---commonfiles-%280-9-C%29#citemgemstoneupgradetable) | 0xb0 (pin) | TSingleton<CItemGemStoneUpgradeTable>, CCacheData, CValidData<CItemGemStoneUpgradeTable> | source |
+| [CItemLapenshardData](Class-Atlas---commonfiles-%280-9-C%29#citemlapensharddata) | 0x48 (pin) | CPtred | source |
+| [CItemLapenshardTable](Class-Atlas---commonfiles-%280-9-C%29#citemlapenshardtable) | 0x1b8 (pin) | TSingleton<CItemLapenshardTable>, CCacheData, CValidData<CItemLapenshardTable> | source |
+| [CItemLinkData](Class-Atlas---commonfiles-%280-9-C%29#citemlinkdata) | 0x28 (pin) | CHyperLinkData | source |
+| [CItemOption](Class-Atlas---commonfiles-%280-9-C%29#citemoption) | 0x2f8 (pin) | CPtred | source |
+| [CItemOptionTable](Class-Atlas---commonfiles-%28C%29#citemoptiontable) | 0x118 (pin) | TSingleton<CItemOptionTable>, CValidData<CItemOptionTable> | source |
+| [CItemRePackingScrollData](Class-Atlas---commonfiles-%28C%29#citemrepackingscrolldata) | 0x68 (pin) | CPtred | source |
+| [CItemRePackingScrollTable](Class-Atlas---commonfiles-%28C%29#citemrepackingscrolltable) | 0xb0 (pin) | TSingleton<CItemRePackingScrollTable>, CCacheData, CValidData<CItemRePackingScrollTable> | source |
+| [CItemSocket](Class-Atlas---commonfiles-%28C%29#citemsocket) | 0xf0 (pin) | CPtred | source |
+| [CItemSocketData](Class-Atlas---commonfiles-%28C%29#citemsocketdata) | 0x30 (pin) | CPtred | source |
+| [CItemSocketDataContainer](Class-Atlas---commonfiles-%28C%29#citemsocketdatacontainer) | 0x38 (pin) | CPtred | source |
+| [CItemSocketScrollData](Class-Atlas---commonfiles-%28C%29#citemsocketscrolldata) | 0x70 (pin) | CPtred | source |
+| [CItemSocketScrollDataServer](Class-Atlas---commonfiles-%28C%29#citemsocketscrolldataserver) | 0x90 (scan) | CItemSocketScrollData | source |
+| [CItemSocketScrollTable](Class-Atlas---commonfiles-%28C%29#citemsocketscrolltable) | 0xb0 (pin) | TSingleton<CItemSocketScrollTable>, CCacheData, CValidData<CItemSocketScrollTable> | source |
+| [CItemSocketSystemUtil::EnableSocketUnlockFunction](Class-Atlas---commonfiles-%28C%29#citemsocketsystemutilenablesocketunlockfunction) | 0x38 (pin) | CPtred | source |
+| [CItemSocketTable](Class-Atlas---commonfiles-%28C%29#citemsockettable) | 0xa8 (pin) | TSingleton<CItemSocketTable>, CCacheData | source |
+| [CItemStatus](Class-Atlas---commonfiles-%28C%29#citemstatus) | 0x48 (pin) | CPtred | source |
+| [CItemTabNameTable](Class-Atlas---commonfiles-%28C%29#citemtabnametable) | 0x198 (pin) | - | source |
+| [CItemTransfer::CItemBinding](Class-Atlas---commonfiles-%28C%29#citemtransfercitembinding) | 0x28 (pin) | CPtred | source |
+| [CItemUgc](Class-Atlas---commonfiles-%28C%29#citemugc) | 0xd8 (pin) | CPtred | source |
+| [CJobConditionTable](Class-Atlas---commonfiles-%28C%29#cjobconditiontable) | 0x88 (pin) | TSingleton<CJobConditionTable>, CValidData<CJobConditionTable> | source |
+| [CLearningQuestData](Class-Atlas---commonfiles-%28C%29#clearningquestdata) | 0x48 (pin) | CPtred | source |
+| [CLearningQuestTable](Class-Atlas---commonfiles-%28C%29#clearningquesttable) | 0x38 (pin) | TSingleton<CLearningQuestTable> | source |
+| [CLinkAchieveID](Class-Atlas---commonfiles-%28C%29#clinkachieveid) | 0x20 (pin) | CHyperLinkData | source |
+| [CLinkBlackMarketSN](Class-Atlas---commonfiles-%28C%29#clinkblackmarketsn) | 0x30 (pin) | CItemLinkData | source |
+| [CLinkCashSaleProduct](Class-Atlas---commonfiles-%28C%29#clinkcashsaleproduct) | 0x20 (pin) | CHyperLinkData | source |
+| [CLinkItemGUID](Class-Atlas---commonfiles-%28C%29#clinkitemguid) | 0x30 (pin) | CItemLinkData | source |
+| [CLinkItemID](Class-Atlas---commonfiles-%28C%29#clinkitemid) | 0x30 (pin) | CItemLinkData | source |
+| [CLinkMeratMarketProduct](Class-Atlas---commonfiles-%28C%29#clinkmeratmarketproduct) | 0x38 (pin) | CItemLinkData | source |
+| [CLinkSerialID](Class-Atlas---commonfiles-%28C%29#clinkserialid) | 0x30 (pin) | CItemLinkData | source |
+| [CLocaleLanguage](Class-Atlas---commonfiles-%28C%29#clocalelanguage) | 0x28 (pin) | TSingleton<CLocaleLanguage> | source |
+| [CLocaleLanguageData](Class-Atlas---commonfiles-%28C%29#clocalelanguagedata) | 0x80 (pin) | CPtred | source |
+| [CLogCustomGroup](Class-Atlas---commonfiles-%28C%29#clogcustomgroup) | 0x58 (pin) | CPtred | source |
+| [CLogString](Class-Atlas---commonfiles-%28C%29#clogstring) | 0x188 (pin) | CThread, TSingleton<CLogString> | source |
+| [CLogStringCtx](Class-Atlas---commonfiles-%28C%29#clogstringctx) | 0x38 (pin) | CPtred | source |
+| [CLua](Class-Atlas---commonfiles-%28C%29#clua) | 0x70 (pin) | - | source |
+| [CLua::CLuaContext](Class-Atlas---commonfiles-%28C%29#cluacluacontext) | 0x60 (pin) | CPtred | source |
+| [Club::PacketInvite](Class-Atlas---commonfiles-%28C%29#clubpacketinvite) | 0x38 (pin) | CPtred | source |
+| [Club::SaveMember](Class-Atlas---commonfiles-%28C%29#clubsavemember) | 0x48 (pin) | CPtred | source |
+| [CMaid](Class-Atlas---commonfiles-%28C%29#cmaid) | 0xf8 (pin) | CPtred | source |
+| [CMaidDescTable](Class-Atlas---commonfiles-%28C%29#cmaiddesctable) | 0x40 (pin) | TSingleton<CMaidDescTable>, CValidData<CMaidDescTable> | source |
+| [CMaidExpTable](Class-Atlas---commonfiles-%28C%29#cmaidexptable) | 0x40 (pin) | TSingleton<CMaidExpTable>, CValidData<CMaidExpTable> | source |
+| [CMaidGradeJockpotTable](Class-Atlas---commonfiles-%28C%29#cmaidgradejockpottable) | 0x70 (pin) | TSingleton<CMaidGradeJockpotTable>, CValidData<CMaidGradeJockpotTable> | source |
+| [CMaidInfoTable](Class-Atlas---commonfiles-%28C%29#cmaidinfotable) | 0x40 (pin) | TSingleton<CMaidInfoTable>, CValidData<CMaidInfoTable> | source |
+| [CMaidManufactureMsgTable](Class-Atlas---commonfiles-%28C%29#cmaidmanufacturemsgtable) | 0x40 (pin) | TSingleton<CMaidManufactureMsgTable>, CValidData<CMaidManufactureMsgTable> | source |
+| [CMaidRecipe](Class-Atlas---commonfiles-%28C%29#cmaidrecipe) | 0x60 (pin) | CPtred | source |
+| [CMaidRecipeGroupTable](Class-Atlas---commonfiles-%28C%29#cmaidrecipegrouptable) | 0x40 (pin) | TSingleton<CMaidRecipeGroupTable>, CValidData<CMaidRecipeGroupTable> | source |
+| [CMaidRecipeTable](Class-Atlas---commonfiles-%28C%29#cmaidrecipetable) | 0x40 (pin) | TSingleton<CMaidRecipeTable>, CValidData<CMaidRecipeTable> | source |
+| [CManufacture](Class-Atlas---commonfiles-%28C%29#cmanufacture) | 0x40 (pin) | CPtred | source |
+| [CMarketBuyLimitHistory](Class-Atlas---commonfiles-%28C%29#cmarketbuylimithistory) | 0x58 (pin) | CPtred | source |
+| [CMasteryInteriorTable](Class-Atlas---commonfiles-%28C%29#cmasteryinteriortable) | 0xe0 (pin) | TSingleton<CMasteryInteriorTable> | source |
+| [CMasteryReceipe](Class-Atlas---commonfiles-%28C%29#cmasteryreceipe) | 0xc0 (pin) | CPtred | source |
+| [CMasteryTable](Class-Atlas---commonfiles-%28C%29#cmasterytable) | 0x328 (pin) | TSingleton<CMasteryTable>, CValidData<CMasteryTable> | source |
+| [CMD5Checksum](Class-Atlas---commonfiles-%28C%29#cmd5checksum) | 0x60 (scan) | - | source |
+| [CMentor](Class-Atlas---commonfiles-%28C%29#cmentor) | 0x60 (pin) | CPtred, CInOutStreamInterface | source |
+| [CMentorPairModePacket](Class-Atlas---commonfiles-%28C%29#cmentorpairmodepacket) | - | - | source |
+| [CMeratMarketBasketInfo](Class-Atlas---commonfiles-%28C%29#cmeratmarketbasketinfo) | 0x60 (pin) | CPtred | source |
+| [CMeratMarketPacket::BuyPacket](Class-Atlas---commonfiles-%28C%29#cmeratmarketpacketbuypacket) | 0x90 (pin) | CPtred | source |
+| [CMeratMarketPacket::ErrorPacket](Class-Atlas---commonfiles-%28C%29#cmeratmarketpacketerrorpacket) | 0x40 (pin) | CPtred | source |
+| [CMeratMarketPremium](Class-Atlas---commonfiles-%28C%29#cmeratmarketpremium) | 0x130 (pin) | TSingleton<CMeratMarketPremium>, CCacheData | source |
+| [CMeratMarketPremiumProduct](Class-Atlas---commonfiles-%28C%29#cmeratmarketpremiumproduct) | 0x238 (pin) | CDBPremiumProduct | source |
+| [CMeratMarketProduct](Class-Atlas---commonfiles-%28C%29#cmeratmarketproduct) | 0x4b0 (pin) | CPtred | source |
+| [CMeratMarketRandomSaleData](Class-Atlas---commonfiles-%28C%29#cmeratmarketrandomsaledata) | 0x30 (pin) | CPtred | source |
+| [CMS2FileString](Class-Atlas---commonfiles-%28C%29#cms2filestring) | 0x30 (pin) | - | source |
+| [CNametagSymbolData](Class-Atlas---commonfiles-%28C%29#cnametagsymboldata) | 0x40 (pin) | CPtred | source |
+| [CNametagSymbolTable](Class-Atlas---commonfiles-%28C%29#cnametagsymboltable) | 0x60 (pin) | TSingleton<CNametagSymbolTable>, CValidData<CNametagSymbolTable> | source |
+| [CNpcData](Class-Atlas---commonfiles-%28C%29#cnpcdata) | 0x520 (pin) | CPtred | source |
+| [CNpcDataTable](Class-Atlas---commonfiles-%28C%29#cnpcdatatable) | 0x118 (pin) | - | source |
+| [CNpcRegionSpawnData](Class-Atlas---commonfiles-%28C%29#cnpcregionspawndata) | 0x70 (pin) | CPtred | source |
+| [CNpcShopData](Class-Atlas---commonfiles-%28C%29#cnpcshopdata) | 0x138 (pin) | CPtred | source |
+| [CNpcShopGivePointContextBase](Class-Atlas---commonfiles-%28C%29#cnpcshopgivepointcontextbase) | 0x20 (pin) | CPtred | source |
+| [CNpcShopGivePointContextCNSpring](Class-Atlas---commonfiles-%28C%29#cnpcshopgivepointcontextcnspring) | 0x28 (pin) | CNpcShopGivePointContextBase | source |
+| [CNpcShopItem](Class-Atlas---commonfiles-%28C%29#cnpcshopitem) | 0xb8 (pin) | CPtred | source |
+| [CNpcShopMeratItemSvr](Class-Atlas---commonfiles-%28C%29#cnpcshopmeratitemsvr) | 0x40 (pin) | CNpcShopMeratItemBase | source |
+| [CNpcShopProductProxy](Class-Atlas---commonfiles-%28C%29#cnpcshopproductproxy) | 0x28 (pin) | CPtred | source |
+| [CObjectData](Class-Atlas---commonfiles-%28C%29#cobjectdata) | 0x2e0 (pin) | CCacheData | source |
+| [CObjectDataTable](Class-Atlas---commonfiles-%28C%29#cobjectdatatable) | 0xf0 (pin) | CCacheData, TSingleton<CObjectDataTable>, CValidData<CObjectDataTable> | source |
+| [CollectItemGroupContext](Class-Atlas---commonfiles-%28C%29#collectitemgroupcontext) | 0x90 (pin) | CPtred | source |
+| [CommonString](Class-Atlas---commonfiles-%28C%29#commonstring) | 0xf8 (pin) | CCacheData, TSingleton<CommonString>, CValidData<CommonString> | source |
+| [CommonUserEvent::DTRewardEventContext](Class-Atlas---commonfiles-%28C%29#commonusereventdtrewardeventcontext) | 0x58 (pin) | CPtred | source |
+| [ContinentInfo](Class-Atlas---commonfiles-%28C%29#continentinfo) | 0x28 (pin) | CPtred | source |
+| [COSInfo](Class-Atlas---commonfiles-%28C%29#cosinfo) | 0x18 (pin) | TSingleton<COSInfo> | source |
+| [CoupleDanceContext](Class-Atlas---commonfiles-%28C%29#coupledancecontext) | 0xa0 (pin) | CPtred | source |
+| [COutPacketBuffer](Class-Atlas---commonfiles-%28C%29#coutpacketbuffer) | 0xf8 (pin) | CPtred | source |
+| [COutputStream](Class-Atlas---commonfiles-%28C%29#coutputstream) | - | - | source |
+| [CPackBuffer](Class-Atlas---commonfiles-%28C%29#cpackbuffer) | - | ATL::CAtlArray<BYTE> | source |
+| [CPackEncodeFlags](Class-Atlas---commonfiles-%28C%29#cpackencodeflags) | 0x4 (pin) | - | source |
+| [CPacketLogger](Class-Atlas---commonfiles-%28C%29#cpacketlogger) | 0xe0 (pin) | CPtred | source |
+| [CPackFile](Class-Atlas---commonfiles-%28C%29#cpackfile) | 0x128 (pin) | - | source |
+| [CPackFileHeaderVer1](Class-Atlas---commonfiles-%28C%29#cpackfileheaderver1) | 0x38 (pin) | - | source |
+| [CPackFileHeaderVer1Data](Class-Atlas---commonfiles-%28C%29#cpackfileheaderver1data) | 0x30 (pin) | - | source |
+| [CPackFileHeaderVer2](Class-Atlas---commonfiles-%28C%29#cpackfileheaderver2) | 0x30 (pin) | - | source |
+| [CPackFileHeaderVer2Data](Class-Atlas---commonfiles-%28C%29#cpackfileheaderver2data) | 0x24 (pin) | - | source |
+| [CPackFileHeaderVer3](Class-Atlas---commonfiles-%28C%29#cpackfileheaderver3) | 0x30 (pin) | - | source |
+| [CPackFileHeaderVer3Data](Class-Atlas---commonfiles-%28C%29#cpackfileheaderver3data) | 0x28 (pin) | - | source |
+| [CPackFileHeaderVerBase](Class-Atlas---commonfiles-%28C%29#cpackfileheaderverbase) | 0x8 (pin) | - | source |
+| [CPackStreamVer1](Class-Atlas---commonfiles-%28C%29#cpackstreamver1) | 0x48 (pin) | - | source |
+| [CPackStreamVer1Data](Class-Atlas---commonfiles-%28C%29#cpackstreamver1data) | 0x3c (pin) | - | source |
+| [CPackStreamVer2](Class-Atlas---commonfiles-%28C%29#cpackstreamver2) | 0x40 (pin) | - | source |
+| [CPackStreamVer2Data](Class-Atlas---commonfiles-%28C%29#cpackstreamver2data) | 0x34 (pin) | - | source |
+| [CPackStreamVer3](Class-Atlas---commonfiles-%28C%29#cpackstreamver3) | 0x40 (pin) | - | source |
+| [CPackStreamVer3Data](Class-Atlas---commonfiles-%28C%29#cpackstreamver3data) | 0x38 (pin) | - | source |
+| [CPackStreamVerBase](Class-Atlas---commonfiles-%28C%29#cpackstreamverbase) | 0x10 (pin) | - | source |
+| [CPCData](Class-Atlas---commonfiles-%28C%29#cpcdata) | 0x440 (pin) | CPtred | source |
+| [CPCDataPack](Class-Atlas---commonfiles-%28C%29#cpcdatapack) | 0xf0 (pin) | CPtred | source |
+| [CPetCollectTable](Class-Atlas---commonfiles-%28C%29#cpetcollecttable) | 0x38 (pin) | - | source |
+| [CPortalData](Class-Atlas---commonfiles-%28C%29#cportaldata) | 0x120 (pin) | CPtred | source |
+| [CPortalHistoryData](Class-Atlas---commonfiles-%28C%29#cportalhistorydata) | 0x140 (pin) | CPtred | source |
+| [CPortalTable](Class-Atlas---commonfiles-%28C%29#cportaltable) | 0x28 (pin) | TSingleton<CPortalTable> | source |
+| [CPriceTable](Class-Atlas---commonfiles-%28C%29#cpricetable) | 0xc8 (pin) | CCacheData, TSingleton<CPriceTable>, CValidData<CPriceTable> | source |
+| [CPvPInfo](Class-Atlas---commonfiles-%28C%29#cpvpinfo) | 0x40 (pin) | CPtred | source |
+| [CQuestMaskTable](Class-Atlas---commonfiles-%28C%29#cquestmasktable) | 0x98 (pin) | TSingleton<CQuestMaskTable> | source |
+| [CRankingArenaDataTable](Class-Atlas---commonfiles-%28C%29#crankingarenadatatable) | 0x1d0 (pin) | TSingleton<CRankingArenaDataTable>, CValidData<CRankingArenaDataTable> | source |
+| [CRankUgcMarketBuy](Class-Atlas---commonfiles-%28C%29#crankugcmarketbuy) | 0x48 (pin) | CPtred | source |
+| [CRankViewer](Class-Atlas---commonfiles-%28C%29#crankviewer) | 0x78 (pin) | TSingleton<CRankViewer> | source |
+| [CReactorDataTable](Class-Atlas---commonfiles-%28C%29#creactordatatable) | 0x110 (scan) | TSingleton<CReactorDataTable>, CValidData<ReactorData> | source |
+| [CRearrangeCrypter](Class-Atlas---commonfiles-%28C%29#crearrangecrypter) | - | IBufferCrypter | source |
+| [CRegionSpawnProb](Class-Atlas---commonfiles-%28C%29#cregionspawnprob) | 0x30 (pin) | CPtred | source |
+| [CRegionSpawnResult](Class-Atlas---commonfiles-%28C%29#cregionspawnresult) | 0x50 (pin) | CPtred | source |
+| [CSearchGuildJoin](Class-Atlas---commonfiles-%28C%29#csearchguildjoin) | 0x60 (pin) | CPtred | source |
+| [CSeasonContentsName](Class-Atlas---commonfiles-%28C%29#cseasoncontentsname) | 0x48 (pin) | CPtred | source |
+| [CSeasonData](Class-Atlas---commonfiles-%28C%29#cseasondata) | 0x70 (pin) | CPtred | source |
+| [CSeasonDataCurrent](Class-Atlas---commonfiles-%28C%29#cseasondatacurrent) | 0x30 (pin) | CPtred | source |
+| [CSeasonDataTable](Class-Atlas---commonfiles-%28C%29#cseasondatatable) | 0x148 (pin) | TSingleton<CSeasonDataTable> | source |
+| [CSeasonReward](Class-Atlas---commonfiles-%28C%29#cseasonreward) | 0x60 (pin) | CPtred | source |
+| [CSeasonRewardData](Class-Atlas---commonfiles-%28C%29#cseasonrewarddata) | 0xa8 (pin) | CPtred | source |
+| [CSEReduceSkillGroupCooltime](Class-Atlas---commonfiles-%28C%29#csereduceskillgroupcooltime) | 0x18 (pin) | CSpecialEffectFunction | source |
+| [CShopCategoryTable](Class-Atlas---commonfiles-%28C%29#cshopcategorytable) | 0xa0 (pin) | TSingleton<CShopCategoryTable>, CValidData<CShopCategoryTable>, CCacheData | source |
+| [CSkillBookTreeTabConfig](Class-Atlas---commonfiles-%28C%29#cskillbooktreetabconfig) | 0x70 (pin) | CPtred | source |
+| [CSkillCompactControlConfig](Class-Atlas---commonfiles-%28C%29#cskillcompactcontrolconfig) | 0x38 (pin) | CPtred | source |
+| [CSkillCompactControlTable](Class-Atlas---commonfiles-%28C%29#cskillcompactcontroltable) | 0x10 (pin) | TSingleton<CSkillCompactControlTable>, CValidData<CSkillCompactControlTable> | source |
+| [CSoundDataEntry](Class-Atlas---commonfiles-%28C%29#csounddataentry) | 0x18 (pin) | - | source |
+| [CSoundDataTable](Class-Atlas---commonfiles-%28C%29#csounddatatable) | 0x40 (pin) | TSingleton<CSoundDataTable> | source |
+| [CSpawnNpcGuaranteeInfo](Class-Atlas---commonfiles-%28C%29#cspawnnpcguaranteeinfo) | 0x30 (pin) | CPtred | source |
+| [CSpecialEffectFunction](Class-Atlas---commonfiles-%28C%29#cspecialeffectfunction) | 0x18 (pin) | CPtred | source |
+| [CSpecialEffectFunctionManager](Class-Atlas---commonfiles-%28C%29#cspecialeffectfunctionmanager) | 0x50 (pin) | TSingleton<CSpecialEffectFunctionManager> | source |
+| [CStopWatch](Class-Atlas---commonfiles-%28C%29#cstopwatch) | 0x20 (pin) | - | source |
+| [CStopWatchEx](Class-Atlas---commonfiles-%28C%29#cstopwatchex) | 0x60 (pin) | CStopWatch | source |
+| [CStringToStringMap](Class-Atlas---commonfiles-%28C%29#cstringtostringmap) | - | - | source |
+| [CSystemMailContent](Class-Atlas---commonfiles-%28C%29#csystemmailcontent) | 0x50 (pin) | CCacheData, CValidData<CSystemMailContent> | source |
+| [CTableCrypter](Class-Atlas---commonfiles-%28C%29#ctablecrypter) | - | IBufferCrypter | source |
+| [CTailEffectDataTable](Class-Atlas---commonfiles-%28C%29#ctaileffectdatatable) | 0x78 (pin) | TSingleton<CTailEffectDataTable> | source |
+| [CTalkScript](Class-Atlas---commonfiles-%28C%29#ctalkscript) | 0x90 (pin) | CPtred, CValidData<CTalkScript> | source |
+| [CTitle](Class-Atlas---commonfiles-%28C%29#ctitle) | 0x30 (pin) | CPtred | source |
+| [CTitleTable](Class-Atlas---commonfiles-%28C%29#ctitletable) | 0x98 (pin) | TSingleton<CTitleTable> | source |
+| [CTrafficOptimizer](Class-Atlas---commonfiles-%28C%29#ctrafficoptimizer) | 0x50 (pin) | TSingleton<CTrafficOptimizer> | source |
+| [CubeOwner](Class-Atlas---commonfiles-%28C%29#cubeowner) | 0x30 (pin) | CPtred | source |
+| [CubeSalable](Class-Atlas---commonfiles-%28C%29#cubesalable) | 0x78 (pin) | CPtred | source |
+| [CUgcBannerEmptyProxy](Class-Atlas---commonfiles-%28C%29#cugcbanneremptyproxy) | 0x18 (pin) | IUgcProxy | source |
+| [CUgcBannerPost](Class-Atlas---commonfiles-%28C%29#cugcbannerpost) | 0x50 (pin) | CUgcBannerProxy | source |
+| [CUgcBannerProxy](Class-Atlas---commonfiles-%28C%29#cugcbannerproxy) | 0x20 (pin) | IUgcProxy | source |
+| [CUgcBannerReserve](Class-Atlas---commonfiles-%28C%29#cugcbannerreserve) | 0x38 (pin) | CPtred | source |
+| [CUgcBannerRollingImage](Class-Atlas---commonfiles-%28C%29#cugcbannerrollingimage) | 0x80 (pin) | CPtred | source |
+| [CUgcBannerRollingImageProxy](Class-Atlas---commonfiles-%28C%29#cugcbannerrollingimageproxy) | 0x30 (pin) | IUgcProxy | source |
+| [CUgcBlueprintImageProxy](Class-Atlas---commonfiles-%28C%29#cugcblueprintimageproxy) | 0x38 (pin) | IUgcProxy | source |
+| [CUgcBookMark](Class-Atlas---commonfiles-%28C%29#cugcbookmark) | 0x38 (pin) | CPtred | source |
+| [CUGCBuildValidator](Class-Atlas---commonfiles-%28C%29#cugcbuildvalidator) | 0x40 (pin) | - | source |
+| [CUGCBuildValidatorCli](Class-Atlas---commonfiles-%28C%29#cugcbuildvalidatorcli) | 0x48 (pin) | CUGCBuildValidator | source |
+| [CUgcCharBookMark](Class-Atlas---commonfiles-%28C%29#cugccharbookmark) | 0x78 (pin) | CPtred | source |
+| [CUGCDesignData](Class-Atlas---commonfiles-%28C%29#cugcdesigndata) | 0x58 (pin) | CPtred | source |
+| [CUGCDesignTable](Class-Atlas---commonfiles-%28C%29#cugcdesigntable) | 0xb0 (pin) | TSingleton<CUGCDesignTable>, CCacheData, CValidData<CUGCDesignTable> | source |
+| [CUgcGuildMarkProxy](Class-Atlas---commonfiles-%28C%29#cugcguildmarkproxy) | 0x28 (pin) | IUgcProxy | source |
+| [CUgcGuildPosterProxy](Class-Atlas---commonfiles-%28C%29#cugcguildposterproxy) | 0x30 (pin) | IUgcProxy | source |
+| [CUgcItemCube](Class-Atlas---commonfiles-%28C%29#cugcitemcube) | 0x50 (pin) | CUgcItemProxy | source |
+| [CUgcItemIconPC](Class-Atlas---commonfiles-%28C%29#cugcitemiconpc) | 0x98 (pin) | CUgcItemProxy | source |
+| [CUgcItemMusicNote](Class-Atlas---commonfiles-%28C%29#cugcitemmusicnote) | 0x60 (pin) | CPtred | source |
+| [CUgcItemPC](Class-Atlas---commonfiles-%28C%29#cugcitempc) | 0x50 (pin) | CUgcItemProxy | source |
+| [CUgcItemProxy](Class-Atlas---commonfiles-%28C%29#cugcitemproxy) | 0x48 (pin) | IUgcProxy | source |
+| [CUgcItemRidee](Class-Atlas---commonfiles-%28C%29#cugcitemridee) | 0x50 (pin) | CUgcItemProxy | source |
+| [CUGCMapData](Class-Atlas---commonfiles-%28C%29#cugcmapdata) | 0x38 (pin) | CPtred | source |
+| [CUGCMapPackageData](Class-Atlas---commonfiles-%28C%29#cugcmappackagedata) | 0x50 (pin) | CCacheData | source |
+| [CUGCMapSetItemData](Class-Atlas---commonfiles-%28C%29#cugcmapsetitemdata) | 0x38 (pin) | CPtred | source |
+| [CUGCMapSetItemInfo](Class-Atlas---commonfiles-%28C%29#cugcmapsetiteminfo) | 0x40 (pin) | CPtred | source |
+| [CUGCMapSetItemTable](Class-Atlas---commonfiles-%28C%29#cugcmapsetitemtable) | 0x90 (pin) | CCacheData, TSingleton<CUGCMapSetItemTable> | source |
+| [CUgcMarketProduct](Class-Atlas---commonfiles-%28C%29#cugcmarketproduct) | 0x248 (pin) | CPtred | source |
+| [CUgcMarketSchCond](Class-Atlas---commonfiles-%28C%29#cugcmarketschcond) | 0x38 (pin) | CPtred | source |
+| [CUgcMarketSeller](Class-Atlas---commonfiles-%28C%29#cugcmarketseller) | 0x98 (pin) | CPtred | source |
+| [CUgcPremiumProduct](Class-Atlas---commonfiles-%28C%29#cugcpremiumproduct) | 0x28 (pin) | CPtred | source |
+| [CUgcPreReserve](Class-Atlas---commonfiles-%28C%29#cugcprereserve) | 0x50 (pin) | CPtred | source |
+| [CUgcRegistBanner](Class-Atlas---commonfiles-%28C%29#cugcregistbanner) | 0xf0 (pin) | CPtred | source |
+| [CUgcShopBannerProxy](Class-Atlas---commonfiles-%28C%29#cugcshopbannerproxy) | 0x28 (pin) | IUgcProxy | source |
+| [CUgcUpload](Class-Atlas---commonfiles-%28C%29#cugcupload) | 0x98 (pin) | CPtred | source |
+| [CUgcUploadProxy](Class-Atlas---commonfiles-%28C%29#cugcuploadproxy) | 0x38 (pin) | IUgcProxy | source |
+| [CUgcUserProxy](Class-Atlas---commonfiles-%28C%29#cugcuserproxy) | 0x40 (pin) | IUgcProxy | source |
+| [CUserChangeableItemHistory](Class-Atlas---commonfiles-%28C%29#cuserchangeableitemhistory) | 0x50 (pin) | CPtred | source |
+| [CUserConditionEventData](Class-Atlas---commonfiles-%28C%29#cuserconditioneventdata) | 0xb8 (pin) | CCacheData, CValidData<CUserConditionEventData> | source |
+| [CUserMail](Class-Atlas---commonfiles-%28C%29#cusermail) | 0xe0 (pin) | - | source |
+| [CVIPBenefitEffect](Class-Atlas---commonfiles-%28C%29#cvipbenefiteffect) | 0x20 (pin) | CPtred | source |
+| [CVIPBenefitItem](Class-Atlas---commonfiles-%28C%29#cvipbenefititem) | 0x30 (pin) | CPtred | source |
+| [CVIPGoods](Class-Atlas---commonfiles-%28C%29#cvipgoods) | 0xf0 (pin) | CPtred | source |
+| [CVIPTable](Class-Atlas---commonfiles-%28C%29#cviptable) | 0x140 (pin) | TSingleton<CVIPTable>, CValidData<CVIPTable> | source |
+| [CXORCrypter](Class-Atlas---commonfiles-%28C%29#cxorcrypter) | - | IBufferCrypter | source |
+| [DamageCalculatorInfo](Class-Atlas---commonfiles-%28D-G%29#damagecalculatorinfo) | 0x178 (pin) | CPtred | source |
+| [DefaultItemData](Class-Atlas---commonfiles-%28D-G%29#defaultitemdata) | 0x28 (pin) | CPtred | source |
+| [DropNifData](Class-Atlas---commonfiles-%28D-G%29#dropnifdata) | 0x20 (pin) | CPtred | source |
+| [DungeonBonusRewardCtx](Class-Atlas---commonfiles-%28D-G%29#dungeonbonusrewardctx) | 0x48 (pin) | CPtred | source |
+| [DungeonBuffEventCtx](Class-Atlas---commonfiles-%28D-G%29#dungeonbuffeventctx) | 0x40 (pin) | CPtred | source |
+| [DungeonExtraRewardCountCtx](Class-Atlas---commonfiles-%28D-G%29#dungeonextrarewardcountctx) | 0x30 (pin) | CPtred | source |
+| [DungeonLobbyCtx](Class-Atlas---commonfiles-%28D-G%29#dungeonlobbyctx) | 0x38 (pin) | CPtred | source |
+| [DungeonMissionData](Class-Atlas---commonfiles-%28D-G%29#dungeonmissiondata) | 0x30 (pin) | ClassObject | source |
+| [DungeonMissionDataDamageBySkill](Class-Atlas---commonfiles-%28D-G%29#dungeonmissiondatadamagebyskill) | 0x50 (pin) | DungeonMissionData | source |
+| [DungeonMissionDataDamageToNpc](Class-Atlas---commonfiles-%28D-G%29#dungeonmissiondatadamagetonpc) | 0x50 (pin) | DungeonMissionData | source |
+| [DungeonMissionDataGainBuff](Class-Atlas---commonfiles-%28D-G%29#dungeonmissiondatagainbuff) | 0x40 (pin) | DungeonMissionData | source |
+| [DungeonMissionDataKillNpc](Class-Atlas---commonfiles-%28D-G%29#dungeonmissiondatakillnpc) | 0x48 (pin) | DungeonMissionData | source |
+| [DungeonMissionDataLastHitNpc](Class-Atlas---commonfiles-%28D-G%29#dungeonmissiondatalasthitnpc) | 0x40 (pin) | DungeonMissionData | source |
+| [DungeonMissionDataLimitUserCount](Class-Atlas---commonfiles-%28D-G%29#dungeonmissiondatalimitusercount) | 0x38 (pin) | DungeonMissionData | source |
+| [DungeonMissionDataPlayTime](Class-Atlas---commonfiles-%28D-G%29#dungeonmissiondataplaytime) | 0x38 (pin) | DungeonMissionData | source |
+| [DungeonMissionDataTable](Class-Atlas---commonfiles-%28D-G%29#dungeonmissiondatatable) | 0x18 (pin) | TSingleton<DungeonMissionDataTable> | source |
+| [DungeonMissionDataTrigger](Class-Atlas---commonfiles-%28D-G%29#dungeonmissiondatatrigger) | 0x30 (pin) | DungeonMissionData | source |
+| [DungeonMissionDataUseInteractObject](Class-Atlas---commonfiles-%28D-G%29#dungeonmissiondatauseinteractobject) | 0x38 (pin) | DungeonMissionData | source |
+| [DungeonMissionDataUseSkill](Class-Atlas---commonfiles-%28D-G%29#dungeonmissiondatauseskill) | 0x38 (pin) | DungeonMissionData | source |
+| [DungeonRankRequire](Class-Atlas---commonfiles-%28D-G%29#dungeonrankrequire) | 0x20 (pin) | - | source |
+| [DungeonRankReward](Class-Atlas---commonfiles-%28D-G%29#dungeonrankreward) | 0x28 (pin) | CPtred | source |
+| [DungeonRankRewardBase](Class-Atlas---commonfiles-%28D-G%29#dungeonrankrewardbase) | 0x40 (pin) | CPtred | source |
+| [DungeonRankRewardItem](Class-Atlas---commonfiles-%28D-G%29#dungeonrankrewarditem) | - | - | source |
+| [DungeonRecord](Class-Atlas---commonfiles-%28D-G%29#dungeonrecord) | 0x88 (pin) | CPtred | source |
+| [DungeonRewardCoupon](Class-Atlas---commonfiles-%28D-G%29#dungeonrewardcoupon) | 0x50 (pin) | CPtred | source |
+| [DungeonRewardInfo](Class-Atlas---commonfiles-%28D-G%29#dungeonrewardinfo) | 0x40 (pin) | CPtred | source |
+| [DungeonRoom](Class-Atlas---commonfiles-%28D-G%29#dungeonroom) | 0x208 (pin) | CPtred | source |
+| [DungeonRoomLess](Class-Atlas---commonfiles-%28D-G%29#dungeonroomless) | - | - | source |
+| [DungeonRoomTable](Class-Atlas---commonfiles-%28D-G%29#dungeonroomtable) | 0x108 (pin) | TSingleton<DungeonRoomTable>, CValidData<DungeonRoomTable> | source |
+| [DungeonRoundData](Class-Atlas---commonfiles-%28D-G%29#dungeonrounddata) | 0x20 (pin) | CPtred | source |
+| [DungeonRoundGroup](Class-Atlas---commonfiles-%28D-G%29#dungeonroundgroup) | 0x38 (pin) | CPtred | source |
+| [DungeonSeason](Class-Atlas---commonfiles-%28D-G%29#dungeonseason) | 0x68 (pin) | CPtred | source |
+| [DungeonSeasonItemGift](Class-Atlas---commonfiles-%28D-G%29#dungeonseasonitemgift) | 0x38 (pin) | ItemGift | source |
+| [DungeonUnitedWeeklyReward](Class-Atlas---commonfiles-%28D-G%29#dungeonunitedweeklyreward) | 0x28 (pin) | CPtred | source |
+| [EaseInCalculator](Class-Atlas---commonfiles-%28D-G%29#easeincalculator) | - | IDistanceCalculator | source |
+| [EaseOutCalculator](Class-Atlas---commonfiles-%28D-G%29#easeoutcalculator) | - | IDistanceCalculator | source |
+| [EnchantRateEventContext](Class-Atlas---commonfiles-%28D-G%29#enchantrateeventcontext) | 0x28 (pin) | CPtred | source |
+| [EpicRestartContext](Class-Atlas---commonfiles-%28D-G%29#epicrestartcontext) | 0x80 (pin) | CPtred | source |
+| [EventQuestContext](Class-Atlas---commonfiles-%28D-G%29#eventquestcontext) | 0x38 (pin) | CPtred | source |
+| [EventShopNpcContext](Class-Atlas---commonfiles-%28D-G%29#eventshopnpccontext) | 0x28 (pin) | CPtred | source |
+| [EventStruct::DTReward](Class-Atlas---commonfiles-%28D-G%29#eventstructdtreward) | 0x48 (pin) | CPtred | source |
+| [EventTimeLimitDungeonContext](Class-Atlas---commonfiles-%28D-G%29#eventtimelimitdungeoncontext) | 0x28 (pin) | CPtred | source |
+| [Exception](Class-Atlas---commonfiles-%28D-G%29#exception) | 0x10 (pin) | - | source |
+| [ExtendAreaInfo](Class-Atlas---commonfiles-%28D-G%29#extendareainfo) | 0x30 (pin) | CPtred | source |
+| [ExtendHeightInfo](Class-Atlas---commonfiles-%28D-G%29#extendheightinfo) | 0x28 (pin) | CPtred | source |
+| [FestivalContext](Class-Atlas---commonfiles-%28D-G%29#festivalcontext) | 0x40 (pin) | CPtred | source |
+| [FieldEffectContext](Class-Atlas---commonfiles-%28D-G%29#fieldeffectcontext) | 0x40 (pin) | CPtred | source |
+| [FieldProperty](Class-Atlas---commonfiles-%28D-G%29#fieldproperty) | 0x18 (pin) | CPtred | source |
+| [FieldPropertyAmbientLight](Class-Atlas---commonfiles-%28D-G%29#fieldpropertyambientlight) | 0x20 (pin) | FieldProperty | source |
+| [FieldPropertyDirectionalLight](Class-Atlas---commonfiles-%28D-G%29#fieldpropertydirectionallight) | 0x28 (pin) | FieldProperty | source |
+| [FieldPropertyEnableLocalCamera](Class-Atlas---commonfiles-%28D-G%29#fieldpropertyenablelocalcamera) | 0x20 (pin) | FieldProperty | source |
+| [FieldPropertyGravity](Class-Atlas---commonfiles-%28D-G%29#fieldpropertygravity) | 0x20 (pin) | FieldProperty | source |
+| [FieldPropertyHideMyPC](Class-Atlas---commonfiles-%28D-G%29#fieldpropertyhidemypc) | 0x18 (pin) | FieldProperty | source |
+| [FieldPropertyLockMyPC](Class-Atlas---commonfiles-%28D-G%29#fieldpropertylockmypc) | 0x18 (pin) | FieldProperty | source |
+| [FieldPropertyMusicConcert](Class-Atlas---commonfiles-%28D-G%29#fieldpropertymusicconcert) | 0x28 (pin) | FieldProperty | source |
+| [FieldPropertyPhotoStudio](Class-Atlas---commonfiles-%28D-G%29#fieldpropertyphotostudio) | 0x20 (pin) | FieldProperty | source |
+| [FieldPropertySightRange](Class-Atlas---commonfiles-%28D-G%29#fieldpropertysightrange) | 0x30 (pin) | FieldProperty | source |
+| [FieldPropertyUserTagSymbol](Class-Atlas---commonfiles-%28D-G%29#fieldpropertyusertagsymbol) | 0x28 (pin) | FieldProperty | source |
+| [FieldPropertyWeather](Class-Atlas---commonfiles-%28D-G%29#fieldpropertyweather) | 0x20 (pin) | FieldProperty | source |
+| [FieldWarData](Class-Atlas---commonfiles-%28D-G%29#fieldwardata) | 0x38 (pin) | CPtred | source |
+| [FieldWarDataTable](Class-Atlas---commonfiles-%28D-G%29#fieldwardatatable) | 0x40 (pin) | TSingleton<FieldWarDataTable>, CValidData<FieldWarDataTable> | source |
+| [FieldWarGroup](Class-Atlas---commonfiles-%28D-G%29#fieldwargroup) | 0x50 (pin) | CPtred | source |
+| [GachaBoxData](Class-Atlas---commonfiles-%28D-G%29#gachaboxdata) | 0x60 (pin) | CPtred | source |
+| [GalleryContext](Class-Atlas---commonfiles-%28D-G%29#gallerycontext) | 0x78 (pin) | CPtred | source |
+| [GameEvent](Class-Atlas---commonfiles-%28D-G%29#gameevent) | 0xd0 (pin) | ClassObject | source |
+| [GameEventAdventureLevelBonusExpRate](Class-Atlas---commonfiles-%28D-G%29#gameeventadventurelevelbonusexprate) | 0xd8 (pin) | GameEvent | source |
+| [GameEventArcadeOpen](Class-Atlas---commonfiles-%28D-G%29#gameeventarcadeopen) | 0xe8 (pin) | GameEvent | source |
+| [GameEventAttendGift](Class-Atlas---commonfiles-%28D-G%29#gameeventattendgift) | 0x128 (pin) | GameEvent | source |
+| [GameEventBattlePetSpawn](Class-Atlas---commonfiles-%28D-G%29#gameeventbattlepetspawn) | 0xe0 (pin) | GameEvent | source |
+| [GameEventBingoEvent](Class-Atlas---commonfiles-%28D-G%29#gameeventbingoevent) | 0xe0 (pin) | GameEvent | source |
+| [GameEventBlackMarketFeeDiscount](Class-Atlas---commonfiles-%28D-G%29#gameeventblackmarketfeediscount) | 0xd8 (pin) | GameEvent | source |
+| [GameEventBlueMarble](Class-Atlas---commonfiles-%28D-G%29#gameeventbluemarble) | 0xe0 (pin) | GameEvent | source |
+| [GameEventBurningLevelup](Class-Atlas---commonfiles-%28D-G%29#gameeventburninglevelup) | 0xe0 (pin) | GameEvent | source |
+| [GameEventCashAttend](Class-Atlas---commonfiles-%28D-G%29#gameeventcashattend) | 0xf0 (pin) | GameEvent | source |
+| [GameEventCharacterCountRestricted](Class-Atlas---commonfiles-%28D-G%29#gameeventcharactercountrestricted) | 0xd8 (pin) | GameEvent | source |
+| [GameEventChatFiltering](Class-Atlas---commonfiles-%28D-G%29#gameeventchatfiltering) | 0xf0 (pin) | GameEvent | source |
+| [GameEventCollectItemGroup](Class-Atlas---commonfiles-%28D-G%29#gameeventcollectitemgroup) | 0xe0 (pin) | GameEvent | source |
+| [GameEventConstructShowItem](Class-Atlas---commonfiles-%28D-G%29#gameeventconstructshowitem) | 0x110 (pin) | GameEvent | source |
+| [GameEventCoupleDance](Class-Atlas---commonfiles-%28D-G%29#gameeventcoupledance) | 0xe0 (pin) | GameEvent | source |
+| [GameEventCustomTriggerString](Class-Atlas---commonfiles-%28D-G%29#gameeventcustomtriggerstring) | 0x100 (pin) | GameEvent | source |
+| [GameEventDeleteUrlCache](Class-Atlas---commonfiles-%28D-G%29#gameeventdeleteurlcache) | 0xd8 (pin) | GameEvent | source |
+| [GameEventDTReward](Class-Atlas---commonfiles-%28D-G%29#gameeventdtreward) | 0xf0 (pin) | GameEvent | source |
+| [GameEventDungeonBonusReward](Class-Atlas---commonfiles-%28D-G%29#gameeventdungeonbonusreward) | 0xe0 (pin) | GameEvent | source |
+| [GameEventDungeonEnterTimeLimit](Class-Atlas---commonfiles-%28D-G%29#gameeventdungeonentertimelimit) | 0xe8 (pin) | GameEvent | source |
+| [GameEventDungeonExtraReward](Class-Atlas---commonfiles-%28D-G%29#gameeventdungeonextrareward) | 0x118 (pin) | GameEvent | source |
+| [GameEventDungeonOpenPeriod](Class-Atlas---commonfiles-%28D-G%29#gameeventdungeonopenperiod) | 0xd8 (pin) | GameEvent | source |
+| [GameEventDungeonRoomShutdown](Class-Atlas---commonfiles-%28D-G%29#gameeventdungeonroomshutdown) | 0xe0 (pin) | GameEvent | source |
+| [GameEventEnchantRate](Class-Atlas---commonfiles-%28D-G%29#gameeventenchantrate) | 0xe0 (pin) | GameEvent | source |
+| [GameEventEpicRestart](Class-Atlas---commonfiles-%28D-G%29#gameeventepicrestart) | 0xe8 (pin) | GameEvent | source |
+| [GameEventEventFieldPopup](Class-Atlas---commonfiles-%28D-G%29#gameeventeventfieldpopup) | 0xd8 (pin) | GameEvent | source |
+| [GameEventExchangeScrollSale](Class-Atlas---commonfiles-%28D-G%29#gameeventexchangescrollsale) | 0xf8 (pin) | GameEvent | source |
+| [GameEventFestival](Class-Atlas---commonfiles-%28D-G%29#gameeventfestival) | 0xe0 (pin) | GameEvent | source |
+| [GameEventFieldEffect](Class-Atlas---commonfiles-%28D-G%29#gameeventfieldeffect) | 0xe0 (pin) | GameEvent | source |
+| [GameEventFieldShutdown](Class-Atlas---commonfiles-%28D-G%29#gameeventfieldshutdown) | 0xe0 (pin) | GameEvent | source |
+| [GameEventFindDungeonHelperBonus](Class-Atlas---commonfiles-%28D-G%29#gameeventfinddungeonhelperbonus) | 0xd8 (pin) | GameEvent | source |
+| [GameEventFinishPayback](Class-Atlas---commonfiles-%28D-G%29#gameeventfinishpayback) | 0xd0 (pin) | GameEvent | source |
+| [GameEventFreeAirTaxi](Class-Atlas---commonfiles-%28D-G%29#gameeventfreeairtaxi) | 0xd0 (pin) | GameEvent | source |
+| [GameEventGallery](Class-Atlas---commonfiles-%28D-G%29#gameeventgallery) | 0xe0 (pin) | GameEvent | source |
+| [GameEventGameMenuPopup](Class-Atlas---commonfiles-%28D-G%29#gameeventgamemenupopup) | 0xe0 (pin) | GameEvent | source |
+| [GameEventGuildChampionship](Class-Atlas---commonfiles-%28D-G%29#gameeventguildchampionship) | 0xd8 (pin) | GameEvent | source |
+| [GameEventGuildCoin](Class-Atlas---commonfiles-%28D-G%29#gameeventguildcoin) | 0xd8 (pin) | GameEvent | source |
+| [GameEventGuildEventFund](Class-Atlas---commonfiles-%28D-G%29#gameeventguildeventfund) | 0xd0 (pin) | GameEvent | source |
+| [GameEventGuildExp](Class-Atlas---commonfiles-%28D-G%29#gameeventguildexp) | 0xd8 (pin) | GameEvent | source |
+| [GameEventGuildFund](Class-Atlas---commonfiles-%28D-G%29#gameeventguildfund) | 0xd8 (pin) | GameEvent | source |
+| [GameEventGuildPersonalSkillSale](Class-Atlas---commonfiles-%28D-G%29#gameeventguildpersonalskillsale) | 0xd8 (pin) | GameEvent | source |
+| [GameEventGuildSkillSale](Class-Atlas---commonfiles-%28D-G%29#gameeventguildskillsale) | 0xd8 (pin) | GameEvent | source |
+| [GameEventGuildVsGameOpen](Class-Atlas---commonfiles-%28D-G%29#gameeventguildvsgameopen) | 0xd0 (pin) | GameEvent | source |
+| [GameEventIgnoreConstructionLockEvent](Class-Atlas---commonfiles-%28D-G%29#gameeventignoreconstructionlockevent) | 0xf0 (pin) | GameEvent | source |
+| [GameEventItemBox](Class-Atlas---commonfiles-%28D-G%29#gameeventitembox) | 0xe8 (pin) | GameEvent | source |
+| [GameEventItemBuff](Class-Atlas---commonfiles-%28D-G%29#gameeventitembuff) | 0xd8 (pin) | GameEvent | source |
+| [GameEventItemTradeRestriction](Class-Atlas---commonfiles-%28D-G%29#gameeventitemtraderestriction) | 0x118 (pin) | GameEvent | source |
+| [GameEventLevelUpPackage](Class-Atlas---commonfiles-%28D-G%29#gameeventleveluppackage) | 0xe0 (pin) | GameEvent | source |
+| [GameEventLobbyMap](Class-Atlas---commonfiles-%28D-G%29#gameeventlobbymap) | 0xd8 (pin) | GameEvent | source |
+| [GameEventLoginNotice](Class-Atlas---commonfiles-%28D-G%29#gameeventloginnotice) | 0xd0 (pin) | GameEvent | source |
+| [GameEventLongTermAttendGift](Class-Atlas---commonfiles-%28D-G%29#gameeventlongtermattendgift) | 0xe8 (pin) | GameEvent | source |
+| [GameEventMassiveConstructionEvent](Class-Atlas---commonfiles-%28D-G%29#gameeventmassiveconstructionevent) | 0x118 (pin) | GameEvent | source |
+| [GameEventMasteryReduce](Class-Atlas---commonfiles-%28D-G%29#gameeventmasteryreduce) | 0xd8 (pin) | GameEvent | source |
+| [GameEventMasteryReward](Class-Atlas---commonfiles-%28D-G%29#gameeventmasteryreward) | 0xe0 (pin) | GameEvent | source |
+| [GameEventMeratMarketNotice](Class-Atlas---commonfiles-%28D-G%29#gameeventmeratmarketnotice) | 0xd8 (pin) | GameEvent | source |
+| [GameEventMeratMarketOpenTab](Class-Atlas---commonfiles-%28D-G%29#gameeventmeratmarketopentab) | 0xd8 (pin) | GameEvent | source |
+| [GameEventMesoRevival](Class-Atlas---commonfiles-%28D-G%29#gameeventmesorevival) | 0xd8 (pin) | GameEvent | source |
+| [GameEventNpcEventDrop](Class-Atlas---commonfiles-%28D-G%29#gameeventnpceventdrop) | 0xe0 (pin) | GameEvent | source |
+| [GameEventNpcShopGivePoint](Class-Atlas---commonfiles-%28D-G%29#gameeventnpcshopgivepoint) | 0xe0 (pin) | GameEvent | source |
+| [GameEventNpcShopResetPriceSale](Class-Atlas---commonfiles-%28D-G%29#gameeventnpcshopresetpricesale) | 0xd8 (pin) | GameEvent | source |
+| [GameEventNpcShopTalk](Class-Atlas---commonfiles-%28D-G%29#gameeventnpcshoptalk) | 0xd8 (pin) | GameEvent | source |
+| [GameEventOnlinePatch](Class-Atlas---commonfiles-%28D-G%29#gameeventonlinepatch) | 0xd0 (pin) | GameEvent | source |
+| [GameEventOntime](Class-Atlas---commonfiles-%28D-G%29#gameeventontime) | 0xe0 (pin) | GameEvent | source |
+| [GameEventPCBangSAHotTime](Class-Atlas---commonfiles-%28D-G%29#gameeventpcbangsahottime) | 0xf0 (pin) | GameEventSAHotTime | source |
+| [GameEventPetBattleExp](Class-Atlas---commonfiles-%28D-G%29#gameeventpetbattleexp) | 0xd8 (pin) | GameEvent | source |
+| [GameEventPetComposeSale](Class-Atlas---commonfiles-%28D-G%29#gameeventpetcomposesale) | 0xd8 (pin) | GameEvent | source |
+| [GameEventPetMastery](Class-Atlas---commonfiles-%28D-G%29#gameeventpetmastery) | 0xd8 (pin) | GameEvent | source |
+| [GameEventPremiumMarketSale](Class-Atlas---commonfiles-%28D-G%29#gameeventpremiummarketsale) | 0xf0 (pin) | GameEvent | source |
+| [GameEventPublicTest](Class-Atlas---commonfiles-%28D-G%29#gameeventpublictest) | 0xd0 (pin) | GameEvent | source |
+| [GameEventQuestAdditionalReward](Class-Atlas---commonfiles-%28D-G%29#gameeventquestadditionalreward) | 0xe8 (pin) | GameEvent | source |
+| [GameEventQuestTag](Class-Atlas---commonfiles-%28D-G%29#gameeventquesttag) | 0xe0 (pin) | GameEvent | source |
+| [GameEventRankDuel](Class-Atlas---commonfiles-%28D-G%29#gameeventrankduel) | 0xe0 (pin) | GameEvent | source |
+| [GameEventReactor](Class-Atlas---commonfiles-%28D-G%29#gameeventreactor) | 0xe0 (pin) | GameEvent | source |
+| [GameEventReturnUser](Class-Atlas---commonfiles-%28D-G%29#gameeventreturnuser) | 0xf0 (pin) | GameEvent | source |
+| [GameEventRps](Class-Atlas---commonfiles-%28D-G%29#gameeventrps) | 0xe0 (pin) | GameEvent | source |
+| [GameEventSAHotTime](Class-Atlas---commonfiles-%28D-G%29#gameeventsahottime) | 0xf0 (pin) | GameEvent | source |
+| [GameEventSale](Class-Atlas---commonfiles-%28D-G%29#gameeventsale) | 0xd8 (pin) | GameEvent | source |
+| [GameEventSaleAutoFishing](Class-Atlas---commonfiles-%28D-G%29#gameeventsaleautofishing) | 0xe0 (pin) | GameEvent | source |
+| [GameEventSaleAutoPlayInstrument](Class-Atlas---commonfiles-%28D-G%29#gameeventsaleautoplayinstrument) | 0xe0 (pin) | GameEvent | source |
+| [GameEventSaleBeautyShop](Class-Atlas---commonfiles-%28D-G%29#gameeventsalebeautyshop) | 0xe0 (pin) | GameEvent | source |
+| [GameEventSaleChat](Class-Atlas---commonfiles-%28D-G%29#gameeventsalechat) | 0xe0 (pin) | GameEvent | source |
+| [GameEventSaleEnchant](Class-Atlas---commonfiles-%28D-G%29#gameeventsaleenchant) | 0xd8 (pin) | GameEvent | source |
+| [GameEventSaleGemStoneUpgrade](Class-Atlas---commonfiles-%28D-G%29#gameeventsalegemstoneupgrade) | 0xd8 (pin) | GameEventSale | source |
+| [GameEventSaleHousing](Class-Atlas---commonfiles-%28D-G%29#gameeventsalehousing) | 0x100 (pin) | GameEvent | source |
+| [GameEventSaleItemsRestricted](Class-Atlas---commonfiles-%28D-G%29#gameeventsaleitemsrestricted) | 0xf0 (pin) | GameEvent | source |
+| [GameEventSaleLapenshardUpgradeRGB](Class-Atlas---commonfiles-%28D-G%29#gameeventsalelapenshardupgradergb) | 0xd8 (pin) | GameEventSale | source |
+| [GameEventSalePetCrystal](Class-Atlas---commonfiles-%28D-G%29#gameeventsalepetcrystal) | 0xd8 (pin) | GameEvent | source |
+| [GameEventSaleRemake](Class-Atlas---commonfiles-%28D-G%29#gameeventsaleremake) | 0xd8 (pin) | GameEvent | source |
+| [GameEventSaleSkillUpgrade](Class-Atlas---commonfiles-%28G-T%29#gameeventsaleskillupgrade) | 0xf0 (pin) | GameEvent | source |
+| [GameEventSaleUGCDesign](Class-Atlas---commonfiles-%28G-T%29#gameeventsaleugcdesign) | 0xd8 (pin) | GameEventSale | source |
+| [GameEventShutdown](Class-Atlas---commonfiles-%28G-T%29#gameeventshutdown) | 0xf8 (pin) | GameEvent | source |
+| [GameEventShutdownBillboard](Class-Atlas---commonfiles-%28G-T%29#gameeventshutdownbillboard) | 0xd0 (pin) | GameEvent | source |
+| [GameEventShutdownDummy](Class-Atlas---commonfiles-%28G-T%29#gameeventshutdowndummy) | 0xd8 (pin) | GameEvent | source |
+| [GameEventShutdownDungeonMatch](Class-Atlas---commonfiles-%28G-T%29#gameeventshutdowndungeonmatch) | 0xf8 (pin) | GameEventShutdown | source |
+| [GameEventShutdownFunctionItem](Class-Atlas---commonfiles-%28G-T%29#gameeventshutdownfunctionitem) | 0xe0 (pin) | GameEvent | source |
+| [GameEventShutdownInteractObjectId](Class-Atlas---commonfiles-%28G-T%29#gameeventshutdowninteractobjectid) | 0xe0 (pin) | GameEvent | source |
+| [GameEventShutdownNoParam](Class-Atlas---commonfiles-%28G-T%29#gameeventshutdownnoparam) | 0xf8 (pin) | GameEvent | source |
+| [GameEventShutdownSkillItem](Class-Atlas---commonfiles-%28G-T%29#gameeventshutdownskillitem) | 0xe0 (pin) | GameEvent | source |
+| [GameEventShutdownUGCBanner](Class-Atlas---commonfiles-%28G-T%29#gameeventshutdownugcbanner) | 0xd0 (pin) | GameEvent | source |
+| [GameEventShutdownUGCDownload](Class-Atlas---commonfiles-%28G-T%29#gameeventshutdownugcdownload) | 0xf8 (pin) | GameEventShutdown | source |
+| [GameEventShutdownUGCUpload](Class-Atlas---commonfiles-%28G-T%29#gameeventshutdownugcupload) | 0xf8 (pin) | GameEvent | source |
+| [GameEventSnowman](Class-Atlas---commonfiles-%28G-T%29#gameeventsnowman) | 0xe8 (pin) | GameEvent | source |
+| [GameEventStampEvent](Class-Atlas---commonfiles-%28G-T%29#gameeventstampevent) | 0xe8 (pin) | GameEvent | source |
+| [GameEventStampEventChar](Class-Atlas---commonfiles-%28G-T%29#gameeventstampeventchar) | 0xe8 (pin) | GameEventStampEvent | source |
+| [GameEventStarShop](Class-Atlas---commonfiles-%28G-T%29#gameeventstarshop) | 0xd8 (pin) | GameEvent | source |
+| [GameEventStringBoard](Class-Atlas---commonfiles-%28G-T%29#gameeventstringboard) | 0xd8 (pin) | GameEvent | source |
+| [GameEventStringBoardLink](Class-Atlas---commonfiles-%28G-T%29#gameeventstringboardlink) | 0xd0 (pin) | GameEvent | source |
+| [GameEventTimeRunEvent](Class-Atlas---commonfiles-%28G-T%29#gameeventtimerunevent) | 0xe0 (pin) | GameEvent | source |
+| [GameEventTrafficOptimizer](Class-Atlas---commonfiles-%28G-T%29#gameeventtrafficoptimizer) | 0xd0 (pin) | GameEvent | source |
+| [GameEventTransferItemBound](Class-Atlas---commonfiles-%28G-T%29#gameeventtransferitembound) | 0xd8 (pin) | GameEvent | source |
+| [GameEventTreeWatering](Class-Atlas---commonfiles-%28G-T%29#gameeventtreewatering) | 0xf8 (pin) | GameEvent | source |
+| [GameEventUgcMapCommendationGM](Class-Atlas---commonfiles-%28G-T%29#gameeventugcmapcommendationgm) | 0xe8 (pin) | GameEvent | source |
+| [GameEventUGCMapContractSale](Class-Atlas---commonfiles-%28G-T%29#gameeventugcmapcontractsale) | 0xd8 (pin) | GameEvent | source |
+| [GameEventUGCMapExtensionSale](Class-Atlas---commonfiles-%28G-T%29#gameeventugcmapextensionsale) | 0xd8 (pin) | GameEvent | source |
+| [GameEventUGCMapSaleCoupon](Class-Atlas---commonfiles-%28G-T%29#gameeventugcmapsalecoupon) | 0xd8 (pin) | GameEvent | source |
+| [GameEventUpdateString](Class-Atlas---commonfiles-%28G-T%29#gameeventupdatestring) | 0xd8 (pin) | GameEvent | source |
+| [GameEventUserCondition](Class-Atlas---commonfiles-%28G-T%29#gameeventusercondition) | 0xe0 (pin) | GameEvent | source |
+| [GameEventUserValue](Class-Atlas---commonfiles-%28G-T%29#gameeventuservalue) | 0x48 (pin) | CPtred | source |
+| [GameEventVariable](Class-Atlas---commonfiles-%28G-T%29#gameeventvariable) | 0x40 (pin) | CPtred | source |
+| [GameEventWorldmapIcon](Class-Atlas---commonfiles-%28G-T%29#gameeventworldmapicon) | 0xd8 (pin) | GameEvent | source |
+| [HideAndSeek::Info](Class-Atlas---commonfiles-%28G-T%29#hideandseekinfo) | 0x38 (pin) | CPtred | source |
+| [HideAndSeek::ObjectData](Class-Atlas---commonfiles-%28G-T%29#hideandseekobjectdata) | 0x28 (pin) | CCacheData | source |
+| [HomeBlockInfo](Class-Atlas---commonfiles-%28G-T%29#homeblockinfo) | 0x58 (pin) | CPtred | source |
+| [IBufferCrypter](Class-Atlas---commonfiles-%28G-T%29#ibuffercrypter) | - | - | source |
+| [ImageJsonAllocator](Class-Atlas---commonfiles-%28G-T%29#imagejsonallocator) | 0x28 (pin) | - | source |
+| [ImageJsonBuffer](Class-Atlas---commonfiles-%28G-T%29#imagejsonbuffer) | 0x30 (pin) | - | source |
+| [ImageJsonCrtAllocator](Class-Atlas---commonfiles-%28G-T%29#imagejsoncrtallocator) | - | - | source |
+| [ImageJsonDocument](Class-Atlas---commonfiles-%28G-T%29#imagejsondocument) | 0x58 (pin) | ImageJsonValue | source |
+| [ImageJsonReader](Class-Atlas---commonfiles-%28G-T%29#imagejsonreader) | 0x140 (pin) | - | source |
+| [ImageJsonStack](Class-Atlas---commonfiles-%28G-T%29#imagejsonstack) | - | - | source |
+| [ImageJsonStringStream](Class-Atlas---commonfiles-%28G-T%29#imagejsonstringstream) | 0x10 (pin) | - | source |
+| [ImageJsonValue](Class-Atlas---commonfiles-%28G-T%29#imagejsonvalue) | 0x14 (pin) | - | source |
+| [ImageJsonWriter](Class-Atlas---commonfiles-%28G-T%29#imagejsonwriter) | 0x38 (pin) | - | source |
+| [InteriorPointReward](Class-Atlas---commonfiles-%28G-T%29#interiorpointreward) | 0x38 (pin) | CPtred | source |
+| [ItemAble](Class-Atlas---commonfiles-%28G-T%29#itemable) | 0x8 (pin) | - | source |
+| [ItemBoxEventContext](Class-Atlas---commonfiles-%28G-T%29#itemboxeventcontext) | 0x40 (pin) | CPtred | source |
+| [ItemBreakCommon::BreakItem](Class-Atlas---commonfiles-%28G-T%29#itembreakcommonbreakitem) | 0x28 (pin) | CPtred | source |
+| [ItemBreakCommon::BreakPreview](Class-Atlas---commonfiles-%28G-T%29#itembreakcommonbreakpreview) | 0x20 (pin) | CPtred | source |
+| [ItemBreakCommon::Unk_PreviewAmount](Class-Atlas---commonfiles-%28G-T%29#itembreakcommonunk_previewamount) | - | - | source |
+| [ItemColorEx](Class-Atlas---commonfiles-%28G-T%29#itemcolorex) | 0x48 (pin) | CPtred | source |
+| [ItemDropContext](Class-Atlas---commonfiles-%28G-T%29#itemdropcontext) | 0x38 (pin) | - | source |
+| [ItemDropCount](Class-Atlas---commonfiles-%28G-T%29#itemdropcount) | 0x8 (pin) | - | source |
+| [ItemDropData](Class-Atlas---commonfiles-%28G-T%29#itemdropdata) | 0x80 (pin) | CPtred | source |
+| [ItemDropDataGlobal](Class-Atlas---commonfiles-%28G-T%29#itemdropdataglobal) | 0x88 (pin) | ItemDropData | source |
+| [ItemDropDataIndividual](Class-Atlas---commonfiles-%28G-T%29#itemdropdataindividual) | 0x90 (pin) | ItemDropData | source |
+| [ItemDropEffect](Class-Atlas---commonfiles-%28G-T%29#itemdropeffect) | 0x88 (pin) | CPtred | source |
+| [ItemDropFilter](Class-Atlas---commonfiles-%28G-T%29#itemdropfilter) | - | - | source |
+| [ItemDropGlobalBox](Class-Atlas---commonfiles-%28G-T%29#itemdropglobalbox) | 0x48 (pin) | CPtred | source |
+| [ItemDropGlobalBoxGroup](Class-Atlas---commonfiles-%28G-T%29#itemdropglobalboxgroup) | 0x38 (pin) | CPtred | source |
+| [ItemDropGlobalGroup](Class-Atlas---commonfiles-%28G-T%29#itemdropglobalgroup) | 0x38 (pin) | CPtred | source |
+| [ItemDropIndividualBox](Class-Atlas---commonfiles-%28G-T%29#itemdropindividualbox) | 0x38 (pin) | CPtred | source |
+| [ItemDropIndividualGroup](Class-Atlas---commonfiles-%28G-T%29#itemdropindividualgroup) | 0x78 (pin) | CPtred | source |
+| [ItemDropItemLife](Class-Atlas---commonfiles-%28G-T%29#itemdropitemlife) | 0x30 (pin) | CPtred | source |
+| [ItemDropPicker](Class-Atlas---commonfiles-%28G-T%29#itemdroppicker) | - | - | source |
+| [ItemDropResult](Class-Atlas---commonfiles-%28G-T%29#itemdropresult) | 0x70 (pin) | ItemAble, CPtred | source |
+| [ItemDropTable](Class-Atlas---commonfiles-%28G-T%29#itemdroptable) | 0x110 (pin) | TSingleton<ItemDropTable>, CValidData<ItemDropTable> | source |
+| [ItemDummyInfo](Class-Atlas---commonfiles-%28G-T%29#itemdummyinfo) | 0x38 (pin) | - | source |
+| [ItemEntity](Class-Atlas---commonfiles-%28G-T%29#itementity) | 0x30 (pin) | CPtred, ItemAble | source |
+| [ItemGachaBoxTable](Class-Atlas---commonfiles-%28G-T%29#itemgachaboxtable) | 0x18 (pin) | TSingleton<ItemGachaBoxTable> | source |
+| [ItemGift](Class-Atlas---commonfiles-%28G-T%29#itemgift) | 0x30 (pin) | ItemEntity | source |
+| [ItemGiftPcBang](Class-Atlas---commonfiles-%28G-T%29#itemgiftpcbang) | 0x38 (pin) | ItemGift | source |
+| [ItemModelData](Class-Atlas---commonfiles-%28G-T%29#itemmodeldata) | 0xe0 (pin) | CCacheData | source |
+| [ItemModelHead](Class-Atlas---commonfiles-%28G-T%29#itemmodelhead) | 0x50 (pin) | - | source |
+| [ItemOptionConstant](Class-Atlas---commonfiles-%28G-T%29#itemoptionconstant) | 0x38 (pin) | CPtred | source |
+| [ItemOptionRandom](Class-Atlas---commonfiles-%28G-T%29#itemoptionrandom) | 0x48 (pin) | CPtred | source |
+| [ItemOptionRandomContext](Class-Atlas---commonfiles-%28G-T%29#itemoptionrandomcontext) | 0x58 (pin) | CPtred | source |
+| [ItemOptionValue](Class-Atlas---commonfiles-%28G-T%29#itemoptionvalue) | 0x28 (pin) | CPtred | source |
+| [ItemOptionValueRandom](Class-Atlas---commonfiles-%28G-T%29#itemoptionvaluerandom) | 0x28 (pin) | CPtred | source |
+| [ItemOptionValueRef](Class-Atlas---commonfiles-%28G-T%29#itemoptionvalueref) | 0x30 (pin) | ItemOptionValue | source |
+| [ItemOptionVariationData](Class-Atlas---commonfiles-%28G-T%29#itemoptionvariationdata) | 0x58 (pin) | CPtred | source |
+| [IUgcProxy](Class-Atlas---commonfiles-%28G-T%29#iugcproxy) | 0x18 (pin) | CPtred | source |
+| [JobData](Class-Atlas---commonfiles-%28G-T%29#jobdata) | 0x78 (pin) | CPtred | source |
+| [JobSkill](Class-Atlas---commonfiles-%28G-T%29#jobskill) | 0x48 (pin) | CPtred | source |
+| [JobSkillData](Class-Atlas---commonfiles-%28G-T%29#jobskilldata) | 0xb0 (pin) | CPtred | source |
+| [JobSystem](Class-Atlas---commonfiles-%28G-T%29#jobsystem) | 0xb0 (pin) | CPtred | source |
+| [JobTable](Class-Atlas---commonfiles-%28G-T%29#jobtable) | 0x50 (pin) | TSingleton<JobTable>, CValidData<JobTable> | source |
+| [LimitedQuantityContext](Class-Atlas---commonfiles-%28G-T%29#limitedquantitycontext) | 0x38 (pin) | CPtred | source |
+| [LinearCalculator](Class-Atlas---commonfiles-%28G-T%29#linearcalculator) | - | IDistanceCalculator | source |
+| [LoginBgBgmData](Class-Atlas---commonfiles-%28G-T%29#loginbgbgmdata) | 0x40 (pin) | CPtred | source |
+| [LoginBgBgmTable](Class-Atlas---commonfiles-%28G-T%29#loginbgbgmtable) | 0x30 (pin) | TSingleton<LoginBgBgmTable>, CValidData<LoginBgBgmTable> | source |
+| [LongTermAttendGiftContext](Class-Atlas---commonfiles-%28G-T%29#longtermattendgiftcontext) | 0x88 (pin) | CPtred | source |
+| [MaidDesc](Class-Atlas---commonfiles-%28G-T%29#maiddesc) | 0x80 (pin) | - | source |
+| [MaidInfo](Class-Atlas---commonfiles-%28G-T%29#maidinfo) | 0x14 (pin) | - | source |
+| [MaidIngredient](Class-Atlas---commonfiles-%28G-T%29#maidingredient) | 0x10 (pin) | - | source |
+| [MaidManufactureMsg](Class-Atlas---commonfiles-%28G-T%29#maidmanufacturemsg) | 0x40 (pin) | - | source |
+| [MaidProfile](Class-Atlas---commonfiles-%28G-T%29#maidprofile) | 0x68 (pin) | - | source |
+| [MailText](Class-Atlas---commonfiles-%28G-T%29#mailtext) | 0x40 (pin) | - | source |
+| [MailTextParagraph](Class-Atlas---commonfiles-%28G-T%29#mailtextparagraph) | 0x38 (pin) | - | source |
+| [MailTextValue](Class-Atlas---commonfiles-%28G-T%29#mailtextvalue) | 0x18 (pin) | - | source |
+| [MasteryInteriorInfo](Class-Atlas---commonfiles-%28G-T%29#masteryinteriorinfo) | 0x40 (pin) | CPtred | source |
+| [MentoringContext](Class-Atlas---commonfiles-%28G-T%29#mentoringcontext) | 0x50 (pin) | CPtred | source |
+| [MesoRevivalEventContext](Class-Atlas---commonfiles-%28G-T%29#mesorevivaleventcontext) | 0x20 (pin) | CPtred | source |
+| [ModelFloatList](Class-Atlas---commonfiles-%28G-T%29#modelfloatlist) | 0x28 (pin) | - | source |
+| [ModelGroup](Class-Atlas---commonfiles-%28G-T%29#modelgroup) | 0x38 (pin) | - | source |
+| [ModelNamedColor](Class-Atlas---commonfiles-%28G-T%29#modelnamedcolor) | 0x18 (pin) | - | source |
+| [ModelNameEntry](Class-Atlas---commonfiles-%28G-T%29#modelnameentry) | 0x38 (pin) | - | source |
+| [ModelPart](Class-Atlas---commonfiles-%28G-T%29#modelpart) | 0x158 (pin) | - | source |
+| [MsTransform](Class-Atlas---commonfiles-%28G-T%29#mstransform) | 0x38 (pin) | CPtred | source |
+| [NoticeCubeInfo](Class-Atlas---commonfiles-%28G-T%29#noticecubeinfo) | 0x28 (pin) | CPtred | source |
+| [NpcEventDropEventContext](Class-Atlas---commonfiles-%28G-T%29#npceventdropeventcontext) | 0x60 (pin) | CPtred | source |
+| [NpcShopItemLife](Class-Atlas---commonfiles-%28G-T%29#npcshopitemlife) | 0x38 (pin) | CPtred | source |
+| [ObjectWeaponInfo](Class-Atlas---commonfiles-%28G-T%29#objectweaponinfo) | 0x58 (pin) | CPtred | source |
+| [OntimeEventContext](Class-Atlas---commonfiles-%28G-T%29#ontimeeventcontext) | 0x60 (pin) | CPtred | source |
+| [PackFileHeader](Class-Atlas---commonfiles-%28G-T%29#packfileheader) | - | CPackFileHeaderVerBase, T | source |
+| [PackFileStream](Class-Atlas---commonfiles-%28G-T%29#packfilestream) | - | CPackStreamVerBase, T | source |
+| [PetGroupInfo](Class-Atlas---commonfiles-%28G-T%29#petgroupinfo) | 0x20 (pin) | CPtred | source |
+| [PlayBonusItemGift](Class-Atlas---commonfiles-%28G-T%29#playbonusitemgift) | 0x48 (pin) | ItemGiftPcBang | source |
+| [PortalRandomTarget](Class-Atlas---commonfiles-%28G-T%29#portalrandomtarget) | 0xc (pin) | - | source |
+| [PortalRandomTargetData](Class-Atlas---commonfiles-%28G-T%29#portalrandomtargetdata) | 0x40 (pin) | CPtred | source |
+| [PreminmMarketSaleEventContext](Class-Atlas---commonfiles-%28G-T%29#preminmmarketsaleeventcontext) | 0x38 (pin) | CPtred | source |
+| [Probability::LogContext](Class-Atlas---commonfiles-%28G-T%29#probabilitylogcontext) | 0x38 (pin) | CPtred | source |
+| [QuestAdditionalRewardContext](Class-Atlas---commonfiles-%28G-T%29#questadditionalrewardcontext) | 0x80 (pin) | CPtred | source |
+| [QuestDataTable](Class-Atlas---commonfiles-%28G-T%29#questdatatable) | 0x440 (pin) | TSingleton<QuestDataTable>, CValidData<QuestDataTable> | source |
+| [QuestMask](Class-Atlas---commonfiles-%28G-T%29#questmask) | 0x40 (pin) | CPtred | source |
+| [RankingArenaData](Class-Atlas---commonfiles-%28G-T%29#rankingarenadata) | 0x38 (pin) | CPtred | source |
+| [ReactorCondition](Class-Atlas---commonfiles-%28G-T%29#reactorcondition) | 0x20 (pin) | CPtred | source |
+| [ReactorConditionItem](Class-Atlas---commonfiles-%28G-T%29#reactorconditionitem) | 0x30 (pin) | ReactorCondition | source |
+| [ReactorContext](Class-Atlas---commonfiles-%28G-T%29#reactorcontext) | 0x50 (pin) | CPtred | source |
+| [ReactorData](Class-Atlas---commonfiles-%28G-T%29#reactordata) | 0xb8 (pin) | CPtred | source |
+| [ReactorStateData](Class-Atlas---commonfiles-%28G-T%29#reactorstatedata) | 0x80 (pin) | CPtred | source |
+| [RecipeLevel](Class-Atlas---commonfiles-%28G-T%29#recipelevel) | 0x8 (pin) | - | source |
+| [ReserveBannerInfo](Class-Atlas---commonfiles-%28G-T%29#reservebannerinfo) | 0x10 (pin) | - | source |
+| [RewardContents](Class-Atlas---commonfiles-%28G-T%29#rewardcontents) | 0x40 (pin) | CPtred | source |
+| [RewardContentsItem](Class-Atlas---commonfiles-%28G-T%29#rewardcontentsitem) | 0x38 (pin) | ItemEntity | source |
+| [RewardContentsItemGroup](Class-Atlas---commonfiles-%28G-T%29#rewardcontentsitemgroup) | 0x38 (pin) | CPtred | source |
+| [RewardContentsItemTable](Class-Atlas---commonfiles-%28G-T%29#rewardcontentsitemtable) | 0x38 (pin) | CPtred | source |
+| [RewardContentsTable](Class-Atlas---commonfiles-%28G-T%29#rewardcontentstable) | 0x38 (pin) | TSingleton<RewardContentsTable> | source |
+| [RideeItemInfo](Class-Atlas---commonfiles-%28G-T%29#rideeiteminfo) | 0x90 (pin) | CPtred | source |
+| [RideOffAction](Class-Atlas---commonfiles-%28G-T%29#rideoffaction) | 0x28 (pin) | CPtred | source |
+| [RideOffActionAdditionalEffect](Class-Atlas---commonfiles-%28G-T%29#rideoffactionadditionaleffect) | 0x28 (pin) | RideOffAction | source |
+| [RideOffActionAutoClimb](Class-Atlas---commonfiles-%28G-T%29#rideoffactionautoclimb) | 0x28 (pin) | RideOffAction | source |
+| [RideOffActionAutoInteraction](Class-Atlas---commonfiles-%28G-T%29#rideoffactionautointeraction) | 0x38 (pin) | RideOffAction | source |
+| [RideOffActionBeautyShop](Class-Atlas---commonfiles-%28G-T%29#rideoffactionbeautyshop) | 0x28 (pin) | RideOffAction | source |
+| [RideOffActionCashCall](Class-Atlas---commonfiles-%28G-T%29#rideoffactioncashcall) | 0x38 (pin) | RideOffAction | source |
+| [RideOffActionCoupleEmotion](Class-Atlas---commonfiles-%28G-T%29#rideoffactioncoupleemotion) | 0x38 (pin) | RideOffAction | source |
+| [RideOffActionDead](Class-Atlas---commonfiles-%28G-T%29#rideoffactiondead) | 0x28 (pin) | RideOffAction | source |
+| [RideOffActionDisableField](Class-Atlas---commonfiles-%28G-T%29#rideoffactiondisablefield) | 0x28 (pin) | RideOffAction | source |
+| [RideOffActionGroggy](Class-Atlas---commonfiles-%28G-T%29#rideoffactiongroggy) | 0x28 (pin) | RideOffAction | source |
+| [RideOffActionHideAndSeek](Class-Atlas---commonfiles-%28G-T%29#rideoffactionhideandseek) | 0x28 (pin) | RideOffAction | source |
+| [RideOffActionHold](Class-Atlas---commonfiles-%28G-T%29#rideoffactionhold) | 0x28 (pin) | RideOffAction | source |
+| [RideOffActionHomeConvenient](Class-Atlas---commonfiles-%28G-T%29#rideoffactionhomeconvenient) | 0x30 (pin) | RideOffAction | source |
+| [RideOffActionHomemade](Class-Atlas---commonfiles-%28G-T%29#rideoffactionhomemade) | 0x40 (pin) | RideOffAction | source |
+| [RideOffActionInteract](Class-Atlas---commonfiles-%28G-T%29#rideoffactioninteract) | 0x38 (pin) | RideOffAction | source |
+| [RideOffActionNurturing](Class-Atlas---commonfiles-%28G-T%29#rideoffactionnurturing) | 0x38 (pin) | RideOffAction | source |
+| [RideOffActionReact](Class-Atlas---commonfiles-%28G-T%29#rideoffactionreact) | 0x38 (pin) | RideOffAction | source |
+| [RideOffActionRecall](Class-Atlas---commonfiles-%28G-T%29#rideoffactionrecall) | 0x30 (pin) | RideOffAction | source |
+| [RideOffActionRidingUI](Class-Atlas---commonfiles-%28G-T%29#rideoffactionridingui) | 0x28 (pin) | RideOffAction | source |
+| [RideOffActionSummonPetOn](Class-Atlas---commonfiles-%28G-T%29#rideoffactionsummonpeton) | 0x38 (pin) | RideOffAction | source |
+| [RideOffActionSummonPetTransfer](Class-Atlas---commonfiles-%28G-T%29#rideoffactionsummonpettransfer) | 0x30 (pin) | RideOffAction | source |
+| [RideOffActionTakeLR](Class-Atlas---commonfiles-%28G-T%29#rideoffactiontakelr) | 0x30 (pin) | RideOffAction | source |
+| [RideOffActionTaxi](Class-Atlas---commonfiles-%28G-T%29#rideoffactiontaxi) | 0x30 (pin) | RideOffAction | source |
+| [RideOffActionUnRideSkill](Class-Atlas---commonfiles-%28G-T%29#rideoffactionunrideskill) | 0x28 (pin) | RideOffAction | source |
+| [RideOffActionUseFunctionItem](Class-Atlas---commonfiles-%28G-T%29#rideoffactionusefunctionitem) | 0x38 (pin) | RideOffAction | source |
+| [RideOffActionUseGlideItem](Class-Atlas---commonfiles-%28G-T%29#rideoffactionuseglideitem) | 0x38 (pin) | RideOffAction | source |
+| [RideOffActionUseSkill](Class-Atlas---commonfiles-%28G-T%29#rideoffactionuseskill) | 0x38 (pin) | RideOffAction | source |
+| [RideOnAction](Class-Atlas---commonfiles-%28G-T%29#rideonaction) | 0x30 (pin) | CPtred | source |
+| [RideOnActionAdditionalEffect](Class-Atlas---commonfiles-%28G-T%29#rideonactionadditionaleffect) | 0x38 (pin) | RideOnAction | source |
+| [RideOnActionHideAndSeek](Class-Atlas---commonfiles-%28G-T%29#rideonactionhideandseek) | 0x30 (pin) | RideOnAction | source |
+| [RideOnActionUseItem](Class-Atlas---commonfiles-%28G-T%29#rideonactionuseitem) | 0xa8 (pin) | RideOnAction | source |
+| [RpsContext](Class-Atlas---commonfiles-%28G-T%29#rpscontext) | 0x68 (pin) | CPtred | source |
+| [RpsGameData](Class-Atlas---commonfiles-%28G-T%29#rpsgamedata) | 0x110 (pin) | CPtred | source |
+| [SAHotTimeEventContext](Class-Atlas---commonfiles-%28G-T%29#sahottimeeventcontext) | 0x38 (pin) | CPtred | source |
+| [SaleCube](Class-Atlas---commonfiles-%28G-T%29#salecube) | 0x28 (pin) | CPtred | source |
+| [SetItemInfo](Class-Atlas---commonfiles-%28G-T%29#setiteminfo) | 0x88 (pin) | CPtred | source |
+| [SetItemOptionPart](Class-Atlas---commonfiles-%28G-T%29#setitemoptionpart) | 0xf8 (pin) | CPtred | source |
+| [SFileStringInfo](Class-Atlas---commonfiles-%28G-T%29#sfilestringinfo) | 0x28 (pin) | - | source |
+| [SingletonObject](Class-Atlas---commonfiles-%28G-T%29#singletonobject) | 0x8 (scan) | - | source |
+| [SkillActionAdditional](Class-Atlas---commonfiles-%28G-T%29#skillactionadditional) | 0x70 (pin) | CPtred | source |
+| [SkillActionSkill](Class-Atlas---commonfiles-%28G-T%29#skillactionskill) | 0xb0 (pin) | CPtred | source |
+| [SkillArrow](Class-Atlas---commonfiles-%28G-T%29#skillarrow) | 0x68 (pin) | - | source |
+| [SkillAttackData](Class-Atlas---commonfiles-%28G-T%29#skillattackdata) | 0x280 (pin) | CPtred | source |
+| [SkillBeginCondition](Class-Atlas---commonfiles-%28G-T%29#skillbegincondition) | 0x38 (pin) | - | source |
+| [SkillChain](Class-Atlas---commonfiles-%28G-T%29#skillchain) | 0x8 (pin) | - | source |
+| [SkillCondition](Class-Atlas---commonfiles-%28G-T%29#skillcondition) | 0xa0 (pin) | - | source |
+| [SkillDamage](Class-Atlas---commonfiles-%28G-T%29#skilldamage) | 0xb0 (pin) | - | source |
+| [SkillData](Class-Atlas---commonfiles-%28G-T%29#skilldata) | 0x2d8 (pin) | CCacheData | source |
+| [SkillDataTable](Class-Atlas---commonfiles-%28G-T%29#skilldatatable) | 0x140 (pin) | - | source |
+| [SkillGlideData](Class-Atlas---commonfiles-%28G-T%29#skillglidedata) | 0x80 (pin) | CPtred | source |
+| [SkillHasBuffCondition](Class-Atlas---commonfiles-%28G-T%29#skillhasbuffcondition) | 0x14 (pin) | - | source |
+| [SkillLevelData](Class-Atlas---commonfiles-%28G-T%29#skillleveldata) | 0xc0 (pin) | CPtred | source |
+| [SkillMotionData](Class-Atlas---commonfiles-%28G-T%29#skillmotiondata) | 0x110 (pin) | CPtred | source |
+| [SkillOverlapCompare](Class-Atlas---commonfiles-%28G-T%29#skilloverlapcompare) | 0x58 (pin) | CPtred | source |
+| [SkillPause](Class-Atlas---commonfiles-%28G-T%29#skillpause) | 0xc (pin) | - | source |
+| [SkillUpgradeSaleEventContext](Class-Atlas---commonfiles-%28G-T%29#skillupgradesaleeventcontext) | 0x28 (pin) | CPtred | source |
+| [SnowmanContext](Class-Atlas---commonfiles-%28G-T%29#snowmancontext) | 0x50 (pin) | CPtred | source |
+| [SocketReconnectionInfo](Class-Atlas---commonfiles-%28G-T%29#socketreconnectioninfo) | 0x28 (pin) | CPtred | source |
+| [SpecialAbilityInfo](Class-Atlas---commonfiles-%28G-T%29#specialabilityinfo) | 0x20 (pin) | - | source |
+| [StampEventContext](Class-Atlas---commonfiles-%28G-T%29#stampeventcontext) | 0xa8 (pin) | CPtred | source |
+| [StanceData](Class-Atlas---commonfiles-%28G-T%29#stancedata) | 0x58 (pin) | CPtred | source |
+| [StanceLevelData](Class-Atlas---commonfiles-%28G-T%29#stanceleveldata) | 0x28 (pin) | CPtred | source |
+| [StanceTable](Class-Atlas---commonfiles-%28G-T%29#stancetable) | 0x38 (pin) | TSingleton<StanceTable> | source |
+| [StatDefinition](Class-Atlas---commonfiles-%28G-T%29#statdefinition) | 0x28 (pin) | - | source |
+| [StateSyncObjectCoupleEmotion](Class-Atlas---commonfiles-%28G-T%29#statesyncobjectcoupleemotion) | 0xe0 (pin) | Unk_StateArg22 | source |
+| [StateSyncObjectMicroGameCoupleDance](Class-Atlas---commonfiles-%28G-T%29#statesyncobjectmicrogamecoupledance) | 0xc8 (pin) | Unk_StateArg22 | source |
+| [StateSyncObjectMicroGameRps](Class-Atlas---commonfiles-%28G-T%29#statesyncobjectmicrogamerps) | 0xd0 (pin) | Unk_StateArg22 | source |
+| [StateSyncObjectWeddingEmotion](Class-Atlas---commonfiles-%28G-T%29#statesyncobjectweddingemotion) | 0xc8 (pin) | Unk_StateArg22 | source |
+| [StatLevelValues](Class-Atlas---commonfiles-%28G-T%29#statlevelvalues) | - | - | source |
+| [std::hash](Class-Atlas---commonfiles-%28G-T%29#stdhash) | - | - | source |
+| [TailEffectData](Class-Atlas---commonfiles-%28G-T%29#taileffectdata) | 0x38 (pin) | CPtred | source |
+| [TextFilterUnit](Class-Atlas---commonfiles-%28G-T%29#textfilterunit) | 0x78 (pin) | CPtred | source |
+| [Timer](Class-Atlas---commonfiles-%28G-T%29#timer) | 0x38 (pin) | CPtred | source |
+| [TimeRange](Class-Atlas---commonfiles-%28G-T%29#timerange) | 0x20 (pin) | - | source |
+| [TimeRunEventContext](Class-Atlas---commonfiles-%28G-T%29#timeruneventcontext) | 0xd8 (pin) | CPtred | source |
+| [TiXmlAttribute](Class-Atlas---commonfiles-%28G-T%29#tixmlattribute) | 0x40 (scan) | TiXmlBase | source |
+| [TiXmlAttributeSet](Class-Atlas---commonfiles-%28G-T%29#tixmlattributeset) | - | - | source |
+| [TiXmlBase](Class-Atlas---commonfiles-%28G-T%29#tixmlbase) | 0x18 (scan) | - | source |
+| [TiXmlCursor](Class-Atlas---commonfiles-%28G-T%29#tixmlcursor) | - | - | source |
+| [TiXmlDeclaration](Class-Atlas---commonfiles-%28G-T%29#tixmldeclaration) | 0x68 (pin) | TiXmlNode | source |
+| [TiXmlElement](Class-Atlas---commonfiles-%28G-T%29#tixmlelement) | 0x90 (pin) | TiXmlNode, TiXmlBase | source |
+| [TiXmlHandle](Class-Atlas---commonfiles-%28G-T%29#tixmlhandle) | - | - | source |
+| [TiXmlNode](Class-Atlas---commonfiles-%28T-W%29#tixmlnode) | 0x50 (scan) | TiXmlBase | source |
+| [TiXmlOutStream](Class-Atlas---commonfiles-%28T-W%29#tixmloutstream) | - | TiXmlString | source |
+| [TiXmlParsingData](Class-Atlas---commonfiles-%28T-W%29#tixmlparsingdata) | - | - | source |
+| [TiXmlText](Class-Atlas---commonfiles-%28T-W%29#tixmltext) | 0x58 (scan) | TiXmlNode | source |
+| [TiXmlUnknown](Class-Atlas---commonfiles-%28T-W%29#tixmlunknown) | 0x50 (scan) | TiXmlNode | source |
+| [TPtr](Class-Atlas---commonfiles-%28T-W%29#tptr) | 0x10 (comment) | - | source |
+| [TreeWatering_EmotionDay](Class-Atlas---commonfiles-%28T-W%29#treewatering_emotionday) | 0x38 (pin) | CPtred | source |
+| [TreeWatering_TreeResource](Class-Atlas---commonfiles-%28T-W%29#treewatering_treeresource) | 0x28 (pin) | CPtred | source |
+| [TreeWatering_TreeStep](Class-Atlas---commonfiles-%28T-W%29#treewatering_treestep) | 0x40 (pin) | CPtred | source |
+| [TreeWateringContext](Class-Atlas---commonfiles-%28T-W%29#treewateringcontext) | 0x120 (pin) | CPtred | source |
+| [TShopPaymentAttr](Class-Atlas---commonfiles-%28T-W%29#tshoppaymentattr) | 0x38 (pin) | CPtred | source |
+| [TSocketGemStoneBind](Class-Atlas---commonfiles-%28T-W%29#tsocketgemstonebind) | 0x28 (pin) | CPtred | source |
+| [TSocketGemStoneInfo](Class-Atlas---commonfiles-%28T-W%29#tsocketgemstoneinfo) | 0x48 (pin) | CPtred | source |
+| [TSocketGemStoneLock](Class-Atlas---commonfiles-%28T-W%29#tsocketgemstonelock) | 0x28 (pin) | CPtred | source |
+| [TUgcGetCostInfo](Class-Atlas---commonfiles-%28T-W%29#tugcgetcostinfo) | 0x30 (pin) | CPtred | source |
+| [UGCCubeCategoryTable](Class-Atlas---commonfiles-%28T-W%29#ugccubecategorytable) | 0x140 (scan) | TSingleton<UGCCubeCategoryTable>, CValidData<UGCCubeCategoryTable>, CCacheData | source |
+| [UgcItemIcon::CallBackData](Class-Atlas---commonfiles-%28T-W%29#ugcitemiconcallbackdata) | 0x40 (pin) | CPtred | source |
+| [UGCMapBlock](Class-Atlas---commonfiles-%28T-W%29#ugcmapblock) | 0x40 (pin) | CPtred | source |
+| [UGCMapBlueprintInfo](Class-Atlas---commonfiles-%28T-W%29#ugcmapblueprintinfo) | 0x30 (pin) | CPtred | source |
+| [UgcMapCommendationGMEvent](Class-Atlas---commonfiles-%28T-W%29#ugcmapcommendationgmevent) | 0x30 (pin) | CPtred | source |
+| [UGCMapDesignInfo](Class-Atlas---commonfiles-%28T-W%29#ugcmapdesigninfo) | 0x30 (pin) | CPtred | source |
+| [UGCMapEnterBlockInfo](Class-Atlas---commonfiles-%28T-W%29#ugcmapenterblockinfo) | 0x28 (pin) | CPtred | source |
+| [UGCMapOptions](Class-Atlas---commonfiles-%28T-W%29#ugcmapoptions) | 0x80 (pin) | CPtred | source |
+| [UGCMapPackageInfo](Class-Atlas---commonfiles-%28T-W%29#ugcmappackageinfo) | 0x38 (pin) | CPtred | source |
+| [Unk_140166410](Class-Atlas---commonfiles-%28T-W%29#unk_140166410) | - | CFeatureManager | source |
+| [Unk_140166430](Class-Atlas---commonfiles-%28T-W%29#unk_140166430) | - | CItemOptionTable | source |
+| [Unk_1401a9d70](Class-Atlas---commonfiles-%28T-W%29#unk_1401a9d70) | - | CStringTable | source |
+| [Unk_140203550](Class-Atlas---commonfiles-%28T-W%29#unk_140203550) | - | - | source |
+| [Unk_140277000](Class-Atlas---commonfiles-%28T-W%29#unk_140277000) | - | - | source |
+| [Unk_140277690](Class-Atlas---commonfiles-%28T-W%29#unk_140277690) | 0x18 (pin) | - | source |
+| [Unk_1402c41d0](Class-Atlas---commonfiles-%28T-W%29#unk_1402c41d0) | - | - | source |
+| [Unk_1402c4220](Class-Atlas---commonfiles-%28T-W%29#unk_1402c4220) | - | - | source |
+| [Unk_1402c4270](Class-Atlas---commonfiles-%28T-W%29#unk_1402c4270) | - | - | source |
+| [Unk_1402c42c0](Class-Atlas---commonfiles-%28T-W%29#unk_1402c42c0) | - | - | source |
+| [Unk_1402c4310](Class-Atlas---commonfiles-%28T-W%29#unk_1402c4310) | - | - | source |
+| [Unk_1402c4360](Class-Atlas---commonfiles-%28T-W%29#unk_1402c4360) | - | - | source |
+| [Unk_1402c43a0](Class-Atlas---commonfiles-%28T-W%29#unk_1402c43a0) | - | - | source |
+| [Unk_1402c43f0](Class-Atlas---commonfiles-%28T-W%29#unk_1402c43f0) | - | - | source |
+| [Unk_1402c4450](Class-Atlas---commonfiles-%28T-W%29#unk_1402c4450) | - | - | source |
+| [Unk_1402c44b0](Class-Atlas---commonfiles-%28T-W%29#unk_1402c44b0) | - | - | source |
+| [Unk_1402c4510](Class-Atlas---commonfiles-%28T-W%29#unk_1402c4510) | - | - | source |
+| [Unk_1402c4570](Class-Atlas---commonfiles-%28T-W%29#unk_1402c4570) | - | - | source |
+| [Unk_1402c45d0](Class-Atlas---commonfiles-%28T-W%29#unk_1402c45d0) | - | - | source |
+| [Unk_1402c4630](Class-Atlas---commonfiles-%28T-W%29#unk_1402c4630) | - | - | source |
+| [Unk_1402c4690](Class-Atlas---commonfiles-%28T-W%29#unk_1402c4690) | - | - | source |
+| [Unk_1402c46f0](Class-Atlas---commonfiles-%28T-W%29#unk_1402c46f0) | - | - | source |
+| [Unk_1403ed190](Class-Atlas---commonfiles-%28T-W%29#unk_1403ed190) | - | CGameEventValueExchangeScrollSale | source |
+| [Unk_1405e74c0](Class-Atlas---commonfiles-%28T-W%29#unk_1405e74c0) | - | CPtred | source |
+| [Unk_1406583d0](Class-Atlas---commonfiles-%28T-W%29#unk_1406583d0) | - | - | source |
+| [Unk_1406aeee0](Class-Atlas---commonfiles-%28T-W%29#unk_1406aeee0) | - | Unk_LaunchOptions | source |
+| [Unk_140801790](Class-Atlas---commonfiles-%28T-W%29#unk_140801790) | 0x80 (pin) | - | source |
+| [Unk_A28](Class-Atlas---commonfiles-%28T-W%29#unk_a28) | - | - | source |
+| [Unk_AbIn](Class-Atlas---commonfiles-%28T-W%29#unk_abin) | - | - | source |
+| [Unk_AbOut](Class-Atlas---commonfiles-%28T-W%29#unk_about) | - | - | source |
+| [Unk_AchieveReward](Class-Atlas---commonfiles-%28T-W%29#unk_achievereward) | 0x60 (pin) | - | source |
+| [Unk_AdbArray](Class-Atlas---commonfiles-%28T-W%29#unk_adbarray) | - | ATL::CAtlArray<Unk_AdbPtr> | source |
+| [Unk_AdbPtr](Class-Atlas---commonfiles-%28T-W%29#unk_adbptr) | 0x10 (pin) | - | source |
+| [Unk_AdditionalFlags](Class-Atlas---commonfiles-%28T-W%29#unk_additionalflags) | - | StanceTable | source |
+| [Unk_AdditionalOwner](Class-Atlas---commonfiles-%28T-W%29#unk_additionalowner) | 0xc (pin) | - | source |
+| [Unk_AdditionalState](Class-Atlas---commonfiles-%28T-W%29#unk_additionalstate) | 0x18 (pin) | - | source |
+| [Unk_AdditionalValue](Class-Atlas---commonfiles-%28T-W%29#unk_additionalvalue) | 0x8 (pin) | - | source |
+| [Unk_ALValue](Class-Atlas---commonfiles-%28T-W%29#unk_alvalue) | 0x30 (comment) | - | source |
+| [Unk_Arr](Class-Atlas---commonfiles-%28T-W%29#unk_arr) | - | - | source |
+| [Unk_Arr24](Class-Atlas---commonfiles-%28T-W%29#unk_arr24) | - | - | source |
+| [Unk_AsOut](Class-Atlas---commonfiles-%28T-W%29#unk_asout) | - | CPtred | source |
+| [Unk_At10](Class-Atlas---commonfiles-%28T-W%29#unk_at10) | - | - | source |
+| [Unk_At8](Class-Atlas---commonfiles-%28T-W%29#unk_at8) | - | - | source |
+| [Unk_AttendGiftDataGroup](Class-Atlas---commonfiles-%28T-W%29#unk_attendgiftdatagroup) | - | - | source |
+| [Unk_AttendPtr](Class-Atlas---commonfiles-%28T-W%29#unk_attendptr) | 0x10 (comment) | - | source |
+| [Unk_BackoutA](Class-Atlas---commonfiles-%28T-W%29#unk_backouta) | - | - | source |
+| [Unk_BackoutB](Class-Atlas---commonfiles-%28T-W%29#unk_backoutb) | - | - | source |
+| [Unk_BackoutC](Class-Atlas---commonfiles-%28T-W%29#unk_backoutc) | - | - | source |
+| [Unk_BackoutD](Class-Atlas---commonfiles-%28T-W%29#unk_backoutd) | - | - | source |
+| [Unk_BackoutE](Class-Atlas---commonfiles-%28T-W%29#unk_backoute) | - | - | source |
+| [Unk_BackUpItem](Class-Atlas---commonfiles-%28T-W%29#unk_backupitem) | - | CPtred | source |
+| [Unk_BanChange](Class-Atlas---commonfiles-%28T-W%29#unk_banchange) | 0x38 (pin) | - | source |
+| [Unk_BanConfig](Class-Atlas---commonfiles-%28T-W%29#unk_banconfig) | - | - | source |
+| [Unk_BanConstTable](Class-Atlas---commonfiles-%28T-W%29#unk_banconsttable) | - | - | source |
+| [Unk_BannerCfg](Class-Atlas---commonfiles-%28T-W%29#unk_bannercfg) | - | - | source |
+| [Unk_BannerSN](Class-Atlas---commonfiles-%28T-W%29#unk_bannersn) | 0x10 (pin) | - | source |
+| [Unk_BannerSN2](Class-Atlas---commonfiles-%28T-W%29#unk_bannersn2) | 0x10 (pin) | - | source |
+| [Unk_BanPtr](Class-Atlas---commonfiles-%28T-W%29#unk_banptr) | - | - | source |
+| [Unk_BanReader](Class-Atlas---commonfiles-%28T-W%29#unk_banreader) | - | - | source |
+| [Unk_BanWriter](Class-Atlas---commonfiles-%28T-W%29#unk_banwriter) | - | - | source |
+| [Unk_BasketNode](Class-Atlas---commonfiles-%28T-W%29#unk_basketnode) | - | CPtred | source |
+| [Unk_BeautyGroupRef](Class-Atlas---commonfiles-%28T-W%29#unk_beautygroupref) | - | - | source |
+| [Unk_BindHost](Class-Atlas---commonfiles-%28T-W%29#unk_bindhost) | - | - | source |
+| [Unk_BindHostPtr](Class-Atlas---commonfiles-%28T-W%29#unk_bindhostptr) | - | - | source |
+| [Unk_BingoNewTag](Class-Atlas---commonfiles-%28T-W%29#unk_bingonewtag) | - | - | source |
+| [Unk_BlockPtr](Class-Atlas---commonfiles-%28T-W%29#unk_blockptr) | - | - | source |
+| [Unk_BlockRecord](Class-Atlas---commonfiles-%28T-W%29#unk_blockrecord) | - | CPtred | source |
+| [Unk_BmBoxPtr](Class-Atlas---commonfiles-%28T-W%29#unk_bmboxptr) | 0x18 (comment) | - | source |
+| [Unk_BmItemData](Class-Atlas---commonfiles-%28T-W%29#unk_bmitemdata) | - | CPtred | source |
+| [Unk_BmNewTag](Class-Atlas---commonfiles-%28T-W%29#unk_bmnewtag) | - | - | source |
+| [Unk_BmPriceMgr](Class-Atlas---commonfiles-%28T-W%29#unk_bmpricemgr) | - | CLua | source |
+| [Unk_BmPtr](Class-Atlas---commonfiles-%28T-W%29#unk_bmptr) | 0x10 (comment) | - | source |
+| [Unk_BreakEnhance](Class-Atlas---commonfiles-%28T-W%29#unk_breakenhance) | - | CItemSocket | source |
+| [Unk_BreakFlags](Class-Atlas---commonfiles-%28T-W%29#unk_breakflags) | - | - | source |
+| [Unk_BreakIngredient](Class-Atlas---commonfiles-%28T-W%29#unk_breakingredient) | - | - | source |
+| [Unk_BreakIngredients](Class-Atlas---commonfiles-%28T-W%29#unk_breakingredients) | - | - | source |
+| [Unk_BreakInput](Class-Atlas---commonfiles-%28T-W%29#unk_breakinput) | - | - | source |
+| [Unk_BreakOutput](Class-Atlas---commonfiles-%28T-W%29#unk_breakoutput) | - | - | source |
+| [Unk_BreakPacket](Class-Atlas---commonfiles-%28T-W%29#unk_breakpacket) | - | - | source |
+| [Unk_BreakPtr](Class-Atlas---commonfiles-%28T-W%29#unk_breakptr) | - | - | source |
+| [Unk_BreakRecipe](Class-Atlas---commonfiles-%28T-W%29#unk_breakrecipe) | - | CLua | source |
+| [Unk_BreakTemplate](Class-Atlas---commonfiles-%28T-W%29#unk_breaktemplate) | - | - | source |
+| [Unk_BstrBlock](Class-Atlas---commonfiles-%28T-W%29#unk_bstrblock) | 0x18 (comment) | - | source |
+| [Unk_BstrHolder](Class-Atlas---commonfiles-%28T-W%29#unk_bstrholder) | - | - | source |
+| [Unk_BstrHolderRef](Class-Atlas---commonfiles-%28T-W%29#unk_bstrholderref) | - | - | source |
+| [Unk_BuddyInputBase](Class-Atlas---commonfiles-%28T-W%29#unk_buddyinputbase) | - | - | source |
+| [Unk_BuddyReadStream](Class-Atlas---commonfiles-%28T-W%29#unk_buddyreadstream) | - | CInputStream | source |
+| [Unk_BuffPtrView](Class-Atlas---commonfiles-%28T-W%29#unk_buffptrview) | - | - | source |
+| [Unk_CacheDataArray](Class-Atlas---commonfiles-%28T-W%29#unk_cachedataarray) | - | - | source |
+| [Unk_CacheListener](Class-Atlas---commonfiles-%28T-W%29#unk_cachelistener) | - | - | source |
+| [Unk_CacheListenerPtr](Class-Atlas---commonfiles-%28T-W%29#unk_cachelistenerptr) | 0x8 (pin) | - | source |
+| [Unk_CashAttendEntry](Class-Atlas---commonfiles-%28T-W%29#unk_cashattendentry) | - | CPtred | source |
+| [Unk_CashEnumTable](Class-Atlas---commonfiles-%28T-W%29#unk_cashenumtable) | - | - | source |
+| [Unk_CashReader](Class-Atlas---commonfiles-%28T-W%29#unk_cashreader) | - | CIOBuffer, CInputStream | source |
+| [Unk_CaSlot](Class-Atlas---commonfiles-%28T-W%29#unk_caslot) | - | - | source |
+| [Unk_CaState](Class-Atlas---commonfiles-%28T-W%29#unk_castate) | - | - | source |
+| [Unk_CaSwitches](Class-Atlas---commonfiles-%28T-W%29#unk_caswitches) | - | CFeatureManager | source |
+| [Unk_ChapterReward](Class-Atlas---commonfiles-%28T-W%29#unk_chapterreward) | 0x40 (pin) | - | source |
+| [Unk_CharBookMarkOwner](Class-Atlas---commonfiles-%28T-W%29#unk_charbookmarkowner) | - | CPtred | source |
+| [Unk_CharUploadSNs](Class-Atlas---commonfiles-%28T-W%29#unk_charuploadsns) | - | - | source |
+| [Unk_CommonBytes4](Class-Atlas---commonfiles-%28T-W%29#unk_commonbytes4) | - | - | source |
+| [Unk_CommonCachedPacket](Class-Atlas---commonfiles-%28T-W%29#unk_commoncachedpacket) | 0x18 (pin) | - | source |
+| [Unk_CommonFourInts](Class-Atlas---commonfiles-%28T-W%29#unk_commonfourints) | 0x10 (pin) | - | source |
+| [Unk_CommonIntPair](Class-Atlas---commonfiles-%28T-W%29#unk_commonintpair) | 0x8 (pin) | - | source |
+| [Unk_CommonLog](Class-Atlas---commonfiles-%28T-W%29#unk_commonlog) | - | CLogString | source |
+| [Unk_CommonOwner](Class-Atlas---commonfiles-%28T-W%29#unk_commonowner) | 0x18 (pin) | - | source |
+| [Unk_CommonPacket](Class-Atlas---commonfiles-%28T-W%29#unk_commonpacket) | 0x38 (pin) | COutPacket | source |
+| [Unk_CommonPrice](Class-Atlas---commonfiles-%28T-W%29#unk_commonprice) | 0x10 (pin) | - | source |
+| [Unk_CommonPriceList](Class-Atlas---commonfiles-%28T-W%29#unk_commonpricelist) | 0x20 (pin) | - | source |
+| [Unk_CommonPriceRecord](Class-Atlas---commonfiles-%28T-W%29#unk_commonpricerecord) | 0x18 (pin) | - | source |
+| [Unk_CommonPriceRecordList](Class-Atlas---commonfiles-%28T-W%29#unk_commonpricerecordlist) | 0x20 (pin) | - | source |
+| [Unk_CommonResendQueue](Class-Atlas---commonfiles-%28T-W%29#unk_commonresendqueue) | 0x68 (pin) | - | source |
+| [Unk_CommonTimedMap](Class-Atlas---commonfiles-%28T-W%29#unk_commontimedmap) | 0x50 (pin) | - | source |
+| [Unk_CommonVec2](Class-Atlas---commonfiles-%28T-W%29#unk_commonvec2) | 0x8 (pin) | - | source |
+| [Unk_CommonVec3](Class-Atlas---commonfiles-%28T-W%29#unk_commonvec3) | - | - | source |
+| [Unk_CommonWireRecord](Class-Atlas---commonfiles-%28T-W%29#unk_commonwirerecord) | 0x20 (pin) | - | source |
+| [Unk_CompareStat](Class-Atlas---commonfiles-%28T-W%29#unk_comparestat) | 0x10 (pin) | - | source |
+| [Unk_CompressedStream](Class-Atlas---commonfiles-%28T-W%29#unk_compressedstream) | 0x88 (pin) | - | source |
+| [Unk_ConstraintPoint](Class-Atlas---commonfiles-%28T-W%29#unk_constraintpoint) | 0xc (pin) | - | source |
+| [Unk_ConstructionKey](Class-Atlas---commonfiles-%28T-W%29#unk_constructionkey) | - | - | source |
+| [Unk_ConstVal](Class-Atlas---commonfiles-%28T-W%29#unk_constval) | 0x58 (comment) | - | source |
+| [Unk_CountedContainer](Class-Atlas---commonfiles-%28T-W%29#unk_countedcontainer) | - | - | source |
+| [Unk_Crc32](Class-Atlas---commonfiles-%28T-W%29#unk_crc32) | 0x10 (pin) | - | source |
+| [Unk_CrsLog](Class-Atlas---commonfiles-%28T-W%29#unk_crslog) | - | CLogString | source |
+| [Unk_CsIngVal](Class-Atlas---commonfiles-%28T-W%29#unk_csingval) | - | - | source |
+| [Unk_CsVecView](Class-Atlas---commonfiles-%28T-W%29#unk_csvecview) | - | - | source |
+| [Unk_CuArrayView](Class-Atlas---commonfiles-%28T-W%29#unk_cuarrayview) | - | - | source |
+| [Unk_CubeBoxPtr](Class-Atlas---commonfiles-%28T-W%29#unk_cubeboxptr) | 0x18 (comment) | - | source |
+| [Unk_CubeNewTag](Class-Atlas---commonfiles-%28T-W%29#unk_cubenewtag) | - | - | source |
+| [Unk_CubePtr](Class-Atlas---commonfiles-%28T-W%29#unk_cubeptr) | 0x10 (comment) | - | source |
+| [Unk_DayItemContext](Class-Atlas---commonfiles-%28T-W%29#unk_dayitemcontext) | 0x88 (pin) | CPtred | source |
+| [Unk_DayTime](Class-Atlas---commonfiles-%28T-W%29#unk_daytime) | 0x4 (pin) | - | source |
+| [Unk_DefenseScore](Class-Atlas---commonfiles-%28T-W%29#unk_defensescore) | - | - | source |
+| [Unk_DropItemData](Class-Atlas---commonfiles-%28T-W%29#unk_dropitemdata) | - | CItemData | source |
+| [Unk_DtA30](Class-Atlas---commonfiles-%28T-W%29#unk_dta30) | - | CPtred | source |
+| [Unk_DtArr20](Class-Atlas---commonfiles-%28T-W%29#unk_dtarr20) | - | CPtred | source |
+| [Unk_DtArr38](Class-Atlas---commonfiles-%28T-W%29#unk_dtarr38) | - | CPtred | source |
+| [Unk_DTCtxArg](Class-Atlas---commonfiles-%28T-W%29#unk_dtctxarg) | - | - | source |
+| [Unk_DTCtxPtr](Class-Atlas---commonfiles-%28T-W%29#unk_dtctxptr) | - | - | source |
+| [Unk_DtSk20](Class-Atlas---commonfiles-%28T-W%29#unk_dtsk20) | - | CPtred | source |
+| [Unk_DtSk28](Class-Atlas---commonfiles-%28T-W%29#unk_dtsk28) | - | CPtred | source |
+| [Unk_DtW30](Class-Atlas---commonfiles-%28T-W%29#unk_dtw30) | - | CPtred | source |
+| [Unk_DungeonTimedValue](Class-Atlas---commonfiles-%28T-W%29#unk_dungeontimedvalue) | - | - | source |
+| [Unk_DynSetRef](Class-Atlas---commonfiles-%28T-W%29#unk_dynsetref) | - | - | source |
+| [Unk_E16](Class-Atlas---commonfiles-%28T-W%29#unk_e16) | 0x10 (comment) | - | source |
+| [Unk_E24](Class-Atlas---commonfiles-%28T-W%29#unk_e24) | - | - | source |
+| [Unk_EnchantHistory](Class-Atlas---commonfiles-%28T-W%29#unk_enchanthistory) | 0x18 (pin) | - | source |
+| [Unk_EnchantItemData](Class-Atlas---commonfiles-%28T-W%29#unk_enchantitemdata) | - | - | source |
+| [Unk_EnchantKeyTraits](Class-Atlas---commonfiles-%28T-W%29#unk_enchantkeytraits) | - | ATL::CElementTraits<int> | source |
+| [Unk_EnchantPtr](Class-Atlas---commonfiles-%28T-W%29#unk_enchantptr) | - | - | source |
+| [Unk_EnchantRates](Class-Atlas---commonfiles-%28T-W%29#unk_enchantrates) | - | CItemEnchantUtil | source |
+| [Unk_EnchantRead](Class-Atlas---commonfiles-%28T-W%29#unk_enchantread) | - | - | source |
+| [Unk_EnchantStatSet](Class-Atlas---commonfiles-%28T-W%29#unk_enchantstatset) | - | CPtred | source |
+| [Unk_EnchantWrite](Class-Atlas---commonfiles-%28T-W%29#unk_enchantwrite) | - | - | source |
+| [Unk_EpicRestartRange](Class-Atlas---commonfiles-%28T-W%29#unk_epicrestartrange) | - | - | source |
+| [Unk_EventBase](Class-Atlas---commonfiles-%28T-W%29#unk_eventbase) | - | - | source |
+| [Unk_EventCore](Class-Atlas---commonfiles-%28T-W%29#unk_eventcore) | 0x50 (pin) | - | source |
+| [Unk_EventCounters](Class-Atlas---commonfiles-%28T-W%29#unk_eventcounters) | - | - | source |
+| [Unk_EventExtra](Class-Atlas---commonfiles-%28T-W%29#unk_eventextra) | 0x10 (pin) | - | source |
+| [Unk_EventHolder](Class-Atlas---commonfiles-%28T-W%29#unk_eventholder) | - | CPtred, Unk_EventPayload | source |
+| [Unk_EventItem](Class-Atlas---commonfiles-%28T-W%29#unk_eventitem) | 0x18 (pin) | - | source |
+| [Unk_EventPayload](Class-Atlas---commonfiles-%28T-W%29#unk_eventpayload) | - | - | source |
+| [Unk_EventPtr](Class-Atlas---commonfiles-%28T-W%29#unk_eventptr) | - | - | source |
+| [Unk_EventReward40](Class-Atlas---commonfiles-%28T-W%29#unk_eventreward40) | - | - | source |
+| [Unk_EventRewardList](Class-Atlas---commonfiles-%28T-W%29#unk_eventrewardlist) | - | - | source |
+| [Unk_EventRewards](Class-Atlas---commonfiles-%28T-W%29#unk_eventrewards) | - | - | source |
+| [Unk_ExchangeItemRef](Class-Atlas---commonfiles-%28T-W%29#unk_exchangeitemref) | 0xc (pin) | - | source |
+| [Unk_ExpBase](Class-Atlas---commonfiles-%28T-W%29#unk_expbase) | 0x28 (pin) | - | source |
+| [Unk_ExpCurve](Class-Atlas---commonfiles-%28T-W%29#unk_expcurve) | 0x20 (pin) | - | source |
+| [Unk_False](Class-Atlas---commonfiles-%28T-W%29#unk_false) | - | - | source |
+| [Unk_FieldNewTag](Class-Atlas---commonfiles-%28T-W%29#unk_fieldnewtag) | - | - | source |
+| [Unk_FieldObjectDropContext](Class-Atlas---commonfiles-%28T-W%29#unk_fieldobjectdropcontext) | 0x80 (pin) | CPtred | source |
+| [Unk_FieldObjectDropListContext](Class-Atlas---commonfiles-%28T-W%29#unk_fieldobjectdroplistcontext) | 0x98 (pin) | CPtred | source |
+| [Unk_FieldPtr](Class-Atlas---commonfiles-%28T-W%29#unk_fieldptr) | 0x10 (comment) | - | source |
+| [Unk_FieldTaxi](Class-Atlas---commonfiles-%28T-W%29#unk_fieldtaxi) | 0x8 (pin) | - | source |
+| [Unk_FieldTimeSpan](Class-Atlas---commonfiles-%28T-W%29#unk_fieldtimespan) | 0x10 (pin) | - | source |
+| [Unk_FileArchive](Class-Atlas---commonfiles-%28T-W%29#unk_filearchive) | 0x128 (pin) | - | source |
+| [Unk_FileArchiveEntry](Class-Atlas---commonfiles-%28T-W%29#unk_filearchiveentry) | 0x28 (pin) | - | source |
+| [Unk_FileArchiveIndex](Class-Atlas---commonfiles-%28T-W%29#unk_filearchiveindex) | 0x30 (pin) | - | source |
+| [Unk_FileFailure](Class-Atlas---commonfiles-%28T-W%29#unk_filefailure) | 0x10 (pin) | - | source |
+| [Unk_FishRange](Class-Atlas---commonfiles-%28T-W%29#unk_fishrange) | 0x8 (pin) | - | source |
+| [Unk_FmtBuf](Class-Atlas---commonfiles-%28T-W%29#unk_fmtbuf) | - | - | source |
+| [Unk_FmtBufBase](Class-Atlas---commonfiles-%28T-W%29#unk_fmtbufbase) | 0x210 (pin) | - | source |
+| [Unk_FmtStringRef](Class-Atlas---commonfiles-%28T-W%29#unk_fmtstringref) | 0x10 (pin) | - | source |
+| [Unk_FmtVal](Class-Atlas---commonfiles-%28T-W%29#unk_fmtval) | - | fmt::internal::Value | source |
+| [Unk_FmtWriter](Class-Atlas---commonfiles-%28T-W%29#unk_fmtwriter) | - | Unk_FmtWriterBase | source |
+| [Unk_FmtWriterBase](Class-Atlas---commonfiles-%28T-W%29#unk_fmtwriterbase) | - | - | source |
+| [Unk_GachaLess](Class-Atlas---commonfiles-%28T-W%29#unk_gachaless) | - | - | source |
+| [Unk_GameEventIntRange](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventintrange) | 0x8 (pin) | - | source |
+| [Unk_GameEventStrPair](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventstrpair) | 0x10 (pin) | - | source |
+| [Unk_GameEventTokenId](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventtokenid) | 0x4 (pin) | - | source |
+| [Unk_GameEventValue258](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvalue258) | 0x38 (pin) | - | source |
+| [Unk_GameEventValue408](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvalue408) | 0x8 (pin) | - | source |
+| [Unk_GameEventValue8](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvalue8) | 0x38 (pin) | - | source |
+| [Unk_GameEventValue88](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvalue88) | 0x38 (pin) | - | source |
+| [Unk_GameEventValueC50](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvaluec50) | 0x48 (pin) | - | source |
+| [Unk_GameEventValueDayItem](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvaluedayitem) | 0x78 (pin) | - | source |
+| [Unk_GameEventValueDungeonGroup](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvaluedungeongroup) | 0x40 (pin) | - | source |
+| [Unk_GameEventValueFieldObjectDrop](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvaluefieldobjectdrop) | 0x78 (pin) | - | source |
+| [Unk_GameEventValueFieldObjectDropList](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvaluefieldobjectdroplist) | 0x78 (pin) | - | source |
+| [Unk_GameEventValueFieldObjectDropList2](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvaluefieldobjectdroplist2) | 0x78 (pin) | Unk_GameEventValueFieldObjectDropList | source |
+| [Unk_GameEventValueIdLists](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvalueidlists) | 0x78 (pin) | - | source |
+| [Unk_GameEventValueIdSet](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvalueidset) | 0x40 (pin) | - | source |
+| [Unk_GameEventValueSum](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvaluesum) | 0x48 (pin) | - | source |
+| [Unk_GameRuleC00Context](Class-Atlas---commonfiles-%28T-W%29#unk_gamerulec00context) | - | CPtred | source |
+| [Unk_GameRuleRateMap](Class-Atlas---commonfiles-%28T-W%29#unk_gameruleratemap) | - | - | source |
+| [Unk_GEBoxPtr](Class-Atlas---commonfiles-%28T-W%29#unk_geboxptr) | - | - | source |
+| [Unk_GEIn](Class-Atlas---commonfiles-%28T-W%29#unk_gein) | - | - | source |
+| [Unk_GEManagerA](Class-Atlas---commonfiles-%28T-W%29#unk_gemanagera) | - | - | source |
+| [Unk_GEManagerB](Class-Atlas---commonfiles-%28T-W%29#unk_gemanagerb) | - | - | source |
+| [Unk_GemItemDataFlags](Class-Atlas---commonfiles-%28T-W%29#unk_gemitemdataflags) | - | - | source |
+| [Unk_GEOut](Class-Atlas---commonfiles-%28T-W%29#unk_geout) | - | - | source |
+| [Unk_GEReader](Class-Atlas---commonfiles-%28T-W%29#unk_gereader) | - | - | source |
+| [Unk_GFRecord](Class-Atlas---commonfiles-%28T-W%29#unk_gfrecord) | 0x18 (pin) | - | source |
+| [Unk_GiftInput](Class-Atlas---commonfiles-%28T-W%29#unk_giftinput) | - | - | source |
+| [Unk_GiftItem](Class-Atlas---commonfiles-%28T-W%29#unk_giftitem) | - | CItemData | source |
+| [Unk_GiftOutput](Class-Atlas---commonfiles-%28T-W%29#unk_giftoutput) | - | - | source |
+| [Unk_GuildArr3](Class-Atlas---commonfiles-%28T-W%29#unk_guildarr3) | - | - | source |
+| [Unk_GuildArray](Class-Atlas---commonfiles-%28T-W%29#unk_guildarray) | 0x20 (pin) | ATL::CAtlArray<unsigned char> | source |
+| [Unk_GuildBlob](Class-Atlas---commonfiles-%28T-W%29#unk_guildblob) | - | - | source |
+| [Unk_GuildCharacter](Class-Atlas---commonfiles-%28T-W%29#unk_guildcharacter) | - | - | source |
+| [Unk_GuildHist](Class-Atlas---commonfiles-%28T-W%29#unk_guildhist) | - | - | source |
+| [Unk_GuildHistText](Class-Atlas---commonfiles-%28T-W%29#unk_guildhisttext) | 0x18 (pin) | - | source |
+| [Unk_GuildMapLock](Class-Atlas---commonfiles-%28T-W%29#unk_guildmaplock) | 0x8 (pin) | - | source |
+| [Unk_GuildMemberData](Class-Atlas---commonfiles-%28T-W%29#unk_guildmemberdata) | 0x90 (pin) | - | source |
+| [Unk_GuildNameLock](Class-Atlas---commonfiles-%28T-W%29#unk_guildnamelock) | 0x8 (pin) | - | source |
+| [Unk_GuildPair](Class-Atlas---commonfiles-%28T-W%29#unk_guildpair) | - | - | source |
+| [Unk_GuildProfile](Class-Atlas---commonfiles-%28T-W%29#unk_guildprofile) | 0xf0 (pin) | - | source |
+| [Unk_GuildRef](Class-Atlas---commonfiles-%28T-W%29#unk_guildref) | 0x10 (pin) | - | source |
+| [Unk_GuildSeason](Class-Atlas---commonfiles-%28T-W%29#unk_guildseason) | 0x50 (pin) | - | source |
+| [Unk_GuildShopOffer](Class-Atlas---commonfiles-%28T-W%29#unk_guildshopoffer) | 0x30 (pin) | CPtred | source |
+| [Unk_GuildStrEntry](Class-Atlas---commonfiles-%28T-W%29#unk_guildstrentry) | 0x18 (pin) | - | source |
+| [Unk_GuildStrRec](Class-Atlas---commonfiles-%28T-W%29#unk_guildstrrec) | 0x18 (pin) | - | source |
+| [Unk_HistList](Class-Atlas---commonfiles-%28T-W%29#unk_histlist) | 0x10 (pin) | - | source |
+| [Unk_HistRef](Class-Atlas---commonfiles-%28T-W%29#unk_histref) | 0x10 (pin) | - | source |
+| [Unk_Holder10](Class-Atlas---commonfiles-%28T-W%29#unk_holder10) | - | - | source |
+| [Unk_Holder10R](Class-Atlas---commonfiles-%28T-W%29#unk_holder10r) | - | - | source |
+| [Unk_IngContRef](Class-Atlas---commonfiles-%28T-W%29#unk_ingcontref) | 0x10 (pin) | - | source |
+| [Unk_IngHolder](Class-Atlas---commonfiles-%28T-W%29#unk_ingholder) | - | - | source |
+| [Unk_IngRef](Class-Atlas---commonfiles-%28T-W%29#unk_ingref) | 0x10 (pin) | - | source |
+| [Unk_IngVec](Class-Atlas---commonfiles-%28T-W%29#unk_ingvec) | 0x18 (pin) | - | source |
+| [Unk_InnerA](Class-Atlas---commonfiles-%28T-W%29#unk_innera) | - | - | source |
+| [Unk_InnerB](Class-Atlas---commonfiles-%28T-W%29#unk_innerb) | - | - | source |
+| [Unk_Int3](Class-Atlas---commonfiles-%28T-W%29#unk_int3) | 0xc (pin) | - | source |
+| [Unk_IntArr](Class-Atlas---commonfiles-%28T-W%29#unk_intarr) | 0x20 (pin) | - | source |
+| [Unk_IntBox](Class-Atlas---commonfiles-%28T-W%29#unk_intbox) | - | - | source |
+| [Unk_IntHolder](Class-Atlas---commonfiles-%28T-W%29#unk_intholder) | - | - | source |
+| [Unk_IntOptionEntry](Class-Atlas---commonfiles-%28T-W%29#unk_intoptionentry) | - | - | source |
+| [Unk_IntTriple](Class-Atlas---commonfiles-%28T-W%29#unk_inttriple) | 0xc (pin) | - | source |
+| [Unk_It](Class-Atlas---commonfiles-%28T-W%29#unk_it) | 0x8 (pin) | - | source |
+| [Unk_ItemAbleTwin](Class-Atlas---commonfiles-%28T-W%29#unk_itemabletwin) | - | - | source |
+| [Unk_ItemOptionPicker](Class-Atlas---commonfiles-%28T-W%29#unk_itemoptionpicker) | - | - | source |
+| [Unk_ItemOptionPreset](Class-Atlas---commonfiles-%28T-W%29#unk_itemoptionpreset) | - | CPtred | source |
+| [Unk_ItemTagRewardContext](Class-Atlas---commonfiles-%28T-W%29#unk_itemtagrewardcontext) | 0x40 (pin) | CPtred | source |
+| [Unk_ItemVec](Class-Atlas---commonfiles-%28T-W%29#unk_itemvec) | 0x18 (pin) | - | source |
+| [Unk_JobNewTag](Class-Atlas---commonfiles-%28T-W%29#unk_jobnewtag) | - | - | source |
+| [Unk_JobPtr](Class-Atlas---commonfiles-%28T-W%29#unk_jobptr) | 0x10 (comment) | - | source |
+| [Unk_LapenAddFodder](Class-Atlas---commonfiles-%28T-W%29#unk_lapenaddfodder) | - | Unk_LapenItem | source |
+| [Unk_LapenEquip](Class-Atlas---commonfiles-%28T-W%29#unk_lapenequip) | - | - | source |
+| [Unk_LapenEquipped](Class-Atlas---commonfiles-%28T-W%29#unk_lapenequipped) | - | - | source |
+| [Unk_LapenIngIter](Class-Atlas---commonfiles-%28T-W%29#unk_lapeningiter) | - | Unk_LapenIngIterBase | source |
+| [Unk_LapenIngIterBase](Class-Atlas---commonfiles-%28T-W%29#unk_lapeningiterbase) | - | - | source |
+| [Unk_LapenItem](Class-Atlas---commonfiles-%28T-W%29#unk_lapenitem) | - | - | source |
+| [Unk_LapenPreview](Class-Atlas---commonfiles-%28T-W%29#unk_lapenpreview) | - | - | source |
+| [Unk_LapenUnequip](Class-Atlas---commonfiles-%28T-W%29#unk_lapenunequip) | - | - | source |
+| [Unk_LapenUpgrade](Class-Atlas---commonfiles-%28T-W%29#unk_lapenupgrade) | - | Unk_LapenItem | source |
+| [Unk_LapenUpgradeResult](Class-Atlas---commonfiles-%28T-W%29#unk_lapenupgraderesult) | - | Unk_LapenItem | source |
+| [Unk_List](Class-Atlas---commonfiles-%28T-W%29#unk_list) | - | - | source |
+| [Unk_ListA](Class-Atlas---commonfiles-%28T-W%29#unk_lista) | - | Unk_List | source |
+| [Unk_ListB](Class-Atlas---commonfiles-%28T-W%29#unk_listb) | - | Unk_List | source |
+| [Unk_ListBox](Class-Atlas---commonfiles-%28T-W%29#unk_listbox) | - | CPtred | source |
+| [Unk_LoginA](Class-Atlas---commonfiles-%28T-W%29#unk_logina) | 0x40 (pin) | - | source |
+| [Unk_LoginB](Class-Atlas---commonfiles-%28T-W%29#unk_loginb) | 0x38 (pin) | - | source |
+| [Unk_LoginC](Class-Atlas---commonfiles-%28T-W%29#unk_loginc) | 0x78 (pin) | - | source |
+| [Unk_LoginD](Class-Atlas---commonfiles-%28T-W%29#unk_logind) | 0x48 (pin) | - | source |
+| [Unk_LoginEnter](Class-Atlas---commonfiles-%28T-W%29#unk_loginenter) | 0x20 (pin) | - | source |
+| [Unk_LoginHello](Class-Atlas---commonfiles-%28T-W%29#unk_loginhello) | 0xc (pin) | - | source |
+| [Unk_LoginMachineId](Class-Atlas---commonfiles-%28T-W%29#unk_loginmachineid) | 0x10 (pin) | - | source |
+| [Unk_LogInPacket](Class-Atlas---commonfiles-%28T-W%29#unk_loginpacket) | - | - | source |
+| [Unk_LoginPing](Class-Atlas---commonfiles-%28T-W%29#unk_loginping) | 0x10 (pin) | - | source |
+| [Unk_LogOutPacket](Class-Atlas---commonfiles-%28T-W%29#unk_logoutpacket) | - | - | source |
+| [Unk_LuaState](Class-Atlas---commonfiles-%28T-W%29#unk_luastate) | - | CLua | source |
+| [Unk_MaidLimitSlot](Class-Atlas---commonfiles-%28T-W%29#unk_maidlimitslot) | - | - | source |
+| [Unk_MaidRule](Class-Atlas---commonfiles-%28T-W%29#unk_maidrule) | - | - | source |
+| [Unk_MailPtr](Class-Atlas---commonfiles-%28T-W%29#unk_mailptr) | - | - | source |
+| [Unk_MentorDetailPacket](Class-Atlas---commonfiles-%28T-W%29#unk_mentordetailpacket) | - | - | source |
+| [Unk_MentorEmptyPacket](Class-Atlas---commonfiles-%28T-W%29#unk_mentoremptypacket) | - | - | source |
+| [Unk_MentorIdPacket](Class-Atlas---commonfiles-%28T-W%29#unk_mentoridpacket) | - | - | source |
+| [Unk_MentorListPacket](Class-Atlas---commonfiles-%28T-W%29#unk_mentorlistpacket) | - | - | source |
+| [Unk_MentorNamePacket](Class-Atlas---commonfiles-%28T-W%29#unk_mentornamepacket) | - | - | source |
+| [Unk_MentorReader](Class-Atlas---commonfiles-%28T-W%29#unk_mentorreader) | - | - | source |
+| [Unk_MentorResultPacket](Class-Atlas---commonfiles-%28T-W%29#unk_mentorresultpacket) | - | - | source |
+| [Unk_MentorTwoIdPacket](Class-Atlas---commonfiles-%28T-W%29#unk_mentortwoidpacket) | - | - | source |
+| [Unk_MentorTwoValuePacket](Class-Atlas---commonfiles-%28T-W%29#unk_mentortwovaluepacket) | - | - | source |
+| [Unk_MentorValuePacket](Class-Atlas---commonfiles-%28T-W%29#unk_mentorvaluepacket) | - | - | source |
+| [Unk_MentorWriter](Class-Atlas---commonfiles-%28T-W%29#unk_mentorwriter) | - | - | source |
+| [Unk_MeratConfig](Class-Atlas---commonfiles-%28T-W%29#unk_meratconfig) | - | - | source |
+| [Unk_MeratDefaultIcon](Class-Atlas---commonfiles-%28T-W%29#unk_meratdefaulticon) | - | - | source |
+| [Unk_MeratHomeLayout](Class-Atlas---commonfiles-%28T-W%29#unk_merathomelayout) | - | - | source |
+| [Unk_MeratItemOwner](Class-Atlas---commonfiles-%28T-W%29#unk_meratitemowner) | - | - | source |
+| [Unk_MeratItemUgc](Class-Atlas---commonfiles-%28T-W%29#unk_meratitemugc) | - | CItemUgc | source |
+| [Unk_MeratJobLimit](Class-Atlas---commonfiles-%28T-W%29#unk_meratjoblimit) | - | - | source |
+| [Unk_MeratLog](Class-Atlas---commonfiles-%28T-W%29#unk_meratlog) | - | CLogString | source |
+| [Unk_MeratMusicScore](Class-Atlas---commonfiles-%28T-W%29#unk_meratmusicscore) | - | CPtred | source |
+| [Unk_MeratPriceTable](Class-Atlas---commonfiles-%28T-W%29#unk_meratpricetable) | - | CLua | source |
+| [Unk_MeratProductKey](Class-Atlas---commonfiles-%28T-W%29#unk_meratproductkey) | 0x10 (pin) | - | source |
+| [Unk_MinBytes](Class-Atlas---commonfiles-%28T-W%29#unk_minbytes) | 0x4 (pin) | - | source |
+| [Unk_MinUtf8](Class-Atlas---commonfiles-%28T-W%29#unk_minutf8) | 0x4 (pin) | - | source |
+| [Unk_MinWide](Class-Atlas---commonfiles-%28T-W%29#unk_minwide) | 0x4 (pin) | - | source |
+| [Unk_MmSaleCtx](Class-Atlas---commonfiles-%28T-W%29#unk_mmsalectx) | - | PreminmMarketSaleEventContext | source |
+| [Unk_MusicNoteBlock](Class-Atlas---commonfiles-%28T-W%29#unk_musicnoteblock) | - | - | source |
+| [Unk_MusicScoreInfo](Class-Atlas---commonfiles-%28T-W%29#unk_musicscoreinfo) | - | - | source |
+| [Unk_MusicSrcView](Class-Atlas---commonfiles-%28T-W%29#unk_musicsrcview) | - | - | source |
+| [Unk_Mv30](Class-Atlas---commonfiles-%28T-W%29#unk_mv30) | - | - | source |
+| [Unk_NametagActor](Class-Atlas---commonfiles-%28T-W%29#unk_nametagactor) | - | - | source |
+| [Unk_NametagChar](Class-Atlas---commonfiles-%28T-W%29#unk_nametagchar) | - | CPtred | source |
+| [Unk_NametagFlags](Class-Atlas---commonfiles-%28T-W%29#unk_nametagflags) | - | - | source |
+| [Unk_NametagScore](Class-Atlas---commonfiles-%28T-W%29#unk_nametagscore) | - | Unk_IntTriple | source |
+| [Unk_NarrowLimit](Class-Atlas---commonfiles-%28T-W%29#unk_narrowlimit) | 0x4 (pin) | - | source |
+| [Unk_NarrowMaximum](Class-Atlas---commonfiles-%28T-W%29#unk_narrowmaximum) | 0x4 (pin) | - | source |
+| [Unk_NpcCapsule](Class-Atlas---commonfiles-%28T-W%29#unk_npccapsule) | 0xc (pin) | - | source |
+| [Unk_NpcCorpse](Class-Atlas---commonfiles-%28T-W%29#unk_npccorpse) | 0x58 (pin) | - | source |
+| [Unk_NpcDead](Class-Atlas---commonfiles-%28T-W%29#unk_npcdead) | 0x58 (pin) | - | source |
+| [Unk_NpcDrop](Class-Atlas---commonfiles-%28T-W%29#unk_npcdrop) | 0x88 (pin) | - | source |
+| [Unk_NpcEffect](Class-Atlas---commonfiles-%28T-W%29#unk_npceffect) | 0x98 (pin) | - | source |
+| [Unk_NpcInteract](Class-Atlas---commonfiles-%28T-W%29#unk_npcinteract) | 0x20 (pin) | - | source |
+| [Unk_NpcLookAt](Class-Atlas---commonfiles-%28T-W%29#unk_npclookat) | 0xc (pin) | - | source |
+| [Unk_NpcModel](Class-Atlas---commonfiles-%28T-W%29#unk_npcmodel) | 0x20 (pin) | - | source |
+| [Unk_NpcNormal](Class-Atlas---commonfiles-%28T-W%29#unk_npcnormal) | 0x28 (pin) | - | source |
+| [Unk_NpcPush](Class-Atlas---commonfiles-%28T-W%29#unk_npcpush) | 0xc (pin) | - | source |
+| [Unk_NpcRecord](Class-Atlas---commonfiles-%28T-W%29#unk_npcrecord) | - | CPtred | source |
+| [Unk_NpcShape](Class-Atlas---commonfiles-%28T-W%29#unk_npcshape) | 0x20 (pin) | - | source |
+| [Unk_NpcShopLog](Class-Atlas---commonfiles-%28T-W%29#unk_npcshoplog) | - | CLogString | source |
+| [Unk_NpcSkill](Class-Atlas---commonfiles-%28T-W%29#unk_npcskill) | 0x48 (pin) | - | source |
+| [Unk_NpcStat](Class-Atlas---commonfiles-%28T-W%29#unk_npcstat) | 0x138 (pin) | - | source |
+| [Unk_OffenseScore](Class-Atlas---commonfiles-%28T-W%29#unk_offensescore) | - | - | source |
+| [Unk_OptionMgr](Class-Atlas---commonfiles-%28T-W%29#unk_optionmgr) | - | CItemOptionTable | source |
+| [Unk_OSData](Class-Atlas---commonfiles-%28T-W%29#unk_osdata) | 0xe0 (pin) | - | source |
+| [Unk_OSInput](Class-Atlas---commonfiles-%28T-W%29#unk_osinput) | - | - | source |
+| [Unk_OSNumber](Class-Atlas---commonfiles-%28T-W%29#unk_osnumber) | - | - | source |
+| [Unk_P8](Class-Atlas---commonfiles-%28T-W%29#unk_p8) | - | - | source |
+| [Unk_PairHolder](Class-Atlas---commonfiles-%28T-W%29#unk_pairholder) | - | - | source |
+| [Unk_PairI64B](Class-Atlas---commonfiles-%28T-W%29#unk_pairi64b) | - | - | source |
+| [Unk_PairMember](Class-Atlas---commonfiles-%28T-W%29#unk_pairmember) | - | - | source |
+| [Unk_PairU32](Class-Atlas---commonfiles-%28T-W%29#unk_pairu32) | - | - | source |
+| [Unk_PayloadReader](Class-Atlas---commonfiles-%28T-W%29#unk_payloadreader) | - | Unk_SPDReader | source |
+| [Unk_PetGroupPtr](Class-Atlas---commonfiles-%28T-W%29#unk_petgroupptr) | 0x10 (comment) | - | source |
+| [Unk_PetLock](Class-Atlas---commonfiles-%28T-W%29#unk_petlock) | 0x8 (pin) | - | source |
+| [Unk_PktIn](Class-Atlas---commonfiles-%28T-W%29#unk_pktin) | - | - | source |
+| [Unk_PktNewTag](Class-Atlas---commonfiles-%28T-W%29#unk_pktnewtag) | - | - | source |
+| [Unk_PktOut](Class-Atlas---commonfiles-%28T-W%29#unk_pktout) | - | - | source |
+| [Unk_PktPtr](Class-Atlas---commonfiles-%28T-W%29#unk_pktptr) | - | - | source |
+| [Unk_PktSerializable](Class-Atlas---commonfiles-%28T-W%29#unk_pktserializable) | - | - | source |
+| [Unk_PktStream](Class-Atlas---commonfiles-%28T-W%29#unk_pktstream) | - | - | source |
+| [Unk_PositionConstraint](Class-Atlas---commonfiles-%28T-W%29#unk_positionconstraint) | 0x18 (pin) | - | source |
+| [Unk_PriceHolder](Class-Atlas---commonfiles-%28T-W%29#unk_priceholder) | - | - | source |
+| [Unk_PriceHousing](Class-Atlas---commonfiles-%28T-W%29#unk_pricehousing) | 0x18 (pin) | - | source |
+| [Unk_PriceSalary](Class-Atlas---commonfiles-%28T-W%29#unk_pricesalary) | 0x8 (pin) | - | source |
+| [Unk_ProdRef](Class-Atlas---commonfiles-%28T-W%29#unk_prodref) | - | - | source |
+| [Unk_ProxyInput](Class-Atlas---commonfiles-%28T-W%29#unk_proxyinput) | - | - | source |
+| [Unk_ProxyPacketPrefix](Class-Atlas---commonfiles-%28T-W%29#unk_proxypacketprefix) | - | - | source |
+| [Unk_ProxyStaticMap](Class-Atlas---commonfiles-%28T-W%29#unk_proxystaticmap) | 0x30 (pin) | - | source |
+| [Unk_ProxyStaticTreeA](Class-Atlas---commonfiles-%28T-W%29#unk_proxystatictreea) | 0x10 (pin) | - | source |
+| [Unk_ProxyStaticTreeB](Class-Atlas---commonfiles-%28T-W%29#unk_proxystatictreeb) | 0x10 (pin) | - | source |
+| [Unk_Q8](Class-Atlas---commonfiles-%28T-W%29#unk_q8) | - | - | source |
+| [Unk_QmChecker](Class-Atlas---commonfiles-%28T-W%29#unk_qmchecker) | - | - | source |
+| [Unk_QmPlayer](Class-Atlas---commonfiles-%28T-W%29#unk_qmplayer) | - | - | source |
+| [Unk_QmPlayerState](Class-Atlas---commonfiles-%28T-W%29#unk_qmplayerstate) | - | - | source |
+| [Unk_QmPortal](Class-Atlas---commonfiles-%28T-W%29#unk_qmportal) | 0x148 (pin) | - | source |
+| [Unk_QmRange](Class-Atlas---commonfiles-%28T-W%29#unk_qmrange) | - | - | source |
+| [Unk_QuadInt](Class-Atlas---commonfiles-%28T-W%29#unk_quadint) | - | - | source |
+| [Unk_QueryObj](Class-Atlas---commonfiles-%28T-W%29#unk_queryobj) | - | - | source |
+| [Unk_QuestCondition](Class-Atlas---commonfiles-%28T-W%29#unk_questcondition) | - | - | source |
+| [Unk_QuestIdIs](Class-Atlas---commonfiles-%28T-W%29#unk_questidis) | - | - | source |
+| [Unk_QuestIdOrder](Class-Atlas---commonfiles-%28T-W%29#unk_questidorder) | - | Unk_BinaryFunction | source |
+| [Unk_QuestIdsPtrView](Class-Atlas---commonfiles-%28T-W%29#unk_questidsptrview) | - | - | source |
+| [Unk_QuestLevelAbove](Class-Atlas---commonfiles-%28T-W%29#unk_questlevelabove) | - | - | source |
+| [Unk_QuestLevelAbove2](Class-Atlas---commonfiles-%28T-W%29#unk_questlevelabove2) | - | - | source |
+| [Unk_QuestLevelFree](Class-Atlas---commonfiles-%28T-W%29#unk_questlevelfree) | - | - | source |
+| [Unk_QuestMaskRange](Class-Atlas---commonfiles-%28T-W%29#unk_questmaskrange) | - | Unk_Z16i | source |
+| [Unk_QuestMaskView](Class-Atlas---commonfiles-%28T-W%29#unk_questmaskview) | 0x40 (pin) | - | source |
+| [Unk_QuestPrevIs](Class-Atlas---commonfiles-%28T-W%29#unk_questprevis) | - | - | source |
+| [Unk_QuestRewardCalc](Class-Atlas---commonfiles-%28T-W%29#unk_questrewardcalc) | 0x18 (pin) | - | source |
+| [Unk_RangeBytes](Class-Atlas---commonfiles-%28T-W%29#unk_rangebytes) | 0x8 (pin) | - | source |
+| [Unk_RangeProperty](Class-Atlas---commonfiles-%28T-W%29#unk_rangeproperty) | 0x78 (pin) | Unk_RangeShape | source |
+| [Unk_RangeShape](Class-Atlas---commonfiles-%28T-W%29#unk_rangeshape) | 0x40 (pin) | - | source |
+| [Unk_RangeUtf8](Class-Atlas---commonfiles-%28T-W%29#unk_rangeutf8) | 0x8 (pin) | - | source |
+| [Unk_Rec48](Class-Atlas---commonfiles-%28T-W%29#unk_rec48) | 0x48 (pin) | - | source |
+| [Unk_RecA](Class-Atlas---commonfiles-%28T-W%29#unk_reca) | - | - | source |
+| [Unk_RecB](Class-Atlas---commonfiles-%28T-W%29#unk_recb) | - | - | source |
+| [Unk_Ref16](Class-Atlas---commonfiles-%28T-W%29#unk_ref16) | - | - | source |
+| [Unk_RefRec](Class-Atlas---commonfiles-%28T-W%29#unk_refrec) | - | - | source |
+| [Unk_RefT](Class-Atlas---commonfiles-%28T-W%29#unk_reft) | - | Unk_Ref16 | source |
+| [Unk_RegionTagHit](Class-Atlas---commonfiles-%28T-W%29#unk_regiontaghit) | - | - | source |
+| [Unk_RewardMap](Class-Atlas---commonfiles-%28T-W%29#unk_rewardmap) | 0x10 (pin) | - | source |
+| [Unk_RewardPair](Class-Atlas---commonfiles-%28T-W%29#unk_rewardpair) | - | - | source |
+| [Unk_Rgb3b](Class-Atlas---commonfiles-%28T-W%29#unk_rgb3b) | 0x3 (comment) | - | source |
+| [Unk_RuAux](Class-Atlas---commonfiles-%28T-W%29#unk_ruaux) | - | CPtred | source |
+| [Unk_RuManager](Class-Atlas---commonfiles-%28T-W%29#unk_rumanager) | - | - | source |
+| [Unk_SaleCtxPtrView](Class-Atlas---commonfiles-%28T-W%29#unk_salectxptrview) | - | - | source |
+| [Unk_SaRow](Class-Atlas---commonfiles-%28T-W%29#unk_sarow) | - | - | source |
+| [Unk_SATypeInfo](Class-Atlas---commonfiles-%28T-W%29#unk_satypeinfo) | 0x20 (comment) | - | source |
+| [Unk_ScriptChoice](Class-Atlas---commonfiles-%28T-W%29#unk_scriptchoice) | 0x18 (pin) | - | source |
+| [Unk_ScriptPtr](Class-Atlas---commonfiles-%28T-W%29#unk_scriptptr) | 0x10 (comment) | - | source |
+| [Unk_ServerClock](Class-Atlas---commonfiles-%28T-W%29#unk_serverclock) | - | - | source |
+| [Unk_ShopLifeRef](Class-Atlas---commonfiles-%28T-W%29#unk_shopliferef) | 0x10 (pin) | - | source |
+| [Unk_ShutdownInput](Class-Atlas---commonfiles-%28T-W%29#unk_shutdowninput) | - | - | source |
+| [Unk_ShutdownOutput](Class-Atlas---commonfiles-%28T-W%29#unk_shutdownoutput) | - | - | source |
+| [Unk_SkillBlock150](Class-Atlas---commonfiles-%28T-W%29#unk_skillblock150) | 0x10 (pin) | - | source |
+| [Unk_SkillBlock160](Class-Atlas---commonfiles-%28T-W%29#unk_skillblock160) | 0x10 (pin) | - | source |
+| [Unk_SkillBlock170](Class-Atlas---commonfiles-%28T-W%29#unk_skillblock170) | 0x8 (pin) | - | source |
+| [Unk_SkillBlockA4](Class-Atlas---commonfiles-%28T-W%29#unk_skillblocka4) | 0xc (pin) | - | source |
+| [Unk_SkillBlockB0](Class-Atlas---commonfiles-%28T-W%29#unk_skillblockb0) | 0xa0 (pin) | - | source |
+| [Unk_SkillFlags](Class-Atlas---commonfiles-%28T-W%29#unk_skillflags) | - | StanceTable | source |
+| [Unk_SkillOverlapCondition](Class-Atlas---commonfiles-%28T-W%29#unk_skilloverlapcondition) | 0x18 (pin) | - | source |
+| [Unk_SkillSensor](Class-Atlas---commonfiles-%28T-W%29#unk_skillsensor) | 0x60 (pin) | Unk_RangeShape | source |
+| [Unk_SkillWeapon](Class-Atlas---commonfiles-%28T-W%29#unk_skillweapon) | 0x8 (pin) | - | source |
+| [Unk_SockItemMsg](Class-Atlas---commonfiles-%28T-W%29#unk_sockitemmsg) | - | - | source |
+| [Unk_SockItemOne](Class-Atlas---commonfiles-%28T-W%29#unk_sockitemone) | - | - | source |
+| [Unk_SockItemPair](Class-Atlas---commonfiles-%28T-W%29#unk_sockitempair) | - | - | source |
+| [Unk_SockMsg](Class-Atlas---commonfiles-%28T-W%29#unk_sockmsg) | - | - | source |
+| [Unk_SockMsgF](Class-Atlas---commonfiles-%28T-W%29#unk_sockmsgf) | - | Unk_SockMsg | source |
+| [Unk_SockMsgGem](Class-Atlas---commonfiles-%28T-W%29#unk_sockmsggem) | - | Unk_SockMsg | source |
+| [Unk_SockMsgI64](Class-Atlas---commonfiles-%28T-W%29#unk_sockmsgi64) | - | Unk_SockMsg | source |
+| [Unk_SockUidCountSlot](Class-Atlas---commonfiles-%28T-W%29#unk_sockuidcountslot) | - | - | source |
+| [Unk_SockUidIntByte](Class-Atlas---commonfiles-%28T-W%29#unk_sockuidintbyte) | - | - | source |
+| [Unk_SockUidList](Class-Atlas---commonfiles-%28T-W%29#unk_sockuidlist) | - | - | source |
+| [Unk_SockUidPair](Class-Atlas---commonfiles-%28T-W%29#unk_sockuidpair) | - | - | source |
+| [Unk_SPD0](Class-Atlas---commonfiles-%28T-W%29#unk_spd0) | 0x20 (pin) | - | source |
+| [Unk_SPDA](Class-Atlas---commonfiles-%28T-W%29#unk_spda) | 0x28 (pin) | - | source |
+| [Unk_SPDB](Class-Atlas---commonfiles-%28T-W%29#unk_spdb) | 0x38 (pin) | - | source |
+| [Unk_SPDByteRange](Class-Atlas---commonfiles-%28T-W%29#unk_spdbyterange) | 0x2 (pin) | - | source |
+| [Unk_SPDC](Class-Atlas---commonfiles-%28T-W%29#unk_spdc) | 0x14 (pin) | - | source |
+| [Unk_SPDE](Class-Atlas---commonfiles-%28T-W%29#unk_spde) | 0x10 (pin) | - | source |
+| [Unk_SPDF](Class-Atlas---commonfiles-%28T-W%29#unk_spdf) | 0x58 (pin) | - | source |
+| [Unk_SPDG](Class-Atlas---commonfiles-%28T-W%29#unk_spdg) | 0x20 (pin) | - | source |
+| [Unk_SPDH](Class-Atlas---commonfiles-%28T-W%29#unk_spdh) | 0x10 (pin) | - | source |
+| [Unk_SPDI](Class-Atlas---commonfiles-%28T-W%29#unk_spdi) | 0x30 (pin) | - | source |
+| [Unk_SPDJ](Class-Atlas---commonfiles-%28T-W%29#unk_spdj) | - | - | source |
+| [Unk_SPDK](Class-Atlas---commonfiles-%28T-W%29#unk_spdk) | 0x10 (pin) | - | source |
+| [Unk_SPDReader](Class-Atlas---commonfiles-%28T-W%29#unk_spdreader) | - | CIOBuffer, CInputStream | source |
+| [Unk_StatOptPtr](Class-Atlas---commonfiles-%28T-W%29#unk_statoptptr) | - | - | source |
+| [Unk_StlTag](Class-Atlas---commonfiles-%28T-W%29#unk_stltag) | - | - | source |
+| [Unk_StopWatchCallback](Class-Atlas---commonfiles-%28T-W%29#unk_stopwatchcallback) | - | - | source |
+| [Unk_Str16](Class-Atlas---commonfiles-%28T-W%29#unk_str16) | - | - | source |
+| [Unk_StreamTest](Class-Atlas---commonfiles-%28T-W%29#unk_streamtest) | - | - | source |
+| [Unk_StreamWrapper](Class-Atlas---commonfiles-%28T-W%29#unk_streamwrapper) | - | - | source |
+| [Unk_StringMgr](Class-Atlas---commonfiles-%28T-W%29#unk_stringmgr) | - | CommonString | source |
+| [Unk_StringOptionEntry](Class-Atlas---commonfiles-%28T-W%29#unk_stringoptionentry) | - | - | source |
+| [Unk_StrVec](Class-Atlas---commonfiles-%28T-W%29#unk_strvec) | 0x18 (pin) | - | source |
+| [Unk_TalkContentPtr](Class-Atlas---commonfiles-%28T-W%29#unk_talkcontentptr) | - | - | source |
+| [Unk_TimeFormat](Class-Atlas---commonfiles-%28T-W%29#unk_timeformat) | 0x10 (pin) | - | source |
+| [Unk_TimeRange](Class-Atlas---commonfiles-%28T-W%29#unk_timerange) | 0x10 (pin) | - | source |
+| [Unk_TIter](Class-Atlas---commonfiles-%28T-W%29#unk_titer) | - | - | source |
+| [Unk_TIterBool](Class-Atlas---commonfiles-%28T-W%29#unk_titerbool) | - | - | source |
+| [Unk_TiXmlAttribute](Class-Atlas---commonfiles-%28T-W%29#unk_tixmlattribute) | 0x40 (pin) | - | source |
+| [Unk_TiXmlAttributeSet](Class-Atlas---commonfiles-%28T-W%29#unk_tixmlattributeset) | - | - | source |
+| [Unk_TNode](Class-Atlas---commonfiles-%28T-W%29#unk_tnode) | - | - | source |
+| [Unk_TOEntity](Class-Atlas---commonfiles-%28T-W%29#unk_toentity) | - | - | source |
+| [Unk_TOField](Class-Atlas---commonfiles-%28T-W%29#unk_tofield) | - | - | source |
+| [Unk_TOList](Class-Atlas---commonfiles-%28T-W%29#unk_tolist) | - | - | source |
+| [Unk_TOPtr](Class-Atlas---commonfiles-%28T-W%29#unk_toptr) | - | - | source |
+| [Unk_TORecord](Class-Atlas---commonfiles-%28T-W%29#unk_torecord) | 0x20 (pin) | - | source |
+| [Unk_TOTraits](Class-Atlas---commonfiles-%28T-W%29#unk_totraits) | - | ATL::CElementTraits<unsigned int> | source |
+| [Unk_TreeLayout](Class-Atlas---commonfiles-%28T-W%29#unk_treelayout) | - | - | source |
+| [Unk_TreeValue](Class-Atlas---commonfiles-%28T-W%29#unk_treevalue) | - | - | source |
+| [Unk_TrigPvpA](Class-Atlas---commonfiles-%28T-W%29#unk_trigpvpa) | 0x40 (pin) | - | source |
+| [Unk_TrigPvpB](Class-Atlas---commonfiles-%28T-W%29#unk_trigpvpb) | 0x48 (pin) | - | source |
+| [Unk_TrophyKey](Class-Atlas---commonfiles-%28T-W%29#unk_trophykey) | 0x8 (pin) | - | source |
+| [Unk_Tup8](Class-Atlas---commonfiles-%28T-W%29#unk_tup8) | - | - | source |
+| [Unk_TVal](Class-Atlas---commonfiles-%28T-W%29#unk_tval) | - | - | source |
+| [Unk_UceAttachment](Class-Atlas---commonfiles-%28T-W%29#unk_uceattachment) | 0x14 (pin) | - | source |
+| [Unk_UceMail](Class-Atlas---commonfiles-%28T-W%29#unk_ucemail) | 0x38 (pin) | - | source |
+| [Unk_UceNotify](Class-Atlas---commonfiles-%28T-W%29#unk_ucenotify) | 0x38 (pin) | - | source |
+| [Unk_UGCFloor](Class-Atlas---commonfiles-%28T-W%29#unk_ugcfloor) | 0x8 (pin) | - | source |
+| [Unk_UGCGroup](Class-Atlas---commonfiles-%28T-W%29#unk_ugcgroup) | 0xc0 (pin) | - | source |
+| [Unk_UgcItemInfoView](Class-Atlas---commonfiles-%28T-W%29#unk_ugciteminfoview) | - | - | source |
+| [Unk_UgcMusicInfo](Class-Atlas---commonfiles-%28T-W%29#unk_ugcmusicinfo) | 0x20 (pin) | - | source |
+| [Unk_UgcNullKey](Class-Atlas---commonfiles-%28T-W%29#unk_ugcnullkey) | 0x8 (comment) | - | source |
+| [Unk_UgcPhysSvc](Class-Atlas---commonfiles-%28T-W%29#unk_ugcphyssvc) | - | - | source |
+| [Unk_UgcRideeMgr](Class-Atlas---commonfiles-%28T-W%29#unk_ugcrideemgr) | - | Unk_SingletonObj | source |
+| [Unk_UIntArr](Class-Atlas---commonfiles-%28T-W%29#unk_uintarr) | 0x20 (pin) | - | source |
+| [Unk_UIPair](Class-Atlas---commonfiles-%28T-W%29#unk_uipair) | - | - | source |
+| [Unk_UserProxy](Class-Atlas---commonfiles-%28T-W%29#unk_userproxy) | 0x350 (pin) | - | source |
+| [Unk_UserProxyBits](Class-Atlas---commonfiles-%28T-W%29#unk_userproxybits) | 0x1 (pin) | - | source |
+| [Unk_UserProxyClubPacket](Class-Atlas---commonfiles-%28T-W%29#unk_userproxyclubpacket) | 0x68 (pin) | - | source |
+| [Unk_UserProxyColor](Class-Atlas---commonfiles-%28T-W%29#unk_userproxycolor) | 0xc (pin) | - | source |
+| [Unk_UserProxyConstLock](Class-Atlas---commonfiles-%28T-W%29#unk_userproxyconstlock) | 0x8 (pin) | - | source |
+| [Unk_UserProxyFlagsPacket](Class-Atlas---commonfiles-%28T-W%29#unk_userproxyflagspacket) | 0x18 (pin) | - | source |
+| [Unk_UserProxyItemData](Class-Atlas---commonfiles-%28T-W%29#unk_userproxyitemdata) | - | CPtred | source |
+| [Unk_UserProxyLabel](Class-Atlas---commonfiles-%28T-W%29#unk_userproxylabel) | 0x20 (pin) | - | source |
+| [Unk_UserProxyPtr](Class-Atlas---commonfiles-%28T-W%29#unk_userproxyptr) | 0x10 (comment) | - | source |
+| [Unk_UserProxyStatsPacket](Class-Atlas---commonfiles-%28T-W%29#unk_userproxystatspacket) | 0x18 (pin) | - | source |
+| [Unk_UserProxySummaryPacket](Class-Atlas---commonfiles-%28T-W%29#unk_userproxysummarypacket) | 0xa8 (pin) | - | source |
+| [Unk_UserProxyTriggerText](Class-Atlas---commonfiles-%28T-W%29#unk_userproxytriggertext) | 0x18 (pin) | - | source |
+| [Unk_V3](Class-Atlas---commonfiles-%28T-W%29#unk_v3) | - | - | source |
+| [Unk_VDtor](Class-Atlas---commonfiles-%28T-W%29#unk_vdtor) | - | - | source |
+| [Unk_Vec3f](Class-Atlas---commonfiles-%28T-W%29#unk_vec3f) | - | - | source |
+| [Unk_VftableEmitTag](Class-Atlas---commonfiles-%28T-W%29#unk_vftableemittag) | - | - | source |
+| [Unk_WcIt](Class-Atlas---commonfiles-%28T-W%29#unk_wcit) | - | - | source |
+| [Unk_WcPtrFn](Class-Atlas---commonfiles-%28T-W%29#unk_wcptrfn) | - | - | source |
+| [Unk_WcPtrPair](Class-Atlas---commonfiles-%28T-W%29#unk_wcptrpair) | - | - | source |
+| [Unk_WcSelf](Class-Atlas---commonfiles-%28T-W%29#unk_wcself) | - | - | source |
+| [Unk_WideMaximum](Class-Atlas---commonfiles-%28T-W%29#unk_widemaximum) | 0x4 (pin) | - | source |
+| [Unk_WideRange](Class-Atlas---commonfiles-%28T-W%29#unk_widerange) | 0x8 (pin) | - | source |
+| [Unk_Z16](Class-Atlas---commonfiles-%28T-W%29#unk_z16) | - | - | source |
+| [Unk_Z16i](Class-Atlas---commonfiles-%28T-W%29#unk_z16i) | - | - | source |
+| [Unk_Z24](Class-Atlas---commonfiles-%28T-W%29#unk_z24) | - | - | source |
+| [UnlimitedEnchantOption](Class-Atlas---commonfiles-%28T-W%29#unlimitedenchantoption) | 0x38 (pin) | CPtred | source |
+| [UnlimitedEnchantTable](Class-Atlas---commonfiles-%28T-W%29#unlimitedenchanttable) | 0x68 (pin) | TSingleton<UnlimitedEnchantTable>, CValidData<UnlimitedEnchantTable> | source |
+| [UserEventContext](Class-Atlas---commonfiles-%28T-W%29#usereventcontext) | - | - | source |
+| [WeddingHallReservationFee](Class-Atlas---commonfiles-%28T-W%29#weddinghallreservationfee) | 0x40 (pin) | CPtred | source |
 
 ## Detail pages
 
 | Detail page | Range | Classes |
 |---|---|---:|
-| [[Class Atlas - commonfiles (0-9-C)]] | 0-9 - C | 196 |
-| [[Class Atlas - commonfiles (C)]] | C - C | 187 |
-| [[Class Atlas - commonfiles (D-G)]] | D - G | 152 |
-| [[Class Atlas - commonfiles (G-T)]] | G - T | 222 |
-| [[Class Atlas - commonfiles (T-W)]] | T - W | 536 |
+| [Class Atlas - commonfiles (0-9-C)](Class-Atlas---commonfiles-%280-9-C%29) | 0-9 - C | 196 |
+| [Class Atlas - commonfiles (C)](Class-Atlas---commonfiles-%28C%29) | C - C | 187 |
+| [Class Atlas - commonfiles (D-G)](Class-Atlas---commonfiles-%28D-G%29) | D - G | 152 |
+| [Class Atlas - commonfiles (G-T)](Class-Atlas---commonfiles-%28G-T%29) | G - T | 222 |
+| [Class Atlas - commonfiles (T-W)](Class-Atlas---commonfiles-%28T-W%29) | T - W | 536 |
 
 ---
-[[Class Atlas]]
+[Class Atlas](Class-Atlas)
 

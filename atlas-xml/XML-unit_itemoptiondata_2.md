@@ -1,6 +1,6 @@
 # XML unit itemoptiondata_2
 
-Back to [[XML Tables Index]].
+Back to [XML Tables Index](XML-Tables-Index).
 
 | | |
 |---|---|

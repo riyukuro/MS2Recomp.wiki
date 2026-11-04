@@ -1,6 +1,6 @@
 # SDK / third-party (RTTI only) (N - S)
 
-[[Class Atlas]] · [[Class Atlas - sdk]] · 184 classes.
+[Class Atlas](Class-Atlas) · [Class Atlas - sdk](Class-Atlas---sdk) · 184 classes.
 
 The vftable tables are the exe RTTI slot tables, one per subobject offset. `In source` is yes when the target VA is an explicit source slot address or the symbol names a virtual declared by the source class. Source virtual declarations are kept on their own table; inherited slots are not repeated.
 
@@ -3753,5 +3753,5 @@ COL `0x14322b538` · cdOffset 0
 | 1 | `0x1402e0ff0` | `std::exception::what` | - |
 
 ---
-[[Class Atlas]] · [[Class Atlas - sdk]]
+[Class Atlas](Class-Atlas) · [Class Atlas - sdk](Class-Atlas---sdk)
 

@@ -1,6 +1,6 @@
 # Client gameplay (src/ms2/client/ms2) (U - U)
 
-[[Class Atlas]] · [[Class Atlas - client-ms2]] · 40 classes.
+[Class Atlas](Class-Atlas) · [Class Atlas - client-ms2](Class-Atlas---client-ms2) · 40 classes.
 
 The vftable tables are the exe RTTI slot tables, one per subobject offset. `In source` is yes when the target VA is an explicit source slot address or the symbol names a virtual declared by the source class. Source virtual declarations are kept on their own table; inherited slots are not repeated.
 
@@ -5313,5 +5313,5 @@ COL `0x143267470` · cdOffset 0
 *Other unit-local views:* `src/ms2/client/ms2/uiservice.cpp:2298`
 
 ---
-[[Class Atlas]] · [[Class Atlas - client-ms2]]
+[Class Atlas](Class-Atlas) · [Class Atlas - client-ms2](Class-Atlas---client-ms2)
 

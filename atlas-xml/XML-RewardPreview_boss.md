@@ -1,6 +1,6 @@
 # XML table `RewardPreview_boss.xml`
 
-Back to [[XML Tables Index]].
+Back to [XML Tables Index](XML-Tables-Index).
 
 | | |
 |---|---|

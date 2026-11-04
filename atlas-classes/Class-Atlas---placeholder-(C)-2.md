@@ -1,6 +1,6 @@
 # Recovered placeholders (src/ms2/placeholder) (C - C)
 
-[[Class Atlas]] · [[Class Atlas - placeholder]] · 152 classes.
+[Class Atlas](Class-Atlas) · [Class Atlas - placeholder](Class-Atlas---placeholder) · 152 classes.
 
 The vftable tables are the exe RTTI slot tables, one per subobject offset. `In source` is yes when the target VA is an explicit source slot address or the symbol names a virtual declared by the source class. Source virtual declarations are kept on their own table; inherited slots are not repeated.
 
@@ -6608,5 +6608,5 @@ Vftable symbol(s): `??_7CNMFDSControlFunc@@6B@`
 *Other unit-local views:* `src/ms2/unnamed/unit_1415f9410.cpp:529`
 
 ---
-[[Class Atlas]] · [[Class Atlas - placeholder]]
+[Class Atlas](Class-Atlas) · [Class Atlas - placeholder](Class-Atlas---placeholder)
 

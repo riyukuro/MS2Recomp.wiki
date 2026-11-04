@@ -1,6 +1,6 @@
 # Shared game data (src/ms2/commonfiles) (D - G)
 
-[[Class Atlas]] · [[Class Atlas - commonfiles]] · 152 classes.
+[Class Atlas](Class-Atlas) · [Class Atlas - commonfiles](Class-Atlas---commonfiles) · 152 classes.
 
 The vftable tables are the exe RTTI slot tables, one per subobject offset. `In source` is yes when the target VA is an explicit source slot address or the symbol names a virtual declared by the source class. Source virtual declarations are kept on their own table; inherited slots are not repeated.
 
@@ -6358,5 +6358,5 @@ COL `0x143233c28` · cdOffset 0
 Vftable symbol(s): `??_7GameEventSaleRemake@@6B@`
 
 ---
-[[Class Atlas]] · [[Class Atlas - commonfiles]]
+[Class Atlas](Class-Atlas) · [Class Atlas - commonfiles](Class-Atlas---commonfiles)
 

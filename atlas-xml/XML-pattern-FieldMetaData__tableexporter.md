@@ -1,6 +1,6 @@
 # XML file pattern `./Data/Xml/Table/{0}/FieldMetaData.xml`
 
-Back to [[XML Tables Index]].
+Back to [XML Tables Index](XML-Tables-Index).
 
 | | |
 |---|---|

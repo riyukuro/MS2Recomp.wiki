@@ -1,6 +1,6 @@
 # XML table `./data/xml/camera/customize.xml`
 
-Back to [[XML Tables Index]].
+Back to [XML Tables Index](XML-Tables-Index).
 
 | | |
 |---|---|
