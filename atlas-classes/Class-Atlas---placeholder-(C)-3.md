@@ -25,7 +25,7 @@ TD `0x143a913b8` · 1 RTTI vftables, 12 slots · flags: rtti-vftables
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMFDSFileDownloadEventReceivedEvent` | - | `virtual ~CNMFDSFileDownloadEventReceivedEvent() = default` |
+| 0 | own | `~CNMFDSFileDownloadEventReceivedEvent` | - | `virtual`<br>`~CNMFDSFileDownloadEventReceivedEvent(`<br>`) = default` |
 
 ### Vftable `0x142f42ef8` · subobject +0x0 · 12 slots
 
@@ -67,7 +67,7 @@ RTTI `CNMFDSGetDownloadDirFunc` · TD `0x143a90250` · 1 RTTI vftables, 9 slots 
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMFDSGetDownloadDirFunc` | - | `virtual ~CNMFDSGetDownloadDirFunc() = default` |
+| 0 | own | `~CNMFDSGetDownloadDirFunc` | - | `virtual ~CNMFDSGetDownloadDirFunc() =`<br>`default` |
 
 ### Vftable `0x142f404b0` · subobject +0x0 · 9 slots
 
@@ -108,7 +108,7 @@ RTTI `CNMFDSSetDownloadDirFunc` · TD `0x143a90280` · 1 RTTI vftables, 9 slots 
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMFDSSetDownloadDirFunc` | - | `virtual ~CNMFDSSetDownloadDirFunc() = default` |
+| 0 | own | `~CNMFDSSetDownloadDirFunc` | - | `virtual ~CNMFDSSetDownloadDirFunc() =`<br>`default` |
 
 ### Vftable `0x142f40520` · subobject +0x0 · 9 slots
 
@@ -406,7 +406,7 @@ RTTI `CNMFindUserRequestInfo` · TD `0x143a8e438` · 1 RTTI vftables, 8 slots ·
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMFindUserRequestInfo` | - | `virtual ~CNMFindUserRequestInfo() = default` |
+| 0 | own | `~CNMFindUserRequestInfo` | - | `virtual ~CNMFindUserRequestInfo() =`<br>`default` |
 
 ### Vftable `0x142f3c490` · subobject +0x0 · 8 slots
 
@@ -492,7 +492,7 @@ TD `0x143a90ee8` · 1 RTTI vftables, 12 slots · flags: rtti-vftables
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMFriendInfoChangedEvent` | - | `virtual ~CNMFriendInfoChangedEvent() = default` |
+| 0 | own | `~CNMFriendInfoChangedEvent` | - | `virtual ~CNMFriendInfoChangedEvent() =`<br>`default` |
 
 ### Vftable `0x142f42268` · subobject +0x0 · 12 slots
 
@@ -571,7 +571,7 @@ RTTI `CNMFUDSGetFileEventFunc` · TD `0x143a901a0` · 1 RTTI vftables, 9 slots �
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMFUDSGetFileEventFunc` | - | `virtual ~CNMFUDSGetFileEventFunc() = default` |
+| 0 | own | `~CNMFUDSGetFileEventFunc` | - | `virtual ~CNMFUDSGetFileEventFunc() =`<br>`default` |
 
 ### Vftable `0x142f40310` · subobject +0x0 · 9 slots
 
@@ -704,7 +704,7 @@ TD `0x143a91378` · 1 RTTI vftables, 12 slots · flags: rtti-vftables
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMFUSFileUploadEventReceivedEvent` | - | `virtual ~CNMFUSFileUploadEventReceivedEvent() = default` |
+| 0 | own | `~CNMFUSFileUploadEventReceivedEvent` | - | `virtual`<br>`~CNMFUSFileUploadEventReceivedEvent(`<br>`) = default` |
 
 ### Vftable `0x142f42e68` · subobject +0x0 · 12 slots
 
@@ -906,7 +906,7 @@ RTTI `CNMGameLogFinalizeFunc` · TD `0x143a909b8` · 1 RTTI vftables, 9 slots ·
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGameLogFinalizeFunc` | - | `virtual ~CNMGameLogFinalizeFunc() = default` |
+| 0 | own | `~CNMGameLogFinalizeFunc` | - | `virtual ~CNMGameLogFinalizeFunc() =`<br>`default` |
 
 ### Vftable `0x142f414e8` · subobject +0x0 · 9 slots
 
@@ -947,7 +947,7 @@ RTTI `CNMGameLogGetSessionIDFunc` · TD `0x143a90a58` · 1 RTTI vftables, 9 slot
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGameLogGetSessionIDFunc` | - | `virtual ~CNMGameLogGetSessionIDFunc() = default` |
+| 0 | own | `~CNMGameLogGetSessionIDFunc` | - | `virtual ~CNMGameLogGetSessionIDFunc()`<br>`= default` |
 
 ### Vftable `0x142f41630` · subobject +0x0 · 9 slots
 
@@ -990,7 +990,7 @@ RTTI `CNMGameLogInitializeFunc` · TD `0x143a90988` · 1 RTTI vftables, 9 slots 
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGameLogInitializeFunc` | - | `virtual ~CNMGameLogInitializeFunc() = default` |
+| 0 | own | `~CNMGameLogInitializeFunc` | - | `virtual ~CNMGameLogInitializeFunc() =`<br>`default` |
 
 ### Vftable `0x142f41478` · subobject +0x0 · 9 slots
 
@@ -1032,7 +1032,7 @@ RTTI `CNMGameLogWriteErrorLogFunc` · TD `0x143a90a20` · 1 RTTI vftables, 9 slo
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGameLogWriteErrorLogFunc` | - | `virtual ~CNMGameLogWriteErrorLogFunc() = default` |
+| 0 | own | `~CNMGameLogWriteErrorLogFunc` | - | `virtual`<br>`~CNMGameLogWriteErrorLogFunc() =`<br>`default` |
 
 ### Vftable `0x142f415c0` · subobject +0x0 · 9 slots
 
@@ -1074,7 +1074,7 @@ RTTI `CNMGameLogWriteStageLogFunc` · TD `0x143a909e8` · 1 RTTI vftables, 9 slo
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGameLogWriteStageLogFunc` | - | `virtual ~CNMGameLogWriteStageLogFunc() = default` |
+| 0 | own | `~CNMGameLogWriteStageLogFunc` | - | `virtual`<br>`~CNMGameLogWriteStageLogFunc() =`<br>`default` |
 
 ### Vftable `0x142f41550` · subobject +0x0 · 9 slots
 
@@ -1325,7 +1325,7 @@ RTTI `CNMGetFindUserResultFunc` · TD `0x143a8fa48` · 1 RTTI vftables, 9 slots 
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGetFindUserResultFunc` | - | `virtual ~CNMGetFindUserResultFunc() = default` |
+| 0 | own | `~CNMGetFindUserResultFunc` | - | `virtual ~CNMGetFindUserResultFunc() =`<br>`default` |
 
 ### Vftable `0x142f3f318` · subobject +0x0 · 9 slots
 
@@ -1456,7 +1456,7 @@ RTTI `CNMGetGameFriendTitleFunc` · TD `0x143a8f8a8` · 1 RTTI vftables, 9 slots
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGetGameFriendTitleFunc` | - | `virtual ~CNMGetGameFriendTitleFunc() = default` |
+| 0 | own | `~CNMGetGameFriendTitleFunc` | - | `virtual ~CNMGetGameFriendTitleFunc() =`<br>`default` |
 | 8 | own | `vfunc_8` | - | `virtual char* vfunc_8()` |
 
 ### Vftable `0x142f3ef70` · subobject +0x0 · 9 slots
@@ -1497,7 +1497,7 @@ RTTI `CNMGetGameFullNameFunc` · TD `0x143a8f848` · 1 RTTI vftables, 9 slots ·
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGetGameFullNameFunc` | - | `virtual ~CNMGetGameFullNameFunc() = default` |
+| 0 | own | `~CNMGetGameFullNameFunc` | - | `virtual ~CNMGetGameFullNameFunc() =`<br>`default` |
 | 8 | own | `vfunc_8` | - | `virtual char* vfunc_8()` |
 
 ### Vftable `0x142f3eea0` · subobject +0x0 · 9 slots
@@ -1580,7 +1580,7 @@ RTTI `CNMGetGameServerListFunc` · TD `0x143a8f818` · 1 RTTI vftables, 9 slots 
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGetGameServerListFunc` | - | `virtual ~CNMGetGameServerListFunc() = default` |
+| 0 | own | `~CNMGetGameServerListFunc` | - | `virtual ~CNMGetGameServerListFunc() =`<br>`default` |
 | 8 | own | `vfunc_8` | - | `virtual char* vfunc_8()` |
 
 ### Vftable `0x142f3ee30` · subobject +0x0 · 9 slots
@@ -1622,7 +1622,7 @@ RTTI `CNMGetGameServerNameFunc` · TD `0x143a8f8d8` · 1 RTTI vftables, 9 slots 
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGetGameServerNameFunc` | - | `virtual ~CNMGetGameServerNameFunc() = default` |
+| 0 | own | `~CNMGetGameServerNameFunc` | - | `virtual ~CNMGetGameServerNameFunc() =`<br>`default` |
 | 8 | own | `vfunc_8` | - | `virtual char* vfunc_8()` |
 
 ### Vftable `0x142f3efe0` · subobject +0x0 · 9 slots
@@ -1663,7 +1663,7 @@ RTTI `CNMGetGameShortNameFunc` · TD `0x143a8f878` · 1 RTTI vftables, 9 slots �
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGetGameShortNameFunc` | - | `virtual ~CNMGetGameShortNameFunc() = default` |
+| 0 | own | `~CNMGetGameShortNameFunc` | - | `virtual ~CNMGetGameShortNameFunc() =`<br>`default` |
 | 8 | own | `vfunc_8` | - | `virtual char* vfunc_8()` |
 
 ### Vftable `0x142f3ef08` · subobject +0x0 · 9 slots
@@ -1788,7 +1788,7 @@ RTTI `CNMGetMyGuildListExFunc` · TD `0x143a8f3f0` · 1 RTTI vftables, 9 slots �
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGetMyGuildListExFunc` | - | `virtual ~CNMGetMyGuildListExFunc() = default` |
+| 0 | own | `~CNMGetMyGuildListExFunc` | - | `virtual ~CNMGetMyGuildListExFunc() =`<br>`default` |
 
 ### Vftable `0x142f3e510` · subobject +0x0 · 9 slots
 
@@ -1877,7 +1877,7 @@ RTTI `CNMGetMyVirtualUserListFunc` · TD `0x143a8ead0` · 1 RTTI vftables, 9 slo
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGetMyVirtualUserListFunc` | - | `virtual ~CNMGetMyVirtualUserListFunc() = default` |
+| 0 | own | `~CNMGetMyVirtualUserListFunc` | - | `virtual`<br>`~CNMGetMyVirtualUserListFunc() =`<br>`default` |
 
 ### Vftable `0x142f3d0b8` · subobject +0x0 · 9 slots
 
@@ -1919,7 +1919,7 @@ RTTI `CNMGetNexonPassportFunc` · TD `0x143a8ee60` · 1 RTTI vftables, 9 slots �
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGetNexonPassportFunc` | - | `virtual ~CNMGetNexonPassportFunc() = default` |
+| 0 | own | `~CNMGetNexonPassportFunc` | - | `virtual ~CNMGetNexonPassportFunc() =`<br>`default` |
 
 ### Vftable `0x142f3d8e0` · subobject +0x0 · 9 slots
 
@@ -1958,7 +1958,7 @@ RTTI `CNMGetNoteBox2Func` · TD `0x143a8f328` · 1 RTTI vftables, 9 slots · fla
 |---|---|---|---|
 | - | `int m_30, m_34,` | `m_38` |  |
 | - | `std::vector<CNMNoteInfo2>` | `m_40` |  |
-| - | `unsigned` | `m_58` | inferred: reply flag stored from ReadU8 at +0x58; no ctor store. |
+| - | `unsigned` | `m_58` | inferred: reply flag stored from ReadU8 at +0x58;<br>no ctor store. |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -2129,7 +2129,7 @@ RTTI `CNMGetRejectedUserListFunc` · TD `0x143a8f358` · 1 RTTI vftables, 9 slot
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGetRejectedUserListFunc` | - | `virtual ~CNMGetRejectedUserListFunc() = default` |
+| 0 | own | `~CNMGetRejectedUserListFunc` | - | `virtual ~CNMGetRejectedUserListFunc()`<br>`= default` |
 
 ### Vftable `0x142f3e3c0` · subobject +0x0 · 9 slots
 
@@ -2170,7 +2170,7 @@ RTTI `CNMGetSecurityCodeCNFunc` · TD `0x143a8ee90` · 1 RTTI vftables, 9 slots 
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGetSecurityCodeCNFunc` | - | `virtual ~CNMGetSecurityCodeCNFunc() = default` |
+| 0 | own | `~CNMGetSecurityCodeCNFunc` | - | `virtual ~CNMGetSecurityCodeCNFunc() =`<br>`default` |
 
 ### Vftable `0x142f3d948` · subobject +0x0 · 9 slots
 
@@ -2211,7 +2211,7 @@ RTTI `CNMGetSecurityQuestionFunc` · TD `0x143a8eec0` · 1 RTTI vftables, 9 slot
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGetSecurityQuestionFunc` | - | `virtual ~CNMGetSecurityQuestionFunc() = default` |
+| 0 | own | `~CNMGetSecurityQuestionFunc` | - | `virtual ~CNMGetSecurityQuestionFunc()`<br>`= default` |
 
 ### Vftable `0x142f3d9b8` · subobject +0x0 · 9 slots
 
@@ -2295,7 +2295,7 @@ RTTI `CNMGetSessionValueFunc` · TD `0x143a8f960` · 1 RTTI vftables, 9 slots ·
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGetSessionValueFunc` | `0x1415edf70` | `virtual ~CNMGetSessionValueFunc() = default` |
+| 0 | own | `~CNMGetSessionValueFunc` | `0x1415edf70` | `virtual ~CNMGetSessionValueFunc() =`<br>`default` |
 | 8 | own | `vfunc_8` | - | `virtual char* vfunc_8()` |
 
 ### Vftable `0x142f3f118` · subobject +0x0 · 9 slots
@@ -2337,7 +2337,7 @@ RTTI `CNMGetSupportGameListFunc` · TD `0x143a8f7e8` · 1 RTTI vftables, 9 slots
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGetSupportGameListFunc` | `0x1415edf90` | `virtual ~CNMGetSupportGameListFunc() = default` |
+| 0 | own | `~CNMGetSupportGameListFunc` | `0x1415edf90` | `virtual`<br>`~CNMGetSupportGameListFunc() =`<br>`default` |
 | 8 | own | `vfunc_8` | - | `virtual char* vfunc_8()` |
 
 ### Vftable `0x142f3edc0` · subobject +0x0 · 9 slots
@@ -2483,7 +2483,7 @@ RTTI `CNMGetUserDataListFunc` · TD `0x143a8eb90` · 1 RTTI vftables, 9 slots ·
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGetUserDataListFunc` | - | `virtual ~CNMGetUserDataListFunc() = default` |
+| 0 | own | `~CNMGetUserDataListFunc` | - | `virtual ~CNMGetUserDataListFunc() =`<br>`default` |
 
 ### Vftable `0x142f3d268` · subobject +0x0 · 9 slots
 
@@ -2566,7 +2566,7 @@ RTTI `CNMGSGetInviteCandidateListFunc` · TD `0x143a900d8` · 1 RTTI vftables, 9
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGSGetInviteCandidateListFunc` | - | `virtual ~CNMGSGetInviteCandidateListFunc() = default` |
+| 0 | own | `~CNMGSGetInviteCandidateListFunc` | - | `virtual`<br>`~CNMGSGetInviteCandidateListFunc(`<br>`) = default` |
 
 ### Vftable `0x142f40160` · subobject +0x0 · 9 slots
 
@@ -2607,7 +2607,7 @@ RTTI `CNMGSGetMemberListFunc` · TD `0x143a900a8` · 1 RTTI vftables, 9 slots ·
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGSGetMemberListFunc` | - | `virtual ~CNMGSGetMemberListFunc() = default` |
+| 0 | own | `~CNMGSGetMemberListFunc` | - | `virtual ~CNMGSGetMemberListFunc() =`<br>`default` |
 
 ### Vftable `0x142f400f8` · subobject +0x0 · 9 slots
 
@@ -2649,7 +2649,7 @@ RTTI `CNMGSGetSessionInfoFunc` · TD `0x143a90040` · 1 RTTI vftables, 9 slots �
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGSGetSessionInfoFunc` | - | `virtual ~CNMGSGetSessionInfoFunc() = default` |
+| 0 | own | `~CNMGSGetSessionInfoFunc` | - | `virtual ~CNMGSGetSessionInfoFunc() =`<br>`default` |
 
 ### Vftable `0x142f40020` · subobject +0x0 · 9 slots
 
@@ -2696,7 +2696,7 @@ TD `0x143a912d8` · 1 RTTI vftables, 12 slots · flags: rtti-vftables
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGSInviteRejectedEvent` | - | `virtual ~CNMGSInviteRejectedEvent() = default` |
+| 0 | own | `~CNMGSInviteRejectedEvent` | - | `virtual ~CNMGSInviteRejectedEvent() =`<br>`default` |
 
 ### Vftable `0x142f42cd0` · subobject +0x0 · 12 slots
 
@@ -2829,7 +2829,7 @@ TD `0x143a91270` · 1 RTTI vftables, 12 slots · flags: rtti-vftables
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGSMemberInfoChangedEvent` | - | `virtual ~CNMGSMemberInfoChangedEvent() = default` |
+| 0 | own | `~CNMGSMemberInfoChangedEvent` | - | `virtual`<br>`~CNMGSMemberInfoChangedEvent() =`<br>`default` |
 
 ### Vftable `0x142f42bc8` · subobject +0x0 · 12 slots
 
@@ -2873,7 +2873,7 @@ TD `0x143a91240` · 1 RTTI vftables, 12 slots · flags: rtti-vftables
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGSMemberLeavedEvent` | - | `virtual ~CNMGSMemberLeavedEvent() = default` |
+| 0 | own | `~CNMGSMemberLeavedEvent` | - | `virtual ~CNMGSMemberLeavedEvent() =`<br>`default` |
 
 ### Vftable `0x142f42b48` · subobject +0x0 · 12 slots
 
@@ -2917,7 +2917,7 @@ TD `0x143a91210` · 1 RTTI vftables, 12 slots · flags: rtti-vftables
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGSNewMemberJoinedEvent` | - | `virtual ~CNMGSNewMemberJoinedEvent() = default` |
+| 0 | own | `~CNMGSNewMemberJoinedEvent` | - | `virtual ~CNMGSNewMemberJoinedEvent() =`<br>`default` |
 
 ### Vftable `0x142f42ac0` · subobject +0x0 · 12 slots
 
@@ -2960,7 +2960,7 @@ RTTI `CNMGSRegisterCallbackFunc` · TD `0x143a8ffe0` · 1 RTTI vftables, 9 slots
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGSRegisterCallbackFunc` | - | `virtual ~CNMGSRegisterCallbackFunc() = default` |
+| 0 | own | `~CNMGSRegisterCallbackFunc` | - | `virtual ~CNMGSRegisterCallbackFunc() =`<br>`default` |
 
 ### Vftable `0x142f3ff48` · subobject +0x0 · 9 slots
 
@@ -3003,7 +3003,7 @@ TD `0x143a911a8` · 1 RTTI vftables, 12 slots · flags: rtti-vftables
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGSSessionClosedEvent` | - | `virtual ~CNMGSSessionClosedEvent() = default` |
+| 0 | own | `~CNMGSSessionClosedEvent` | - | `virtual ~CNMGSSessionClosedEvent() =`<br>`default` |
 
 ### Vftable `0x142f429b8` · subobject +0x0 · 12 slots
 
@@ -3050,7 +3050,7 @@ TD `0x143a91110` · 1 RTTI vftables, 12 slots · flags: rtti-vftables
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGSSessionCreatedEvent` | - | `virtual ~CNMGSSessionCreatedEvent() = default` |
+| 0 | own | `~CNMGSSessionCreatedEvent` | - | `virtual ~CNMGSSessionCreatedEvent() =`<br>`default` |
 
 ### Vftable `0x142f42828` · subobject +0x0 · 12 slots
 
@@ -3097,7 +3097,7 @@ TD `0x143a91140` · 1 RTTI vftables, 12 slots · flags: rtti-vftables
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGSSessionEstablishedEvent` | - | `virtual ~CNMGSSessionEstablishedEvent() = default` |
+| 0 | own | `~CNMGSSessionEstablishedEvent` | - | `virtual`<br>`~CNMGSSessionEstablishedEvent() =`<br>`default` |
 
 ### Vftable `0x142f428b0` · subobject +0x0 · 12 slots
 
@@ -3141,7 +3141,7 @@ TD `0x143a91178` · 1 RTTI vftables, 12 slots · flags: rtti-vftables
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGSSessionFailedEvent` | - | `virtual ~CNMGSSessionFailedEvent() = default` |
+| 0 | own | `~CNMGSSessionFailedEvent` | - | `virtual ~CNMGSSessionFailedEvent() =`<br>`default` |
 
 ### Vftable `0x142f42938` · subobject +0x0 · 12 slots
 
@@ -3185,7 +3185,7 @@ TD `0x143a911d8` · 1 RTTI vftables, 12 slots · flags: rtti-vftables
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGSSessionInfoChangedEvent` | - | `virtual ~CNMGSSessionInfoChangedEvent() = default` |
+| 0 | own | `~CNMGSSessionInfoChangedEvent` | - | `virtual`<br>`~CNMGSSessionInfoChangedEvent() =`<br>`default` |
 
 ### Vftable `0x142f42a38` · subobject +0x0 · 12 slots
 
@@ -3275,7 +3275,7 @@ RTTI `CNMGSSetServingProcessIDFunc` · TD `0x143a90070` · 1 RTTI vftables, 9 sl
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGSSetServingProcessIDFunc` | - | `virtual ~CNMGSSetServingProcessIDFunc() = default` |
+| 0 | own | `~CNMGSSetServingProcessIDFunc` | - | `virtual`<br>`~CNMGSSetServingProcessIDFunc() =`<br>`default` |
 
 ### Vftable `0x142f40088` · subobject +0x0 · 9 slots
 
@@ -3361,7 +3361,7 @@ RTTI `CNMGuildChatMessageEvent` · TD `0x143a90d10` · 1 RTTI vftables, 12 slots
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGuildChatMessageEvent` | - | `virtual ~CNMGuildChatMessageEvent() = default` |
+| 0 | own | `~CNMGuildChatMessageEvent` | - | `virtual ~CNMGuildChatMessageEvent() =`<br>`default` |
 
 ### Vftable `0x142f41da0` · subobject +0x0 · 12 slots
 
@@ -3531,7 +3531,7 @@ RTTI `CNMGuildMemberLevelInfo` · TD `0x143a8e6c0` · 1 RTTI vftables, 8 slots �
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGuildMemberLevelInfo` | `0x1415ee0f0` | `virtual ~CNMGuildMemberLevelInfo() = default` |
+| 0 | own | `~CNMGuildMemberLevelInfo` | `0x1415ee0f0` | `virtual ~CNMGuildMemberLevelInfo() =`<br>`default` |
 
 ### Vftable `0x142f3c760` · subobject +0x0 · 8 slots
 
@@ -3609,7 +3609,7 @@ RTTI `CNMGuildOnlineInfoEvent` · TD `0x143a90ce0` · 1 RTTI vftables, 12 slots 
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGuildOnlineInfoEvent` | - | `virtual ~CNMGuildOnlineInfoEvent() = default` |
+| 0 | own | `~CNMGuildOnlineInfoEvent` | - | `virtual ~CNMGuildOnlineInfoEvent() =`<br>`default` |
 
 ### Vftable `0x142f41d20` · subobject +0x0 · 12 slots
 
@@ -3658,7 +3658,7 @@ RTTI `CNMGuildOnlineInfoEx` · TD `0x143a8e578` · 1 RTTI vftables, 8 slots · f
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGuildOnlineInfoEx` | `0x1415ee170` | `virtual ~CNMGuildOnlineInfoEx() = default` |
+| 0 | own | `~CNMGuildOnlineInfoEx` | `0x1415ee170` | `virtual ~CNMGuildOnlineInfoEx() =`<br>`default` |
 
 ### Vftable `0x142f3c568` · subobject +0x0 · 8 slots
 
@@ -3696,7 +3696,7 @@ RTTI `CNMGuildOnlineInfoExEvent` · TD `0x143a90e48` · 1 RTTI vftables, 12 slot
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMGuildOnlineInfoExEvent` | - | `virtual ~CNMGuildOnlineInfoExEvent() = default` |
+| 0 | own | `~CNMGuildOnlineInfoExEvent` | - | `virtual ~CNMGuildOnlineInfoExEvent() =`<br>`default` |
 
 ### Vftable `0x142f420c8` · subobject +0x0 · 12 slots
 
@@ -3792,7 +3792,7 @@ RTTI `CNMInviteVirtualUserEvent` · TD `0x143a90c88` · 1 RTTI vftables, 12 slot
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMInviteVirtualUserEvent` | - | `virtual ~CNMInviteVirtualUserEvent() = default` |
+| 0 | own | `~CNMInviteVirtualUserEvent` | - | `virtual ~CNMInviteVirtualUserEvent() =`<br>`default` |
 
 ### Vftable `0x142f41c18` · subobject +0x0 · 12 slots
 
@@ -3837,7 +3837,7 @@ RTTI `CNMIsNGMInstalledFunc` · TD `0x143a8f5b8` · 1 RTTI vftables, 9 slots · 
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMIsNGMInstalledFunc` | `0x1415ee210` | `virtual ~CNMIsNGMInstalledFunc() = default` |
+| 0 | own | `~CNMIsNGMInstalledFunc` | `0x1415ee210` | `virtual ~CNMIsNGMInstalledFunc() =`<br>`default` |
 | 8 | own | `vfunc_8` | - | `virtual char* vfunc_8()` |
 
 ### Vftable `0x142f3e8e8` · subobject +0x0 · 9 slots
@@ -3936,7 +3936,7 @@ RTTI `CNMJoinToChatRoomExFunc` · TD `0x143a8fd18` · 1 RTTI vftables, 9 slots �
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMJoinToChatRoomExFunc` | - | `virtual ~CNMJoinToChatRoomExFunc() = default` |
+| 0 | own | `~CNMJoinToChatRoomExFunc` | - | `virtual ~CNMJoinToChatRoomExFunc() =`<br>`default` |
 
 ### Vftable `0x142f3f920` · subobject +0x0 · 9 slots
 
@@ -4077,7 +4077,7 @@ RTTI `CNMLoginAuthSecurityCNFunc` · TD `0x143a90498` · 1 RTTI vftables, 9 slot
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMLoginAuthSecurityCNFunc` | - | `virtual ~CNMLoginAuthSecurityCNFunc() = default` |
+| 0 | own | `~CNMLoginAuthSecurityCNFunc` | - | `virtual ~CNMLoginAuthSecurityCNFunc()`<br>`= default` |
 
 ### Vftable `0x142f409b8` · subobject +0x0 · 9 slots
 
@@ -4163,7 +4163,7 @@ RTTI `CNMLoginNexonPassportFunc` · TD `0x143a903e0` · 1 RTTI vftables, 9 slots
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMLoginNexonPassportFunc` | - | `virtual ~CNMLoginNexonPassportFunc() = default` |
+| 0 | own | `~CNMLoginNexonPassportFunc` | - | `virtual ~CNMLoginNexonPassportFunc() =`<br>`default` |
 
 ### Vftable `0x142f40810` · subobject +0x0 · 9 slots
 
@@ -4335,7 +4335,7 @@ RTTI `CNMLogoutMessengerFunc` · TD `0x143a90440` · 1 RTTI vftables, 9 slots ·
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMLogoutMessengerFunc` | - | `virtual ~CNMLogoutMessengerFunc() = default` |
+| 0 | own | `~CNMLogoutMessengerFunc` | - | `virtual ~CNMLogoutMessengerFunc() =`<br>`default` |
 
 ### Vftable `0x142f408e8` · subobject +0x0 · 9 slots
 
@@ -4564,7 +4564,7 @@ RTTI `CNMMessengerReplyEvent` · TD `0x143a90ab0` · 1 RTTI vftables, 12 slots �
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMMessengerReplyEvent` | - | `virtual ~CNMMessengerReplyEvent() = default` |
+| 0 | own | `~CNMMessengerReplyEvent` | - | `virtual ~CNMMessengerReplyEvent() =`<br>`default` |
 
 ### Vftable `0x142f41718` · subobject +0x0 · 12 slots
 
@@ -4654,7 +4654,7 @@ RTTI `CNMMonitorGuildOnlineInfoExFunc` · TD `0x143a8f458` · 1 RTTI vftables, 9
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMMonitorGuildOnlineInfoExFunc` | - | `virtual ~CNMMonitorGuildOnlineInfoExFunc() = default` |
+| 0 | own | `~CNMMonitorGuildOnlineInfoExFunc` | - | `virtual`<br>`~CNMMonitorGuildOnlineInfoExFunc(`<br>`) = default` |
 
 ### Vftable `0x142f3e5e8` · subobject +0x0 · 9 slots
 
@@ -4698,7 +4698,7 @@ RTTI `CNMMonitorGuildOnlineInfoFunc` · TD `0x143a8f420` · 1 RTTI vftables, 9 s
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMMonitorGuildOnlineInfoFunc` | - | `virtual ~CNMMonitorGuildOnlineInfoFunc() = default` |
+| 0 | own | `~CNMMonitorGuildOnlineInfoFunc` | - | `virtual`<br>`~CNMMonitorGuildOnlineInfoFunc() =`<br>`default` |
 
 ### Vftable `0x142f3e578` · subobject +0x0 · 9 slots
 
@@ -4743,7 +4743,7 @@ RTTI `CNMMoveFriendCategoryFunc` · TD `0x143a8f110` · 1 RTTI vftables, 9 slots
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMMoveFriendCategoryFunc` | - | `virtual ~CNMMoveFriendCategoryFunc() = default` |
+| 0 | own | `~CNMMoveFriendCategoryFunc` | - | `virtual ~CNMMoveFriendCategoryFunc() =`<br>`default` |
 
 ### Vftable `0x142f3deb8` · subobject +0x0 · 9 slots
 
@@ -4785,7 +4785,7 @@ RTTI `CNMMsgConnectionClosedEvent` · TD `0x143a90ae0` · 1 RTTI vftables, 12 sl
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMMsgConnectionClosedEvent` | - | `virtual ~CNMMsgConnectionClosedEvent() = default` |
+| 0 | own | `~CNMMsgConnectionClosedEvent` | - | `virtual`<br>`~CNMMsgConnectionClosedEvent() =`<br>`default` |
 
 ### Vftable `0x142f41798` · subobject +0x0 · 12 slots
 
@@ -5044,7 +5044,7 @@ RTTI `CNMNoteInstantMsgEvent` · TD `0x143a90bf8` · 1 RTTI vftables, 12 slots �
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMNoteInstantMsgEvent` | - | `virtual ~CNMNoteInstantMsgEvent() = default` |
+| 0 | own | `~CNMNoteInstantMsgEvent` | - | `virtual ~CNMNoteInstantMsgEvent() =`<br>`default` |
 
 ### Vftable `0x142f41a98` · subobject +0x0 · 12 slots
 
@@ -5126,7 +5126,7 @@ RTTI `CNMOpenGameSummaryFunc` · TD `0x143a8f9c0` · 1 RTTI vftables, 9 slots ·
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMOpenGameSummaryFunc` | - | `virtual ~CNMOpenGameSummaryFunc() = default` |
+| 0 | own | `~CNMOpenGameSummaryFunc` | - | `virtual ~CNMOpenGameSummaryFunc() =`<br>`default` |
 
 ### Vftable `0x142f3f1e8` · subobject +0x0 · 9 slots
 
@@ -5297,7 +5297,7 @@ RTTI `CNMRealFriendInfoChangedEvent` · TD `0x143a90e78` · 1 RTTI vftables, 12 
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMRealFriendInfoChangedEvent` | - | `virtual ~CNMRealFriendInfoChangedEvent() = default` |
+| 0 | own | `~CNMRealFriendInfoChangedEvent` | - | `virtual`<br>`~CNMRealFriendInfoChangedEvent() =`<br>`default` |
 
 ### Vftable `0x142f42150` · subobject +0x0 · 12 slots
 
@@ -5440,7 +5440,7 @@ RTTI `CNMRefreshMessageEvent` · TD `0x143a90c28` · 1 RTTI vftables, 12 slots �
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMRefreshMessageEvent` | - | `virtual ~CNMRefreshMessageEvent() = default` |
+| 0 | own | `~CNMRefreshMessageEvent` | - | `virtual ~CNMRefreshMessageEvent() =`<br>`default` |
 
 ### Vftable `0x142f41b18` · subobject +0x0 · 12 slots
 
@@ -5486,7 +5486,7 @@ RTTI `CNMRegisterCallbackFunc` · TD `0x143a8e8e0` · 1 RTTI vftables, 9 slots �
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMRegisterCallbackFunc` | - | `virtual ~CNMRegisterCallbackFunc() = default` |
+| 0 | own | `~CNMRegisterCallbackFunc` | - | `virtual ~CNMRegisterCallbackFunc() =`<br>`default` |
 
 ### Vftable `0x142f3cc80` · subobject +0x0 · 9 slots
 
@@ -5561,7 +5561,7 @@ RTTI `CNMRejectedUserListChangedEvent` · TD `0x143a90d70` · 1 RTTI vftables, 1
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMRejectedUserListChangedEvent` | - | `virtual ~CNMRejectedUserListChangedEvent() = default` |
+| 0 | own | `~CNMRejectedUserListChangedEvent` | - | `virtual`<br>`~CNMRejectedUserListChangedEvent(`<br>`) = default` |
 
 ### Vftable `0x142f41ea8` · subobject +0x0 · 12 slots
 
@@ -5605,7 +5605,7 @@ RTTI `CNMRemoveMyVirtualUserFunc` · TD `0x143a90378` · 1 RTTI vftables, 9 slot
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMRemoveMyVirtualUserFunc` | - | `virtual ~CNMRemoveMyVirtualUserFunc() = default` |
+| 0 | own | `~CNMRemoveMyVirtualUserFunc` | - | `virtual ~CNMRemoveMyVirtualUserFunc()`<br>`= default` |
 
 ### Vftable `0x142f40738` · subobject +0x0 · 9 slots
 
@@ -5646,7 +5646,7 @@ RTTI `CNMRemoveRejectedUserFunc` · TD `0x143a8f3c0` · 1 RTTI vftables, 9 slots
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMRemoveRejectedUserFunc` | - | `virtual ~CNMRemoveRejectedUserFunc() = default` |
+| 0 | own | `~CNMRemoveRejectedUserFunc` | - | `virtual ~CNMRemoveRejectedUserFunc() =`<br>`default` |
 
 ### Vftable `0x142f3e4a0` · subobject +0x0 · 9 slots
 
@@ -5689,7 +5689,7 @@ RTTI `CNMReplySessionRequestFunc` · TD `0x143a8fc50` · 1 RTTI vftables, 9 slot
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMReplySessionRequestFunc` | - | `virtual ~CNMReplySessionRequestFunc() = default` |
+| 0 | own | `~CNMReplySessionRequestFunc` | - | `virtual ~CNMReplySessionRequestFunc()`<br>`= default` |
 
 ### Vftable `0x142f3f778` · subobject +0x0 · 9 slots
 
@@ -5780,7 +5780,7 @@ RTTI `CNMRequestChatSessionExFunc` · TD `0x143a8fb78` · 1 RTTI vftables, 9 slo
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMRequestChatSessionExFunc` | - | `virtual ~CNMRequestChatSessionExFunc() = default` |
+| 0 | own | `~CNMRequestChatSessionExFunc` | - | `virtual`<br>`~CNMRequestChatSessionExFunc() =`<br>`default` |
 
 ### Vftable `0x142f3f5a8` · subobject +0x0 · 9 slots
 
@@ -5827,7 +5827,7 @@ RTTI `CNMRequestChatSessionFunc` · TD `0x143a8faa8` · 1 RTTI vftables, 9 slots
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMRequestChatSessionFunc` | - | `virtual ~CNMRequestChatSessionFunc() = default` |
+| 0 | own | `~CNMRequestChatSessionFunc` | - | `virtual ~CNMRequestChatSessionFunc() =`<br>`default` |
 
 ### Vftable `0x142f3f3f0` · subobject +0x0 · 9 slots
 
@@ -5871,7 +5871,7 @@ RTTI `CNMRequestFileUploadSessionExFunc` · TD `0x143a8fbe8` · 1 RTTI vftables,
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMRequestFileUploadSessionExFunc` | - | `virtual ~CNMRequestFileUploadSessionExFunc() = default` |
+| 0 | own | `~CNMRequestFileUploadSessionExFunc` | - | `virtual`<br>`~CNMRequestFileUploadSessionExFunc(`<br>`) = default` |
 
 ### Vftable `0x142f3f690` · subobject +0x0 · 9 slots
 
@@ -5915,7 +5915,7 @@ RTTI `CNMRequestFileUploadSessionFunc` · TD `0x143a8fb10` · 1 RTTI vftables, 9
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMRequestFileUploadSessionFunc` | - | `virtual ~CNMRequestFileUploadSessionFunc() = default` |
+| 0 | own | `~CNMRequestFileUploadSessionFunc` | - | `virtual`<br>`~CNMRequestFileUploadSessionFunc(`<br>`) = default` |
 
 ### Vftable `0x142f3f4d0` · subobject +0x0 · 9 slots
 
@@ -5958,7 +5958,7 @@ RTTI `CNMRequestMultiChatSessionExFunc` · TD `0x143a8fbb0` · 1 RTTI vftables, 
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMRequestMultiChatSessionExFunc` | - | `virtual ~CNMRequestMultiChatSessionExFunc() = default` |
+| 0 | own | `~CNMRequestMultiChatSessionExFunc` | - | `virtual`<br>`~CNMRequestMultiChatSessionExFunc(`<br>`) = default` |
 
 ### Vftable `0x142f3f618` · subobject +0x0 · 9 slots
 
@@ -6001,7 +6001,7 @@ RTTI `CNMRequestMultiChatSessionFunc` · TD `0x143a8fad8` · 1 RTTI vftables, 9 
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMRequestMultiChatSessionFunc` | - | `virtual ~CNMRequestMultiChatSessionFunc() = default` |
+| 0 | own | `~CNMRequestMultiChatSessionFunc` | - | `virtual`<br>`~CNMRequestMultiChatSessionFunc()`<br>`= default` |
 
 ### Vftable `0x142f3f460` · subobject +0x0 · 9 slots
 
@@ -6052,7 +6052,7 @@ RTTI `CNMRequestNewFriendData` · TD `0x143a8e768` · 1 RTTI vftables, 8 slots �
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMRequestNewFriendData` | - | `virtual ~CNMRequestNewFriendData() = default` |
+| 0 | own | `~CNMRequestNewFriendData` | - | `virtual ~CNMRequestNewFriendData() =`<br>`default` |
 
 ### Vftable `0x142f3c880` · subobject +0x0 · 8 slots
 
@@ -6090,7 +6090,7 @@ RTTI `CNMRequestNewFriendEvent` · TD `0x143a90b68` · 1 RTTI vftables, 12 slots
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMRequestNewFriendEvent` | - | `virtual ~CNMRequestNewFriendEvent() = default` |
+| 0 | own | `~CNMRequestNewFriendEvent` | - | `virtual ~CNMRequestNewFriendEvent() =`<br>`default` |
 
 ### Vftable `0x142f41910` · subobject +0x0 · 12 slots
 
@@ -6134,7 +6134,7 @@ RTTI `CNMRequestNewFriendFunc` · TD `0x143a8efb0` · 1 RTTI vftables, 9 slots �
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMRequestNewFriendFunc` | - | `virtual ~CNMRequestNewFriendFunc() = default` |
+| 0 | own | `~CNMRequestNewFriendFunc` | - | `virtual ~CNMRequestNewFriendFunc() =`<br>`default` |
 
 ### Vftable `0x142f3dbc8` · subobject +0x0 · 9 slots
 
@@ -6249,7 +6249,7 @@ RTTI `CNMRequestSessionToOtherFunc` · TD `0x143a8fd48` · 1 RTTI vftables, 9 sl
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | - | `unsigned int m_30, m_34,` | `m_38` |  |
-| - | `NMKey64` | `m_3c` | inferred: single qword assignment at 0x14159b8df; 4-byte alignment preserves +0x3c. |
+| - | `NMKey64` | `m_3c` | inferred: single qword assignment at<br>0x14159b8df; 4-byte alignment preserves<br>+0x3c. |
 | - | `char` | `m_44[0x40]` |  |
 | - | `unsigned int` | `m_84` |  |
 | +0x88 | `std::vector<CNMFilePath>` | `m_files` | (exe serializer decodes CNMFilePath records) |
@@ -6257,7 +6257,7 @@ RTTI `CNMRequestSessionToOtherFunc` · TD `0x143a8fd48` · 1 RTTI vftables, 9 sl
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMRequestSessionToOtherFunc` | - | `virtual ~CNMRequestSessionToOtherFunc() = default` |
+| 0 | own | `~CNMRequestSessionToOtherFunc` | - | `virtual`<br>`~CNMRequestSessionToOtherFunc() =`<br>`default` |
 
 ### Vftable `0x142f3f988` · subobject +0x0 · 9 slots
 
@@ -6306,7 +6306,7 @@ RTTI `CNMRequestWBSessionExFunc` · TD `0x143a8fc20` · 1 RTTI vftables, 9 slots
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMRequestWBSessionExFunc` | - | `virtual ~CNMRequestWBSessionExFunc() = default` |
+| 0 | own | `~CNMRequestWBSessionExFunc` | - | `virtual ~CNMRequestWBSessionExFunc() =`<br>`default` |
 
 ### Vftable `0x142f3f708` · subobject +0x0 · 9 slots
 
@@ -6353,7 +6353,7 @@ RTTI `CNMRequestWBSessionFunc` · TD `0x143a8fb48` · 1 RTTI vftables, 9 slots �
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMRequestWBSessionFunc` | - | `virtual ~CNMRequestWBSessionFunc() = default` |
+| 0 | own | `~CNMRequestWBSessionFunc` | - | `virtual ~CNMRequestWBSessionFunc() =`<br>`default` |
 
 ### Vftable `0x142f3f540` · subobject +0x0 · 9 slots
 
@@ -6439,7 +6439,7 @@ RTTI `CNMRestrictedWordsFunc` · TD `0x143a8f5e8` · 1 RTTI vftables, 9 slots ·
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMRestrictedWordsFunc` | - | `virtual ~CNMRestrictedWordsFunc() = default` |
+| 0 | own | `~CNMRestrictedWordsFunc` | - | `virtual ~CNMRestrictedWordsFunc() =`<br>`default` |
 
 ### Vftable `0x142f3e950` · subobject +0x0 · 9 slots
 
@@ -6529,7 +6529,7 @@ RTTI `CNMSendAccuseNoteMsgFunc` · TD `0x143a8f298` · 1 RTTI vftables, 9 slots 
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMSendAccuseNoteMsgFunc` | - | `virtual ~CNMSendAccuseNoteMsgFunc() = default` |
+| 0 | own | `~CNMSendAccuseNoteMsgFunc` | - | `virtual ~CNMSendAccuseNoteMsgFunc() =`<br>`default` |
 
 ### Vftable `0x142f3e218` · subobject +0x0 · 9 slots
 
@@ -6696,7 +6696,7 @@ RTTI `CNMSendRefreshMessageFunc` · TD `0x143a8eb38` · 1 RTTI vftables, 9 slots
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CNMSendRefreshMessageFunc` | - | `virtual ~CNMSendRefreshMessageFunc() = default` |
+| 0 | own | `~CNMSendRefreshMessageFunc` | - | `virtual ~CNMSendRefreshMessageFunc() =`<br>`default` |
 
 ### Vftable `0x142f3d190` · subobject +0x0 · 9 slots
 

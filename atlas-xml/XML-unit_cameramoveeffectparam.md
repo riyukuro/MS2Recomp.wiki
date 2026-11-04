@@ -27,8 +27,8 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `applyNodeTransform` | `bool` | `m_bApplyNodeTransform` |  |  | `vfunc_1` 0x140afe8f0 | 74 |
-| `parentNode` | `CString` | `m_strParentNode` |  |  | `vfunc_1` 0x140afe8f0 | 75 |
+| `applyNodeTransform` | `bool` | `m_bApplyNodeTransform` |  |  | `vfunc_1`<br>0x140afe8f0 | 74 |
+| `parentNode` | `CString` | `m_strParentNode` |  |  | `vfunc_1`<br>0x140afe8f0 | 75 |
 
 ## Element `update`
 

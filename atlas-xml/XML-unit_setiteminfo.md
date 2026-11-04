@@ -14,7 +14,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `int` | `m_nId` |  |  | `Load` 0x1407ad2f0 | 42 |
-| `showEffectIfItsSetItemMotion` | `bool` | `m_bShowEffect` |  |  | `Load` 0x1407ad2f0 | 43 |
-| `isDisableTooltip` | `bool` | `m_bDisableTooltip` |  |  | `Load` 0x1407ad2f0 | 44 |
-| `itemIDs` | `ATL::CAtlArray<MS2Ptr<CItem> >` | `m_items` |  |  | `Load` 0x1407ad2f0 | 45 |
+| `id` | `int` | `m_nId` |  |  | `Load`<br>0x1407ad2f0 | 42 |
+| `showEffectIfItsSetItemMotion` | `bool` | `m_bShowEffect` |  |  | `Load`<br>0x1407ad2f0 | 43 |
+| `isDisableTooltip` | `bool` | `m_bDisableTooltip` |  |  | `Load`<br>0x1407ad2f0 | 44 |
+| `itemIDs` | `ATL::CAtlArray<`<br>`MS2Ptr<CItem> >` | `m_items` |  |  | `Load`<br>0x1407ad2f0 | 45 |

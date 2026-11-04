@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `blackMarketSearchableItemID.xml` |
 | Source unit | `src/ms2/commonfiles/itemdatatable.cpp` |
-| Loader | `LoadBlackMarketSearchable` (0x140557050) in `src/ms2/commonfiles/itemdatatable.cpp` |
+| Loader | `LoadBlackMarketSearchable` (0x140557050) in `src/ms2/commonfiles/`<br>`itemdatatable.cpp` |
 | Category | common |
 | Attributes | 5 (0 partial) |
 
@@ -35,4 +35,4 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `unsigned int` | `nId` |  |  | `LoadBlackMarketSearchable` 0x140557050 | 514 |
+| `id` | `unsigned int` | `nId` |  |  | `LoadBlackMarketSearchable`<br>0x140557050 | 514 |

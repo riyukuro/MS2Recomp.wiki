@@ -14,11 +14,11 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `level` | `unsigned short` | `m_nLevel` |  |  | `Load` 0x140829150 | 48 |
-| `hitCount` | `unsigned` | `m_nHitCount` |  |  | `Load` 0x140829150 | 49 |
-| `multiplyDamageRate` | `unsigned` | `m_nMultiplyDamageRate` |  |  | `Load` 0x140829150 | 50 |
-| `maxAccDamageRate` | `unsigned` | `m_nMaxAccDamageRate` |  |  | `Load` 0x140829150 | 51 |
-| `stanceAdditionalID` | `unsigned` | `m_nStanceAdditionalID` |  |  | `Load` 0x140829330 | 79 |
-| `hitCountAdditinoalID` | `unsigned` | `m_nHitCountAdditionalID` |  |  | `Load` 0x140829330 | 80 |
-| `damageSkillIDs` | `std::set<unsigned>` | `m_damageSkillIDs` |  |  | `Load` 0x140829330 | 81 |
-| `finishStanceSkillIDs` | `std::set<unsigned>` | `m_finishStanceSkillIDs` |  |  | `Load` 0x140829330 | 82 |
+| `level` | `unsigned short` | `m_nLevel` |  |  | `Load`<br>0x140829150 | 48 |
+| `hitCount` | `unsigned` | `m_nHitCount` |  |  | `Load`<br>0x140829150 | 49 |
+| `multiplyDamageRate` | `unsigned` | `m_nMultiplyDamageRate` |  |  | `Load`<br>0x140829150 | 50 |
+| `maxAccDamageRate` | `unsigned` | `m_nMaxAccDamageRate` |  |  | `Load`<br>0x140829150 | 51 |
+| `stanceAdditionalID` | `unsigned` | `m_nStanceAdditionalID` |  |  | `Load`<br>0x140829330 | 79 |
+| `hitCountAdditinoalID` | `unsigned` | `m_nHitCountAdditionalID` |  |  | `Load`<br>0x140829330 | 80 |
+| `damageSkillIDs` | `std::set<`<br>`unsigned>` | `m_damageSkillIDs` |  |  | `Load`<br>0x140829330 | 81 |
+| `finishStanceSkillIDs` | `std::set<`<br>`unsigned>` | `m_finishStanceSkillIDs` |  |  | `Load`<br>0x140829330 | 82 |

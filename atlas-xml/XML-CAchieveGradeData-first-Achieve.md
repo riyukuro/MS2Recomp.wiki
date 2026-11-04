@@ -30,11 +30,11 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 | `contentsTag` | `CStringA` | `m_strContentsTag` |  |  | `Load` 0x14015c270 | 904 |
 | `categoryTag` | `CStringA` | `m_strCategoryTag` |  |  | `Load` 0x14015c270 | 905 |
 | `icon` | `CString` | `m_strIcon` | `(empty)` |  | `Load` 0x14015c270 | 914 |
-| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710` 0x14028f710 | 1048 |
-| `feature` | `CStringW` | `strFeatureA` |  |  | `FUN_14036e160` 0x14036e160 | 1058 |
-| `feature` | `CStringW` | `strFeatureB` |  |  | `FUN_14036e160` 0x14036e160 | 1059 |
-| `locale` | `CStringW` | `strLocaleA` |  |  | `FUN_14036e160` 0x14036e160 | 1070 |
-| `locale` | `CStringW` | `strLocaleB` |  |  | `FUN_14036e160` 0x14036e160 | 1071 |
+| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710`<br>0x14028f710 | 1048 |
+| `feature` | `CStringW` | `strFeatureA` |  |  | `FUN_14036e160`<br>0x14036e160 | 1058 |
+| `feature` | `CStringW` | `strFeatureB` |  |  | `FUN_14036e160`<br>0x14036e160 | 1059 |
+| `locale` | `CStringW` | `strLocaleA` |  |  | `FUN_14036e160`<br>0x14036e160 | 1070 |
+| `locale` | `CStringW` | `strLocaleB` |  |  | `FUN_14036e160`<br>0x14036e160 | 1071 |
 
 ## Element `grade`
 

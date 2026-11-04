@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `(path passed in)` |
 | Source unit | `src/ms2/commonfiles/gameevent.cpp` |
-| Loader | no single loader; readers: `vfunc_2` (0x1403bcd70), `vfunc_2` (0x1403be0e0), `vfunc_2` (0x1403c07b0), `vfunc_2` (0x1403c1f30), `FUN_1403c31c0` (0x1403c31c0) |
+| Loader | no single loader; readers: `vfunc_2` (0x1403bcd70), `vfunc_2` (0x1403be0e0),<br>`vfunc_2` (0x1403c07b0), `vfunc_2` (0x1403c1f30), `FUN_1403c31c0` (0x1403c31c0) |
 | Category | common |
 | Attributes | 76 (0 partial) |
 
@@ -35,19 +35,19 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `type` | `CStringW` | `strType` |  |  | `vfunc_2` 0x1403bcd70 | 947 |
-| `type` | `CStringA` | `strType` |  |  | `vfunc_2` 0x1403be0e0 | 1227 |
-| `id` | `unsigned int` | `nId` |  |  | `vfunc_2` 0x1403c07b0 | 1832 |
-| `minLevel` | `unsigned short` | `m_minLevel` |  |  | `vfunc_2` 0x1403c1f30 | 2153 |
-| `maxLevel` | `unsigned short` | `m_maxLevel` |  |  | `vfunc_2` 0x1403c1f30 | 2154 |
-| `fieldId` | `unsigned int` | `m_fieldId` |  |  | `vfunc_2` 0x1403c1f30 | 2155 |
-| `npcRank` | `Unk_NpcRank` | `m_npcRank` |  | `Unk_NpcRank` (values not recovered) | `vfunc_2` 0x1403c1f30 | 2156 |
-| `customNpcId` | `std::set<unsigned>` | `m_customNpcIds` |  |  | `vfunc_2` 0x1403c1f30 | 2157 |
-| `isShow` | `bool` | `m_isShow` |  |  | `vfunc_2` 0x1403c1f30 | 2158 |
-| `dropId` | `std::vector<unsigned>` | `m_dropIds` |  |  | `vfunc_2` 0x1403c1f30 | 2159 |
-| `dungeonID` | `unsigned int` | `m_dungeonId` |  |  | `FUN_1403c31c0` 0x1403c31c0 | 2382 |
-| `id` | `CStringW` | `strId` |  |  | `vfunc_2` 0x1403d01c0 | 5550 |
-| `name` | `CStringW` | `strName` |  |  | `vfunc_2` 0x1403d01c0 | 5551 |
+| `type` | `CStringW` | `strType` |  |  | `vfunc_2`<br>0x1403bcd70 | 947 |
+| `type` | `CStringA` | `strType` |  |  | `vfunc_2`<br>0x1403be0e0 | 1227 |
+| `id` | `unsigned int` | `nId` |  |  | `vfunc_2`<br>0x1403c07b0 | 1832 |
+| `minLevel` | `unsigned`<br>`short` | `m_minLevel` |  |  | `vfunc_2`<br>0x1403c1f30 | 2153 |
+| `maxLevel` | `unsigned`<br>`short` | `m_maxLevel` |  |  | `vfunc_2`<br>0x1403c1f30 | 2154 |
+| `fieldId` | `unsigned int` | `m_fieldId` |  |  | `vfunc_2`<br>0x1403c1f30 | 2155 |
+| `npcRank` | `Unk_NpcRank` | `m_npcRank` |  | `Unk_NpcRank`<br>(values not<br>recovered) | `vfunc_2`<br>0x1403c1f30 | 2156 |
+| `customNpcId` | `std::set<`<br>`unsigned>` | `m_customNpcIds` |  |  | `vfunc_2`<br>0x1403c1f30 | 2157 |
+| `isShow` | `bool` | `m_isShow` |  |  | `vfunc_2`<br>0x1403c1f30 | 2158 |
+| `dropId` | `std::vector<`<br>`unsigned>` | `m_dropIds` |  |  | `vfunc_2`<br>0x1403c1f30 | 2159 |
+| `dungeonID` | `unsigned int` | `m_dungeonId` |  |  | `FUN_1403c31c0`<br>0x1403c31c0 | 2382 |
+| `id` | `CStringW` | `strId` |  |  | `vfunc_2`<br>0x1403d01c0 | 5550 |
+| `name` | `CStringW` | `strName` |  |  | `vfunc_2`<br>0x1403d01c0 | 5551 |
 
 ## Element `gameTicket`
 
@@ -59,22 +59,22 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `name` | `CStringW` | `m_name` |  |  | `vfunc_2` 0x1403d4930 | 6488 |
-| `arcadeId` | `int` | `m_arcadeId` |  |  | `vfunc_2` 0x1403d5490 | 6670 |
-| `rewardCountPerDay` | `int` | `m_rewardCountPerDay` |  |  | `vfunc_2` 0x1403d5490 | 6671 |
-| `title` | `CStringW` | `m_title` |  |  | `vfunc_2` 0x1403d6190 | 6847 |
-| `maxattendance` | `unsigned int` | `m_maxAttendance` |  |  | `vfunc_2` 0x1403d6190 | 6848 |
-| `merat` | `unsigned int` | `m_merat` |  |  | `vfunc_2` 0x1403d6190 | 6849 |
-| `eventTag` | `Unk_NpcEventTag` | `m_eventTag` |  | `Unk_NpcEventTag` (values not recovered) | `vfunc_2` 0x1403d6190 | 6850 |
+| `name` | `CStringW` | `m_name` |  |  | `vfunc_2`<br>0x1403d4930 | 6488 |
+| `arcadeId` | `int` | `m_arcadeId` |  |  | `vfunc_2`<br>0x1403d5490 | 6670 |
+| `rewardCountPerDay` | `int` | `m_rewardCountPerDay` |  |  | `vfunc_2`<br>0x1403d5490 | 6671 |
+| `title` | `CStringW` | `m_title` |  |  | `vfunc_2`<br>0x1403d6190 | 6847 |
+| `maxattendance` | `unsigned int` | `m_maxAttendance` |  |  | `vfunc_2`<br>0x1403d6190 | 6848 |
+| `merat` | `unsigned int` | `m_merat` |  |  | `vfunc_2`<br>0x1403d6190 | 6849 |
+| `eventTag` | `Unk_NpcEventTag` | `m_eventTag` |  | `Unk_NpcEventTag`<br>(values not<br>recovered) | `vfunc_2`<br>0x1403d6190 | 6850 |
 
 ## Element `jumpingOption`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `tutorialEndFieldId` | `unsigned int` | `m_tutorialEndFieldId` |  |  | `vfunc_2` 0x1403d1ad0 | 5980 |
-| `jumpingItemDescPopupStringKey` | `CStringW` | `m_jumpingItemDescPopupStringKey` |  |  | `vfunc_2` 0x1403d1ad0 | 5981 |
-| `jumpingItemNotifyStringKey` | `CStringW` | `m_jumpingItemNotifyStringKey` |  |  | `vfunc_2` 0x1403d1ad0 | 5982 |
-| `jumpingCompleteStringKey` | `CStringW` | `m_jumpingCompleteStringKey` |  |  | `vfunc_2` 0x1403d1ad0 | 5983 |
+| `tutorialEndFieldId` | `unsigned int` | `m_tutorialEndFieldId` |  |  | `vfunc_2`<br>0x1403d1ad0 | 5980 |
+| `jumpingItemDescPopupStringKey` | `CStringW` | `m_jumpingItemDescPopupStringKey` |  |  | `vfunc_2`<br>0x1403d1ad0 | 5981 |
+| `jumpingItemNotifyStringKey` | `CStringW` | `m_jumpingItemNotifyStringKey` |  |  | `vfunc_2`<br>0x1403d1ad0 | 5982 |
+| `jumpingCompleteStringKey` | `CStringW` | `m_jumpingCompleteStringKey` |  |  | `vfunc_2`<br>0x1403d1ad0 | 5983 |
 
 ## Element `ms2 > emotion_day > time`
 
@@ -87,40 +87,40 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `MaxRewardCountDaily` | `int` | `m_nBonusLimit` |  |  | `ReadTreeWateringData` 0x1403d08f0 | 5714 |
-| `itemID` | `unsigned int` | `m_9c` |  |  | `ReadTreeWateringData` 0x1403d08f0 | 5715 |
-| `grade` | `int` | `m_a0` |  |  | `ReadTreeWateringData` 0x1403d08f0 | 5716 |
-| `count` | `unsigned int` | `m_a4` |  |  | `ReadTreeWateringData` 0x1403d08f0 | 5717 |
+| `MaxRewardCountDaily` | `int` | `m_nBonusLimit` |  |  | `ReadTreeWateringData`<br>0x1403d08f0 | 5714 |
+| `itemID` | `unsigned int` | `m_9c` |  |  | `ReadTreeWateringData`<br>0x1403d08f0 | 5715 |
+| `grade` | `int` | `m_a0` |  |  | `ReadTreeWateringData`<br>0x1403d08f0 | 5716 |
+| `count` | `unsigned int` | `m_a4` |  |  | `ReadTreeWateringData`<br>0x1403d08f0 | 5717 |
 
 ## Element `ms2 > resource`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `FieldID` | `unsigned int` | `m_f0` |  |  | `ReadTreeWateringData` 0x1403d08f0 | 5730 |
-| `TreeNameTag` | `CString` | `m_strTreeName` |  |  | `ReadTreeWateringData` 0x1403d08f0 | 5731 |
-| `WaterPotItemID` | `unsigned int` | `m_nWaterItemId` |  |  | `ReadTreeWateringData` 0x1403d08f0 | 5732 |
-| `WateringAnimation` | `CString` | `m_strStateWater` |  |  | `ReadTreeWateringData` 0x1403d08f0 | 5733 |
-| `EmotionAnimation` | `CString` | `m_strStateBonus` |  |  | `ReadTreeWateringData` 0x1403d08f0 | 5734 |
-| `EmotionDayEffect` | `CString` | `m_str118` |  |  | `ReadTreeWateringData` 0x1403d08f0 | 5735 |
+| `FieldID` | `unsigned int` | `m_f0` |  |  | `ReadTreeWateringData`<br>0x1403d08f0 | 5730 |
+| `TreeNameTag` | `CString` | `m_strTreeName` |  |  | `ReadTreeWateringData`<br>0x1403d08f0 | 5731 |
+| `WaterPotItemID` | `unsigned int` | `m_nWaterItemId` |  |  | `ReadTreeWateringData`<br>0x1403d08f0 | 5732 |
+| `WateringAnimation` | `CString` | `m_strStateWater` |  |  | `ReadTreeWateringData`<br>0x1403d08f0 | 5733 |
+| `EmotionAnimation` | `CString` | `m_strStateBonus` |  |  | `ReadTreeWateringData`<br>0x1403d08f0 | 5734 |
+| `EmotionDayEffect` | `CString` | `m_str118` |  |  | `ReadTreeWateringData`<br>0x1403d08f0 | 5735 |
 
 ## Element `ms2 > tree_resource > step`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `step` | `unsigned int` | `m_step` |  |  | `ReadTreeWateringData` 0x1403d08f0 | 5678 |
-| `begin` | `CMsTime` | `m_beginTime` |  |  | `ReadTreeWateringData` 0x1403d08f0 | 5679 |
-| `end` | `__int64` | `m_endTime` |  |  | `ReadTreeWateringData` 0x1403d08f0 | 5680 |
-| `step` | `int` | `m_id` |  |  | `ReadTreeWateringData` 0x1403d08f0 | 5743 |
-| `nif_id` | `int` | `m_20` |  |  | `ReadTreeWateringData` 0x1403d08f0 | 5744 |
+| `step` | `unsigned int` | `m_step` |  |  | `ReadTreeWateringData`<br>0x1403d08f0 | 5678 |
+| `begin` | `CMsTime` | `m_beginTime` |  |  | `ReadTreeWateringData`<br>0x1403d08f0 | 5679 |
+| `end` | `__int64` | `m_endTime` |  |  | `ReadTreeWateringData`<br>0x1403d08f0 | 5680 |
+| `step` | `int` | `m_id` |  |  | `ReadTreeWateringData`<br>0x1403d08f0 | 5743 |
+| `nif_id` | `int` | `m_20` |  |  | `ReadTreeWateringData`<br>0x1403d08f0 | 5744 |
 
 ## Element `ms2 > watering_reward`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `MaxRewardCountDaily` | `int` | `m_nDailyLimit` |  |  | `ReadTreeWateringData` 0x1403d08f0 | 5706 |
-| `itemID` | `unsigned int` | `m_8c` |  |  | `ReadTreeWateringData` 0x1403d08f0 | 5707 |
-| `grade` | `int` | `m_90` |  |  | `ReadTreeWateringData` 0x1403d08f0 | 5708 |
-| `count` | `unsigned int` | `m_94` |  |  | `ReadTreeWateringData` 0x1403d08f0 | 5709 |
+| `MaxRewardCountDaily` | `int` | `m_nDailyLimit` |  |  | `ReadTreeWateringData`<br>0x1403d08f0 | 5706 |
+| `itemID` | `unsigned int` | `m_8c` |  |  | `ReadTreeWateringData`<br>0x1403d08f0 | 5707 |
+| `grade` | `int` | `m_90` |  |  | `ReadTreeWateringData`<br>0x1403d08f0 | 5708 |
+| `count` | `unsigned int` | `m_94` |  |  | `ReadTreeWateringData`<br>0x1403d08f0 | 5709 |
 
 ## Element `option`
 
@@ -182,12 +182,12 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `quest` | `unsigned int` | `m_id` |  |  | `ReadCardData` 0x1403cd0c0 | 4866 |
-| `beginLevel` | `unsigned short` | `m_beginLevel` |  |  | `vfunc_2` 0x1403d1ad0 | 5937 |
-| `endLevel` | `unsigned short` | `m_endLevel` |  |  | `vfunc_2` 0x1403d1ad0 | 5938 |
-| `burningBonus` | `unsigned int` | `m_burningBonus` |  |  | `vfunc_2` 0x1403d1ad0 | 5939 |
-| `additionalEffectId` | `unsigned int` | `m_additionalEffectId` |  |  | `vfunc_2` 0x1403d1ad0 | 5940 |
-| `setCharacterPopupStringKey` | `CStringW` | `m_setCharacterPopupStringKey` |  |  | `vfunc_2` 0x1403d1ad0 | 5941 |
-| `descPopupStringKey` | `CStringW` | `m_descPopupStringKey` |  |  | `vfunc_2` 0x1403d1ad0 | 5944 |
-| `rewardUiTitleStringKey` | `CStringW` | `m_rewardUiTitleStringKey` |  |  | `vfunc_2` 0x1403d1ad0 | 5945 |
-| `equipNametagSymbolID` | `unsigned short` | `m_equipNametagSymbolId` |  |  | `vfunc_2` 0x1403d1ad0 | 5946 |
+| `quest` | `unsigned int` | `m_id` |  |  | `ReadCardData`<br>0x1403cd0c0 | 4866 |
+| `beginLevel` | `unsigned short` | `m_beginLevel` |  |  | `vfunc_2`<br>0x1403d1ad0 | 5937 |
+| `endLevel` | `unsigned short` | `m_endLevel` |  |  | `vfunc_2`<br>0x1403d1ad0 | 5938 |
+| `burningBonus` | `unsigned int` | `m_burningBonus` |  |  | `vfunc_2`<br>0x1403d1ad0 | 5939 |
+| `additionalEffectId` | `unsigned int` | `m_additionalEffectId` |  |  | `vfunc_2`<br>0x1403d1ad0 | 5940 |
+| `setCharacterPopupStringKey` | `CStringW` | `m_setCharacterPopupStringKey` |  |  | `vfunc_2`<br>0x1403d1ad0 | 5941 |
+| `descPopupStringKey` | `CStringW` | `m_descPopupStringKey` |  |  | `vfunc_2`<br>0x1403d1ad0 | 5944 |
+| `rewardUiTitleStringKey` | `CStringW` | `m_rewardUiTitleStringKey` |  |  | `vfunc_2`<br>0x1403d1ad0 | 5945 |
+| `equipNametagSymbolID` | `unsigned short` | `m_equipNametagSymbolId` |  |  | `vfunc_2`<br>0x1403d1ad0 | 5946 |

@@ -5,8 +5,8 @@ Back to [XML Tables Index](XML-Tables-Index).
 | | |
 |---|---|
 | Data file | `itemName.xml` |
-| Source unit | `src/ms2/commonfiles/blackmarketitemoption.cpp, src/ms2/commonfiles/itemdatatable.cpp` |
-| Loader | `LoadItemNames` (0x1401bd470) in `src/ms2/commonfiles/blackmarketitemoption.cpp`; `LoadItemNameIds` (0x1405594b0) in `src/ms2/commonfiles/itemdatatable.cpp` |
+| Source unit | `src/ms2/commonfiles/blackmarketitemoption.cpp, src/ms2/commonfiles/`<br>`itemdatatable.cpp` |
+| Loader | `LoadItemNames` (0x1401bd470) in `src/ms2/commonfiles/blackmarketitemoption.cpp`;<br>`LoadItemNameIds` (0x1405594b0) in `src/ms2/commonfiles/itemdatatable.cpp` |
 | Category | common |
 | Attributes | 7 (0 partial) |
 

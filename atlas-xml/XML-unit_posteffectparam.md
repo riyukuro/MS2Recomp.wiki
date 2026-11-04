@@ -14,7 +14,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `useFade` | `bool` | `m_bUseFade` |  |  | `vfunc_1` 0x140dbcc40 | 52 |
-| `fadeStartDuration` | `float` | `m_fFadeStartDuration` |  |  | `vfunc_1` 0x140dbcc40 | 53 |
-| `fadeEndDuration` | `float` | `m_fFadeEndDuration` |  |  | `vfunc_1` 0x140dbcc40 | 54 |
-| `holdDuration` | `float` | `m_fHoldDuration` |  |  | `vfunc_1` 0x140dbcc40 | 55 |
+| `useFade` | `bool` | `m_bUseFade` |  |  | `vfunc_1`<br>0x140dbcc40 | 52 |
+| `fadeStartDuration` | `float` | `m_fFadeStartDuration` |  |  | `vfunc_1`<br>0x140dbcc40 | 53 |
+| `fadeEndDuration` | `float` | `m_fFadeEndDuration` |  |  | `vfunc_1`<br>0x140dbcc40 | 54 |
+| `holdDuration` | `float` | `m_fHoldDuration` |  |  | `vfunc_1`<br>0x140dbcc40 | 55 |

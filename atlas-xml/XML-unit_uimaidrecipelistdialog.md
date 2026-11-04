@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `(path passed in)` |
 | Source unit | `src/ms2/client/ms2/uimaidrecipelistdialog.cpp` |
-| Loader | no single loader; readers: `FUN_1412e1bd0` (0x1412e1bd0), `FUN_1412dffb0` (0x1412dffb0), `FUN_1412dfc40` (0x1412dfc40) |
+| Loader | no single loader; readers: `FUN_1412e1bd0` (0x1412e1bd0), `FUN_1412dffb0`<br>(0x1412dffb0), `FUN_1412dfc40` (0x1412dfc40) |
 | Category | client |
 | Attributes | 9 (0 partial) |
 

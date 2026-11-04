@@ -185,7 +185,7 @@ Enum types referenced by XML attributes. Only enums whose values survive in `src
 | `Action_ErrorSuppress` | 0x02 |
 | `Action_LogRootFilenames` | 0x04 |
 | `Action_LogChildFilenames` | 0x08 |
-| `Action_LogAllFilenames` | Action_LogRootFilenames | Action_LogChildFilenames |
+| `Action_LogAllFilenames` | Action_LogRootFilenames |
 | `Action_LongFilenames` | 0x10 |
 
 ## ActionLevel
@@ -1409,13 +1409,13 @@ Enum types referenced by XML attributes. Only enums whose values survive in `src
 |---|---|
 | `FF_Italic` | 0x0001 |
 | `FF_Bold` | 0x0002 |
-| `FF_Style_Mask` | FF_Italic | FF_Bold |
+| `FF_Style_Mask` | FF_Italic |
 | `FF_DeviceFont` | 0x0010 |
 | `FF_CodePage_Mask` | 0x0300 |
 | `FF_CodePage_Unicode` | 0x0000 |
 | `FF_CodePage_Ansi` | 0x0100 |
 | `FF_CodePage_ShiftJis` | 0x0200 |
-| `FF_CreateFont_Mask` | FF_Style_Mask | FF_CodePage_Mask |
+| `FF_CreateFont_Mask` | FF_Style_Mask |
 | `FF_NotResolved` | 0x0040 |
 | `FF_HasLayout` | 0x2000 |
 | `FF_WideCodes` | 0x4000 |
@@ -1523,7 +1523,7 @@ Enum types referenced by XML attributes. Only enums whose values survive in `src
 | `HE_NotHandled` | 0 |
 | `HE_Handled` | 1 |
 | `HE_NoDefaultAction` | 2 |
-| `HE_Completed` | (HE_Handled | HE_NoDefaultAction) |
+| `HE_Completed` | (HE_Handled |
 
 ## HandleState
 
@@ -1692,10 +1692,10 @@ Enum types referenced by XML attributes. Only enums whose values survive in `src
 | Value | Number |
 |---|---|
 | `IdType_None` | 0 |
-| `IdType_InternalConstant` | (0 << IdType_Bit_TypeShift) | IdType_Bit_Static |
-| `IdType_GradientImage` | (1 << IdType_Bit_TypeShift) | IdType_Bit_Static |
-| `IdType_DynFontImage` | (2 << IdType_Bit_TypeShift) | IdType_Bit_Static |
-| `IdType_FontImage` | (1 << IdType_Bit_TypeShift) | IdType_Bit_Export |
+| `IdType_InternalConstant` | (0 << IdType_Bit_TypeShift) |
+| `IdType_GradientImage` | (1 << IdType_Bit_TypeShift) |
+| `IdType_DynFontImage` | (2 << IdType_Bit_TypeShift) |
+| `IdType_FontImage` | (1 << IdType_Bit_TypeShift) |
 
 ## IdTypeConstants
 
@@ -1708,7 +1708,7 @@ Enum types referenced by XML attributes. Only enums whose values survive in `src
 | `IdType_Bit_Export` | 0x20000 |
 | `IdType_Bit_GenMask` | 0x30000 |
 | `IdType_Bit_TypeShift` | 18 |
-| `InvalidId` | (1 << IdType_Bit_TypeShift) | IdType_Bit_SWF |
+| `InvalidId` | (1 << IdType_Bit_TypeShift) |
 
 ## ImageFileFormat
 
@@ -1802,8 +1802,8 @@ Enum types referenced by XML attributes. Only enums whose values survive in `src
 | `ImageUse_PartialUpdate` | 0x0020 |
 | `ImageUse_MapSimThread` | 0x0040 |
 | `ImageUse_MapRenderThread` | 0x0080 |
-| `ImageUse_Map_Mask` | ImageUse_MapSimThread | ImageUse_MapRenderThread |
-| `ImageUse_ReadOnly_Mask` | ImageUse_Update | ImageUse_PartialUpdate | ImageUse_Map_Mask |
+| `ImageUse_Map_Mask` | ImageUse_MapSimThread |
+| `ImageUse_ReadOnly_Mask` | ImageUse_Update |
 | `ImageUse_InitOnly` | 0x0100 |
 | `ImageUse_NoDataLoss` | ImageUse_InitOnly |
 | `ImageUse_RenderTarget` | 0x0400 |
@@ -2042,7 +2042,7 @@ Enum types referenced by XML attributes. Only enums whose values survive in `src
 | `LT_LoadMovie` | LTF_None |
 | `LT_UnloadMovie` | LTF_UnloadFlag |
 | `LT_LoadLevel` | LTF_LevelFlag |
-| `LT_UnloadLevel` | LTF_UnloadFlag | LTF_LevelFlag |
+| `LT_UnloadLevel` | LTF_UnloadFlag |
 | `LT_LoadXML` | LTF_XMLFlag |
 | `LT_LoadCSS` | LTF_CSSFlag |
 | `LT_LoadText` | LTF_VarsFlag |
@@ -2078,13 +2078,13 @@ Enum types referenced by XML attributes. Only enums whose values survive in `src
 
 | Value | Number |
 |---|---|
-| `Log_Message` | LogChannel_General | LogMessage_Text |
-| `Log_Warning` | LogChannel_General | LogMessage_Warning |
-| `Log_Error` | LogChannel_General | LogMessage_Error |
-| `Log_DebugMessage` | LogChannel_Debug | LogMessage_Text |
-| `Log_DebugWarning` | LogChannel_Debug | LogMessage_Warning |
-| `Log_DebugError` | LogChannel_Debug | LogMessage_Error |
-| `Log_DebugAssert` | LogChannel_Debug | LogMessage_Assert |
+| `Log_Message` | LogChannel_General |
+| `Log_Warning` | LogChannel_General |
+| `Log_Error` | LogChannel_General |
+| `Log_DebugMessage` | LogChannel_Debug |
+| `Log_DebugWarning` | LogChannel_Debug |
+| `Log_DebugError` | LogChannel_Debug |
+| `Log_DebugAssert` | LogChannel_Debug |
 
 ## LogMessageType
 
@@ -2263,15 +2263,15 @@ Enum types referenced by XML attributes. Only enums whose values survive in `src
 | `MNF_NameLate` | 0x04 |
 | `MNF_Attr` | 0x08 |
 | `MNF_QName` | MNF_NS_Qualified |
-| `MNF_QNameA` | MNF_NS_Qualified | MNF_Attr |
+| `MNF_QNameA` | MNF_NS_Qualified |
 | `MNF_RTQName` | MNF_NS_Runtime |
-| `MNF_RTQNameA` | MNF_NS_Runtime | MNF_Attr |
-| `MNF_RTQNameL` | MNF_NS_Runtime | MNF_NameLate |
-| `MNF_RTQNameLA` | MNF_NS_Runtime | MNF_NameLate | MNF_Attr |
+| `MNF_RTQNameA` | MNF_NS_Runtime |
+| `MNF_RTQNameL` | MNF_NS_Runtime |
+| `MNF_RTQNameLA` | MNF_NS_Runtime |
 | `MNF_Multiname` | MNF_NS_Multi |
-| `MNF_MultinameA` | MNF_NS_Multi | MNF_Attr |
-| `MNF_MultinameL` | MNF_NS_Multi | MNF_NameLate |
-| `MNF_MultinameLA` | MNF_NS_Multi | MNF_NameLate | MNF_Attr |
+| `MNF_MultinameA` | MNF_NS_Multi |
+| `MNF_MultinameL` | MNF_NS_Multi |
+| `MNF_MultinameLA` | MNF_NS_Multi |
 | `MNF_Typename` | 0x10 |
 | `MNF_Invalid` | 0x20 |
 
@@ -2834,7 +2834,7 @@ Enum types referenced by XML attributes. Only enums whose values survive in `src
 | `Mask_Down` | 2 |
 | `Mask_Over` | 4 |
 | `Mask_Up` | 8 |
-| `Mask_All` | Mask_HitTest | Mask_Down | Mask_Over | Mask_Up |
+| `Mask_All` | Mask_HitTest |
 
 ## RecordType
 
@@ -2975,7 +2975,7 @@ Enum types referenced by XML attributes. Only enums whose values survive in `src
 | `RT_Font` |  |
 | `RT_MovieDef` |  |
 | `RT_SoundSample` |  |
-| `RT_MovieDataDef` | RT_CharacterDef_Bit | 0 |
+| `RT_MovieDataDef` | RT_CharacterDef_Bit |
 | `RT_ButtonDef` |  |
 | `RT_TextDef` |  |
 | `RT_EditTextDef` |  |
@@ -3046,9 +3046,9 @@ Enum types referenced by XML attributes. Only enums whose values survive in `src
 | `SGMLPS_START_ELEMENT_ATTR_VALUE` |  |
 | `SGMLPS_START_ELEMENT_END_OF_ATTRS` |  |
 | `SGMLPS_FINISHED` | 0x8000 |
-| `SGMLPS_EMPTY_ELEMENT_FINISHED` | SGMLPS_EMPTY_ELEMENT | SGMLPS_FINISHED |
-| `SGMLPS_START_ELEMENT_FINISHED` | SGMLPS_START_ELEMENT | SGMLPS_FINISHED |
-| `SGMLPS_END_ELEMENT_FINISHED` | SGMLPS_END_ELEMENT | SGMLPS_FINISHED |
+| `SGMLPS_EMPTY_ELEMENT_FINISHED` | SGMLPS_EMPTY_ELEMENT |
+| `SGMLPS_START_ELEMENT_FINISHED` | SGMLPS_START_ELEMENT |
+| `SGMLPS_END_ELEMENT_FINISHED` | SGMLPS_END_ELEMENT |
 
 ## SampleFormat
 
@@ -3123,11 +3123,11 @@ Enum types referenced by XML attributes. Only enums whose values survive in `src
 | `Seg_DebugInfo` | 4 |
 | `Seg_Heap` | 5 |
 | `Seg_UnusedMask` | 0x80 |
-| `Seg_SysMemUnused` | Seg_UnusedMask | Seg_SysMem |
-| `Seg_PageMapUnused` | Seg_UnusedMask | Seg_PageMap |
-| `Seg_BookkeeperUnused` | Seg_UnusedMask | Seg_Bookkeeper |
-| `Seg_DebugInfoUnused` | Seg_UnusedMask | Seg_DebugInfo |
-| `Seg_HeapUnused` | Seg_UnusedMask | Seg_Heap |
+| `Seg_SysMemUnused` | Seg_UnusedMask |
+| `Seg_PageMapUnused` | Seg_UnusedMask |
+| `Seg_BookkeeperUnused` | Seg_UnusedMask |
+| `Seg_DebugInfoUnused` | Seg_UnusedMask |
+| `Seg_HeapUnused` | Seg_UnusedMask |
 
 ## SegmentType
 
@@ -3662,11 +3662,11 @@ Enum types referenced by XML attributes. Only enums whose values survive in `src
 
 | Value | Number |
 |---|---|
-| `Id_Unknown` | Type_Computation | 1 |
-| `Id_MovieDecoding` | Type_Computation | 2 |
-| `Id_MovieDataLoad` | Type_IO | 1 |
-| `Id_MovieImageLoad` | Type_IO | 2 |
-| `Id_MovieBind` | Type_IO | 3 |
+| `Id_Unknown` | Type_Computation |
+| `Id_MovieDecoding` | Type_Computation |
+| `Id_MovieDataLoad` | Type_IO |
+| `Id_MovieImageLoad` | Type_IO |
+| `Id_MovieBind` | Type_IO |
 
 ## TaskState
 
@@ -4601,11 +4601,11 @@ Enum types referenced by XML attributes. Only enums whose values survive in `src
 | `VT_Array` | 0x09 |
 | `VT_DisplayObject` | 0x0a |
 | `VT_Closure` | 0x0b |
-| `VT_ConvertInt` | VTC_ConvertBit | VT_Int |
-| `VT_ConvertUInt` | VTC_ConvertBit | VT_UInt |
-| `VT_ConvertNumber` | VTC_ConvertBit | VT_Number |
-| `VT_ConvertString` | VTC_ConvertBit | VT_String |
-| `VT_ConvertStringW` | VTC_ConvertBit | VT_StringW |
+| `VT_ConvertInt` | VTC_ConvertBit |
+| `VT_ConvertUInt` | VTC_ConvertBit |
+| `VT_ConvertNumber` | VTC_ConvertBit |
+| `VT_ConvertString` | VTC_ConvertBit |
+| `VT_ConvertStringW` | VTC_ConvertBit |
 
 ## ValueTypeControl
 
@@ -4613,7 +4613,7 @@ Enum types referenced by XML attributes. Only enums whose values survive in `src
 |---|---|
 | `VTC_ConvertBit` | 0x80 |
 | `VTC_ManagedBit` | 0x40 |
-| `VTC_TypeMask` | VTC_ConvertBit | 0x0F |
+| `VTC_TypeMask` | VTC_ConvertBit |
 | `VTC_OrphanedBit` | 0x20                                  // (appended |
 
 ## VertexElementType
@@ -4640,17 +4640,17 @@ Enum types referenced by XML attributes. Only enums whose values survive in `src
 | `VET_Instance` | 0x400 |
 | `VET_Index1` | 0x1000 |
 | `VET_Index2` | 0x2000 |
-| `VET_XY16i` | VET_Pos      | VET_S16 | 2 |
-| `VET_XYZ16i` | VET_Pos      | VET_S16 | 3 |
-| `VET_XY32f` | VET_Pos      | VET_F32 | 2 |
-| `VET_XYZ32f` | VET_Pos      | VET_F32 | 3 |
-| `VET_UV32f` | VET_TexCoord | VET_F32 | 2 |
-| `VET_ColorRGBA8` | VET_Color    | VET_U8N | 4 |
-| `VET_ColorARGB8` | VET_Color    | VET_U32 | 1 |
-| `VET_FactorAlpha8` | VET_Color    | VET_U8N | 1 | VET_Index1 |
-| `VET_T0Weight8` | VET_Color    | VET_U8N | 1 | VET_Index2 |
-| `VET_IndexedFactors` | VET_Color    | VET_I8  | 2 | VET_Index1 |
-| `VET_Instance8` | VET_Instance | VET_U8  | 1 | VET_Argument_Flag |
+| `VET_XY16i` | VET_Pos |
+| `VET_XYZ16i` | VET_Pos |
+| `VET_XY32f` | VET_Pos |
+| `VET_XYZ32f` | VET_Pos |
+| `VET_UV32f` | VET_TexCoord |
+| `VET_ColorRGBA8` | VET_Color |
+| `VET_ColorARGB8` | VET_Color |
+| `VET_FactorAlpha8` | VET_Color |
+| `VET_T0Weight8` | VET_Color |
+| `VET_IndexedFactors` | VET_Color |
+| `VET_Instance8` | VET_Instance |
 
 ## VertexMarkers
 
@@ -4677,8 +4677,8 @@ Enum types referenced by XML attributes. Only enums whose values survive in `src
 | `ViewNotify_FormatChange` | 0x1 |
 | `ViewNotify_TextChange` | 0x2 |
 | `ViewNotify_ScrollingParamsChange` | 0x4 |
-| `ViewNotify_SignificantFormatChange` | ViewNotify_SignificantMask | ViewNotify_FormatChange |
-| `ViewNotify_SignificantTextChange` | ViewNotify_SignificantMask | ViewNotify_TextChange |
+| `ViewNotify_SignificantFormatChange` | ViewNotify_SignificantMask |
+| `ViewNotify_SignificantTextChange` | ViewNotify_SignificantMask |
 
 ## ViewTextAutoSize
 
@@ -4714,8 +4714,8 @@ Enum types referenced by XML attributes. Only enums whose values survive in `src
 | `ResVisit_EditTextFields` | 0x08 |
 | `ResVisit_Sounds` | 0x10 |
 | `ResVisit_Sprite` | 0x20 |
-| `ResVisit_AllLocalImages` | ResVisit_Bitmaps | ResVisit_GradientImages |
-| `ResVisit_AllImages` | ResVisit_Bitmaps | ResVisit_GradientImages | ResVisit_NestedMovies |
+| `ResVisit_AllLocalImages` | ResVisit_Bitmaps |
+| `ResVisit_AllImages` | ResVisit_Bitmaps |
 
 ## VisitingFlags
 
@@ -4725,12 +4725,12 @@ Enum types referenced by XML attributes. Only enums whose values survive in `src
 | `VF_Starter` | 0x02 |
 | `VF_Bookkeeper` | 0x04 |
 | `VF_BookkeeperFree` | 0x08 |
-| `VF_BookkeeperDetailed` | VF_Bookkeeper | VF_BookkeeperFree |
+| `VF_BookkeeperDetailed` | VF_Bookkeeper |
 | `VF_Heap` | 0x10 |
 | `VF_HeapFree` | 0x20 |
-| `VF_HeapDetailed` | VF_Heap | VF_HeapFree |
+| `VF_HeapDetailed` | VF_Heap |
 | `VF_DebugInfo` | 0x40 |
-| `VF_DebugInfoDetailed` | 0x80 | VF_DebugInfo |
+| `VF_DebugInfoDetailed` | 0x80 |
 | `VF_All` | 0xFFFFFFFF |
 
 ## WordWrappingTypes
@@ -4739,7 +4739,7 @@ Enum types referenced by XML attributes. Only enums whose values survive in `src
 |---|---|
 | `WWT_Default` | 0 |
 | `WWT_Asian` | 0x1 |
-| `WWT_All` | WWT_Asian | WWT_Prohibition | WWT_NoHangulWrap |
+| `WWT_All` | WWT_Asian |
 
 ## WrapMode
 

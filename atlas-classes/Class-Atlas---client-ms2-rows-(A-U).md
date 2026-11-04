@@ -12,7 +12,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [AccountBlockInfo](Class-Atlas---client-ms2-%28A-C%29#accountblockinfo) | 0x48 (pin) | CPtred | source |
 | [ActionCameraInfo](Class-Atlas---client-ms2-%28A-C%29#actioncamerainfo) | 0x10 (pin) | - | source |
 | [ActionKeyObject](Class-Atlas---client-ms2-%28A-C%29#actionkeyobject) | 0x18 (pin) | CPtred | source |
-| [AddAffectedObjectFunctor](Class-Atlas---client-ms2-%28A-C%29#addaffectedobjectfunctor) | 0x18 (scan) | ecr::SceneGraphService::EntitySceneGraphFunctor, ecr::SceneGraphService::HandleSceneGraphFunctor | source |
+| [AddAffectedObjectFunctor](Class-Atlas---client-ms2-%28A-C%29#addaffectedobjectfunctor) | 0x18 (scan) | ecr::SceneGraphService::EntitySceneGraphFunctor,<br>ecr::SceneGraphService::HandleSceneGraphFunctor | source |
 | [AdditionalCli](Class-Atlas---client-ms2-%28A-C%29#additionalcli) | 0x78 (pin) | CPtred | source |
 | [AdditionalCliList](Class-Atlas---client-ms2-%28A-C%29#additionalclilist) | 0x1a0 (pin) | - | source |
 | [AdditionalCustomCli](Class-Atlas---client-ms2-%28A-C%29#additionalcustomcli) | 0x78 (pin) | AdditionalCli | source |
@@ -47,20 +47,20 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [ATL::CElementTraits](Class-Atlas---client-ms2-%28A-C%29#atlcelementtraits) | - | CPrimitiveElementTraits<Unk_TrigHandle> | source |
 | [AutomaticCreateCubeInfo](Class-Atlas---client-ms2-%28A-C%29#automaticcreatecubeinfo) | 0x50 (pin) | CPtred | source |
 | [AvatarCube](Class-Atlas---client-ms2-%28A-C%29#avatarcube) | 0x1a0 (pin) | CloneCube | source |
-| [AvatarPC](Class-Atlas---client-ms2-%28A-C%29#avatarpc) | 0x1398 (pin) | ClonePC, IAvatarObjectEventListener | source |
+| [AvatarPC](Class-Atlas---client-ms2-%28A-C%29#avatarpc) | 0x1398 (pin) | ClonePC,<br>IAvatarObjectEventListener | source |
 | [AvatarPet](Class-Atlas---client-ms2-%28A-C%29#avatarpet) | 0x1a8 (pin) | CloneCube | source |
 | [AvatarRidee](Class-Atlas---client-ms2-%28A-C%29#avatarridee) | 0x1c8 (pin) | CloneCube | source |
 | [BannerAction](Class-Atlas---client-ms2-%28A-C%29#banneraction) | 0x20 (pin) | ActionKeyObject | source |
 | [BeamDirectionCurveInfo](Class-Atlas---client-ms2-%28A-C%29#beamdirectioncurveinfo) | 0x28 (pin) | BeamInfo | source |
 | [BeamInfo](Class-Atlas---client-ms2-%28A-C%29#beaminfo) | 0x20 (pin) | CPtred | source |
 | [BeamPointCurveInfo](Class-Atlas---client-ms2-%28A-C%29#beampointcurveinfo) | 0x30 (pin) | BeamInfo | source |
-| [BGTransparencyMgr](Class-Atlas---client-ms2-%28A-C%29#bgtransparencymgr) | 0x98 (pin) | TSingleton<BGTransparencyMgr>, IWorldServiceCallback | source |
+| [BGTransparencyMgr](Class-Atlas---client-ms2-%28A-C%29#bgtransparencymgr) | 0x98 (pin) | TSingleton<BGTransparencyMgr>,<br>IWorldServiceCallback | source |
 | [BillBoardInteractAction](Class-Atlas---client-ms2-%28A-C%29#billboardinteractaction) | 0x28 (pin) | InteractAction | source |
 | [BlackMarketPage](Class-Atlas---client-ms2-%28A-C%29#blackmarketpage) | 0x60 (pin) | CPtred | source |
 | [BlackMarketPageItemRegister](Class-Atlas---client-ms2-%28A-C%29#blackmarketpageitemregister) | 0xd0 (pin) | BlackMarketPage | source |
 | [BlackMarketPageItemSearch](Class-Atlas---client-ms2-%28A-C%29#blackmarketpageitemsearch) | 0x100 (pin) | BlackMarketPage | source |
-| [BlackMarketPageMesoRegister](Class-Atlas---client-ms2-%28A-C%29#blackmarketpagemesoregister) | 0xe0 (pin) | BlackMarketPage, UIStatusEventListener | source |
-| [BlackMarketPageMesoSearch](Class-Atlas---client-ms2-%28A-C%29#blackmarketpagemesosearch) | 0xc8 (pin) | BlackMarketPage, UIStatusEventListener | source |
+| [BlackMarketPageMesoRegister](Class-Atlas---client-ms2-%28A-C%29#blackmarketpagemesoregister) | 0xe0 (pin) | BlackMarketPage,<br>UIStatusEventListener | source |
+| [BlackMarketPageMesoSearch](Class-Atlas---client-ms2-%28A-C%29#blackmarketpagemesosearch) | 0xc8 (pin) | BlackMarketPage,<br>UIStatusEventListener | source |
 | [BlackMarketRegisterItem](Class-Atlas---client-ms2-%28A-C%29#blackmarketregisteritem) | 0x18 (pin) | - | source |
 | [BlackMarketRequest](Class-Atlas---client-ms2-%28A-C%29#blackmarketrequest) | 0x20 (pin) | - | source |
 | [BloomRenderStep](Class-Atlas---client-ms2-%28A-C%29#bloomrenderstep) | 0xc8 (scan) | PostProcessEffect | source |
@@ -68,9 +68,9 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [BookSlot](Class-Atlas---client-ms2-%28A-C%29#bookslot) | 0xa0 (pin) | MS2DragSlot | source |
 | [BookSlotBag](Class-Atlas---client-ms2-%28A-C%29#bookslotbag) | 0xa8 (pin) | DragSlotBag | source |
 | [BuyCubeAction](Class-Atlas---client-ms2-%28A-C%29#buycubeaction) | 0x28 (pin) | ActionKeyObject | source |
-| [CAchieveCategory](Class-Atlas---client-ms2-%28A-C%29#cachievecategory) | 0x68 (pin) | CPtred, CValidData<CAchieveCategory> | source |
+| [CAchieveCategory](Class-Atlas---client-ms2-%28A-C%29#cachievecategory) | 0x68 (pin) | CPtred,<br>CValidData<CAchieveCategory> | source |
 | [CAchieveManager](Class-Atlas---client-ms2-%28A-C%29#cachievemanager) | 0x48 (pin) | TSingleton<CAchieveManager> | source |
-| [CAchieveUIData](Class-Atlas---client-ms2-%28A-C%29#cachieveuidata) | 0x48 (pin) | CPtred, CValidData<CAchieveUIData> | source |
+| [CAchieveUIData](Class-Atlas---client-ms2-%28A-C%29#cachieveuidata) | 0x48 (pin) | CPtred,<br>CValidData<CAchieveUIData> | source |
 | [CActionCameraData](Class-Atlas---client-ms2-%28A-C%29#cactioncameradata) | 0x38 (pin) | CCacheData | source |
 | [CActionCameraMode](Class-Atlas---client-ms2-%28A-C%29#cactioncameramode) | 0x80 (pin) | CCameraMode | source |
 | [CAdditionalEffectMeterData](Class-Atlas---client-ms2-%28A-C%29#cadditionaleffectmeterdata) | 0x58 (pin) | CPtred | source |
@@ -126,14 +126,14 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CCashChargeDialog](Class-Atlas---client-ms2-%28A-C%29#ccashchargedialog) | 0x288 (pin) | CDialogEx | source |
 | [CCashUnlockDialog](Class-Atlas---client-ms2-%28A-C%29#ccashunlockdialog) | 0x288 (pin) | CDialogEx | source |
 | [CCCharacterManagementPacket](Class-Atlas---client-ms2-%28A-C%29#cccharactermanagementpacket) | 0x78 (comment) | - | source |
-| [CChangeJobComponent](Class-Atlas---client-ms2-%28A-C%29#cchangejobcomponent) | 0x40 (scan) | CDistractorCinematicComponent, IMessageListener | source |
-| [CChapterUIData](Class-Atlas---client-ms2-%28A-C%29#cchapteruidata) | 0x38 (pin) | CPtred, CValidData<CChapterUIData> | source |
+| [CChangeJobComponent](Class-Atlas---client-ms2-%28A-C%29#cchangejobcomponent) | 0x40 (scan) | CDistractorCinematicComponent,<br>IMessageListener | source |
+| [CChapterUIData](Class-Atlas---client-ms2-%28A-C%29#cchapteruidata) | 0x38 (pin) | CPtred,<br>CValidData<CChapterUIData> | source |
 | [CCharacterMeshMerger](Class-Atlas---client-ms2-%28A-C%29#ccharactermeshmerger) | 0x38 (comment) | - | source |
 | [CChatEmoticonCli](Class-Atlas---client-ms2-%28A-C%29#cchatemoticoncli) | 0x48 (pin) | CPtred | source |
 | [CCinematicComponent](Class-Atlas---client-ms2-%28A-C%29#ccinematiccomponent) | 0x38 (pin) | CPtred | source |
 | [CClientPlatformBase](Class-Atlas---client-ms2-%28C%29#cclientplatformbase) | 0x10 (pin) | IClientPlatform | source |
-| [CClientPlatformNexonKorea](Class-Atlas---client-ms2-%28C%29#cclientplatformnexonkorea) | 0x38 (pin) | CClientPlatformBase, TSingleton<CClientPlatformNexonKorea> | source |
-| [CClientPlatformTencent](Class-Atlas---client-ms2-%28C%29#cclientplatformtencent) | 0x38 (scan) | CClientPlatformBase, TSingleton<CClientPlatformTencent> | source |
+| [CClientPlatformNexonKorea](Class-Atlas---client-ms2-%28C%29#cclientplatformnexonkorea) | 0x38 (pin) | CClientPlatformBase,<br>TSingleton<CClientPlatformNexonKorea> | source |
+| [CClientPlatformTencent](Class-Atlas---client-ms2-%28C%29#cclientplatformtencent) | 0x38 (scan) | CClientPlatformBase,<br>TSingleton<CClientPlatformTencent> | source |
 | [CCloseCinematicComponent](Class-Atlas---client-ms2-%28C%29#cclosecinematiccomponent) | 0x40 (scan) | CCinematicComponent | source |
 | [CClubClientManager](Class-Atlas---client-ms2-%28C%29#cclubclientmanager) | 0x98 (pin) | TSingleton<CClubClientManager> | source |
 | [CColorBoostData](Class-Atlas---client-ms2-%28C%29#ccolorboostdata) | 0x20 (pin) | - | source |
@@ -153,7 +153,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CDepthOfFieldManager](Class-Atlas---client-ms2-%28C%29#cdepthoffieldmanager) | 0x58 (pin) | NiRefObject | source |
 | [CDistractorCinematicComponent](Class-Atlas---client-ms2-%28C%29#cdistractorcinematiccomponent) | 0x38 (scan) | CCinematicComponent | source |
 | [CDotDamageRecord](Class-Atlas---client-ms2-%28C%29#cdotdamagerecord) | 0xe0 (pin) | CDamageRecord | source |
-| [CDPSDialog](Class-Atlas---client-ms2-%28C%29#cdpsdialog) | 0x350 (pin) | CToolBaseDialog, TSingleton<CDPSDialog> | source |
+| [CDPSDialog](Class-Atlas---client-ms2-%28C%29#cdpsdialog) | 0x350 (pin) | CToolBaseDialog,<br>TSingleton<CDPSDialog> | source |
 | [CDPSMeterSystem](Class-Atlas---client-ms2-%28C%29#cdpsmetersystem) | 0x2a8 (pin) | TSingleton<CDPSMeterSystem> | source |
 | [CDropItem](Class-Atlas---client-ms2-%28C%29#cdropitem) | 0x2a0 (pin) | GameObject | source |
 | [CDropItemData](Class-Atlas---client-ms2-%28C%29#cdropitemdata) | 0x28 (pin) | CPtred | source |
@@ -162,11 +162,11 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CEffectDummy](Class-Atlas---client-ms2-%28C%29#ceffectdummy) | 0x50 (pin) | CPtred | source |
 | [CEffectObject](Class-Atlas---client-ms2-%28C%29#ceffectobject) | 0x148 (pin) | GameObject | source |
 | [CEffectParam](Class-Atlas---client-ms2-%28C%29#ceffectparam) | 0x48 (pin) | CPtred | source |
-| [CEffectService](Class-Atlas---client-ms2-%28C%29#ceffectservice) | 0x1d0 (pin) | efd::ISystemService, IWorldServiceCallback, TSingleton<CEffectService> | source |
+| [CEffectService](Class-Atlas---client-ms2-%28C%29#ceffectservice) | 0x1d0 (pin) | efd::ISystemService,<br>IWorldServiceCallback,<br>TSingleton<CEffectService> | source |
 | [CEmotionData](Class-Atlas---client-ms2-%28C%29#cemotiondata) | 0x90 (pin) | CPtred | source |
 | [CEmotionGroup](Class-Atlas---client-ms2-%28C%29#cemotiongroup) | 0x60 (pin) | CPtred | source |
 | [CEmotionGroupImport](Class-Atlas---client-ms2-%28C%29#cemotiongroupimport) | 0x78 (pin) | CEmotionGroup | source |
-| [CEmotionManager](Class-Atlas---client-ms2-%28C%29#cemotionmanager) | 0x2c0 (pin) | TSingleton<CEmotionManager>, CValidData<CEmotionManager> | source |
+| [CEmotionManager](Class-Atlas---client-ms2-%28C%29#cemotionmanager) | 0x2c0 (pin) | TSingleton<CEmotionManager>,<br>CValidData<CEmotionManager> | source |
 | [CEmotionTable](Class-Atlas---client-ms2-%28C%29#cemotiontable) | 0x158 (pin) | - | source |
 | [CEmptyCinematicComponent](Class-Atlas---client-ms2-%28C%29#cemptycinematiccomponent) | 0x38 (scan) | CCinematicComponent | source |
 | [CEntityHider](Class-Atlas---client-ms2-%28C%29#centityhider) | 0x38 (pin) | CEntityShower | source |
@@ -182,8 +182,8 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CFarmingCubeObject](Class-Atlas---client-ms2-%28C%29#cfarmingcubeobject) | 0xc8 (pin) | CHomemadeCubeObject | source |
 | [CFieldDataCli](Class-Atlas---client-ms2-%28C%29#cfielddatacli) | 0x260 (pin) | CFieldData | source |
 | [cFileOutputStream](Class-Atlas---client-ms2-%28C%29#cfileoutputstream) | 0x10 (scan) | iOutputStream | source |
-| [CFilePreload](Class-Atlas---client-ms2-%28C%29#cfilepreload) | 0x210 (pin) | CThread, TSingleton<CFilePreload> | source |
-| [CFileSearcher](Class-Atlas---client-ms2-%28C%29#cfilesearcher) | 0x68 (pin) | CThread, TSingleton<CFileSearcher> | source |
+| [CFilePreload](Class-Atlas---client-ms2-%28C%29#cfilepreload) | 0x210 (pin) | CThread,<br>TSingleton<CFilePreload> | source |
+| [CFileSearcher](Class-Atlas---client-ms2-%28C%29#cfilesearcher) | 0x68 (pin) | CThread,<br>TSingleton<CFileSearcher> | source |
 | [CFillTargetContext](Class-Atlas---client-ms2-%28C%29#cfilltargetcontext) | 0x88 (pin) | CPtred | source |
 | [CFishCube](Class-Atlas---client-ms2-%28C%29#cfishcube) | 0x30 (pin) | CPtred | source |
 | [CFishingGuideObject](Class-Atlas---client-ms2-%28C%29#cfishingguideobject) | 0xe98 (pin) | CGuideObject | source |
@@ -194,7 +194,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CFPSCameraMode](Class-Atlas---client-ms2-%28C%29#cfpscameramode) | 0x148 (pin) | CConsoleCameraMode | source |
 | [CFrustumCollision](Class-Atlas---client-ms2-%28C%29#cfrustumcollision) | 0x190 (pin) | CBaseCollision | source |
 | [CFunctionCubeObject](Class-Atlas---client-ms2-%28C%29#cfunctioncubeobject) | 0xb0 (pin) | CPtred, CGlobalKeyTextCallback | source |
-| [CFunctionCubeService](Class-Atlas---client-ms2-%28C%29#cfunctioncubeservice) | 0xd0 (pin) | efd::ISystemService, TSingleton<CFunctionCubeService> | source |
+| [CFunctionCubeService](Class-Atlas---client-ms2-%28C%29#cfunctioncubeservice) | 0xd0 (pin) | efd::ISystemService,<br>TSingleton<CFunctionCubeService> | source |
 | [CGameApp](Class-Atlas---client-ms2-%28C%29#cgameapp) | 0x1d8 (pin) | CWinApp | source |
 | [CGameOptionAccount](Class-Atlas---client-ms2-%28C%29#cgameoptionaccount) | 0x30 (pin) | CBaseOption | source |
 | [CGameOptionBattle](Class-Atlas---client-ms2-%28C%29#cgameoptionbattle) | 0x48 (pin) | CBaseOption | source |
@@ -225,7 +225,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CGroupChatMember](Class-Atlas---client-ms2-%28C%29#cgroupchatmember) | 0x370 (pin) | CPtred | source |
 | [CGuideEntity](Class-Atlas---client-ms2-%28C%29#cguideentity) | 0xd8 (pin) | CPtred | source |
 | [CGuideObject](Class-Atlas---client-ms2-%28C%29#cguideobject) | 0xda8 (pin) | PCBase | source |
-| [CGuildManager](Class-Atlas---client-ms2-%28C%29#cguildmanager) | 0x480 (pin) | TSingleton<CGuildManager>, CGuildInfo | source |
+| [CGuildManager](Class-Atlas---client-ms2-%28C%29#cguildmanager) | 0x480 (pin) | TSingleton<CGuildManager>,<br>CGuildInfo | source |
 | [ChaosLightEffect](Class-Atlas---client-ms2-%28C%29#chaoslighteffect) | 0x150 (pin) | TransitionEffect | source |
 | [ChaosLightEffectLayer](Class-Atlas---client-ms2-%28C%29#chaoslighteffectlayer) | 0xd8 (pin) | Layer | source |
 | [ChaosLightEffectLayerManager](Class-Atlas---client-ms2-%28C%29#chaoslighteffectlayermanager) | 0x28 (pin) | LayerManager | source |
@@ -239,8 +239,8 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CHomeCameraMode](Class-Atlas---client-ms2-%28C%29-2#chomecameramode) | 0x118 (pin) | CCameraMode | source |
 | [CHomeDoctorCinematicComponent](Class-Atlas---client-ms2-%28C%29-2#chomedoctorcinematiccomponent) | 0x38 (scan) | CCinematicComponent | source |
 | [CHomemadeCubeObject](Class-Atlas---client-ms2-%28C%29-2#chomemadecubeobject) | 0xc8 (pin) | CFunctionCubeObject | source |
-| [CIndividualArenaDataTable](Class-Atlas---client-ms2-%28C%29-2#cindividualarenadatatable) | 0x58 (pin) | TSingleton<CIndividualArenaDataTable>, CValidData<CIndividualArenaDataTable> | source |
-| [CInstrumentManager](Class-Atlas---client-ms2-%28C%29-2#cinstrumentmanager) | 0x6c0 (pin) | IWorldServiceCallback, UIBuddyEventListener, TSingleton<CInstrumentManager> | source |
+| [CIndividualArenaDataTable](Class-Atlas---client-ms2-%28C%29-2#cindividualarenadatatable) | 0x58 (pin) | TSingleton<CIndividualArenaDataTable>,<br>CValidData<CIndividualArenaDataTable> | source |
+| [CInstrumentManager](Class-Atlas---client-ms2-%28C%29-2#cinstrumentmanager) | 0x6c0 (pin) | IWorldServiceCallback,<br>UIBuddyEventListener,<br>TSingleton<CInstrumentManager> | source |
 | [CInteractBillBoardObject](Class-Atlas---client-ms2-%28C%29-2#cinteractbillboardobject) | 0xe8 (pin) | CInteractMeshObject | source |
 | [CInteractDisplayImage](Class-Atlas---client-ms2-%28C%29-2#cinteractdisplayimage) | 0xf0 (pin) | CInteractObject | source |
 | [CInteractGatheringObject](Class-Atlas---client-ms2-%28C%29-2#cinteractgatheringobject) | 0xe0 (pin) | CInteractMeshObject | source |
@@ -258,8 +258,8 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CItemUgcMesh](Class-Atlas---client-ms2-%28C%29-2#citemugcmesh) | 0x30 (pin) | CPtred | source |
 | [CItemUgcMeshContainer](Class-Atlas---client-ms2-%28C%29-2#citemugcmeshcontainer) | 0x38 (pin) | CPtred | source |
 | [CKfmCubeGuide](Class-Atlas---client-ms2-%28C%29-2#ckfmcubeguide) | 0x38 (pin) | CCubeGuideWrapper | source |
-| [CKfmModel](Class-Atlas---client-ms2-%28C%29-2#ckfmmodel) | 0x140 (pin) | CEquipModel, NiActorManager::CallbackObject | source |
-| [ClearCachedShaderFunctor](Class-Atlas---client-ms2-%28C%29-2#clearcachedshaderfunctor) | 0x18 (pin) | SceneGraphService::EntitySceneGraphFunctor, SceneGraphService::HandleSceneGraphFunctor | source |
+| [CKfmModel](Class-Atlas---client-ms2-%28C%29-2#ckfmmodel) | 0x140 (pin) | CEquipModel,<br>NiActorManager::CallbackObject | source |
+| [ClearCachedShaderFunctor](Class-Atlas---client-ms2-%28C%29-2#clearcachedshaderfunctor) | 0x18 (pin) | SceneGraphService::EntitySceneGraphFunctor,<br>SceneGraphService::HandleSceneGraphFunctor | source |
 | [CLiftableObject](Class-Atlas---client-ms2-%28C%29-2#cliftableobject) | 0x120 (pin) | CPtred | source |
 | [CLiftableTarget](Class-Atlas---client-ms2-%28C%29-2#cliftabletarget) | 0x48 (pin) | CPtred | source |
 | [CLiftableTargetBox](Class-Atlas---client-ms2-%28C%29-2#cliftabletargetbox) | 0x48 (pin) | CLiftableTarget | source |
@@ -267,7 +267,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CLightEffect](Class-Atlas---client-ms2-%28C%29-2#clighteffect) | 0x88 (pin) | TransitionEffect | source |
 | [CLightEffectParam](Class-Atlas---client-ms2-%28C%29-2#clighteffectparam) | 0xb8 (pin) | TransitionEffectParam | source |
 | [CLinearMotionController](Class-Atlas---client-ms2-%28C%29-2#clinearmotioncontroller) | 0x60 (pin) | CMotionController | source |
-| [CLoadingImageTable](Class-Atlas---client-ms2-%28C%29-2#cloadingimagetable) | 0xa8 (pin) | TSingleton<CLoadingImageTable>, CValidData<CLoadingImageTable> | source |
+| [CLoadingImageTable](Class-Atlas---client-ms2-%28C%29-2#cloadingimagetable) | 0xa8 (pin) | TSingleton<CLoadingImageTable>,<br>CValidData<CLoadingImageTable> | source |
 | [CLocalTargetCameraMode](Class-Atlas---client-ms2-%28C%29-2#clocaltargetcameramode) | 0x1f8 (pin) | CTargetCameraMode | source |
 | [CLockCameraMode](Class-Atlas---client-ms2-%28C%29-2#clockcameramode) | 0x78 (pin) | CCameraMode | source |
 | [CLogDialog](Class-Atlas---client-ms2-%28C%29-2#clogdialog) | 0x4e0 (pin) | CToolBaseDialog, CPtred | source |
@@ -277,7 +277,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CMagic](Class-Atlas---client-ms2-%28C%29-2#cmagic) | 0x548 (pin) | CPtred | source |
 | [CMagicData](Class-Atlas---client-ms2-%28C%29-2#cmagicdata) | 0xc0 (pin) | CPtred | source |
 | [CMagicModel](Class-Atlas---client-ms2-%28C%29-2#cmagicmodel) | 0x48 (pin) | CPtred | source |
-| [CMagicService](Class-Atlas---client-ms2-%28C%29-2#cmagicservice) | 0xa0 (scan) | efd::ISystemService, TSingleton<CMagicService> | source |
+| [CMagicService](Class-Atlas---client-ms2-%28C%29-2#cmagicservice) | 0xa0 (scan) | efd::ISystemService,<br>TSingleton<CMagicService> | source |
 | [CMakeupController](Class-Atlas---client-ms2-%28C%29-2#cmakeupcontroller) | 0xe0 (pin) | CItemCustomizeController | source |
 | [CMapMetaManager](Class-Atlas---client-ms2-%28C%29-2#cmapmetamanager) | 0x48 (pin) | NiRefObject | source |
 | [CMemoryDepletionDlg](Class-Atlas---client-ms2-%28C%29-2#cmemorydepletiondlg) | 0x180 (pin) | CDialogEx | source |
@@ -316,16 +316,16 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CMultiServer](Class-Atlas---client-ms2-%28C%29-2#cmultiserver) | 0xa8 (pin) | CPtred | source |
 | [CMultiServerChannel](Class-Atlas---client-ms2-%28C%29-2#cmultiserverchannel) | 0x28 (pin) | CPtred | source |
 | [CNetStreamSound](Class-Atlas---client-ms2-%28C%29-2#cnetstreamsound) | 0x18 (pin) | - | source |
-| [CNetworkService](Class-Atlas---client-ms2-%28C%29-2#cnetworkservice) | 0x350 (pin) | efd::ISystemService, TSingleton<CNetworkService> | source |
+| [CNetworkService](Class-Atlas---client-ms2-%28C%29-2#cnetworkservice) | 0x350 (pin) | efd::ISystemService,<br>TSingleton<CNetworkService> | source |
 | [CNextCinematicComponent](Class-Atlas---client-ms2-%28C%29-2#cnextcinematiccomponent) | 0x40 (scan) | CCinematicComponent | source |
 | [CNifAnimationController](Class-Atlas---client-ms2-%28C%29-2#cnifanimationcontroller) | 0x60 (pin) | NiRefObject | source |
-| [CNifAnimationService](Class-Atlas---client-ms2-%28C%29-2#cnifanimationservice) | 0x60 (pin) | efd::ISystemService, TSingleton<CNifAnimationService> | source |
+| [CNifAnimationService](Class-Atlas---client-ms2-%28C%29-2#cnifanimationservice) | 0x60 (pin) | efd::ISystemService,<br>TSingleton<CNifAnimationService> | source |
 | [CNifCubeGuide](Class-Atlas---client-ms2-%28C%29-2#cnifcubeguide) | 0x40 (pin) | CCubeGuideWrapper | source |
 | [CNifEffect](Class-Atlas---client-ms2-%28C%29-2#cnifeffect) | 0xd8 (pin) | CEffect | source |
 | [CNifEffectParam](Class-Atlas---client-ms2-%28C%29-2#cnifeffectparam) | 0xc0 (pin) | CEffectParam | source |
-| [CNifLoadingService](Class-Atlas---client-ms2-%28C%29-2#cnifloadingservice) | 0x108 (pin) | efd::ISystemService, TSingleton<CNifLoadingService> | source |
+| [CNifLoadingService](Class-Atlas---client-ms2-%28C%29-2#cnifloadingservice) | 0x108 (pin) | efd::ISystemService,<br>TSingleton<CNifLoadingService> | source |
 | [CNifModel](Class-Atlas---client-ms2-%28C%29-2#cnifmodel) | 0x128 (pin) | CEquipModel | source |
-| [CNiStreamLoadThread](Class-Atlas---client-ms2-%28C%29-2#cnistreamloadthread) | 0x140 (pin) | CThread, TSingleton<CNiStreamLoadThread> | source |
+| [CNiStreamLoadThread](Class-Atlas---client-ms2-%28C%29-2#cnistreamloadthread) | 0x140 (pin) | CThread,<br>TSingleton<CNiStreamLoadThread> | source |
 | [CNMEventHandler](Class-Atlas---client-ms2-%28C%29-2#cnmeventhandler) | 0x8 (comment) | - | source |
 | [CNodeViewerDlg](Class-Atlas---client-ms2-%28C%29-2#cnodeviewerdlg) | 0x150 (pin) | CDialog | source |
 | [CNPCRotationOverrider](Class-Atlas---client-ms2-%28C%29-2#cnpcrotationoverrider) | 0x20 (pin) | NiRefObject | source |
@@ -338,7 +338,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CNXMan](Class-Atlas---client-ms2-%28C%29-2#cnxman) | 0xc8 (pin) | TSingleton<CNXMan> | source |
 | [ColorPerspectiveRenderStep](Class-Atlas---client-ms2-%28C%29-2#colorperspectiverenderstep) | 0xc0 (scan) | ReloadablePostProcess | source |
 | [ColumnMap](Class-Atlas---client-ms2-%28C%29-2#columnmap) | - | ColumnMapBase | source |
-| [CommonEffectDummy](Class-Atlas---client-ms2-%28C%29-2#commoneffectdummy) | 0x20 (pin) | TSingleton<CommonEffectDummy>, CValidData<CommonEffectDummy> | source |
+| [CommonEffectDummy](Class-Atlas---client-ms2-%28C%29-2#commoneffectdummy) | 0x20 (pin) | TSingleton<CommonEffectDummy>,<br>CValidData<CommonEffectDummy> | source |
 | [COrbMovement](Class-Atlas---client-ms2-%28C%29-2#corbmovement) | 0x60 (pin) | INodeMovement | source |
 | [CostumeManager](Class-Atlas---client-ms2-%28C%29-2#costumemanager) | 0x58 (pin) | CPtred | source |
 | [CPaneltyResolveCinematicComponent](Class-Atlas---client-ms2-%28C%29-2#cpaneltyresolvecinematiccomponent) | 0x38 (scan) | CCinematicComponent | source |
@@ -360,7 +360,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CQuestAcceptCinematicComponent](Class-Atlas---client-ms2-%28C%29-3#cquestacceptcinematiccomponent) | 0x38 (scan) | CCinematicComponent | source |
 | [CQuestCommon](Class-Atlas---client-ms2-%28C%29-3#cquestcommon) | 0x8 (pin) | - | source |
 | [CQuestCompleteCinematicComponent](Class-Atlas---client-ms2-%28C%29-3#cquestcompletecinematiccomponent) | 0x38 (scan) | CCinematicComponent | source |
-| [CQuestManager](Class-Atlas---client-ms2-%28C%29-3#cquestmanager) | 0x270 (pin) | TSingleton<CQuestManager>, UIItemEventListener, CQuestManagerCommon | source |
+| [CQuestManager](Class-Atlas---client-ms2-%28C%29-3#cquestmanager) | 0x270 (pin) | TSingleton<CQuestManager>,<br>UIItemEventListener,<br>CQuestManagerCommon | source |
 | [CQuestProgressCinematicComponent](Class-Atlas---client-ms2-%28C%29-3#cquestprogresscinematiccomponent) | 0x40 (scan) | CCloseCinematicComponent | source |
 | [CQuestUIData](Class-Atlas---client-ms2-%28C%29-3#cquestuidata) | 0x90 (pin) | CPtred, CValidData<CQuestUIData> | source |
 | [CRandomEffect](Class-Atlas---client-ms2-%28C%29-3#crandomeffect) | 0x38 (pin) | CEffect | source |
@@ -372,7 +372,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CRegionSkillObject](Class-Atlas---client-ms2-%28C%29-3#cregionskillobject) | 0x158 (pin) | CPtred | source |
 | [CRenderCallback](Class-Atlas---client-ms2-%28C%29-3#crendercallback) | 0x8 (pin) | NiRenderer::CallbackObject | source |
 | [CResearchAndDevelopmentDialog](Class-Atlas---client-ms2-%28C%29-3#cresearchanddevelopmentdialog) | 0x280 (pin) | CDialogEx | source |
-| [CRewardPreviewTable](Class-Atlas---client-ms2-%28C%29-3#crewardpreviewtable) | 0x88 (pin) | TSingleton<CRewardPreviewTable>, CValidData<CRewardPreviewTable> | source |
+| [CRewardPreviewTable](Class-Atlas---client-ms2-%28C%29-3#crewardpreviewtable) | 0x88 (pin) | TSingleton<CRewardPreviewTable>,<br>CValidData<CRewardPreviewTable> | source |
 | [CRibbonEffect](Class-Atlas---client-ms2-%28C%29-3#cribboneffect) | 0x80 (pin) | CEffect | source |
 | [CRibbonEffectParam](Class-Atlas---client-ms2-%28C%29-3#cribboneffectparam) | 0x68 (pin) | CEffectParam | source |
 | [CRouletteCinematicComponent](Class-Atlas---client-ms2-%28C%29-3#croulettecinematiccomponent) | 0x40 (scan) | CCinematicComponent | source |
@@ -380,20 +380,20 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CRPGCameraMode](Class-Atlas---client-ms2-%28C%29-3#crpgcameramode) | 0x108 (pin) | CTargetCameraMode | source |
 | [CScaleModifier](Class-Atlas---client-ms2-%28C%29-3#cscalemodifier) | 0x30 (pin) | NiRefObject | source |
 | [CSceneStateBase](Class-Atlas---client-ms2-%28C%29-3#cscenestatebase) | 0x10 (pin) | efd::IBase | source |
-| [CSceneStateGame](Class-Atlas---client-ms2-%28C%29-3#cscenestategame) | 0x78 (pin) | CSceneStateBase, IWorldServiceCallback | source |
+| [CSceneStateGame](Class-Atlas---client-ms2-%28C%29-3#cscenestategame) | 0x78 (pin) | CSceneStateBase,<br>IWorldServiceCallback | source |
 | [CSceneStateLoading](Class-Atlas---client-ms2-%28C%29-3#cscenestateloading) | 0x10 (pin) | CSceneStateBase | source |
-| [CSceneStateLogin](Class-Atlas---client-ms2-%28C%29-3#cscenestatelogin) | 0x18 (pin) | CSceneStateBase, IWorldServiceCallback | source |
-| [CSceneStateLogo](Class-Atlas---client-ms2-%28C%29-3#cscenestatelogo) | 0x18 (pin) | CSceneStateBase, IWorldServiceCallback | source |
-| [CSceneStateModeSelect](Class-Atlas---client-ms2-%28C%29-3#cscenestatemodeselect) | 0x18 (pin) | CSceneStateBase, IWorldServiceCallback | source |
-| [CSceneStateMove](Class-Atlas---client-ms2-%28C%29-3#cscenestatemove) | 0x60 (pin) | CSceneStateBase, IWorldServiceCallback | source |
-| [CSceneStateMulti](Class-Atlas---client-ms2-%28C%29-3#cscenestatemulti) | 0x1a0 (pin) | CSceneStateBase, IWorldServiceCallback, IMessageListener | source |
-| [CSceneStateRelocateWorld](Class-Atlas---client-ms2-%28C%29-3#cscenestaterelocateworld) | 0x20 (pin) | CSceneStateBase, IWorldServiceCallback | source |
+| [CSceneStateLogin](Class-Atlas---client-ms2-%28C%29-3#cscenestatelogin) | 0x18 (pin) | CSceneStateBase,<br>IWorldServiceCallback | source |
+| [CSceneStateLogo](Class-Atlas---client-ms2-%28C%29-3#cscenestatelogo) | 0x18 (pin) | CSceneStateBase,<br>IWorldServiceCallback | source |
+| [CSceneStateModeSelect](Class-Atlas---client-ms2-%28C%29-3#cscenestatemodeselect) | 0x18 (pin) | CSceneStateBase,<br>IWorldServiceCallback | source |
+| [CSceneStateMove](Class-Atlas---client-ms2-%28C%29-3#cscenestatemove) | 0x60 (pin) | CSceneStateBase,<br>IWorldServiceCallback | source |
+| [CSceneStateMulti](Class-Atlas---client-ms2-%28C%29-3#cscenestatemulti) | 0x1a0 (pin) | CSceneStateBase,<br>IWorldServiceCallback,<br>IMessageListener | source |
+| [CSceneStateRelocateWorld](Class-Atlas---client-ms2-%28C%29-3#cscenestaterelocateworld) | 0x20 (pin) | CSceneStateBase,<br>IWorldServiceCallback | source |
 | [CScreenEffectBase](Class-Atlas---client-ms2-%28C%29-3#cscreeneffectbase) | 0x50 (pin) | CPtred | source |
 | [CSelectableBeautyCinematicComponent](Class-Atlas---client-ms2-%28C%29-3#cselectablebeautycinematiccomponent) | 0x38 (scan) | CSelectableDistractorCinematicComponent | source |
 | [CSelectableDistractorCinematicComponent](Class-Atlas---client-ms2-%28C%29-3#cselectabledistractorcinematiccomponent) | 0x38 (scan) | CDistractorCinematicComponent | source |
 | [CSelectableTalkCinematicComponent](Class-Atlas---client-ms2-%28C%29-3#cselectabletalkcinematiccomponent) | 0x38 (scan) | CDistractorCinematicComponent | source |
 | [CSellUGCMapCinematicComponent](Class-Atlas---client-ms2-%28C%29-3#csellugcmapcinematiccomponent) | 0x38 (scan) | CCinematicComponent | source |
-| [CServerListTable](Class-Atlas---client-ms2-%28C%29-3#cserverlisttable) | 0x58 (pin) | TSingleton<CServerListTable>, CValidData<CServerListTable> | source |
+| [CServerListTable](Class-Atlas---client-ms2-%28C%29-3#cserverlisttable) | 0x58 (pin) | TSingleton<CServerListTable>,<br>CValidData<CServerListTable> | source |
 | [cShapeDescCopier](Class-Atlas---client-ms2-%28C%29-3#cshapedesccopier) | - | - | source |
 | [CSidePopupCondition](Class-Atlas---client-ms2-%28C%29-3#csidepopupcondition) | 0x20 (pin) | ClassObject | source |
 | [CSidePopupConditionBossRegen](Class-Atlas---client-ms2-%28C%29-3#csidepopupconditionbossregen) | 0x20 (scan) | CSidePopupCondition | source |
@@ -433,21 +433,21 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CSmartPushSafeRiding](Class-Atlas---client-ms2-%28C%29-3#csmartpushsaferiding) | 0x38 (pin) | CSmartPush | source |
 | [CSmartPushSafeWaterRiding](Class-Atlas---client-ms2-%28C%29-3#csmartpushsafewaterriding) | 0x38 (pin) | CSmartPush | source |
 | [CSmartPushSafeWaterRidingToggle](Class-Atlas---client-ms2-%28C%29-3#csmartpushsafewaterridingtoggle) | 0x38 (pin) | CSmartPush | source |
-| [CSmartPushTable](Class-Atlas---client-ms2-%28C%29-3#csmartpushtable) | 0xa0 (pin) | TSingleton<CSmartPushTable>, CValidData<CSmartPushTable> | source |
+| [CSmartPushTable](Class-Atlas---client-ms2-%28C%29-3#csmartpushtable) | 0xa0 (pin) | TSingleton<CSmartPushTable>,<br>CValidData<CSmartPushTable> | source |
 | [CSoapResult](Class-Atlas---client-ms2-%28C%29-3#csoapresult) | 0x28 (pin) | CPtred | source |
 | [CSocketBase](Class-Atlas---client-ms2-%28C%29-3#csocketbase) | 0x8 (pin) | - | source |
 | [CSocketThread](Class-Atlas---client-ms2-%28C%29-3#csocketthread) | 0x100 (pin) | CPtred, CThread | source |
-| [CSoundDlg](Class-Atlas---client-ms2-%28C%29-3#csounddlg) | 0x8c0 (pin) | CToolBaseDialog, TSingleton<CSoundDlg> | source |
+| [CSoundDlg](Class-Atlas---client-ms2-%28C%29-3#csounddlg) | 0x8c0 (pin) | CToolBaseDialog,<br>TSingleton<CSoundDlg> | source |
 | [CSoundEvent](Class-Atlas---client-ms2-%28C%29-3#csoundevent) | 0x38 (pin) | CPtred | source |
 | [CSoundEventEffect](Class-Atlas---client-ms2-%28C%29-3#csoundeventeffect) | 0x68 (pin) | CEffect | source |
 | [CSoundEventEffectParam](Class-Atlas---client-ms2-%28C%29-3#csoundeventeffectparam) | 0x110 (pin) | CEffectParam | source |
 | [CSoundEventMgr](Class-Atlas---client-ms2-%28C%29-3#csoundeventmgr) | 0x120 (pin) | TSingleton<CSoundEventMgr> | source |
 | [CSoundMusicEffect](Class-Atlas---client-ms2-%28C%29-3#csoundmusiceffect) | 0x40 (pin) | CEffect | source |
 | [CSoundMusicEffectParam](Class-Atlas---client-ms2-%28C%29-3#csoundmusiceffectparam) | 0x68 (pin) | CEffectParam | source |
-| [CSoundService](Class-Atlas---client-ms2-%28C%29-3#csoundservice) | 0x98 (pin) | TSingleton<CSoundService>, efd::ISystemService | source |
+| [CSoundService](Class-Atlas---client-ms2-%28C%29-3#csoundservice) | 0x98 (pin) | TSingleton<CSoundService>,<br>efd::ISystemService | source |
 | [CSplashDamageRecord](Class-Atlas---client-ms2-%28C%29-3#csplashdamagerecord) | 0xd8 (pin) | CDamageRecord | source |
 | [CStateManager](Class-Atlas---client-ms2-%28C%29-3#cstatemanager) | 0x98 (pin) | CPtred | source |
-| [CStateService](Class-Atlas---client-ms2-%28C%29-3#cstateservice) | 0x60 (pin) | TSingleton<CStateService>, efd::ISystemService | source |
+| [CStateService](Class-Atlas---client-ms2-%28C%29-3#cstateservice) | 0x60 (pin) | TSingleton<CStateService>,<br>efd::ISystemService | source |
 | [CStatMeterData](Class-Atlas---client-ms2-%28C%29-3#cstatmeterdata) | 0x40 (pin) | CPtred | source |
 | [CStatPointManager](Class-Atlas---client-ms2-%28C%29-3#cstatpointmanager) | 0xc0 (pin) | CPtred | source |
 | [CStatusEffect](Class-Atlas---client-ms2-%28C%29-3#cstatuseffect) | 0x48 (pin) | CEffect | source |
@@ -455,7 +455,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CStopCinematicComponent](Class-Atlas---client-ms2-%28C%29-3#cstopcinematiccomponent) | 0x38 (scan) | CCinematicComponent | source |
 | [CStore](Class-Atlas---client-ms2-%28C%29-3#cstore) | 0xa0 (pin) | - | source |
 | [CStoryBookData](Class-Atlas---client-ms2-%28C%29-3#cstorybookdata) | 0x68 (pin) | CPtred | source |
-| [CStoryBookTable](Class-Atlas---client-ms2-%28C%29-3#cstorybooktable) | 0x58 (pin) | TSingleton<CStoryBookTable>, CValidData<CStoryBookTable> | source |
+| [CStoryBookTable](Class-Atlas---client-ms2-%28C%29-3#cstorybooktable) | 0x58 (pin) | TSingleton<CStoryBookTable>,<br>CValidData<CStoryBookTable> | source |
 | [CSwooshEffect](Class-Atlas---client-ms2-%28C%29-3#cswoosheffect) | 0xf0 (pin) | CEffect | source |
 | [CSwooshEffectParam](Class-Atlas---client-ms2-%28C%29-3#cswoosheffectparam) | 0x78 (pin) | CEffectParam | source |
 | [CTailEffectObject](Class-Atlas---client-ms2-%28C%29-3#ctaileffectobject) | 0x50 (pin) | CPtred | source |
@@ -476,9 +476,9 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CToolTreeNodesDialog](Class-Atlas---client-ms2-%28C-G%29#ctooltreenodesdialog) | 0x228 (pin) | CDialog | source |
 | [CTPSCameraMode](Class-Atlas---client-ms2-%28C-G%29#ctpscameramode) | 0x148 (pin) | CFPSCameraMode | source |
 | [CTradeManagerEx](Class-Atlas---client-ms2-%28C-G%29#ctrademanagerex) | 0x30 (pin) | TSingleton<CTradeManagerEx> | source |
-| [CTriggerService](Class-Atlas---client-ms2-%28C-G%29#ctriggerservice) | 0xc8 (pin) | efd::ISystemService, IWorldServiceCallback, TSingleton<CTriggerService> | source |
+| [CTriggerService](Class-Atlas---client-ms2-%28C-G%29#ctriggerservice) | 0xc8 (pin) | efd::ISystemService,<br>IWorldServiceCallback,<br>TSingleton<CTriggerService> | source |
 | [CubeHolderManager](Class-Atlas---client-ms2-%28C-G%29#cubeholdermanager) | 0x48 (pin) | TSingleton<CubeHolderManager> | source |
-| [CubeMapInformationService](Class-Atlas---client-ms2-%28C-G%29#cubemapinformationservice) | 0x4a8 (pin) | efd::ISystemService, TSingleton<CubeMapInformationService> | source |
+| [CubeMapInformationService](Class-Atlas---client-ms2-%28C-G%29#cubemapinformationservice) | 0x4a8 (pin) | efd::ISystemService,<br>TSingleton<CubeMapInformationService> | source |
 | [CubeSpawnObject](Class-Atlas---client-ms2-%28C-G%29#cubespawnobject) | 0xdd0 (pin) | PCBase | source |
 | [CUGCBallObject](Class-Atlas---client-ms2-%28C-G%29#cugcballobject) | 0x180 (pin) | GameObject | source |
 | [CUgcCompress](Class-Atlas---client-ms2-%28C-G%29#cugccompress) | 0x38 (pin) | - | source |
@@ -503,7 +503,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CUgcImageConverter](Class-Atlas---client-ms2-%28C-G%29#cugcimageconverter) | 0x38 (pin) | - | source |
 | [CUGCMapItem](Class-Atlas---client-ms2-%28C-G%29#cugcmapitem) | 0x40 (pin) | CPtred | source |
 | [CUgcSignCinematicComponent](Class-Atlas---client-ms2-%28C-G%29#cugcsigncinematiccomponent) | 0x38 (scan) | CCinematicComponent | source |
-| [CUIService](Class-Atlas---client-ms2-%28C-G%29#cuiservice) | 0x270 (scan) | efd::ISystemService, TSingleton<CUIService> | source |
+| [CUIService](Class-Atlas---client-ms2-%28C-G%29#cuiservice) | 0x270 (scan) | efd::ISystemService,<br>TSingleton<CUIService> | source |
 | [CUploadFile](Class-Atlas---client-ms2-%28C-G%29#cuploadfile) | 0x58 (pin) | CPtred | source |
 | [CUserCommandCli](Class-Atlas---client-ms2-%28C-G%29#cusercommandcli) | 0x120 (pin) | TSingleton<CUserCommandCli> | source |
 | [CUserReportData](Class-Atlas---client-ms2-%28C-G%29#cuserreportdata) | 0x118 (pin) | CPtred | source |
@@ -518,10 +518,10 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CWeaponAction](Class-Atlas---client-ms2-%28C-G%29#cweaponaction) | 0x30 (pin) | CPtred | source |
 | [CWeaponActionTable](Class-Atlas---client-ms2-%28C-G%29#cweaponactiontable) | 0x8 (pin) | CValidData<CWeaponActionTable> | source |
 | [CWeaponAllow](Class-Atlas---client-ms2-%28C-G%29#cweaponallow) | 0x38 (pin) | CPtred | source |
-| [CWindowService](Class-Atlas---client-ms2-%28C-G%29#cwindowservice) | 0xd8 (pin) | efd::Win32PlatformService, TSingleton<CWindowService> | source |
+| [CWindowService](Class-Atlas---client-ms2-%28C-G%29#cwindowservice) | 0xd8 (pin) | efd::Win32PlatformService,<br>TSingleton<CWindowService> | source |
 | [CWireframeManager](Class-Atlas---client-ms2-%28C-G%29#cwireframemanager) | 0x48 (pin) | NiRefObject | source |
 | [CZlibPacket](Class-Atlas---client-ms2-%28C-G%29#czlibpacket) | 0xa8 (pin) | CPtred | source |
-| [DecoEditService](Class-Atlas---client-ms2-%28C-G%29#decoeditservice) | 0xb8 (pin) | efd::ISystemService, IWorldServiceCallback, TSingleton<DecoEditService> | source |
+| [DecoEditService](Class-Atlas---client-ms2-%28C-G%29#decoeditservice) | 0xb8 (pin) | efd::ISystemService,<br>IWorldServiceCallback,<br>TSingleton<DecoEditService> | source |
 | [DecoItem](Class-Atlas---client-ms2-%28C-G%29#decoitem) | 0x168 (pin) | GameObject | source |
 | [DecoLayer](Class-Atlas---client-ms2-%28C-G%29#decolayer) | 0x48 (pin) | CPtred | source |
 | [DelegateImplBase](Class-Atlas---client-ms2-%28C-G%29#delegateimplbase) | - | - | source |
@@ -541,13 +541,13 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [EffectDataManager](Class-Atlas---client-ms2-%28C-G%29#effectdatamanager) | 0x68 (pin) | TSingleton<EffectDataManager> | source |
 | [EffectDummyGroup](Class-Atlas---client-ms2-%28C-G%29#effectdummygroup) | 0x30 (pin) | CPtred | source |
 | [EffectNode](Class-Atlas---client-ms2-%28C-G%29#effectnode) | 0x190 (pin) | LightUnaffectedNode | source |
-| [EffectSkipMgr](Class-Atlas---client-ms2-%28C-G%29#effectskipmgr) | 0x290 (pin) | TSingleton<EffectSkipMgr>, CValidData<EffectSkipMgr> | source |
+| [EffectSkipMgr](Class-Atlas---client-ms2-%28C-G%29#effectskipmgr) | 0x290 (pin) | TSingleton<EffectSkipMgr>,<br>CValidData<EffectSkipMgr> | source |
 | [ELSAccess](Class-Atlas---client-ms2-%28C-G%29#elsaccess) | - | egf::EntityLoaderService | source |
 | [EnchantScrollSlot](Class-Atlas---client-ms2-%28C-G%29#enchantscrollslot) | 0xa8 (pin) | MS2DragSlot | source |
 | [EngineLog](Class-Atlas---client-ms2-%28C-G%29#enginelog) | 0x8 (pin) | TSingleton<EngineLog> | source |
 | [EntityHelper::SceneGraphMeshFunctor](Class-Atlas---client-ms2-%28C-G%29#entityhelperscenegraphmeshfunctor) | - | - | source |
 | [EntityInstancing](Class-Atlas---client-ms2-%28C-G%29#entityinstancing) | 0xe8 (pin) | MeshInstancing | source |
-| [EntityWorldManager](Class-Atlas---client-ms2-%28C-G%29#entityworldmanager) | 0x118 (pin) | efd::ISystemService, IWorldServiceCallback, TSingleton<EntityWorldManager> | source |
+| [EntityWorldManager](Class-Atlas---client-ms2-%28C-G%29#entityworldmanager) | 0x118 (pin) | efd::ISystemService,<br>IWorldServiceCallback,<br>TSingleton<EntityWorldManager> | source |
 | [Equipment::SetEffectInfo](Class-Atlas---client-ms2-%28C-G%29#equipmentseteffectinfo) | 0x40 (pin) | CPtred | source |
 | [EquipModelNullApplier](Class-Atlas---client-ms2-%28C-G%29#equipmodelnullapplier) | 0x18 (pin) | IEquipModelForceApplier | source |
 | [EquipModelWindApplier](Class-Atlas---client-ms2-%28C-G%29#equipmodelwindapplier) | 0x20 (pin) | IEquipModelForceApplier | source |
@@ -589,7 +589,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [GameEventTrafficOptimizerCli](Class-Atlas---client-ms2-%28G-M%29#gameeventtrafficoptimizercli) | 0xf0 (scan) | GameEventTrafficOptimizer | source |
 | [GameEventUpdateStringCli](Class-Atlas---client-ms2-%28G-M%29#gameeventupdatestringcli) | 0xd8 (scan) | GameEventUpdateString | source |
 | [GameEventWorldmapIconCli](Class-Atlas---client-ms2-%28G-M%29#gameeventworldmapiconcli) | 0xd8 (scan) | GameEventWorldmapIcon | source |
-| [GameObject](Class-Atlas---client-ms2-%28G-M%29#gameobject) | 0x140 (pin) | efd::IBase, NiActorManager::CallbackObject | source |
+| [GameObject](Class-Atlas---client-ms2-%28G-M%29#gameobject) | 0x140 (pin) | efd::IBase,<br>NiActorManager::CallbackObject | source |
 | [GameObjectController](Class-Atlas---client-ms2-%28G-M%29#gameobjectcontroller) | 0xf8 (pin) | - | source |
 | [GameObjectControllerHitReport](Class-Atlas---client-ms2-%28G-M%29#gameobjectcontrollerhitreport) | 0x38 (pin) | NxUserControllerHitReport | source |
 | [GameObjectEffectNifCtx](Class-Atlas---client-ms2-%28G-M%29#gameobjecteffectnifctx) | 0x38 (pin) | CPtred | source |
@@ -628,7 +628,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [GemStoneSlot](Class-Atlas---client-ms2-%28G-M%29#gemstoneslot) | 0xf8 (pin) | ItemInfoSlot | source |
 | [GemStoneSlotBag](Class-Atlas---client-ms2-%28G-M%29#gemstoneslotbag) | 0xa0 (pin) | DragSlotBag | source |
 | [GfxImageLoaderParam](Class-Atlas---client-ms2-%28G-M%29#gfximageloaderparam) | 0x30 (pin) | ImageLoaderParam | source |
-| [GFxLogger](Class-Atlas---client-ms2-%28G-M%29#gfxlogger) | 0x10 (scan) | Scaleform::Log, Scaleform::RefCountBase<class Scaleform::Log, 2>, Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountImpl, 2>, Scaleform::RefCountImpl, Scaleform::RefCountImplCore | source |
+| [GFxLogger](Class-Atlas---client-ms2-%28G-M%29#gfxlogger) | 0x10 (scan) | Scaleform::Log,<br>Scaleform::RefCountBase<class<br>Scaleform::Log, 2>,<br>Scaleform::RefCountBaseStatImpl<class<br>Scaleform::RefCountImpl, 2>,<br>Scaleform::RefCountImpl,<br>Scaleform::RefCountImplCore | source |
 | [GFxMovieBackground](Class-Atlas---client-ms2-%28G-M%29#gfxmoviebackground) | 0xe8 (pin) | GFxMovieEventHandler | source |
 | [GFxMovieDamage](Class-Atlas---client-ms2-%28G-M%29#gfxmoviedamage) | 0x138 (pin) | GFxMovieEventHandler | source |
 | [GFxMovieUgc](Class-Atlas---client-ms2-%28G-M%29#gfxmovieugc) | 0xc0 (pin) | GFxMovieEventHandler | source |
@@ -636,7 +636,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [GPUManager](Class-Atlas---client-ms2-%28G-M%29#gpumanager) | 0x78 (pin) | TSingleton<GPUManager> | source |
 | [GroupMessengerData::TalkLog](Class-Atlas---client-ms2-%28G-M%29#groupmessengerdatatalklog) | 0x38 (pin) | CPtred | source |
 | [GroupMessengerData::TalkLogList](Class-Atlas---client-ms2-%28G-M%29#groupmessengerdatatalkloglist) | 0x60 (pin) | CPtred | source |
-| [HardwareInstancingService](Class-Atlas---client-ms2-%28G-M%29#hardwareinstancingservice) | 0xb0 (pin) | efd::ISystemService, egf::IPropertyCallback, IWorldServiceCallback | source |
+| [HardwareInstancingService](Class-Atlas---client-ms2-%28G-M%29#hardwareinstancingservice) | 0xb0 (pin) | efd::ISystemService,<br>egf::IPropertyCallback,<br>IWorldServiceCallback | source |
 | [HeatShimmerRenderStep](Class-Atlas---client-ms2-%28G-M%29#heatshimmerrenderstep) | 0xa0 (scan) | PostProcessEffect | source |
 | [HoldAction](Class-Atlas---client-ms2-%28G-M%29#holdaction) | 0x28 (pin) | ActionKeyObject | source |
 | [Holder](Class-Atlas---client-ms2-%28G-M%29#holder) | - | - | source |
@@ -656,8 +656,8 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [InteractAction](Class-Atlas---client-ms2-%28G-M%29#interactaction) | 0x28 (pin) | ActionKeyObject | source |
 | [InteractNpcAction](Class-Atlas---client-ms2-%28G-M%29#interactnpcaction) | 0x28 (pin) | ActionKeyObject | source |
 | [InvalidCallException](Class-Atlas---client-ms2-%28G-M%29#invalidcallexception) | 0x18 (scan) | std::exception | source |
-| [InvenSlot](Class-Atlas---client-ms2-%28G-M%29#invenslot) | 0xa0 (pin) | MS2DragSlot, UIQuestEventListener | source |
-| [InventorySlotBag](Class-Atlas---client-ms2-%28G-M%29#inventoryslotbag) | 0xa0 (pin) | DragSlotBag, UIItemEventListener, UIUGCEventListener | source |
+| [InvenSlot](Class-Atlas---client-ms2-%28G-M%29#invenslot) | 0xa0 (pin) | MS2DragSlot,<br>UIQuestEventListener | source |
+| [InventorySlotBag](Class-Atlas---client-ms2-%28G-M%29#inventoryslotbag) | 0xa0 (pin) | DragSlotBag,<br>UIItemEventListener,<br>UIUGCEventListener | source |
 | [IRteWorldObject](Class-Atlas---client-ms2-%28G-M%29#irteworldobject) | - | IUnknown | source |
 | [ISocketCallBack](Class-Atlas---client-ms2-%28G-M%29#isocketcallback) | 0x8 (pin) | - | source |
 | [It](Class-Atlas---client-ms2-%28G-M%29#it) | - | - | source |
@@ -675,11 +675,11 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [ItemScrollSlot](Class-Atlas---client-ms2-%28G-M%29#itemscrollslot) | 0xc0 (pin) | MS2DragSlot | source |
 | [ItemSlotBag](Class-Atlas---client-ms2-%28G-M%29#itemslotbag) | 0xa0 (pin) | DragSlotBag | source |
 | [ItemSocketSystemPageBase](Class-Atlas---client-ms2-%28G-M%29#itemsocketsystempagebase) | 0x30 (pin) | CPtred | source |
-| [ItemSocketSystemPageGemStoneManage](Class-Atlas---client-ms2-%28G-M%29#itemsocketsystempagegemstonemanage) | 0x150 (pin) | ItemSocketSystemPageBase, UIItemEventListener | source |
+| [ItemSocketSystemPageGemStoneManage](Class-Atlas---client-ms2-%28G-M%29#itemsocketsystempagegemstonemanage) | 0x150 (pin) | ItemSocketSystemPageBase,<br>UIItemEventListener | source |
 | [ItemSocketSystemPageGemstoneSwap](Class-Atlas---client-ms2-%28G-M%29#itemsocketsystempagegemstoneswap) | 0xf8 (pin) | ItemSocketSystemPageBase | source |
-| [ItemSocketSystemPageGemStoneUpgrade](Class-Atlas---client-ms2-%28G-M%29#itemsocketsystempagegemstoneupgrade) | 0x158 (pin) | ItemSocketSystemPageBase, UIItemEventListener | source |
+| [ItemSocketSystemPageGemStoneUpgrade](Class-Atlas---client-ms2-%28G-M%29#itemsocketsystempagegemstoneupgrade) | 0x158 (pin) | ItemSocketSystemPageBase,<br>UIItemEventListener | source |
 | [ItemSocketSystemPageSocketTransfer](Class-Atlas---client-ms2-%28G-M%29#itemsocketsystempagesockettransfer) | 0x130 (pin) | ItemSocketSystemPageBase | source |
-| [ItemSocketSystemPageSocketUnlock](Class-Atlas---client-ms2-%28G-M%29#itemsocketsystempagesocketunlock) | 0x138 (pin) | ItemSocketSystemPageBase, UIItemEventListener | source |
+| [ItemSocketSystemPageSocketUnlock](Class-Atlas---client-ms2-%28G-M%29#itemsocketsystempagesocketunlock) | 0x138 (pin) | ItemSocketSystemPageBase,<br>UIItemEventListener | source |
 | [IUIAvatarEventListener](Class-Atlas---client-ms2-%28G-M%29#iuiavatareventlistener) | 0x8 (pin) | - | source |
 | [JobSystemCli](Class-Atlas---client-ms2-%28G-M%29#jobsystemcli) | 0xb8 (pin) | JobSystem | source |
 | [LapenshardSlot](Class-Atlas---client-ms2-%28G-M%29#lapenshardslot) | 0xa8 (pin) | MS2DragSlot | source |
@@ -717,12 +717,12 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [MonochromeRenderStep](Class-Atlas---client-ms2-%28M-P%29#monochromerenderstep) | 0xa0 (scan) | PostProcessEffect | source |
 | [MotionBlurRenderStep](Class-Atlas---client-ms2-%28M-P%29#motionblurrenderstep) | 0xa0 (scan) | PostProcessEffect | source |
 | [MRTShaderPickerMaterial](Class-Atlas---client-ms2-%28M-P%29#mrtshaderpickermaterial) | - | MS2StandardMaterial | source |
-| [MS2](Class-Atlas---client-ms2-%28M-P%29#ms2) | 0xa8 (pin) | efd::ISystemService, TSingleton<MS2> | source |
+| [MS2](Class-Atlas---client-ms2-%28M-P%29#ms2) | 0xa8 (pin) | efd::ISystemService,<br>TSingleton<MS2> | source |
 | [MS2ActorManager](Class-Atlas---client-ms2-%28M-P%29#ms2actormanager) | 0x158 (pin) | NiActorManager | source |
 | [MS2ActorUpdater](Class-Atlas---client-ms2-%28M-P%29#ms2actorupdater) | 0x30 (pin) | CPtred | source |
 | [MS2AfterImageRenderListProcessor](Class-Atlas---client-ms2-%28M-P%29#ms2afterimagerenderlistprocessor) | 0xe8 (pin) | MS2RenderListProcessor | source |
 | [MS2AnimationService](Class-Atlas---client-ms2-%28M-P%29#ms2animationservice) | 0x138 (pin) | egmAnimation::AnimationService | source |
-| [MS2CameraService](Class-Atlas---client-ms2-%28M-P%29#ms2cameraservice) | 0xa0 (pin) | ecr::CameraService, egf::IPropertyCallback | source |
+| [MS2CameraService](Class-Atlas---client-ms2-%28M-P%29#ms2cameraservice) | 0xa0 (pin) | ecr::CameraService,<br>egf::IPropertyCallback | source |
 | [MS2CharacterDepthMaterial](Class-Atlas---client-ms2-%28M-P%29#ms2characterdepthmaterial) | - | MS2DepthMaterial | source |
 | [MS2DecorationMaterial](Class-Atlas---client-ms2-%28M-P%29#ms2decorationmaterial) | - | MS2StandardMaterial | source |
 | [MS2DefaultShimmerValueMaterial](Class-Atlas---client-ms2-%28M-P%29#ms2defaultshimmervaluematerial) | - | MS2StandardMaterial | source |
@@ -741,10 +741,10 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [MS2FragmentShaderHookAccess](Class-Atlas---client-ms2-%28M-P%29#ms2fragmentshaderhookaccess) | - | MS2FragmentShader | source |
 | [MS2GlassMaterial](Class-Atlas---client-ms2-%28M-P%29#ms2glassmaterial) | - | MS2StandardMaterial | source |
 | [MS2GlowMaterial](Class-Atlas---client-ms2-%28M-P%29#ms2glowmaterial) | - | MS2StandardMaterial | source |
-| [MS2InputService](Class-Atlas---client-ms2-%28M-P%29#ms2inputservice) | 0x150 (pin) | ecrInput::InputService, TSingleton<MS2InputService> | source |
+| [MS2InputService](Class-Atlas---client-ms2-%28M-P%29#ms2inputservice) | 0x150 (pin) | ecrInput::InputService,<br>TSingleton<MS2InputService> | source |
 | [MS2KFMCache](Class-Atlas---client-ms2-%28M-P%29#ms2kfmcache) | 0xe8 (pin) | egmAnimation::KFMCache | source |
 | [MS2KFMFactory](Class-Atlas---client-ms2-%28M-P%29#ms2kfmfactory) | 0x78 (pin) | egmAnimation::KFMFactory | source |
-| [MS2LightService](Class-Atlas---client-ms2-%28M-P%29#ms2lightservice) | 0x188 (pin) | ecr::LightService, egf::IPropertyCallback, IWorldServiceCallback, TSingleton<MS2LightService> | source |
+| [MS2LightService](Class-Atlas---client-ms2-%28M-P%29#ms2lightservice) | 0x188 (pin) | ecr::LightService,<br>egf::IPropertyCallback,<br>IWorldServiceCallback,<br>TSingleton<MS2LightService> | source |
 | [MS2MaterialLibrary](Class-Atlas---client-ms2-%28M-P%29#ms2materiallibrary) | - | NiMaterialLibrary | source |
 | [MS2MaterialNodeLibrary](Class-Atlas---client-ms2-%28M-P%29#ms2materialnodelibrary) | - | - | source |
 | [MS2MaterialSwapProcessor](Class-Atlas---client-ms2-%28M-P%29#ms2materialswapprocessor) | 0x108 (pin) | MS2RenderListProcessor | source |
@@ -757,17 +757,17 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [MS2OutlinePreProcessor](Class-Atlas---client-ms2-%28M-P%29#ms2outlinepreprocessor) | 0xc0 (pin) | NiShaderSortProcessor | source |
 | [MS2OverdrawProcessor](Class-Atlas---client-ms2-%28M-P%29#ms2overdrawprocessor) | 0x100 (pin) | MS2RenderListProcessor | source |
 | [MS2PhysXAllocator](Class-Atlas---client-ms2-%28M-P%29#ms2physxallocator) | 0x8 (pin) | NxUserAllocator, efd::MemObject | source |
-| [MS2PickService](Class-Atlas---client-ms2-%28M-P%29#ms2pickservice) | 0x88 (pin) | ecr::PickService, IWorldServiceCallback | source |
+| [MS2PickService](Class-Atlas---client-ms2-%28M-P%29#ms2pickservice) | 0x88 (pin) | ecr::PickService,<br>IWorldServiceCallback | source |
 | [MS2PNGReader](Class-Atlas---client-ms2-%28M-P%29#ms2pngreader) | 0xe0 (pin) | NiImageReader | source |
 | [MS2PointShadowWriteMaterial](Class-Atlas---client-ms2-%28M-P%29#ms2pointshadowwritematerial) | - | NiPointShadowWriteMaterial | source |
-| [MS2PropService](Class-Atlas---client-ms2-%28M-P%29#ms2propservice) | 0x88 (pin) | ecrPhysX::PropService, egf::IPropertyCallback | source |
+| [MS2PropService](Class-Atlas---client-ms2-%28M-P%29#ms2propservice) | 0x88 (pin) | ecrPhysX::PropService,<br>egf::IPropertyCallback | source |
 | [MS2RenderContext](Class-Atlas---client-ms2-%28M-P%29#ms2rendercontext) | 0xa0 (pin) | ecr::RenderContext | source |
 | [MS2RenderListProcessor](Class-Atlas---client-ms2-%28M-P%29#ms2renderlistprocessor) | 0xe8 (pin) | NiShaderSortProcessor | source |
 | [MS2RenderService](Class-Atlas---client-ms2-%28M-P%29#ms2renderservice) | 0xa0 (pin) | ecr::RenderService | source |
 | [MS2RenderView](Class-Atlas---client-ms2-%28M-P%29#ms2renderview) | 0x70 (pin) | Ni3DRenderView | source |
 | [MS2RenderViewRenderListProcessor](Class-Atlas---client-ms2-%28M-P%29#ms2renderviewrenderlistprocessor) | 0xe8 (pin) | MS2RenderListProcessor | source |
-| [MS2SceneGraphService](Class-Atlas---client-ms2-%28M-P%29#ms2scenegraphservice) | 0x240 (pin) | ecr::SceneGraphService, TSingleton<MS2SceneGraphService> | source |
-| [MS2SceneService](Class-Atlas---client-ms2-%28M-P%29#ms2sceneservice) | 0xa0 (pin) | egfPhysX::SceneService, IWorldServiceCallback | source |
+| [MS2SceneGraphService](Class-Atlas---client-ms2-%28M-P%29#ms2scenegraphservice) | 0x240 (pin) | ecr::SceneGraphService,<br>TSingleton<MS2SceneGraphService> | source |
+| [MS2SceneService](Class-Atlas---client-ms2-%28M-P%29#ms2sceneservice) | 0xa0 (pin) | egfPhysX::SceneService,<br>IWorldServiceCallback | source |
 | [MS2SearchTexturePath](Class-Atlas---client-ms2-%28M-P%29#ms2searchtexturepath) | 0x338 (pin) | NiTextureSearchPath | source |
 | [MS2ShadowClickGenerator](Class-Atlas---client-ms2-%28M-P%29#ms2shadowclickgenerator) | 0x148 (pin) | NiDefaultShadowClickGenerator | source |
 | [MS2ShadowClickValidator](Class-Atlas---client-ms2-%28M-P%29#ms2shadowclickvalidator) | 0x38 (pin) | NiTerrainShadowClickValidator | source |
@@ -780,7 +780,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [MS2TextureDensityProcessor](Class-Atlas---client-ms2-%28M-P%29#ms2texturedensityprocessor) | 0xd0 (pin) | NiShaderSortProcessor | source |
 | [MS2UIMaterial](Class-Atlas---client-ms2-%28M-P%29#ms2uimaterial) | - | MS2StandardMaterial | source |
 | [MS2UIMaterialNodeLibrary](Class-Atlas---client-ms2-%28M-P%29#ms2uimaterialnodelibrary) | - | - | source |
-| [MS2VisualTrackerManager](Class-Atlas---client-ms2-%28M-P%29#ms2visualtrackermanager) | 0x328 (pin) | egmVisualTracker::VisualTrackerService, TSingleton<MS2VisualTrackerManager> | source |
+| [MS2VisualTrackerManager](Class-Atlas---client-ms2-%28M-P%29#ms2visualtrackermanager) | 0x328 (pin) | egmVisualTracker::VisualTrackerService,<br>TSingleton<MS2VisualTrackerManager> | source |
 | [MultiSceneUpdater](Class-Atlas---client-ms2-%28M-P%29#multisceneupdater) | 0x20 (pin) | TSingleton<MultiSceneUpdater> | source |
 | [MusicData](Class-Atlas---client-ms2-%28M-P%29#musicdata) | - | - | source |
 | [MyPC](Class-Atlas---client-ms2-%28M-P%29#mypc) | 0x1808 (pin) | PC, IMessageListener | source |
@@ -831,7 +831,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [NotifyUgcDownloadComplete](Class-Atlas---client-ms2-%28M-P%29#notifyugcdownloadcomplete) | 0x38 (pin) | NotifyObject | source |
 | [NotifyUseSKill](Class-Atlas---client-ms2-%28M-P%29#notifyuseskill) | 0x20 (scan) | NotifyObject | source |
 | [NpcDataCli](Class-Atlas---client-ms2-%28M-P%29#npcdatacli) | 0x5a8 (pin) | CNpcData | source |
-| [NpcDataTableCli](Class-Atlas---client-ms2-%28M-P%29#npcdatatablecli) | 0x160 (pin) | CNpcDataTable, TSingleton<NpcDataTableCli> | source |
+| [NpcDataTableCli](Class-Atlas---client-ms2-%28M-P%29#npcdatatablecli) | 0x160 (pin) | CNpcDataTable,<br>TSingleton<NpcDataTableCli> | source |
 | [NpcShopTabInfo](Class-Atlas---client-ms2-%28M-P%29#npcshoptabinfo) | 0x50 (pin) | ShopTabInfo | source |
 | [NurturingCubeAction](Class-Atlas---client-ms2-%28M-P%29#nurturingcubeaction) | 0x38 (pin) | FunctionCubeAction | source |
 | [NvidiaGPU](Class-Atlas---client-ms2-%28M-P%29#nvidiagpu) | 0xb0 (pin) | GPUBass | source |
@@ -843,7 +843,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [PartyVoteKickUserCli](Class-Atlas---client-ms2-%28M-P%29#partyvotekickusercli) | 0x78 (pin) | PartyVoteCli | source |
 | [PartyVoteReadyCli](Class-Atlas---client-ms2-%28M-P%29#partyvotereadycli) | 0x60 (pin) | PartyVoteCli | source |
 | [PaybackManagerClient](Class-Atlas---client-ms2-%28M-P%29#paybackmanagerclient) | 0x28 (pin) | TSingleton<PaybackManagerClient> | source |
-| [PCActionDataTable](Class-Atlas---client-ms2-%28M-P%29#pcactiondatatable) | 0x60 (pin) | TSingleton<PCActionDataTable>, DataTable<PCActionGroup> | source |
+| [PCActionDataTable](Class-Atlas---client-ms2-%28M-P%29#pcactiondatatable) | 0x60 (pin) | TSingleton<PCActionDataTable>,<br>DataTable<PCActionGroup> | source |
 | [PCActionGroup](Class-Atlas---client-ms2-%28M-P%29#pcactiongroup) | 0x18 (pin) | CPtred | source |
 | [PCActionGroupCustom](Class-Atlas---client-ms2-%28M-P%29#pcactiongroupcustom) | 0x38 (pin) | PCActionGroup | source |
 | [PCActionGroupDefault](Class-Atlas---client-ms2-%28M-P%29#pcactiongroupdefault) | 0x30 (pin) | PCActionGroup | source |
@@ -867,18 +867,18 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [PetInfoBase](Class-Atlas---client-ms2-%28P-S%29#petinfobase) | 0x30 (pin) | CPtred | source |
 | [PetInfoBasic](Class-Atlas---client-ms2-%28P-S%29#petinfobasic) | 0x38 (pin) | PetInfoBase | source |
 | [PetInfoInventory](Class-Atlas---client-ms2-%28P-S%29#petinfoinventory) | 0x38 (pin) | PetInfoBase | source |
-| [PetInfoPreview](Class-Atlas---client-ms2-%28P-S%29#petinfopreview) | 0x48 (pin) | PetInfoBase, IUIAvatarEventListener | source |
+| [PetInfoPreview](Class-Atlas---client-ms2-%28P-S%29#petinfopreview) | 0x48 (pin) | PetInfoBase,<br>IUIAvatarEventListener | source |
 | [PetInfoSkill](Class-Atlas---client-ms2-%28P-S%29#petinfoskill) | 0x30 (pin) | PetInfoBase | source |
 | [PetInfoStat](Class-Atlas---client-ms2-%28P-S%29#petinfostat) | 0x30 (pin) | PetInfoBase | source |
 | [PetRemakeOptionBase](Class-Atlas---client-ms2-%28P-S%29#petremakeoptionbase) | 0x28 (pin) | CPtred | source |
 | [PetRemakeOptionBoard](Class-Atlas---client-ms2-%28P-S%29#petremakeoptionboard) | 0x58 (pin) | PetRemakeOptionBase | source |
 | [PetRemakeOptionPetCard](Class-Atlas---client-ms2-%28P-S%29#petremakeoptionpetcard) | 0x38 (pin) | PetRemakeOptionBase | source |
 | [PetRemakeOptionPetIngredient](Class-Atlas---client-ms2-%28P-S%29#petremakeoptionpetingredient) | 0x38 (pin) | PetRemakeOptionBase | source |
-| [PetSlot](Class-Atlas---client-ms2-%28P-S%29#petslot) | 0xa0 (pin) | MS2DragSlot, UIQuestEventListener | source |
+| [PetSlot](Class-Atlas---client-ms2-%28P-S%29#petslot) | 0xa0 (pin) | MS2DragSlot,<br>UIQuestEventListener | source |
 | [PetSlotBag](Class-Atlas---client-ms2-%28P-S%29#petslotbag) | 0x90 (pin) | DragSlotBag, UIItemEventListener | source |
 | [PortalAction](Class-Atlas---client-ms2-%28P-S%29#portalaction) | 0x38 (pin) | ActionKeyObject | source |
 | [PortraitPC](Class-Atlas---client-ms2-%28P-S%29#portraitpc) | 0x1348 (pin) | ClonePC, UIItemEventListener | source |
-| [PostProcessingService](Class-Atlas---client-ms2-%28P-S%29#postprocessingservice) | 0x218 (pin) | TSingleton<PostProcessingService>, efd::ISystemService, IWorldServiceCallback | source |
+| [PostProcessingService](Class-Atlas---client-ms2-%28P-S%29#postprocessingservice) | 0x218 (pin) | TSingleton<PostProcessingService>,<br>efd::ISystemService,<br>IWorldServiceCallback | source |
 | [PostProcessSetting](Class-Atlas---client-ms2-%28P-S%29#postprocesssetting) | 0x60 (pin) | egf::IBuiltinModelImpl | source |
 | [PostShimmerEffect](Class-Atlas---client-ms2-%28P-S%29#postshimmereffect) | 0x70 (pin) | CScreenEffectBase | source |
 | [PostShimmerEffectParam](Class-Atlas---client-ms2-%28P-S%29#postshimmereffectparam) | 0x78 (pin) | CPostEffectParam | source |
@@ -925,7 +925,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [ShopBanner](Class-Atlas---client-ms2-%28P-S%29#shopbanner) | 0x48 (pin) | CPtred | source |
 | [ShopBannerInfo](Class-Atlas---client-ms2-%28P-S%29#shopbannerinfo) | 0x40 (pin) | CPtred | source |
 | [ShopTabInfo](Class-Atlas---client-ms2-%28P-S%29#shoptabinfo) | 0x30 (pin) | CPtred | source |
-| [SkillDataTableCli](Class-Atlas---client-ms2-%28P-S%29#skilldatatablecli) | 0x1c8 (pin) | SkillDataTable, TSingleton<SkillDataTableCli> | source |
+| [SkillDataTableCli](Class-Atlas---client-ms2-%28P-S%29#skilldatatablecli) | 0x1c8 (pin) | SkillDataTable,<br>TSingleton<SkillDataTableCli> | source |
 | [SkillSlot](Class-Atlas---client-ms2-%28P-S%29#skillslot) | 0x150 (pin) | MS2DragSlot | source |
 | [SkillSlotBag](Class-Atlas---client-ms2-%28P-S%29#skillslotbag) | 0x90 (pin) | DragSlotBag, UIUGCEventListener | source |
 | [SkillTargetRecord](Class-Atlas---client-ms2-%28P-S%29#skilltargetrecord) | 0xd8 (pin) | CPtred | source |
@@ -1047,10 +1047,10 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [StateWaitingSelect](Class-Atlas---client-ms2-%28S-T%29#statewaitingselect) | 0x40 (pin) | State | source |
 | [StateWalk](Class-Atlas---client-ms2-%28S-T%29#statewalk) | 0x58 (pin) | State | source |
 | [StateWalkNPC](Class-Atlas---client-ms2-%28S-T%29#statewalknpc) | 0x50 (pin) | State | source |
-| [StoreSlot](Class-Atlas---client-ms2-%28S-T%29#storeslot) | 0xa0 (pin) | MS2DragSlot, UIQuestEventListener | source |
+| [StoreSlot](Class-Atlas---client-ms2-%28S-T%29#storeslot) | 0xa0 (pin) | MS2DragSlot,<br>UIQuestEventListener | source |
 | [StoreSlotBag](Class-Atlas---client-ms2-%28S-T%29#storeslotbag) | 0x98 (pin) | DragSlotBag, UIItemEventListener | source |
 | [SystemSoundProperty](Class-Atlas---client-ms2-%28S-T%29#systemsoundproperty) | 0x98 (pin) | CPtred | source |
-| [TabContentsPetCollect](Class-Atlas---client-ms2-%28S-T%29#tabcontentspetcollect) | 0x48 (pin) | PetSystemTabContents, IUIAvatarEventListener | source |
+| [TabContentsPetCollect](Class-Atlas---client-ms2-%28S-T%29#tabcontentspetcollect) | 0x48 (pin) | PetSystemTabContents,<br>IUIAvatarEventListener | source |
 | [TabContentsPetCompose](Class-Atlas---client-ms2-%28S-T%29#tabcontentspetcompose) | 0xf0 (pin) | PetSystemTabContents | source |
 | [TabContentsPetEvolution](Class-Atlas---client-ms2-%28T-U%29#tabcontentspetevolution) | 0xc8 (pin) | PetSystemTabContents | source |
 | [TabContentsPetInfo](Class-Atlas---client-ms2-%28T-U%29#tabcontentspetinfo) | 0x60 (pin) | PetSystemTabContents | source |
@@ -1127,7 +1127,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [UIArcadeTextEffectDialog](Class-Atlas---client-ms2-%28T-U%29#uiarcadetexteffectdialog) | 0x180 (pin) | UIDialog | source |
 | [UIAttendGiftDialog](Class-Atlas---client-ms2-%28T-U%29#uiattendgiftdialog) | 0x230 (pin) | UIDialog | source |
 | [UIAutoReviveCountDownDialog](Class-Atlas---client-ms2-%28T-U%29#uiautorevivecountdowndialog) | 0x180 (pin) | UIDialog | source |
-| [UIAvatarBase](Class-Atlas---client-ms2-%28T-U%29#uiavatarbase) | 0xc0 (pin) | CPtred, IAvatarObjectEventListener | source |
+| [UIAvatarBase](Class-Atlas---client-ms2-%28T-U%29#uiavatarbase) | 0xc0 (pin) | CPtred,<br>IAvatarObjectEventListener | source |
 | [UIAvatarBaseIdSlotView](Class-Atlas---client-ms2-%28T-U%29#uiavatarbaseidslotview) | - | - | source |
 | [UIAvatarCube](Class-Atlas---client-ms2-%28T-U%29#uiavatarcube) | 0xc8 (pin) | UIAvatarBase | source |
 | [UIAvatarPC](Class-Atlas---client-ms2-%28T-U%29#uiavatarpc) | 0xf0 (pin) | UIAvatarBase | source |
@@ -1139,9 +1139,9 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [UIBannerEventListenerCoupleDance](Class-Atlas---client-ms2-%28T-U%29#uibannereventlistenercoupledance) | 0x18 (pin) | UIBannerEventListener | source |
 | [UIBannerEventListenerRpsGame](Class-Atlas---client-ms2-%28T-U%29#uibannereventlistenerrpsgame) | 0x18 (pin) | UIBannerEventListener | source |
 | [UIBeautyListDialog](Class-Atlas---client-ms2-%28T-U%29#uibeautylistdialog) | 0x178 (pin) | UIDialog | source |
-| [UIBeautyShopDevDialog](Class-Atlas---client-ms2-%28T-U%29#uibeautyshopdevdialog) | 0x2c8 (pin) | UIDialog, UIItemEventListener, IItemCustomizeEventListener | source |
-| [UIBeautyShopDialog](Class-Atlas---client-ms2-%28T-U%29#uibeautyshopdialog) | 0x2f8 (pin) | UIDialog, UIItemEventListener, IItemCustomizeEventListener | source |
-| [UIBeautyShopStyleDialog](Class-Atlas---client-ms2-%28U%29#uibeautyshopstyledialog) | 0x2b8 (pin) | UIDialog, UIItemEventListener, IItemCustomizeEventListener | source |
+| [UIBeautyShopDevDialog](Class-Atlas---client-ms2-%28T-U%29#uibeautyshopdevdialog) | 0x2c8 (pin) | UIDialog, UIItemEventListener,<br>IItemCustomizeEventListener | source |
+| [UIBeautyShopDialog](Class-Atlas---client-ms2-%28T-U%29#uibeautyshopdialog) | 0x2f8 (pin) | UIDialog, UIItemEventListener,<br>IItemCustomizeEventListener | source |
+| [UIBeautyShopStyleDialog](Class-Atlas---client-ms2-%28U%29#uibeautyshopstyledialog) | 0x2b8 (pin) | UIDialog, UIItemEventListener,<br>IItemCustomizeEventListener | source |
 | [UIBillDialog](Class-Atlas---client-ms2-%28U%29#uibilldialog) | 0x1a0 (pin) | UIModalDialog | source |
 | [UIBingoEventDialog](Class-Atlas---client-ms2-%28U%29#uibingoeventdialog) | 0x428 (pin) | UIDialog | source |
 | [UIBirdHead](Class-Atlas---client-ms2-%28U%29#uibirdhead) | 0xa8 (pin) | UIObject | source |
@@ -1152,7 +1152,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [UIBootyPopup](Class-Atlas---client-ms2-%28U%29#uibootypopup) | 0x90 (pin) | UIObject | source |
 | [UIBossRewardPreviewDialog](Class-Atlas---client-ms2-%28U%29#uibossrewardpreviewdialog) | 0x1c8 (pin) | UIDialog | source |
 | [UIBuildBtnGuide](Class-Atlas---client-ms2-%28U%29#uibuildbtnguide) | 0x78 (pin) | UIHeadUpDisplay | source |
-| [UIBurningEventWidgetDialog](Class-Atlas---client-ms2-%28U%29#uiburningeventwidgetdialog) | 0x1a8 (pin) | UIEventWidgetDialog, UIStatusEventListener | source |
+| [UIBurningEventWidgetDialog](Class-Atlas---client-ms2-%28U%29#uiburningeventwidgetdialog) | 0x1a8 (pin) | UIEventWidgetDialog,<br>UIStatusEventListener | source |
 | [UICameraDialog](Class-Atlas---client-ms2-%28U%29#uicameradialog) | 0x178 (pin) | UIDialog | source |
 | [UICameraEditDialog](Class-Atlas---client-ms2-%28U%29#uicameraeditdialog) | 0x1f8 (pin) | UIDialog | source |
 | [UICameraModeHelpDialog](Class-Atlas---client-ms2-%28U%29#uicameramodehelpdialog) | 0x178 (pin) | UIDialog | source |
@@ -1162,12 +1162,12 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [UICashAttendGifList](Class-Atlas---client-ms2-%28U%29#uicashattendgiflist) | 0x90 (pin) | CPtred | source |
 | [UICashShopDialog](Class-Atlas---client-ms2-%28U%29#uicashshopdialog) | 0x2f0 (pin) | UIDialog | source |
 | [UICastingBar](Class-Atlas---client-ms2-%28U%29#uicastingbar) | 0x108 (pin) | UIHeadUpDisplay | source |
-| [UIChangeJobEffect](Class-Atlas---client-ms2-%28U%29#uichangejobeffect) | 0x78 (pin) | UIHeadUpDisplay, UIStatusEventListener | source |
+| [UIChangeJobEffect](Class-Atlas---client-ms2-%28U%29#uichangejobeffect) | 0x78 (pin) | UIHeadUpDisplay,<br>UIStatusEventListener | source |
 | [UIChaosDPSDialog](Class-Atlas---client-ms2-%28U%29#uichaosdpsdialog) | 0x1a0 (pin) | UIDialog | source |
 | [UIChaosLightDialog](Class-Atlas---client-ms2-%28U%29#uichaoslightdialog) | 0x188 (pin) | UIDialog | source |
 | [UIChapterBook](Class-Atlas---client-ms2-%28U%29#uichapterbook) | 0x78 (pin) | UIHeadUpDisplay | source |
 | [UICharacterAbilityDialog](Class-Atlas---client-ms2-%28U%29#uicharacterabilitydialog) | 0x188 (pin) | UIDialog | source |
-| [UICharacterCreateDialog](Class-Atlas---client-ms2-%28U%29#uicharactercreatedialog) | 0x278 (pin) | UIDialog, UIItemEventListener, IItemCustomizeEventListener | source |
+| [UICharacterCreateDialog](Class-Atlas---client-ms2-%28U%29#uicharactercreatedialog) | 0x278 (pin) | UIDialog, UIItemEventListener,<br>IItemCustomizeEventListener | source |
 | [UICharacterCreateSelectDialog](Class-Atlas---client-ms2-%28U%29#uicharactercreateselectdialog) | 0x1d8 (pin) | UIDialog | source |
 | [UICharacterListDialog](Class-Atlas---client-ms2-%28U%29#uicharacterlistdialog) | 0x240 (scan) | UIDialog, UIUGCEventListener | source |
 | [UIChatBalloon](Class-Atlas---client-ms2-%28U%29#uichatballoon) | 0xf0 (pin) | UIHudEntity | source |
@@ -1182,7 +1182,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [UICollectItemGroupEventDialog](Class-Atlas---client-ms2-%28U%29#uicollectitemgroupeventdialog) | 0x218 (pin) | UIDialog, UIItemEventListener | source |
 | [UIColorBoostDialog](Class-Atlas---client-ms2-%28U%29#uicolorboostdialog) | 0x178 (pin) | UIDialog | source |
 | [UICommon::CAlignmentInfo](Class-Atlas---client-ms2-%28U%29#uicommoncalignmentinfo) | 0x30 (pin) | CPtred | source |
-| [UICommunityDialog](Class-Atlas---client-ms2-%28U%29#uicommunitydialog) | 0x1a8 (pin) | UIDialog, UIUGCEventListener, UIBuddyEventListener, UIEntityEventListener | source |
+| [UICommunityDialog](Class-Atlas---client-ms2-%28U%29#uicommunitydialog) | 0x1a8 (pin) | UIDialog, UIUGCEventListener,<br>UIBuddyEventListener,<br>UIEntityEventListener | source |
 | [UICommunityPopup](Class-Atlas---client-ms2-%28U%29#uicommunitypopup) | 0xf0 (pin) | UIHeadUpDisplay | source |
 | [UICommunityQueryDialog](Class-Atlas---client-ms2-%28U%29-2#uicommunityquerydialog) | 0x1a8 (pin) | UIModalDialog | source |
 | [UIConstructHelpDialog](Class-Atlas---client-ms2-%28U%29-2#uiconstructhelpdialog) | 0x178 (pin) | UIDialog | source |
@@ -1191,8 +1191,8 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [UICubeUGCHead](Class-Atlas---client-ms2-%28U%29-2#uicubeugchead) | 0x90 (pin) | UIObject | source |
 | [UICutSceneCinematic](Class-Atlas---client-ms2-%28U%29-2#uicutscenecinematic) | 0x148 (pin) | UIHeadUpDisplay | source |
 | [UICutSceneMovie](Class-Atlas---client-ms2-%28U%29-2#uicutscenemovie) | 0xa8 (pin) | UIVideoContents | source |
-| [UIDailyMissionDialog](Class-Atlas---client-ms2-%28U%29-2#uidailymissiondialog) | 0x1b8 (pin) | UIDialog, UIQuestEventListener, UIStatusEventListener | source |
-| [UIDamageEffect](Class-Atlas---client-ms2-%28U%29-2#uidamageeffect) | 0x88 (pin) | UIHeadUpDisplay, UIStatusEventListener | source |
+| [UIDailyMissionDialog](Class-Atlas---client-ms2-%28U%29-2#uidailymissiondialog) | 0x1b8 (pin) | UIDialog, UIQuestEventListener,<br>UIStatusEventListener | source |
+| [UIDamageEffect](Class-Atlas---client-ms2-%28U%29-2#uidamageeffect) | 0x88 (pin) | UIHeadUpDisplay,<br>UIStatusEventListener | source |
 | [UIDamageText](Class-Atlas---client-ms2-%28U%29-2#uidamagetext) | 0x2c8 (pin) | UIHeadUpDisplay | source |
 | [UIDarkStreamResultDialog](Class-Atlas---client-ms2-%28U%29-2#uidarkstreamresultdialog) | 0x1b8 (pin) | UIDialog | source |
 | [UIDarkStreamScoreDialog](Class-Atlas---client-ms2-%28U%29-2#uidarkstreamscoredialog) | 0x188 (pin) | UIScoreDialog | source |
@@ -1208,7 +1208,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [UIDTAttendPopup](Class-Atlas---client-ms2-%28U%29-2#uidtattendpopup) | 0x1c8 (pin) | UIDialog | source |
 | [UIDTEventDialog](Class-Atlas---client-ms2-%28U%29-2#uidteventdialog) | 0x288 (pin) | UIDialog | source |
 | [UIDungeonCategory](Class-Atlas---client-ms2-%28U%29-2#uidungeoncategory) | 0x40 (pin) | CPtred | source |
-| [UIDungeonCategoryTable](Class-Atlas---client-ms2-%28U%29-2#uidungeoncategorytable) | 0x70 (pin) | TSingleton<UIDungeonCategoryTable>, CValidData<UIDungeonCategoryTable> | source |
+| [UIDungeonCategoryTable](Class-Atlas---client-ms2-%28U%29-2#uidungeoncategorytable) | 0x70 (pin) | TSingleton<UIDungeonCategoryTable>,<br>CValidData<UIDungeonCategoryTable> | source |
 | [UIDungeonClosingPhotoDialog](Class-Atlas---client-ms2-%28U%29-2#uidungeonclosingphotodialog) | 0x1c0 (pin) | UIDialog, IUIAvatarEventListener | source |
 | [UIDungeonControlCenter](Class-Atlas---client-ms2-%28U%29-2#uidungeoncontrolcenter) | 0x1d0 (pin) | UIDialog | source |
 | [UIDungeonExpenseRewardDialog](Class-Atlas---client-ms2-%28U%29-2#uidungeonexpenserewarddialog) | 0x1a0 (pin) | UIDialog | source |
@@ -1234,18 +1234,18 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [UIEquipIconContainer](Class-Atlas---client-ms2-%28U%29-3#uiequipiconcontainer) | 0x78 (pin) | CPtred | source |
 | [UIEventIntroduce](Class-Atlas---client-ms2-%28U%29-3#uieventintroduce) | 0x70 (pin) | UIHeadUpDisplay | source |
 | [UIEventWidgetDialog](Class-Atlas---client-ms2-%28U%29-3#uieventwidgetdialog) | 0x188 (pin) | UIDialog | source |
-| [UIExpBar](Class-Atlas---client-ms2-%28U%29-3#uiexpbar) | 0x78 (pin) | UIHeadUpDisplay, UIStatusEventListener | source |
+| [UIExpBar](Class-Atlas---client-ms2-%28U%29-3#uiexpbar) | 0x78 (pin) | UIHeadUpDisplay,<br>UIStatusEventListener | source |
 | [UIFameContentsNotify](Class-Atlas---client-ms2-%28U%29-3#uifamecontentsnotify) | 0xa0 (pin) | UIHeadUpDisplay | source |
 | [UIFamePointBoardDialog](Class-Atlas---client-ms2-%28U%29-3#uifamepointboarddialog) | 0x178 (pin) | UIDialog | source |
 | [UIFishingBookDialog](Class-Atlas---client-ms2-%28U%29-3#uifishingbookdialog) | 0x180 (pin) | UIDialog | source |
 | [UIFishingFloatDialog](Class-Atlas---client-ms2-%28U%29-3#uifishingfloatdialog) | 0x190 (pin) | UIDialog | source |
-| [UIFittingDollDialog](Class-Atlas---client-ms2-%28U%29-3#uifittingdolldialog) | 0x190 (pin) | UIDialog, UIDialogEventListener, UIItemEventListener | source |
+| [UIFittingDollDialog](Class-Atlas---client-ms2-%28U%29-3#uifittingdolldialog) | 0x190 (pin) | UIDialog, UIDialogEventListener,<br>UIItemEventListener | source |
 | [UIFreeForAllTimerDialog](Class-Atlas---client-ms2-%28U%29-3#uifreeforalltimerdialog) | 0x188 (pin) | UITriggerTimerDialog | source |
 | [UIGalleryEventDialog](Class-Atlas---client-ms2-%28U%29-3#uigalleryeventdialog) | 0x1c0 (pin) | UIDialog, UIQuestEventListener | source |
 | [UIGambleDialog](Class-Atlas---client-ms2-%28U%29-3#uigambledialog) | 0x200 (pin) | UIDialog | source |
 | [UIGameDictionaryDialog](Class-Atlas---client-ms2-%28U%29-3#uigamedictionarydialog) | 0x198 (pin) | UIDialog | source |
 | [UIGameMakerMainDialog](Class-Atlas---client-ms2-%28U%29-3#uigamemakermaindialog) | 0x180 (pin) | UIDialog | source |
-| [UIGameMenuDialog](Class-Atlas---client-ms2-%28U%29-3#uigamemenudialog) | 0x260 (pin) | UIBuiltInDialog, UIDialogEventListener, UIItemEventListener, UIUGCEventListener, UIQuestEventListener, UIStatusEventListener | source |
+| [UIGameMenuDialog](Class-Atlas---client-ms2-%28U%29-3#uigamemenudialog) | 0x260 (pin) | UIBuiltInDialog,<br>UIDialogEventListener,<br>UIItemEventListener,<br>UIUGCEventListener,<br>UIQuestEventListener,<br>UIStatusEventListener | source |
 | [UIGameModeSelectDialog](Class-Atlas---client-ms2-%28U%29-3#uigamemodeselectdialog) | 0x188 (pin) | UIDialog | source |
 | [UIGameOptionDialog](Class-Atlas---client-ms2-%28U%29-3#uigameoptiondialog) | 0x1d8 (pin) | UIDialog | source |
 | [UIGamePadMenuDialog](Class-Atlas---client-ms2-%28U%29-3#uigamepadmenudialog) | 0x270 (pin) | UIDialog | source |
@@ -1261,7 +1261,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [UIGuildDialog](Class-Atlas---client-ms2-%28U%29-3#uiguilddialog) | 0x388 (pin) | UIDialog, UIStatusEventListener | source |
 | [UIGuildFlagTooltip](Class-Atlas---client-ms2-%28U%29-3#uiguildflagtooltip) | 0x80 (pin) | UIHeadUpDisplay | source |
 | [UIGuildHouseUpgradeDialog](Class-Atlas---client-ms2-%28U%29-3#uiguildhouseupgradedialog) | 0x1b8 (pin) | UIDialog | source |
-| [UIHairPhysxDialog](Class-Atlas---client-ms2-%28U%29-3#uihairphysxdialog) | 0x2e8 (pin) | UIDialog, IItemCustomizeEventListener | source |
+| [UIHairPhysxDialog](Class-Atlas---client-ms2-%28U%29-3#uihairphysxdialog) | 0x2e8 (pin) | UIDialog,<br>IItemCustomizeEventListener | source |
 | [UIHideAndSeekResultDialog](Class-Atlas---client-ms2-%28U%29-3#uihideandseekresultdialog) | 0x198 (pin) | UIDialog | source |
 | [UIHideSettingDialog](Class-Atlas---client-ms2-%28U%29-3#uihidesettingdialog) | 0x1c0 (pin) | UIDialog | source |
 | [UIHideSettingDialogDef::SwfInfo](Class-Atlas---client-ms2-%28U%29-3#uihidesettingdialogdefswfinfo) | 0x28 (pin) | CPtred | source |
@@ -1283,21 +1283,21 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [UIInteriorBuildDialog](Class-Atlas---client-ms2-%28U%29-4#uiinteriorbuilddialog) | 0x180 (pin) | UIDialog | source |
 | [UIInteriorPreviewDialog](Class-Atlas---client-ms2-%28U%29-4#uiinteriorpreviewdialog) | 0x1a8 (pin) | UIDialog | source |
 | [UIIntroMovie](Class-Atlas---client-ms2-%28U%29-4#uiintromovie) | 0xa8 (pin) | UIVideoContents | source |
-| [UIInventoryDialog](Class-Atlas---client-ms2-%28U%29-4#uiinventorydialog) | 0x228 (pin) | UIDialog, UIStatusEventListener, UIItemEventListener | source |
+| [UIInventoryDialog](Class-Atlas---client-ms2-%28U%29-4#uiinventorydialog) | 0x228 (pin) | UIDialog, UIStatusEventListener,<br>UIItemEventListener | source |
 | [UIInviteGroupDialog](Class-Atlas---client-ms2-%28U%29-4#uiinvitegroupdialog) | 0x188 (pin) | UIModalDialog | source |
 | [UIInviteMentoringDialog](Class-Atlas---client-ms2-%28U%29-4#uiinvitementoringdialog) | 0x1b0 (pin) | UIDialog | source |
 | [UIItemAutoUseOptionDialog](Class-Atlas---client-ms2-%28U%29-4#uiitemautouseoptiondialog) | 0x1a8 (pin) | UIDialog, UIStatusEventListener | source |
 | [UIItemBillBoardDialog](Class-Atlas---client-ms2-%28U%29-4#uiitembillboarddialog) | 0x260 (pin) | UIDialog | source |
 | [UIItemBlueprintCreateDialog](Class-Atlas---client-ms2-%28U%29-4#uiitemblueprintcreatedialog) | 0x220 (pin) | UIDialog | source |
-| [UIItemBreakBase](Class-Atlas---client-ms2-%28U%29-4#uiitembreakbase) | 0x1c0 (pin) | UIDialog, UIStatusEventListener, UIItemEventListener | source |
+| [UIItemBreakBase](Class-Atlas---client-ms2-%28U%29-4#uiitembreakbase) | 0x1c0 (pin) | UIDialog, UIStatusEventListener,<br>UIItemEventListener | source |
 | [UIItemBreakDialog](Class-Atlas---client-ms2-%28U%29-4#uiitembreakdialog) | 0x210 (pin) | UIItemBreakBase | source |
 | [UIItemBreakDonationDialog](Class-Atlas---client-ms2-%28U%29-4#uiitembreakdonationdialog) | 0x1c8 (pin) | UIItemBreakBase | source |
-| [UIItemColoringDialog](Class-Atlas---client-ms2-%28U%29-4#uiitemcoloringdialog) | 0x2e0 (pin) | UIDialog, UIItemEventListener, IItemCustomizeEventListener | source |
+| [UIItemColoringDialog](Class-Atlas---client-ms2-%28U%29-4#uiitemcoloringdialog) | 0x2e0 (pin) | UIDialog, UIItemEventListener,<br>IItemCustomizeEventListener | source |
 | [UIItemCreateDialog](Class-Atlas---client-ms2-%28U%29-4#uiitemcreatedialog) | 0x1c8 (pin) | UIDialog | source |
 | [UIItemDropInfoDialog](Class-Atlas---client-ms2-%28U%29-4#uiitemdropinfodialog) | 0x208 (pin) | UIDialog | source |
 | [UIItemDropSimulatorDialog](Class-Atlas---client-ms2-%28U%29-4#uiitemdropsimulatordialog) | 0x178 (pin) | UIDialog | source |
-| [UIItemEditDialog](Class-Atlas---client-ms2-%28U%29-4#uiitemeditdialog) | 0x1b8 (pin) | UIDialog, UIItemEventListener, IItemCustomizeEventListener | source |
-| [UIItemEnchantDialog](Class-Atlas---client-ms2-%28U%29-4#uiitemenchantdialog) | 0x328 (pin) | UIItemModifyDialogBase, UIStatusEventListener, UIItemEventListener | source |
+| [UIItemEditDialog](Class-Atlas---client-ms2-%28U%29-4#uiitemeditdialog) | 0x1b8 (pin) | UIDialog, UIItemEventListener,<br>IItemCustomizeEventListener | source |
+| [UIItemEnchantDialog](Class-Atlas---client-ms2-%28U%29-4#uiitemenchantdialog) | 0x328 (pin) | UIItemModifyDialogBase,<br>UIStatusEventListener,<br>UIItemEventListener | source |
 | [UIItemEnchantSimulateDialog](Class-Atlas---client-ms2-%28U%29-4#uiitemenchantsimulatedialog) | 0x178 (pin) | UIDialog | source |
 | [UIItemEnchantTransformDialog](Class-Atlas---client-ms2-%28U%29-4#uiitemenchanttransformdialog) | 0x208 (pin) | UIDialog | source |
 | [UIItemEventDispatcher](Class-Atlas---client-ms2-%28U%29-4#uiitemeventdispatcher) | 0x28 (scan) | TSingleton<UIItemEventDispatcher> | source |
@@ -1306,9 +1306,9 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [UIItemExtractionScrollDialog](Class-Atlas---client-ms2-%28U%29-4#uiitemextractionscrolldialog) | 0x190 (pin) | UIDialog | source |
 | [UIItemGachaBoxDialog](Class-Atlas---client-ms2-%28U%29-4#uiitemgachaboxdialog) | 0x200 (pin) | UIDialog | source |
 | [UIItemGetOptionDialog](Class-Atlas---client-ms2-%28U%29-5#uiitemgetoptiondialog) | 0x198 (pin) | UIModalDialog | source |
-| [UIItemLockDialog](Class-Atlas---client-ms2-%28U%29-5#uiitemlockdialog) | 0x1b8 (pin) | UIDialog, UIStatusEventListener, UIItemEventListener | source |
+| [UIItemLockDialog](Class-Atlas---client-ms2-%28U%29-5#uiitemlockdialog) | 0x1b8 (pin) | UIDialog, UIStatusEventListener,<br>UIItemEventListener | source |
 | [UIItemLulluBoxDialog](Class-Atlas---client-ms2-%28U%29-5#uiitemlulluboxdialog) | 0x270 (pin) | UIDialog | source |
-| [UIItemMergeOptionDialog](Class-Atlas---client-ms2-%28U%29-5#uiitemmergeoptiondialog) | 0x1f0 (pin) | UIDialog, UIStatusEventListener, UIItemEventListener | source |
+| [UIItemMergeOptionDialog](Class-Atlas---client-ms2-%28U%29-5#uiitemmergeoptiondialog) | 0x1f0 (pin) | UIDialog, UIStatusEventListener,<br>UIItemEventListener | source |
 | [UIItemMergeRevertDialog](Class-Atlas---client-ms2-%28U%29-5#uiitemmergerevertdialog) | 0x180 (pin) | UIDialog | source |
 | [UIItemModifyDialogBase](Class-Atlas---client-ms2-%28U%29-5#uiitemmodifydialogbase) | 0x190 (pin) | UIDialog | source |
 | [UIItemMultiOpenBoxDialog](Class-Atlas---client-ms2-%28U%29-5#uiitemmultiopenboxdialog) | 0x1a0 (pin) | UIModalDialog | source |
@@ -1317,20 +1317,20 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [UIItemPetStudyDialog](Class-Atlas---client-ms2-%28U%29-5#uiitempetstudydialog) | 0x1b0 (pin) | UIDialog | source |
 | [UIItemPetTrainingDialog](Class-Atlas---client-ms2-%28U%29-5#uiitempettrainingdialog) | 0x1b8 (pin) | UIDialog | source |
 | [UIItemPreviewDialog](Class-Atlas---client-ms2-%28U%29-5#uiitempreviewdialog) | 0x190 (pin) | UIDialog, IUIAvatarEventListener | source |
-| [UIItemRemakeOptionDialog](Class-Atlas---client-ms2-%28U%29-5#uiitemremakeoptiondialog) | 0x228 (pin) | UIItemModifyDialogBase, UIItemEventListener | source |
+| [UIItemRemakeOptionDialog](Class-Atlas---client-ms2-%28U%29-5#uiitemremakeoptiondialog) | 0x228 (pin) | UIItemModifyDialogBase,<br>UIItemEventListener | source |
 | [UIItemRemakeScrollDialog](Class-Atlas---client-ms2-%28U%29-5#uiitemremakescrolldialog) | 0x1d8 (pin) | UIDialog | source |
 | [UIItemRePackingScrollDialog](Class-Atlas---client-ms2-%28U%29-5#uiitemrepackingscrolldialog) | 0x198 (pin) | UIDialog | source |
 | [UIItemSocketScrollDialog](Class-Atlas---client-ms2-%28U%29-5#uiitemsocketscrolldialog) | 0x1a8 (pin) | UIDialog | source |
 | [UIItemSocketSystemDialog](Class-Atlas---client-ms2-%28U%29-5#uiitemsocketsystemdialog) | 0x1a8 (pin) | UIModalDialog | source |
 | [UIItemTreasureMapDialog](Class-Atlas---client-ms2-%28U%29-5#uiitemtreasuremapdialog) | 0x208 (pin) | UIDialog | source |
-| [UIJobChangeDialog](Class-Atlas---client-ms2-%28U%29-5#uijobchangedialog) | 0x218 (pin) | UIDialog, CValidData<UIJobChangeDialog> | source |
+| [UIJobChangeDialog](Class-Atlas---client-ms2-%28U%29-5#uijobchangedialog) | 0x218 (pin) | UIDialog,<br>CValidData<UIJobChangeDialog> | source |
 | [UIKeyboardGuideDialog](Class-Atlas---client-ms2-%28U%29-5#uikeyboardguidedialog) | 0x178 (pin) | UIDialog | source |
 | [UIKeySettingSelectDialog](Class-Atlas---client-ms2-%28U%29-5#uikeysettingselectdialog) | 0x198 (pin) | UIDialog | source |
 | [UIKillCount](Class-Atlas---client-ms2-%28U%29-5#uikillcount) | 0x88 (pin) | UIHeadUpDisplay | source |
-| [UILearningQuestDialog](Class-Atlas---client-ms2-%28U%29-5#uilearningquestdialog) | 0x358 (pin) | UIDialog, UIQuestEventListener, UIStatusEventListener | source |
-| [UILevelUpGuideDialog](Class-Atlas---client-ms2-%28U%29-5#uilevelupguidedialog) | 0x210 (pin) | UIDialog, UIQuestEventListener, UIStatusEventListener | source |
-| [UILevelUpPackageDialog](Class-Atlas---client-ms2-%28U%29-5#uileveluppackagedialog) | 0x1e8 (pin) | UIDialog, UIQuestEventListener, UIStatusEventListener | source |
-| [UILevelUpPackageWidgetDialog](Class-Atlas---client-ms2-%28U%29-5#uileveluppackagewidgetdialog) | 0x1a0 (pin) | UIEventWidgetDialog, UIQuestEventListener, UIStatusEventListener | source |
+| [UILearningQuestDialog](Class-Atlas---client-ms2-%28U%29-5#uilearningquestdialog) | 0x358 (pin) | UIDialog, UIQuestEventListener,<br>UIStatusEventListener | source |
+| [UILevelUpGuideDialog](Class-Atlas---client-ms2-%28U%29-5#uilevelupguidedialog) | 0x210 (pin) | UIDialog, UIQuestEventListener,<br>UIStatusEventListener | source |
+| [UILevelUpPackageDialog](Class-Atlas---client-ms2-%28U%29-5#uileveluppackagedialog) | 0x1e8 (pin) | UIDialog, UIQuestEventListener,<br>UIStatusEventListener | source |
+| [UILevelUpPackageWidgetDialog](Class-Atlas---client-ms2-%28U%29-5#uileveluppackagewidgetdialog) | 0x1a0 (pin) | UIEventWidgetDialog,<br>UIQuestEventListener,<br>UIStatusEventListener | source |
 | [UILoadingProgress](Class-Atlas---client-ms2-%28U%29-5#uiloadingprogress) | 0x80 (pin) | UIObject, IWorldServiceCallback | source |
 | [UILoadingProgressLobby](Class-Atlas---client-ms2-%28U%29-5#uiloadingprogresslobby) | 0x80 (pin) | UILoadingProgress | source |
 | [UILoginDialog](Class-Atlas---client-ms2-%28U%29-5#uilogindialog) | 0x188 (pin) | UIDialog | source |
@@ -1340,12 +1340,12 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [UIMaidRecipeListDialog](Class-Atlas---client-ms2-%28U%29-5#uimaidrecipelistdialog) | 0x1a8 (pin) | UIDialog | source |
 | [UIMailListDialog](Class-Atlas---client-ms2-%28U%29-5#uimaillistdialog) | 0x1d8 (pin) | UIDialog | source |
 | [UIMailSendDialog](Class-Atlas---client-ms2-%28U%29-5#uimailsenddialog) | 0x190 (pin) | UIDialog, UIStatusEventListener | source |
-| [UIMainPlayerInfo](Class-Atlas---client-ms2-%28U%29-6#uimainplayerinfo) | 0x240 (pin) | UIBuiltInDialog, UIStatusEventListener, UIItemEventListener | source |
+| [UIMainPlayerInfo](Class-Atlas---client-ms2-%28U%29-6#uimainplayerinfo) | 0x240 (pin) | UIBuiltInDialog,<br>UIStatusEventListener,<br>UIItemEventListener | source |
 | [UIManufactureDialog](Class-Atlas---client-ms2-%28U%29-6#uimanufacturedialog) | 0x220 (pin) | UIDialog, UIDialogEventListener | source |
 | [UIManufactureStatus](Class-Atlas---client-ms2-%28U%29-6#uimanufacturestatus) | 0x1a0 (pin) | UIDialog | source |
 | [UIMarketBillDialog](Class-Atlas---client-ms2-%28U%29-6#uimarketbilldialog) | 0x280 (pin) | UIModalDialog | source |
-| [UIMassiveEvent](Class-Atlas---client-ms2-%28U%29-6#uimassiveevent) | 0xb0 (pin) | UIHeadUpDisplay, UIStatusEventListener | source |
-| [UIMasteryDialog](Class-Atlas---client-ms2-%28U%29-6#uimasterydialog) | 0x340 (pin) | UIDialog, ICastingEventListener, UIItemEventListener | source |
+| [UIMassiveEvent](Class-Atlas---client-ms2-%28U%29-6#uimassiveevent) | 0xb0 (pin) | UIHeadUpDisplay,<br>UIStatusEventListener | source |
+| [UIMasteryDialog](Class-Atlas---client-ms2-%28U%29-6#uimasterydialog) | 0x340 (pin) | UIDialog, ICastingEventListener,<br>UIItemEventListener | source |
 | [UIMasteryObjectMark](Class-Atlas---client-ms2-%28U%29-6#uimasteryobjectmark) | 0xf8 (pin) | UIObject | source |
 | [UIMDEditDialog](Class-Atlas---client-ms2-%28U%29-6#uimdeditdialog) | 0x190 (pin) | UIModalDialog | source |
 | [UIMDEditDialogCommon::CShop](Class-Atlas---client-ms2-%28U%29-6#uimdeditdialogcommoncshop) | 0x80 (pin) | CPtred | source |
@@ -1355,10 +1355,10 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [UIMentoringMenteeRegisterPage](Class-Atlas---client-ms2-%28U%29-6#uimentoringmenteeregisterpage) | 0x30 (pin) | UIMentoringPage | source |
 | [UIMentoringMentorPage](Class-Atlas---client-ms2-%28U%29-6#uimentoringmentorpage) | 0x40 (pin) | UIMentoringPage | source |
 | [UIMentoringMentorRegisterPage](Class-Atlas---client-ms2-%28U%29-6#uimentoringmentorregisterpage) | 0x30 (pin) | UIMentoringPage | source |
-| [UIMentoringMissionPage](Class-Atlas---client-ms2-%28U%29-6#uimentoringmissionpage) | 0x38 (pin) | UIMentoringPage, UIQuestEventListener | source |
+| [UIMentoringMissionPage](Class-Atlas---client-ms2-%28U%29-6#uimentoringmissionpage) | 0x38 (pin) | UIMentoringPage,<br>UIQuestEventListener | source |
 | [UIMentoringPage](Class-Atlas---client-ms2-%28U%29-6#uimentoringpage) | 0x30 (pin) | CPtred | source |
 | [UIMentoringRewardPage](Class-Atlas---client-ms2-%28U%29-6#uimentoringrewardpage) | 0x40 (pin) | UIMentoringPage | source |
-| [UIMeratMarketDialog](Class-Atlas---client-ms2-%28U%29-6#uimeratmarketdialog) | 0x660 (pin) | UIDialog, UIStatusEventListener, IUIAvatarEventListener, IAvatarObjectEventListener, UIUGCEventListener | source |
+| [UIMeratMarketDialog](Class-Atlas---client-ms2-%28U%29-6#uimeratmarketdialog) | 0x660 (pin) | UIDialog, UIStatusEventListener,<br>IUIAvatarEventListener,<br>IAvatarObjectEventListener,<br>UIUGCEventListener | source |
 | [UIMeratMarketDialogUtil::ASClickOutData](Class-Atlas---client-ms2-%28U%29-6#uimeratmarketdialogutilasclickoutdata) | 0xa0 (pin) | ASOutData | source |
 | [UIMeratMarketDialogUtil::ASOutData](Class-Atlas---client-ms2-%28U%29-6#uimeratmarketdialogutilasoutdata) | 0x60 (pin) | AScript | source |
 | [UIMeratMarketRegisterDialog](Class-Atlas---client-ms2-%28U%29-6#uimeratmarketregisterdialog) | 0x240 (pin) | UIModalDialog | source |
@@ -1368,7 +1368,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [UIMicroGameCoupleDance](Class-Atlas---client-ms2-%28U%29-6#uimicrogamecoupledance) | 0x98 (pin) | UIHeadUpDisplay | source |
 | [UIMicroGameCoupleDanceMessage](Class-Atlas---client-ms2-%28U%29-6#uimicrogamecoupledancemessage) | 0x70 (scan) | UIHeadUpDisplay | source |
 | [UIMicroGameRps](Class-Atlas---client-ms2-%28U%29-6#uimicrogamerps) | 0x78 (pin) | UIHeadUpDisplay | source |
-| [UIMinimapDialog](Class-Atlas---client-ms2-%28U%29-6#uiminimapdialog) | 0x490 (pin) | UIDialog, UIEntityEventListener, UIStatusEventListener, UIQuestEventListener, UIUGCEventListener, UIBuddyEventListener, UIServerEventListener | source |
+| [UIMinimapDialog](Class-Atlas---client-ms2-%28U%29-6#uiminimapdialog) | 0x490 (pin) | UIDialog, UIEntityEventListener,<br>UIStatusEventListener,<br>UIQuestEventListener,<br>UIUGCEventListener,<br>UIBuddyEventListener,<br>UIServerEventListener | source |
 | [UIMinimapEditDialog](Class-Atlas---client-ms2-%28U%29-6#uiminimapeditdialog) | 0x1f8 (pin) | UIDialog | source |
 | [UIMinimapEntity](Class-Atlas---client-ms2-%28U%29-6#uiminimapentity) | 0x68 (pin) | CPtred | source |
 | [UIMinimapEntityBuddyHome](Class-Atlas---client-ms2-%28U%29-6#uiminimapentitybuddyhome) | 0x78 (pin) | UIMinimapEntity | source |
@@ -1383,7 +1383,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [UIMoveFieldDialog](Class-Atlas---client-ms2-%28U%29-6#uimovefielddialog) | 0x178 (pin) | UIDialog | source |
 | [UIMusicConcertDialog](Class-Atlas---client-ms2-%28U%29-6#uimusicconcertdialog) | 0x260 (pin) | UIDialog | source |
 | [UIMyHouseAuthDialog](Class-Atlas---client-ms2-%28U%29-6#uimyhouseauthdialog) | 0x178 (pin) | UIDialog | source |
-| [UIMyInfoDialog](Class-Atlas---client-ms2-%28U%29-6#uimyinfodialog) | 0x308 (pin) | UIPCInfoDialog, UIItemEventListener, UIStatusEventListener, UIDialogEventListener, UIEntityEventListener | source |
+| [UIMyInfoDialog](Class-Atlas---client-ms2-%28U%29-6#uimyinfodialog) | 0x308 (pin) | UIPCInfoDialog,<br>UIItemEventListener,<br>UIStatusEventListener,<br>UIDialogEventListener,<br>UIEntityEventListener | source |
 | [UINameTag](Class-Atlas---client-ms2-%28U%29-6#uinametag) | 0xf0 (pin) | UIHudEntity | source |
 | [UINameTagSymbolSettingDialog](Class-Atlas---client-ms2-%28U%29-6#uinametagsymbolsettingdialog) | 0x178 (pin) | UIDialog | source |
 | [UINoticeDialog](Class-Atlas---client-ms2-%28U%29-6#uinoticedialog) | 0x200 (pin) | UIWebBrowserBase | source |
@@ -1403,13 +1403,13 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [UIPartySearchRegisterDialog](Class-Atlas---client-ms2-%28U%29-7#uipartysearchregisterdialog) | 0x228 (pin) | UIModalDialog | source |
 | [UIPaybackDialog](Class-Atlas---client-ms2-%28U%29-7#uipaybackdialog) | 0x180 (pin) | UIDialog, UIStatusEventListener | source |
 | [UIPcBangDialog](Class-Atlas---client-ms2-%28U%29-7#uipcbangdialog) | 0x2b8 (pin) | UIDialog | source |
-| [UIPCInfoDialog](Class-Atlas---client-ms2-%28U%29-7#uipcinfodialog) | 0x1e8 (pin) | UIDialog, UIUGCEventListener, IUIAvatarEventListener | source |
+| [UIPCInfoDialog](Class-Atlas---client-ms2-%28U%29-7#uipcinfodialog) | 0x1e8 (pin) | UIDialog, UIUGCEventListener,<br>IUIAvatarEventListener | source |
 | [UIPerformanceDialog](Class-Atlas---client-ms2-%28U%29-7#uiperformancedialog) | 0x188 (pin) | UIDialog | source |
 | [UIPetExtractionScrollDialog](Class-Atlas---client-ms2-%28U%29-7#uipetextractionscrolldialog) | 0x190 (pin) | UIDialog | source |
 | [UIPetSystemDialog](Class-Atlas---client-ms2-%28U%29-7#uipetsystemdialog) | 0x1e0 (pin) | UIDialog, UIItemEventListener | source |
 | [UIPhotoStudioMenuDialog](Class-Atlas---client-ms2-%28U%29-7#uiphotostudiomenudialog) | 0x180 (pin) | UIDialog | source |
 | [UIPlayInstrumentDialog](Class-Atlas---client-ms2-%28U%29-7#uiplayinstrumentdialog) | 0x288 (pin) | UIDialog | source |
-| [UIPopUpMenu](Class-Atlas---client-ms2-%28U%29-7#uipopupmenu) | 0x200 (pin) | UIHeadUpDisplay, UIEntityEventListener, UIUGCEventListener | source |
+| [UIPopUpMenu](Class-Atlas---client-ms2-%28U%29-7#uipopupmenu) | 0x200 (pin) | UIHeadUpDisplay,<br>UIEntityEventListener,<br>UIUGCEventListener | source |
 | [UIPopupNpcTalkDialog](Class-Atlas---client-ms2-%28U%29-7#uipopupnpctalkdialog) | 0x1e0 (pin) | UIDialog, UIQuestEventListener | source |
 | [UIPopupProfileImage](Class-Atlas---client-ms2-%28U%29-7#uipopupprofileimage) | 0xf0 (pin) | UIHudEntity | source |
 | [UIPortalEmoticon](Class-Atlas---client-ms2-%28U%29-7#uiportalemoticon) | 0x88 (pin) | UIObject | source |
@@ -1444,7 +1444,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [UIRealEstateSell](Class-Atlas---client-ms2-%28U%29-8#uirealestatesell) | 0x180 (scan) | UIDialog | source |
 | [UIReconnectTopLayerNotify](Class-Atlas---client-ms2-%28U%29-8#uireconnecttoplayernotify) | 0x78 (pin) | UIHeadUpDisplay | source |
 | [UIRegionListDialog](Class-Atlas---client-ms2-%28U%29-8#uiregionlistdialog) | 0x1a8 (pin) | UIDialog | source |
-| [UIRenderView](Class-Atlas---client-ms2-%28U%29-8#uirenderview) | 0x60 (pin) | NiRefObject, ecr::IRenderServiceDelegate | source |
+| [UIRenderView](Class-Atlas---client-ms2-%28U%29-8#uirenderview) | 0x60 (pin) | NiRefObject,<br>ecr::IRenderServiceDelegate | source |
 | [UIReportDialog](Class-Atlas---client-ms2-%28U%29-8#uireportdialog) | 0x210 (pin) | UIDialog | source |
 | [UIRevivalDialog](Class-Atlas---client-ms2-%28U%29-8#uirevivaldialog) | 0x1b8 (pin) | UIDialog | source |
 | [UIRewardNotify](Class-Atlas---client-ms2-%28U%29-8#uirewardnotify) | 0x98 (pin) | UIHeadUpDisplay | source |
@@ -1475,8 +1475,8 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [UIServerListDialog](Class-Atlas---client-ms2-%28U%29-9#uiserverlistdialog) | 0x1c0 (pin) | UIDialog | source |
 | [UIShadowExpeditionBossBar](Class-Atlas---client-ms2-%28U%29-9#uishadowexpeditionbossbar) | 0x1a8 (pin) | UIScoreDialog | source |
 | [UIShieldBar](Class-Atlas---client-ms2-%28U%29-9#uishieldbar) | 0xf0 (pin) | UIHudEntity | source |
-| [UIShopDialog](Class-Atlas---client-ms2-%28U%29-9#uishopdialog) | 0x348 (pin) | UIDialog, UIStatusEventListener, IUIAvatarEventListener | source |
-| [UISidePopupTalk](Class-Atlas---client-ms2-%28U%29-9#uisidepopuptalk) | 0x140 (pin) | UIHeadUpDisplay, UIQuestEventListener, UIWorldShareInfoEventListener | source |
+| [UIShopDialog](Class-Atlas---client-ms2-%28U%29-9#uishopdialog) | 0x348 (pin) | UIDialog, UIStatusEventListener,<br>IUIAvatarEventListener | source |
+| [UISidePopupTalk](Class-Atlas---client-ms2-%28U%29-9#uisidepopuptalk) | 0x140 (pin) | UIHeadUpDisplay,<br>UIQuestEventListener,<br>UIWorldShareInfoEventListener | source |
 | [UISkillBookAutoDistributeDialog](Class-Atlas---client-ms2-%28U%29-9#uiskillbookautodistributedialog) | 0x1c8 (pin) | UIModalDialog | source |
 | [UISkillBookTreeDialog](Class-Atlas---client-ms2-%28U%29-9#uiskillbooktreedialog) | 0x2f8 (pin) | UIDialog, UIStatusEventListener | source |
 | [UISkillCompactControlDialog](Class-Atlas---client-ms2-%28U%29-9#uiskillcompactcontroldialog) | 0x210 (pin) | UIDialog | source |
@@ -1487,8 +1487,8 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [UISmartRecommendNotifyDialog](Class-Atlas---client-ms2-%28U%29-9#uismartrecommendnotifydialog) | 0x198 (pin) | UIDialog | source |
 | [UISnowmanEventDialog](Class-Atlas---client-ms2-%28U%29-9#uisnowmaneventdialog) | 0x1a8 (pin) | UIDialog | source |
 | [UIStampEventDialog](Class-Atlas---client-ms2-%28U%29-9#uistampeventdialog) | 0x180 (pin) | UIDialog, UIQuestEventListener | source |
-| [UIStatControlDialog](Class-Atlas---client-ms2-%28U%29-9#uistatcontroldialog) | 0x188 (pin) | UIDialog, UIStatusEventListener, UIItemEventListener | source |
-| [UIStoreDialog](Class-Atlas---client-ms2-%28U%29-9#uistoredialog) | 0x1b8 (pin) | UIDialog, UIStatusEventListener, UIItemEventListener | source |
+| [UIStatControlDialog](Class-Atlas---client-ms2-%28U%29-9#uistatcontroldialog) | 0x188 (pin) | UIDialog, UIStatusEventListener,<br>UIItemEventListener | source |
+| [UIStoreDialog](Class-Atlas---client-ms2-%28U%29-9#uistoredialog) | 0x1b8 (pin) | UIDialog, UIStatusEventListener,<br>UIItemEventListener | source |
 | [UISurveyDialog](Class-Atlas---client-ms2-%28U%29-9#uisurveydialog) | 0x1b8 (pin) | UIDialog | source |
 | [UISwfTool](Class-Atlas---client-ms2-%28U%29-9#uiswftool) | 0x68 (pin) | UIObject | source |
 | [UISystemMailNotifyDialog](Class-Atlas---client-ms2-%28U%29-9#uisystemmailnotifydialog) | 0x210 (pin) | UIDialog | source |
@@ -1509,27 +1509,27 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [UITokenPocketDialog](Class-Atlas---client-ms2-%28U%29-9#uitokenpocketdialog) | 0x210 (pin) | UIDialog | source |
 | [UITombStoneBar](Class-Atlas---client-ms2-%28U%29-9#uitombstonebar) | 0xf0 (pin) | UIHpBar | source |
 | [UITopLayerNotify](Class-Atlas---client-ms2-%28U%29-9#uitoplayernotify) | 0x80 (pin) | UIHeadUpDisplay | source |
-| [UITradeDialogEx](Class-Atlas---client-ms2-%28U%29-10#uitradedialogex) | 0x230 (pin) | UIDialog, UIDialogEventListener, UIStatusEventListener | source |
+| [UITradeDialogEx](Class-Atlas---client-ms2-%28U%29-10#uitradedialogex) | 0x230 (pin) | UIDialog, UIDialogEventListener,<br>UIStatusEventListener | source |
 | [UITriggerEditorDialog](Class-Atlas---client-ms2-%28U%29-10#uitriggereditordialog) | 0x1d8 (pin) | UIDialog | source |
 | [UITriggerTimerDialog](Class-Atlas---client-ms2-%28U%29-10#uitriggertimerdialog) | 0x188 (pin) | UIDialog | source |
 | [UITutorialSkipDialog](Class-Atlas---client-ms2-%28U%29-10#uitutorialskipdialog) | 0x178 (scan) | UIDialog | source |
 | [UITypingGameDialog](Class-Atlas---client-ms2-%28U%29-10#uitypinggamedialog) | 0x200 (pin) | UIDialog | source |
-| [UIUGCBannerDialog](Class-Atlas---client-ms2-%28U%29-10#uiugcbannerdialog) | 0x248 (pin) | UIDialog, UIStatusEventListener, UIUGCEventListener | source |
+| [UIUGCBannerDialog](Class-Atlas---client-ms2-%28U%29-10#uiugcbannerdialog) | 0x248 (pin) | UIDialog, UIStatusEventListener,<br>UIUGCEventListener | source |
 | [UIUGCCameraDialog](Class-Atlas---client-ms2-%28U%29-10#uiugccameradialog) | 0x1a0 (pin) | UIDialog | source |
 | [UIUGCCubeBillDialog](Class-Atlas---client-ms2-%28U%29-10#uiugccubebilldialog) | 0x178 (pin) | UIDialog | source |
 | [UIUGCCubeNoticeDialog](Class-Atlas---client-ms2-%28U%29-10#uiugccubenoticedialog) | 0x190 (pin) | UIDialog | source |
 | [UIUGCCubeNoticePopup](Class-Atlas---client-ms2-%28U%29-10#uiugccubenoticepopup) | 0x98 (pin) | UIObject | source |
 | [UIUGCCubePaletteDialog](Class-Atlas---client-ms2-%28U%29-10#uiugccubepalettedialog) | 0x238 (pin) | UIDialog, UIItemEventListener | source |
 | [UIUGCExtraCNDialog](Class-Atlas---client-ms2-%28U%29-10#uiugcextracndialog) | 0x180 (pin) | UIDialog | source |
-| [UIUGCHousingPointDialog](Class-Atlas---client-ms2-%28U%29-10#uiugchousingpointdialog) | 0x180 (pin) | UIHomeResizeDialog, UIItemEventListener | source |
-| [UIUGCImageUploadDialog](Class-Atlas---client-ms2-%28U%29-10#uiugcimageuploaddialog) | 0x190 (pin) | UIDialog, UIStatusEventListener, UIUGCEventListener | source |
-| [UIUGCItemEditDialog](Class-Atlas---client-ms2-%28U%29-10#uiugcitemeditdialog) | 0x260 (pin) | UIDialog, UIStatusEventListener, IUIAvatarEventListener, UIUGCEventListener, IAvatarObjectEventListener | source |
+| [UIUGCHousingPointDialog](Class-Atlas---client-ms2-%28U%29-10#uiugchousingpointdialog) | 0x180 (pin) | UIHomeResizeDialog,<br>UIItemEventListener | source |
+| [UIUGCImageUploadDialog](Class-Atlas---client-ms2-%28U%29-10#uiugcimageuploaddialog) | 0x190 (pin) | UIDialog, UIStatusEventListener,<br>UIUGCEventListener | source |
+| [UIUGCItemEditDialog](Class-Atlas---client-ms2-%28U%29-10#uiugcitemeditdialog) | 0x260 (pin) | UIDialog, UIStatusEventListener,<br>IUIAvatarEventListener,<br>UIUGCEventListener,<br>IAvatarObjectEventListener | source |
 | [UIUGCModelHouseDialog](Class-Atlas---client-ms2-%28U%29-10#uiugcmodelhousedialog) | 0x180 (pin) | UIDialog | source |
 | [UIUGCPortalDialog](Class-Atlas---client-ms2-%28U%29-10#uiugcportaldialog) | 0x1b0 (pin) | UIDialog | source |
 | [UIUGCPVPControlDialog](Class-Atlas---client-ms2-%28U%29-10#uiugcpvpcontroldialog) | 0x180 (pin) | UIDialog | source |
 | [UIUnlimitedEnchantDialog](Class-Atlas---client-ms2-%28U%29-10#uiunlimitedenchantdialog) | 0x1d8 (pin) | UIDialog | source |
-| [UIUpperHpBar](Class-Atlas---client-ms2-%28U%29-10#uiupperhpbar) | 0x3c0 (pin) | UIHeadUpDisplay, UIEntityEventListener | source |
-| [UIUpperHudDialog](Class-Atlas---client-ms2-%28U%29-10#uiupperhuddialog) | 0x1b8 (pin) | UIHeadUpDisplay, UIStatusEventListener | source |
+| [UIUpperHpBar](Class-Atlas---client-ms2-%28U%29-10#uiupperhpbar) | 0x3c0 (pin) | UIHeadUpDisplay,<br>UIEntityEventListener | source |
+| [UIUpperHudDialog](Class-Atlas---client-ms2-%28U%29-10#uiupperhuddialog) | 0x1b8 (pin) | UIHeadUpDisplay,<br>UIStatusEventListener | source |
 | [UIVIPDialog](Class-Atlas---client-ms2-%28U%29-10#uivipdialog) | 0x1d8 (pin) | UIDialog | source |
 | [UIVIPGoodsShopDialog](Class-Atlas---client-ms2-%28U%29-10#uivipgoodsshopdialog) | 0x1f0 (pin) | UIDialog | source |
 | [UIVisitorsBookDialog](Class-Atlas---client-ms2-%28U%29-10#uivisitorsbookdialog) | 0x198 (pin) | UIWebBrowserBase | source |
@@ -1558,7 +1558,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [UIWeddingInvitationDialog](Class-Atlas---client-ms2-%28U%29-11#uiweddinginvitationdialog) | 0x190 (pin) | UIDialog | source |
 | [UIWeddingPage](Class-Atlas---client-ms2-%28U%29-11#uiweddingpage) | 0x30 (pin) | CPtred | source |
 | [UIWeddingPageMessage](Class-Atlas---client-ms2-%28U%29-11#uiweddingpagemessage) | 0x30 (pin) | UIWeddingPage | source |
-| [UIWeddingPageMission](Class-Atlas---client-ms2-%28U%29-11#uiweddingpagemission) | 0x78 (pin) | UIWeddingPage, UIQuestEventListener | source |
+| [UIWeddingPageMission](Class-Atlas---client-ms2-%28U%29-11#uiweddingpagemission) | 0x78 (pin) | UIWeddingPage,<br>UIQuestEventListener | source |
 | [UIWeddingPageSkill](Class-Atlas---client-ms2-%28U%29-11#uiweddingpageskill) | 0x30 (pin) | UIWeddingPage | source |
 | [UIWhisperNotifyDialog](Class-Atlas---client-ms2-%28U%29-11#uiwhispernotifydialog) | 0x218 (pin) | UIDialog, UIUGCEventListener | source |
 | [UIWorldChampionRewardDialog](Class-Atlas---client-ms2-%28U%29-11#uiworldchampionrewarddialog) | 0x260 (pin) | UIDialog | source |
@@ -1701,7 +1701,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [Unk_AvBox](Class-Atlas---client-ms2-%28U%29-13#unk_avbox) | 0x10 (comment) | - | source |
 | [Unk_AvEffectRequest](Class-Atlas---client-ms2-%28U%29-13#unk_aveffectrequest) | 0x70 (pin) | - | source |
 | [Unk_AvGlobals](Class-Atlas---client-ms2-%28U%29-13#unk_avglobals) | - | - | source |
-| [Unk_AvPackageMapView](Class-Atlas---client-ms2-%28U%29-13#unk_avpackagemapview) | - | std::map<Unk_AvPackageKey, MS2Ptr<CAvatarPackageEquip> > | source |
+| [Unk_AvPackageMapView](Class-Atlas---client-ms2-%28U%29-13#unk_avpackagemapview) | - | std::map<Unk_AvPackageKey,<br>MS2Ptr<CAvatarPackageEquip> > | source |
 | [Unk_AvPtrArray](Class-Atlas---client-ms2-%28U%29-13#unk_avptrarray) | - | - | source |
 | [Unk_AvSeqCtl](Class-Atlas---client-ms2-%28U%29-13#unk_avseqctl) | - | - | source |
 | [Unk_AvTextCfg](Class-Atlas---client-ms2-%28U%29-13#unk_avtextcfg) | 0x60 (pin) | - | source |
@@ -1724,7 +1724,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [Unk_BdScript](Class-Atlas---client-ms2-%28U%29-13#unk_bdscript) | - | AScript | source |
 | [Unk_BdStream](Class-Atlas---client-ms2-%28U%29-13#unk_bdstream) | - | - | source |
 | [Unk_BdWorld](Class-Atlas---client-ms2-%28U%29-13#unk_bdworld) | - | WorldService | source |
-| [Unk_Be790B](Class-Atlas---client-ms2-%28U%29-13#unk_be790b) | - | std::map<int, std::map<int, long> > | source |
+| [Unk_Be790B](Class-Atlas---client-ms2-%28U%29-13#unk_be790b) | - | std::map<int, std::map<int,<br>long> > | source |
 | [Unk_BeamTarget](Class-Atlas---client-ms2-%28U%29-13#unk_beamtarget) | - | - | source |
 | [Unk_BgComPtr](Class-Atlas---client-ms2-%28U%29-13#unk_bgcomptr) | - | - | source |
 | [Unk_BgOverlay](Class-Atlas---client-ms2-%28U%29-13#unk_bgoverlay) | - | - | source |
@@ -2073,7 +2073,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [Unk_CMISPropPtr](Class-Atlas---client-ms2-%28U%29-14#unk_cmispropptr) | 0x8 (pin) | - | source |
 | [Unk_CMISPt2](Class-Atlas---client-ms2-%28U%29-14#unk_cmispt2) | - | - | source |
 | [Unk_CMISPt3](Class-Atlas---client-ms2-%28U%29-14#unk_cmispt3) | - | - | source |
-| [Unk_CMISQueue](Class-Atlas---client-ms2-%28U%29-14#unk_cmisqueue) | - | efd::MemObject, Unk_CMISMapUIntInt | source |
+| [Unk_CMISQueue](Class-Atlas---client-ms2-%28U%29-14#unk_cmisqueue) | - | efd::MemObject,<br>Unk_CMISMapUIntInt | source |
 | [Unk_CMISRayHit](Class-Atlas---client-ms2-%28U%29-14#unk_cmisrayhit) | - | - | source |
 | [Unk_CMISRec](Class-Atlas---client-ms2-%28U%29-14#unk_cmisrec) | - | - | source |
 | [Unk_CMISRecRef](Class-Atlas---client-ms2-%28U%29-14#unk_cmisrecref) | - | - | source |

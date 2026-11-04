@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `(path passed in)` |
 | Source unit | `src/ms2/client/ms2/uidebugguidedialog.cpp` |
-| Loader | no single loader; readers: `Read` (0x1412864c0), `Read` (0x141286520), `Read` (0x141286780) |
+| Loader | no single loader; readers: `Read` (0x1412864c0), `Read` (0x141286520), `Read`<br>(0x141286780) |
 | Category | client |
 | Attributes | 8 (0 partial) |
 

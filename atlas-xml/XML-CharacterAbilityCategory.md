@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `CharacterAbilityCategory.xml` |
 | Source unit | `src/ms2/commonfiles/characterability.cpp` |
-| Loader | `LoadCharacterAbilityCategory` (0x1401df860) in `src/ms2/commonfiles/characterability.cpp` |
+| Loader | `LoadCharacterAbilityCategory` (0x1401df860) in `src/ms2/commonfiles/`<br>`characterability.cpp` |
 | Category | common |
 | Attributes | 5 (0 partial) |
 
@@ -26,7 +26,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `locale` | `CStringW` | `strLocale` |  |  | `LoadCharacterAbilityCategory` 0x1401df860 | 145 |
-| `id` | `int` | `m_nId` |  |  | `LoadCharacterAbilityCategory` 0x1401df860 | 150 |
-| `name` | `CStringW` | `m_strName` |  |  | `LoadCharacterAbilityCategory` 0x1401df860 | 151 |
-| `tooltip` | `CStringW` | `m_strTooltip` |  |  | `LoadCharacterAbilityCategory` 0x1401df860 | 152 |
+| `locale` | `CStringW` | `strLocale` |  |  | `LoadCharacterAbilityCategory`<br>0x1401df860 | 145 |
+| `id` | `int` | `m_nId` |  |  | `LoadCharacterAbilityCategory`<br>0x1401df860 | 150 |
+| `name` | `CStringW` | `m_strName` |  |  | `LoadCharacterAbilityCategory`<br>0x1401df860 | 151 |
+| `tooltip` | `CStringW` | `m_strTooltip` |  |  | `LoadCharacterAbilityCategory`<br>0x1401df860 | 152 |

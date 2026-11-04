@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `ItemOptionConstant.xml` |
 | Source unit | `src/ms2/commonfiles/itemoptiondata_3.cpp` |
-| Loader | `LoadItemOptionConstant` (0x1405f8310) in `src/ms2/commonfiles/itemoptiondata_3.cpp` |
+| Loader | `LoadItemOptionConstant` (0x1405f8310) in `src/ms2/commonfiles/`<br>`itemoptiondata_3.cpp` |
 | Category | common |
 | Attributes | 9 (0 partial) |
 
@@ -22,4 +22,4 @@ Back to [XML Tables Index](XML-Tables-Index).
 | `luaIndex` | `unsigned int` | `m_nLuaIndex` |  |  | `FUN_1405d3490` 0x1405d3490 | 1606 |
 | `value` | `int` | `nValue` |  |  | `FUN_1405d3490` 0x1405d3490 | 1608 |
 | `value` | `int` | `nValue` |  |  | `FUN_1405d3490` 0x1405d3490 | 1618 |
-| `code` | `int` | `nCode` |  |  | `LoadItemOptionConstant` 0x1405f8310 | 890 |
+| `code` | `int` | `nCode` |  |  | `LoadItemOptionConstant`<br>0x1405f8310 | 890 |

@@ -14,12 +14,12 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `name` | `CString` | `strName` |  |  | `FUN_1405d2590` 0x1405d2590 | 1381 |
-| `weight` | `unsigned int` | `m_nWeight` |  |  | `FUN_1405d2590` 0x1405d2590 | 1382 |
-| `statID` | `unsigned int` | `m_nStatId` |  |  | `FUN_1405d2590` 0x1405d2590 | 1383 |
-| `code` | `unsigned int` | `m_nCode` |  |  | `Load` 0x1405d3d00 | 1739 |
-| `probVer` | `unsigned int` | `m_nProbVer` |  |  | `Load` 0x1405d3d00 | 1742 |
-| `statGroup` | `ItemOptionStatGroup` | `m_eStatGroup` |  | `ItemOptionStatGroup` (values not recovered) | `Load` 0x1405d3d00 | 1743 |
-| `levelGroupID` | `int` | `m_nLevelGroupId` |  |  | `Load` 0x1405d3d00 | 1744 |
-| `pickCount` | `unsigned int` | `m_nPickCount` |  |  | `Load` 0x1405d3d00 | 1745 |
-| `isRarePickOne` | `bool` | `m_bRarePickOne` |  |  | `Load` 0x1405d3d00 | 1746 |
+| `name` | `CString` | `strName` |  |  | `FUN_1405d2590`<br>0x1405d2590 | 1381 |
+| `weight` | `unsigned int` | `m_nWeight` |  |  | `FUN_1405d2590`<br>0x1405d2590 | 1382 |
+| `statID` | `unsigned int` | `m_nStatId` |  |  | `FUN_1405d2590`<br>0x1405d2590 | 1383 |
+| `code` | `unsigned int` | `m_nCode` |  |  | `Load`<br>0x1405d3d00 | 1739 |
+| `probVer` | `unsigned int` | `m_nProbVer` |  |  | `Load`<br>0x1405d3d00 | 1742 |
+| `statGroup` | `ItemOptionStatGroup` | `m_eStatGroup` |  | `ItemOptionStatGroup`<br>(values not<br>recovered) | `Load`<br>0x1405d3d00 | 1743 |
+| `levelGroupID` | `int` | `m_nLevelGroupId` |  |  | `Load`<br>0x1405d3d00 | 1744 |
+| `pickCount` | `unsigned int` | `m_nPickCount` |  |  | `Load`<br>0x1405d3d00 | 1745 |
+| `isRarePickOne` | `bool` | `m_bRarePickOne` |  |  | `Load`<br>0x1405d3d00 | 1746 |

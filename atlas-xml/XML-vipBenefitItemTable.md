@@ -19,7 +19,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 | `feature` | `CStringW` | `strFeatureB` |  |  | `FUN_14036e160` 0x14036e160 | 1059 |
 | `locale` | `CStringW` | `strLocaleA` |  |  | `FUN_14036e160` 0x14036e160 | 1070 |
 | `locale` | `CStringW` | `strLocaleB` |  |  | `FUN_14036e160` 0x14036e160 | 1071 |
-| `id` | `unsigned int` | `m_nId` |  |  | `LoadBenefitItems` 0x1408f6460 | 272 |
-| `itemID` | `unsigned int` | `m_nItemId` |  |  | `LoadBenefitItems` 0x1408f6460 | 273 |
-| `itemCount` | `unsigned int` | `m_nItemCount` |  |  | `LoadBenefitItems` 0x1408f6460 | 274 |
-| `itemPeriod` | `__int64` | `m_nItemPeriod` |  |  | `LoadBenefitItems` 0x1408f6460 | 276 |
+| `id` | `unsigned int` | `m_nId` |  |  | `LoadBenefitItems`<br>0x1408f6460 | 272 |
+| `itemID` | `unsigned int` | `m_nItemId` |  |  | `LoadBenefitItems`<br>0x1408f6460 | 273 |
+| `itemCount` | `unsigned int` | `m_nItemCount` |  |  | `LoadBenefitItems`<br>0x1408f6460 | 274 |
+| `itemPeriod` | `__int64` | `m_nItemPeriod` |  |  | `LoadBenefitItems`<br>0x1408f6460 | 276 |

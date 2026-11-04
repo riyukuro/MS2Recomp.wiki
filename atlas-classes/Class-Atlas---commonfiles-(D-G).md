@@ -28,9 +28,9 @@ RTTI `DamageCalculatorInfo` · TD `0x143a55808` · 1 RTTI vftables, 1 slots · f
 | - | `bool` | `isPvp` |  |
 | - | `bool` | `isUseGrade` |  |
 | - | `bool` | `isIgnoreLevelGap` |  |
-| - | `char` | `m_pad_35[1]` | an array: /GS treats a stack DamageCalculatorInfo as a GS buffer next to the cookie (scenestategame  |
+| - | `char` | `m_pad_35[1]` | an array: /GS treats a stack<br>DamageCalculatorInfo as a GS<br>buffer next to the cookie<br>(scenestategame |
 | - | `short` | `m_pad_36` |  |
-| +0x38 | `int` | `m_unk38` | Unk_CommonBytes4, constructed in the ctor body |
+| +0x38 | `int` | `m_unk38` | Unk_CommonBytes4, constructed<br>in the ctor body |
 | - | `float` | `damageByTargetMaxHP` |  |
 | - | `float` | `saInvokeSkillDamage` |  |
 | - | `float` | `m_stanceDamageRate` |  |
@@ -369,7 +369,7 @@ COL `0x14322c4b0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140317380` | `DungeonMissionDataDamageBySkill::~DungeonMissionDataDamageBySkill` | - |
+| 0 | `0x140317380` | `DungeonMissionDataDamageBySkill::`<br>`~DungeonMissionDataDamageBySkill` | - |
 | 1 | `0x140315370` | `DungeonMissionDataDamageBySkill::GetTypeName` | yes |
 | 2 | `0x1403153c0` | `DungeonMissionDataDamageBySkill::Load` | yes |
 | 3 | `0x140314bf0` | `DungeonMissionData::vfunc_3` | yes |
@@ -552,7 +552,7 @@ COL `0x14322c390` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1403174c0` | `DungeonMissionDataLimitUserCount::~DungeonMissionDataLimitUserCount` | - |
+| 0 | `0x1403174c0` | `DungeonMissionDataLimitUserCount::`<br>`~DungeonMissionDataLimitUserCount` | - |
 | 1 | `0x1403150c0` | `DungeonMissionDataLimitUserCount::GetTypeName` | yes |
 | 2 | `0x140315110` | `DungeonMissionDataLimitUserCount::Load` | yes |
 | 3 | `0x140314bf0` | `DungeonMissionData::vfunc_3` | yes |
@@ -607,7 +607,7 @@ RTTI `DungeonMissionDataTable` · TD `0x143a56f68` · 1 RTTI vftables, 1 slots �
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `TSingleton<class DungeonMissionDataTable>` | 0 | -1 | 0 | 0 | 64 | yes |
+| 1 | `TSingleton<class`<br>`DungeonMissionDataTable>` | 0 | -1 | 0 | 0 | 64 | yes |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
@@ -684,7 +684,7 @@ COL `0x14322c6f0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140317580` | `DungeonMissionDataUseInteractObject::~DungeonMissionDataUseInteractObject` | - |
+| 0 | `0x140317580` | `DungeonMissionDataUseInteractObject::`<br>`~DungeonMissionDataUseInteractObject` | - |
 | 1 | `0x1403157a0` | `DungeonMissionDataUseInteractObject::GetTypeName` | yes |
 | 2 | `0x1403157f0` | `DungeonMissionDataUseInteractObject::Load` | yes |
 | 3 | `0x140314bf0` | `DungeonMissionData::vfunc_3` | yes |
@@ -826,15 +826,15 @@ RTTI `DungeonRecord` · TD `0x143a56fd8` · 1 RTTI vftables, 1 slots · flags: r
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0x18 | `unsigned` | `m_dungeonRoomID` |  |
-| +0x20 | `__int64` | `m_expire` | the counts at +0x28/+0x40/+0x58 reset then |
+| +0x20 | `__int64` | `m_expire` | the counts at<br>+0x28/+0x40/+0x58 reset then |
 | +0x28 | `unsigned char` | `m_bonusRewardCount` |  |
-| +0x30 | `Unk_DungeonTimedValue<unsigned char>` | `m_clearCount` |  |
+| +0x30 | `Unk_DungeonTimedValue<unsigned`<br>`char>` | `m_clearCount` |  |
 | +0x40 | `unsigned char` | `m_bonusCount` |  |
-| +0x48 | `Unk_DungeonTimedValue<unsigned char>` | `m_extraCount` |  |
+| +0x48 | `Unk_DungeonTimedValue<unsigned`<br>`char>` | `m_extraCount` |  |
 | +0x58 | `unsigned char` | `m_usedBonusCount` | not serialised |
 | +0x5c | `long` | `m_5c` |  |
 | +0x60 | `short` | `m_60` | 1 when unset |
-| +0x68 | `Unk_DungeonTimedValue<unsigned short>` | `m_68` |  |
+| +0x68 | `Unk_DungeonTimedValue<unsigned`<br>`short>` | `m_68` |  |
 | +0x78 | `Unk_PartyBits` | `m_flags` |  |
 | +0x80 | `DungeonRoom*` | `m_pRoom` | resolved from the room table |
 
@@ -1040,13 +1040,13 @@ RTTI `DungeonRoomTable` · TD `0x143a57058` · 2 RTTI vftables, 2 slots · flags
 | static | `bool` | `s_bInit` | DAT_143aad200 |
 | +0x10 | `std::map<unsigned, DungeonRoomPtr>` | `m_rooms` | by room id |
 | +0x20 | `std::vector<DungeonRoomPtr>` | `m_roomList` | load order |
-| +0x38 | `std::map<DungeonGroupType, DungeonRoomSet>` | `m_roomsByGroup` | by group type |
-| +0x48 | `std::map<unsigned, MS2Ptr<DungeonRewardCoupon> >` | `m_coupons` |  |
-| +0x58 | `std::map<unsigned, MS2Ptr<DungeonRankRewardBase> >` | `m_rankRewards` |  |
-| +0x68 | `std::map<unsigned, MS2Ptr<DungeonRoundGroup> >` | `m_roundGroups` |  |
+| +0x38 | `std::map<DungeonGroupType,`<br>`DungeonRoomSet>` | `m_roomsByGroup` | by group type |
+| +0x48 | `std::map<unsigned, MS2Ptr<`<br>`DungeonRewardCoupon> >` | `m_coupons` |  |
+| +0x58 | `std::map<unsigned, MS2Ptr<`<br>`DungeonRankRewardBase> >` | `m_rankRewards` |  |
+| +0x68 | `std::map<unsigned, MS2Ptr<`<br>`DungeonRoundGroup> >` | `m_roundGroups` |  |
 | +0x78 | `std::vector<MS2Ptr<DungeonSeason> >` | `m_seasons` |  |
 | +0x90 | `std::map<unsigned, DungeonRankRequire>` | `m_rankRequires` | by rank table id |
-| +0xa0 | `std::vector<MS2Ptr<DungeonUnitedWeeklyReward> >` | `m_unitedWeeklyRewards` |  |
+| +0xa0 | `std::vector<MS2Ptr<`<br>`DungeonUnitedWeeklyReward> >` | `m_unitedWeeklyRewards` |  |
 | +0xb8 | `DungeonRoomSet` | `m_matchRooms` | group types 1 and 2 |
 | +0xc8 | `DungeonRoomSet` | `m_allRooms` |  |
 | +0xd8 | `CMsTime` | `m_startDate` | ReverseRaidConfig |
@@ -1156,7 +1156,7 @@ RTTI `DungeonSeason` · TD `0x143a57178` · 1 RTTI vftables, 1 slots · flags: r
 | +0x40 | `unsigned` | `m_maxSeasonScore` |  |
 | +0x44 | `int` | `m_systemMailID` |  |
 | +0x48 | `int` | `m_dayOfWeeks` |  |
-| +0x50 | `std::vector<MS2Ptr<DungeonSeasonItemGift> >` | `m_rewards` | descending require score |
+| +0x50 | `std::vector<MS2Ptr<`<br>`DungeonSeasonItemGift> >` | `m_rewards` | descending require score |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -1245,7 +1245,7 @@ RTTI `DungeonUnitedWeeklyReward` · TD `0x143a571a0` · 1 RTTI vftables, 1 slots
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~DungeonUnitedWeeklyReward` | `0x14031f1a0` | `virtual ~DungeonUnitedWeeklyReward()` |
+| 0 | own | `~DungeonUnitedWeeklyReward` | `0x14031f1a0` | `virtual`<br>`~DungeonUnitedWeeklyReward()` |
 
 ### Vftable `0x142d28a60` · subobject +0x0 · 1 slots
 
@@ -1271,7 +1271,7 @@ RTTI `EaseInCalculator` · TD `0x143a55978` · 1 RTTI vftables, 1 slots · flags
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `vfunc_0` | - | `virtual float vfunc_0(float fDelta, float fTime, float fDuration, float fDistance)` |
+| 0 | own | `vfunc_0` | - | `virtual float vfunc_0(float fDelta, float fTime, float`<br>`fDuration, float fDistance)` |
 
 ### Vftable `0x142d175b8` · subobject +0x0 · 1 slots
 
@@ -1297,7 +1297,7 @@ RTTI `EaseOutCalculator` · TD `0x143a55950` · 1 RTTI vftables, 1 slots · flag
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `vfunc_0` | - | `virtual float vfunc_0(float fDelta, float fTime, float fDuration, float fDistance)` |
+| 0 | own | `vfunc_0` | - | `virtual float vfunc_0(float fDelta, float fTime, float`<br>`fDuration, float fDistance)` |
 
 ### Vftable `0x142d175a8` · subobject +0x0 · 1 slots
 
@@ -2110,8 +2110,8 @@ RTTI `FieldWarDataTable` · TD `0x143a57cd0` · 2 RTTI vftables, 2 slots · flag
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `TSingleton<class FieldWarDataTable>` | 0 | -1 | 0 | 0 | 64 | yes |
-| 2 | `CValidData<class FieldWarDataTable>` | 8 | -1 | 0 | 0 | 77 | yes |
+| 1 | `TSingleton<class`<br>`FieldWarDataTable>` | 0 | -1 | 0 | 0 | 64 | yes |
+| 2 | `CValidData<class`<br>`FieldWarDataTable>` | 8 | -1 | 0 | 0 | 77 | yes |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
@@ -2268,7 +2268,7 @@ RTTI `GameEvent` · TD `0x143a56678` · 1 RTTI vftables, 10 slots · flags: assu
 | +0x18 | `int` | `m_id` |  |
 | - | `char` | `m_pad_1c[4]` |  |
 | +0x20 | `CStringW` | `m_20` |  |
-| +0x28 | `CMsTime` | `m_28` | (written/read as a date by the subclasses) |
+| +0x28 | `CMsTime` | `m_28` | (written/read as a date by the<br>subclasses) |
 | +0x38 | `CMsTime` | `m_38` |  |
 | +0x48 | `CMsTime` | `m_48` |  |
 | +0x58 | `CMsTime` | `m_58` |  |
@@ -2349,7 +2349,7 @@ COL `0x143235f20` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1403e9b10` | `GameEventAdventureLevelBonusExpRate::~GameEventAdventureLevelBonusExpRate` | - |
+| 0 | `0x1403e9b10` | `GameEventAdventureLevelBonusExpRate::`<br>`~GameEventAdventureLevelBonusExpRate` | - |
 | 1 | `0x1403d1750` | `GameEventAdventureLevelBonusExpRate::GetTypeName` | yes |
 | 2 | `0x1403d1810` | `GameEventAdventureLevelBonusExpRate::vfunc_2` | yes |
 | 3 | `0x1403d1840` | `GameEventAdventureLevelBonusExpRate::vfunc_3` | yes |
@@ -2598,7 +2598,7 @@ COL `0x1432334d8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1403e9c10` | `GameEventBlackMarketFeeDiscount::~GameEventBlackMarketFeeDiscount` | - |
+| 0 | `0x1403e9c10` | `GameEventBlackMarketFeeDiscount::`<br>`~GameEventBlackMarketFeeDiscount` | - |
 | 1 | `0x1403be690` | `GameEventBlackMarketFeeDiscount::GetTypeName` | yes |
 | 2 | `0x1403be750` | `GameEventBlackMarketFeeDiscount::vfunc_2` | yes |
 | 3 | `0x1403be780` | `GameEventBlackMarketFeeDiscount::vfunc_3` | yes |
@@ -2788,7 +2788,7 @@ COL `0x143237d00` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x14041ca30` | `GameEventCharacterCountRestricted::~GameEventCharacterCountRestricted` | - |
+| 0 | `0x14041ca30` | `GameEventCharacterCountRestricted::`<br>`~GameEventCharacterCountRestricted` | - |
 | 1 | `0x14041c600` | `GameEventCharacterCountRestricted::GetTypeName` | yes |
 | 2 | `0x14041c6c0` | `GameEventCharacterCountRestricted::vfunc_2` | yes |
 | 3 | `0x14041c710` | `GameEventCharacterCountRestricted::vfunc_3` | yes |
@@ -3103,9 +3103,9 @@ RTTI `GameEventDTReward` · TD `0x143a5ba70` · 1 RTTI vftables, 10 slots · fla
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0xd0 | `Unk_DTCtxPtr<CommonUserEvent::DTRewardEventContext>` | `m_spContext` |  |
+| +0xd0 | `Unk_DTCtxPtr<CommonUserEvent::`<br>`DTRewardEventContext>` | `m_spContext` |  |
 | +0xe0 | `CStringW` | `m_e0` |  |
-| +0xe8 | `bool` | `m_bShown` | (first flag of the level string; 0 = also flag 3) |
+| +0xe8 | `bool` | `m_bShown` | (first flag of the level string;<br>0 = also flag 3) |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -3336,7 +3336,7 @@ RTTI `GameEventDungeonRoomShutdown` · TD `0x143a5a250` · 1 RTTI vftables, 10 s
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| - | `MS2Ptr<DungeonRoomShutdownContext>` | `m_d0` | NULL if the XML values name no room / group |
+| - | `MS2Ptr<DungeonRoomShutdownContext>` | `m_d0` | NULL if the XML values name no room /<br>group |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -3725,7 +3725,7 @@ COL `0x143235500` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1403ea150` | `GameEventFindDungeonHelperBonus::~GameEventFindDungeonHelperBonus` | - |
+| 0 | `0x1403ea150` | `GameEventFindDungeonHelperBonus::`<br>`~GameEventFindDungeonHelperBonus` | - |
 | 1 | `0x1403cbf30` | `GameEventFindDungeonHelperBonus::GetTypeName` | yes |
 | 2 | `0x1403cbff0` | `GameEventFindDungeonHelperBonus::vfunc_2` | yes |
 | 3 | `0x1403cc0a0` | `GameEventFindDungeonHelperBonus::vfunc_3` | yes |
@@ -4174,7 +4174,7 @@ COL `0x143234810` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1403ea3d0` | `GameEventGuildPersonalSkillSale::~GameEventGuildPersonalSkillSale` | - |
+| 0 | `0x1403ea3d0` | `GameEventGuildPersonalSkillSale::`<br>`~GameEventGuildPersonalSkillSale` | - |
 | 1 | `0x1403c7150` | `GameEventGuildPersonalSkillSale::GetTypeName` | yes |
 | 2 | `0x1403c7210` | `GameEventGuildPersonalSkillSale::vfunc_2` | yes |
 | 3 | `0x1403c72b0` | `GameEventGuildPersonalSkillSale::vfunc_3` | yes |
@@ -4307,7 +4307,7 @@ COL `0x1432357d0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1403ea490` | `GameEventIgnoreConstructionLockEvent::~GameEventIgnoreConstructionLockEvent` | - |
+| 0 | `0x1403ea490` | `GameEventIgnoreConstructionLockEvent::`<br>`~GameEventIgnoreConstructionLockEvent` | - |
 | 1 | `0x1403cd640` | `GameEventIgnoreConstructionLockEvent::GetTypeName` | yes |
 | 2 | `0x1403cd720` | `GameEventIgnoreConstructionLockEvent::vfunc_2` | yes |
 | 3 | `0x1403cd760` | `GameEventIgnoreConstructionLockEvent::vfunc_3` | yes |
@@ -4682,7 +4682,7 @@ COL `0x1432344b0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1403ea610` | `GameEventMassiveConstructionEvent::~GameEventMassiveConstructionEvent` | - |
+| 0 | `0x1403ea610` | `GameEventMassiveConstructionEvent::`<br>`~GameEventMassiveConstructionEvent` | - |
 | 1 | `0x1403c5ba0` | `GameEventMassiveConstructionEvent::GetTypeName` | yes |
 | 2 | `0x1403c5cb0` | `GameEventMassiveConstructionEvent::vfunc_2` | yes |
 | 3 | `0x1403c5d30` | `GameEventMassiveConstructionEvent::vfunc_3` | yes |
@@ -5933,7 +5933,7 @@ COL `0x143233838` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1403eac50` | `GameEventSaleAutoPlayInstrument::~GameEventSaleAutoPlayInstrument` | - |
+| 0 | `0x1403eac50` | `GameEventSaleAutoPlayInstrument::`<br>`~GameEventSaleAutoPlayInstrument` | - |
 | 1 | `0x1403bfae0` | `GameEventSaleAutoPlayInstrument::GetTypeName` | yes |
 | 2 | `0x1403bfba0` | `GameEventSaleAutoPlayInstrument::vfunc_2` | yes |
 | 3 | `0x1403bfbf0` | `GameEventSaleAutoPlayInstrument::vfunc_3` | yes |
@@ -6250,7 +6250,7 @@ COL `0x143236700` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1403eae10` | `GameEventSaleLapenshardUpgradeRGB::~GameEventSaleLapenshardUpgradeRGB` | - |
+| 0 | `0x1403eae10` | `GameEventSaleLapenshardUpgradeRGB::`<br>`~GameEventSaleLapenshardUpgradeRGB` | - |
 | 1 | `0x1403d69e0` | `GameEventSaleLapenshardUpgradeRGB::GetTypeName` | yes |
 | 2 | `0x1403c1000` | `GameEventSale::vfunc_2` | yes |
 | 3 | `0x1403c1030` | `GameEventSale::vfunc_3` | yes |

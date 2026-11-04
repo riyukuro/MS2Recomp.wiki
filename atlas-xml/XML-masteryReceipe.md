@@ -23,19 +23,19 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710` 0x14028f710 | 1048 |
-| `id` | `int` | `m_nId` |  |  | `Load` 0x1406694a0 | 99 |
-| `masteryType` | `int` | `m_nType` |  |  | `Load` 0x1406694a0 | 100 |
-| `requireMastery` | `unsigned` | `m_nRequireMastery` |  |  | `Load` 0x1406694a0 | 101 |
-| `requireMeso` | `__int64` | `m_nRequireMeso` |  |  | `Load` 0x1406694a0 | 102 |
-| `requireQuest` | `ATL::CAtlArray<unsigned>` | `m_requireQuest` |  |  | `Load` 0x1406694a0 | 103 |
-| `requireLevel` | `unsigned short` | `m_nLevel` |  |  | `Load` 0x1406694a0 | 104 |
-| `rewardMastery` | `unsigned` | `m_nRewardMastery` |  |  | `Load` 0x1406694a0 | 105 |
-| `gatheringTime` | `unsigned` | `m_nGatheringTime` |  |  | `Load` 0x1406694a0 | 106 |
-| `highPropLimitCount` | `unsigned` | `m_nHighPropLimit` |  |  | `Load` 0x1406694a0 | 107 |
-| `normalPropLimitCount` | `unsigned` | `m_nNormalPropLimit` |  |  | `Load` 0x1406694a0 | 108 |
-| `exceptRewardExp` | `int` | `m_nExceptRewardExp` |  |  | `Load` 0x1406694a0 | 109 |
-| `habitatMapId` | `ATL::CAtlArray<unsigned>` | `habitats` |  |  | `Load` 0x1406694a0 | 113 |
+| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710`<br>0x14028f710 | 1048 |
+| `id` | `int` | `m_nId` |  |  | `Load`<br>0x1406694a0 | 99 |
+| `masteryType` | `int` | `m_nType` |  |  | `Load`<br>0x1406694a0 | 100 |
+| `requireMastery` | `unsigned` | `m_nRequireMastery` |  |  | `Load`<br>0x1406694a0 | 101 |
+| `requireMeso` | `__int64` | `m_nRequireMeso` |  |  | `Load`<br>0x1406694a0 | 102 |
+| `requireQuest` | `ATL::CAtlArray<`<br>`unsigned>` | `m_requireQuest` |  |  | `Load`<br>0x1406694a0 | 103 |
+| `requireLevel` | `unsigned short` | `m_nLevel` |  |  | `Load`<br>0x1406694a0 | 104 |
+| `rewardMastery` | `unsigned` | `m_nRewardMastery` |  |  | `Load`<br>0x1406694a0 | 105 |
+| `gatheringTime` | `unsigned` | `m_nGatheringTime` |  |  | `Load`<br>0x1406694a0 | 106 |
+| `highPropLimitCount` | `unsigned` | `m_nHighPropLimit` |  |  | `Load`<br>0x1406694a0 | 107 |
+| `normalPropLimitCount` | `unsigned` | `m_nNormalPropLimit` |  |  | `Load`<br>0x1406694a0 | 108 |
+| `exceptRewardExp` | `int` | `m_nExceptRewardExp` |  |  | `Load`<br>0x1406694a0 | 109 |
+| `habitatMapId` | `ATL::CAtlArray<`<br>`unsigned>` | `habitats` |  |  | `Load`<br>0x1406694a0 | 113 |
 
 ## Element `ms2 > mastery`
 
@@ -47,11 +47,11 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `value` | `int` | `m_nValue` |  |  | `LoadMastery` 0x140669c90 | 196 |
-| `grade` | `int` | `m_nGrade` |  |  | `LoadMastery` 0x140669c90 | 197 |
-| `rewardJobItemID` | `ATL::CAtlArray<unsigned>` | `ids` |  |  | `LoadMastery` 0x140669c90 | 201 |
-| `rewardJobItemRank` | `ATL::CAtlArray<int>` | `ranks` |  |  | `LoadMastery` 0x140669c90 | 202 |
-| `rewardJobItemCount` | `ATL::CAtlArray<int>` | `counts` |  |  | `LoadMastery` 0x140669c90 | 203 |
+| `value` | `int` | `m_nValue` |  |  | `LoadMastery`<br>0x140669c90 | 196 |
+| `grade` | `int` | `m_nGrade` |  |  | `LoadMastery`<br>0x140669c90 | 197 |
+| `rewardJobItemID` | `ATL::CAtlArray<`<br>`unsigned>` | `ids` |  |  | `LoadMastery`<br>0x140669c90 | 201 |
+| `rewardJobItemRank` | `ATL::CAtlArray<`<br>`int>` | `ranks` |  |  | `LoadMastery`<br>0x140669c90 | 202 |
+| `rewardJobItemCount` | `ATL::CAtlArray<`<br>`int>` | `counts` |  |  | `LoadMastery`<br>0x140669c90 | 203 |
 
 ## Element `ms2 > receipe`
 

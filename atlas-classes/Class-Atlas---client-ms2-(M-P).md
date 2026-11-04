@@ -31,7 +31,7 @@ RTTI `MonochromeRenderStep` · TD `0x143a930a8` · 1 RTTI vftables, 23 slots · 
 | 1 | own | `GetRTTI` | `0x1416a1f00` | `virtual const NiRTTI* GetRTTI() const` |
 | 13 | own | `vfunc_13` | `0x1416a1f20` | `virtual bool vfunc_13()` |
 | 14 | own | `vfunc_14` | `0x1416a1f10` | `virtual bool vfunc_14()` |
-| 15 | own | `vfunc_15` | `0x1416a1d20` | `virtual bool vfunc_15(unsigned int a, void* b)` |
+| 15 | own | `vfunc_15` | `0x1416a1d20` | `virtual bool vfunc_15(unsigned int a,`<br>`void* b)` |
 
 ### Vftable `0x142f50448` · subobject +0x0 · 23 slots
 
@@ -93,7 +93,7 @@ RTTI `MotionBlurRenderStep` · TD `0x143a930d8` · 1 RTTI vftables, 23 slots · 
 | 1 | own | `GetRTTI` | `0x1416a23e0` | `virtual const NiRTTI* GetRTTI() const` |
 | 13 | own | `vfunc_13` | `0x1416a2430` | `virtual bool vfunc_13()` |
 | 14 | own | `vfunc_14` | `0x1416a2420` | `virtual bool vfunc_14()` |
-| 15 | own | `vfunc_15` | `0x1416a1fe0` | `virtual bool vfunc_15(unsigned int a, void* b)` |
+| 15 | own | `vfunc_15` | `0x1416a1fe0` | `virtual bool vfunc_15(unsigned int a,`<br>`void* b)` |
 
 ### Vftable `0x142f505d0` · subobject +0x0 · 23 slots
 
@@ -135,15 +135,15 @@ RTTI `MRTShaderPickerMaterial` · flags: size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `GenerateVertexShadeTree` | - | `virtual bool GenerateVertexShadeTree(Context& kContext, NiGPUProgramDescriptor* pkDesc)` |
-| 1 | own | `GeneratePixelShadeTree` | - | `virtual bool GeneratePixelShadeTree(Context& kContext, NiGPUProgramDescriptor* pkDesc)` |
-| 2 | own | `SetupTransformPipeline` | - | `virtual bool SetupTransformPipeline(Context& kContext, NiMaterialResource* pkOutProjPos, NiStandardVertexProgramDescriptor* pkVertexDesc, bool bForceWorldView, bool bForceViewPos, ` |
-| 3 | own | `HandleVertexUVSets` | - | `virtual bool HandleVertexUVSets(Context& kContext, NiStandardVertexProgramDescriptor* pkVertDesc, NiMaterialResource* pkWorldPos, NiMaterialResource* pkWorldNormal, NiMaterialResou` |
-| 4 | own | `HandlePixelInputs` | - | `virtual bool HandlePixelInputs(Context& kContext, NiStandardPixelProgramDescriptor* pkPixelDesc, NiMaterialResource*& pkPixelWorldPos, NiMaterialResource*& pkPixelWorldNorm, NiMate` |
-| 5 | own | `HandleMRTOutputs` | - | `virtual bool HandleMRTOutputs(Context& kContext, NiStandardPixelProgramDescriptor* pkPixDesc, NiMaterialResource** apkUVSets)` |
-| 6 | own | `ConvertUVColorToFloat4` | - | `virtual bool ConvertUVColorToFloat4(Context& kContext, NiMaterialResource* pkInput, NiMaterialResource*& pkOutput)` |
-| 7 | own | `ConvertFloat2ToFloat4` | - | `virtual bool ConvertFloat2ToFloat4(Context& kContext, NiMaterialResource* pkInput, NiMaterialResource*& pkOutput)` |
-| 8 | own | `ConvertFloat3ToFloat4` | - | `virtual bool ConvertFloat3ToFloat4(Context& kContext, NiMaterialResource* pkInput, NiMaterialResource*& pkOutput)` |
+| 0 | own | `GenerateVertexShadeTree` | - | `virtual bool GenerateVertexShadeTree(`<br>`Context& kContext,`<br>`NiGPUProgramDescriptor* pkDesc)` |
+| 1 | own | `GeneratePixelShadeTree` | - | `virtual bool GeneratePixelShadeTree(`<br>`Context& kContext,`<br>`NiGPUProgramDescriptor* pkDesc)` |
+| 2 | own | `SetupTransformPipeline` | - | `virtual bool SetupTransformPipeline(`<br>`Context& kContext, NiMaterialResource*`<br>`pkOutProjPos,`<br>`NiStandardVertexProgramDescriptor*`<br>`pkVertexDesc, bool bForceWorldView, bool`<br>`bForceViewPos,` |
+| 3 | own | `HandleVertexUVSets` | - | `virtual bool HandleVertexUVSets(Context&`<br>`kContext,`<br>`NiStandardVertexProgramDescriptor*`<br>`pkVertDesc, NiMaterialResource*`<br>`pkWorldPos, NiMaterialResource*`<br>`pkWorldNormal, NiMaterialResou` |
+| 4 | own | `HandlePixelInputs` | - | `virtual bool HandlePixelInputs(Context&`<br>`kContext,`<br>`NiStandardPixelProgramDescriptor*`<br>`pkPixelDesc, NiMaterialResource*&`<br>`pkPixelWorldPos, NiMaterialResource*&`<br>`pkPixelWorldNorm, NiMate` |
+| 5 | own | `HandleMRTOutputs` | - | `virtual bool HandleMRTOutputs(Context&`<br>`kContext,`<br>`NiStandardPixelProgramDescriptor*`<br>`pkPixDesc, NiMaterialResource**`<br>`apkUVSets)` |
+| 6 | own | `ConvertUVColorToFloat4` | - | `virtual bool ConvertUVColorToFloat4(`<br>`Context& kContext, NiMaterialResource*`<br>`pkInput, NiMaterialResource*& pkOutput)` |
+| 7 | own | `ConvertFloat2ToFloat4` | - | `virtual bool ConvertFloat2ToFloat4(`<br>`Context& kContext, NiMaterialResource*`<br>`pkInput, NiMaterialResource*& pkOutput)` |
+| 8 | own | `ConvertFloat3ToFloat4` | - | `virtual bool ConvertFloat3ToFloat4(`<br>`Context& kContext, NiMaterialResource*`<br>`pkInput, NiMaterialResource*& pkOutput)` |
 
 Vftable symbol(s): `??_7MRTShaderPickerMaterial@@6B@`
 
@@ -166,9 +166,9 @@ RTTI `name` · TD `0x143a8ba70` · 2 RTTI vftables, 17 slots · flags: vtable-ba
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x28 | `efd::SmartPointer<efd::ServiceManager>` | `m_spServiceManager` |  |
-| +0x30 | `efd::SmartPointer<efd::FileDestination>` | `m_spFileDest` | "MapleStory2_<pid>.log" |
-| +0x38 | `efd::SmartPointer<efd::DebugOutDestination>` | `m_spDebugOutDest` |  |
+| +0x28 | `efd::SmartPointer<efd::`<br>`ServiceManager>` | `m_spServiceManager` |  |
+| +0x30 | `efd::SmartPointer<efd::`<br>`FileDestination>` | `m_spFileDest` | "MapleStory2_<pid>.log" |
+| +0x38 | `efd::SmartPointer<efd::`<br>`DebugOutDestination>` | `m_spDebugOutDest` |  |
 | +0x40 | `efdPhysX::PhysXSDKManager*` | `m_pPhysXManager` |  |
 | +0x48 | `MS2PhysXAllocator*` | `m_pPhysXAllocator` |  |
 | +0x50 | `CPhysXError*` | `m_pPhysXOutput` |  |
@@ -186,7 +186,7 @@ RTTI `name` · TD `0x143a8ba70` · 2 RTTI vftables, 17 slots · flags: vtable-ba
 | 0 | own | `~MS2` | `0x141489c40` | `virtual ~MS2()` |
 | 1 | own | `GetDisplayName` | `0x14148ed20` | `virtual const char* GetDisplayName() const` |
 | 2 | own | `GetClassID` | `0x14148ed40` | `virtual efd::ClassID GetClassID() const` |
-| 3 | own | `OnPreInit` | `0x14148ed60` | `virtual efd::SyncResult OnPreInit(efd::IDependencyRegistrar* pDependencyRegistrar)` |
+| 3 | own | `OnPreInit` | `0x14148ed60` | `virtual efd::SyncResult OnPreInit(efd::`<br>`IDependencyRegistrar* pDependencyRegistrar)` |
 | 4 | own | `OnInit` | `0x14148ee00` | `virtual efd::AsyncResult OnInit()` |
 | 5 | own | `OnTick` | `0x14148f180` | `virtual efd::AsyncResult OnTick()` |
 | 6 | own | `OnShutdown` | `0x14148f1c0` | `virtual efd::AsyncResult OnShutdown()` |
@@ -242,13 +242,13 @@ RTTI `MS2ActorManager` · TD `0x143a76e80` · 3 RTTI vftables, 10 slots · 6 rec
 | 2 | `NiRefObject` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 | 4 | `NiSequenceData::ActivationCallback` | 16 | -1 | 0 | 0 | 64 | - |
-| 5 | `NiControllerSequence::TextKeyCallback` | 24 | -1 | 0 | 0 | 64 | - |
+| 5 | `NiControllerSequence::`<br>`TextKeyCallback` | 24 | -1 | 0 | 0 | 64 | - |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~MS2ActorManager` | `0x140d81400` | `virtual ~MS2ActorManager()` |
-| 3 | own | `Clone` | `0x140d81930` | `virtual NiActorManager* Clone(NiCloningProcess* pkCloningProcess = NULL)` |
-| 5 | own | `CloneOnlyAnimation` | `0x140d81d00` | `virtual NiActorManager* CloneOnlyAnimation(NiAVObject* pkAVObject, bool bCumulativeAnimation)` |
+| 3 | own | `Clone` | `0x140d81930` | `virtual NiActorManager* Clone(`<br>`NiCloningProcess* pkCloningProcess = NULL)` |
+| 5 | own | `CloneOnlyAnimation` | `0x140d81d00` | `virtual NiActorManager*`<br>`CloneOnlyAnimation(NiAVObject* pkAVObject,`<br>`bool bCumulativeAnimation)` |
 
 ### Vftable `0x142e32278` · subobject +0x0 · 6 slots
 
@@ -340,7 +340,7 @@ RTTI `of` · TD `0x143a8cbd8` · 1 RTTI vftables, 6 slots · flags: no-fields, r
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `PreRenderProcessList` | `0x1414decd0` | `virtual void PreRenderProcessList(const NiVisibleArray* pkInput, NiVisibleArray& kOutput, void* pvExtraData)` |
+| 0 | own | `PreRenderProcessList` | `0x1414decd0` | `virtual void PreRenderProcessList(const`<br>`NiVisibleArray* pkInput, NiVisibleArray&`<br>`kOutput, void* pvExtraData)` |
 
 ### Vftable `0x142f22eb0` · subobject +0x0 · 6 slots
 
@@ -348,7 +348,7 @@ COL `0x14329f0d0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1414e5cd0` | `MS2AfterImageRenderListProcessor::~MS2AfterImageRenderListProcessor` | - |
+| 0 | `0x1414e5cd0` | `MS2AfterImageRenderListProcessor::`<br>`~MS2AfterImageRenderListProcessor` | - |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
 | 2 | `0x1414e6700` | `MS2RenderListProcessor::GetRTTI` | - |
 | 3 | `0x1414decd0` | `MS2AfterImageRenderListProcessor::PreRenderProcessList` | yes |
@@ -384,7 +384,7 @@ RTTI `MS2AnimationService` · TD `0x143a8c140` · 2 RTTI vftables, 30 slots · f
 | 1 | own | `OnInit` | `0x1414a8850` | `virtual efd::AsyncResult OnInit()` |
 | 2 | own | `OnTick` | `0x1414a8880` | `virtual efd::AsyncResult OnTick()` |
 | 3 | own | `OnShutdown` | `0x1414a8910` | `virtual efd::AsyncResult OnShutdown()` |
-| 4 | own | `OnAssetLoadFailure` | `0x1414a8f00` | `virtual void OnAssetLoadFailure(AssetDataPtr spAssetData)` |
+| 4 | own | `OnAssetLoadFailure` | `0x1414a8f00` | `virtual void OnAssetLoadFailure(`<br>`AssetDataPtr spAssetData)` |
 
 ### Vftable `0x142f1eee8` · subobject +0x0 · 28 slots
 
@@ -459,9 +459,9 @@ RTTI `MS2CameraService` · TD `0x143a8c200` · 3 RTTI vftables, 29 slots · flag
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~MS2CameraService` | `0x1414af3a0` | `virtual ~MS2CameraService()` |
-| 1 | own | `OnPreInit` | `0x1414af410` | `virtual efd::SyncResult OnPreInit(efd::IDependencyRegistrar* pDependencyRegistrar)` |
+| 1 | own | `OnPreInit` | `0x1414af410` | `virtual efd::SyncResult OnPreInit(efd::`<br>`IDependencyRegistrar* pDependencyRegistrar)` |
 | 2 | own | `OnTick` | `0x1414af4d0` | `virtual efd::AsyncResult OnTick()` |
-| 3 | own | `OnPropertyUpdate` | `0x1414af5e0` | `virtual void OnPropertyUpdate(const efd::ClassID& callerID, egf::Entity* pEntity, const egf::PropertyID& propertyID, const egf::IProperty* pProperty, const efd::UInt32 tags)` |
+| 3 | own | `OnPropertyUpdate` | `0x1414af5e0` | `virtual void OnPropertyUpdate(const efd::`<br>`ClassID& callerID, egf::Entity* pEntity,`<br>`const egf::PropertyID& propertyID, const`<br>`egf::IProperty* pProperty, const efd::`<br>`UInt32 tags)` |
 
 ### Vftable `0x142f1f128` · subobject +0x0 · 17 slots
 
@@ -523,7 +523,7 @@ RTTI `MS2CharacterDepthMaterial` · flags: size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `AttachDepthNode` | - | `virtual NiMaterialNodePtr AttachDepthNode(const NiFixedString& kNodeName, Context& kContext, NiMaterialResource* pkOpacity, NiMaterialResource* pkInput)` |
+| 0 | own | `AttachDepthNode` | - | `virtual NiMaterialNodePtr AttachDepthNode(const`<br>`NiFixedString& kNodeName, Context& kContext,`<br>`NiMaterialResource* pkOpacity,`<br>`NiMaterialResource* pkInput)` |
 
 Vftable symbol(s): `??_7MS2CharacterDepthMaterial@@6B@`
 
@@ -535,8 +535,8 @@ RTTI `MS2DecorationMaterial` · flags: size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `SetupPackingRequirements` | - | `virtual bool SetupPackingRequirements(NiShader* pkShader, NiMaterialDescriptor* pkMaterialDescriptor, RenderPassDescriptor* pkRenderPasses, unsigned int uiCount)` |
-| 1 | own | `HandlePositionFragment` | - | `virtual bool HandlePositionFragment(Context& kContext, TransformType eTransType, NiMaterialResource*& pkVertWorldPos, NiMaterialResource*& pkWorldMatrix)` |
+| 0 | own | `SetupPackingRequirements` | - | `virtual bool SetupPackingRequirements(`<br>`NiShader* pkShader,`<br>`NiMaterialDescriptor*`<br>`pkMaterialDescriptor,`<br>`RenderPassDescriptor* pkRenderPasses,`<br>`unsigned int uiCount)` |
+| 1 | own | `HandlePositionFragment` | - | `virtual bool HandlePositionFragment(`<br>`Context& kContext, TransformType`<br>`eTransType, NiMaterialResource*&`<br>`pkVertWorldPos, NiMaterialResource*&`<br>`pkWorldMatrix)` |
 
 Vftable symbol(s): `??_7MS2DecorationMaterial@@6B@`
 
@@ -548,12 +548,12 @@ RTTI `MS2DefaultShimmerValueMaterial` · flags: size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `GenerateVertexShadeTree` | - | `virtual bool GenerateVertexShadeTree(Context& kContext, NiGPUProgramDescriptor* pkDesc)` |
-| 1 | own | `GeneratePixelShadeTree` | - | `virtual bool GeneratePixelShadeTree(Context& kContext, NiGPUProgramDescriptor* pkDesc)` |
-| 2 | own | `GenerateShaderDescArray` | - | `virtual ReturnCode GenerateShaderDescArray(NiMaterialDescriptor* pkMaterialDescriptor, RenderPassDescriptor* pkRenderPasses, unsigned int uiMaxCount, unsigned int& uiCountAdded)` |
-| 3 | own | `HandleVertexUVSets` | - | `virtual bool HandleVertexUVSets(Context& kContext, NiStandardVertexProgramDescriptor* pkVertDesc, NiMaterialResource* pkWorldPos, NiMaterialResource* pkWorldNormal, NiMaterialResou` |
-| 4 | own | `HandleFinalVertexOutputs` | - | `virtual bool HandleFinalVertexOutputs(Context& kContext, NiStandardVertexProgramDescriptor* pkVertDesc, NiMaterialResource* pkWorldPos, NiMaterialResource* pkWorldNormal, NiMateria` |
-| 5 | own | `HandleMS2FinalPixelOutputs` | - | `virtual bool HandleMS2FinalPixelOutputs(Context& kContext, NiStandardPixelProgramDescriptor* pkPixDesc, NiMaterialResource* pkWorldNormal, NiMaterialResource* pkViewVector, NiMater` |
+| 0 | own | `GenerateVertexShadeTree` | - | `virtual bool GenerateVertexShadeTree(`<br>`Context& kContext,`<br>`NiGPUProgramDescriptor* pkDesc)` |
+| 1 | own | `GeneratePixelShadeTree` | - | `virtual bool GeneratePixelShadeTree(`<br>`Context& kContext,`<br>`NiGPUProgramDescriptor* pkDesc)` |
+| 2 | own | `GenerateShaderDescArray` | - | `virtual ReturnCode`<br>`GenerateShaderDescArray(`<br>`NiMaterialDescriptor*`<br>`pkMaterialDescriptor,`<br>`RenderPassDescriptor* pkRenderPasses,`<br>`unsigned int uiMaxCount, unsigned int&`<br>`uiCountAdded)` |
+| 3 | own | `HandleVertexUVSets` | - | `virtual bool HandleVertexUVSets(`<br>`Context& kContext,`<br>`NiStandardVertexProgramDescriptor*`<br>`pkVertDesc, NiMaterialResource*`<br>`pkWorldPos, NiMaterialResource*`<br>`pkWorldNormal, NiMaterialResou` |
+| 4 | own | `HandleFinalVertexOutputs` | - | `virtual bool HandleFinalVertexOutputs(`<br>`Context& kContext,`<br>`NiStandardVertexProgramDescriptor*`<br>`pkVertDesc, NiMaterialResource*`<br>`pkWorldPos, NiMaterialResource*`<br>`pkWorldNormal, NiMateria` |
+| 5 | own | `HandleMS2FinalPixelOutputs` | - | `virtual bool`<br>`HandleMS2FinalPixelOutputs(Context&`<br>`kContext,`<br>`NiStandardPixelProgramDescriptor*`<br>`pkPixDesc, NiMaterialResource*`<br>`pkWorldNormal, NiMaterialResource*`<br>`pkViewVector, NiMater` |
 
 Vftable symbol(s): `??_7MS2DefaultShimmerValueMaterial@@6B@`
 
@@ -573,8 +573,8 @@ RTTI `MS2DefaultTexturePalette` · TD `0x143a8d1a8` · 1 RTTI vftables, 4 slots 
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `GetTexture` | `0x1414f0c00` | `virtual NiTexture* GetTexture(const char* pcPath, NiTexture* pkSelf) const` |
-| 1 | own | `SetTexture` | `0x1414f0ca0` | `virtual void SetTexture(const char* pcPath, NiTexture* pkTex)` |
+| 0 | own | `GetTexture` | `0x1414f0c00` | `virtual NiTexture* GetTexture(const char* pcPath,`<br>`NiTexture* pkSelf) const` |
+| 1 | own | `SetTexture` | `0x1414f0ca0` | `virtual void SetTexture(const char* pcPath,`<br>`NiTexture* pkTex)` |
 
 ### Vftable `0x142f26550` · subobject +0x0 · 4 slots
 
@@ -597,14 +597,14 @@ RTTI `MS2DepthMaterial` · flags: size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `GenerateShaderDescArray` | - | `virtual ReturnCode GenerateShaderDescArray(NiMaterialDescriptor* pkMaterialDescriptor, RenderPassDescriptor* pkRenderPasses, unsigned int uiMaxCount, unsigned int& uiCountAdded)` |
-| 1 | own | `HandleViewProjectionFragment` | - | `virtual bool HandleViewProjectionFragment(Context& kContext, bool bForceViewPos, NiMaterialResource* pkVertWorldPos, NiMaterialResource*& pkVertOutProjectedPos, NiMaterialResource*` |
-| 2 | own | `HandleFinalVertexOutputs` | - | `virtual bool HandleFinalVertexOutputs(Context& kContext, NiStandardVertexProgramDescriptor* pkVertDesc, NiMaterialResource* pkWorldPos, NiMaterialResource* pkWorldNormal, NiMateria` |
-| 3 | own | `HandlePixelInputs` | - | `virtual bool HandlePixelInputs(Context& kContext, NiStandardPixelProgramDescriptor* pkPixelDesc, NiMaterialResource*& pkPixelWorldPos, NiMaterialResource*& pkPixelWorldNorm, NiMate` |
-| 4 | own | `HandleNormalMap` | - | `virtual bool HandleNormalMap(Context& kContext, NiMaterialResource* pkUVSet, NormalMapType eType, NiMaterialResource*& pkWorldNormal, NiMaterialResource* pkWorldBinormal, NiMateria` |
-| 5 | own | `HandleEnvMap` | - | `virtual bool HandleEnvMap(Context& kContext, NiStandardMaterial::TexEffectType eTexEffect, NiMaterialResource* pkUVResource, NiMaterialResource*& pkDiffuseAccum, NiMaterialResource` |
-| 6 | own | `HandleMS2FinalPixelOutputs` | - | `virtual bool HandleMS2FinalPixelOutputs(Context& kContext, NiStandardPixelProgramDescriptor* pkPixDesc, NiMaterialResource* pkWorldNormal, NiMaterialResource* pkViewVector, NiMater` |
-| 7 | own | `AttachDepthNode` | - | `virtual NiMaterialNodePtr AttachDepthNode(const NiFixedString& kNodeName, Context& kContext, NiMaterialResource* pkOpacity, NiMaterialResource* pkInput)` |
+| 0 | own | `GenerateShaderDescArray` | - | `virtual ReturnCode`<br>`GenerateShaderDescArray(`<br>`NiMaterialDescriptor*`<br>`pkMaterialDescriptor,`<br>`RenderPassDescriptor*`<br>`pkRenderPasses, unsigned int`<br>`uiMaxCount, unsigned int&`<br>`uiCountAdded)` |
+| 1 | own | `HandleViewProjectionFragment` | - | `virtual bool`<br>`HandleViewProjectionFragment(`<br>`Context& kContext, bool`<br>`bForceViewPos, NiMaterialResource*`<br>`pkVertWorldPos, NiMaterialResource*&`<br>`pkVertOutProjectedPos,`<br>`NiMaterialResource*` |
+| 2 | own | `HandleFinalVertexOutputs` | - | `virtual bool`<br>`HandleFinalVertexOutputs(Context&`<br>`kContext,`<br>`NiStandardVertexProgramDescriptor*`<br>`pkVertDesc, NiMaterialResource*`<br>`pkWorldPos, NiMaterialResource*`<br>`pkWorldNormal, NiMateria` |
+| 3 | own | `HandlePixelInputs` | - | `virtual bool HandlePixelInputs(`<br>`Context& kContext,`<br>`NiStandardPixelProgramDescriptor*`<br>`pkPixelDesc, NiMaterialResource*&`<br>`pkPixelWorldPos,`<br>`NiMaterialResource*&`<br>`pkPixelWorldNorm, NiMate` |
+| 4 | own | `HandleNormalMap` | - | `virtual bool HandleNormalMap(`<br>`Context& kContext,`<br>`NiMaterialResource* pkUVSet,`<br>`NormalMapType eType,`<br>`NiMaterialResource*& pkWorldNormal,`<br>`NiMaterialResource* pkWorldBinormal,`<br>`NiMateria` |
+| 5 | own | `HandleEnvMap` | - | `virtual bool HandleEnvMap(Context&`<br>`kContext, NiStandardMaterial::`<br>`TexEffectType eTexEffect,`<br>`NiMaterialResource* pkUVResource,`<br>`NiMaterialResource*& pkDiffuseAccum,`<br>`NiMaterialResource` |
+| 6 | own | `HandleMS2FinalPixelOutputs` | - | `virtual bool`<br>`HandleMS2FinalPixelOutputs(Context&`<br>`kContext,`<br>`NiStandardPixelProgramDescriptor*`<br>`pkPixDesc, NiMaterialResource*`<br>`pkWorldNormal, NiMaterialResource*`<br>`pkViewVector, NiMater` |
+| 7 | own | `AttachDepthNode` | - | `virtual NiMaterialNodePtr`<br>`AttachDepthNode(const NiFixedString&`<br>`kNodeName, Context& kContext,`<br>`NiMaterialResource* pkOpacity,`<br>`NiMaterialResource* pkInput)` |
 
 Vftable symbol(s): `??_7MS2DepthMaterial@@6B@`
 
@@ -616,7 +616,7 @@ RTTI `MS2DirectionalShadowWriteMaterial` · flags: size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `HandlePositionFragment` | - | `virtual bool HandlePositionFragment(Context& kContext, TransformType eTransType, NiMaterialResource*& pkVertWorldPos, NiMaterialResource*& pkWorldMatrix)` |
+| 0 | own | `HandlePositionFragment` | - | `virtual bool HandlePositionFragment(`<br>`Context& kContext, TransformType`<br>`eTransType, NiMaterialResource*&`<br>`pkVertWorldPos, NiMaterialResource*&`<br>`pkWorldMatrix)` |
 
 Vftable symbol(s): `??_7MS2DirectionalShadowWriteMaterial@@6B@`
 
@@ -710,7 +710,7 @@ flags: unit-local-view, size-unknown
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x00 | `DWORD` | `nType` | MiniDumpSystemInfoStream (7) / MiniDumpWriteFullMemoryStream (0xb) |
+| +0x00 | `DWORD` | `nType` | MiniDumpSystemInfoStream (7) / MiniDumpWriteFullMemoryStream<br>(0xb) |
 | +0x04 | `DWORD` | `nBufferSize` |  |
 | +0x08 | `void*` | `pBuffer` |  |
 
@@ -794,7 +794,7 @@ RTTI `MS2EntityManagerService` · TD `0x143a8c350` · 1 RTTI vftables, 28 slots 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~MS2EntityManagerService` | - | `virtual ~MS2EntityManagerService()` |
-| 1 | own | `SendEntityUpdateNotification` | - | `virtual void SendEntityUpdateNotification(egf::Entity*)` |
+| 1 | own | `SendEntityUpdateNotification` | - | `virtual void`<br>`SendEntityUpdateNotification(egf::`<br>`Entity*)` |
 
 ### Vftable `0x142f1ff60` · subobject +0x0 · 28 slots
 
@@ -891,7 +891,7 @@ RTTI `MS2ForceColorMaterial` · flags: size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `HandleMS2FinalPixelOutputs` | - | `virtual bool HandleMS2FinalPixelOutputs(Context& kContext, NiStandardPixelProgramDescriptor* pkPixDesc, NiMaterialResource* pkWorldNormal, NiMaterialResource* pkViewVector, NiMater` |
+| 0 | own | `HandleMS2FinalPixelOutputs` | - | `virtual bool`<br>`HandleMS2FinalPixelOutputs(Context&`<br>`kContext,`<br>`NiStandardPixelProgramDescriptor*`<br>`pkPixDesc, NiMaterialResource*`<br>`pkWorldNormal, NiMaterialResource*`<br>`pkViewVector, NiMater` |
 
 Vftable symbol(s): `??_7MS2ForceColorMaterial@@6B@`
 
@@ -917,15 +917,15 @@ RTTI `MS2FragmentShader` · TD `0x143a77010` · 1 RTTI vftables, 39 slots · fla
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~MS2FragmentShader` | `0x140d878f0` | `virtual ~MS2FragmentShader()` |
-| 6 | own | `PreProcessPipeline` | `0x140d88560` | `virtual unsigned int PreProcessPipeline(const NiRenderCallContext& kRCC)` |
-| 7 | own | `UpdatePipeline` | `0x140d88660` | `virtual unsigned int UpdatePipeline(const NiRenderCallContext& kRCC)` |
+| 6 | own | `PreProcessPipeline` | `0x140d88560` | `virtual unsigned int PreProcessPipeline(`<br>`const NiRenderCallContext& kRCC)` |
+| 7 | own | `UpdatePipeline` | `0x140d88660` | `virtual unsigned int UpdatePipeline(`<br>`const NiRenderCallContext& kRCC)` |
 | 8 | own | `FirstPass` | `0x140d88180` | `virtual unsigned int FirstPass()` |
-| 9 | own | `SetupRenderingPass` | `0x140d882d0` | `virtual unsigned int SetupRenderingPass(const NiRenderCallContext& kRCC)` |
-| 10 | own | `SetupTransformations` | `0x140d88330` | `virtual unsigned int SetupTransformations(const NiRenderCallContext& kRCC)` |
-| 11 | own | `SetupShaderPrograms` | `0x140d88390` | `virtual unsigned int SetupShaderPrograms(const NiRenderCallContext& kRCC)` |
+| 9 | own | `SetupRenderingPass` | `0x140d882d0` | `virtual unsigned int SetupRenderingPass(`<br>`const NiRenderCallContext& kRCC)` |
+| 10 | own | `SetupTransformations` | `0x140d88330` | `virtual unsigned int`<br>`SetupTransformations(const`<br>`NiRenderCallContext& kRCC)` |
+| 11 | own | `SetupShaderPrograms` | `0x140d88390` | `virtual unsigned int`<br>`SetupShaderPrograms(const`<br>`NiRenderCallContext& kRCC)` |
 | 15 | own | `NextPass` | `0x140d881e0` | `virtual unsigned int NextPass()` |
-| 27 | own | `Do_RenderMeshes` | `0x140d87920` | `virtual void Do_RenderMeshes(NiVisibleArray* pkVisibleArray)` |
-| 38 | own | `PrepareTextureStage` | `0x140d88750` | `virtual void PrepareTextureStage(NiD3DTextureStage* pkStage, const NiRenderCallContext& kRCC)` |
+| 27 | own | `Do_RenderMeshes` | `0x140d87920` | `virtual void Do_RenderMeshes(`<br>`NiVisibleArray* pkVisibleArray)` |
+| 38 | own | `PrepareTextureStage` | `0x140d88750` | `virtual void PrepareTextureStage(`<br>`NiD3DTextureStage* pkStage, const`<br>`NiRenderCallContext& kRCC)` |
 
 ### Vftable `0x142e326f8` · subobject +0x0 · 39 slots
 
@@ -989,8 +989,8 @@ RTTI `MS2GlassMaterial` · flags: size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `HandleMS2FinalPixelOutputs` | - | `virtual bool HandleMS2FinalPixelOutputs(Context& kContext, NiStandardPixelProgramDescriptor* pkPixDesc, NiMaterialResource* pkWorldNormal, NiMaterialResource* pkViewVector, NiMater` |
-| 1 | own | `HandleDiffuseOnlyAlpha` | - | `virtual bool HandleDiffuseOnlyAlpha(Context& kContext, NiStandardPixelProgramDescriptor* pkPixDesc, NiMaterialResource* pkDiffuseAccum, NiMaterialResource* pkSpecularAccum, NiMater` |
+| 0 | own | `HandleMS2FinalPixelOutputs` | - | `virtual bool`<br>`HandleMS2FinalPixelOutputs(Context&`<br>`kContext,`<br>`NiStandardPixelProgramDescriptor*`<br>`pkPixDesc, NiMaterialResource*`<br>`pkWorldNormal, NiMaterialResource*`<br>`pkViewVector, NiMater` |
+| 1 | own | `HandleDiffuseOnlyAlpha` | - | `virtual bool HandleDiffuseOnlyAlpha(`<br>`Context& kContext,`<br>`NiStandardPixelProgramDescriptor*`<br>`pkPixDesc, NiMaterialResource*`<br>`pkDiffuseAccum, NiMaterialResource*`<br>`pkSpecularAccum, NiMater` |
 
 Vftable symbol(s): `??_7MS2GlassMaterial@@6B@`
 
@@ -1002,8 +1002,8 @@ RTTI `MS2GlowMaterial` · flags: size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `GeneratePixelShadeTree` | - | `virtual bool GeneratePixelShadeTree(Context& kContext, NiGPUProgramDescriptor* pkDesc)` |
-| 1 | own | `GenerateShaderDescArray` | - | `virtual ReturnCode GenerateShaderDescArray(NiMaterialDescriptor* pkMaterialDescriptor, RenderPassDescriptor* pkRenderPasses, unsigned int uiMaxCount, unsigned int& uiCountAdded)` |
+| 0 | own | `GeneratePixelShadeTree` | - | `virtual bool GeneratePixelShadeTree(`<br>`Context& kContext,`<br>`NiGPUProgramDescriptor* pkDesc)` |
+| 1 | own | `GenerateShaderDescArray` | - | `virtual ReturnCode`<br>`GenerateShaderDescArray(`<br>`NiMaterialDescriptor*`<br>`pkMaterialDescriptor,`<br>`RenderPassDescriptor* pkRenderPasses,`<br>`unsigned int uiMaxCount, unsigned int&`<br>`uiCountAdded)` |
 
 Vftable symbol(s): `??_7MS2GlowMaterial@@6B@`
 
@@ -1031,7 +1031,7 @@ RTTI `MS2InputService` · TD `0x143a77100` · 2 RTTI vftables, 17 slots · flags
 | +0x108 | `NiPointer<NiInputXInputGamePad>` | `m_spXInputPad` |  |
 | +0x110 | `NiPointer<NiInputDI8GamePad>` | `m_spDI8Pad` |  |
 | +0x118 | `int` | `m_nPadEnabled` |  |
-| +0x11c | `Unk_PadKind` | `m_nPadKind` | 0 none, 1 XInput, 2 DirectInput (dual) |
+| +0x11c | `Unk_PadKind` | `m_nPadKind` | 0 none, 1 XInput, 2 DirectInput<br>(dual) |
 | +0x120 | `int` | `m_nRumbling` |  |
 | +0x124 | `int` | `m_nCursorMode` |  |
 | +0x128 | `int` | `m_nLeftDown` |  |
@@ -1098,7 +1098,7 @@ RTTI `MS2KFMCache` · TD `0x143a8c1a8` · 2 RTTI vftables, 16 slots · flags: vt
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `Init` | - | `virtual void Init(efd::MessageService*,efd::AssetLocatorService*,efd::AssetFactoryManager*)` |
+| 0 | own | `Init` | - | `virtual void Init(efd::MessageService*,efd::`<br>`AssetLocatorService*,efd::AssetFactoryManager*)` |
 
 ### Vftable `0x142f1efe8` · subobject +0x0 · 14 slots
 
@@ -1151,7 +1151,7 @@ RTTI `MS2KFMFactory` · TD `0x143a77190` · 1 RTTI vftables, 13 slots · flags: 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~MS2KFMFactory` | - | `virtual ~MS2KFMFactory()` |
-| 1 | own | `LoadAsset` | - | `virtual LoadStatus LoadAsset(efd::AssetFactoryManager*,const efd::AssetLoadRequest*,efd::AssetLoadResponsePtr&)` |
+| 1 | own | `LoadAsset` | - | `virtual LoadStatus LoadAsset(efd::`<br>`AssetFactoryManager*,const efd::AssetLoadRequest*,`<br>`efd::AssetLoadResponsePtr&)` |
 
 ### Vftable `0x142e332a0` · subobject +0x0 · 13 slots
 
@@ -1201,9 +1201,9 @@ RTTI `MS2LightService` · TD `0x143a8c490` · 5 RTTI vftables, 47 slots · flags
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x160 | `std::map<egf::EntityID, bool>` | `m_lightShadow` | light entity -> its own "shadow" value (std::allocator: exe max_size = SIZE_MAX / 0x30) |
-| +0x170 | `efd::map<egf::EntityPtr, float>` | `m_lightIntensity` | light entity -> its base intensity |
-| +0x180 | `bool` | `m_bSortedRelight` | relight everything along the default axis |
+| +0x160 | `std::map<egf::EntityID, bool>` | `m_lightShadow` | light entity -> its own<br>"shadow" value (std::allocator:<br>exe max_size = SIZE_MAX / 0x30) |
+| +0x170 | `efd::map<egf::EntityPtr, float>` | `m_lightIntensity` | light entity -> its base<br>intensity |
+| +0x180 | `bool` | `m_bSortedRelight` | relight everything along the<br>default axis |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -1211,11 +1211,11 @@ RTTI `MS2LightService` · TD `0x143a8c490` · 5 RTTI vftables, 47 slots · flags
 | 1 | own | `vfunc_1` | `0x1414c0400` | `virtual void vfunc_1(int nMap)` |
 | 2 | own | `~MS2LightService` | `0x1414bfd40` | `virtual ~MS2LightService()` |
 | 3 | own | `vfunc_3` | `0x1414c0120` | `virtual void vfunc_3(int nMap)` |
-| 4 | own | `OnPreInit` | `0x1414bfe10` | `virtual efd::SyncResult OnPreInit(efd::IDependencyRegistrar* pDependencyRegistrar)` |
+| 4 | own | `OnPreInit` | `0x1414bfe10` | `virtual efd::SyncResult OnPreInit(efd::`<br>`IDependencyRegistrar* pDependencyRegistrar)` |
 | 5 | own | `vfunc_5` | `0x1414c0440` | `virtual void vfunc_5(int nMap)` |
 | 6 | own | `OnInit` | `0x1414bfe80` | `virtual efd::AsyncResult OnInit()` |
 | 7 | own | `OnTick` | `0x1414bfee0` | `virtual efd::AsyncResult OnTick()` |
-| 8 | own | `OnPropertyUpdate` | `0x1414c0000` | `virtual void OnPropertyUpdate(const efd::ClassID& callerID, egf::Entity* pEntity, const egf::PropertyID& propertyID, const egf::IProperty* pProperty, const efd::UInt32 tags)` |
+| 8 | own | `OnPropertyUpdate` | `0x1414c0000` | `virtual void OnPropertyUpdate(const efd::`<br>`ClassID& callerID, egf::Entity* pEntity,`<br>`const egf::PropertyID& propertyID, const`<br>`egf::IProperty* pProperty, const efd::UInt32`<br>`tags)` |
 
 ### Vftable `0x142f213b0` · subobject +0x0 · 26 slots
 
@@ -1317,9 +1317,9 @@ RTTI `MS2MaterialLibrary` · flags: size-unknown, offsets-incomplete
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~MS2MaterialLibrary` | - | `virtual ~MS2MaterialLibrary()` |
-| 1 | own | `GetMaterial` | - | `virtual NiMaterial* GetMaterial(const NiFixedString& kName)` |
-| 2 | own | `GetMaterialName` | - | `virtual const char* GetMaterialName(unsigned int ui)` |
-| 3 | own | `GetMaterialCount` | - | `virtual unsigned int GetMaterialCount() const` |
+| 1 | own | `GetMaterial` | - | `virtual NiMaterial* GetMaterial(const`<br>`NiFixedString& kName)` |
+| 2 | own | `GetMaterialName` | - | `virtual const char* GetMaterialName(unsigned`<br>`int ui)` |
+| 3 | own | `GetMaterialCount` | - | `virtual unsigned int GetMaterialCount()`<br>`const` |
 | 4 | own | `GetFirstMaterialDesc` | - | `virtual NiShaderDesc* GetFirstMaterialDesc()` |
 | 5 | own | `GetNextMaterialDesc` | - | `virtual NiShaderDesc* GetNextMaterialDesc()` |
 
@@ -1358,7 +1358,7 @@ RTTI `MS2MaterialSwapProcessor` · TD `0x143a8c8b8` · 1 RTTI vftables, 6 slots 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `GetRTTI` | `0x1414d19a0` | `virtual const NiRTTI* GetRTTI() const` |
-| 1 | own | `PreRenderProcessList` | `0x1414cfc00` | `virtual void PreRenderProcessList(const NiVisibleArray* pkInput, NiVisibleArray& kOutput, void* pvExtraData)` |
+| 1 | own | `PreRenderProcessList` | `0x1414cfc00` | `virtual void PreRenderProcessList(const`<br>`NiVisibleArray* pkInput, NiVisibleArray&`<br>`kOutput, void* pvExtraData)` |
 
 ### Vftable `0x142f21870` · subobject +0x0 · 6 slots
 
@@ -1398,8 +1398,8 @@ RTTI `MS2MeshCullingProcess` · TD `0x143a772e8` · 1 RTTI vftables, 9 slots · 
 |---|---|---|---|---|
 | 0 | own | `~MS2MeshCullingProcess` | `0x140d96100` | `virtual ~MS2MeshCullingProcess()` |
 | 1 | own | `GetRTTI` | `0x140d966a0` | `virtual const NiRTTI* GetRTTI() const` |
-| 2 | own | `Process` | `0x140d963d0` | `virtual void Process(const NiCamera* pkCamera, NiAVObject* pkScene, NiVisibleArray* pkVisibleSet)` |
-| 3 | own | `Process` | `0x140d96410` | `virtual void Process(const NiCamera* pkCamera, NiTPointerList<NiAVObject*>* pkSceneList, NiVisibleArray* pkVisibleSet)` |
+| 2 | own | `Process` | `0x140d963d0` | `virtual void Process(const NiCamera*`<br>`pkCamera, NiAVObject* pkScene,`<br>`NiVisibleArray* pkVisibleSet)` |
+| 3 | own | `Process` | `0x140d96410` | `virtual void Process(const NiCamera*`<br>`pkCamera, NiTPointerList<NiAVObject*>*`<br>`pkSceneList, NiVisibleArray*`<br>`pkVisibleSet)` |
 | 4 | own | `PreProcess` | `0x140d96540` | `virtual void PreProcess()` |
 | 5 | own | `PostProcess` | `0x140d96550` | `virtual void PostProcess()` |
 
@@ -1438,7 +1438,7 @@ RTTI `MS2MessageService` · TD `0x143a773c0` · 3 RTTI vftables, 43 slots · fla
 | 3 | `efd::IBase` | 0 | -1 | 0 | 1 | 64 | - |
 | 4 | `efd::MemObject` | 8 | -1 | 0 | 0 | 66 | - |
 | 5 | `efd::INetCallback` | 24 | -1 | 0 | 0 | 64 | - |
-| 6 | `efd::GenericFactory<class efd::SmartPointer<class efd::IMessage>, unsigned int>` | 32 | -1 | 0 | 1 | 64 | - |
+| 6 | `efd::GenericFactory<class efd::`<br>`SmartPointer<class efd::IMessage>,`<br>`unsigned int>` | 32 | -1 | 0 | 1 | 64 | - |
 | 7 | `efd::MemObject` | 40 | -1 | 0 | 0 | 66 | - |
 
 | Slot | Vtable | Function | Address | Signature |
@@ -1519,10 +1519,10 @@ RTTI `MS2MotionBlurMaterial` · flags: size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `HandlePositionFragment` | - | `virtual bool HandlePositionFragment(Context& kContext, TransformType eTransType, NiMaterialResource*& pkVertWorldPos, NiMaterialResource*& pkWorldMatrix)` |
-| 1 | own | `HandleFinalVertexOutputs` | - | `virtual bool HandleFinalVertexOutputs(Context& kContext, NiStandardVertexProgramDescriptor* pkVertDesc, NiMaterialResource* pkWorldPos, NiMaterialResource* pkWorldNormal, NiMateria` |
-| 2 | own | `HandleVertexLightingAndMaterials` | - | `virtual bool HandleVertexLightingAndMaterials(Context& kContext, NiStandardVertexProgramDescriptor* pkVertexDesc, NiMaterialResource* pkWorldPos, NiMaterialResource* pkWorldNormal,` |
-| 3 | own | `HandleMS2FinalPixelOutputs` | - | `virtual bool HandleMS2FinalPixelOutputs(Context& kContext, NiStandardPixelProgramDescriptor* pkPixDesc, NiMaterialResource* pkWorldNormal, NiMaterialResource* pkViewVector, NiMater` |
+| 0 | own | `HandlePositionFragment` | - | `virtual bool`<br>`HandlePositionFragment(Context&`<br>`kContext, TransformType`<br>`eTransType, NiMaterialResource*&`<br>`pkVertWorldPos,`<br>`NiMaterialResource*&`<br>`pkWorldMatrix)` |
+| 1 | own | `HandleFinalVertexOutputs` | - | `virtual bool`<br>`HandleFinalVertexOutputs(`<br>`Context& kContext,`<br>`NiStandardVertexProgramDescriptor*`<br>`pkVertDesc, NiMaterialResource*`<br>`pkWorldPos, NiMaterialResource*`<br>`pkWorldNormal, NiMateria` |
+| 2 | own | `HandleVertexLightingAndMaterials` | - | `virtual bool`<br>`HandleVertexLightingAndMaterials(`<br>`Context& kContext,`<br>`NiStandardVertexProgramDescriptor*`<br>`pkVertexDesc,`<br>`NiMaterialResource* pkWorldPos,`<br>`NiMaterialResource*`<br>`pkWorldNormal,` |
+| 3 | own | `HandleMS2FinalPixelOutputs` | - | `virtual bool`<br>`HandleMS2FinalPixelOutputs(`<br>`Context& kContext,`<br>`NiStandardPixelProgramDescriptor*`<br>`pkPixDesc, NiMaterialResource*`<br>`pkWorldNormal,`<br>`NiMaterialResource*`<br>`pkViewVector, NiMater` |
 
 Vftable symbol(s): `??_7MS2MotionBlurMaterial@@6B@`
 
@@ -1540,12 +1540,12 @@ RTTI `MS2OuterGlowCharacterMaterial` · flags: size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `GeneratePixelShadeTree` | - | `virtual bool GeneratePixelShadeTree(Context& kContext, NiGPUProgramDescriptor* pkDesc)` |
-| 1 | own | `GenerateShaderDescArray` | - | `virtual ReturnCode GenerateShaderDescArray(NiMaterialDescriptor* pkMaterialDescriptor, RenderPassDescriptor* pkRenderPasses, unsigned int uiMaxCount, unsigned int& uiCountAdded)` |
-| 2 | own | `HandlePositionFragment` | - | `virtual bool HandlePositionFragment(Context& kContext, TransformType eTransType, NiMaterialResource*& pkVertWorldPos, NiMaterialResource*& pkWorldMatrix)` |
-| 3 | own | `SetupTransformPipeline` | - | `virtual bool SetupTransformPipeline(Context& kContext, NiMaterialResource* pkOutProjPos, NiStandardVertexProgramDescriptor* pkVertexDesc, bool bForceWorldView, bool bForceViewPos, ` |
-| 4 | own | `HandleMS2FinalPixelOutputs` | - | `virtual bool HandleMS2FinalPixelOutputs(Context& kContext, NiStandardPixelProgramDescriptor* pkPixDesc, NiMaterialResource* pkWorldNormal, NiMaterialResource* pkViewVector, NiMater` |
-| 5 | own | `HandleOuterViewProjection` | - | `virtual bool HandleOuterViewProjection(Context& kContext, bool bForceViewPos, NiMaterialResource* pkWorldPos, NiMaterialResource* pkWorldNormal, NiMaterialResource*& pkProjectedPos` |
+| 0 | own | `GeneratePixelShadeTree` | - | `virtual bool GeneratePixelShadeTree(`<br>`Context& kContext,`<br>`NiGPUProgramDescriptor* pkDesc)` |
+| 1 | own | `GenerateShaderDescArray` | - | `virtual ReturnCode`<br>`GenerateShaderDescArray(`<br>`NiMaterialDescriptor*`<br>`pkMaterialDescriptor,`<br>`RenderPassDescriptor* pkRenderPasses,`<br>`unsigned int uiMaxCount, unsigned int&`<br>`uiCountAdded)` |
+| 2 | own | `HandlePositionFragment` | - | `virtual bool HandlePositionFragment(`<br>`Context& kContext, TransformType`<br>`eTransType, NiMaterialResource*&`<br>`pkVertWorldPos, NiMaterialResource*&`<br>`pkWorldMatrix)` |
+| 3 | own | `SetupTransformPipeline` | - | `virtual bool SetupTransformPipeline(`<br>`Context& kContext, NiMaterialResource*`<br>`pkOutProjPos,`<br>`NiStandardVertexProgramDescriptor*`<br>`pkVertexDesc, bool bForceWorldView,`<br>`bool bForceViewPos,` |
+| 4 | own | `HandleMS2FinalPixelOutputs` | - | `virtual bool`<br>`HandleMS2FinalPixelOutputs(Context&`<br>`kContext,`<br>`NiStandardPixelProgramDescriptor*`<br>`pkPixDesc, NiMaterialResource*`<br>`pkWorldNormal, NiMaterialResource*`<br>`pkViewVector, NiMater` |
+| 5 | own | `HandleOuterViewProjection` | - | `virtual bool`<br>`HandleOuterViewProjection(Context&`<br>`kContext, bool bForceViewPos,`<br>`NiMaterialResource* pkWorldPos,`<br>`NiMaterialResource* pkWorldNormal,`<br>`NiMaterialResource*& pkProjectedPos` |
 
 Vftable symbol(s): `??_7MS2OuterGlowCharacterMaterial@@6B@`
 
@@ -1575,7 +1575,7 @@ RTTI `MS2OuterGlowMaterialSwapProcessor` · TD `0x143a69370` · 1 RTTI vftables,
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `GetRTTI` | `0x1409a8c70` | `virtual const NiRTTI* GetRTTI() const` |
-| 1 | own | `PreRenderProcessList` | `0x1414d2460` | `virtual void PreRenderProcessList(const NiVisibleArray* pkInput, NiVisibleArray& kOutput, void* pvExtraData)` |
+| 1 | own | `PreRenderProcessList` | `0x1414d2460` | `virtual void PreRenderProcessList(const`<br>`NiVisibleArray* pkInput, NiVisibleArray&`<br>`kOutput, void* pvExtraData)` |
 
 ### Vftable `0x142db5b10` · subobject +0x0 · 6 slots
 
@@ -1583,7 +1583,7 @@ COL `0x143255d40` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1409a86b0` | `MS2OuterGlowMaterialSwapProcessor::~MS2OuterGlowMaterialSwapProcessor` | - |
+| 0 | `0x1409a86b0` | `MS2OuterGlowMaterialSwapProcessor::`<br>`~MS2OuterGlowMaterialSwapProcessor` | - |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
 | 2 | `0x1409a8c70` | `MS2OuterGlowMaterialSwapProcessor::GetRTTI` | yes |
 | 3 | `0x1414d2460` | `MS2OuterGlowMaterialSwapProcessor::PreRenderProcessList` | yes |
@@ -1612,11 +1612,11 @@ RTTI `MS2OutlinePreProcessor` · TD `0x143a8c8e8` · 1 RTTI vftables, 6 slots ·
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0xb0 | `efd::SmartPointer<NiMaterial>` | `m_spOutlineMaterial` |  |
-| +0xb8 | `int` | `m_nOutlined` | count of objects in the last re-sorted list |
+| +0xb8 | `int` | `m_nOutlined` | count of objects in the last<br>re-sorted list |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `PreRenderProcessList` | `0x1414d3360` | `virtual void PreRenderProcessList(const NiVisibleArray* pkInput, NiVisibleArray& kOutput, void* pvExtraData)` |
+| 0 | own | `PreRenderProcessList` | `0x1414d3360` | `virtual void PreRenderProcessList(const`<br>`NiVisibleArray* pkInput, NiVisibleArray&`<br>`kOutput, void* pvExtraData)` |
 
 ### Vftable `0x142f21b60` · subobject +0x0 · 6 slots
 
@@ -1661,7 +1661,7 @@ RTTI `MS2OverdrawProcessor` · TD `0x143a8c918` · 1 RTTI vftables, 6 slots · f
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `GetRTTI` | `0x1414d6400` | `virtual const NiRTTI* GetRTTI() const` |
-| 1 | own | `PreRenderProcessList` | `0x1414d5070` | `virtual void PreRenderProcessList(const NiVisibleArray* pkInput, NiVisibleArray& kOutput, void* pvExtraData)` |
+| 1 | own | `PreRenderProcessList` | `0x1414d5070` | `virtual void PreRenderProcessList(const`<br>`NiVisibleArray* pkInput, NiVisibleArray&`<br>`kOutput, void* pvExtraData)` |
 
 ### Vftable `0x142f21db8` · subobject +0x0 · 6 slots
 
@@ -1696,11 +1696,11 @@ RTTI `MS2PhysXAllocator` · TD `0x143a8c970` · 1 RTTI vftables, 8 slots · flag
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~MS2PhysXAllocator` | - | `virtual ~MS2PhysXAllocator()` |
-| 1 | own | `mallocDEBUG` | - | `virtual void* mallocDEBUG(size_t size, const char* fileName, int line)` |
-| 2 | own | `mallocDEBUG` | - | `virtual void* mallocDEBUG(size_t size, const char* fileName, int line, const char* className, NxMemoryType type)` |
+| 1 | own | `mallocDEBUG` | - | `virtual void* mallocDEBUG(size_t size, const`<br>`char* fileName, int line)` |
+| 2 | own | `mallocDEBUG` | - | `virtual void* mallocDEBUG(size_t size, const`<br>`char* fileName, int line, const char*`<br>`className, NxMemoryType type)` |
 | 3 | own | `malloc` | - | `virtual void* malloc(size_t size)` |
-| 4 | own | `malloc` | - | `virtual void* malloc(size_t size, NxMemoryType type)` |
-| 5 | own | `realloc` | - | `virtual void* realloc(void* memory, size_t size)` |
+| 4 | own | `malloc` | - | `virtual void* malloc(size_t size, NxMemoryType`<br>`type)` |
+| 5 | own | `realloc` | - | `virtual void* realloc(void* memory, size_t`<br>`size)` |
 | 6 | own | `free` | - | `virtual void free(void* memory)` |
 
 ### Vftable `0x142f21f00` · subobject +0x0 · 8 slots
@@ -1740,7 +1740,7 @@ RTTI `MS2PickService` · TD `0x143a8bb78` · 2 RTTI vftables, 28 slots · flags:
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `OnPreInit` | `0x1414ee750` | `virtual efd::SyncResult OnPreInit(efd::IDependencyRegistrar* pDependencyRegistrar)` |
+| 0 | own | `OnPreInit` | `0x1414ee750` | `virtual efd::SyncResult OnPreInit(efd::`<br>`IDependencyRegistrar* pDependencyRegistrar)` |
 | 1 | own | `OnInit` | `0x1414ee7b0` | `virtual efd::AsyncResult OnInit()` |
 | 3 | own | `vfunc_3` | `0x1414ee810` | `virtual void vfunc_3(int)` |
 
@@ -1804,7 +1804,7 @@ RTTI `MS2PNGReader` · TD `0x143a77440` · 1 RTTI vftables, 4 slots · flags: un
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0x38 | `NiPixelFormat` | `m_kFormat` |  |
-| +0x80 | `MS2PngRowFn` | `m_pfnConvert` | the row converter (full-size member pointer) |
+| +0x80 | `MS2PngRowFn` | `m_pfnConvert` | the row converter (full-size member<br>pointer) |
 | +0x90 | `unsigned char` | `m_aucSignature[8]` |  |
 | +0x98 | `char` | `m_acChunkType[8]` |  |
 | +0xa0 | `unsigned char*` | `m_pucRow` | the libpng row being converted |
@@ -1832,9 +1832,9 @@ RTTI `MS2PNGReader` · TD `0x143a77440` · 1 RTTI vftables, 4 slots · flags: un
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~MS2PNGReader` | `0x140d9ad40` | `virtual ~MS2PNGReader()` |
-| 1 | own | `CanReadFile` | `0x140d9adc0` | `virtual bool CanReadFile(const char* pcFileExtension) const` |
-| 2 | own | `ReadFile` | `0x140d9ae00` | `virtual NiPixelData* ReadFile(efd::File& kIst, NiPixelData* pkOptDest)` |
-| 3 | own | `ReadHeader` | `0x140d9aec0` | `virtual bool ReadHeader(efd::File& kIst, unsigned int& uiWidth, unsigned int& uiHeight, NiPixelFormat& kFormat, bool& bMipmap, unsigned int& uiFaces)` |
+| 1 | own | `CanReadFile` | `0x140d9adc0` | `virtual bool CanReadFile(const char*`<br>`pcFileExtension) const` |
+| 2 | own | `ReadFile` | `0x140d9ae00` | `virtual NiPixelData* ReadFile(efd::File& kIst,`<br>`NiPixelData* pkOptDest)` |
+| 3 | own | `ReadHeader` | `0x140d9aec0` | `virtual bool ReadHeader(efd::File& kIst,`<br>`unsigned int& uiWidth, unsigned int& uiHeight,`<br>`NiPixelFormat& kFormat, bool& bMipmap, unsigned`<br>`int& uiFaces)` |
 
 ### Vftable `0x142e33998` · subobject +0x0 · 4 slots
 
@@ -1859,7 +1859,7 @@ RTTI `MS2PointShadowWriteMaterial` · flags: size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `HandlePositionFragment` | - | `virtual bool HandlePositionFragment(Context& kContext, TransformType eTransType, NiMaterialResource*& pkVertWorldPos, NiMaterialResource*& pkWorldMatrix)` |
+| 0 | own | `HandlePositionFragment` | - | `virtual bool HandlePositionFragment(`<br>`Context& kContext, TransformType`<br>`eTransType, NiMaterialResource*&`<br>`pkVertWorldPos, NiMaterialResource*&`<br>`pkWorldMatrix)` |
 
 Vftable symbol(s): `??_7MS2PointShadowWriteMaterial@@6B@`
 
@@ -1887,11 +1887,11 @@ RTTI `MS2PropService` · TD `0x143a8c998` · 2 RTTI vftables, 23 slots · flags:
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~MS2PropService` | - | `virtual ~MS2PropService()` |
-| 1 | own | `OnPreInit` | - | `virtual efd::SyncResult OnPreInit(efd::IDependencyRegistrar*)` |
+| 1 | own | `OnPreInit` | - | `virtual efd::SyncResult OnPreInit(efd::`<br>`IDependencyRegistrar*)` |
 | 2 | own | `OnInit` | - | `virtual efd::AsyncResult OnInit()` |
-| 3 | own | `OnPropertyUpdate` | - | `virtual void OnPropertyUpdate(const efd::ClassID&, egf::Entity*, const egf::PropertyID&, const egf::IProperty*, efd::UInt32)` |
-| 4 | own | `AddPhysXPropToPropData` | - | `virtual bool AddPhysXPropToPropData(egf::Entity*, PropData*)` |
-| 5 | own | `RemovePropFromScene` | - | `virtual bool RemovePropFromScene(PropData*)` |
+| 3 | own | `OnPropertyUpdate` | - | `virtual void OnPropertyUpdate(const efd::`<br>`ClassID&, egf::Entity*, const egf::`<br>`PropertyID&, const egf::IProperty*, efd::`<br>`UInt32)` |
+| 4 | own | `AddPhysXPropToPropData` | - | `virtual bool AddPhysXPropToPropData(egf::`<br>`Entity*, PropData*)` |
+| 5 | own | `RemovePropFromScene` | - | `virtual bool RemovePropFromScene(`<br>`PropData*)` |
 
 ### Vftable `0x142f22228` · subobject +0x0 · 21 slots
 
@@ -1994,9 +1994,9 @@ RTTI `MS2RenderListProcessor` · TD `0x143a693a8` · 1 RTTI vftables, 6 slots ·
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0xb0 | `AlphaComponent**` | `m_ppkSortedAlpha` | NiAlloc'd, m_uiAllocatedAlpha entries |
+| +0xb0 | `AlphaComponent**` | `m_ppkSortedAlpha` | NiAlloc'd, m_uiAllocatedAlpha<br>entries |
 | +0xb8 | `AlphaObject*` | `m_pkAlphaObjects` | NiNew[] m_uiAllocatedAlpha |
-| +0xc0 | `std::list<AlphaObject>` | `m_kExtraAlphaObjects` | alpha objects with an explicit sort mode |
+| +0xc0 | `std::list<AlphaObject>` | `m_kExtraAlphaObjects` | alpha objects with an explicit sort<br>mode |
 | +0xd0 | `unsigned int` | `m_uiAllocatedAlpha` |  |
 | +0xd8 | `NiMaterialPtr` | `m_spMaterial` |  |
 | +0xe0 | `bool` | `m_bOutlineColor` |  |
@@ -2004,7 +2004,7 @@ RTTI `MS2RenderListProcessor` · TD `0x143a693a8` · 1 RTTI vftables, 6 slots ·
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~MS2RenderListProcessor` | `0x1414dc020` | `virtual ~MS2RenderListProcessor()` |
-| 1 | own | `PreRenderProcessList` | `0x1414dc0d0` | `virtual void PreRenderProcessList(const NiVisibleArray* pkInput, NiVisibleArray& kOutput, void* pvExtraData)` |
+| 1 | own | `PreRenderProcessList` | `0x1414dc0d0` | `virtual void PreRenderProcessList(`<br>`const NiVisibleArray* pkInput,`<br>`NiVisibleArray& kOutput, void*`<br>`pvExtraData)` |
 
 ### Vftable `0x142f22e78` · subobject +0x0 · 6 slots
 
@@ -2049,13 +2049,13 @@ RTTI `MS2RenderService` · TD `0x143a8d060` · 1 RTTI vftables, 25 slots · flag
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~MS2RenderService` | `0x1414ea6d0` | `virtual ~MS2RenderService()` |
-| 1 | own | `OnPreInit` | `0x1414ea710` | `virtual efd::SyncResult OnPreInit(efd::IDependencyRegistrar* pDependencyRegistrar)` |
+| 1 | own | `OnPreInit` | `0x1414ea710` | `virtual efd::SyncResult OnPreInit(efd::`<br>`IDependencyRegistrar*`<br>`pDependencyRegistrar)` |
 | 2 | own | `OnInit` | `0x1414ed3a0` | `virtual efd::AsyncResult OnInit()` |
 | 3 | own | `OnTick` | `0x1414ee2b0` | `virtual efd::AsyncResult OnTick()` |
 | 4 | own | `OnShutdown` | `0x1414ee3b0` | `virtual efd::AsyncResult OnShutdown()` |
-| 5 | own | `AddRenderedEntity` | `0x1414eca50` | `virtual void AddRenderedEntity(egf::Entity* pEntity, NiAVObject* pAVObject)` |
-| 6 | own | `RemoveRenderedEntity` | `0x1414eca90` | `virtual void RemoveRenderedEntity(egf::Entity* pEntity, NiAVObject* pAVObject)` |
-| 7 | own | `CreateRendererSized` | `0x1414ecf80` | `virtual bool CreateRendererSized(bool bFullscreen, int width, int height)` |
+| 5 | own | `AddRenderedEntity` | `0x1414eca50` | `virtual void AddRenderedEntity(egf::`<br>`Entity* pEntity, NiAVObject* pAVObject)` |
+| 6 | own | `RemoveRenderedEntity` | `0x1414eca90` | `virtual void RemoveRenderedEntity(egf::`<br>`Entity* pEntity, NiAVObject* pAVObject)` |
+| 7 | own | `CreateRendererSized` | `0x1414ecf80` | `virtual bool CreateRendererSized(bool`<br>`bFullscreen, int width, int height)` |
 
 ### Vftable `0x142f253c8` · subobject +0x0 · 25 slots
 
@@ -2145,7 +2145,7 @@ RTTI `MS2RenderViewRenderListProcessor` · TD `0x143a9c3b8` · 1 RTTI vftables, 
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `PreRenderProcessList` | `0x1414ddce0` | `virtual void PreRenderProcessList(const NiVisibleArray* pkInput, NiVisibleArray& kOutput, void* pvExtraData)` |
+| 0 | own | `PreRenderProcessList` | `0x1414ddce0` | `virtual void PreRenderProcessList(const`<br>`NiVisibleArray* pkInput, NiVisibleArray&`<br>`kOutput, void* pvExtraData)` |
 
 ### Vftable `0x142fdaf68` · subobject +0x0 · 6 slots
 
@@ -2153,7 +2153,7 @@ COL `0x1432c7118` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x141ab8490` | `MS2RenderViewRenderListProcessor::~MS2RenderViewRenderListProcessor` | - |
+| 0 | `0x141ab8490` | `MS2RenderViewRenderListProcessor::`<br>`~MS2RenderViewRenderListProcessor` | - |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
 | 2 | `0x1414e6700` | `MS2RenderListProcessor::GetRTTI` | - |
 | 3 | `0x1414ddce0` | `MS2RenderViewRenderListProcessor::PreRenderProcessList` | yes |
@@ -2180,14 +2180,14 @@ RTTI `MS2SceneGraphService` · TD `0x143a8d1d8` · 3 RTTI vftables, 56 slots · 
 | 4 | `efd::MemObject` | 8 | -1 | 0 | 0 | 66 | - |
 | 5 | `egf::IPropertyCallback` | 32 | -1 | 0 | 1 | 64 | - |
 | 6 | `efd::MemObject` | 40 | -1 | 0 | 0 | 66 | - |
-| 7 | `TSingleton<class MS2SceneGraphService>` | 320 | -1 | 0 | 0 | 64 | yes |
+| 7 | `TSingleton<class`<br>`MS2SceneGraphService>` | 320 | -1 | 0 | 0 | 64 | yes |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0x148 | `bool` | `m_bPauseUpdate` |  |
-| +0x150 | `std::set<NiAVObject*, LessAV>` | `m_alwaysUpdated` | scene graphs forced into bucket 1 (std::allocator) |
-| +0x160 | `efd::vector<SceneGraphData*>` | `m_buckets[kBucketCount]` |  |
-| +0x1f0 | `ATL::CAtlMap<efd::UInt64, int>` | `m_bucketOverrides` | entity id -> bucket |
+| +0x150 | `std::set<NiAVObject*,`<br>`LessAV>` | `m_alwaysUpdated` | scene graphs forced into<br>bucket 1 (std::allocator) |
+| +0x160 | `efd::vector<`<br>`SceneGraphData*>` | `m_buckets[kBucketCount]` |  |
+| +0x1f0 | `ATL::CAtlMap<efd::UInt64,`<br>`int>` | `m_bucketOverrides` | entity id -> bucket |
 | +0x238 | `efd::UInt32` | `m_uiThreadCount` |  |
 
 | Slot | Vtable | Function | Address | Signature |
@@ -2196,15 +2196,15 @@ RTTI `MS2SceneGraphService` · TD `0x143a8d1d8` · 3 RTTI vftables, 56 slots · 
 | 1 | own | `OnInit` | `0x1414f0f20` | `virtual efd::AsyncResult OnInit()` |
 | 2 | own | `OnTick` | `0x1414f1090` | `virtual efd::AsyncResult OnTick()` |
 | 3 | own | `OnShutdown` | `0x1414f10e0` | `virtual efd::AsyncResult OnShutdown()` |
-| 4 | own | `OnAssetLoadFailure` | `0x1414f1290` | `virtual void OnAssetLoadFailure(AssetDataPtr spAssetData)` |
-| 5 | own | `UpdateDynamicEntities` | `0x1414f12f0` | `virtual void UpdateDynamicEntities(bool advanceUpdateTime = true, bool performUpdate = true, bool performUpdateOnce = true)` |
-| 6 | own | `AddToUpdate` | `0x1414f19b0` | `virtual void AddToUpdate(SceneGraphData* pData)` |
-| 7 | own | `RemoveFromUpdate` | `0x1414f1c10` | `virtual void RemoveFromUpdate(SceneGraphData* pData)` |
-| 8 | own | `OnSceneGraphAdded` | `0x1414f32c0` | `virtual void OnSceneGraphAdded(egf::Entity* pEntity, NiAVObject* pSceneGraph)` |
-| 9 | own | `OnSceneGraphRemoved` | `0x1414f3300` | `virtual void OnSceneGraphRemoved(egf::Entity* pEntity, NiAVObject* pSceneGraph)` |
-| 10 | own | `RemoveSceneGraph` | `0x1414f3340` | `virtual void RemoveSceneGraph(egf::Entity* pEntity, efd::Bool forceRemoval = false)` |
-| 11 | own | `EntityEnterWorld` | `0x1414f3460` | `virtual void EntityEnterWorld(SceneGraphData* pSceneGraphData)` |
-| 12 | own | `EntityExitWorld` | `0x1414f3580` | `virtual void EntityExitWorld(SceneGraphData* pSceneGraphData)` |
+| 4 | own | `OnAssetLoadFailure` | `0x1414f1290` | `virtual void OnAssetLoadFailure(`<br>`AssetDataPtr spAssetData)` |
+| 5 | own | `UpdateDynamicEntities` | `0x1414f12f0` | `virtual void UpdateDynamicEntities(bool`<br>`advanceUpdateTime = true, bool`<br>`performUpdate = true, bool`<br>`performUpdateOnce = true)` |
+| 6 | own | `AddToUpdate` | `0x1414f19b0` | `virtual void AddToUpdate(`<br>`SceneGraphData* pData)` |
+| 7 | own | `RemoveFromUpdate` | `0x1414f1c10` | `virtual void RemoveFromUpdate(`<br>`SceneGraphData* pData)` |
+| 8 | own | `OnSceneGraphAdded` | `0x1414f32c0` | `virtual void OnSceneGraphAdded(egf::`<br>`Entity* pEntity, NiAVObject*`<br>`pSceneGraph)` |
+| 9 | own | `OnSceneGraphRemoved` | `0x1414f3300` | `virtual void OnSceneGraphRemoved(egf::`<br>`Entity* pEntity, NiAVObject*`<br>`pSceneGraph)` |
+| 10 | own | `RemoveSceneGraph` | `0x1414f3340` | `virtual void RemoveSceneGraph(egf::`<br>`Entity* pEntity, efd::Bool forceRemoval`<br>`= false)` |
+| 11 | own | `EntityEnterWorld` | `0x1414f3460` | `virtual void EntityEnterWorld(`<br>`SceneGraphData* pSceneGraphData)` |
+| 12 | own | `EntityExitWorld` | `0x1414f3580` | `virtual void EntityExitWorld(`<br>`SceneGraphData* pSceneGraphData)` |
 
 ### Vftable `0x142f26588` · subobject +0x0 · 53 slots
 
@@ -2316,10 +2316,10 @@ RTTI `MS2SceneService` · TD `0x143a8d4a0` · 2 RTTI vftables, 30 slots · flags
 | 1 | own | `vfunc_1` | `0x141504280` | `virtual void vfunc_1(int)` |
 | 2 | own | `OnInit` | `0x1415034c0` | `virtual efd::AsyncResult OnInit()` |
 | 3 | own | `vfunc_3` | `0x1415041b0` | `virtual void vfunc_3(int)` |
-| 4 | own | `Simulate` | `0x141503540` | `virtual void Simulate(const efd::Bool forceSim)` |
+| 4 | own | `Simulate` | `0x141503540` | `virtual void Simulate(const efd::Bool`<br>`forceSim)` |
 | 5 | own | `OnShutdown` | `0x1415035e0` | `virtual efd::AsyncResult OnShutdown()` |
-| 6 | own | `AddScene` | `0x141503600` | `virtual efd::Bool AddScene(const efd::utf8string& sceneName, egfPhysX::PhysXSceneData* pSceneData)` |
-| 7 | own | `RemoveScene` | `0x141503a70` | `virtual efd::Bool RemoveScene(const efd::utf8string& sceneName)` |
+| 6 | own | `AddScene` | `0x141503600` | `virtual efd::Bool AddScene(const efd::`<br>`utf8string& sceneName, egfPhysX::`<br>`PhysXSceneData* pSceneData)` |
+| 7 | own | `RemoveScene` | `0x141503a70` | `virtual efd::Bool RemoveScene(const efd::`<br>`utf8string& sceneName)` |
 
 ### Vftable `0x142f26d80` · subobject +0x0 · 22 slots
 
@@ -2391,7 +2391,7 @@ RTTI `name` · TD `0x143a8d4f8` · 1 RTTI vftables, 3 slots · flags: rtti-vftab
 |---|---|---|---|---|
 | 0 | own | `~MS2SearchTexturePath` | `0x141508030` | `virtual ~MS2SearchTexturePath()` |
 | 1 | own | `Reset` | `0x1415080d0` | `virtual void Reset()` |
-| 2 | own | `GetNextSearchPath` | `0x141508100` | `virtual bool GetNextSearchPath(char* pcPath, unsigned int uiStringLen)` |
+| 2 | own | `GetNextSearchPath` | `0x141508100` | `virtual bool GetNextSearchPath(char*`<br>`pcPath, unsigned int uiStringLen)` |
 
 ### Vftable `0x142f26f28` · subobject +0x0 · 3 slots
 
@@ -2427,9 +2427,9 @@ RTTI `MS2ShadowClickGenerator` · TD `0x143a8d5f8` · 1 RTTI vftables, 13 slots 
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `HandleSpotLight` | `0x1415084c0` | `virtual bool HandleSpotLight(NiShadowGenerator* pkGenerator, NiSpotLight* pkSpotLight, bool bRegenerateViews, bool bUpdateShadowMaps)` |
-| 1 | own | `HandlePointLight` | `0x141508bd0` | `virtual bool HandlePointLight(NiShadowGenerator* pkGenerator, NiPointLight* pkPointLight, bool bRegenerateViews, bool bUpdateShadowMaps)` |
-| 2 | own | `HandleDirectionalLight` | `0x1415095b0` | `virtual bool HandleDirectionalLight(NiShadowGenerator* pkGenerator, NiDirectionalLight* pkDirLight, bool bRegenerateViews, bool bUpdateShadowMaps)` |
+| 0 | own | `HandleSpotLight` | `0x1415084c0` | `virtual bool HandleSpotLight(`<br>`NiShadowGenerator* pkGenerator,`<br>`NiSpotLight* pkSpotLight, bool`<br>`bRegenerateViews, bool`<br>`bUpdateShadowMaps)` |
+| 1 | own | `HandlePointLight` | `0x141508bd0` | `virtual bool HandlePointLight(`<br>`NiShadowGenerator* pkGenerator,`<br>`NiPointLight* pkPointLight, bool`<br>`bRegenerateViews, bool`<br>`bUpdateShadowMaps)` |
+| 2 | own | `HandleDirectionalLight` | `0x1415095b0` | `virtual bool HandleDirectionalLight(`<br>`NiShadowGenerator* pkGenerator,`<br>`NiDirectionalLight* pkDirLight, bool`<br>`bRegenerateViews, bool`<br>`bUpdateShadowMaps)` |
 
 ### Vftable `0x142f270f8` · subobject +0x0 · 13 slots
 
@@ -2441,10 +2441,10 @@ COL `0x1432a04f8` · cdOffset 0
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
 | 2 | `0x14150ab00` | `MS2ShadowClickGenerator::GetRTTI` | - |
 | 3 | `0x141d709c0` | `NiDefaultShadowClickGenerator::GenerateRenderClicks` | - |
-| 4 | `0x141d72590` | `NiDefaultShadowClickGenerator::ReorganizeActiveShadowGenerators` | - |
+| 4 | `0x141d72590` | `NiDefaultShadowClickGenerator::`<br>`ReorganizeActiveShadowGenerators` | - |
 | 5 | `0x141d72480` | `NiDefaultShadowClickGenerator::PrepareSpotLightShadowGenerator` | - |
-| 6 | `0x141d72420` | `NiDefaultShadowClickGenerator::PreparePointLightShadowGenerator` | - |
-| 7 | `0x141d723c0` | `NiDefaultShadowClickGenerator::PrepareDirectionalLightShadowGenerator` | - |
+| 6 | `0x141d72420` | `NiDefaultShadowClickGenerator::`<br>`PreparePointLightShadowGenerator` | - |
+| 7 | `0x141d723c0` | `NiDefaultShadowClickGenerator::`<br>`PrepareDirectionalLightShadowGenerator` | - |
 | 8 | `0x1415084c0` | `MS2ShadowClickGenerator::HandleSpotLight` | yes |
 | 9 | `0x141508bd0` | `MS2ShadowClickGenerator::HandlePointLight` | yes |
 | 10 | `0x1415095b0` | `MS2ShadowClickGenerator::HandleDirectionalLight` | yes |
@@ -2473,7 +2473,7 @@ RTTI `MS2ShadowClickValidator` · TD `0x143a8d6f8` · 1 RTTI vftables, 4 slots �
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `ValidateClick` | `0x14150adb0` | `virtual bool ValidateClick(NiRenderClick* pkRenderClick, unsigned int uiFrameID)` |
+| 0 | own | `ValidateClick` | `0x14150adb0` | `virtual bool ValidateClick(NiRenderClick*`<br>`pkRenderClick, unsigned int uiFrameID)` |
 
 ### Vftable `0x142f271e0` · subobject +0x0 · 4 slots
 
@@ -2505,8 +2505,8 @@ RTTI `MS2ShadowVisitor` · TD `0x143a8d5d0` · 1 RTTI vftables, 5 slots · flags
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~MS2ShadowVisitor` | `0x14150b5d0` | `virtual ~MS2ShadowVisitor()` |
-| 1 | own | `PopulateCasterList` | `0x14150b600` | `virtual void PopulateCasterList(NiShadowGenerator* pkGenerator, NiAVObjectRawList& kCasterList, bool bIncludeAppCulled = false)` |
-| 2 | own | `ShouldProcessNodeChildren` | `0x14150bfb0` | `virtual bool ShouldProcessNodeChildren(NiNode* pkNode)` |
+| 1 | own | `PopulateCasterList` | `0x14150b600` | `virtual void PopulateCasterList(`<br>`NiShadowGenerator* pkGenerator,`<br>`NiAVObjectRawList& kCasterList,`<br>`bool bIncludeAppCulled = false)` |
+| 2 | own | `ShouldProcessNodeChildren` | `0x14150bfb0` | `virtual bool`<br>`ShouldProcessNodeChildren(NiNode*`<br>`pkNode)` |
 
 ### Vftable `0x142f272a8` · subobject +0x0 · 5 slots
 
@@ -2530,9 +2530,9 @@ RTTI `MS2ShimmerMaterial` · flags: size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `GenerateShaderDescArray` | - | `virtual ReturnCode GenerateShaderDescArray(NiMaterialDescriptor* pkMaterialDescriptor, RenderPassDescriptor* pkRenderPasses, unsigned int uiMaxCount, unsigned int& uiCountAdded)` |
-| 1 | own | `HandleFinalVertexOutputs` | - | `virtual bool HandleFinalVertexOutputs(Context& kContext, NiStandardVertexProgramDescriptor* pkVertDesc, NiMaterialResource* pkWorldPos, NiMaterialResource* pkWorldNormal, NiMateria` |
-| 2 | own | `HandlePreLightTextureApplication` | - | `virtual bool HandlePreLightTextureApplication(Context& kContext, NiStandardPixelProgramDescriptor* pkPixelDesc, NiMaterialResource*& pkWorldPos, NiMaterialResource*& pkWorldNormal,` |
+| 0 | own | `GenerateShaderDescArray` | - | `virtual ReturnCode`<br>`GenerateShaderDescArray(`<br>`NiMaterialDescriptor*`<br>`pkMaterialDescriptor,`<br>`RenderPassDescriptor*`<br>`pkRenderPasses, unsigned int`<br>`uiMaxCount, unsigned int&`<br>`uiCountAdded)` |
+| 1 | own | `HandleFinalVertexOutputs` | - | `virtual bool`<br>`HandleFinalVertexOutputs(`<br>`Context& kContext,`<br>`NiStandardVertexProgramDescriptor*`<br>`pkVertDesc, NiMaterialResource*`<br>`pkWorldPos, NiMaterialResource*`<br>`pkWorldNormal, NiMateria` |
+| 2 | own | `HandlePreLightTextureApplication` | - | `virtual bool`<br>`HandlePreLightTextureApplication(`<br>`Context& kContext,`<br>`NiStandardPixelProgramDescriptor*`<br>`pkPixelDesc,`<br>`NiMaterialResource*& pkWorldPos,`<br>`NiMaterialResource*&`<br>`pkWorldNormal,` |
 
 Vftable symbol(s): `??_7MS2ShimmerMaterial@@6B@`
 
@@ -2544,7 +2544,7 @@ RTTI `MS2SpotShadowWriteMaterial` · flags: size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `HandlePositionFragment` | - | `virtual bool HandlePositionFragment(Context& kContext, TransformType eTransType, NiMaterialResource*& pkVertWorldPos, NiMaterialResource*& pkWorldMatrix)` |
+| 0 | own | `HandlePositionFragment` | - | `virtual bool HandlePositionFragment(`<br>`Context& kContext, TransformType`<br>`eTransType, NiMaterialResource*&`<br>`pkVertWorldPos, NiMaterialResource*&`<br>`pkWorldMatrix)` |
 
 Vftable symbol(s): `??_7MS2SpotShadowWriteMaterial@@6B@`
 
@@ -2560,41 +2560,41 @@ RTTI `MS2StandardMaterial` · flags: size-unknown
 | +0x544 | `bool` | `m_bCharacterLighting` | character, skin or hair |
 | +0x545 | `bool` | `m_bAlphaBoost` | MS2AlphaBoostMaterial |
 | +0x546 | `bool` | `m_bChaos` | MS2Chaos*Material |
-| +0x548 | `NiMaterialResource*` | `m_pkDetailOpacity` | detail map alpha, multiplied into the opacity |
+| +0x548 | `NiMaterialResource*` | `m_pkDetailOpacity` | detail map alpha, multiplied into the<br>opacity |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `SetupPackingRequirements` | - | `virtual bool SetupPackingRequirements(NiShader* pkShader, NiMaterialDescriptor* pkMaterialDescriptor, RenderPassDescriptor* pkRenderPasses, unsigned int uiCount)` |
-| 1 | own | `GenerateDescriptor` | - | `virtual bool GenerateDescriptor(const NiRenderObject* pkGeometry, const NiPropertyState* pkState, const NiDynamicEffectState* pkEffects, NiMaterialDescriptor& kMaterialDesc)` |
-| 2 | own | `GeneratePixelShadeTree` | - | `virtual bool GeneratePixelShadeTree(Context& kContext, NiGPUProgramDescriptor* pkDesc)` |
-| 3 | own | `GenerateShaderDescArray` | - | `virtual ReturnCode GenerateShaderDescArray(NiMaterialDescriptor* pkMaterialDescriptor, RenderPassDescriptor* pkRenderPasses, unsigned int uiMaxCount, unsigned int& uiCountAdded)` |
-| 4 | own | `HandlePositionFragment` | - | `virtual bool HandlePositionFragment(Context& kContext, TransformType eTransType, NiMaterialResource*& pkVertWorldPos, NiMaterialResource*& pkWorldMatrix)` |
-| 5 | own | `HandleCalculateFog` | - | `virtual bool HandleCalculateFog(Context& kContext, NiMaterialResource* pkViewPos, Fog eFogType)` |
-| 6 | own | `HandleFinalVertexOutputs` | - | `virtual bool HandleFinalVertexOutputs(Context& kContext, NiStandardVertexProgramDescriptor* pkVertDesc, NiMaterialResource* pkWorldPos, NiMaterialResource* pkWorldNormal, NiMateria` |
-| 7 | own | `HandleVertexLightingAndMaterials` | - | `virtual bool HandleVertexLightingAndMaterials(Context& kContext, NiStandardVertexProgramDescriptor* pkVertexDesc, NiMaterialResource* pkWorldPos, NiMaterialResource* pkWorldNormal,` |
-| 8 | own | `HandlePixelUVSets` | - | `virtual bool HandlePixelUVSets(Context& kContext, NiStandardPixelProgramDescriptor* pkPixelDesc, NiMaterialResource** ppkUVSets, unsigned int uiMaxUVIndex, unsigned int& uiNumStand` |
-| 9 | own | `HandleDetailMap` | - | `virtual bool HandleDetailMap(Context& kContext, NiMaterialResource* pkUVSet, NiMaterialResource*& pkDiffuseColorRes, NiMaterialResource*& pkSpecularTexAccum)` |
-| 10 | own | `HandleCustomMaps` | - | `virtual bool HandleCustomMaps(Context& kContext, NiStandardPixelProgramDescriptor* pkPixDesc, unsigned int& uiWhichTexture, NiMaterialResource** apkUVSets, unsigned int uiNumStanda` |
-| 11 | own | `HandleEnvMap` | - | `virtual bool HandleEnvMap(Context& kContext, NiStandardMaterial::TexEffectType eTexEffect, NiMaterialResource* pkUVResource, NiMaterialResource*& pkDiffuseAccum, NiMaterialResource` |
-| 12 | own | `HandleLighting` | - | `virtual bool HandleLighting(Context& kContext, NiUInt32 uiShadowAtlasCells, NiUInt32 uiPSSMWhichLight, bool bSliceTransitions, bool bSpecular, unsigned int uiNumPoint, unsigned int` |
-| 13 | own | `HandleMS2Lighting` | - | `virtual bool HandleMS2Lighting(Context& kContext, NiUInt32 uiShadowAtlasCells, NiUInt32 uiPSSMWhichLight, bool bSliceTransitions, bool bSpecular, unsigned int uiNumPoint, unsigned ` |
-| 14 | own | `AddLightObject` | - | `virtual bool AddLightObject(Context& kContext, NiShaderConstantMap::ObjectMappings eMapping, LightType eType, unsigned int uiObjectIndex, NiMaterialResource* pkShadow, NiMaterialRe` |
-| 15 | own | `Float4ToFloat3` | - | `virtual bool Float4ToFloat3(Context& kContext, NiMaterialResource* pkInput, NiMaterialResource*& pkOutput)` |
-| 16 | own | `HandleMS2Light` | - | `virtual bool HandleMS2Light(Context& kContext, unsigned int uiLight, LightType eType, unsigned int uiLightByType, NiMaterialResource* pkWorldPos, NiMaterialResource* pkWorldNorm, N` |
-| 17 | own | `HandleColorOverride` | - | `virtual bool HandleColorOverride(Context& kContext, NiStandardPixelProgramDescriptor* pkPixDesc, NiMaterialResource** apkUVSets, NiMaterialResource*& pkDiffuseTexAccum)` |
-| 18 | own | `ColorOverride` | - | `virtual bool ColorOverride(Context& kContext, NiMaterialResource* pkDiffuseTexAccum, NiMaterialResource* pkControl, NiMaterialResource* pkColor0, NiMaterialResource* pkColor1, NiMa` |
-| 19 | own | `DecalColorOverride` | - | `virtual bool DecalColorOverride(Context& kContext, NiMaterialResource* pkDiffuseTexAccum, NiMaterialResource* pkControl, NiMaterialResource* pkColor0, NiMaterialResource* pkColor1,` |
-| 20 | own | `InsertTextureSample` | - | `virtual bool InsertTextureSample(Context& kContext, TextureMap eMap, NiMaterialResource* pkUV, NiMaterialResource*& pkResult)` |
-| 21 | own | `TransformTexCoord` | - | `virtual bool TransformTexCoord(Context& kContext, NiMaterialResource* pkUV, NiMaterialResource* pkTransform, NiMaterialResource*& pkResult)` |
-| 22 | own | `AlphaBlendColors` | - | `virtual bool AlphaBlendColors(Context& kContext, NiMaterialResource* pkColor1, NiMaterialResource* pkColor2, NiMaterialResource* pkAlpha, NiMaterialResource*& pkResult)` |
-| 23 | own | `HandleColorBoost` | - | `virtual bool HandleColorBoost(Context& kContext, NiStandardPixelProgramDescriptor* pkPixDesc, NiMaterialResource*& pkDiffuseAccum)` |
-| 24 | own | `HandleMS2VertexUVSets` | - | `virtual bool HandleMS2VertexUVSets(Context& kContext, NiStandardVertexProgramDescriptor* pkVertDesc, NiMaterialResource* pkWorldPos, NiMaterialResource* pkWorldNormal, NiMaterialRe` |
-| 25 | own | `HandleMS2TextureEffectUVSets` | - | `virtual bool HandleMS2TextureEffectUVSets(Context& kContext, NiMaterialResource** apkOutputUVResources, size_t stOutputUVMax, NiMaterialResource* pkWorldPos, NiMaterialResource* pk` |
-| 26 | own | `HandleMS2TextureEffectUVSetGen` | - | `virtual bool HandleMS2TextureEffectUVSetGen(Context& kContext, NiMaterialResource* pkWorldPos, NiMaterialResource* pkWorldNorm, NiMaterialResource* pkWorldReflection, NiShaderAttri` |
-| 27 | own | `HandleMS2PostLightTextureApplication` | - | `virtual bool HandleMS2PostLightTextureApplication(Context& kContext, NiStandardPixelProgramDescriptor* pkPixDesc, NiMaterialResource*& pkWorldNormal, NiMaterialResource* pkViewVect` |
-| 28 | own | `HandleGlowModifier` | - | `virtual bool HandleGlowModifier(Context& kContext, NiMaterialResource* pkUVSet, NiMaterialResource*& pkDiffuseAccum, NiMaterialResource*& pkSpecularAccum)` |
-| 29 | own | `HandleMS2FinalPixelOutputs` | - | `virtual bool HandleMS2FinalPixelOutputs(Context& kContext, NiStandardPixelProgramDescriptor* pkPixDesc, NiMaterialResource* pkWorldNormal, NiMaterialResource* pkViewVector, NiMater` |
-| 30 | own | `HandleChaosRim` | - | `virtual bool HandleChaosRim(Context& kContext, NiMaterialResource*& pkColor, NiMaterialResource* pkWorldNormal, NiMaterialResource* pkViewVector)` |
+| 0 | own | `SetupPackingRequirements` | - | `virtual bool`<br>`SetupPackingRequirements(`<br>`NiShader* pkShader,`<br>`NiMaterialDescriptor*`<br>`pkMaterialDescriptor,`<br>`RenderPassDescriptor*`<br>`pkRenderPasses, unsigned int`<br>`uiCount)` |
+| 1 | own | `GenerateDescriptor` | - | `virtual bool GenerateDescriptor(`<br>`const NiRenderObject*`<br>`pkGeometry, const`<br>`NiPropertyState* pkState, const`<br>`NiDynamicEffectState* pkEffects,`<br>`NiMaterialDescriptor&`<br>`kMaterialDesc)` |
+| 2 | own | `GeneratePixelShadeTree` | - | `virtual bool`<br>`GeneratePixelShadeTree(Context&`<br>`kContext,`<br>`NiGPUProgramDescriptor* pkDesc)` |
+| 3 | own | `GenerateShaderDescArray` | - | `virtual ReturnCode`<br>`GenerateShaderDescArray(`<br>`NiMaterialDescriptor*`<br>`pkMaterialDescriptor,`<br>`RenderPassDescriptor*`<br>`pkRenderPasses, unsigned int`<br>`uiMaxCount, unsigned int&`<br>`uiCountAdded)` |
+| 4 | own | `HandlePositionFragment` | - | `virtual bool`<br>`HandlePositionFragment(Context&`<br>`kContext, TransformType`<br>`eTransType, NiMaterialResource*&`<br>`pkVertWorldPos,`<br>`NiMaterialResource*&`<br>`pkWorldMatrix)` |
+| 5 | own | `HandleCalculateFog` | - | `virtual bool HandleCalculateFog(`<br>`Context& kContext,`<br>`NiMaterialResource* pkViewPos,`<br>`Fog eFogType)` |
+| 6 | own | `HandleFinalVertexOutputs` | - | `virtual bool`<br>`HandleFinalVertexOutputs(`<br>`Context& kContext,`<br>`NiStandardVertexProgramDescriptor*`<br>`pkVertDesc, NiMaterialResource*`<br>`pkWorldPos, NiMaterialResource*`<br>`pkWorldNormal, NiMateria` |
+| 7 | own | `HandleVertexLightingAndMaterials` | - | `virtual bool`<br>`HandleVertexLightingAndMaterials(`<br>`Context& kContext,`<br>`NiStandardVertexProgramDescriptor*`<br>`pkVertexDesc,`<br>`NiMaterialResource* pkWorldPos,`<br>`NiMaterialResource*`<br>`pkWorldNormal,` |
+| 8 | own | `HandlePixelUVSets` | - | `virtual bool HandlePixelUVSets(`<br>`Context& kContext,`<br>`NiStandardPixelProgramDescriptor*`<br>`pkPixelDesc,`<br>`NiMaterialResource** ppkUVSets,`<br>`unsigned int uiMaxUVIndex,`<br>`unsigned int& uiNumStand` |
+| 9 | own | `HandleDetailMap` | - | `virtual bool HandleDetailMap(`<br>`Context& kContext,`<br>`NiMaterialResource* pkUVSet,`<br>`NiMaterialResource*&`<br>`pkDiffuseColorRes,`<br>`NiMaterialResource*&`<br>`pkSpecularTexAccum)` |
+| 10 | own | `HandleCustomMaps` | - | `virtual bool HandleCustomMaps(`<br>`Context& kContext,`<br>`NiStandardPixelProgramDescriptor*`<br>`pkPixDesc, unsigned int&`<br>`uiWhichTexture,`<br>`NiMaterialResource** apkUVSets,`<br>`unsigned int uiNumStanda` |
+| 11 | own | `HandleEnvMap` | - | `virtual bool HandleEnvMap(`<br>`Context& kContext,`<br>`NiStandardMaterial::`<br>`TexEffectType eTexEffect,`<br>`NiMaterialResource*`<br>`pkUVResource,`<br>`NiMaterialResource*&`<br>`pkDiffuseAccum,`<br>`NiMaterialResource` |
+| 12 | own | `HandleLighting` | - | `virtual bool HandleLighting(`<br>`Context& kContext, NiUInt32`<br>`uiShadowAtlasCells, NiUInt32`<br>`uiPSSMWhichLight, bool`<br>`bSliceTransitions, bool`<br>`bSpecular, unsigned int`<br>`uiNumPoint, unsigned int` |
+| 13 | own | `HandleMS2Lighting` | - | `virtual bool HandleMS2Lighting(`<br>`Context& kContext, NiUInt32`<br>`uiShadowAtlasCells, NiUInt32`<br>`uiPSSMWhichLight, bool`<br>`bSliceTransitions, bool`<br>`bSpecular, unsigned int`<br>`uiNumPoint, unsigned` |
+| 14 | own | `AddLightObject` | - | `virtual bool AddLightObject(`<br>`Context& kContext,`<br>`NiShaderConstantMap::`<br>`ObjectMappings eMapping,`<br>`LightType eType, unsigned int`<br>`uiObjectIndex,`<br>`NiMaterialResource* pkShadow,`<br>`NiMaterialRe` |
+| 15 | own | `Float4ToFloat3` | - | `virtual bool Float4ToFloat3(`<br>`Context& kContext,`<br>`NiMaterialResource* pkInput,`<br>`NiMaterialResource*& pkOutput)` |
+| 16 | own | `HandleMS2Light` | - | `virtual bool HandleMS2Light(`<br>`Context& kContext, unsigned int`<br>`uiLight, LightType eType,`<br>`unsigned int uiLightByType,`<br>`NiMaterialResource* pkWorldPos,`<br>`NiMaterialResource* pkWorldNorm,`<br>`N` |
+| 17 | own | `HandleColorOverride` | - | `virtual bool`<br>`HandleColorOverride(Context&`<br>`kContext,`<br>`NiStandardPixelProgramDescriptor*`<br>`pkPixDesc, NiMaterialResource**`<br>`apkUVSets, NiMaterialResource*&`<br>`pkDiffuseTexAccum)` |
+| 18 | own | `ColorOverride` | - | `virtual bool ColorOverride(`<br>`Context& kContext,`<br>`NiMaterialResource*`<br>`pkDiffuseTexAccum,`<br>`NiMaterialResource* pkControl,`<br>`NiMaterialResource* pkColor0,`<br>`NiMaterialResource* pkColor1,`<br>`NiMa` |
+| 19 | own | `DecalColorOverride` | - | `virtual bool DecalColorOverride(`<br>`Context& kContext,`<br>`NiMaterialResource*`<br>`pkDiffuseTexAccum,`<br>`NiMaterialResource* pkControl,`<br>`NiMaterialResource* pkColor0,`<br>`NiMaterialResource* pkColor1,` |
+| 20 | own | `InsertTextureSample` | - | `virtual bool`<br>`InsertTextureSample(Context&`<br>`kContext, TextureMap eMap,`<br>`NiMaterialResource* pkUV,`<br>`NiMaterialResource*& pkResult)` |
+| 21 | own | `TransformTexCoord` | - | `virtual bool TransformTexCoord(`<br>`Context& kContext,`<br>`NiMaterialResource* pkUV,`<br>`NiMaterialResource* pkTransform,`<br>`NiMaterialResource*& pkResult)` |
+| 22 | own | `AlphaBlendColors` | - | `virtual bool AlphaBlendColors(`<br>`Context& kContext,`<br>`NiMaterialResource* pkColor1,`<br>`NiMaterialResource* pkColor2,`<br>`NiMaterialResource* pkAlpha,`<br>`NiMaterialResource*& pkResult)` |
+| 23 | own | `HandleColorBoost` | - | `virtual bool HandleColorBoost(`<br>`Context& kContext,`<br>`NiStandardPixelProgramDescriptor*`<br>`pkPixDesc, NiMaterialResource*&`<br>`pkDiffuseAccum)` |
+| 24 | own | `HandleMS2VertexUVSets` | - | `virtual bool`<br>`HandleMS2VertexUVSets(Context&`<br>`kContext,`<br>`NiStandardVertexProgramDescriptor*`<br>`pkVertDesc, NiMaterialResource*`<br>`pkWorldPos, NiMaterialResource*`<br>`pkWorldNormal, NiMaterialRe` |
+| 25 | own | `HandleMS2TextureEffectUVSets` | - | `virtual bool`<br>`HandleMS2TextureEffectUVSets(`<br>`Context& kContext,`<br>`NiMaterialResource**`<br>`apkOutputUVResources, size_t`<br>`stOutputUVMax,`<br>`NiMaterialResource* pkWorldPos,`<br>`NiMaterialResource* pk` |
+| 26 | own | `HandleMS2TextureEffectUVSetGen` | - | `virtual bool`<br>`HandleMS2TextureEffectUVSetGen(`<br>`Context& kContext,`<br>`NiMaterialResource* pkWorldPos,`<br>`NiMaterialResource* pkWorldNorm,`<br>`NiMaterialResource*`<br>`pkWorldReflection, NiShaderAttri` |
+| 27 | own | `HandleMS2PostLightTextureApplication` | - | `virtual bool`<br>`HandleMS2PostLightTextureApplication(`<br>`Context& kContext,`<br>`NiStandardPixelProgramDescriptor*`<br>`pkPixDesc, NiMaterialResource*&`<br>`pkWorldNormal,`<br>`NiMaterialResource* pkViewVect` |
+| 28 | own | `HandleGlowModifier` | - | `virtual bool HandleGlowModifier(`<br>`Context& kContext,`<br>`NiMaterialResource* pkUVSet,`<br>`NiMaterialResource*&`<br>`pkDiffuseAccum,`<br>`NiMaterialResource*&`<br>`pkSpecularAccum)` |
+| 29 | own | `HandleMS2FinalPixelOutputs` | - | `virtual bool`<br>`HandleMS2FinalPixelOutputs(`<br>`Context& kContext,`<br>`NiStandardPixelProgramDescriptor*`<br>`pkPixDesc, NiMaterialResource*`<br>`pkWorldNormal,`<br>`NiMaterialResource*`<br>`pkViewVector, NiMater` |
+| 30 | own | `HandleChaosRim` | - | `virtual bool HandleChaosRim(`<br>`Context& kContext,`<br>`NiMaterialResource*& pkColor,`<br>`NiMaterialResource*`<br>`pkWorldNormal,`<br>`NiMaterialResource*`<br>`pkViewVector)` |
 
 Vftable symbol(s): `??_7MS2StandardMaterial@@6B@`
 
@@ -2621,8 +2621,8 @@ RTTI `MS2TextureDensityMaterial` · flags: size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `GeneratePixelShadeTree` | - | `virtual bool GeneratePixelShadeTree(Context& kContext, NiGPUProgramDescriptor* pkDesc)` |
-| 1 | own | `HandleMS2FinalPixelOutputs` | - | `virtual bool HandleMS2FinalPixelOutputs(Context& kContext, NiStandardPixelProgramDescriptor* pkPixDesc, NiMaterialResource* pkWorldNormal, NiMaterialResource* pkViewVector, NiMater` |
+| 0 | own | `GeneratePixelShadeTree` | - | `virtual bool GeneratePixelShadeTree(`<br>`Context& kContext,`<br>`NiGPUProgramDescriptor* pkDesc)` |
+| 1 | own | `HandleMS2FinalPixelOutputs` | - | `virtual bool`<br>`HandleMS2FinalPixelOutputs(Context&`<br>`kContext,`<br>`NiStandardPixelProgramDescriptor*`<br>`pkPixDesc, NiMaterialResource*`<br>`pkWorldNormal, NiMaterialResource*`<br>`pkViewVector, NiMater` |
 
 Vftable symbol(s): `??_7MS2TextureDensityMaterial@@6B@`
 
@@ -2653,7 +2653,7 @@ RTTI `MS2TextureDensityProcessor` · TD `0x143a8d758` · 1 RTTI vftables, 6 slot
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `GetRTTI` | `0x1415120e0` | `virtual const NiRTTI* GetRTTI() const` |
-| 1 | own | `PreRenderProcessList` | `0x14150cdb0` | `virtual void PreRenderProcessList(const NiVisibleArray* pkInput, NiVisibleArray& kOutput, void* pvExtraData)` |
+| 1 | own | `PreRenderProcessList` | `0x14150cdb0` | `virtual void PreRenderProcessList(const`<br>`NiVisibleArray* pkInput, NiVisibleArray&`<br>`kOutput, void* pvExtraData)` |
 
 ### Vftable `0x142f27920` · subobject +0x0 · 6 slots
 
@@ -2678,7 +2678,7 @@ RTTI `MS2UIMaterial` · flags: size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `HandleApplyFog` | - | `virtual bool HandleApplyFog(Context& kContext, NiStandardPixelProgramDescriptor* pkPixDesc, NiMaterialResource* pkUnfoggedColor, NiMaterialResource*& pkFogOutput)` |
+| 0 | own | `HandleApplyFog` | - | `virtual bool HandleApplyFog(Context& kContext,`<br>`NiStandardPixelProgramDescriptor* pkPixDesc,`<br>`NiMaterialResource* pkUnfoggedColor,`<br>`NiMaterialResource*& pkFogOutput)` |
 
 Vftable symbol(s): `??_7MS2UIMaterial@@6B@`
 
@@ -2700,12 +2700,12 @@ RTTI `MS2VisualTrackerManager` · TD `0x143a8d790` · 3 RTTI vftables, 29 slots 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egmVisualTracker::VisualTrackerService` | 0 | -1 | 0 | 4 | 64 | yes |
+| 1 | `egmVisualTracker::`<br>`VisualTrackerService` | 0 | -1 | 0 | 4 | 64 | yes |
 | 2 | `efd::ISystemService` | 0 | -1 | 0 | 2 | 64 | - |
 | 3 | `efd::IBase` | 0 | -1 | 0 | 1 | 64 | - |
 | 4 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 | 5 | `ecr::IRenderServiceDelegate` | 24 | -1 | 0 | 0 | 64 | - |
-| 6 | `TSingleton<class MS2VisualTrackerManager>` | 136 | -1 | 0 | 0 | 64 | yes |
+| 6 | `TSingleton<class`<br>`MS2VisualTrackerManager>` | 136 | -1 | 0 | 0 | 64 | yes |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
@@ -2768,7 +2768,7 @@ RTTI `MS2VisualTrackerManager` · TD `0x143a8d790` · 3 RTTI vftables, 29 slots 
 | +0x238 | `CDrawDebugStringPtr` | `m_spTexDependTime` |  |
 | +0x240 | `CDrawDebugStringPtr` | `m_spPhysXMem` |  |
 | +0x248 | `CDrawDebugStringPtr` | `m_spPx0AwakeGroups` |  |
-| +0x250 | `CDrawDebugStringPtr` | `m_spPx0Actors` | (never updated: OnTick writes scene 0's actors to m_spPx1Actors) |
+| +0x250 | `CDrawDebugStringPtr` | `m_spPx0Actors` | (never updated: OnTick writes<br>scene 0's actors to m_spPx1Actors) |
 | +0x258 | `CDrawDebugStringPtr` | `m_spPx0DynamicActors` |  |
 | +0x260 | `CDrawDebugStringPtr` | `m_spPx0DynamicShapes` |  |
 | +0x268 | `CDrawDebugStringPtr` | `m_spPx0Joints` |  |
@@ -2796,7 +2796,7 @@ RTTI `MS2VisualTrackerManager` · TD `0x143a8d790` · 3 RTTI vftables, 29 slots 
 | 1 | own | `OnInit` | `0x141516490` | `virtual efd::AsyncResult OnInit()` |
 | 2 | own | `OnTick` | `0x141516580` | `virtual efd::AsyncResult OnTick()` |
 | 3 | own | `ToggleShowTrackers` | `0x141517ea0` | `virtual void ToggleShowTrackers()` |
-| 4 | own | `OnShutdown` | `0x141517f40` | `virtual efd::AsyncResult OnShutdown()` |
+| 4 | own | `OnShutdown` | `0x141517f40` | `virtual efd::AsyncResult OnShutdown(`<br>`)` |
 | 5 | own | `CreateVisualTrackers` | `0x141518590` | `virtual bool CreateVisualTrackers()` |
 
 ### Vftable `0x142f28318` · subobject +0x0 · 18 slots
@@ -2863,14 +2863,14 @@ RTTI `MultiSceneUpdater` · TD `0x143a77700` · 1 RTTI vftables, 1 slots · flag
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `TSingleton<class MultiSceneUpdater>` | 0 | -1 | 0 | 0 | 64 | yes |
+| 1 | `TSingleton<class`<br>`MultiSceneUpdater>` | 0 | -1 | 0 | 0 | 64 | yes |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | static | `float` | `s_fTime` |  |
 | static | `SceneUpdateCallback` | `s_pfnCallback` |  |
 | static | `void*` | `s_pCallbackContext` |  |
-| +0x08 | `UpdateSceneTProc*` | `m_pProcs` | , array of m_nThreads (count stored in front) |
+| +0x08 | `UpdateSceneTProc*` | `m_pProcs` | , array of m_nThreads (count stored in<br>front) |
 | +0x10 | `efd::LoopedThread**` | `m_ppThreads` |  |
 | +0x18 | `unsigned int` | `m_nThreads` |  |
 
@@ -2924,7 +2924,7 @@ RTTI `MyPC` · TD `0x143a8da10` · 3 RTTI vftables, 154 slots · flags: offsets-
 | +0x12e8 | `Unk_MyPCStateCtl` | `m_kStateCtl` |  |
 | +0x1338 | `Unk_MyPCActionKeys` | `m_kActionKeys` |  |
 | +0x13d8 | `CSkillSystem` | `m_kSkillSystem` |  |
-| +0x15c8 | `CGetExp*` | `m_pGetExp` | (created on the first exp gain) |
+| +0x15c8 | `CGetExp*` | `m_pGetExp` | (created on the first exp<br>gain) |
 | +0x15d0 | `int` | `m_n15d0` | = 0x7fffffff |
 | +0x15d4 | `bool` | `m_b15d4` |  |
 | +0x15d5 | `bool` | `m_b15d5` | (set by vfunc_110) |
@@ -2933,7 +2933,7 @@ RTTI `MyPC` · TD `0x143a8da10` · 3 RTTI vftables, 154 slots · flags: offsets-
 | - | `int` | `m_n15dc` |  |
 | +0x15e0 | `int` | `m_n15e0` |  |
 | +0x15e4 | `int` | `m_n15e4` |  |
-| +0x15e8 | `int` | `m_bMapDirty` | (set when a counted entry changes) |
+| +0x15e8 | `int` | `m_bMapDirty` | (set when a counted entry<br>changes) |
 | +0x15ec | `int` | `m_n15ec` |  |
 | +0x15f0 | `int` | `m_n15f0` |  |
 | +0x15f8 | `std::set<unsigned>` | `m_set15f8` |  |
@@ -2946,19 +2946,19 @@ RTTI `MyPC` · TD `0x143a8da10` · 3 RTTI vftables, 154 slots · flags: offsets-
 | +0x1648 | `__int64` | `m_n1648` |  |
 | +0x1650 | `ATL::CAtlList<__int64>` | `m_list1650` |  |
 | +0x1680 | `ATL::CAtlList<__int64>` | `m_list1680` |  |
-| +0x16b0 | `ATL::CAtlMap<Unk_MyPCLapenSlot, unsigned int>` | `m_map16b0` | slot -> item id |
-| +0x16f8 | `ATL::CAtlMap<unsigned int, unsigned int>` | `m_map16f8` | item id -> equipped count |
-| +0x1740 | `ATL::CAtlMap<unsigned int, unsigned short>` | `m_map1740` | item group -> highest grade |
+| +0x16b0 | `ATL::CAtlMap<`<br>`Unk_MyPCLapenSlot, unsigned`<br>`int>` | `m_map16b0` | slot -> item id |
+| +0x16f8 | `ATL::CAtlMap<unsigned int,`<br>`unsigned int>` | `m_map16f8` | item id -> equipped count |
+| +0x1740 | `ATL::CAtlMap<unsigned int,`<br>`unsigned short>` | `m_map1740` | item group -> highest grade |
 | +0x1788 | `Unk_CloneTimer` | `m_timer1788` |  |
 | +0x1790 | `Vector3` | `m_pos1790` |  |
 | +0x179c | `int` | `m_n179c` |  |
 | +0x17a0 | `Unk_MyPCPortalMove` | `m_kPortalMove` |  |
-| +0x17c0 | `ATL::CAtlMap<Unk_MyPCLapenSlot, DWORD>` | `m_map17c0` | slot -> tick of the last change |
+| +0x17c0 | `ATL::CAtlMap<`<br>`Unk_MyPCLapenSlot, DWORD>` | `m_map17c0` | slot -> tick of the last<br>change |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~MyPC` | `0x141520ab0` | `virtual ~MyPC()` |
-| 1 | own | `OnMessage` | `0x141520cc0` | `virtual int OnMessage(UISwfEntity* pSender, UIMsg* pMsg)` |
+| 1 | own | `OnMessage` | `0x141520cc0` | `virtual int OnMessage(UISwfEntity* pSender, UIMsg*`<br>`pMsg)` |
 | 10 | own | `vfunc_10` | `0x141521430` | `virtual int vfunc_10()` |
 | 12 | own | `vfunc_12` | `0x141521560` | `virtual void vfunc_12()` |
 | 14 | own | `vfunc_14` | `0x141521630` | `virtual void vfunc_14()` |
@@ -2969,10 +2969,10 @@ RTTI `MyPC` · TD `0x143a8da10` · 3 RTTI vftables, 154 slots · flags: offsets-
 | 55 | own | `vfunc_55` | `0x141531450` | `virtual bool vfunc_55(float a, float b)` |
 | 56 | own | `vfunc_56` | `0x141531430` | `virtual bool vfunc_56(float f)` |
 | 58 | own | `vfunc_58` | `0x141522cc0` | `virtual int vfunc_58()` |
-| 59 | own | `vfunc_59` | `0x141522c60` | `virtual void vfunc_59(int nState, StateData* pData, int nSub, int bForce)` |
+| 59 | own | `vfunc_59` | `0x141522c60` | `virtual void vfunc_59(int nState, StateData* pData,`<br>`int nSub, int bForce)` |
 | 63 | own | `vfunc_63` | `0x141521670` | `virtual int vfunc_63()` |
 | 66 | own | `vfunc_66` | `0x1415216c0` | `virtual void vfunc_66(int n)` |
-| 67 | own | `vfunc_67` | `0x141522ce0` | `virtual void vfunc_67(efd::Point3* pDir, efd::Point3* pSide)` |
+| 67 | own | `vfunc_67` | `0x141522ce0` | `virtual void vfunc_67(efd::Point3* pDir, efd::`<br>`Point3* pSide)` |
 | 80 | own | `vfunc_80` | `0x141523390` | `virtual MS2Ptr<Unk_PCBaseComp_a58> vfunc_80()` |
 | 81 | own | `vfunc_81` | `0x141523480` | `virtual MS2Ptr<Unk_PCBaseComp_a68> vfunc_81()` |
 | 83 | own | `vfunc_83` | `0x141523570` | `virtual MS2Ptr<Unk_PCBaseComp_a88> vfunc_83()` |
@@ -2982,13 +2982,13 @@ RTTI `MyPC` · TD `0x143a8da10` · 3 RTTI vftables, 154 slots · flags: offsets-
 | 91 | own | `vfunc_91` | `0x1415219a0` | `virtual void vfunc_91(void* p)` |
 | 94 | own | `vfunc_94` | `0x141523010` | `virtual void vfunc_94(int n)` |
 | 102 | own | `vfunc_102` | `0x141521fc0` | `virtual bool vfunc_102(MS2Ptr<CSkillRecord> skill)` |
-| 104 | own | `vfunc_104` | `0x1415219d0` | `virtual MS2Ptr<Unk_PCBaseComp_b18> vfunc_104(bool a, bool b, bool c)` |
+| 104 | own | `vfunc_104` | `0x1415219d0` | `virtual MS2Ptr<Unk_PCBaseComp_b18> vfunc_104(bool`<br>`a, bool b, bool c)` |
 | 108 | own | `vfunc_108` | `0x141521650` | `virtual int vfunc_108()` |
 | 110 | own | `vfunc_110` | `0x1415216a0` | `virtual void vfunc_110()` |
 | 112 | own | `vfunc_112` | `0x1415231f0` | `virtual void vfunc_112(void* p, int n)` |
 | 113 | own | `vfunc_113` | `0x1415232d0` | `virtual void vfunc_113(void* p)` |
-| 120 | own | `vfunc_120` | `0x14152c460` | `virtual void vfunc_120(MS2Ptr<RideOnAction> spAction)` |
-| 121 | own | `vfunc_121` | `0x14152c670` | `virtual void vfunc_121(MS2Ptr<RideOffAction> spAction)` |
+| 120 | own | `vfunc_120` | `0x14152c460` | `virtual void vfunc_120(MS2Ptr<RideOnAction>`<br>`spAction)` |
+| 121 | own | `vfunc_121` | `0x14152c670` | `virtual void vfunc_121(MS2Ptr<RideOffAction>`<br>`spAction)` |
 | 125 | own | `vfunc_125` | `0x141522d40` | `virtual void vfunc_125(MS2Ptr<Unk_PCArg125> p)` |
 | 127 | own | `vfunc_127` | `0x141522eb0` | `virtual void vfunc_127(CItem* pItem, int n)` |
 | 128 | own | `vfunc_128` | `0x141522f60` | `virtual void vfunc_128(CItem* pItem, int n)` |
@@ -3286,7 +3286,7 @@ flags: offsets-incomplete
 |---|---|---|---|---|
 | 0 | own | `~NiTextureSearchPath` | - | `virtual ~NiTextureSearchPath()` |
 | 1 | own | `Reset` | - | `virtual void Reset()` |
-| 2 | own | `GetNextSearchPath` | - | `virtual bool GetNextSearchPath(char* pcPath, unsigned int uiStringLen)` |
+| 2 | own | `GetNextSearchPath` | - | `virtual bool GetNextSearchPath(char* pcPath,`<br>`unsigned int uiStringLen)` |
 
 ## NiTexturingProperty
 
@@ -3319,7 +3319,7 @@ RTTI `NotifyActiveMyCodiTab` · TD `0x143a94db0` · 1 RTTI vftables, 2 slots · 
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~NotifyActiveMyCodiTab` | - | `virtual ~NotifyActiveMyCodiTab() = default` |
+| 0 | own | `~NotifyActiveMyCodiTab` | - | `virtual ~NotifyActiveMyCodiTab() =`<br>`default` |
 | 1 | own | `GetTypeName` | `0x140db4cd0` | `virtual CStringW GetTypeName()` |
 
 ### Vftable `0x142f5fb88` · subobject +0x0 · 2 slots
@@ -3888,7 +3888,7 @@ RTTI `NotifyChangeUIBuildingCount` · TD `0x143a82ab0` · 1 RTTI vftables, 2 slo
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~NotifyChangeUIBuildingCount` | `0x141125fa0` | `virtual ~NotifyChangeUIBuildingCount() = default` |
+| 0 | own | `~NotifyChangeUIBuildingCount` | `0x141125fa0` | `virtual`<br>`~NotifyChangeUIBuildingCount() =`<br>`default` |
 | 1 | own | `GetTypeName` | `0x140db55e0` | `virtual CStringW GetTypeName()` |
 
 ### Vftable `0x142eb3a28` · subobject +0x0 · 2 slots
@@ -4663,7 +4663,7 @@ RTTI `name` · TD `0x143a91890` · 1 RTTI vftables, 6 slots · flags: rtti-vftab
 | 2 | own | `vfunc_2` | `0x14160ca80` | `virtual void vfunc_2() override` |
 | 3 | own | `vfunc_3` | `0x14160cb10` | `virtual int vfunc_3(int* a, int* b) override` |
 | 4 | own | `vfunc_4` | `0x14160d3f0` | `virtual unsigned __int64 vfunc_4() override` |
-| 5 | own | `vfunc_5` | `0x14160cc20` | `virtual int vfunc_5(unsigned __int64* a, unsigned __int64* b) override` |
+| 5 | own | `vfunc_5` | `0x14160cc20` | `virtual int vfunc_5(unsigned __int64* a, unsigned`<br>`__int64* b) override` |
 
 ### Vftable `0x142f43770` · subobject +0x0 · 6 slots
 
@@ -4748,9 +4748,9 @@ RTTI `OutlineMaterial` · flags: size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `SetupTransformPipeline` | - | `virtual bool SetupTransformPipeline(Context& kContext, NiMaterialResource* pkOutProjPos, NiStandardVertexProgramDescriptor* pkVertexDesc, bool bForceWorldView, bool bForceViewPos, ` |
-| 1 | own | `HandleMS2FinalPixelOutputs` | - | `virtual bool HandleMS2FinalPixelOutputs(Context& kContext, NiStandardPixelProgramDescriptor* pkPixDesc, NiMaterialResource* pkWorldNormal, NiMaterialResource* pkViewVector, NiMater` |
-| 2 | own | `HandleOutlineViewProjection` | - | `virtual bool HandleOutlineViewProjection(Context& kContext, bool bForceViewPos, NiMaterialResource* pkWorldPos, NiMaterialResource* pkWorldNormal, NiMaterialResource*& pkProjectedP` |
+| 0 | own | `SetupTransformPipeline` | - | `virtual bool SetupTransformPipeline(`<br>`Context& kContext,`<br>`NiMaterialResource* pkOutProjPos,`<br>`NiStandardVertexProgramDescriptor*`<br>`pkVertexDesc, bool bForceWorldView,`<br>`bool bForceViewPos,` |
+| 1 | own | `HandleMS2FinalPixelOutputs` | - | `virtual bool`<br>`HandleMS2FinalPixelOutputs(Context&`<br>`kContext,`<br>`NiStandardPixelProgramDescriptor*`<br>`pkPixDesc, NiMaterialResource*`<br>`pkWorldNormal, NiMaterialResource*`<br>`pkViewVector, NiMater` |
+| 2 | own | `HandleOutlineViewProjection` | - | `virtual bool`<br>`HandleOutlineViewProjection(Context&`<br>`kContext, bool bForceViewPos,`<br>`NiMaterialResource* pkWorldPos,`<br>`NiMaterialResource* pkWorldNormal,`<br>`NiMaterialResource*& pkProjectedP` |
 
 Vftable symbol(s): `??_7OutlineMaterial@@6B@`
 
@@ -4978,7 +4978,7 @@ RTTI `PaybackManagerClient` · TD `0x143a6b978` · 1 RTTI vftables, 1 slots · f
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `TSingleton<class PaybackManagerClient>` | 0 | -1 | 0 | 0 | 64 | yes |
+| 1 | `TSingleton<class`<br>`PaybackManagerClient>` | 0 | -1 | 0 | 0 | 64 | yes |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
@@ -5008,7 +5008,7 @@ RTTI `PCActionDataTable` · TD `0x143a67fb8` · 2 RTTI vftables, 4 slots · flag
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `TSingleton<class PCActionDataTable>` | 0 | -1 | 0 | 0 | 64 | yes |
+| 1 | `TSingleton<class`<br>`PCActionDataTable>` | 0 | -1 | 0 | 0 | 64 | yes |
 | 2 | `DataTable<class PCActionGroup>` | 8 | -1 | 0 | 0 | 64 | yes |
 
 | Offset | Type | Name | Notes |
@@ -5019,9 +5019,9 @@ RTTI `PCActionDataTable` · TD `0x143a67fb8` · 2 RTTI vftables, 4 slots · flag
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~PCActionDataTable` | - | `virtual ~PCActionDataTable() = default` |
-| 1 | own | `Add` | `0x1409492b0` | `virtual void Add(MS2Ptr<PCActionGroup> spRow)` |
+| 1 | own | `Add` | `0x1409492b0` | `virtual void Add(MS2Ptr<PCActionGroup>`<br>`spRow)` |
 | 2 | own | `Loaded` | `0x1409493a0` | `virtual void Loaded()` |
-| 3 | own | `Create` | `0x1409493b0` | `virtual MS2Ptr<PCActionGroup> Create(Unk_140165cf0* pNode)` |
+| 3 | own | `Create` | `0x1409493b0` | `virtual MS2Ptr<PCActionGroup> Create(`<br>`Unk_140165cf0* pNode)` |
 
 ### Vftable `0x142dae568` · subobject +0x0 · 1 slots
 
@@ -5064,8 +5064,8 @@ RTTI `PCActionList` · TD `0x143a67f08` · 1 RTTI vftables, 8 slots · flags: no
 | 3 | own | `Count` | - | `virtual unsigned __int64 Count(int nType) const = 0` |
 | 4 | own | `RandomIndex` | - | `virtual int RandomIndex(int nType) const = 0` |
 | 5 | own | `RandomName` | - | `virtual CStringA RandomName(int nType) const = 0` |
-| 6 | own | `Name` | - | `virtual CStringA Name(int nType, unsigned nIndex) const = 0` |
-| 7 | own | `Values` | - | `virtual std::vector<CStringA>& Values(int nType) const = 0` |
+| 6 | own | `Name` | - | `virtual CStringA Name(int nType, unsigned nIndex)`<br>`const = 0` |
+| 7 | own | `Values` | - | `virtual std::vector<CStringA>& Values(int nType)`<br>`const = 0` |
 
 ### Vftable `0x142dae460` · subobject +0x0 · 8 slots
 
@@ -5110,8 +5110,8 @@ RTTI `PCActionGroupCustom` · TD `0x143a67f88` · 1 RTTI vftables, 8 slots · fl
 | 2 | own | `Count` | - | `virtual unsigned __int64 Count(int nType) const` |
 | 3 | own | `RandomIndex` | - | `virtual int RandomIndex(int nType) const` |
 | 4 | own | `RandomName` | - | `virtual CStringA RandomName(int nType) const` |
-| 5 | own | `Name` | - | `virtual CStringA Name(int nType, unsigned nIndex) const` |
-| 6 | own | `Values` | - | `virtual std::vector<CStringA>& Values(int nType) const` |
+| 5 | own | `Name` | - | `virtual CStringA Name(int nType, unsigned nIndex)`<br>`const` |
+| 6 | own | `Values` | - | `virtual std::vector<CStringA>& Values(int nType)`<br>`const` |
 
 ### Vftable `0x142dae4f0` · subobject +0x0 · 8 slots
 
@@ -5156,8 +5156,8 @@ RTTI `PCActionList` · TD `0x143a67f58` · 1 RTTI vftables, 8 slots · flags: rt
 | 2 | own | `Count` | - | `virtual unsigned __int64 Count(int nType) const` |
 | 3 | own | `RandomIndex` | - | `virtual int RandomIndex(int nType) const` |
 | 4 | own | `RandomName` | - | `virtual CStringA RandomName(int nType) const` |
-| 5 | own | `Name` | - | `virtual CStringA Name(int nType, unsigned nIndex) const` |
-| 6 | own | `Values` | - | `virtual std::vector<CStringA>& Values(int nType) const` |
+| 5 | own | `Name` | - | `virtual CStringA Name(int nType, unsigned nIndex)`<br>`const` |
+| 6 | own | `Values` | - | `virtual std::vector<CStringA>& Values(int nType)`<br>`const` |
 
 ### Vftable `0x142dae4a8` · subobject +0x0 · 8 slots
 

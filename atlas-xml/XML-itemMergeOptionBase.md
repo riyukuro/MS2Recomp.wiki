@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `itemMergeOptionBase.xml` |
 | Source unit | `src/ms2/commonfiles/itemmergeoptiontable.cpp` |
-| Loader | `LoadItemMergeOptionBase` (0x1405bfc70) in `src/ms2/commonfiles/itemmergeoptiontable.cpp` |
+| Loader | `LoadItemMergeOptionBase` (0x1405bfc70) in `src/ms2/commonfiles/`<br>`itemmergeoptiontable.cpp` |
 | Category | common |
 | Attributes | 12 (0 partial) |
 
@@ -20,15 +20,15 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710` 0x14028f710 | 1048 |
-| `feature` | `CStringW` | `strFeatureA` |  |  | `FUN_14036e160` 0x14036e160 | 1058 |
-| `feature` | `CStringW` | `strFeatureB` |  |  | `FUN_14036e160` 0x14036e160 | 1059 |
-| `locale` | `CStringW` | `strLocaleA` |  |  | `FUN_14036e160` 0x14036e160 | 1070 |
-| `locale` | `CStringW` | `strLocaleB` |  |  | `FUN_14036e160` 0x14036e160 | 1071 |
+| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710`<br>0x14028f710 | 1048 |
+| `feature` | `CStringW` | `strFeatureA` |  |  | `FUN_14036e160`<br>0x14036e160 | 1058 |
+| `feature` | `CStringW` | `strFeatureB` |  |  | `FUN_14036e160`<br>0x14036e160 | 1059 |
+| `locale` | `CStringW` | `strLocaleA` |  |  | `FUN_14036e160`<br>0x14036e160 | 1070 |
+| `locale` | `CStringW` | `strLocaleB` |  |  | `FUN_14036e160`<br>0x14036e160 | 1071 |
 | `probVer` | `unsigned int` | `m_nProbVer` |  |  | `Load` 0x1405bf470 | 294 |
 | `part` | `int` | `m_nId` |  |  | `Load` 0x1405bf470 | 295 |
-| `partLimit` | `ATL::CAtlArray<unsigned>` | `m_aPartLimit` |  |  | `Load` 0x1405bf470 | 296 |
-| `id` | `int` | `nItemType` |  |  | `LoadItemMergeOptionBase` 0x1405bfc70 | 416 |
+| `partLimit` | `ATL::CAtlArray<`<br>`unsigned>` | `m_aPartLimit` |  |  | `Load` 0x1405bf470 | 296 |
+| `id` | `int` | `nItemType` |  |  | `LoadItemMergeOptionBase`<br>0x1405bfc70 | 416 |
 
 ## Element `option`
 

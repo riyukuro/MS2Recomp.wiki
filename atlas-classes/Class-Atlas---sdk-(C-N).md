@@ -1408,7 +1408,7 @@ RTTI `efd::MessageSubclassHandler<class CEffectService, class egf::EntityChangeM
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `efd::MessageHandlerImpl<class CEffectService, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `efd::MessageHandlerImpl<class`<br>`CEffectService, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::BaseMessageHandler` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ebba70` · subobject +0x0 · 3 slots
@@ -1431,7 +1431,7 @@ RTTI `efd::MessageSubclassHandler<class CFunctionCubeService, class egf::EntityC
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `efd::MessageHandlerImpl<class CFunctionCubeService, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `efd::MessageHandlerImpl<class`<br>`CFunctionCubeService, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::BaseMessageHandler` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ec5980` · subobject +0x0 · 3 slots
@@ -1454,7 +1454,7 @@ RTTI `efd::MessageSubclassHandler<class CItemService, class ecrPhysX::PhysXPropM
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `efd::MessageHandlerImpl<class CItemService, class ecrPhysX::PhysXPropMessage>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `efd::MessageHandlerImpl<class`<br>`CItemService, class ecrPhysX::`<br>`PhysXPropMessage>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::BaseMessageHandler` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f10c40` · subobject +0x0 · 3 slots
@@ -1477,7 +1477,7 @@ RTTI `efd::MessageSubclassHandler<class CTriggerService, class egf::EntityChange
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `efd::MessageHandlerImpl<class CTriggerService, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `efd::MessageHandlerImpl<class`<br>`CTriggerService, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::BaseMessageHandler` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f88918` · subobject +0x0 · 3 slots
@@ -1500,7 +1500,7 @@ RTTI `efd::MessageSubclassHandler<class CubeMapInformationService, class egf::En
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `efd::MessageHandlerImpl<class CubeMapInformationService, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `efd::MessageHandlerImpl<class`<br>`CubeMapInformationService, class`<br>`egf::EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::BaseMessageHandler` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142eb3a60` · subobject +0x0 · 3 slots
@@ -1523,7 +1523,7 @@ RTTI `efd::MessageSubclassHandler<class EntityWorldManager, class egf::EntityCha
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `efd::MessageHandlerImpl<class EntityWorldManager, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `efd::MessageHandlerImpl<class`<br>`EntityWorldManager, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::BaseMessageHandler` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ebe210` · subobject +0x0 · 3 slots
@@ -1546,7 +1546,7 @@ RTTI `efd::MessageSubclassHandler<class HardwareInstancingService, class egf::En
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `efd::MessageHandlerImpl<class HardwareInstancingService, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `efd::MessageHandlerImpl<class`<br>`HardwareInstancingService, class`<br>`egf::EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::BaseMessageHandler` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f0c2e0` · subobject +0x0 · 3 slots
@@ -1569,7 +1569,7 @@ RTTI `efd::MessageSubclassHandler<class MS2LightService, class egf::EntityChange
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `efd::MessageHandlerImpl<class MS2LightService, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `efd::MessageHandlerImpl<class`<br>`MS2LightService, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::BaseMessageHandler` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f21570` · subobject +0x0 · 3 slots
@@ -1592,7 +1592,7 @@ RTTI `efd::MessageSubclassHandler<class PostProcessingService, class egf::Entity
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `efd::MessageHandlerImpl<class PostProcessingService, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `efd::MessageHandlerImpl<class`<br>`PostProcessingService, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::BaseMessageHandler` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f522c8` · subobject +0x0 · 3 slots
@@ -1615,7 +1615,7 @@ RTTI `efd::MessageSubclassHandler<class WorldService, class ecrPhysX::PhysXPropM
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `efd::MessageHandlerImpl<class WorldService, class ecrPhysX::PhysXPropMessage>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `efd::MessageHandlerImpl<class`<br>`WorldService, class ecrPhysX::`<br>`PhysXPropMessage>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::BaseMessageHandler` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ffee40` · subobject +0x0 · 3 slots
@@ -1638,7 +1638,7 @@ RTTI `efd::MessageSubclassHandler<class WorldService, class efd::AssetLoadRespon
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `efd::MessageHandlerImpl<class WorldService, class efd::AssetLoadResponse>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `efd::MessageHandlerImpl<class`<br>`WorldService, class efd::`<br>`AssetLoadResponse>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::BaseMessageHandler` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ffef40` · subobject +0x0 · 3 slots
@@ -1661,7 +1661,7 @@ RTTI `efd::MessageSubclassHandler<class WorldService, class egf::EntityChangeMes
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `efd::MessageHandlerImpl<class WorldService, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `efd::MessageHandlerImpl<class`<br>`WorldService, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::BaseMessageHandler` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ffeea0` · subobject +0x0 · 3 slots
@@ -1950,8 +1950,8 @@ RTTI `efd::MessageWrapperSubclassHandler<class CEffectService, class egf::Entity
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `efd::MessageSubclassHandler<class CEffectService, class egf::EntityChangeMessage, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `efd::MessageHandlerImpl<class CEffectService, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `efd::MessageSubclassHandler<class`<br>`CEffectService, class egf::`<br>`EntityChangeMessage, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `efd::MessageHandlerImpl<class`<br>`CEffectService, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::BaseMessageHandler` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ebba90` · subobject +0x0 · 3 slots
@@ -1974,8 +1974,8 @@ RTTI `efd::MessageWrapperSubclassHandler<class CEffectService, class egf::Entity
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `efd::MessageSubclassHandler<class CEffectService, class egf::EntityChangeMessage, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `efd::MessageHandlerImpl<class CEffectService, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `efd::MessageSubclassHandler<class`<br>`CEffectService, class egf::`<br>`EntityChangeMessage, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `efd::MessageHandlerImpl<class`<br>`CEffectService, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::BaseMessageHandler` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ebbab0` · subobject +0x0 · 3 slots
@@ -1998,8 +1998,8 @@ RTTI `efd::MessageWrapperSubclassHandler<class CEffectService, class egf::Entity
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `efd::MessageSubclassHandler<class CEffectService, class egf::EntityChangeMessage, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `efd::MessageHandlerImpl<class CEffectService, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `efd::MessageSubclassHandler<class`<br>`CEffectService, class egf::`<br>`EntityChangeMessage, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `efd::MessageHandlerImpl<class`<br>`CEffectService, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::BaseMessageHandler` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ebbad0` · subobject +0x0 · 3 slots
@@ -2022,8 +2022,8 @@ RTTI `efd::MessageWrapperSubclassHandler<class CFunctionCubeService, class egf::
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `efd::MessageSubclassHandler<class CFunctionCubeService, class egf::EntityChangeMessage, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `efd::MessageHandlerImpl<class CFunctionCubeService, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `efd::MessageSubclassHandler<class`<br>`CFunctionCubeService, class egf::`<br>`EntityChangeMessage, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `efd::MessageHandlerImpl<class`<br>`CFunctionCubeService, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::BaseMessageHandler` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ec59a0` · subobject +0x0 · 3 slots
@@ -2046,8 +2046,8 @@ RTTI `efd::MessageWrapperSubclassHandler<class CItemService, class ecrPhysX::Phy
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `efd::MessageSubclassHandler<class CItemService, class ecrPhysX::PhysXPropMessage, class ecrPhysX::PhysXPropMessage>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `efd::MessageHandlerImpl<class CItemService, class ecrPhysX::PhysXPropMessage>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `efd::MessageSubclassHandler<class`<br>`CItemService, class ecrPhysX::`<br>`PhysXPropMessage, class ecrPhysX::`<br>`PhysXPropMessage>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `efd::MessageHandlerImpl<class`<br>`CItemService, class ecrPhysX::`<br>`PhysXPropMessage>` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::BaseMessageHandler` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f10c60` · subobject +0x0 · 3 slots
@@ -2070,8 +2070,8 @@ RTTI `efd::MessageWrapperSubclassHandler<class CTriggerService, class egf::Entit
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `efd::MessageSubclassHandler<class CTriggerService, class egf::EntityChangeMessage, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `efd::MessageHandlerImpl<class CTriggerService, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `efd::MessageSubclassHandler<class`<br>`CTriggerService, class egf::`<br>`EntityChangeMessage, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `efd::MessageHandlerImpl<class`<br>`CTriggerService, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::BaseMessageHandler` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f88938` · subobject +0x0 · 3 slots
@@ -2094,8 +2094,8 @@ RTTI `efd::MessageWrapperSubclassHandler<class CTriggerService, class egf::Entit
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `efd::MessageSubclassHandler<class CTriggerService, class egf::EntityChangeMessage, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `efd::MessageHandlerImpl<class CTriggerService, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `efd::MessageSubclassHandler<class`<br>`CTriggerService, class egf::`<br>`EntityChangeMessage, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `efd::MessageHandlerImpl<class`<br>`CTriggerService, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::BaseMessageHandler` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f88958` · subobject +0x0 · 3 slots
@@ -2118,8 +2118,8 @@ RTTI `efd::MessageWrapperSubclassHandler<class CubeMapInformationService, class 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `efd::MessageSubclassHandler<class CubeMapInformationService, class egf::EntityChangeMessage, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `efd::MessageHandlerImpl<class CubeMapInformationService, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `efd::MessageSubclassHandler<class`<br>`CubeMapInformationService, class`<br>`egf::EntityChangeMessage, class`<br>`egf::EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `efd::MessageHandlerImpl<class`<br>`CubeMapInformationService, class`<br>`egf::EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::BaseMessageHandler` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142eb3a80` · subobject +0x0 · 3 slots
@@ -2142,8 +2142,8 @@ RTTI `efd::MessageWrapperSubclassHandler<class EntityWorldManager, class egf::En
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `efd::MessageSubclassHandler<class EntityWorldManager, class egf::EntityChangeMessage, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `efd::MessageHandlerImpl<class EntityWorldManager, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `efd::MessageSubclassHandler<class`<br>`EntityWorldManager, class egf::`<br>`EntityChangeMessage, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `efd::MessageHandlerImpl<class`<br>`EntityWorldManager, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::BaseMessageHandler` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ebe230` · subobject +0x0 · 3 slots
@@ -2166,8 +2166,8 @@ RTTI `efd::MessageWrapperSubclassHandler<class EntityWorldManager, class egf::En
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `efd::MessageSubclassHandler<class EntityWorldManager, class egf::EntityChangeMessage, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `efd::MessageHandlerImpl<class EntityWorldManager, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `efd::MessageSubclassHandler<class`<br>`EntityWorldManager, class egf::`<br>`EntityChangeMessage, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `efd::MessageHandlerImpl<class`<br>`EntityWorldManager, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::BaseMessageHandler` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ebe250` · subobject +0x0 · 3 slots
@@ -2190,8 +2190,8 @@ RTTI `efd::MessageWrapperSubclassHandler<class HardwareInstancingService, class 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `efd::MessageSubclassHandler<class HardwareInstancingService, class egf::EntityChangeMessage, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `efd::MessageHandlerImpl<class HardwareInstancingService, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `efd::MessageSubclassHandler<class`<br>`HardwareInstancingService, class`<br>`egf::EntityChangeMessage, class`<br>`egf::EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `efd::MessageHandlerImpl<class`<br>`HardwareInstancingService, class`<br>`egf::EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::BaseMessageHandler` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f0c320` · subobject +0x0 · 3 slots
@@ -2214,8 +2214,8 @@ RTTI `efd::MessageWrapperSubclassHandler<class HardwareInstancingService, class 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `efd::MessageSubclassHandler<class HardwareInstancingService, class egf::EntityChangeMessage, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `efd::MessageHandlerImpl<class HardwareInstancingService, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `efd::MessageSubclassHandler<class`<br>`HardwareInstancingService, class`<br>`egf::EntityChangeMessage, class`<br>`egf::EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `efd::MessageHandlerImpl<class`<br>`HardwareInstancingService, class`<br>`egf::EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::BaseMessageHandler` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f0c300` · subobject +0x0 · 3 slots
@@ -2238,8 +2238,8 @@ RTTI `efd::MessageWrapperSubclassHandler<class MS2LightService, class egf::Entit
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `efd::MessageSubclassHandler<class MS2LightService, class egf::EntityChangeMessage, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `efd::MessageHandlerImpl<class MS2LightService, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `efd::MessageSubclassHandler<class`<br>`MS2LightService, class egf::`<br>`EntityChangeMessage, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `efd::MessageHandlerImpl<class`<br>`MS2LightService, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::BaseMessageHandler` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f21590` · subobject +0x0 · 3 slots
@@ -2262,8 +2262,8 @@ RTTI `efd::MessageWrapperSubclassHandler<class MS2LightService, class egf::Entit
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `efd::MessageSubclassHandler<class MS2LightService, class egf::EntityChangeMessage, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `efd::MessageHandlerImpl<class MS2LightService, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `efd::MessageSubclassHandler<class`<br>`MS2LightService, class egf::`<br>`EntityChangeMessage, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `efd::MessageHandlerImpl<class`<br>`MS2LightService, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::BaseMessageHandler` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f215b0` · subobject +0x0 · 3 slots
@@ -2286,8 +2286,8 @@ RTTI `efd::MessageWrapperSubclassHandler<class PostProcessingService, class egf:
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `efd::MessageSubclassHandler<class PostProcessingService, class egf::EntityChangeMessage, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `efd::MessageHandlerImpl<class PostProcessingService, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `efd::MessageSubclassHandler<class`<br>`PostProcessingService, class egf::`<br>`EntityChangeMessage, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `efd::MessageHandlerImpl<class`<br>`PostProcessingService, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::BaseMessageHandler` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f52328` · subobject +0x0 · 3 slots
@@ -2310,8 +2310,8 @@ RTTI `efd::MessageWrapperSubclassHandler<class PostProcessingService, class egf:
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `efd::MessageSubclassHandler<class PostProcessingService, class egf::EntityChangeMessage, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `efd::MessageHandlerImpl<class PostProcessingService, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `efd::MessageSubclassHandler<class`<br>`PostProcessingService, class egf::`<br>`EntityChangeMessage, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `efd::MessageHandlerImpl<class`<br>`PostProcessingService, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::BaseMessageHandler` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f522e8` · subobject +0x0 · 3 slots
@@ -2334,8 +2334,8 @@ RTTI `efd::MessageWrapperSubclassHandler<class PostProcessingService, class egf:
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `efd::MessageSubclassHandler<class PostProcessingService, class egf::EntityChangeMessage, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `efd::MessageHandlerImpl<class PostProcessingService, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `efd::MessageSubclassHandler<class`<br>`PostProcessingService, class egf::`<br>`EntityChangeMessage, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `efd::MessageHandlerImpl<class`<br>`PostProcessingService, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::BaseMessageHandler` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f52308` · subobject +0x0 · 3 slots
@@ -2358,8 +2358,8 @@ RTTI `efd::MessageWrapperSubclassHandler<class WorldService, class ecrPhysX::Phy
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `efd::MessageSubclassHandler<class WorldService, class ecrPhysX::PhysXPropMessage, class ecrPhysX::PhysXPropMessage>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `efd::MessageHandlerImpl<class WorldService, class ecrPhysX::PhysXPropMessage>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `efd::MessageSubclassHandler<class`<br>`WorldService, class ecrPhysX::`<br>`PhysXPropMessage, class ecrPhysX::`<br>`PhysXPropMessage>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `efd::MessageHandlerImpl<class`<br>`WorldService, class ecrPhysX::`<br>`PhysXPropMessage>` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::BaseMessageHandler` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ffee60` · subobject +0x0 · 3 slots
@@ -2382,8 +2382,8 @@ RTTI `efd::MessageWrapperSubclassHandler<class WorldService, class egf::EntityCh
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `efd::MessageSubclassHandler<class WorldService, class egf::EntityChangeMessage, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `efd::MessageHandlerImpl<class WorldService, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `efd::MessageSubclassHandler<class`<br>`WorldService, class egf::`<br>`EntityChangeMessage, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `efd::MessageHandlerImpl<class`<br>`WorldService, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::BaseMessageHandler` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ffef00` · subobject +0x0 · 3 slots
@@ -2406,8 +2406,8 @@ RTTI `efd::MessageWrapperSubclassHandler<class WorldService, class egf::EntityCh
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `efd::MessageSubclassHandler<class WorldService, class egf::EntityChangeMessage, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `efd::MessageHandlerImpl<class WorldService, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `efd::MessageSubclassHandler<class`<br>`WorldService, class egf::`<br>`EntityChangeMessage, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `efd::MessageHandlerImpl<class`<br>`WorldService, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::BaseMessageHandler` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ffeec0` · subobject +0x0 · 3 slots
@@ -2430,8 +2430,8 @@ RTTI `efd::MessageWrapperSubclassHandler<class WorldService, class egf::EntityCh
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `efd::MessageSubclassHandler<class WorldService, class egf::EntityChangeMessage, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `efd::MessageHandlerImpl<class WorldService, class egf::EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `efd::MessageSubclassHandler<class`<br>`WorldService, class egf::`<br>`EntityChangeMessage, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `efd::MessageHandlerImpl<class`<br>`WorldService, class egf::`<br>`EntityChangeMessage>` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::BaseMessageHandler` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ffeee0` · subobject +0x0 · 3 slots
@@ -2565,7 +2565,7 @@ RTTI `egf::BuiltinHelper::PropertyFetch_Native<class CPlaneReflectionSetting, bo
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper::PropertyFetch_ReadOnlyNative<class CPlaneReflectionSetting, bool, class CPlaneReflectionSetting, 36>` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyFetch_ReadOnlyNative<class`<br>`CPlaneReflectionSetting, bool,`<br>`class CPlaneReflectionSetting, 36>` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `egf::BuiltinHelper::PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
@@ -2605,7 +2605,7 @@ RTTI `egf::BuiltinHelper::PropertyFetch_Native<class CPlaneReflectionSetting, cl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper::PropertyFetch_ReadOnlyNative<class CPlaneReflectionSetting, class efd::Point3, class CPlaneReflectionSetting, 40>` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyFetch_ReadOnlyNative<class`<br>`CPlaneReflectionSetting, class`<br>`efd::Point3, class`<br>`CPlaneReflectionSetting, 40>` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `egf::BuiltinHelper::PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
@@ -2645,7 +2645,7 @@ RTTI `egf::BuiltinHelper::PropertyFetch_Native<class CPlaneReflectionSetting, cl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper::PropertyFetch_ReadOnlyNative<class CPlaneReflectionSetting, class efd::Point3, class CPlaneReflectionSetting, 52>` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyFetch_ReadOnlyNative<class`<br>`CPlaneReflectionSetting, class`<br>`efd::Point3, class`<br>`CPlaneReflectionSetting, 52>` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `egf::BuiltinHelper::PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
@@ -2685,7 +2685,7 @@ RTTI `egf::BuiltinHelper::PropertyFetch_Native<class PostProcessSetting, float, 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper::PropertyFetch_ReadOnlyNative<class PostProcessSetting, float, class PostProcessSetting, 36>` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyFetch_ReadOnlyNative<class`<br>`PostProcessSetting, float, class`<br>`PostProcessSetting, 36>` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `egf::BuiltinHelper::PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
@@ -2725,7 +2725,7 @@ RTTI `egf::BuiltinHelper::PropertyFetch_Native<class PostProcessSetting, float, 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper::PropertyFetch_ReadOnlyNative<class PostProcessSetting, float, class PostProcessSetting, 40>` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyFetch_ReadOnlyNative<class`<br>`PostProcessSetting, float, class`<br>`PostProcessSetting, 40>` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `egf::BuiltinHelper::PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
@@ -2765,7 +2765,7 @@ RTTI `egf::BuiltinHelper::PropertyFetch_Native<class PostProcessSetting, float, 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper::PropertyFetch_ReadOnlyNative<class PostProcessSetting, float, class PostProcessSetting, 44>` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyFetch_ReadOnlyNative<class`<br>`PostProcessSetting, float, class`<br>`PostProcessSetting, 44>` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `egf::BuiltinHelper::PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
@@ -2805,7 +2805,7 @@ RTTI `egf::BuiltinHelper::PropertyFetch_Native<class PostProcessSetting, float, 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper::PropertyFetch_ReadOnlyNative<class PostProcessSetting, float, class PostProcessSetting, 48>` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyFetch_ReadOnlyNative<class`<br>`PostProcessSetting, float, class`<br>`PostProcessSetting, 48>` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `egf::BuiltinHelper::PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
@@ -2845,7 +2845,7 @@ RTTI `egf::BuiltinHelper::PropertyFetch_Native<class PostProcessSetting, float, 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper::PropertyFetch_ReadOnlyNative<class PostProcessSetting, float, class PostProcessSetting, 52>` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyFetch_ReadOnlyNative<class`<br>`PostProcessSetting, float, class`<br>`PostProcessSetting, 52>` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `egf::BuiltinHelper::PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
@@ -2885,7 +2885,7 @@ RTTI `egf::BuiltinHelper::PropertyFetch_Native<class PostProcessSetting, float, 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper::PropertyFetch_ReadOnlyNative<class PostProcessSetting, float, class PostProcessSetting, 56>` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyFetch_ReadOnlyNative<class`<br>`PostProcessSetting, float, class`<br>`PostProcessSetting, 56>` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `egf::BuiltinHelper::PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
@@ -2925,7 +2925,7 @@ RTTI `egf::BuiltinHelper::PropertyFetch_Native<class PostProcessSetting, float, 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper::PropertyFetch_ReadOnlyNative<class PostProcessSetting, float, class PostProcessSetting, 60>` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyFetch_ReadOnlyNative<class`<br>`PostProcessSetting, float, class`<br>`PostProcessSetting, 60>` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `egf::BuiltinHelper::PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
@@ -2965,7 +2965,7 @@ RTTI `egf::BuiltinHelper::PropertyFetch_Native<class PostProcessSetting, float, 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper::PropertyFetch_ReadOnlyNative<class PostProcessSetting, float, class PostProcessSetting, 64>` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyFetch_ReadOnlyNative<class`<br>`PostProcessSetting, float, class`<br>`PostProcessSetting, 64>` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `egf::BuiltinHelper::PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
@@ -3005,7 +3005,7 @@ RTTI `egf::BuiltinHelper::PropertyFetch_Native<class PostProcessSetting, float, 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper::PropertyFetch_ReadOnlyNative<class PostProcessSetting, float, class PostProcessSetting, 68>` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyFetch_ReadOnlyNative<class`<br>`PostProcessSetting, float, class`<br>`PostProcessSetting, 68>` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `egf::BuiltinHelper::PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
@@ -3045,7 +3045,7 @@ RTTI `egf::BuiltinHelper::PropertyFetch_Native<class PostProcessSetting, float, 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper::PropertyFetch_ReadOnlyNative<class PostProcessSetting, float, class PostProcessSetting, 72>` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyFetch_ReadOnlyNative<class`<br>`PostProcessSetting, float, class`<br>`PostProcessSetting, 72>` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `egf::BuiltinHelper::PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
@@ -3085,7 +3085,7 @@ RTTI `egf::BuiltinHelper::PropertyFetch_Native<class PostProcessSetting, float, 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper::PropertyFetch_ReadOnlyNative<class PostProcessSetting, float, class PostProcessSetting, 76>` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyFetch_ReadOnlyNative<class`<br>`PostProcessSetting, float, class`<br>`PostProcessSetting, 76>` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `egf::BuiltinHelper::PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
@@ -3125,7 +3125,7 @@ RTTI `egf::BuiltinHelper::PropertyFetch_Native<class PostProcessSetting, float, 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper::PropertyFetch_ReadOnlyNative<class PostProcessSetting, float, class PostProcessSetting, 80>` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyFetch_ReadOnlyNative<class`<br>`PostProcessSetting, float, class`<br>`PostProcessSetting, 80>` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `egf::BuiltinHelper::PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
@@ -3165,7 +3165,7 @@ RTTI `egf::BuiltinHelper::PropertyFetch_Native<class PostProcessSetting, float, 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper::PropertyFetch_ReadOnlyNative<class PostProcessSetting, float, class PostProcessSetting, 84>` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyFetch_ReadOnlyNative<class`<br>`PostProcessSetting, float, class`<br>`PostProcessSetting, 84>` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `egf::BuiltinHelper::PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
@@ -3205,7 +3205,7 @@ RTTI `egf::BuiltinHelper::PropertyFetch_Native<class PostProcessSetting, float, 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper::PropertyFetch_ReadOnlyNative<class PostProcessSetting, float, class PostProcessSetting, 88>` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyFetch_ReadOnlyNative<class`<br>`PostProcessSetting, float, class`<br>`PostProcessSetting, 88>` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `egf::BuiltinHelper::PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
@@ -4294,7 +4294,7 @@ RTTI `GFxArrayAdapter` · TD `0x143aa06c8` · 1 RTTI vftables, 2 slots · flags:
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Scaleform::GFx::Value::ObjectInterface::ArrVisitor` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Scaleform::GFx::Value::`<br>`ObjectInterface::ArrVisitor` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x1431178e8` · subobject +0x0 · 2 slots
 
@@ -4315,7 +4315,7 @@ RTTI `GFxObjectAdapter` · TD `0x143aa06f0` · 1 RTTI vftables, 3 slots · flags
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Scaleform::GFx::Value::ObjectInterface::ObjVisitor` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Scaleform::GFx::Value::`<br>`ObjectInterface::ObjVisitor` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x1431178c8` · subobject +0x0 · 3 slots
 
@@ -4324,7 +4324,7 @@ COL `0x1432d13c0` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x1422f22c0` | `GFxObjectAdapter::~GFxObjectAdapter` | - |
-| 1 | `0x1422f2430` | `Scaleform::GFx::Value::ObjectInterface::ObjVisitor::IncludeAS3PublicMembers` | - |
+| 1 | `0x1422f2430` | `Scaleform::GFx::Value::ObjectInterface::ObjVisitor::`<br>`IncludeAS3PublicMembers` | - |
 | 2 | `0x1422f13b0` | `GFxObjectAdapter::Visit` | - |
 
 ## GFxRenderer
@@ -4966,8 +4966,8 @@ RTTI `NiGFxExternalInterfaceDelegate<class GFxMovie>` · TD `0x143a9fd00` · 1 R
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `Scaleform::GFx::ExternalInterface` | 0 | -1 | 0 | 5 | 64 | - |
 | 2 | `Scaleform::GFx::State` | 0 | -1 | 0 | 4 | 64 | - |
-| 3 | `Scaleform::RefCountBase<class Scaleform::GFx::State, 2>` | 0 | -1 | 0 | 3 | 64 | - |
-| 4 | `Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
+| 3 | `Scaleform::RefCountBase<class`<br>`Scaleform::GFx::State, 2>` | 0 | -1 | 0 | 3 | 64 | - |
+| 4 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
 | 5 | `Scaleform::RefCountImpl` | 0 | -1 | 0 | 1 | 64 | - |
 | 6 | `Scaleform::RefCountImplCore` | 0 | -1 | 0 | 0 | 64 | - |
 

@@ -26,9 +26,9 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `locale` | `CStringW` | `strLocale` |  |  | `LoadCharacterAbility` 0x1401dfd40 | 187 |
-| `id` | `int` | `m_nId` |  |  | `LoadCharacterAbility` 0x1401dfd40 | 192 |
-| `categoryID` | `int` | `m_nCategoryId` |  |  | `LoadCharacterAbility` 0x1401dfd40 | 193 |
-| `requireLevel` | `unsigned short` | `m_nRequireLevel` |  |  | `LoadCharacterAbility` 0x1401dfd40 | 194 |
-| `additionalEffectID` | `unsigned int` | `m_nAdditionalEffectId` |  |  | `LoadCharacterAbility` 0x1401dfd40 | 195 |
-| `additionalEffectLevel` | `unsigned short` | `m_nAdditionalEffectLevel` |  |  | `LoadCharacterAbility` 0x1401dfd40 | 196 |
+| `locale` | `CStringW` | `strLocale` |  |  | `LoadCharacterAbility`<br>0x1401dfd40 | 187 |
+| `id` | `int` | `m_nId` |  |  | `LoadCharacterAbility`<br>0x1401dfd40 | 192 |
+| `categoryID` | `int` | `m_nCategoryId` |  |  | `LoadCharacterAbility`<br>0x1401dfd40 | 193 |
+| `requireLevel` | `unsigned short` | `m_nRequireLevel` |  |  | `LoadCharacterAbility`<br>0x1401dfd40 | 194 |
+| `additionalEffectID` | `unsigned int` | `m_nAdditionalEffectId` |  |  | `LoadCharacterAbility`<br>0x1401dfd40 | 195 |
+| `additionalEffectLevel` | `unsigned short` | `m_nAdditionalEffectLevel` |  |  | `LoadCharacterAbility`<br>0x1401dfd40 | 196 |

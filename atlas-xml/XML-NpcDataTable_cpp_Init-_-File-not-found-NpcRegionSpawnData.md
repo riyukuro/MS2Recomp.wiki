@@ -20,9 +20,9 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `feature` | `CStringW` | `strFeature` |  |  | `LoadRegionSpawn` 0x1406ce6d0 | 1269 |
-| `locale` | `CString` | `strLocale` |  |  | `LoadRegionSpawn` 0x1406ce6d0 | 1270 |
-| `maxSpawnCount` | `int` | `m_nMaxSpawnCount` |  |  | `LoadRegionSpawn` 0x1406ce6d0 | 1285 |
-| `groupSpawnCount` | `int` | `m_nGroupSpawnCount` |  |  | `LoadRegionSpawn` 0x1406ce6d0 | 1286 |
-| `rareDegree` | `int` | `m_nRareDegree` |  |  | `LoadRegionSpawn` 0x1406ce6d0 | 1287 |
-| `difficulty` | `int` | `m_nDifficulty` |  |  | `LoadRegionSpawn` 0x1406ce6d0 | 1288 |
+| `feature` | `CStringW` | `strFeature` |  |  | `LoadRegionSpawn`<br>0x1406ce6d0 | 1269 |
+| `locale` | `CString` | `strLocale` |  |  | `LoadRegionSpawn`<br>0x1406ce6d0 | 1270 |
+| `maxSpawnCount` | `int` | `m_nMaxSpawnCount` |  |  | `LoadRegionSpawn`<br>0x1406ce6d0 | 1285 |
+| `groupSpawnCount` | `int` | `m_nGroupSpawnCount` |  |  | `LoadRegionSpawn`<br>0x1406ce6d0 | 1286 |
+| `rareDegree` | `int` | `m_nRareDegree` |  |  | `LoadRegionSpawn`<br>0x1406ce6d0 | 1287 |
+| `difficulty` | `int` | `m_nDifficulty` |  |  | `LoadRegionSpawn`<br>0x1406ce6d0 | 1288 |

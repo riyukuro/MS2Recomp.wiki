@@ -59,7 +59,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 | `useNavi` | `bool` | `m_flag` |  |  | `Load` 0x1407495d0 | 1295 |
 | `usePostbox` | `bool` | `m_33` |  |  | `Load` 0x1407495d0 | 1298 |
 | `useReEntryHiddenMap` | `bool` | `m_34` |  |  | `Load` 0x1407495d0 | 1299 |
-| `property` | `ATL::CAtlArray<CString>` | `arrProperty` |  |  | `Load` 0x1407495d0 | 1301 |
+| `property` | `ATL::CAtlArray<`<br>`CString>` | `arrProperty` |  |  | `Load` 0x1407495d0 | 1301 |
 | `usePeriod` | `CString` | `strPeriod` |  |  | `Load` 0x1407495d0 | 1309 |
 
 ## Element `complete`
@@ -149,8 +149,8 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `acceptSoundKey` | `float` | `m_2d0.m_accept` |  |  | `Load` 0x1407495d0 | 1320 |
-| `completeSoundKey` | `DungeonRewardPtr<UIDungeonSearchUnitedReward>` | `m_2d0.m_reward` |  |  | `Load` 0x1407495d0 | 1321 |
+| `acceptSoundKey` | `float` | `m_2d0.m_accept` |  |  | `Load`<br>0x1407495d0 | 1320 |
+| `completeSoundKey` | `DungeonRewardPtr<`<br>`UIDungeonSearchUnitedReward>` | `m_2d0.m_reward` |  |  | `Load`<br>0x1407495d0 | 1321 |
 
 ## Element `progressMap`
 
@@ -175,36 +175,36 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `level` | `unsigned short` | `m_require.m_level` |  |  | `Load` 0x1407495d0 | 1326 |
-| `maxLevel` | `unsigned short` | `m_require.m_maxLevel` |  |  | `Load` 0x1407495d0 | 1327 |
-| `achievement` | `unsigned` | `m_require.m_achievement` |  |  | `Load` 0x1407495d0 | 1328 |
-| `achievementGrade` | `int` | `m_require.m_achievementGrade` |  |  | `Load` 0x1407495d0 | 1329 |
-| `gearScore` | `unsigned` | `m_require.m_gearScore` |  |  | `Load` 0x1407495d0 | 1330 |
-| `guildNpcLevel` | `unsigned short` | `m_require.m_guildNpcLevel` |  |  | `Load` 0x1407495d0 | 1331 |
-| `dungeon` | `ATL::CRBMap<unsigned, MS2Ptr<RewardPreviewInfo> >` | `m_require.m_dungeon` |  |  | `Load` 0x1407495d0 | 1332 |
-| `unrequireDungeon` | `unsigned` | `m_require.m_unrequireDungeon` |  |  | `Load` 0x1407495d0 | 1333 |
-| `enterDungeon` | `MS2Ptr<ASButton>` | `m_require.m_enterDungeon` |  |  | `Load` 0x1407495d0 | 1334 |
-| `fameGrade` | `int` | `m_require.m_fameGrade` |  |  | `Load` 0x1407495d0 | 1336 |
-| `masteryType` | `Unk_InteractMasteryType` | `m_require.m_masteryType` |  | `Unk_InteractMasteryType` (Unk_InteractMasteryType_None=0) | `Load` 0x1407495d0 | 1337 |
-| `masteryGrade` | `int` | `m_require.m_masteryGrade` |  |  | `Load` 0x1407495d0 | 1338 |
-| `dungeonBeginner` | `ATL::CAtlArray<unsigned>` | `m_require.m_dungeonBeginner` |  |  | `Load` 0x1407495d0 | 1339 |
-| `mentor` | `int` | `m_require.m_mentor` |  |  | `Load` 0x1407495d0 | 1340 |
-| `mentee` | `int` | `m_require.m_mentee` |  |  | `Load` 0x1407495d0 | 1341 |
-| `vip` | `int` | `m_require.m_vip` |  |  | `Load` 0x1407495d0 | 1342 |
-| `equipment` | `MS2Ptr<CItem>` | `m_require.m_equipment` |  |  | `Load` 0x1407495d0 | 1343 |
-| `subJob` | `ATL::CAtlArray<int>` | `m_require.m_subJob` |  |  | `Load` 0x1407495d0 | 1344 |
-| `progressQuest` | `ATL::CAtlArray<unsigned>` | `m_require.m_progressQuest` |  |  | `Load` 0x1407495d0 | 1345 |
-| `unreqAchievement` | `CString` | `strUnreqAchievement` | `(empty)` |  | `Load` 0x1407495d0 | 1346 |
-| `quest` | `CString` | `strQuest` | `(empty)` |  | `Load` 0x1407495d0 | 1347 |
-| `job` | `CString` | `strJob` | `(empty)` |  | `Load` 0x1407495d0 | 1348 |
-| `unrequire` | `CString` | `strUnrequire` | `(empty)` |  | `Load` 0x1407495d0 | 1349 |
-| `selectableQuest` | `CString` | `strSelectableQuest` | `(empty)` |  | `Load` 0x1407495d0 | 1350 |
-| `unrequireGroup` | `CString` | `strUnrequireGroup` | `(empty)` |  | `Load` 0x1407495d0 | 1351 |
-| `guildLevel` | `CString` | `strGuildLevel` | `(empty)` |  | `Load` 0x1407495d0 | 1352 |
-| `startTime` | `CString` | `strStartTime` |  |  | `Load` 0x1407495d0 | 1369 |
-| `endTime` | `CString` | `strEndTime` |  |  | `Load` 0x1407495d0 | 1370 |
-| `dayOfWeek` | `CString` | `strDayOfWeek` | `(empty)` |  | `Load` 0x1407495d0 | 1371 |
-| `groupID` | `int` | `nGroupId` |  |  | `Load` 0x1407495d0 | 1374 |
+| `level` | `unsigned`<br>`short` | `m_require.m_level` |  |  | `Load`<br>0x1407495d0 | 1326 |
+| `maxLevel` | `unsigned`<br>`short` | `m_require.m_maxLevel` |  |  | `Load`<br>0x1407495d0 | 1327 |
+| `achievement` | `unsigned` | `m_require.m_achievement` |  |  | `Load`<br>0x1407495d0 | 1328 |
+| `achievementGrade` | `int` | `m_require.m_achievementGrade` |  |  | `Load`<br>0x1407495d0 | 1329 |
+| `gearScore` | `unsigned` | `m_require.m_gearScore` |  |  | `Load`<br>0x1407495d0 | 1330 |
+| `guildNpcLevel` | `unsigned`<br>`short` | `m_require.m_guildNpcLevel` |  |  | `Load`<br>0x1407495d0 | 1331 |
+| `dungeon` | `ATL::CRBMap<`<br>`unsigned,`<br>`MS2Ptr<`<br>`RewardPreviewInfo>`<br>`>` | `m_require.m_dungeon` |  |  | `Load`<br>0x1407495d0 | 1332 |
+| `unrequireDungeon` | `unsigned` | `m_require.m_unrequireDungeon` |  |  | `Load`<br>0x1407495d0 | 1333 |
+| `enterDungeon` | `MS2Ptr<`<br>`ASButton>` | `m_require.m_enterDungeon` |  |  | `Load`<br>0x1407495d0 | 1334 |
+| `fameGrade` | `int` | `m_require.m_fameGrade` |  |  | `Load`<br>0x1407495d0 | 1336 |
+| `masteryType` | `Unk_InteractMasteryType` | `m_require.m_masteryType` |  | `Unk_InteractMasteryType`<br>(Unk_InteractMasteryType_None=0) | `Load`<br>0x1407495d0 | 1337 |
+| `masteryGrade` | `int` | `m_require.m_masteryGrade` |  |  | `Load`<br>0x1407495d0 | 1338 |
+| `dungeonBeginner` | `ATL::`<br>`CAtlArray<`<br>`unsigned>` | `m_require.m_dungeonBeginner` |  |  | `Load`<br>0x1407495d0 | 1339 |
+| `mentor` | `int` | `m_require.m_mentor` |  |  | `Load`<br>0x1407495d0 | 1340 |
+| `mentee` | `int` | `m_require.m_mentee` |  |  | `Load`<br>0x1407495d0 | 1341 |
+| `vip` | `int` | `m_require.m_vip` |  |  | `Load`<br>0x1407495d0 | 1342 |
+| `equipment` | `MS2Ptr<CItem>` | `m_require.m_equipment` |  |  | `Load`<br>0x1407495d0 | 1343 |
+| `subJob` | `ATL::`<br>`CAtlArray<`<br>`int>` | `m_require.m_subJob` |  |  | `Load`<br>0x1407495d0 | 1344 |
+| `progressQuest` | `ATL::`<br>`CAtlArray<`<br>`unsigned>` | `m_require.m_progressQuest` |  |  | `Load`<br>0x1407495d0 | 1345 |
+| `unreqAchievement` | `CString` | `strUnreqAchievement` | `(empty)` |  | `Load`<br>0x1407495d0 | 1346 |
+| `quest` | `CString` | `strQuest` | `(empty)` |  | `Load`<br>0x1407495d0 | 1347 |
+| `job` | `CString` | `strJob` | `(empty)` |  | `Load`<br>0x1407495d0 | 1348 |
+| `unrequire` | `CString` | `strUnrequire` | `(empty)` |  | `Load`<br>0x1407495d0 | 1349 |
+| `selectableQuest` | `CString` | `strSelectableQuest` | `(empty)` |  | `Load`<br>0x1407495d0 | 1350 |
+| `unrequireGroup` | `CString` | `strUnrequireGroup` | `(empty)` |  | `Load`<br>0x1407495d0 | 1351 |
+| `guildLevel` | `CString` | `strGuildLevel` | `(empty)` |  | `Load`<br>0x1407495d0 | 1352 |
+| `startTime` | `CString` | `strStartTime` |  |  | `Load`<br>0x1407495d0 | 1369 |
+| `endTime` | `CString` | `strEndTime` |  |  | `Load`<br>0x1407495d0 | 1370 |
+| `dayOfWeek` | `CString` | `strDayOfWeek` | `(empty)` |  | `Load`<br>0x1407495d0 | 1371 |
+| `groupID` | `int` | `nGroupId` |  |  | `Load`<br>0x1407495d0 | 1374 |
 
 ## Element `start`
 

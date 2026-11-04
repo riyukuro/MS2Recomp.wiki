@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `stringSkillDescription.xml` |
 | Source unit | `src/ms2/client/ms2/stringtable.cpp` |
-| Loader | `Load` (0x141810f70) in `src/ms2/client/ms2/stringtable.cpp`; `GetSkillDescription` (0x141811e50) in `src/ms2/client/ms2/stringtable.cpp` |
+| Loader | `Load` (0x141810f70) in `src/ms2/client/ms2/stringtable.cpp`; `GetSkillDescription`<br>(0x141811e50) in `src/ms2/client/ms2/stringtable.cpp` |
 | Category | client |
 | Attributes | 16 (0 partial) |
 

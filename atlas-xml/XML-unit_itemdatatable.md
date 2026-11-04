@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `(path passed in)` |
 | Source unit | `src/ms2/commonfiles/itemdatatable.cpp` |
-| Loader | no single loader; readers: `LoadModelFile` (0x14055f970), `LoadItemFile` (0x140558060) |
+| Loader | no single loader; readers: `LoadModelFile` (0x14055f970), `LoadItemFile`<br>(0x140558060) |
 | Category | common |
 | Attributes | 2 (0 partial) |
 

@@ -14,10 +14,10 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `width` | `int` | `nWidth` |  |  | `vfunc_54` 0x141a09af0 | 729 |
-| `height` | `int` | `nHeight` |  |  | `vfunc_54` 0x141a09af0 | 730 |
-| `offsetX` | `float` | `m_fOffsetX` |  |  | `vfunc_54` 0x141a09af0 | 731 |
-| `offsetY` | `float` | `m_fOffsetY` |  |  | `vfunc_54` 0x141a09af0 | 732 |
-| `alignType` | `int` | `m_nAlignType` |  |  | `vfunc_54` 0x141a09af0 | 733 |
-| `tabSelectedIndex` | `int` | `m_nTabSelectedIndex` |  |  | `vfunc_54` 0x141a09af0 | 734 |
-| `targetSelectedIndex` | `int` | `m_nTargetSelectedIndex` |  |  | `vfunc_54` 0x141a09af0 | 735 |
+| `width` | `int` | `nWidth` |  |  | `vfunc_54`<br>0x141a09af0 | 729 |
+| `height` | `int` | `nHeight` |  |  | `vfunc_54`<br>0x141a09af0 | 730 |
+| `offsetX` | `float` | `m_fOffsetX` |  |  | `vfunc_54`<br>0x141a09af0 | 731 |
+| `offsetY` | `float` | `m_fOffsetY` |  |  | `vfunc_54`<br>0x141a09af0 | 732 |
+| `alignType` | `int` | `m_nAlignType` |  |  | `vfunc_54`<br>0x141a09af0 | 733 |
+| `tabSelectedIndex` | `int` | `m_nTabSelectedIndex` |  |  | `vfunc_54`<br>0x141a09af0 | 734 |
+| `targetSelectedIndex` | `int` | `m_nTargetSelectedIndex` |  |  | `vfunc_54`<br>0x141a09af0 | 735 |

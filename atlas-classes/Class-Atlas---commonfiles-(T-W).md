@@ -31,7 +31,7 @@ RTTI `TiXmlNode` · TD `0x143a53940` · 1 RTTI vftables, 17 slots · flags: offs
 | 0 | own | `~TiXmlNode` | - | `virtual ~TiXmlNode()` |
 | 1 | own | `Clone` | - | `virtual TiXmlNode* Clone() const = 0` |
 | 2 | own | `Accept` | - | `virtual bool Accept( TiXmlVisitor* visitor ) const = 0` |
-| 3 | own | `StreamIn` | - | `virtual void StreamIn( std::istream* in, TIXML_STRING* tag ) = 0` |
+| 3 | own | `StreamIn` | - | `virtual void StreamIn( std::istream* in, TIXML_STRING*`<br>`tag ) = 0` |
 
 ### Vftable `0x142d9bff8` · subobject +0x0 · 17 slots
 
@@ -99,10 +99,10 @@ RTTI `TiXmlText` · TD `0x143a66468` · 1 RTTI vftables, 17 slots · flags: offs
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `Print` | - | `virtual void Print( FILE* cfile, int depth ) const` |
-| 1 | own | `Parse` | - | `virtual const char* Parse( const char* p, TiXmlParsingData* data, TiXmlEncoding encoding )` |
+| 1 | own | `Parse` | - | `virtual const char* Parse( const char* p,`<br>`TiXmlParsingData* data, TiXmlEncoding encoding )` |
 | 2 | own | `Accept` | - | `virtual bool Accept( TiXmlVisitor* content ) const` |
 | 3 | own | `Clone` | - | `virtual TiXmlNode* Clone() const` |
-| 4 | own | `StreamIn` | - | `virtual void StreamIn( std::istream * in, TIXML_STRING * tag )` |
+| 4 | own | `StreamIn` | - | `virtual void StreamIn( std::istream * in, TIXML_STRING *`<br>`tag )` |
 
 ### Vftable `0x142d9c1c8` · subobject +0x0 · 17 slots
 
@@ -149,9 +149,9 @@ RTTI `TiXmlUnknown` · TD `0x143a66418` · 1 RTTI vftables, 17 slots · flags: n
 |---|---|---|---|---|
 | 0 | own | `Clone` | - | `virtual TiXmlNode* Clone() const` |
 | 1 | own | `Print` | - | `virtual void Print( FILE* cfile, int depth ) const` |
-| 2 | own | `Parse` | - | `virtual const char* Parse( const char* p, TiXmlParsingData* data, TiXmlEncoding encoding )` |
+| 2 | own | `Parse` | - | `virtual const char* Parse( const char* p,`<br>`TiXmlParsingData* data, TiXmlEncoding encoding )` |
 | 3 | own | `Accept` | - | `virtual bool Accept( TiXmlVisitor* content ) const` |
-| 4 | own | `StreamIn` | - | `virtual void StreamIn( std::istream * in, TIXML_STRING * tag )` |
+| 4 | own | `StreamIn` | - | `virtual void StreamIn( std::istream * in, TIXML_STRING *`<br>`tag )` |
 
 ### Vftable `0x142d9c258` · subobject +0x0 · 17 slots
 
@@ -294,24 +294,24 @@ RTTI `TreeWateringContext` · TD `0x143a59dd0` · 1 RTTI vftables, 1 slots · fl
 |---|---|---|---|
 | +0x18 | `int` | `m_nEventId` | key of the attend table rows |
 | - | `int` | `m_pad_1c` |  |
-| +0x20 | `ATL::CAtlMap<int, MS2Ptr<TreeWatering_TreeStep> >` | `m_steps` |  |
-| +0x68 | `ATL::CAtlArray<MS2Ptr<TreeWatering_EmotionDay> >` | `m_emotionDays` |  |
-| +0x88 | `int` | `m_nDailyLimit` | waterings a day (attend row 0x777) |
+| +0x20 | `ATL::CAtlMap<int, MS2Ptr<`<br>`TreeWatering_TreeStep> >` | `m_steps` |  |
+| +0x68 | `ATL::CAtlArray<MS2Ptr<`<br>`TreeWatering_EmotionDay> >` | `m_emotionDays` |  |
+| +0x88 | `int` | `m_nDailyLimit` | waterings a day (attend row<br>0x777) |
 | - | `int` | `m_8c` |  |
 | +0x90 | `int` | `m_90` | (a byte on the wire) |
 | - | `int` | `m_94` |  |
-| +0x98 | `int` | `m_nBonusLimit` | bonus waterings a day (attend row 0x778) |
+| +0x98 | `int` | `m_nBonusLimit` | bonus waterings a day (attend<br>row 0x778) |
 | - | `int` | `m_9c` |  |
 | +0xa0 | `int` | `m_a0` | (a byte on the wire) |
 | - | `int` | `m_a4` |  |
-| +0xa8 | `ATL::CAtlMap<int, MS2Ptr<TreeWatering_TreeResource> >` | `m_resources` |  |
+| +0xa8 | `ATL::CAtlMap<int, MS2Ptr<`<br>`TreeWatering_TreeResource> >` | `m_resources` |  |
 | - | `int` | `m_f0` |  |
 | - | `int` | `m_pad_f4` |  |
 | +0xf8 | `CString` | `m_strTreeName` | the tree's world entity name |
-| +0x100 | `int` | `m_nWaterItemId` | item id looked up in the inventory |
+| +0x100 | `int` | `m_nWaterItemId` | item id looked up in the<br>inventory |
 | - | `int` | `m_pad_104` |  |
-| +0x108 | `CString` | `m_strStateWater` | state data name of the water action |
-| +0x110 | `CString` | `m_strStateBonus` | state data name of the bonus action |
+| +0x108 | `CString` | `m_strStateWater` | state data name of the water<br>action |
+| +0x110 | `CString` | `m_strStateBonus` | state data name of the bonus<br>action |
 | +0x118 | `CString` | `m_str118` |  |
 
 ### Vftable `0x142d415f0` · subobject +0x0 · 1 slots
@@ -487,8 +487,8 @@ RTTI `CUGCCubeCategoryTable` · TD `0x143a666c0` · 3 RTTI vftables, 3 slots · 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `TSingleton<class UGCCubeCategoryTable>` | 0 | -1 | 0 | 0 | 64 | yes |
-| 2 | `CValidData<class UGCCubeCategoryTable>` | 8 | -1 | 0 | 0 | 77 | yes |
+| 1 | `TSingleton<class`<br>`UGCCubeCategoryTable>` | 0 | -1 | 0 | 0 | 64 | yes |
+| 2 | `CValidData<class`<br>`UGCCubeCategoryTable>` | 8 | -1 | 0 | 0 | 77 | yes |
 | 3 | `CCacheData` | 16 | -1 | 0 | 1 | 64 | yes |
 | 4 | `CPtred` | 16 | -1 | 0 | 0 | 64 | - |
 
@@ -947,8 +947,8 @@ flags: placeholder-name, size-unknown, offsets-incomplete
 | +0x28 | `MS2Ptr<CItemOption>` | `m_spSource` |  |
 | +0x38 | `MS2Ptr<CItemOption>` | `m_spResult` |  |
 | +0x48 | `int` | `m_nMode` | 0: keep the source's stats, 1: roll |
-| +0x4c | `int` | `m_nRoll` | 0: the result is a copy of the source |
-| +0x50 | `std::vector<std::pair<int, int> >` | `m_vLocked` | (special, stat) pairs kept from the source |
+| +0x4c | `int` | `m_nRoll` | 0: the result is a copy of the<br>source |
+| +0x50 | `std::vector<std::pair<int, int> >` | `m_vLocked` | (special, stat) pairs kept from the<br>source |
 | +0x68 | `Unk_ProbabilityLog` | `m_vLogs` |  |
 
 ## Unk_1406583d0
@@ -1035,13 +1035,13 @@ flags: placeholder-name, offsets-incomplete
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x00 | `int` | `m_nType` | (1 item, 2 title, 3 statpoint, 4 skillpoint, ...) |
+| +0x00 | `int` | `m_nType` | (1 item, 2 title, 3 statpoint, 4<br>skillpoint, ...) |
 | +0x04 | `unsigned` | `m_nCode` |  |
 | +0x08 | `unsigned` | `m_nValue` |  |
 | +0x0c | `int` | `m_nRank` | (1 by default) |
 | +0x10 | `long` | `m_nSubJob` | (1 by default) |
 | - | `int` | `m_pad_14` |  |
-| +0x18 | `ATL::CAtlMap<CStringA, CStringA, ATL::CStringElementTraitsI<CStringA> >` | `m_mapExtra` |  |
+| +0x18 | `ATL::CAtlMap<CStringA, CStringA,`<br>`ATL::CStringElementTraitsI<`<br>`CStringA> >` | `m_mapExtra` |  |
 
 ## Unk_AdbArray
 
@@ -1301,7 +1301,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | - | `char` | `m_pad_00[0x3050]` |  |
-| +0x3050 | `Unk_IdleChance m_slot0, m_slot1, m_slot2, m_slot3, m_slot4, m_slot5, m_slot6, m_slot7, m_slot8,` | `m_slot9` |  |
+| +0x3050 | `Unk_IdleChance m_slot0, m_slot1, m_slot2, m_slot3,`<br>`m_slot4, m_slot5, m_slot6, m_slot7, m_slot8,` | `m_slot9` |  |
 
 *Other unit-local views:* `src/ms2/client/ms2/uibanner.cpp:44`
 
@@ -1749,7 +1749,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 |---|---|---|---|---|
 | 0 | own | `~Unk_CacheListener` | - | `virtual ~Unk_CacheListener()` |
 | 1 | own | `Clone` | - | `virtual Unk_CacheListener* Clone() = 0` |
-| 2 | own | `OnChanged` | - | `virtual void OnChanged(CString strPath, FILETIME kTime) = 0` |
+| 2 | own | `OnChanged` | - | `virtual void OnChanged(CString strPath,`<br>`FILETIME kTime) = 0` |
 
 ## Unk_CacheListenerPtr
 
@@ -3015,7 +3015,7 @@ flags: placeholder-name, assumed-names, size-unknown, offsets-incomplete
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | - | `std::map<K, unsigned long>` | `m_0` | key -> the largest rate |
-| - | `std::map<K, std::map<unsigned long, unsigned long> >` | `m_10` | key -> event id -> rate |
+| - | `std::map<K, std::map<unsigned long, unsigned long>`<br>`>` | `m_10` | key -> event id -> rate |
 
 ## Unk_GEBoxPtr
 
@@ -4181,7 +4181,7 @@ flags: placeholder-name
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0x00 | `int` | `m_nPremiumId` |  |
-| +0x08 | `unsigned __int64` | `m_nUgcId` | (unsigned: the key text formats it as ULONG_LONG, 0x1409b0470) |
+| +0x08 | `unsigned __int64` | `m_nUgcId` | (unsigned: the key text formats it as ULONG_LONG,<br>0x1409b0470) |
 
 ## Unk_MinBytes
 
@@ -6555,7 +6555,7 @@ flags: placeholder-name, offsets-incomplete
 | +0xd4 | `Unk_UserProxyColor` | `m_d4` |  |
 | +0xe0 | `Unk_UserProxyLabel` | `m_e0[3]` |  |
 | +0x140 | `int` | `m_140[12]` |  |
-| +0x170 | `std::set<unsigned __int64>` | `m_170` | unsigned: erase(key) 0x1404bfb40 / find(key) 0x1404c0270 compare with less<unsigned __int64> 0x14044 |
+| +0x170 | `std::set<unsigned __int64>` | `m_170` | unsigned: erase(key) 0x1404bfb40 /<br>find(key) 0x1404c0270 compare with<br>less<unsigned __int64> 0x14044 |
 | +0x180 | `int` | `m_180` |  |
 | - | `bool` | `m_184` |  |
 | - | `__int64` | `m_188` |  |
@@ -6567,7 +6567,7 @@ flags: placeholder-name, offsets-incomplete
 | - | `__int64` | `m_1b0` |  |
 | - | `ATL::CAtlList<__int64> m_1b8,` | `m_1e8` |  |
 | - | `CString` | `m_218` |  |
-| - | `ATL::CAtlArray<MS2Ptr<CItem>> m_220, m_240,` | `m_260` |  |
+| - | `ATL::CAtlArray<MS2Ptr<CItem>>`<br>`m_220, m_240,` | `m_260` |  |
 | - | `__int64 m_280,` | `m_288` |  |
 | +0x290 | `CLockCriticalSection` | `m_290` |  |
 | - | `CStringW m_2c0,` | `m_2c8` |  |
@@ -6576,7 +6576,7 @@ flags: placeholder-name, offsets-incomplete
 | +0x2e0 | `Club::UserClub` | `m_2e0` |  |
 | - | `CStringW` | `m_328` |  |
 | +0x330 | `Unk_UserProxyPtr<CPlatformProxy>` | `m_330` |  |
-| +0x340 | `Unk_UserProxyPtr<CUserPlayInfoProxy>` | `m_340` |  |
+| +0x340 | `Unk_UserProxyPtr<`<br>`CUserPlayInfoProxy>` | `m_340` |  |
 
 ## Unk_UserProxyBits
 
@@ -6875,8 +6875,8 @@ RTTI `UnlimitedEnchantTable` · TD `0x143a673e8` · 2 RTTI vftables, 2 slots · 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `TSingleton<class UnlimitedEnchantTable>` | 0 | -1 | 0 | 0 | 64 | yes |
-| 2 | `CValidData<class UnlimitedEnchantTable>` | 8 | -1 | 0 | 0 | 77 | yes |
+| 1 | `TSingleton<class`<br>`UnlimitedEnchantTable>` | 0 | -1 | 0 | 0 | 64 | yes |
+| 2 | `CValidData<class`<br>`UnlimitedEnchantTable>` | 8 | -1 | 0 | 0 | 77 | yes |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
@@ -6939,7 +6939,7 @@ RTTI `WeddingHallReservationFee` · TD `0x143a556c8` · 1 RTTI vftables, 1 slots
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~WeddingHallReservationFee` | `0x14026e750` | `virtual ~WeddingHallReservationFee()` |
+| 0 | own | `~WeddingHallReservationFee` | `0x14026e750` | `virtual`<br>`~WeddingHallReservationFee()` |
 
 ### Vftable `0x142d15b50` · subobject +0x0 · 1 slots
 

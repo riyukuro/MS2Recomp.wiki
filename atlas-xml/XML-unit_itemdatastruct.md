@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `(path passed in)` |
 | Source unit | `src/ms2/commonfiles/itemdatastruct.cpp` |
-| Loader | no single loader; readers: `Load` (0x140543730), `Load` (0x140543ca0), `Load` (0x140544b70), `LoadXml` (0x1405468d0), `Load` (0x1405475c0) |
+| Loader | no single loader; readers: `Load` (0x140543730), `Load` (0x140543ca0), `Load`<br>(0x140544b70), `LoadXml` (0x1405468d0), `Load` (0x1405475c0) |
 | Category | common |
 | Attributes | 167 (0 partial) |
 
@@ -35,94 +35,94 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `typeID` | `unsigned` | `typeID` |  |  | `Load` 0x140543730 | 241 |
-| `scale` | `float` | `scale` |  |  | `Load` 0x140543730 | 242 |
-| `bias` | `float` | `unknown1c` |  |  | `Load` 0x140543730 | 243 |
-| `shadowscale` | `float` | `shadowScale` |  |  | `Load` 0x140543730 | 244 |
-| `shadowbias` | `float` | `shadowBias` |  |  | `Load` 0x140543730 | 245 |
-| `dropani` | `efd::Point3` | `dropAni` |  |  | `Load` 0x140543730 | 246 |
-| `dropanispeed` | `float` | `dropAniSpeed` |  |  | `Load` 0x140543730 | 247 |
-| `beani` | `efd::Point3` | `beAni` |  |  | `Load` 0x140543730 | 248 |
-| `beanispeed` | `float` | `beAniSpeed` |  |  | `Load` 0x140543730 | 249 |
-| `getani` | `efd::Point3` | `getAni` |  |  | `Load` 0x140543730 | 250 |
-| `getanispeed` | `float` | `getAniSpeed` |  |  | `Load` 0x140543730 | 251 |
-| `bounceheight` | `float` | `bounceHeight` |  |  | `Load` 0x140543730 | 252 |
-| `bounceperiod` | `float` | `bouncePeriod` |  |  | `Load` 0x140543730 | 253 |
-| `beeffect` | `CString` | `beEffect` |  |  | `Load` 0x140543730 | 254 |
-| `dropSoundID` | `CString` | `dropSoundID` |  |  | `Load` 0x140543730 | 255 |
-| `getSoundID` | `CString` | `getSoundID` |  |  | `Load` 0x140543730 | 256 |
-| `assetName` | `CString` | `assetName` |  |  | `Load` 0x140543730 | 257 |
-| `name` | `CString` | `name0` |  |  | `Load` 0x140543ca0 | 289 |
-| `selfnode` | `CString` | `name8` |  |  | `Load` 0x140543ca0 | 290 |
-| `targetnode` | `CString` | `name10` |  |  | `Load` 0x140543ca0 | 291 |
-| `attachnode` | `CString` | `name18` |  |  | `Load` 0x140543ca0 | 292 |
-| `pony` | `int` | `pony` |  |  | `Load` 0x140543ca0 | 304 |
-| `zalign` | `unsigned` | `zalign` |  |  | `Load` 0x140543ca0 | 305 |
-| `replace` | `int` | `replace` |  |  | `Load` 0x140543ca0 | 306 |
-| `earfold` | `int` | `earfold` |  |  | `Load` 0x140543ca0 | 307 |
-| `ani` | `int` | `ani` |  |  | `Load` 0x140543ca0 | 308 |
-| `emotionhide` | `int` | `emotionhide` |  |  | `Load` 0x140543ca0 | 309 |
-| `gender` | `int` | `gender` |  |  | `Load` 0x140543ca0 | 310 |
-| `capscale` | `float` | `capscale` |  |  | `Load` 0x140543ca0 | 311 |
-| `mantlescale` | `float` | `mantlescale` |  |  | `Load` 0x140543ca0 | 312 |
-| `weapon` | `int` | `weapon` |  |  | `Load` 0x140543ca0 | 313 |
-| `placeable` | `int` | `placeable` |  |  | `Load` 0x140543ca0 | 314 |
-| `capHair` | `CString` | `strCapHair` | `(empty)` |  | `Load` 0x140543ca0 | 378 |
-| `value` | `ATL::CAtlMap<CStringW,CStringW,ATL::CStringElementTraits<CStringW>>` | `values` |  |  | `Load` 0x140544b70 | 442 |
-| `min` | `float` | `minValue` |  |  | `Load` 0x140544b70 | 443 |
-| `max` | `float` | `maxValue` |  |  | `Load` 0x140544b70 | 444 |
-| `reverse` | `int` | `reverse` |  |  | `Load` 0x140544b70 | 445 |
-| `position` | `POSITION` | `position` |  |  | `LoadXml` 0x1405468d0 | 907 |
-| `rotation` | `efd::Point3` | `rotation` |  |  | `LoadXml` 0x1405468d0 | 908 |
-| `scale` | `float` | `scale` |  |  | `LoadXml` 0x1405468d0 | 909 |
-| `slotMax` | `unsigned` | `slotMax` |  |  | `Load` 0x1405475c0 | 1124 |
-| `collection` | `int` | `collection` |  |  | `Load` 0x1405475c0 | 1126 |
-| `doNotPreview` | `int` | `doNotPreview` |  |  | `Load` 0x1405475c0 | 1127 |
-| `applyFatiguePenalty` | `int` | `applyFatiguePenalty` |  |  | `Load` 0x1405475c0 | 1128 |
-| `category` | `CString` | `category` |  |  | `Load` 0x1405475c0 | 1129 |
-| `blackMarketCategory` | `CString` | `blackMarketCategory` |  |  | `Load` 0x1405475c0 | 1130 |
-| `slotIcon` | `CString` | `slotIcon` |  |  | `Load` 0x1405475c0 | 1131 |
-| `movie` | `CString` | `movie` |  |  | `Load` 0x1405475c0 | 1132 |
-| `remakeDisable` | `bool` | `remakeDisable` |  |  | `Load` 0x1405475c0 | 1133 |
-| `gearScore` | `unsigned` | `gearScore` |  |  | `Load` 0x1405475c0 | 1137 |
-| `tradableCountDeduction` | `int` | `tradableCountDeduction` |  |  | `Load` 0x1405475c0 | 1138 |
-| `unlimitedEnchantMaxGrade` | `int` | `unlimitedEnchantMaxGrade` |  |  | `Load` 0x1405475c0 | 1139 |
-| `rePackingLimitCount` | `int` | `rePackingLimitCount` |  |  | `Load` 0x1405475c0 | 1140 |
-| `rePackingItemConsumeCount` | `int` | `rePackingItemConsumeCount` |  |  | `Load` 0x1405475c0 | 1141 |
-| `globalRePackingLimitCount` | `int` | `rePackingLimitCount` |  |  | `Load` 0x1405475c0 | 1143 |
-| `globalRePackingItemConsumeCount` | `int` | `rePackingItemConsumeCount` |  |  | `Load` 0x1405475c0 | 1145 |
-| `rePackingScrollID` | `CString` | `strScrollIds` |  |  | `Load` 0x1405475c0 | 1147 |
-| `globalRePackingScrollID` | `CString` | `strGlobalScrollIds` |  |  | `Load` 0x1405475c0 | 1153 |
-| `socketDataId` | `unsigned` | `socketDataId` |  |  | `Load` 0x1405475c0 | 1157 |
-| `moveDisable` | `bool` | `moveDisable` |  |  | `Load` 0x1405475c0 | 1158 |
-| `filter` | `ItemHousingFilter` | `filter` |  | `ItemHousingFilter` (ItemHousingFilterDefault=100) | `LoadElement` 0x140548fe0 | 1476 |
-| `categoryIndex` | `ItemHousingCategory` | `categoryIndex` |  | `ItemHousingCategory` (ItemHousingCategoryDefault=10000) | `LoadElement` 0x140548fe0 | 1477 |
-| `categoryTag` | `std::vector<unsigned>` | `categoryTag` |  |  | `LoadElement` 0x140548fe0 | 1478 |
-| `trophyID` | `unsigned` | `trophyID` |  |  | `LoadElement` 0x140548fe0 | 1479 |
-| `trophyLevel` | `unsigned` | `trophyLevel` |  |  | `LoadElement` 0x140548fe0 | 1480 |
-| `interiorLevel` | `unsigned short` | `interiorLevel` |  |  | `LoadElement` 0x140548fe0 | 1481 |
-| `setItemID` | `unsigned` | `setItemID` |  |  | `LoadElement` 0x140548fe0 | 1484 |
-| `doNotInstallBlueprint` | `bool` | `doNotInstallBlueprint` |  |  | `LoadElement` 0x140548fe0 | 1485 |
-| `playCount` | `int` | `playCount` |  |  | `LoadElement` 0x14054a8c0 | 1885 |
-| `masteryValueMax` | `int` | `masteryValueMax` |  |  | `LoadElement` 0x14054a8c0 | 1886 |
-| `isCustomNote` | `bool` | `isCustomNote` |  |  | `LoadElement` 0x14054a8c0 | 1887 |
-| `noteLengthMax` | `int` | `noteLengthMax` |  |  | `LoadElement` 0x14054a8c0 | 1888 |
-| `fileName` | `CString` | `fileName` |  |  | `LoadElement` 0x14054a8c0 | 1889 |
-| `playTime` | `int` | `playTime` |  |  | `LoadElement` 0x14054a8c0 | 1890 |
-| `recommendCategoryId` | `int` | `recommendCategoryId` |  |  | `LoadElement` 0x14054a8c0 | 1891 |
-| `desc` | `CStringW` | `name` |  |  | `FUN_14054af00` 0x14054af00 | 2002 |
+| `typeID` | `unsigned` | `typeID` |  |  | `Load`<br>0x140543730 | 241 |
+| `scale` | `float` | `scale` |  |  | `Load`<br>0x140543730 | 242 |
+| `bias` | `float` | `unknown1c` |  |  | `Load`<br>0x140543730 | 243 |
+| `shadowscale` | `float` | `shadowScale` |  |  | `Load`<br>0x140543730 | 244 |
+| `shadowbias` | `float` | `shadowBias` |  |  | `Load`<br>0x140543730 | 245 |
+| `dropani` | `efd::Point3` | `dropAni` |  |  | `Load`<br>0x140543730 | 246 |
+| `dropanispeed` | `float` | `dropAniSpeed` |  |  | `Load`<br>0x140543730 | 247 |
+| `beani` | `efd::Point3` | `beAni` |  |  | `Load`<br>0x140543730 | 248 |
+| `beanispeed` | `float` | `beAniSpeed` |  |  | `Load`<br>0x140543730 | 249 |
+| `getani` | `efd::Point3` | `getAni` |  |  | `Load`<br>0x140543730 | 250 |
+| `getanispeed` | `float` | `getAniSpeed` |  |  | `Load`<br>0x140543730 | 251 |
+| `bounceheight` | `float` | `bounceHeight` |  |  | `Load`<br>0x140543730 | 252 |
+| `bounceperiod` | `float` | `bouncePeriod` |  |  | `Load`<br>0x140543730 | 253 |
+| `beeffect` | `CString` | `beEffect` |  |  | `Load`<br>0x140543730 | 254 |
+| `dropSoundID` | `CString` | `dropSoundID` |  |  | `Load`<br>0x140543730 | 255 |
+| `getSoundID` | `CString` | `getSoundID` |  |  | `Load`<br>0x140543730 | 256 |
+| `assetName` | `CString` | `assetName` |  |  | `Load`<br>0x140543730 | 257 |
+| `name` | `CString` | `name0` |  |  | `Load`<br>0x140543ca0 | 289 |
+| `selfnode` | `CString` | `name8` |  |  | `Load`<br>0x140543ca0 | 290 |
+| `targetnode` | `CString` | `name10` |  |  | `Load`<br>0x140543ca0 | 291 |
+| `attachnode` | `CString` | `name18` |  |  | `Load`<br>0x140543ca0 | 292 |
+| `pony` | `int` | `pony` |  |  | `Load`<br>0x140543ca0 | 304 |
+| `zalign` | `unsigned` | `zalign` |  |  | `Load`<br>0x140543ca0 | 305 |
+| `replace` | `int` | `replace` |  |  | `Load`<br>0x140543ca0 | 306 |
+| `earfold` | `int` | `earfold` |  |  | `Load`<br>0x140543ca0 | 307 |
+| `ani` | `int` | `ani` |  |  | `Load`<br>0x140543ca0 | 308 |
+| `emotionhide` | `int` | `emotionhide` |  |  | `Load`<br>0x140543ca0 | 309 |
+| `gender` | `int` | `gender` |  |  | `Load`<br>0x140543ca0 | 310 |
+| `capscale` | `float` | `capscale` |  |  | `Load`<br>0x140543ca0 | 311 |
+| `mantlescale` | `float` | `mantlescale` |  |  | `Load`<br>0x140543ca0 | 312 |
+| `weapon` | `int` | `weapon` |  |  | `Load`<br>0x140543ca0 | 313 |
+| `placeable` | `int` | `placeable` |  |  | `Load`<br>0x140543ca0 | 314 |
+| `capHair` | `CString` | `strCapHair` | `(empty)` |  | `Load`<br>0x140543ca0 | 378 |
+| `value` | `ATL::CAtlMap<`<br>`CStringW,`<br>`CStringW,ATL:`<br>`:`<br>`CStringElementTraits<`<br>`CStringW>>` | `values` |  |  | `Load`<br>0x140544b70 | 442 |
+| `min` | `float` | `minValue` |  |  | `Load`<br>0x140544b70 | 443 |
+| `max` | `float` | `maxValue` |  |  | `Load`<br>0x140544b70 | 444 |
+| `reverse` | `int` | `reverse` |  |  | `Load`<br>0x140544b70 | 445 |
+| `position` | `POSITION` | `position` |  |  | `LoadXml`<br>0x1405468d0 | 907 |
+| `rotation` | `efd::Point3` | `rotation` |  |  | `LoadXml`<br>0x1405468d0 | 908 |
+| `scale` | `float` | `scale` |  |  | `LoadXml`<br>0x1405468d0 | 909 |
+| `slotMax` | `unsigned` | `slotMax` |  |  | `Load`<br>0x1405475c0 | 1124 |
+| `collection` | `int` | `collection` |  |  | `Load`<br>0x1405475c0 | 1126 |
+| `doNotPreview` | `int` | `doNotPreview` |  |  | `Load`<br>0x1405475c0 | 1127 |
+| `applyFatiguePenalty` | `int` | `applyFatiguePenalty` |  |  | `Load`<br>0x1405475c0 | 1128 |
+| `category` | `CString` | `category` |  |  | `Load`<br>0x1405475c0 | 1129 |
+| `blackMarketCategory` | `CString` | `blackMarketCategory` |  |  | `Load`<br>0x1405475c0 | 1130 |
+| `slotIcon` | `CString` | `slotIcon` |  |  | `Load`<br>0x1405475c0 | 1131 |
+| `movie` | `CString` | `movie` |  |  | `Load`<br>0x1405475c0 | 1132 |
+| `remakeDisable` | `bool` | `remakeDisable` |  |  | `Load`<br>0x1405475c0 | 1133 |
+| `gearScore` | `unsigned` | `gearScore` |  |  | `Load`<br>0x1405475c0 | 1137 |
+| `tradableCountDeduction` | `int` | `tradableCountDeduction` |  |  | `Load`<br>0x1405475c0 | 1138 |
+| `unlimitedEnchantMaxGrade` | `int` | `unlimitedEnchantMaxGrade` |  |  | `Load`<br>0x1405475c0 | 1139 |
+| `rePackingLimitCount` | `int` | `rePackingLimitCount` |  |  | `Load`<br>0x1405475c0 | 1140 |
+| `rePackingItemConsumeCount` | `int` | `rePackingItemConsumeCount` |  |  | `Load`<br>0x1405475c0 | 1141 |
+| `globalRePackingLimitCount` | `int` | `rePackingLimitCount` |  |  | `Load`<br>0x1405475c0 | 1143 |
+| `globalRePackingItemConsumeCount` | `int` | `rePackingItemConsumeCount` |  |  | `Load`<br>0x1405475c0 | 1145 |
+| `rePackingScrollID` | `CString` | `strScrollIds` |  |  | `Load`<br>0x1405475c0 | 1147 |
+| `globalRePackingScrollID` | `CString` | `strGlobalScrollIds` |  |  | `Load`<br>0x1405475c0 | 1153 |
+| `socketDataId` | `unsigned` | `socketDataId` |  |  | `Load`<br>0x1405475c0 | 1157 |
+| `moveDisable` | `bool` | `moveDisable` |  |  | `Load`<br>0x1405475c0 | 1158 |
+| `filter` | `ItemHousingFilter` | `filter` |  | `ItemHousingFilter`<br>(ItemHousingFilterDefault=100) | `LoadElement`<br>0x140548fe0 | 1476 |
+| `categoryIndex` | `ItemHousingCategory` | `categoryIndex` |  | `ItemHousingCategory`<br>(ItemHousingCategoryDefault=10000) | `LoadElement`<br>0x140548fe0 | 1477 |
+| `categoryTag` | `std::vector<`<br>`unsigned>` | `categoryTag` |  |  | `LoadElement`<br>0x140548fe0 | 1478 |
+| `trophyID` | `unsigned` | `trophyID` |  |  | `LoadElement`<br>0x140548fe0 | 1479 |
+| `trophyLevel` | `unsigned` | `trophyLevel` |  |  | `LoadElement`<br>0x140548fe0 | 1480 |
+| `interiorLevel` | `unsigned`<br>`short` | `interiorLevel` |  |  | `LoadElement`<br>0x140548fe0 | 1481 |
+| `setItemID` | `unsigned` | `setItemID` |  |  | `LoadElement`<br>0x140548fe0 | 1484 |
+| `doNotInstallBlueprint` | `bool` | `doNotInstallBlueprint` |  |  | `LoadElement`<br>0x140548fe0 | 1485 |
+| `playCount` | `int` | `playCount` |  |  | `LoadElement`<br>0x14054a8c0 | 1885 |
+| `masteryValueMax` | `int` | `masteryValueMax` |  |  | `LoadElement`<br>0x14054a8c0 | 1886 |
+| `isCustomNote` | `bool` | `isCustomNote` |  |  | `LoadElement`<br>0x14054a8c0 | 1887 |
+| `noteLengthMax` | `int` | `noteLengthMax` |  |  | `LoadElement`<br>0x14054a8c0 | 1888 |
+| `fileName` | `CString` | `fileName` |  |  | `LoadElement`<br>0x14054a8c0 | 1889 |
+| `playTime` | `int` | `playTime` |  |  | `LoadElement`<br>0x14054a8c0 | 1890 |
+| `recommendCategoryId` | `int` | `recommendCategoryId` |  |  | `LoadElement`<br>0x14054a8c0 | 1891 |
+| `desc` | `CStringW` | `name` |  |  | `FUN_14054af00`<br>0x14054af00 | 2002 |
 
 ## Element `MusicScore`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `playCount` | `int` | `playCount` |  |  | `LoadXml` 0x14054a7b0 | 1871 |
-| `masteryValueMax` | `int` | `masteryValueMax` |  |  | `LoadXml` 0x14054a7b0 | 1872 |
-| `isCustomNote` | `bool` | `isCustomNote` |  |  | `LoadXml` 0x14054a7b0 | 1873 |
-| `noteLengthMax` | `int` | `noteLengthMax` |  |  | `LoadXml` 0x14054a7b0 | 1874 |
-| `fileName` | `CString` | `fileName` |  |  | `LoadXml` 0x14054a7b0 | 1875 |
-| `playTime` | `int` | `playTime` |  |  | `LoadXml` 0x14054a7b0 | 1876 |
-| `recommendCategoryId` | `int` | `recommendCategoryId` |  |  | `LoadXml` 0x14054a7b0 | 1877 |
+| `playCount` | `int` | `playCount` |  |  | `LoadXml`<br>0x14054a7b0 | 1871 |
+| `masteryValueMax` | `int` | `masteryValueMax` |  |  | `LoadXml`<br>0x14054a7b0 | 1872 |
+| `isCustomNote` | `bool` | `isCustomNote` |  |  | `LoadXml`<br>0x14054a7b0 | 1873 |
+| `noteLengthMax` | `int` | `noteLengthMax` |  |  | `LoadXml`<br>0x14054a7b0 | 1874 |
+| `fileName` | `CString` | `fileName` |  |  | `LoadXml`<br>0x14054a7b0 | 1875 |
+| `playTime` | `int` | `playTime` |  |  | `LoadXml`<br>0x14054a7b0 | 1876 |
+| `recommendCategoryId` | `int` | `recommendCategoryId` |  |  | `LoadXml`<br>0x14054a7b0 | 1877 |
 
 ## Element `customize`
 
@@ -174,14 +174,14 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `filter` | `ItemHousingFilter` | `filter` |  | `ItemHousingFilter` (ItemHousingFilterDefault=100) | `LoadXml` 0x140548e50 | 1459 |
-| `categoryIndex` | `ItemHousingCategory` | `categoryIndex` |  | `ItemHousingCategory` (ItemHousingCategoryDefault=10000) | `LoadXml` 0x140548e50 | 1460 |
-| `categoryTag` | `std::vector<unsigned>` | `categoryTag` |  |  | `LoadXml` 0x140548e50 | 1461 |
-| `trophyID` | `unsigned` | `trophyID` |  |  | `LoadXml` 0x140548e50 | 1462 |
-| `trophyLevel` | `unsigned` | `trophyLevel` |  |  | `LoadXml` 0x140548e50 | 1463 |
-| `interiorLevel` | `unsigned short` | `interiorLevel` |  |  | `LoadXml` 0x140548e50 | 1464 |
-| `setItemID` | `unsigned` | `setItemID` |  |  | `LoadXml` 0x140548e50 | 1466 |
-| `doNotInstallBlueprint` | `bool` | `doNotInstallBlueprint` |  |  | `LoadXml` 0x140548e50 | 1467 |
+| `filter` | `ItemHousingFilter` | `filter` |  | `ItemHousingFilter`<br>(ItemHousingFilterDefault=100) | `LoadXml`<br>0x140548e50 | 1459 |
+| `categoryIndex` | `ItemHousingCategory` | `categoryIndex` |  | `ItemHousingCategory`<br>(ItemHousingCategoryDefault=10000) | `LoadXml`<br>0x140548e50 | 1460 |
+| `categoryTag` | `std::vector<`<br>`unsigned>` | `categoryTag` |  |  | `LoadXml`<br>0x140548e50 | 1461 |
+| `trophyID` | `unsigned` | `trophyID` |  |  | `LoadXml`<br>0x140548e50 | 1462 |
+| `trophyLevel` | `unsigned` | `trophyLevel` |  |  | `LoadXml`<br>0x140548e50 | 1463 |
+| `interiorLevel` | `unsigned`<br>`short` | `interiorLevel` |  |  | `LoadXml`<br>0x140548e50 | 1464 |
+| `setItemID` | `unsigned` | `setItemID` |  |  | `LoadXml`<br>0x140548e50 | 1466 |
+| `doNotInstallBlueprint` | `bool` | `doNotInstallBlueprint` |  |  | `LoadXml`<br>0x140548e50 | 1467 |
 
 ## Element `install`
 
@@ -218,31 +218,31 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `usePeriod` | `int` | `usePeriod` |  |  | `Load` 0x140546150 | 804 |
-| `expirationPeriod` | `CString` | `strExpiration` |  |  | `Load` 0x140546150 | 805 |
-| `expirationType` | `ItemExpirationType` | `expirationType` |  | `ItemExpirationType` (ItemExpirationTypeNone=0) | `Load` 0x140546150 | 809 |
-| `numberOfWeeksMonths` | `unsigned` | `numberOfWeeksMonths` |  |  | `Load` 0x140546150 | 810 |
-| `termTag` | `CStringW` | `termTag` |  |  | `Load` 0x140546150 | 811 |
+| `usePeriod` | `int` | `usePeriod` |  |  | `Load`<br>0x140546150 | 804 |
+| `expirationPeriod` | `CString` | `strExpiration` |  |  | `Load`<br>0x140546150 | 805 |
+| `expirationType` | `ItemExpirationType` | `expirationType` |  | `ItemExpirationType`<br>(ItemExpirationTypeNone=0) | `Load`<br>0x140546150 | 809 |
+| `numberOfWeeksMonths` | `unsigned` | `numberOfWeeksMonths` |  |  | `Load`<br>0x140546150 | 810 |
+| `termTag` | `CStringW` | `termTag` |  |  | `Load`<br>0x140546150 | 811 |
 
 ## Element `limit`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `genderLimit` | `unsigned` | `genderLimit` |  |  | `Load` 0x1405452f0 | 572 |
-| `levelLimit` | `unsigned` | `levelLimit` |  |  | `Load` 0x1405452f0 | 573 |
-| `transferType` | `ItemTransferType` | `transferType` |  | `ItemTransferType` (ItemTransferTypeNone=0) | `Load` 0x1405452f0 | 574 |
-| `transferTypeVersion` | `int` | `transferTypeVersion` |  |  | `Load` 0x1405452f0 | 575 |
-| `globalTransferType` | `ItemTransferType` | `transferType` |  | `ItemTransferType` (ItemTransferTypeNone=0) | `Load` 0x1405452f0 | 577 |
-| `shopSell` | `bool` | `shopSell` |  |  | `Load` 0x1405452f0 | 578 |
-| `enableBreak` | `ItemEnableBreak` | `enableBreak` |  | `ItemEnableBreak` (ItemEnableBreakNone=0) | `Load` 0x1405452f0 | 579 |
-| `enableRegisterMeratMarket` | `bool` | `enableRegisterMeratMarket` |  |  | `Load` 0x1405452f0 | 580 |
-| `exceptEnchant` | `bool` | `exceptEnchant` |  |  | `Load` 0x1405452f0 | 581 |
-| `vip` | `bool` | `flag6a` |  |  | `Load` 0x1405452f0 | 582 |
-| `wedding` | `bool` | `wedding` |  |  | `Load` 0x1405452f0 | 583 |
-| `vipLevel` | `int` | `vipLevel` |  |  | `Load` 0x1405452f0 | 584 |
-| `jobLimit` | `ATL::CAtlArray<unsigned>` | `jobLimit` |  |  | `Load` 0x1405452f0 | 585 |
-| `disableJobLimit` | `ATL::CAtlArray<unsigned>` | `disableJobLimit` |  |  | `Load` 0x1405452f0 | 586 |
-| `recommendJobs` | `std::set<int>` | `recommendJobs` |  |  | `Load` 0x1405452f0 | 587 |
+| `genderLimit` | `unsigned` | `genderLimit` |  |  | `Load`<br>0x1405452f0 | 572 |
+| `levelLimit` | `unsigned` | `levelLimit` |  |  | `Load`<br>0x1405452f0 | 573 |
+| `transferType` | `ItemTransferType` | `transferType` |  | `ItemTransferType`<br>(ItemTransferTypeNone=0) | `Load`<br>0x1405452f0 | 574 |
+| `transferTypeVersion` | `int` | `transferTypeVersion` |  |  | `Load`<br>0x1405452f0 | 575 |
+| `globalTransferType` | `ItemTransferType` | `transferType` |  | `ItemTransferType`<br>(ItemTransferTypeNone=0) | `Load`<br>0x1405452f0 | 577 |
+| `shopSell` | `bool` | `shopSell` |  |  | `Load`<br>0x1405452f0 | 578 |
+| `enableBreak` | `ItemEnableBreak` | `enableBreak` |  | `ItemEnableBreak`<br>(ItemEnableBreakNone=0) | `Load`<br>0x1405452f0 | 579 |
+| `enableRegisterMeratMarket` | `bool` | `enableRegisterMeratMarket` |  |  | `Load`<br>0x1405452f0 | 580 |
+| `exceptEnchant` | `bool` | `exceptEnchant` |  |  | `Load`<br>0x1405452f0 | 581 |
+| `vip` | `bool` | `flag6a` |  |  | `Load`<br>0x1405452f0 | 582 |
+| `wedding` | `bool` | `wedding` |  |  | `Load`<br>0x1405452f0 | 583 |
+| `vipLevel` | `int` | `vipLevel` |  |  | `Load`<br>0x1405452f0 | 584 |
+| `jobLimit` | `ATL::`<br>`CAtlArray<`<br>`unsigned>` | `jobLimit` |  |  | `Load`<br>0x1405452f0 | 585 |
+| `disableJobLimit` | `ATL::`<br>`CAtlArray<`<br>`unsigned>` | `disableJobLimit` |  |  | `Load`<br>0x1405452f0 | 586 |
+| `recommendJobs` | `std::set<int>` | `recommendJobs` |  |  | `Load`<br>0x1405452f0 | 587 |
 
 ## Element `physx`
 
@@ -267,7 +267,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `mesh` | `T*` | `mesh` |  | `T` (values not recovered) | `LoadXml` 0x1405495d0 | 1587 |
+| `mesh` | `T*` | `mesh` |  | `T` (values not<br>recovered) | `LoadXml` 0x1405495d0 | 1587 |
 
 ## Element `userrotation`
 

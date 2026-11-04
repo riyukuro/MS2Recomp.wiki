@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `(path passed in)` |
 | Source unit | `src/ms2/unnamed/unit_1413a9df0.cpp` |
-| Loader | no single loader; readers: `vfunc_2` (0x1413aa890), `vfunc_2` (0x1413aab00), `vfunc_2` (0x1413aad30), `vfunc_2` (0x1413ab400), `vfunc_2` (0x1413abc30) |
+| Loader | no single loader; readers: `vfunc_2` (0x1413aa890), `vfunc_2` (0x1413aab00),<br>`vfunc_2` (0x1413aad30), `vfunc_2` (0x1413ab400), `vfunc_2` (0x1413abc30) |
 | Category | unnamed |
 | Attributes | 14 (0 partial) |
 

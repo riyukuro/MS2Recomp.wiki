@@ -14,18 +14,18 @@ RTTI `CryptoPP::DL_SignerImpl<struct CryptoPP::DL_SignatureSchemeOptions<class C
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::DL_ObjectImpl<class CryptoPP::DL_SignerBase<class CryptoPP::Integer>, struct CryptoPP::DL_SignatureSchemeOptions<class CryptoPP::DL_SS<struct CryptoPP::DL_SignatureKeys_GFP, class CryptoPP::DL_Algorithm_GDSA<class CryptoPP::Integer>, class CryptoPP::DL_SignatureMessageEncodingMethod_DSA, class CryptoPP::SHA1, int>, struct CryptoPP::DL_SignatureKeys_GFP, class CryptoPP::DL_Algorithm_GDSA<class CryptoPP::Integer>, class CryptoPP::DL_SignatureMessageEncodingMethod_DSA, class CryptoPP::SHA1>, class CryptoPP::DL_PrivateKey_GFP<class CryptoPP::DL_GroupParameters_GFP>>` | 0 | -1 | 0 | 11 | 64 | - |
-| 2 | `CryptoPP::DL_ObjectImplBase<class CryptoPP::DL_SignerBase<class CryptoPP::Integer>, struct CryptoPP::DL_SignatureSchemeOptions<class CryptoPP::DL_SS<struct CryptoPP::DL_SignatureKeys_GFP, class CryptoPP::DL_Algorithm_GDSA<class CryptoPP::Integer>, class CryptoPP::DL_SignatureMessageEncodingMethod_DSA, class CryptoPP::SHA1, int>, struct CryptoPP::DL_SignatureKeys_GFP, class CryptoPP::DL_Algorithm_GDSA<class CryptoPP::Integer>, class CryptoPP::DL_SignatureMessageEncodingMethod_DSA, class CryptoPP::SHA1>, class CryptoPP::DL_PrivateKey_GFP<class CryptoPP::DL_GroupParameters_GFP>>` | 0 | -1 | 0 | 10 | 64 | - |
-| 3 | `CryptoPP::AlgorithmImpl<class CryptoPP::DL_SignerBase<class CryptoPP::Integer>, class CryptoPP::DL_SS<struct CryptoPP::DL_SignatureKeys_GFP, class CryptoPP::DL_Algorithm_GDSA<class CryptoPP::Integer>, class CryptoPP::DL_SignatureMessageEncodingMethod_DSA, class CryptoPP::SHA1, int>>` | 0 | -1 | 0 | 9 | 64 | - |
-| 4 | `CryptoPP::DL_SignerBase<class CryptoPP::Integer>` | 0 | -1 | 0 | 8 | 64 | - |
-| 5 | `CryptoPP::DL_SignatureSchemeBase<class CryptoPP::PK_Signer, class CryptoPP::DL_PrivateKey<class CryptoPP::Integer>>` | 0 | -1 | 0 | 7 | 64 | - |
+| 1 | `CryptoPP::DL_ObjectImpl<class`<br>`CryptoPP::DL_SignerBase<class`<br>`CryptoPP::Integer>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<class`<br>`CryptoPP::DL_SS<struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_GDSA<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA1, int>,`<br>`struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_GDSA<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA1>, class`<br>`CryptoPP::DL_PrivateKey_GFP<class`<br>`CryptoPP::DL_GroupParameters_GFP>`<br>`>` | 0 | -1 | 0 | 11 | 64 | - |
+| 2 | `CryptoPP::DL_ObjectImplBase<class`<br>`CryptoPP::DL_SignerBase<class`<br>`CryptoPP::Integer>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<class`<br>`CryptoPP::DL_SS<struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_GDSA<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA1, int>,`<br>`struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_GDSA<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA1>, class`<br>`CryptoPP::DL_PrivateKey_GFP<class`<br>`CryptoPP::DL_GroupParameters_GFP>`<br>`>` | 0 | -1 | 0 | 10 | 64 | - |
+| 3 | `CryptoPP::AlgorithmImpl<class`<br>`CryptoPP::DL_SignerBase<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::DL_SS<struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_GDSA<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA1, int>>` | 0 | -1 | 0 | 9 | 64 | - |
+| 4 | `CryptoPP::DL_SignerBase<class`<br>`CryptoPP::Integer>` | 0 | -1 | 0 | 8 | 64 | - |
+| 5 | `CryptoPP::DL_SignatureSchemeBase<`<br>`class CryptoPP::PK_Signer, class`<br>`CryptoPP::DL_PrivateKey<class`<br>`CryptoPP::Integer>>` | 0 | -1 | 0 | 7 | 64 | - |
 | 6 | `CryptoPP::PK_Signer` | 0 | -1 | 0 | 5 | 64 | - |
 | 7 | `CryptoPP::PK_SignatureScheme` | 0 | -1 | 0 | 0 | 64 | - |
 | 8 | `CryptoPP::PrivateKeyAlgorithm` | 8 | -1 | 0 | 3 | 64 | - |
 | 9 | `CryptoPP::AsymmetricAlgorithm` | 8 | -1 | 0 | 2 | 64 | - |
 | 10 | `CryptoPP::Algorithm` | 8 | -1 | 0 | 1 | 64 | - |
 | 11 | `CryptoPP::Clonable` | 8 | -1 | 0 | 0 | 64 | - |
-| 12 | `CryptoPP::DL_Base<class CryptoPP::DL_PrivateKey<class CryptoPP::Integer>>` | 16 | -1 | 0 | 0 | 64 | - |
+| 12 | `CryptoPP::DL_Base<class CryptoPP:`<br>`:DL_PrivateKey<class CryptoPP::`<br>`Integer>>` | 16 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x14312f780` · subobject +0x0 · 19 slots
 
@@ -86,18 +86,18 @@ RTTI `CryptoPP::DL_SignerImpl<struct CryptoPP::DL_SignatureSchemeOptions<class C
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::DL_ObjectImpl<class CryptoPP::DL_SignerBase<class CryptoPP::Integer>, struct CryptoPP::DL_SignatureSchemeOptions<class CryptoPP::DL_SS<struct CryptoPP::DL_SignatureKeys_GFP, class CryptoPP::DL_Algorithm_NR<class CryptoPP::Integer>, class CryptoPP::DL_SignatureMessageEncodingMethod_NR, class CryptoPP::SHA1, int>, struct CryptoPP::DL_SignatureKeys_GFP, class CryptoPP::DL_Algorithm_NR<class CryptoPP::Integer>, class CryptoPP::DL_SignatureMessageEncodingMethod_NR, class CryptoPP::SHA1>, class CryptoPP::DL_PrivateKey_GFP<class CryptoPP::DL_GroupParameters_GFP>>` | 0 | -1 | 0 | 11 | 64 | - |
-| 2 | `CryptoPP::DL_ObjectImplBase<class CryptoPP::DL_SignerBase<class CryptoPP::Integer>, struct CryptoPP::DL_SignatureSchemeOptions<class CryptoPP::DL_SS<struct CryptoPP::DL_SignatureKeys_GFP, class CryptoPP::DL_Algorithm_NR<class CryptoPP::Integer>, class CryptoPP::DL_SignatureMessageEncodingMethod_NR, class CryptoPP::SHA1, int>, struct CryptoPP::DL_SignatureKeys_GFP, class CryptoPP::DL_Algorithm_NR<class CryptoPP::Integer>, class CryptoPP::DL_SignatureMessageEncodingMethod_NR, class CryptoPP::SHA1>, class CryptoPP::DL_PrivateKey_GFP<class CryptoPP::DL_GroupParameters_GFP>>` | 0 | -1 | 0 | 10 | 64 | - |
-| 3 | `CryptoPP::AlgorithmImpl<class CryptoPP::DL_SignerBase<class CryptoPP::Integer>, class CryptoPP::DL_SS<struct CryptoPP::DL_SignatureKeys_GFP, class CryptoPP::DL_Algorithm_NR<class CryptoPP::Integer>, class CryptoPP::DL_SignatureMessageEncodingMethod_NR, class CryptoPP::SHA1, int>>` | 0 | -1 | 0 | 9 | 64 | - |
-| 4 | `CryptoPP::DL_SignerBase<class CryptoPP::Integer>` | 0 | -1 | 0 | 8 | 64 | - |
-| 5 | `CryptoPP::DL_SignatureSchemeBase<class CryptoPP::PK_Signer, class CryptoPP::DL_PrivateKey<class CryptoPP::Integer>>` | 0 | -1 | 0 | 7 | 64 | - |
+| 1 | `CryptoPP::DL_ObjectImpl<class`<br>`CryptoPP::DL_SignerBase<class`<br>`CryptoPP::Integer>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<class`<br>`CryptoPP::DL_SS<struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_NR<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_NR,`<br>`class CryptoPP::SHA1, int>,`<br>`struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_NR<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_NR,`<br>`class CryptoPP::SHA1>, class`<br>`CryptoPP::DL_PrivateKey_GFP<class`<br>`CryptoPP::DL_GroupParameters_GFP>`<br>`>` | 0 | -1 | 0 | 11 | 64 | - |
+| 2 | `CryptoPP::DL_ObjectImplBase<class`<br>`CryptoPP::DL_SignerBase<class`<br>`CryptoPP::Integer>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<class`<br>`CryptoPP::DL_SS<struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_NR<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_NR,`<br>`class CryptoPP::SHA1, int>,`<br>`struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_NR<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_NR,`<br>`class CryptoPP::SHA1>, class`<br>`CryptoPP::DL_PrivateKey_GFP<class`<br>`CryptoPP::DL_GroupParameters_GFP>`<br>`>` | 0 | -1 | 0 | 10 | 64 | - |
+| 3 | `CryptoPP::AlgorithmImpl<class`<br>`CryptoPP::DL_SignerBase<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::DL_SS<struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_NR<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_NR,`<br>`class CryptoPP::SHA1, int>>` | 0 | -1 | 0 | 9 | 64 | - |
+| 4 | `CryptoPP::DL_SignerBase<class`<br>`CryptoPP::Integer>` | 0 | -1 | 0 | 8 | 64 | - |
+| 5 | `CryptoPP::DL_SignatureSchemeBase<`<br>`class CryptoPP::PK_Signer, class`<br>`CryptoPP::DL_PrivateKey<class`<br>`CryptoPP::Integer>>` | 0 | -1 | 0 | 7 | 64 | - |
 | 6 | `CryptoPP::PK_Signer` | 0 | -1 | 0 | 5 | 64 | - |
 | 7 | `CryptoPP::PK_SignatureScheme` | 0 | -1 | 0 | 0 | 64 | - |
 | 8 | `CryptoPP::PrivateKeyAlgorithm` | 8 | -1 | 0 | 3 | 64 | - |
 | 9 | `CryptoPP::AsymmetricAlgorithm` | 8 | -1 | 0 | 2 | 64 | - |
 | 10 | `CryptoPP::Algorithm` | 8 | -1 | 0 | 1 | 64 | - |
 | 11 | `CryptoPP::Clonable` | 8 | -1 | 0 | 0 | 64 | - |
-| 12 | `CryptoPP::DL_Base<class CryptoPP::DL_PrivateKey<class CryptoPP::Integer>>` | 16 | -1 | 0 | 0 | 64 | - |
+| 12 | `CryptoPP::DL_Base<class CryptoPP:`<br>`:DL_PrivateKey<class CryptoPP::`<br>`Integer>>` | 16 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x14312f980` · subobject +0x0 · 19 slots
 
@@ -158,18 +158,18 @@ RTTI `CryptoPP::DL_SignerImpl<struct CryptoPP::DL_SignatureSchemeOptions<class C
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::DL_ObjectImpl<class CryptoPP::DL_SignerBase<class CryptoPP::Integer>, struct CryptoPP::DL_SignatureSchemeOptions<class CryptoPP::DSA2<class CryptoPP::SHA1>, struct CryptoPP::DL_Keys_DSA, class CryptoPP::DL_Algorithm_GDSA<class CryptoPP::Integer>, class CryptoPP::DL_SignatureMessageEncodingMethod_DSA, class CryptoPP::SHA1>, class CryptoPP::DL_PrivateKey_WithSignaturePairwiseConsistencyTest<class CryptoPP::DL_PrivateKey_GFP<class CryptoPP::DL_GroupParameters_DSA>, class CryptoPP::DSA2<class CryptoPP::SHA1>>>` | 0 | -1 | 0 | 11 | 64 | - |
-| 2 | `CryptoPP::DL_ObjectImplBase<class CryptoPP::DL_SignerBase<class CryptoPP::Integer>, struct CryptoPP::DL_SignatureSchemeOptions<class CryptoPP::DSA2<class CryptoPP::SHA1>, struct CryptoPP::DL_Keys_DSA, class CryptoPP::DL_Algorithm_GDSA<class CryptoPP::Integer>, class CryptoPP::DL_SignatureMessageEncodingMethod_DSA, class CryptoPP::SHA1>, class CryptoPP::DL_PrivateKey_WithSignaturePairwiseConsistencyTest<class CryptoPP::DL_PrivateKey_GFP<class CryptoPP::DL_GroupParameters_DSA>, class CryptoPP::DSA2<class CryptoPP::SHA1>>>` | 0 | -1 | 0 | 10 | 64 | - |
-| 3 | `CryptoPP::AlgorithmImpl<class CryptoPP::DL_SignerBase<class CryptoPP::Integer>, class CryptoPP::DSA2<class CryptoPP::SHA1>>` | 0 | -1 | 0 | 9 | 64 | - |
-| 4 | `CryptoPP::DL_SignerBase<class CryptoPP::Integer>` | 0 | -1 | 0 | 8 | 64 | - |
-| 5 | `CryptoPP::DL_SignatureSchemeBase<class CryptoPP::PK_Signer, class CryptoPP::DL_PrivateKey<class CryptoPP::Integer>>` | 0 | -1 | 0 | 7 | 64 | - |
+| 1 | `CryptoPP::DL_ObjectImpl<class`<br>`CryptoPP::DL_SignerBase<class`<br>`CryptoPP::Integer>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<class`<br>`CryptoPP::DSA2<class CryptoPP::`<br>`SHA1>, struct CryptoPP::`<br>`DL_Keys_DSA, class CryptoPP::`<br>`DL_Algorithm_GDSA<class CryptoPP:`<br>`:Integer>, class CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA1>, class`<br>`CryptoPP::`<br>`DL_PrivateKey_WithSignaturePairwi`<br>`seConsistencyTest<class CryptoPP:`<br>`:DL_PrivateKey_GFP<class`<br>`CryptoPP::DL_GroupParameters_DSA>`<br>`, class CryptoPP::DSA2<class`<br>`CryptoPP::SHA1>>>` | 0 | -1 | 0 | 11 | 64 | - |
+| 2 | `CryptoPP::DL_ObjectImplBase<class`<br>`CryptoPP::DL_SignerBase<class`<br>`CryptoPP::Integer>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<class`<br>`CryptoPP::DSA2<class CryptoPP::`<br>`SHA1>, struct CryptoPP::`<br>`DL_Keys_DSA, class CryptoPP::`<br>`DL_Algorithm_GDSA<class CryptoPP:`<br>`:Integer>, class CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA1>, class`<br>`CryptoPP::`<br>`DL_PrivateKey_WithSignaturePairwi`<br>`seConsistencyTest<class CryptoPP:`<br>`:DL_PrivateKey_GFP<class`<br>`CryptoPP::DL_GroupParameters_DSA>`<br>`, class CryptoPP::DSA2<class`<br>`CryptoPP::SHA1>>>` | 0 | -1 | 0 | 10 | 64 | - |
+| 3 | `CryptoPP::AlgorithmImpl<class`<br>`CryptoPP::DL_SignerBase<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::DSA2<class CryptoPP::`<br>`SHA1>>` | 0 | -1 | 0 | 9 | 64 | - |
+| 4 | `CryptoPP::DL_SignerBase<class`<br>`CryptoPP::Integer>` | 0 | -1 | 0 | 8 | 64 | - |
+| 5 | `CryptoPP::DL_SignatureSchemeBase<`<br>`class CryptoPP::PK_Signer, class`<br>`CryptoPP::DL_PrivateKey<class`<br>`CryptoPP::Integer>>` | 0 | -1 | 0 | 7 | 64 | - |
 | 6 | `CryptoPP::PK_Signer` | 0 | -1 | 0 | 5 | 64 | - |
 | 7 | `CryptoPP::PK_SignatureScheme` | 0 | -1 | 0 | 0 | 64 | - |
 | 8 | `CryptoPP::PrivateKeyAlgorithm` | 8 | -1 | 0 | 3 | 64 | - |
 | 9 | `CryptoPP::AsymmetricAlgorithm` | 8 | -1 | 0 | 2 | 64 | - |
 | 10 | `CryptoPP::Algorithm` | 8 | -1 | 0 | 1 | 64 | - |
 | 11 | `CryptoPP::Clonable` | 8 | -1 | 0 | 0 | 64 | - |
-| 12 | `CryptoPP::DL_Base<class CryptoPP::DL_PrivateKey<class CryptoPP::Integer>>` | 16 | -1 | 0 | 0 | 64 | - |
+| 12 | `CryptoPP::DL_Base<class CryptoPP:`<br>`:DL_PrivateKey<class CryptoPP::`<br>`Integer>>` | 16 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x14312b668` · subobject +0x0 · 19 slots
 
@@ -270,18 +270,18 @@ RTTI `CryptoPP::DL_VerifierImpl<struct CryptoPP::DL_SignatureSchemeOptions<class
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::DL_ObjectImpl<class CryptoPP::DL_VerifierBase<struct CryptoPP::EC2NPoint>, struct CryptoPP::DL_SignatureSchemeOptions<class CryptoPP::DL_SS<struct CryptoPP::DL_Keys_ECDSA<class CryptoPP::EC2N>, class CryptoPP::DL_Algorithm_ECDSA<class CryptoPP::EC2N>, class CryptoPP::DL_SignatureMessageEncodingMethod_DSA, class CryptoPP::SHA256, int>, struct CryptoPP::DL_Keys_ECDSA<class CryptoPP::EC2N>, class CryptoPP::DL_Algorithm_ECDSA<class CryptoPP::EC2N>, class CryptoPP::DL_SignatureMessageEncodingMethod_DSA, class CryptoPP::SHA256>, class CryptoPP::DL_PublicKey_EC<class CryptoPP::EC2N>>` | 0 | -1 | 0 | 11 | 64 | - |
-| 2 | `CryptoPP::DL_ObjectImplBase<class CryptoPP::DL_VerifierBase<struct CryptoPP::EC2NPoint>, struct CryptoPP::DL_SignatureSchemeOptions<class CryptoPP::DL_SS<struct CryptoPP::DL_Keys_ECDSA<class CryptoPP::EC2N>, class CryptoPP::DL_Algorithm_ECDSA<class CryptoPP::EC2N>, class CryptoPP::DL_SignatureMessageEncodingMethod_DSA, class CryptoPP::SHA256, int>, struct CryptoPP::DL_Keys_ECDSA<class CryptoPP::EC2N>, class CryptoPP::DL_Algorithm_ECDSA<class CryptoPP::EC2N>, class CryptoPP::DL_SignatureMessageEncodingMethod_DSA, class CryptoPP::SHA256>, class CryptoPP::DL_PublicKey_EC<class CryptoPP::EC2N>>` | 0 | -1 | 0 | 10 | 64 | - |
-| 3 | `CryptoPP::AlgorithmImpl<class CryptoPP::DL_VerifierBase<struct CryptoPP::EC2NPoint>, class CryptoPP::DL_SS<struct CryptoPP::DL_Keys_ECDSA<class CryptoPP::EC2N>, class CryptoPP::DL_Algorithm_ECDSA<class CryptoPP::EC2N>, class CryptoPP::DL_SignatureMessageEncodingMethod_DSA, class CryptoPP::SHA256, int>>` | 0 | -1 | 0 | 9 | 64 | - |
-| 4 | `CryptoPP::DL_VerifierBase<struct CryptoPP::EC2NPoint>` | 0 | -1 | 0 | 8 | 64 | - |
-| 5 | `CryptoPP::DL_SignatureSchemeBase<class CryptoPP::PK_Verifier, class CryptoPP::DL_PublicKey<struct CryptoPP::EC2NPoint>>` | 0 | -1 | 0 | 7 | 64 | - |
+| 1 | `CryptoPP::DL_ObjectImpl<class`<br>`CryptoPP::DL_VerifierBase<struct`<br>`CryptoPP::EC2NPoint>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<class`<br>`CryptoPP::DL_SS<struct CryptoPP::`<br>`DL_Keys_ECDSA<class CryptoPP::`<br>`EC2N>, class CryptoPP::`<br>`DL_Algorithm_ECDSA<class`<br>`CryptoPP::EC2N>, class CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA256, int>,`<br>`struct CryptoPP::DL_Keys_ECDSA<`<br>`class CryptoPP::EC2N>, class`<br>`CryptoPP::DL_Algorithm_ECDSA<`<br>`class CryptoPP::EC2N>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA256>, class`<br>`CryptoPP::DL_PublicKey_EC<class`<br>`CryptoPP::EC2N>>` | 0 | -1 | 0 | 11 | 64 | - |
+| 2 | `CryptoPP::DL_ObjectImplBase<class`<br>`CryptoPP::DL_VerifierBase<struct`<br>`CryptoPP::EC2NPoint>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<class`<br>`CryptoPP::DL_SS<struct CryptoPP::`<br>`DL_Keys_ECDSA<class CryptoPP::`<br>`EC2N>, class CryptoPP::`<br>`DL_Algorithm_ECDSA<class`<br>`CryptoPP::EC2N>, class CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA256, int>,`<br>`struct CryptoPP::DL_Keys_ECDSA<`<br>`class CryptoPP::EC2N>, class`<br>`CryptoPP::DL_Algorithm_ECDSA<`<br>`class CryptoPP::EC2N>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA256>, class`<br>`CryptoPP::DL_PublicKey_EC<class`<br>`CryptoPP::EC2N>>` | 0 | -1 | 0 | 10 | 64 | - |
+| 3 | `CryptoPP::AlgorithmImpl<class`<br>`CryptoPP::DL_VerifierBase<struct`<br>`CryptoPP::EC2NPoint>, class`<br>`CryptoPP::DL_SS<struct CryptoPP::`<br>`DL_Keys_ECDSA<class CryptoPP::`<br>`EC2N>, class CryptoPP::`<br>`DL_Algorithm_ECDSA<class`<br>`CryptoPP::EC2N>, class CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA256, int>>` | 0 | -1 | 0 | 9 | 64 | - |
+| 4 | `CryptoPP::DL_VerifierBase<struct`<br>`CryptoPP::EC2NPoint>` | 0 | -1 | 0 | 8 | 64 | - |
+| 5 | `CryptoPP::DL_SignatureSchemeBase<`<br>`class CryptoPP::PK_Verifier,`<br>`class CryptoPP::DL_PublicKey<`<br>`struct CryptoPP::EC2NPoint>>` | 0 | -1 | 0 | 7 | 64 | - |
 | 6 | `CryptoPP::PK_Verifier` | 0 | -1 | 0 | 5 | 64 | - |
 | 7 | `CryptoPP::PK_SignatureScheme` | 0 | -1 | 0 | 0 | 64 | - |
 | 8 | `CryptoPP::PublicKeyAlgorithm` | 8 | -1 | 0 | 3 | 64 | - |
 | 9 | `CryptoPP::AsymmetricAlgorithm` | 8 | -1 | 0 | 2 | 64 | - |
 | 10 | `CryptoPP::Algorithm` | 8 | -1 | 0 | 1 | 64 | - |
 | 11 | `CryptoPP::Clonable` | 8 | -1 | 0 | 0 | 64 | - |
-| 12 | `CryptoPP::DL_Base<class CryptoPP::DL_PublicKey<struct CryptoPP::EC2NPoint>>` | 16 | -1 | 0 | 0 | 64 | - |
+| 12 | `CryptoPP::DL_Base<class CryptoPP:`<br>`:DL_PublicKey<struct CryptoPP::`<br>`EC2NPoint>>` | 16 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x14312b248` · subobject +0x0 · 21 slots
 
@@ -344,18 +344,18 @@ RTTI `CryptoPP::DL_VerifierImpl<struct CryptoPP::DL_SignatureSchemeOptions<class
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::DL_ObjectImpl<class CryptoPP::DL_VerifierBase<struct CryptoPP::ECPPoint>, struct CryptoPP::DL_SignatureSchemeOptions<class CryptoPP::DL_SS<struct CryptoPP::DL_Keys_ECDSA<class CryptoPP::ECP>, class CryptoPP::DL_Algorithm_ECDSA<class CryptoPP::ECP>, class CryptoPP::DL_SignatureMessageEncodingMethod_DSA, class CryptoPP::SHA256, int>, struct CryptoPP::DL_Keys_ECDSA<class CryptoPP::ECP>, class CryptoPP::DL_Algorithm_ECDSA<class CryptoPP::ECP>, class CryptoPP::DL_SignatureMessageEncodingMethod_DSA, class CryptoPP::SHA256>, class CryptoPP::DL_PublicKey_EC<class CryptoPP::ECP>>` | 0 | -1 | 0 | 11 | 64 | - |
-| 2 | `CryptoPP::DL_ObjectImplBase<class CryptoPP::DL_VerifierBase<struct CryptoPP::ECPPoint>, struct CryptoPP::DL_SignatureSchemeOptions<class CryptoPP::DL_SS<struct CryptoPP::DL_Keys_ECDSA<class CryptoPP::ECP>, class CryptoPP::DL_Algorithm_ECDSA<class CryptoPP::ECP>, class CryptoPP::DL_SignatureMessageEncodingMethod_DSA, class CryptoPP::SHA256, int>, struct CryptoPP::DL_Keys_ECDSA<class CryptoPP::ECP>, class CryptoPP::DL_Algorithm_ECDSA<class CryptoPP::ECP>, class CryptoPP::DL_SignatureMessageEncodingMethod_DSA, class CryptoPP::SHA256>, class CryptoPP::DL_PublicKey_EC<class CryptoPP::ECP>>` | 0 | -1 | 0 | 10 | 64 | - |
-| 3 | `CryptoPP::AlgorithmImpl<class CryptoPP::DL_VerifierBase<struct CryptoPP::ECPPoint>, class CryptoPP::DL_SS<struct CryptoPP::DL_Keys_ECDSA<class CryptoPP::ECP>, class CryptoPP::DL_Algorithm_ECDSA<class CryptoPP::ECP>, class CryptoPP::DL_SignatureMessageEncodingMethod_DSA, class CryptoPP::SHA256, int>>` | 0 | -1 | 0 | 9 | 64 | - |
-| 4 | `CryptoPP::DL_VerifierBase<struct CryptoPP::ECPPoint>` | 0 | -1 | 0 | 8 | 64 | - |
-| 5 | `CryptoPP::DL_SignatureSchemeBase<class CryptoPP::PK_Verifier, class CryptoPP::DL_PublicKey<struct CryptoPP::ECPPoint>>` | 0 | -1 | 0 | 7 | 64 | - |
+| 1 | `CryptoPP::DL_ObjectImpl<class`<br>`CryptoPP::DL_VerifierBase<struct`<br>`CryptoPP::ECPPoint>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<class`<br>`CryptoPP::DL_SS<struct CryptoPP::`<br>`DL_Keys_ECDSA<class CryptoPP::`<br>`ECP>, class CryptoPP::`<br>`DL_Algorithm_ECDSA<class`<br>`CryptoPP::ECP>, class CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA256, int>,`<br>`struct CryptoPP::DL_Keys_ECDSA<`<br>`class CryptoPP::ECP>, class`<br>`CryptoPP::DL_Algorithm_ECDSA<`<br>`class CryptoPP::ECP>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA256>, class`<br>`CryptoPP::DL_PublicKey_EC<class`<br>`CryptoPP::ECP>>` | 0 | -1 | 0 | 11 | 64 | - |
+| 2 | `CryptoPP::DL_ObjectImplBase<class`<br>`CryptoPP::DL_VerifierBase<struct`<br>`CryptoPP::ECPPoint>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<class`<br>`CryptoPP::DL_SS<struct CryptoPP::`<br>`DL_Keys_ECDSA<class CryptoPP::`<br>`ECP>, class CryptoPP::`<br>`DL_Algorithm_ECDSA<class`<br>`CryptoPP::ECP>, class CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA256, int>,`<br>`struct CryptoPP::DL_Keys_ECDSA<`<br>`class CryptoPP::ECP>, class`<br>`CryptoPP::DL_Algorithm_ECDSA<`<br>`class CryptoPP::ECP>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA256>, class`<br>`CryptoPP::DL_PublicKey_EC<class`<br>`CryptoPP::ECP>>` | 0 | -1 | 0 | 10 | 64 | - |
+| 3 | `CryptoPP::AlgorithmImpl<class`<br>`CryptoPP::DL_VerifierBase<struct`<br>`CryptoPP::ECPPoint>, class`<br>`CryptoPP::DL_SS<struct CryptoPP::`<br>`DL_Keys_ECDSA<class CryptoPP::`<br>`ECP>, class CryptoPP::`<br>`DL_Algorithm_ECDSA<class`<br>`CryptoPP::ECP>, class CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA256, int>>` | 0 | -1 | 0 | 9 | 64 | - |
+| 4 | `CryptoPP::DL_VerifierBase<struct`<br>`CryptoPP::ECPPoint>` | 0 | -1 | 0 | 8 | 64 | - |
+| 5 | `CryptoPP::DL_SignatureSchemeBase<`<br>`class CryptoPP::PK_Verifier,`<br>`class CryptoPP::DL_PublicKey<`<br>`struct CryptoPP::ECPPoint>>` | 0 | -1 | 0 | 7 | 64 | - |
 | 6 | `CryptoPP::PK_Verifier` | 0 | -1 | 0 | 5 | 64 | - |
 | 7 | `CryptoPP::PK_SignatureScheme` | 0 | -1 | 0 | 0 | 64 | - |
 | 8 | `CryptoPP::PublicKeyAlgorithm` | 8 | -1 | 0 | 3 | 64 | - |
 | 9 | `CryptoPP::AsymmetricAlgorithm` | 8 | -1 | 0 | 2 | 64 | - |
 | 10 | `CryptoPP::Algorithm` | 8 | -1 | 0 | 1 | 64 | - |
 | 11 | `CryptoPP::Clonable` | 8 | -1 | 0 | 0 | 64 | - |
-| 12 | `CryptoPP::DL_Base<class CryptoPP::DL_PublicKey<struct CryptoPP::ECPPoint>>` | 16 | -1 | 0 | 0 | 64 | - |
+| 12 | `CryptoPP::DL_Base<class CryptoPP:`<br>`:DL_PublicKey<struct CryptoPP::`<br>`ECPPoint>>` | 16 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x14312b478` · subobject +0x0 · 21 slots
 
@@ -418,18 +418,18 @@ RTTI `CryptoPP::DL_VerifierImpl<struct CryptoPP::DL_SignatureSchemeOptions<class
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::DL_ObjectImpl<class CryptoPP::DL_VerifierBase<class CryptoPP::Integer>, struct CryptoPP::DL_SignatureSchemeOptions<class CryptoPP::DL_SS<struct CryptoPP::DL_SignatureKeys_GFP, class CryptoPP::DL_Algorithm_GDSA<class CryptoPP::Integer>, class CryptoPP::DL_SignatureMessageEncodingMethod_DSA, class CryptoPP::SHA1, int>, struct CryptoPP::DL_SignatureKeys_GFP, class CryptoPP::DL_Algorithm_GDSA<class CryptoPP::Integer>, class CryptoPP::DL_SignatureMessageEncodingMethod_DSA, class CryptoPP::SHA1>, class CryptoPP::DL_PublicKey_GFP<class CryptoPP::DL_GroupParameters_GFP>>` | 0 | -1 | 0 | 11 | 64 | - |
-| 2 | `CryptoPP::DL_ObjectImplBase<class CryptoPP::DL_VerifierBase<class CryptoPP::Integer>, struct CryptoPP::DL_SignatureSchemeOptions<class CryptoPP::DL_SS<struct CryptoPP::DL_SignatureKeys_GFP, class CryptoPP::DL_Algorithm_GDSA<class CryptoPP::Integer>, class CryptoPP::DL_SignatureMessageEncodingMethod_DSA, class CryptoPP::SHA1, int>, struct CryptoPP::DL_SignatureKeys_GFP, class CryptoPP::DL_Algorithm_GDSA<class CryptoPP::Integer>, class CryptoPP::DL_SignatureMessageEncodingMethod_DSA, class CryptoPP::SHA1>, class CryptoPP::DL_PublicKey_GFP<class CryptoPP::DL_GroupParameters_GFP>>` | 0 | -1 | 0 | 10 | 64 | - |
-| 3 | `CryptoPP::AlgorithmImpl<class CryptoPP::DL_VerifierBase<class CryptoPP::Integer>, class CryptoPP::DL_SS<struct CryptoPP::DL_SignatureKeys_GFP, class CryptoPP::DL_Algorithm_GDSA<class CryptoPP::Integer>, class CryptoPP::DL_SignatureMessageEncodingMethod_DSA, class CryptoPP::SHA1, int>>` | 0 | -1 | 0 | 9 | 64 | - |
-| 4 | `CryptoPP::DL_VerifierBase<class CryptoPP::Integer>` | 0 | -1 | 0 | 8 | 64 | - |
-| 5 | `CryptoPP::DL_SignatureSchemeBase<class CryptoPP::PK_Verifier, class CryptoPP::DL_PublicKey<class CryptoPP::Integer>>` | 0 | -1 | 0 | 7 | 64 | - |
+| 1 | `CryptoPP::DL_ObjectImpl<class`<br>`CryptoPP::DL_VerifierBase<class`<br>`CryptoPP::Integer>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<class`<br>`CryptoPP::DL_SS<struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_GDSA<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA1, int>,`<br>`struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_GDSA<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA1>, class`<br>`CryptoPP::DL_PublicKey_GFP<class`<br>`CryptoPP::DL_GroupParameters_GFP>`<br>`>` | 0 | -1 | 0 | 11 | 64 | - |
+| 2 | `CryptoPP::DL_ObjectImplBase<class`<br>`CryptoPP::DL_VerifierBase<class`<br>`CryptoPP::Integer>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<class`<br>`CryptoPP::DL_SS<struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_GDSA<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA1, int>,`<br>`struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_GDSA<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA1>, class`<br>`CryptoPP::DL_PublicKey_GFP<class`<br>`CryptoPP::DL_GroupParameters_GFP>`<br>`>` | 0 | -1 | 0 | 10 | 64 | - |
+| 3 | `CryptoPP::AlgorithmImpl<class`<br>`CryptoPP::DL_VerifierBase<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::DL_SS<struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_GDSA<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA1, int>>` | 0 | -1 | 0 | 9 | 64 | - |
+| 4 | `CryptoPP::DL_VerifierBase<class`<br>`CryptoPP::Integer>` | 0 | -1 | 0 | 8 | 64 | - |
+| 5 | `CryptoPP::DL_SignatureSchemeBase<`<br>`class CryptoPP::PK_Verifier,`<br>`class CryptoPP::DL_PublicKey<`<br>`class CryptoPP::Integer>>` | 0 | -1 | 0 | 7 | 64 | - |
 | 6 | `CryptoPP::PK_Verifier` | 0 | -1 | 0 | 5 | 64 | - |
 | 7 | `CryptoPP::PK_SignatureScheme` | 0 | -1 | 0 | 0 | 64 | - |
 | 8 | `CryptoPP::PublicKeyAlgorithm` | 8 | -1 | 0 | 3 | 64 | - |
 | 9 | `CryptoPP::AsymmetricAlgorithm` | 8 | -1 | 0 | 2 | 64 | - |
 | 10 | `CryptoPP::Algorithm` | 8 | -1 | 0 | 1 | 64 | - |
 | 11 | `CryptoPP::Clonable` | 8 | -1 | 0 | 0 | 64 | - |
-| 12 | `CryptoPP::DL_Base<class CryptoPP::DL_PublicKey<class CryptoPP::Integer>>` | 16 | -1 | 0 | 0 | 64 | - |
+| 12 | `CryptoPP::DL_Base<class CryptoPP:`<br>`:DL_PublicKey<class CryptoPP::`<br>`Integer>>` | 16 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x14312f878` · subobject +0x0 · 21 slots
 
@@ -492,18 +492,18 @@ RTTI `CryptoPP::DL_VerifierImpl<struct CryptoPP::DL_SignatureSchemeOptions<class
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::DL_ObjectImpl<class CryptoPP::DL_VerifierBase<class CryptoPP::Integer>, struct CryptoPP::DL_SignatureSchemeOptions<class CryptoPP::DL_SS<struct CryptoPP::DL_SignatureKeys_GFP, class CryptoPP::DL_Algorithm_NR<class CryptoPP::Integer>, class CryptoPP::DL_SignatureMessageEncodingMethod_NR, class CryptoPP::SHA1, int>, struct CryptoPP::DL_SignatureKeys_GFP, class CryptoPP::DL_Algorithm_NR<class CryptoPP::Integer>, class CryptoPP::DL_SignatureMessageEncodingMethod_NR, class CryptoPP::SHA1>, class CryptoPP::DL_PublicKey_GFP<class CryptoPP::DL_GroupParameters_GFP>>` | 0 | -1 | 0 | 11 | 64 | - |
-| 2 | `CryptoPP::DL_ObjectImplBase<class CryptoPP::DL_VerifierBase<class CryptoPP::Integer>, struct CryptoPP::DL_SignatureSchemeOptions<class CryptoPP::DL_SS<struct CryptoPP::DL_SignatureKeys_GFP, class CryptoPP::DL_Algorithm_NR<class CryptoPP::Integer>, class CryptoPP::DL_SignatureMessageEncodingMethod_NR, class CryptoPP::SHA1, int>, struct CryptoPP::DL_SignatureKeys_GFP, class CryptoPP::DL_Algorithm_NR<class CryptoPP::Integer>, class CryptoPP::DL_SignatureMessageEncodingMethod_NR, class CryptoPP::SHA1>, class CryptoPP::DL_PublicKey_GFP<class CryptoPP::DL_GroupParameters_GFP>>` | 0 | -1 | 0 | 10 | 64 | - |
-| 3 | `CryptoPP::AlgorithmImpl<class CryptoPP::DL_VerifierBase<class CryptoPP::Integer>, class CryptoPP::DL_SS<struct CryptoPP::DL_SignatureKeys_GFP, class CryptoPP::DL_Algorithm_NR<class CryptoPP::Integer>, class CryptoPP::DL_SignatureMessageEncodingMethod_NR, class CryptoPP::SHA1, int>>` | 0 | -1 | 0 | 9 | 64 | - |
-| 4 | `CryptoPP::DL_VerifierBase<class CryptoPP::Integer>` | 0 | -1 | 0 | 8 | 64 | - |
-| 5 | `CryptoPP::DL_SignatureSchemeBase<class CryptoPP::PK_Verifier, class CryptoPP::DL_PublicKey<class CryptoPP::Integer>>` | 0 | -1 | 0 | 7 | 64 | - |
+| 1 | `CryptoPP::DL_ObjectImpl<class`<br>`CryptoPP::DL_VerifierBase<class`<br>`CryptoPP::Integer>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<class`<br>`CryptoPP::DL_SS<struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_NR<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_NR,`<br>`class CryptoPP::SHA1, int>,`<br>`struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_NR<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_NR,`<br>`class CryptoPP::SHA1>, class`<br>`CryptoPP::DL_PublicKey_GFP<class`<br>`CryptoPP::DL_GroupParameters_GFP>`<br>`>` | 0 | -1 | 0 | 11 | 64 | - |
+| 2 | `CryptoPP::DL_ObjectImplBase<class`<br>`CryptoPP::DL_VerifierBase<class`<br>`CryptoPP::Integer>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<class`<br>`CryptoPP::DL_SS<struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_NR<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_NR,`<br>`class CryptoPP::SHA1, int>,`<br>`struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_NR<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_NR,`<br>`class CryptoPP::SHA1>, class`<br>`CryptoPP::DL_PublicKey_GFP<class`<br>`CryptoPP::DL_GroupParameters_GFP>`<br>`>` | 0 | -1 | 0 | 10 | 64 | - |
+| 3 | `CryptoPP::AlgorithmImpl<class`<br>`CryptoPP::DL_VerifierBase<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::DL_SS<struct CryptoPP::`<br>`DL_SignatureKeys_GFP, class`<br>`CryptoPP::DL_Algorithm_NR<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_NR,`<br>`class CryptoPP::SHA1, int>>` | 0 | -1 | 0 | 9 | 64 | - |
+| 4 | `CryptoPP::DL_VerifierBase<class`<br>`CryptoPP::Integer>` | 0 | -1 | 0 | 8 | 64 | - |
+| 5 | `CryptoPP::DL_SignatureSchemeBase<`<br>`class CryptoPP::PK_Verifier,`<br>`class CryptoPP::DL_PublicKey<`<br>`class CryptoPP::Integer>>` | 0 | -1 | 0 | 7 | 64 | - |
 | 6 | `CryptoPP::PK_Verifier` | 0 | -1 | 0 | 5 | 64 | - |
 | 7 | `CryptoPP::PK_SignatureScheme` | 0 | -1 | 0 | 0 | 64 | - |
 | 8 | `CryptoPP::PublicKeyAlgorithm` | 8 | -1 | 0 | 3 | 64 | - |
 | 9 | `CryptoPP::AsymmetricAlgorithm` | 8 | -1 | 0 | 2 | 64 | - |
 | 10 | `CryptoPP::Algorithm` | 8 | -1 | 0 | 1 | 64 | - |
 | 11 | `CryptoPP::Clonable` | 8 | -1 | 0 | 0 | 64 | - |
-| 12 | `CryptoPP::DL_Base<class CryptoPP::DL_PublicKey<class CryptoPP::Integer>>` | 16 | -1 | 0 | 0 | 64 | - |
+| 12 | `CryptoPP::DL_Base<class CryptoPP:`<br>`:DL_PublicKey<class CryptoPP::`<br>`Integer>>` | 16 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x14312fa78` · subobject +0x0 · 21 slots
 
@@ -566,18 +566,18 @@ RTTI `CryptoPP::DL_VerifierImpl<struct CryptoPP::DL_SignatureSchemeOptions<class
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::DL_ObjectImpl<class CryptoPP::DL_VerifierBase<class CryptoPP::Integer>, struct CryptoPP::DL_SignatureSchemeOptions<class CryptoPP::DSA2<class CryptoPP::SHA1>, struct CryptoPP::DL_Keys_DSA, class CryptoPP::DL_Algorithm_GDSA<class CryptoPP::Integer>, class CryptoPP::DL_SignatureMessageEncodingMethod_DSA, class CryptoPP::SHA1>, class CryptoPP::DL_PublicKey_GFP<class CryptoPP::DL_GroupParameters_DSA>>` | 0 | -1 | 0 | 11 | 64 | - |
-| 2 | `CryptoPP::DL_ObjectImplBase<class CryptoPP::DL_VerifierBase<class CryptoPP::Integer>, struct CryptoPP::DL_SignatureSchemeOptions<class CryptoPP::DSA2<class CryptoPP::SHA1>, struct CryptoPP::DL_Keys_DSA, class CryptoPP::DL_Algorithm_GDSA<class CryptoPP::Integer>, class CryptoPP::DL_SignatureMessageEncodingMethod_DSA, class CryptoPP::SHA1>, class CryptoPP::DL_PublicKey_GFP<class CryptoPP::DL_GroupParameters_DSA>>` | 0 | -1 | 0 | 10 | 64 | - |
-| 3 | `CryptoPP::AlgorithmImpl<class CryptoPP::DL_VerifierBase<class CryptoPP::Integer>, class CryptoPP::DSA2<class CryptoPP::SHA1>>` | 0 | -1 | 0 | 9 | 64 | - |
-| 4 | `CryptoPP::DL_VerifierBase<class CryptoPP::Integer>` | 0 | -1 | 0 | 8 | 64 | - |
-| 5 | `CryptoPP::DL_SignatureSchemeBase<class CryptoPP::PK_Verifier, class CryptoPP::DL_PublicKey<class CryptoPP::Integer>>` | 0 | -1 | 0 | 7 | 64 | - |
+| 1 | `CryptoPP::DL_ObjectImpl<class`<br>`CryptoPP::DL_VerifierBase<class`<br>`CryptoPP::Integer>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<class`<br>`CryptoPP::DSA2<class CryptoPP::`<br>`SHA1>, struct CryptoPP::`<br>`DL_Keys_DSA, class CryptoPP::`<br>`DL_Algorithm_GDSA<class CryptoPP:`<br>`:Integer>, class CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA1>, class`<br>`CryptoPP::DL_PublicKey_GFP<class`<br>`CryptoPP::DL_GroupParameters_DSA>`<br>`>` | 0 | -1 | 0 | 11 | 64 | - |
+| 2 | `CryptoPP::DL_ObjectImplBase<class`<br>`CryptoPP::DL_VerifierBase<class`<br>`CryptoPP::Integer>, struct`<br>`CryptoPP::`<br>`DL_SignatureSchemeOptions<class`<br>`CryptoPP::DSA2<class CryptoPP::`<br>`SHA1>, struct CryptoPP::`<br>`DL_Keys_DSA, class CryptoPP::`<br>`DL_Algorithm_GDSA<class CryptoPP:`<br>`:Integer>, class CryptoPP::`<br>`DL_SignatureMessageEncodingMethod_DSA,`<br>`class CryptoPP::SHA1>, class`<br>`CryptoPP::DL_PublicKey_GFP<class`<br>`CryptoPP::DL_GroupParameters_DSA>`<br>`>` | 0 | -1 | 0 | 10 | 64 | - |
+| 3 | `CryptoPP::AlgorithmImpl<class`<br>`CryptoPP::DL_VerifierBase<class`<br>`CryptoPP::Integer>, class`<br>`CryptoPP::DSA2<class CryptoPP::`<br>`SHA1>>` | 0 | -1 | 0 | 9 | 64 | - |
+| 4 | `CryptoPP::DL_VerifierBase<class`<br>`CryptoPP::Integer>` | 0 | -1 | 0 | 8 | 64 | - |
+| 5 | `CryptoPP::DL_SignatureSchemeBase<`<br>`class CryptoPP::PK_Verifier,`<br>`class CryptoPP::DL_PublicKey<`<br>`class CryptoPP::Integer>>` | 0 | -1 | 0 | 7 | 64 | - |
 | 6 | `CryptoPP::PK_Verifier` | 0 | -1 | 0 | 5 | 64 | - |
 | 7 | `CryptoPP::PK_SignatureScheme` | 0 | -1 | 0 | 0 | 64 | - |
 | 8 | `CryptoPP::PublicKeyAlgorithm` | 8 | -1 | 0 | 3 | 64 | - |
 | 9 | `CryptoPP::AsymmetricAlgorithm` | 8 | -1 | 0 | 2 | 64 | - |
 | 10 | `CryptoPP::Algorithm` | 8 | -1 | 0 | 1 | 64 | - |
 | 11 | `CryptoPP::Clonable` | 8 | -1 | 0 | 0 | 64 | - |
-| 12 | `CryptoPP::DL_Base<class CryptoPP::DL_PublicKey<class CryptoPP::Integer>>` | 16 | -1 | 0 | 0 | 64 | - |
+| 12 | `CryptoPP::DL_Base<class CryptoPP:`<br>`:DL_PublicKey<class CryptoPP::`<br>`Integer>>` | 16 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x14312b760` · subobject +0x0 · 21 slots
 
@@ -640,7 +640,7 @@ RTTI `CryptoPP::EC2N` · TD `0x143aa23f8` · 1 RTTI vftables, 13 slots · flags:
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::AbstractGroup<struct CryptoPP::EC2NPoint>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `CryptoPP::AbstractGroup<struct`<br>`CryptoPP::EC2NPoint>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x143126118` · subobject +0x0 · 13 slots
 
@@ -680,7 +680,7 @@ RTTI `CryptoPP::ECP` · TD `0x143aa23d0` · 1 RTTI vftables, 13 slots · flags: 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::AbstractGroup<struct CryptoPP::ECPPoint>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `CryptoPP::AbstractGroup<struct`<br>`CryptoPP::ECPPoint>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x143126288` · subobject +0x0 · 13 slots
 
@@ -712,7 +712,7 @@ RTTI `CryptoPP::EcPrecomputation<class CryptoPP::EC2N>` · TD `0x143aa41c0` · 1
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::DL_GroupPrecomputation<struct CryptoPP::EC2NPoint>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `CryptoPP::DL_GroupPrecomputation<`<br>`struct CryptoPP::EC2NPoint>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x143126250` · subobject +0x0 · 6 slots
 
@@ -737,7 +737,7 @@ RTTI `CryptoPP::EcPrecomputation<class CryptoPP::ECP>` · TD `0x143aa4370` · 1 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::DL_GroupPrecomputation<struct CryptoPP::ECPPoint>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `CryptoPP::DL_GroupPrecomputation<`<br>`struct CryptoPP::ECPPoint>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x1431263c0` · subobject +0x0 · 6 slots
 
@@ -792,9 +792,9 @@ RTTI `CryptoPP::EuclideanDomainOf<class CryptoPP::Integer>` · TD `0x143aa7bb0` 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::AbstractEuclideanDomain<class CryptoPP::Integer>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `CryptoPP::AbstractRing<class CryptoPP::Integer>` | 0 | -1 | 0 | 1 | 64 | - |
-| 3 | `CryptoPP::AbstractGroup<class CryptoPP::Integer>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `CryptoPP::AbstractEuclideanDomain<`<br>`class CryptoPP::Integer>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `CryptoPP::AbstractRing<class`<br>`CryptoPP::Integer>` | 0 | -1 | 0 | 1 | 64 | - |
+| 3 | `CryptoPP::AbstractGroup<class`<br>`CryptoPP::Integer>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x14312dad0` · subobject +0x0 · 26 slots
 
@@ -839,9 +839,9 @@ RTTI `CryptoPP::EuclideanDomainOf<class CryptoPP::PolynomialMod2>` · TD `0x143a
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::AbstractEuclideanDomain<class CryptoPP::PolynomialMod2>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `CryptoPP::AbstractRing<class CryptoPP::PolynomialMod2>` | 0 | -1 | 0 | 1 | 64 | - |
-| 3 | `CryptoPP::AbstractGroup<class CryptoPP::PolynomialMod2>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `CryptoPP::AbstractEuclideanDomain<`<br>`class CryptoPP::PolynomialMod2>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `CryptoPP::AbstractRing<class`<br>`CryptoPP::PolynomialMod2>` | 0 | -1 | 0 | 1 | 64 | - |
+| 3 | `CryptoPP::AbstractGroup<class`<br>`CryptoPP::PolynomialMod2>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x143125de0` · subobject +0x0 · 26 slots
 
@@ -983,7 +983,7 @@ COL `0x1432d2ee8` · cdOffset 0
 | 44 | `0x1423140f0` | `CryptoPP::Filter::NewDefaultAttachment` | - |
 | 45 | `0x140390e50` | `CryptoPP::Filter::ShouldPropagateMessageEnd` | - |
 | 46 | `0x140390e60` | `CryptoPP::Filter::ShouldPropagateMessageSeriesEnd` | - |
-| 47 | `0x140390830` | `CryptoPP::FilterWithBufferedInput::InitializeDerivedAndReturnNewSizes` | - |
+| 47 | `0x140390830` | `CryptoPP::FilterWithBufferedInput::`<br>`InitializeDerivedAndReturnNewSizes` | - |
 | 48 | `0x140390820` | `CryptoPP::FilterWithBufferedInput::InitializeDerived` | - |
 | 49 | `0x14280ef52` | `Unk_CMISAnchorSvc::DecRefCount` | - |
 | 50 | `0x140390ba0` | `CryptoPP::FilterWithBufferedInput::NextPutSingle` | - |
@@ -1029,9 +1029,9 @@ RTTI `CryptoPP::GF2NP` · TD `0x143aa3de0` · 1 RTTI vftables, 25 slots · flags
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::QuotientRing<class CryptoPP::EuclideanDomainOf<class CryptoPP::PolynomialMod2>>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `CryptoPP::AbstractRing<class CryptoPP::PolynomialMod2>` | 0 | -1 | 0 | 1 | 64 | - |
-| 3 | `CryptoPP::AbstractGroup<class CryptoPP::PolynomialMod2>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `CryptoPP::QuotientRing<class`<br>`CryptoPP::EuclideanDomainOf<class`<br>`CryptoPP::PolynomialMod2>>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `CryptoPP::AbstractRing<class`<br>`CryptoPP::PolynomialMod2>` | 0 | -1 | 0 | 1 | 64 | - |
+| 3 | `CryptoPP::AbstractGroup<class`<br>`CryptoPP::PolynomialMod2>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x143125f78` · subobject +0x0 · 25 slots
 
@@ -1076,9 +1076,9 @@ RTTI `CryptoPP::GF2NPP` · TD `0x143aa4030` · 1 RTTI vftables, 25 slots · flag
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `CryptoPP::GF2NP` | 0 | -1 | 0 | 3 | 64 | - |
-| 2 | `CryptoPP::QuotientRing<class CryptoPP::EuclideanDomainOf<class CryptoPP::PolynomialMod2>>` | 0 | -1 | 0 | 2 | 64 | - |
-| 3 | `CryptoPP::AbstractRing<class CryptoPP::PolynomialMod2>` | 0 | -1 | 0 | 1 | 64 | - |
-| 4 | `CryptoPP::AbstractGroup<class CryptoPP::PolynomialMod2>` | 0 | -1 | 0 | 0 | 64 | - |
+| 2 | `CryptoPP::QuotientRing<class`<br>`CryptoPP::EuclideanDomainOf<class`<br>`CryptoPP::PolynomialMod2>>` | 0 | -1 | 0 | 2 | 64 | - |
+| 3 | `CryptoPP::AbstractRing<class`<br>`CryptoPP::PolynomialMod2>` | 0 | -1 | 0 | 1 | 64 | - |
+| 4 | `CryptoPP::AbstractGroup<class`<br>`CryptoPP::PolynomialMod2>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x143126048` · subobject +0x0 · 25 slots
 
@@ -1123,9 +1123,9 @@ RTTI `CryptoPP::GF2NT` · TD `0x143aab188` · 1 RTTI vftables, 25 slots · flags
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `CryptoPP::GF2NP` | 0 | -1 | 0 | 3 | 64 | - |
-| 2 | `CryptoPP::QuotientRing<class CryptoPP::EuclideanDomainOf<class CryptoPP::PolynomialMod2>>` | 0 | -1 | 0 | 2 | 64 | - |
-| 3 | `CryptoPP::AbstractRing<class CryptoPP::PolynomialMod2>` | 0 | -1 | 0 | 1 | 64 | - |
-| 4 | `CryptoPP::AbstractGroup<class CryptoPP::PolynomialMod2>` | 0 | -1 | 0 | 0 | 64 | - |
+| 2 | `CryptoPP::QuotientRing<class`<br>`CryptoPP::EuclideanDomainOf<class`<br>`CryptoPP::PolynomialMod2>>` | 0 | -1 | 0 | 2 | 64 | - |
+| 3 | `CryptoPP::AbstractRing<class`<br>`CryptoPP::PolynomialMod2>` | 0 | -1 | 0 | 1 | 64 | - |
+| 4 | `CryptoPP::AbstractGroup<class`<br>`CryptoPP::PolynomialMod2>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x143130c58` · subobject +0x0 · 25 slots
 
@@ -1169,7 +1169,7 @@ RTTI `CryptoPP::Grouper` · TD `0x143a58788` · 2 RTTI vftables, 50 slots · fla
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::Bufferless<class CryptoPP::Filter>` | 0 | -1 | 0 | 6 | 64 | - |
+| 1 | `CryptoPP::Bufferless<class`<br>`CryptoPP::Filter>` | 0 | -1 | 0 | 6 | 64 | - |
 | 2 | `CryptoPP::Filter` | 0 | -1 | 0 | 5 | 64 | - |
 | 3 | `CryptoPP::BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
 | 4 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
@@ -1251,7 +1251,7 @@ RTTI `CryptoPP::HashFilter` · TD `0x143aa1370` · 2 RTTI vftables, 50 slots · 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::Bufferless<class CryptoPP::Filter>` | 0 | -1 | 0 | 6 | 64 | - |
+| 1 | `CryptoPP::Bufferless<class`<br>`CryptoPP::Filter>` | 0 | -1 | 0 | 6 | 64 | - |
 | 2 | `CryptoPP::Filter` | 0 | -1 | 0 | 5 | 64 | - |
 | 3 | `CryptoPP::BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
 | 4 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
@@ -1479,7 +1479,7 @@ RTTI `CryptoPP::HexDecoder` · TD `0x143aa43b8` · 2 RTTI vftables, 51 slots · 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `CryptoPP::BaseN_Decoder` | 0 | -1 | 0 | 7 | 64 | - |
-| 2 | `CryptoPP::Unflushable<class CryptoPP::Filter>` | 0 | -1 | 0 | 6 | 64 | - |
+| 2 | `CryptoPP::Unflushable<class`<br>`CryptoPP::Filter>` | 0 | -1 | 0 | 6 | 64 | - |
 | 3 | `CryptoPP::Filter` | 0 | -1 | 0 | 5 | 64 | - |
 | 4 | `CryptoPP::BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
 | 5 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
@@ -1625,7 +1625,7 @@ COL `0x1432301b8` · cdOffset 0
 | 44 | `0x1423140f0` | `CryptoPP::Filter::NewDefaultAttachment` | - |
 | 45 | `0x140390e50` | `CryptoPP::Filter::ShouldPropagateMessageEnd` | - |
 | 46 | `0x140390e60` | `CryptoPP::Filter::ShouldPropagateMessageSeriesEnd` | - |
-| 47 | `0x140390830` | `CryptoPP::FilterWithBufferedInput::InitializeDerivedAndReturnNewSizes` | - |
+| 47 | `0x140390830` | `CryptoPP::FilterWithBufferedInput::`<br>`InitializeDerivedAndReturnNewSizes` | - |
 | 48 | `0x140390820` | `CryptoPP::FilterWithBufferedInput::InitializeDerived` | - |
 | 49 | `0x1403906a0` | `CryptoPP::SimpleProxyFilter::FirstPut` | - |
 | 50 | `0x140390ba0` | `CryptoPP::FilterWithBufferedInput::NextPutSingle` | - |
@@ -1655,12 +1655,12 @@ RTTI `CryptoPP::HMAC<class CryptoPP::SHA1>` · TD `0x143aa8668` · 2 RTTI vftabl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::MessageAuthenticationCodeImpl<class CryptoPP::HMAC_Base, class CryptoPP::HMAC<class CryptoPP::SHA1>>` | 0 | -1 | 0 | 9 | 64 | - |
-| 2 | `CryptoPP::AlgorithmImpl<class CryptoPP::SimpleKeyingInterfaceImpl<class CryptoPP::HMAC_Base, class CryptoPP::HMAC<class CryptoPP::SHA1>>, class CryptoPP::HMAC<class CryptoPP::SHA1>>` | 0 | -1 | 0 | 8 | 64 | - |
-| 3 | `CryptoPP::SimpleKeyingInterfaceImpl<class CryptoPP::HMAC_Base, class CryptoPP::HMAC<class CryptoPP::SHA1>>` | 0 | -1 | 0 | 7 | 64 | - |
+| 1 | `CryptoPP::`<br>`MessageAuthenticationCodeImpl<`<br>`class CryptoPP::HMAC_Base, class`<br>`CryptoPP::HMAC<class CryptoPP::`<br>`SHA1>>` | 0 | -1 | 0 | 9 | 64 | - |
+| 2 | `CryptoPP::AlgorithmImpl<class`<br>`CryptoPP::`<br>`SimpleKeyingInterfaceImpl<class`<br>`CryptoPP::HMAC_Base, class`<br>`CryptoPP::HMAC<class CryptoPP::`<br>`SHA1>>, class CryptoPP::HMAC<`<br>`class CryptoPP::SHA1>>` | 0 | -1 | 0 | 8 | 64 | - |
+| 3 | `CryptoPP::`<br>`SimpleKeyingInterfaceImpl<class`<br>`CryptoPP::HMAC_Base, class`<br>`CryptoPP::HMAC<class CryptoPP::`<br>`SHA1>>` | 0 | -1 | 0 | 7 | 64 | - |
 | 4 | `CryptoPP::HMAC_Base` | 0 | -1 | 0 | 6 | 64 | - |
-| 5 | `CryptoPP::VariableKeyLength<16, 0, 2147483647, 1, 4, 0>` | 16 | -1 | 0 | 0 | 64 | - |
-| 6 | `CryptoPP::MessageAuthenticationCode` | 0 | -1 | 0 | 4 | 64 | - |
+| 5 | `CryptoPP::VariableKeyLength<16,`<br>`0, 2147483647, 1, 4, 0>` | 16 | -1 | 0 | 0 | 64 | - |
+| 6 | `CryptoPP::`<br>`MessageAuthenticationCode` | 0 | -1 | 0 | 4 | 64 | - |
 | 7 | `CryptoPP::SimpleKeyingInterface` | 0 | -1 | 0 | 0 | 64 | - |
 | 8 | `CryptoPP::HashTransformation` | 8 | -1 | 0 | 2 | 64 | - |
 | 9 | `CryptoPP::Algorithm` | 8 | -1 | 0 | 1 | 64 | - |
@@ -2034,7 +2034,7 @@ COL `0x1432dbc90` · cdOffset 0
 | 7 | `0x142306380` | `CryptoPP::RandomNumberGenerator::GenerateWord32` | - |
 | 8 | `0x142367030` | `FUN_142367030` | - |
 | 9 | `0x142305e70` | `CryptoPP::RandomNumberGenerator::DiscardBytes` | - |
-| 10 | `0x1423060f0` | `CryptoPP::RandomNumberGenerator::GenerateIntoBufferedTransformation` | - |
+| 10 | `0x1423060f0` | `CryptoPP::RandomNumberGenerator::`<br>`GenerateIntoBufferedTransformation` | - |
 
 ## CryptoPP::KeyAgreementAlgorithm
 
@@ -2062,7 +2062,7 @@ RTTI `CryptoPP::MaurerRandomnessTest` · TD `0x143aab208` · 2 RTTI vftables, 47
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::Bufferless<class CryptoPP::Sink>` | 0 | -1 | 0 | 5 | 64 | - |
+| 1 | `CryptoPP::Bufferless<class`<br>`CryptoPP::Sink>` | 0 | -1 | 0 | 5 | 64 | - |
 | 2 | `CryptoPP::Sink` | 0 | -1 | 0 | 4 | 64 | - |
 | 3 | `CryptoPP::BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
 | 4 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
@@ -2148,11 +2148,11 @@ RTTI `CryptoPP::MessageAuthenticationCodeImpl<class CryptoPP::HMAC_Base, class C
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::AlgorithmImpl<class CryptoPP::SimpleKeyingInterfaceImpl<class CryptoPP::HMAC_Base, class CryptoPP::HMAC<class CryptoPP::SHA1>>, class CryptoPP::HMAC<class CryptoPP::SHA1>>` | 0 | -1 | 0 | 8 | 64 | - |
-| 2 | `CryptoPP::SimpleKeyingInterfaceImpl<class CryptoPP::HMAC_Base, class CryptoPP::HMAC<class CryptoPP::SHA1>>` | 0 | -1 | 0 | 7 | 64 | - |
+| 1 | `CryptoPP::AlgorithmImpl<class`<br>`CryptoPP::`<br>`SimpleKeyingInterfaceImpl<class`<br>`CryptoPP::HMAC_Base, class`<br>`CryptoPP::HMAC<class CryptoPP::`<br>`SHA1>>, class CryptoPP::HMAC<class`<br>`CryptoPP::SHA1>>` | 0 | -1 | 0 | 8 | 64 | - |
+| 2 | `CryptoPP::`<br>`SimpleKeyingInterfaceImpl<class`<br>`CryptoPP::HMAC_Base, class`<br>`CryptoPP::HMAC<class CryptoPP::`<br>`SHA1>>` | 0 | -1 | 0 | 7 | 64 | - |
 | 3 | `CryptoPP::HMAC_Base` | 0 | -1 | 0 | 6 | 64 | - |
-| 4 | `CryptoPP::VariableKeyLength<16, 0, 2147483647, 1, 4, 0>` | 16 | -1 | 0 | 0 | 64 | - |
-| 5 | `CryptoPP::MessageAuthenticationCode` | 0 | -1 | 0 | 4 | 64 | - |
+| 4 | `CryptoPP::VariableKeyLength<16, 0,`<br>`2147483647, 1, 4, 0>` | 16 | -1 | 0 | 0 | 64 | - |
+| 5 | `CryptoPP::`<br>`MessageAuthenticationCode` | 0 | -1 | 0 | 4 | 64 | - |
 | 6 | `CryptoPP::SimpleKeyingInterface` | 0 | -1 | 0 | 0 | 64 | - |
 | 7 | `CryptoPP::HashTransformation` | 8 | -1 | 0 | 2 | 64 | - |
 | 8 | `CryptoPP::Algorithm` | 8 | -1 | 0 | 1 | 64 | - |
@@ -2216,7 +2216,7 @@ RTTI `CryptoPP::MessageQueue` · TD `0x143aa7920` · 2 RTTI vftables, 47 slots �
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::AutoSignaling<class CryptoPP::BufferedTransformation>` | 0 | -1 | 0 | 4 | 64 | - |
+| 1 | `CryptoPP::AutoSignaling<class`<br>`CryptoPP::BufferedTransformation>` | 0 | -1 | 0 | 4 | 64 | - |
 | 2 | `CryptoPP::BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
 | 3 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
 | 4 | `CryptoPP::Clonable` | 0 | -1 | 0 | 0 | 64 | - |
@@ -2301,7 +2301,7 @@ RTTI `CryptoPP::ModExpPrecomputation` · TD `0x143aa34b0` · 1 RTTI vftables, 6 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::DL_GroupPrecomputation<class CryptoPP::Integer>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `CryptoPP::DL_GroupPrecomputation<`<br>`class CryptoPP::Integer>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x143124fb8` · subobject +0x0 · 6 slots
 
@@ -2326,8 +2326,8 @@ RTTI `CryptoPP::ModularArithmetic` · TD `0x143aa2e58` · 1 RTTI vftables, 27 sl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::AbstractRing<class CryptoPP::Integer>` | 0 | -1 | 0 | 1 | 64 | - |
-| 2 | `CryptoPP::AbstractGroup<class CryptoPP::Integer>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `CryptoPP::AbstractRing<class`<br>`CryptoPP::Integer>` | 0 | -1 | 0 | 1 | 64 | - |
+| 2 | `CryptoPP::AbstractGroup<class`<br>`CryptoPP::Integer>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x143124748` · subobject +0x0 · 27 slots
 
@@ -2374,8 +2374,8 @@ RTTI `CryptoPP::MontgomeryRepresentation` · TD `0x143aa2f28` · 1 RTTI vftables
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `CryptoPP::ModularArithmetic` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `CryptoPP::AbstractRing<class CryptoPP::Integer>` | 0 | -1 | 0 | 1 | 64 | - |
-| 3 | `CryptoPP::AbstractGroup<class CryptoPP::Integer>` | 0 | -1 | 0 | 0 | 64 | - |
+| 2 | `CryptoPP::AbstractRing<class`<br>`CryptoPP::Integer>` | 0 | -1 | 0 | 1 | 64 | - |
+| 3 | `CryptoPP::AbstractGroup<class`<br>`CryptoPP::Integer>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x143124828` · subobject +0x0 · 27 slots
 
@@ -2472,7 +2472,7 @@ COL `0x1432defe8` · cdOffset 0
 | 7 | `0x142306380` | `CryptoPP::RandomNumberGenerator::GenerateWord32` | - |
 | 8 | `0x14238fd60` | `FUN_14238fd60` | - |
 | 9 | `0x142305e70` | `CryptoPP::RandomNumberGenerator::DiscardBytes` | - |
-| 10 | `0x1423060f0` | `CryptoPP::RandomNumberGenerator::GenerateIntoBufferedTransformation` | - |
+| 10 | `0x1423060f0` | `CryptoPP::RandomNumberGenerator::`<br>`GenerateIntoBufferedTransformation` | - |
 
 ## CryptoPP::NotCopyable
 
@@ -2536,8 +2536,8 @@ RTTI `CryptoPP::NullStore` · TD `0x143aab1b0` · 2 RTTI vftables, 48 slots · f
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `CryptoPP::Store` | 0 | -1 | 0 | 6 | 64 | - |
-| 2 | `CryptoPP::AutoSignaling<class CryptoPP::InputRejecting<class CryptoPP::BufferedTransformation>>` | 0 | -1 | 0 | 5 | 64 | - |
-| 3 | `CryptoPP::InputRejecting<class CryptoPP::BufferedTransformation>` | 0 | -1 | 0 | 4 | 64 | - |
+| 2 | `CryptoPP::AutoSignaling<class`<br>`CryptoPP::InputRejecting<class`<br>`CryptoPP::BufferedTransformation>>` | 0 | -1 | 0 | 5 | 64 | - |
+| 3 | `CryptoPP::InputRejecting<class`<br>`CryptoPP::BufferedTransformation>` | 0 | -1 | 0 | 4 | 64 | - |
 | 4 | `CryptoPP::BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
 | 5 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
 | 6 | `CryptoPP::Clonable` | 0 | -1 | 0 | 0 | 64 | - |
@@ -2661,8 +2661,8 @@ RTTI `CryptoPP::OutputProxy` · TD `0x143aa1540` · 2 RTTI vftables, 47 slots ·
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::CustomSignalPropagation<class CryptoPP::Sink>` | 0 | -1 | 0 | 6 | 64 | - |
-| 2 | `CryptoPP::CustomFlushPropagation<class CryptoPP::Sink>` | 0 | -1 | 0 | 5 | 64 | - |
+| 1 | `CryptoPP::CustomSignalPropagation<`<br>`class CryptoPP::Sink>` | 0 | -1 | 0 | 6 | 64 | - |
+| 2 | `CryptoPP::CustomFlushPropagation<`<br>`class CryptoPP::Sink>` | 0 | -1 | 0 | 5 | 64 | - |
 | 3 | `CryptoPP::Sink` | 0 | -1 | 0 | 4 | 64 | - |
 | 4 | `CryptoPP::BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
 | 5 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
@@ -2777,7 +2777,7 @@ RTTI `CryptoPP::PK_DefaultDecryptionFilter` · TD `0x143aa0f30` · 2 RTTI vftabl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::Unflushable<class CryptoPP::Filter>` | 0 | -1 | 0 | 6 | 64 | - |
+| 1 | `CryptoPP::Unflushable<class`<br>`CryptoPP::Filter>` | 0 | -1 | 0 | 6 | 64 | - |
 | 2 | `CryptoPP::Filter` | 0 | -1 | 0 | 5 | 64 | - |
 | 3 | `CryptoPP::BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
 | 4 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
@@ -2860,7 +2860,7 @@ RTTI `CryptoPP::PK_DefaultEncryptionFilter` · TD `0x143aa0ef0` · 2 RTTI vftabl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::Unflushable<class CryptoPP::Filter>` | 0 | -1 | 0 | 6 | 64 | - |
+| 1 | `CryptoPP::Unflushable<class`<br>`CryptoPP::Filter>` | 0 | -1 | 0 | 6 | 64 | - |
 | 2 | `CryptoPP::Filter` | 0 | -1 | 0 | 5 | 64 | - |
 | 3 | `CryptoPP::BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
 | 4 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
@@ -2975,12 +2975,12 @@ RTTI `CryptoPP::PK_MessageAccumulatorImpl<class CryptoPP::SHA1>` · TD `0x143aa7
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::PK_MessageAccumulatorBase` | 0 | -1 | 0 | 4 | 64 | - |
+| 1 | `CryptoPP::`<br>`PK_MessageAccumulatorBase` | 0 | -1 | 0 | 4 | 64 | - |
 | 2 | `CryptoPP::PK_MessageAccumulator` | 0 | -1 | 0 | 3 | 64 | - |
 | 3 | `CryptoPP::HashTransformation` | 0 | -1 | 0 | 2 | 64 | - |
 | 4 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
 | 5 | `CryptoPP::Clonable` | 0 | -1 | 0 | 0 | 64 | - |
-| 6 | `CryptoPP::ObjectHolder<class CryptoPP::SHA1>` | 192 | -1 | 0 | 0 | 77 | - |
+| 6 | `CryptoPP::ObjectHolder<class`<br>`CryptoPP::SHA1>` | 192 | -1 | 0 | 0 | 77 | - |
 
 ### Vftable `0x14312b8c8` · subobject +0x0 · 19 slots
 
@@ -3018,12 +3018,12 @@ RTTI `CryptoPP::PK_MessageAccumulatorImpl<class CryptoPP::SHA256>` · TD `0x143a
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::PK_MessageAccumulatorBase` | 0 | -1 | 0 | 4 | 64 | - |
+| 1 | `CryptoPP::`<br>`PK_MessageAccumulatorBase` | 0 | -1 | 0 | 4 | 64 | - |
 | 2 | `CryptoPP::PK_MessageAccumulator` | 0 | -1 | 0 | 3 | 64 | - |
 | 3 | `CryptoPP::HashTransformation` | 0 | -1 | 0 | 2 | 64 | - |
 | 4 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
 | 5 | `CryptoPP::Clonable` | 0 | -1 | 0 | 0 | 64 | - |
-| 6 | `CryptoPP::ObjectHolder<class CryptoPP::SHA256>` | 192 | -1 | 0 | 0 | 77 | - |
+| 6 | `CryptoPP::ObjectHolder<class`<br>`CryptoPP::SHA256>` | 192 | -1 | 0 | 0 | 77 | - |
 
 ### Vftable `0x14312b968` · subobject +0x0 · 19 slots
 
@@ -3099,7 +3099,7 @@ RTTI `CryptoPP::PK_SignatureScheme::KeyTooShort` · TD `0x143aa7cb8` · 1 RTTI v
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::PK_SignatureScheme::InvalidKeyLength` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `CryptoPP::PK_SignatureScheme::`<br>`InvalidKeyLength` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `CryptoPP::Exception` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `std::exception` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -3138,10 +3138,10 @@ RTTI `CryptoPP::PKCS8PrivateKey` · TD `0x143aa31a0` · 3 RTTI vftables, 23 slot
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::ASN1CryptoMaterial<class CryptoPP::PrivateKey>` | 0 | -1 | 0 | 5 | 64 | - |
+| 1 | `CryptoPP::ASN1CryptoMaterial<class`<br>`CryptoPP::PrivateKey>` | 0 | -1 | 0 | 5 | 64 | - |
 | 2 | `CryptoPP::ASN1Object` | 0 | -1 | 0 | 0 | 64 | - |
 | 3 | `CryptoPP::PrivateKey` | 8 | -1 | 0 | 3 | 64 | - |
-| 4 | `CryptoPP::GeneratableCryptoMaterial` | 8 | -1 | 0 | 2 | 64 | - |
+| 4 | `CryptoPP::`<br>`GeneratableCryptoMaterial` | 8 | -1 | 0 | 2 | 64 | - |
 | 5 | `CryptoPP::CryptoMaterial` | 0 | 16 | 4 | 1 | 80 | - |
 | 6 | `CryptoPP::NameValuePairs` | 0 | 16 | 4 | 0 | 64 | - |
 
@@ -3298,7 +3298,7 @@ COL `0x1432d3898` · cdOffset 0
 | 44 | `0x1423140f0` | `CryptoPP::Filter::NewDefaultAttachment` | - |
 | 45 | `0x140390e50` | `CryptoPP::Filter::ShouldPropagateMessageEnd` | - |
 | 46 | `0x140390e60` | `CryptoPP::Filter::ShouldPropagateMessageSeriesEnd` | - |
-| 47 | `0x140390830` | `CryptoPP::FilterWithBufferedInput::InitializeDerivedAndReturnNewSizes` | - |
+| 47 | `0x140390830` | `CryptoPP::FilterWithBufferedInput::`<br>`InitializeDerivedAndReturnNewSizes` | - |
 | 48 | `0x140390820` | `CryptoPP::FilterWithBufferedInput::InitializeDerived` | - |
 | 49 | `0x14280ef52` | `Unk_CMISAnchorSvc::DecRefCount` | - |
 | 50 | `0x140390ba0` | `CryptoPP::FilterWithBufferedInput::NextPutSingle` | - |
@@ -3344,8 +3344,8 @@ RTTI `CryptoPP::QuotientRing<class CryptoPP::EuclideanDomainOf<class CryptoPP::P
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::AbstractRing<class CryptoPP::PolynomialMod2>` | 0 | -1 | 0 | 1 | 64 | - |
-| 2 | `CryptoPP::AbstractGroup<class CryptoPP::PolynomialMod2>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `CryptoPP::AbstractRing<class`<br>`CryptoPP::PolynomialMod2>` | 0 | -1 | 0 | 1 | 64 | - |
+| 2 | `CryptoPP::AbstractGroup<class`<br>`CryptoPP::PolynomialMod2>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x143125eb8` · subobject +0x0 · 23 slots
 
@@ -3474,11 +3474,11 @@ RTTI `CryptoPP::SHA1` · TD `0x143a58188` · 1 RTTI vftables, 24 slots · flags:
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::IteratedHashWithStaticTransform<unsigned int, struct CryptoPP::EnumToType<enum CryptoPP::ByteOrder, 1>, 64, 20, class CryptoPP::SHA1, 0, 0>` | 0 | -1 | 0 | 7 | 64 | - |
-| 2 | `CryptoPP::ClonableImpl<class CryptoPP::SHA1, class CryptoPP::AlgorithmImpl<class CryptoPP::IteratedHash<unsigned int, struct CryptoPP::EnumToType<enum CryptoPP::ByteOrder, 1>, 64, class CryptoPP::HashTransformation>, class CryptoPP::SHA1>>` | 0 | -1 | 0 | 6 | 64 | - |
-| 3 | `CryptoPP::AlgorithmImpl<class CryptoPP::IteratedHash<unsigned int, struct CryptoPP::EnumToType<enum CryptoPP::ByteOrder, 1>, 64, class CryptoPP::HashTransformation>, class CryptoPP::SHA1>` | 0 | -1 | 0 | 5 | 64 | - |
-| 4 | `CryptoPP::IteratedHash<unsigned int, struct CryptoPP::EnumToType<enum CryptoPP::ByteOrder, 1>, 64, class CryptoPP::HashTransformation>` | 0 | -1 | 0 | 4 | 64 | - |
-| 5 | `CryptoPP::IteratedHashBase<unsigned int, class CryptoPP::HashTransformation>` | 0 | -1 | 0 | 3 | 64 | - |
+| 1 | `CryptoPP::`<br>`IteratedHashWithStaticTransform<`<br>`unsigned int, struct CryptoPP::`<br>`EnumToType<enum CryptoPP::`<br>`ByteOrder, 1>, 64, 20, class`<br>`CryptoPP::SHA1, 0, 0>` | 0 | -1 | 0 | 7 | 64 | - |
+| 2 | `CryptoPP::ClonableImpl<class`<br>`CryptoPP::SHA1, class CryptoPP::`<br>`AlgorithmImpl<class CryptoPP::`<br>`IteratedHash<unsigned int, struct`<br>`CryptoPP::EnumToType<enum`<br>`CryptoPP::ByteOrder, 1>, 64, class`<br>`CryptoPP::HashTransformation>,`<br>`class CryptoPP::SHA1>>` | 0 | -1 | 0 | 6 | 64 | - |
+| 3 | `CryptoPP::AlgorithmImpl<class`<br>`CryptoPP::IteratedHash<unsigned`<br>`int, struct CryptoPP::EnumToType<`<br>`enum CryptoPP::ByteOrder, 1>, 64,`<br>`class CryptoPP::`<br>`HashTransformation>, class`<br>`CryptoPP::SHA1>` | 0 | -1 | 0 | 5 | 64 | - |
+| 4 | `CryptoPP::IteratedHash<unsigned`<br>`int, struct CryptoPP::EnumToType<`<br>`enum CryptoPP::ByteOrder, 1>, 64,`<br>`class CryptoPP::`<br>`HashTransformation>` | 0 | -1 | 0 | 4 | 64 | - |
+| 5 | `CryptoPP::IteratedHashBase<`<br>`unsigned int, class CryptoPP::`<br>`HashTransformation>` | 0 | -1 | 0 | 3 | 64 | - |
 | 6 | `CryptoPP::HashTransformation` | 0 | -1 | 0 | 2 | 64 | - |
 | 7 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
 | 8 | `CryptoPP::Clonable` | 0 | -1 | 0 | 0 | 64 | - |
@@ -3524,11 +3524,11 @@ RTTI `CryptoPP::SHA256` · TD `0x143aa34e8` · 1 RTTI vftables, 24 slots · flag
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::IteratedHashWithStaticTransform<unsigned int, struct CryptoPP::EnumToType<enum CryptoPP::ByteOrder, 1>, 64, 32, class CryptoPP::SHA256, 32, 1>` | 0 | -1 | 0 | 7 | 64 | - |
-| 2 | `CryptoPP::ClonableImpl<class CryptoPP::SHA256, class CryptoPP::AlgorithmImpl<class CryptoPP::IteratedHash<unsigned int, struct CryptoPP::EnumToType<enum CryptoPP::ByteOrder, 1>, 64, class CryptoPP::HashTransformation>, class CryptoPP::SHA256>>` | 0 | -1 | 0 | 6 | 64 | - |
-| 3 | `CryptoPP::AlgorithmImpl<class CryptoPP::IteratedHash<unsigned int, struct CryptoPP::EnumToType<enum CryptoPP::ByteOrder, 1>, 64, class CryptoPP::HashTransformation>, class CryptoPP::SHA256>` | 0 | -1 | 0 | 5 | 64 | - |
-| 4 | `CryptoPP::IteratedHash<unsigned int, struct CryptoPP::EnumToType<enum CryptoPP::ByteOrder, 1>, 64, class CryptoPP::HashTransformation>` | 0 | -1 | 0 | 4 | 64 | - |
-| 5 | `CryptoPP::IteratedHashBase<unsigned int, class CryptoPP::HashTransformation>` | 0 | -1 | 0 | 3 | 64 | - |
+| 1 | `CryptoPP::`<br>`IteratedHashWithStaticTransform<`<br>`unsigned int, struct CryptoPP::`<br>`EnumToType<enum CryptoPP::`<br>`ByteOrder, 1>, 64, 32, class`<br>`CryptoPP::SHA256, 32, 1>` | 0 | -1 | 0 | 7 | 64 | - |
+| 2 | `CryptoPP::ClonableImpl<class`<br>`CryptoPP::SHA256, class CryptoPP::`<br>`AlgorithmImpl<class CryptoPP::`<br>`IteratedHash<unsigned int, struct`<br>`CryptoPP::EnumToType<enum`<br>`CryptoPP::ByteOrder, 1>, 64, class`<br>`CryptoPP::HashTransformation>,`<br>`class CryptoPP::SHA256>>` | 0 | -1 | 0 | 6 | 64 | - |
+| 3 | `CryptoPP::AlgorithmImpl<class`<br>`CryptoPP::IteratedHash<unsigned`<br>`int, struct CryptoPP::EnumToType<`<br>`enum CryptoPP::ByteOrder, 1>, 64,`<br>`class CryptoPP::`<br>`HashTransformation>, class`<br>`CryptoPP::SHA256>` | 0 | -1 | 0 | 5 | 64 | - |
+| 4 | `CryptoPP::IteratedHash<unsigned`<br>`int, struct CryptoPP::EnumToType<`<br>`enum CryptoPP::ByteOrder, 1>, 64,`<br>`class CryptoPP::`<br>`HashTransformation>` | 0 | -1 | 0 | 4 | 64 | - |
+| 5 | `CryptoPP::IteratedHashBase<`<br>`unsigned int, class CryptoPP::`<br>`HashTransformation>` | 0 | -1 | 0 | 3 | 64 | - |
 | 6 | `CryptoPP::HashTransformation` | 0 | -1 | 0 | 2 | 64 | - |
 | 7 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
 | 8 | `CryptoPP::Clonable` | 0 | -1 | 0 | 0 | 64 | - |
@@ -3781,7 +3781,7 @@ COL `0x14322fd40` · cdOffset 0
 | 44 | `0x1423140f0` | `CryptoPP::Filter::NewDefaultAttachment` | - |
 | 45 | `0x140390e50` | `CryptoPP::Filter::ShouldPropagateMessageEnd` | - |
 | 46 | `0x140390e60` | `CryptoPP::Filter::ShouldPropagateMessageSeriesEnd` | - |
-| 47 | `0x140390830` | `CryptoPP::FilterWithBufferedInput::InitializeDerivedAndReturnNewSizes` | - |
+| 47 | `0x140390830` | `CryptoPP::FilterWithBufferedInput::`<br>`InitializeDerivedAndReturnNewSizes` | - |
 | 48 | `0x140390820` | `CryptoPP::FilterWithBufferedInput::InitializeDerived` | - |
 | 49 | `0x1403906a0` | `CryptoPP::SimpleProxyFilter::FirstPut` | - |
 | 50 | `0x140390ba0` | `CryptoPP::FilterWithBufferedInput::NextPutSingle` | - |
@@ -3828,7 +3828,7 @@ RTTI `CryptoPP::SourceTemplate<class CryptoPP::StringStore>` · TD `0x143a58c90`
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `CryptoPP::Source` | 0 | -1 | 0 | 7 | 64 | - |
-| 2 | `CryptoPP::InputRejecting<class CryptoPP::Filter>` | 0 | -1 | 0 | 6 | 64 | - |
+| 2 | `CryptoPP::InputRejecting<class`<br>`CryptoPP::Filter>` | 0 | -1 | 0 | 6 | 64 | - |
 | 3 | `CryptoPP::Filter` | 0 | -1 | 0 | 5 | 64 | - |
 | 4 | `CryptoPP::BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
 | 5 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
@@ -4023,7 +4023,7 @@ RTTI `CryptoPP::StringSinkTemplate<class std::basic_string<char, struct std::cha
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::Bufferless<class CryptoPP::Sink>` | 0 | -1 | 0 | 5 | 64 | - |
+| 1 | `CryptoPP::Bufferless<class`<br>`CryptoPP::Sink>` | 0 | -1 | 0 | 5 | 64 | - |
 | 2 | `CryptoPP::Sink` | 0 | -1 | 0 | 4 | 64 | - |
 | 3 | `CryptoPP::BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
 | 4 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
@@ -4101,9 +4101,9 @@ RTTI `CryptoPP::StringSource` · TD `0x143a58c58` · 2 RTTI vftables, 54 slots �
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::SourceTemplate<class CryptoPP::StringStore>` | 0 | -1 | 0 | 8 | 64 | - |
+| 1 | `CryptoPP::SourceTemplate<class`<br>`CryptoPP::StringStore>` | 0 | -1 | 0 | 8 | 64 | - |
 | 2 | `CryptoPP::Source` | 0 | -1 | 0 | 7 | 64 | - |
-| 3 | `CryptoPP::InputRejecting<class CryptoPP::Filter>` | 0 | -1 | 0 | 6 | 64 | - |
+| 3 | `CryptoPP::InputRejecting<class`<br>`CryptoPP::Filter>` | 0 | -1 | 0 | 6 | 64 | - |
 | 4 | `CryptoPP::Filter` | 0 | -1 | 0 | 5 | 64 | - |
 | 5 | `CryptoPP::BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
 | 6 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
@@ -4190,8 +4190,8 @@ RTTI `CryptoPP::StringStore` · TD `0x143a58bb8` · 2 RTTI vftables, 48 slots ·
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `CryptoPP::Store` | 0 | -1 | 0 | 6 | 64 | - |
-| 2 | `CryptoPP::AutoSignaling<class CryptoPP::InputRejecting<class CryptoPP::BufferedTransformation>>` | 0 | -1 | 0 | 5 | 64 | - |
-| 3 | `CryptoPP::InputRejecting<class CryptoPP::BufferedTransformation>` | 0 | -1 | 0 | 4 | 64 | - |
+| 2 | `CryptoPP::AutoSignaling<class`<br>`CryptoPP::InputRejecting<class`<br>`CryptoPP::BufferedTransformation>>` | 0 | -1 | 0 | 5 | 64 | - |
+| 3 | `CryptoPP::InputRejecting<class`<br>`CryptoPP::BufferedTransformation>` | 0 | -1 | 0 | 4 | 64 | - |
 | 4 | `CryptoPP::BufferedTransformation` | 0 | -1 | 0 | 3 | 64 | - |
 | 5 | `CryptoPP::Algorithm` | 0 | -1 | 0 | 1 | 64 | - |
 | 6 | `CryptoPP::Clonable` | 0 | -1 | 0 | 0 | 64 | - |
@@ -4370,7 +4370,7 @@ RTTI `CryptoPP::X509PublicKey` · TD `0x143aa3120` · 2 RTTI vftables, 20 slots 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CryptoPP::ASN1CryptoMaterial<class CryptoPP::PublicKey>` | 0 | -1 | 0 | 4 | 64 | - |
+| 1 | `CryptoPP::ASN1CryptoMaterial<class`<br>`CryptoPP::PublicKey>` | 0 | -1 | 0 | 4 | 64 | - |
 | 2 | `CryptoPP::ASN1Object` | 0 | -1 | 0 | 0 | 64 | - |
 | 3 | `CryptoPP::PublicKey` | 8 | -1 | 0 | 2 | 64 | - |
 | 4 | `CryptoPP::CryptoMaterial` | 0 | 8 | 4 | 1 | 80 | - |

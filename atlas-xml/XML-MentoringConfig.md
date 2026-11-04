@@ -27,12 +27,12 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `maxMentorDailyRewardCoin` | `unsigned int` | `m_nMaxMentorDailyRewardCoin` |  |  | `LoadConfig` 0x14069bf00 | 75 |
-| `maxMenteeDailyRewardCoin` | `unsigned int` | `m_nMaxMenteeDailyRewardCoin` |  |  | `LoadConfig` 0x14069bf00 | 76 |
-| `isShowIcon` | `bool` | `m_bShowIcon` |  |  | `LoadConfig` 0x14069bf00 | 77 |
+| `maxMentorDailyRewardCoin` | `unsigned int` | `m_nMaxMentorDailyRewardCoin` |  |  | `LoadConfig`<br>0x14069bf00 | 75 |
+| `maxMenteeDailyRewardCoin` | `unsigned int` | `m_nMaxMenteeDailyRewardCoin` |  |  | `LoadConfig`<br>0x14069bf00 | 76 |
+| `isShowIcon` | `bool` | `m_bShowIcon` |  |  | `LoadConfig`<br>0x14069bf00 | 77 |
 
 ## Element `MentorReward`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `coin` | `unsigned int` | `m_nMentorRewardCoin` |  |  | `LoadConfig` 0x14069bf00 | 80 |
+| `coin` | `unsigned int` | `m_nMentorRewardCoin` |  |  | `LoadConfig`<br>0x14069bf00 | 80 |

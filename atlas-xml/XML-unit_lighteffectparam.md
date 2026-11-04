@@ -38,9 +38,9 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `dimmer` | `float` | `m_fDimmer` |  |  | `vfunc_1` 0x141449600 | 241 |
-| `range` | `float` | `m_fRange` |  |  | `vfunc_1` 0x141449600 | 242 |
-| `usePreDataTransform` | `bool` | `m_bUsePreDataTransform` |  |  | `vfunc_1` 0x141449600 | 243 |
+| `dimmer` | `float` | `m_fDimmer` |  |  | `vfunc_1`<br>0x141449600 | 241 |
+| `range` | `float` | `m_fRange` |  |  | `vfunc_1`<br>0x141449600 | 242 |
+| `usePreDataTransform` | `bool` | `m_bUsePreDataTransform` |  |  | `vfunc_1`<br>0x141449600 | 243 |
 
 ## Element `transition`
 

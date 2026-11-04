@@ -20,17 +20,17 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710` 0x14028f710 | 1048 |
-| `kf` | `CString` | `m_strKf` |  |  | `vfunc_1` 0x1405ac860 | 186 |
-| `idleEffect` | `CString` | `m_strIdleEffect` |  |  | `vfunc_1` 0x1405ac860 | 187 |
-| `runEffect` | `CString` | `m_strRunEffect` |  |  | `vfunc_1` 0x1405ac860 | 188 |
-| `dashEffect` | `CString` | `m_strDashEffect` |  |  | `vfunc_1` 0x1405ac860 | 189 |
-| `EffectMale` | `CString` | `m_strMale` |  |  | `vfunc_1` 0x1405acb20 | 239 |
-| `EffectFemale` | `CString` | `m_strFemale` |  |  | `vfunc_1` 0x1405acb20 | 240 |
-| `EffectCouple_Diff` | `CString` | `m_strCoupleDiff` |  |  | `vfunc_1` 0x1405acb20 | 241 |
-| `EffectCouple_Same_M` | `CString` | `m_strCoupleSameM` |  |  | `vfunc_1` 0x1405acb20 | 242 |
-| `EffectCouple_Same_F` | `CString` | `m_strCoupleSameF` |  |  | `vfunc_1` 0x1405acb20 | 243 |
-| `Effect` | `CString` | `m_strEffect` |  |  | `vfunc_1` 0x1405acd40 | 270 |
+| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710`<br>0x14028f710 | 1048 |
+| `kf` | `CString` | `m_strKf` |  |  | `vfunc_1`<br>0x1405ac860 | 186 |
+| `idleEffect` | `CString` | `m_strIdleEffect` |  |  | `vfunc_1`<br>0x1405ac860 | 187 |
+| `runEffect` | `CString` | `m_strRunEffect` |  |  | `vfunc_1`<br>0x1405ac860 | 188 |
+| `dashEffect` | `CString` | `m_strDashEffect` |  |  | `vfunc_1`<br>0x1405ac860 | 189 |
+| `EffectMale` | `CString` | `m_strMale` |  |  | `vfunc_1`<br>0x1405acb20 | 239 |
+| `EffectFemale` | `CString` | `m_strFemale` |  |  | `vfunc_1`<br>0x1405acb20 | 240 |
+| `EffectCouple_Diff` | `CString` | `m_strCoupleDiff` |  |  | `vfunc_1`<br>0x1405acb20 | 241 |
+| `EffectCouple_Same_M` | `CString` | `m_strCoupleSameM` |  |  | `vfunc_1`<br>0x1405acb20 | 242 |
+| `EffectCouple_Same_F` | `CString` | `m_strCoupleSameF` |  |  | `vfunc_1`<br>0x1405acb20 | 243 |
+| `Effect` | `CString` | `m_strEffect` |  |  | `vfunc_1`<br>0x1405acd40 | 270 |
 
 ## Element `ms2 > $strTag`
 

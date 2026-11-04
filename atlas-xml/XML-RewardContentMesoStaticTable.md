@@ -21,8 +21,8 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710` 0x14028f710 | 1048 |
-| `prob` | `unsigned` | `m_nProb` |  |  | `vfunc_2` 0x1407703f0 | 74 |
+| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710`<br>0x14028f710 | 1048 |
+| `prob` | `unsigned` | `m_nProb` |  |  | `vfunc_2`<br>0x1407703f0 | 74 |
 | `minLevel` | `int` | `m_levelRange.m_nLow` |  |  | `Load` 0x1407704a0 | 85 |
 | `maxLevel` | `int` | `m_levelRange.m_nHigh` |  |  | `Load` 0x1407704a0 | 86 |
 | `itemTableID` | `unsigned` | `m_nItemTableId` |  |  | `Load` 0x140770810 | 126 |

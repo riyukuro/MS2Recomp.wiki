@@ -13,7 +13,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [AdditionalActionAdditional](Class-Atlas---commonfiles-%280-9-C%29#additionalactionadditional) | 0x150 (pin) | CPtred | source |
 | [AdditionalActionSkill](Class-Atlas---commonfiles-%280-9-C%29#additionalactionskill) | 0x48 (pin) | CPtred | source |
 | [AdditionalData](Class-Atlas---commonfiles-%280-9-C%29#additionaldata) | 0x50 (pin) | CPtred | source |
-| [AdditionalLevelData](Class-Atlas---commonfiles-%280-9-C%29#additionalleveldata) | 0x6b0 (pin) | CObjectCount<AdditionalLevelData>, CPtred | source |
+| [AdditionalLevelData](Class-Atlas---commonfiles-%280-9-C%29#additionalleveldata) | 0x6b0 (pin) | CObjectCount<AdditionalLevelData>,<br>CPtred | source |
 | [ArcadeOpenContext](Class-Atlas---commonfiles-%280-9-C%29#arcadeopencontext) | 0x40 (pin) | CPtred | source |
 | [AttendGiftData](Class-Atlas---commonfiles-%280-9-C%29#attendgiftdata) | 0x38 (pin) | CPtred | source |
 | [AttendGiftDataGroup](Class-Atlas---commonfiles-%280-9-C%29#attendgiftdatagroup) | 0x30 (pin) | CPtred | source |
@@ -25,20 +25,20 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [BonusGameBlueMarbleSlot](Class-Atlas---commonfiles-%280-9-C%29#bonusgamebluemarbleslot) | 0x28 (pin) | CPtred | source |
 | [BurningLevelupContext](Class-Atlas---commonfiles-%280-9-C%29#burninglevelupcontext) | 0xb8 (pin) | CPtred | source |
 | [CAchieve](Class-Atlas---commonfiles-%280-9-C%29#cachieve) | 0xe0 (pin) | CObjectCount<CAchieve>, CPtred | source |
-| [CAchieveCondition](Class-Atlas---commonfiles-%280-9-C%29#cachievecondition) | 0x30 (pin) | CObjectCount<CAchieveCondition>, CConditionCommon | source |
-| [CAchieveData](Class-Atlas---commonfiles-%280-9-C%29#cachievedata) | 0xf8 (pin) | CObjectCount<CAchieveData>, CCacheData, CValidData<CAchieveData> | source |
+| [CAchieveCondition](Class-Atlas---commonfiles-%280-9-C%29#cachievecondition) | 0x30 (pin) | CObjectCount<CAchieveCondition>,<br>CConditionCommon | source |
+| [CAchieveData](Class-Atlas---commonfiles-%280-9-C%29#cachievedata) | 0xf8 (pin) | CObjectCount<CAchieveData>,<br>CCacheData,<br>CValidData<CAchieveData> | source |
 | [CAchieveGradeData](Class-Atlas---commonfiles-%280-9-C%29#cachievegradedata) | 0x90 (pin) | CPtred | source |
 | [CAdBannerManager](Class-Atlas---commonfiles-%280-9-C%29#cadbannermanager) | 0x68 (pin) | - | source |
 | [CAdventureLevelAbility](Class-Atlas---commonfiles-%280-9-C%29#cadventurelevelability) | 0x1c (pin) | - | source |
 | [CAdventureLevelMission](Class-Atlas---commonfiles-%280-9-C%29#cadventurelevelmission) | 0x14 (pin) | - | source |
 | [CAdventureLevelReward](Class-Atlas---commonfiles-%280-9-C%29#cadventurelevelreward) | 0x10 (pin) | - | source |
-| [CAdventureLevelTable](Class-Atlas---commonfiles-%280-9-C%29#cadventureleveltable) | 0x90 (pin) | TSingleton<CAdventureLevelTable>, CValidData<CAdventureLevelTable> | source |
+| [CAdventureLevelTable](Class-Atlas---commonfiles-%280-9-C%29#cadventureleveltable) | 0x90 (pin) | TSingleton<CAdventureLevelTable>,<br>CValidData<CAdventureLevelTable> | source |
 | [CAdventureLevelTableHelper](Class-Atlas---commonfiles-%280-9-C%29#cadventureleveltablehelper) | 0x10 (pin) | TSingleton<CAdventureLevelTableHelper> | source |
 | [CBankData](Class-Atlas---commonfiles-%280-9-C%29#cbankdata) | 0x48 (pin) | CPtred | source |
 | [CBankItemDefine](Class-Atlas---commonfiles-%280-9-C%29#cbankitemdefine) | 0x28 (pin) | CPtred | source |
-| [CBankTable](Class-Atlas---commonfiles-%280-9-C%29#cbanktable) | 0xa8 (pin) | TSingleton<CBankTable>, CValidData<CBankTable> | source |
+| [CBankTable](Class-Atlas---commonfiles-%280-9-C%29#cbanktable) | 0xa8 (pin) | TSingleton<CBankTable>,<br>CValidData<CBankTable> | source |
 | [CBannedWordFilter](Class-Atlas---commonfiles-%280-9-C%29#cbannedwordfilter) | 0xc8 (pin) | CPtred | source |
-| [CBanTextChecker](Class-Atlas---commonfiles-%280-9-C%29#cbantextchecker) | 0x3e8 (pin) | CPtred, CValidData<CBanTextChecker> | source |
+| [CBanTextChecker](Class-Atlas---commonfiles-%280-9-C%29#cbantextchecker) | 0x3e8 (pin) | CPtred,<br>CValidData<CBanTextChecker> | source |
 | [CBeautyShopData](Class-Atlas---commonfiles-%280-9-C%29#cbeautyshopdata) | 0xb8 (pin) | CBeautyShopDataCommon | source |
 | [CBeautyShopDataCommon](Class-Atlas---commonfiles-%280-9-C%29#cbeautyshopdatacommon) | 0xa8 (pin) | CPtred | source |
 | [CBeautyShopItem](Class-Atlas---commonfiles-%280-9-C%29#cbeautyshopitem) | 0x68 (pin) | CPtred | source |
@@ -47,10 +47,10 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CBlackMarketItemOption](Class-Atlas---commonfiles-%280-9-C%29#cblackmarketitemoption) | 0x38 (pin) | CPtred | source |
 | [CBlackMarketProduct](Class-Atlas---commonfiles-%280-9-C%29#cblackmarketproduct) | 0x90 (scan) | CPtred | source |
 | [CBlackMarketSchCond](Class-Atlas---commonfiles-%280-9-C%29#cblackmarketschcond) | 0x80 (scan) | CPtred | source |
-| [CBlackMarketTable](Class-Atlas---commonfiles-%280-9-C%29#cblackmarkettable) | 0x120 (pin) | TSingleton<CBlackMarketTable>, CCacheData, CValidData<CBlackMarketTable> | source |
+| [CBlackMarketTable](Class-Atlas---commonfiles-%280-9-C%29#cblackmarkettable) | 0x120 (pin) | TSingleton<CBlackMarketTable>,<br>CCacheData,<br>CValidData<CBlackMarketTable> | source |
 | [CBlackMarketUtil](Class-Atlas---commonfiles-%280-9-C%29#cblackmarketutil) | - | - | source |
 | [CBlockChecker](Class-Atlas---commonfiles-%280-9-C%29#cblockchecker) | 0x38 (pin) | CPtred | source |
-| [CByteBuffer](Class-Atlas---commonfiles-%280-9-C%29#cbytebuffer) | 0x40 (pin) | CIOBuffer, CInputStream, COutputStream | source |
+| [CByteBuffer](Class-Atlas---commonfiles-%280-9-C%29#cbytebuffer) | 0x40 (pin) | CIOBuffer, CInputStream,<br>COutputStream | source |
 | [CCashInventoryProduct](Class-Atlas---commonfiles-%280-9-C%29#ccashinventoryproduct) | 0xc0 (pin) | CPtred | source |
 | [CCashProductData](Class-Atlas---commonfiles-%280-9-C%29#ccashproductdata) | 0x80 (pin) | CPtred | source |
 | [CCashSaleProduct](Class-Atlas---commonfiles-%280-9-C%29#ccashsaleproduct) | 0xa0 (pin) | CPtred | source |
@@ -61,9 +61,9 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CChapterBookTable](Class-Atlas---commonfiles-%280-9-C%29#cchapterbooktable) | 0xa8 (pin) | TSingleton<CChapterBookTable> | source |
 | [CCharacterAbility](Class-Atlas---commonfiles-%280-9-C%29#ccharacterability) | 0x30 (pin) | CPtred | source |
 | [CCharacterAbilityCategory](Class-Atlas---commonfiles-%280-9-C%29#ccharacterabilitycategory) | 0x78 (pin) | CPtred | source |
-| [CCharacterAbilityTable](Class-Atlas---commonfiles-%280-9-C%29#ccharacterabilitytable) | 0xf0 (pin) | TSingleton<CCharacterAbilityTable>, CValidData<CCharacterAbilityTable> | source |
+| [CCharacterAbilityTable](Class-Atlas---commonfiles-%280-9-C%29#ccharacterabilitytable) | 0xf0 (pin) | TSingleton<CCharacterAbilityTable>,<br>CValidData<CCharacterAbilityTable> | source |
 | [CChatballonContent](Class-Atlas---commonfiles-%280-9-C%29#cchatballoncontent) | 0x30 (scan) | CScriptContent | source |
-| [CChatEmoticonTable](Class-Atlas---commonfiles-%280-9-C%29#cchatemoticontable) | 0x20 (pin) | TSingleton<CChatEmoticonTable>, CValidData<CChatEmoticonTable> | source |
+| [CChatEmoticonTable](Class-Atlas---commonfiles-%280-9-C%29#cchatemoticontable) | 0x20 (pin) | TSingleton<CChatEmoticonTable>,<br>CValidData<CChatEmoticonTable> | source |
 | [CCinematicDistractor](Class-Atlas---commonfiles-%280-9-C%29#ccinematicdistractor) | 0x38 (pin) | CPtred | source |
 | [CCinematicEventScript](Class-Atlas---commonfiles-%280-9-C%29#ccinematiceventscript) | 0x40 (pin) | CPtred | source |
 | [CClub](Class-Atlas---commonfiles-%280-9-C%29#cclub) | 0xd8 (pin) | - | source |
@@ -74,19 +74,19 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CColorPaletteInfo](Class-Atlas---commonfiles-%280-9-C%29#ccolorpaletteinfo) | 0x38 (pin) | CPtred | source |
 | [CCompactControlSkill](Class-Atlas---commonfiles-%280-9-C%29#ccompactcontrolskill) | 0x20 (pin) | CPtred | source |
 | [CContentShutdown](Class-Atlas---commonfiles-%280-9-C%29#ccontentshutdown) | 0x1d4 (pin) | - | source |
-| [CContinentRegionTable](Class-Atlas---commonfiles-%280-9-C%29#ccontinentregiontable) | 0x58 (pin) | TSingleton<CContinentRegionTable>, CValidData<CContinentRegionTable> | source |
+| [CContinentRegionTable](Class-Atlas---commonfiles-%280-9-C%29#ccontinentregiontable) | 0x58 (pin) | TSingleton<CContinentRegionTable>,<br>CValidData<CContinentRegionTable> | source |
 | [CCrashManager](Class-Atlas---commonfiles-%280-9-C%29#ccrashmanager) | 0x68 (pin) | - | source |
 | [CDBBlackMarketProductInfo](Class-Atlas---commonfiles-%280-9-C%29#cdbblackmarketproductinfo) | 0x98 (pin) | CPtred | source |
 | [CDBMarketBuyLimitHistory](Class-Atlas---commonfiles-%280-9-C%29#cdbmarketbuylimithistory) | 0x40 (pin) | CPtred | source |
 | [CDBPremiumProduct](Class-Atlas---commonfiles-%280-9-C%29#cdbpremiumproduct) | 0x1c8 (pin) | CPtred | source |
-| [CDynamicActionData](Class-Atlas---commonfiles-%280-9-C%29#cdynamicactiondata) | 0x58 (pin) | CCacheData, CValidData<CDynamicActionData> | source |
+| [CDynamicActionData](Class-Atlas---commonfiles-%280-9-C%29#cdynamicactiondata) | 0x58 (pin) | CCacheData,<br>CValidData<CDynamicActionData> | source |
 | [CDynamicBanWordManager](Class-Atlas---commonfiles-%280-9-C%29#cdynamicbanwordmanager) | 0x58 (pin) | TSingleton<CDynamicBanWordManager> | source |
 | [CEnchantScrollData](Class-Atlas---commonfiles-%280-9-C%29#cenchantscrolldata) | 0xc0 (pin) | CPtred | source |
 | [CEnchantScrollRecipe](Class-Atlas---commonfiles-%280-9-C%29#cenchantscrollrecipe) | 0xb8 (pin) | CPtred | source |
 | [CEnchantScrollTable](Class-Atlas---commonfiles-%280-9-C%29#cenchantscrolltable) | 0x98 (pin) | TSingleton<CEnchantScrollTable> | source |
 | [CEnchantTransformData](Class-Atlas---commonfiles-%280-9-C%29#cenchanttransformdata) | 0x80 (pin) | CPtred | source |
 | [CExchangeItemInfo](Class-Atlas---commonfiles-%280-9-C%29#cexchangeiteminfo) | 0x90 (pin) | CPtred | source |
-| [CExpTable](Class-Atlas---commonfiles-%280-9-C%29#cexptable) | 0x2450 (pin) | TSingleton<CExpTable>, CValidData<CExpTable> | source |
+| [CExpTable](Class-Atlas---commonfiles-%280-9-C%29#cexptable) | 0x2450 (pin) | TSingleton<CExpTable>,<br>CValidData<CExpTable> | source |
 | [CExtractionItemInfo](Class-Atlas---commonfiles-%280-9-C%29#cextractioniteminfo) | 0x28 (pin) | CPtred | source |
 | [CFameDef](Class-Atlas---commonfiles-%280-9-C%29#cfamedef) | 0x38 (pin) | CPtred | source |
 | [CFameGradeData](Class-Atlas---commonfiles-%280-9-C%29#cfamegradedata) | 0x30 (pin) | CPtred | source |
@@ -95,12 +95,12 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CFamePickAlliance](Class-Atlas---commonfiles-%280-9-C%29#cfamepickalliance) | 0x20 (pin) | CPtred | source |
 | [CFamePickMethod](Class-Atlas---commonfiles-%280-9-C%29#cfamepickmethod) | 0x78 (pin) | CPtred | source |
 | [CFameSeasonDef](Class-Atlas---commonfiles-%280-9-C%29#cfameseasondef) | 0x30 (pin) | CPtred | source |
-| [CFameTable](Class-Atlas---commonfiles-%280-9-C%29#cfametable) | 0x390 (pin) | TSingleton<CFameTable>, CValidData<CFameTable> | source |
-| [CFeatureManager](Class-Atlas---commonfiles-%280-9-C%29#cfeaturemanager) | 0x100 (pin) | TSingleton<CFeatureManager>, CValidData<CFeatureManager> | source |
+| [CFameTable](Class-Atlas---commonfiles-%280-9-C%29#cfametable) | 0x390 (pin) | TSingleton<CFameTable>,<br>CValidData<CFameTable> | source |
+| [CFeatureManager](Class-Atlas---commonfiles-%280-9-C%29#cfeaturemanager) | 0x100 (pin) | TSingleton<CFeatureManager>,<br>CValidData<CFeatureManager> | source |
 | [CFeatureTable](Class-Atlas---commonfiles-%280-9-C%29#cfeaturetable) | 0x50 (pin) | TSingleton<CFeatureTable> | source |
 | [CFieldData](Class-Atlas---commonfiles-%280-9-C%29#cfielddata) | 0x160 (pin) | CObjectCount<CFieldData>, CPtred | source |
-| [CFieldFeatureChecker](Class-Atlas---commonfiles-%280-9-C%29#cfieldfeaturechecker) | 0x20 (pin) | CPtred, CValidData<CFieldFeatureChecker> | source |
-| [CFieldMetaTable](Class-Atlas---commonfiles-%280-9-C%29#cfieldmetatable) | 0x3b0 (pin) | TSingleton<CFieldMetaTable>, CValidData<CFieldMetaTable> | source |
+| [CFieldFeatureChecker](Class-Atlas---commonfiles-%280-9-C%29#cfieldfeaturechecker) | 0x20 (pin) | CPtred,<br>CValidData<CFieldFeatureChecker> | source |
+| [CFieldMetaTable](Class-Atlas---commonfiles-%280-9-C%29#cfieldmetatable) | 0x3b0 (pin) | TSingleton<CFieldMetaTable>,<br>CValidData<CFieldMetaTable> | source |
 | [CFieldMissionReward](Class-Atlas---commonfiles-%280-9-C%29#cfieldmissionreward) | 0x58 (pin) | CPtred | source |
 | [CFieldMissionTable](Class-Atlas---commonfiles-%280-9-C%29#cfieldmissiontable) | 0x38 (pin) | TSingleton<CFieldMissionTable> | source |
 | [CFileBuffer](Class-Atlas---commonfiles-%280-9-C%29#cfilebuffer) | 0x48 (pin) | CPtred | source |
@@ -109,7 +109,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CFishData](Class-Atlas---commonfiles-%280-9-C%29#cfishdata) | 0x58 (pin) | CPtred | source |
 | [CFishingRodData](Class-Atlas---commonfiles-%280-9-C%29#cfishingroddata) | 0x40 (pin) | CPtred | source |
 | [CFishingSpotData](Class-Atlas---commonfiles-%280-9-C%29#cfishingspotdata) | 0x48 (pin) | CPtred | source |
-| [CFishingTable](Class-Atlas---commonfiles-%280-9-C%29#cfishingtable) | 0x130 (pin) | TSingleton<CFishingTable>, CValidData<CFishingTable> | source |
+| [CFishingTable](Class-Atlas---commonfiles-%280-9-C%29#cfishingtable) | 0x130 (pin) | TSingleton<CFishingTable>,<br>CValidData<CFishingTable> | source |
 | [CFishSimulteData](Class-Atlas---commonfiles-%280-9-C%29#cfishsimultedata) | 0x38 (pin) | CPtred | source |
 | [CGameEventValueArcadeOpen](Class-Atlas---commonfiles-%280-9-C%29#cgameeventvaluearcadeopen) | 0x40 (pin) | - | source |
 | [CGameEventValueBattlePetSpawn](Class-Atlas---commonfiles-%280-9-C%29#cgameeventvaluebattlepetspawn) | 0x140 (pin) | - | source |
@@ -187,39 +187,39 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CIOBuffer](Class-Atlas---commonfiles-%280-9-C%29#ciobuffer) | - | - | source |
 | [CItemBreakIngredientTable](Class-Atlas---commonfiles-%280-9-C%29#citembreakingredienttable) | 0xd8 (pin) | TSingleton<CItemBreakIngredientTable> | source |
 | [CItemBreakManager](Class-Atlas---commonfiles-%280-9-C%29#citembreakmanager) | 0x50 (pin) | TSingleton<CItemBreakManager> | source |
-| [CItemChangeBeautyTable](Class-Atlas---commonfiles-%280-9-C%29#citemchangebeautytable) | 0xa8 (pin) | TSingleton<CItemChangeBeautyTable>, CValidData<CItemChangeBeautyTable> | source |
+| [CItemChangeBeautyTable](Class-Atlas---commonfiles-%280-9-C%29#citemchangebeautytable) | 0xa8 (pin) | TSingleton<CItemChangeBeautyTable>,<br>CValidData<CItemChangeBeautyTable> | source |
 | [CItemCoupleInfo](Class-Atlas---commonfiles-%280-9-C%29#citemcoupleinfo) | 0x30 (pin) | CPtred | source |
 | [CItemCustomMusicScore](Class-Atlas---commonfiles-%280-9-C%29#citemcustommusicscore) | 0x78 (pin) | CPtred | source |
-| [CItemDataTable](Class-Atlas---commonfiles-%280-9-C%29#citemdatatable) | 0x4f0 (pin) | CCacheData, TSingleton<CItemDataTable>, CValidData<CItemDataTable> | source |
+| [CItemDataTable](Class-Atlas---commonfiles-%280-9-C%29#citemdatatable) | 0x4f0 (pin) | CCacheData,<br>TSingleton<CItemDataTable>,<br>CValidData<CItemDataTable> | source |
 | [CItemDefaultData](Class-Atlas---commonfiles-%280-9-C%29#citemdefaultdata) | - | - | source |
 | [CItemEnchantInfo](Class-Atlas---commonfiles-%280-9-C%29#citemenchantinfo) | 0x98 (pin) | CPtred | source |
-| [CItemEnchantLimitTable](Class-Atlas---commonfiles-%280-9-C%29#citemenchantlimittable) | 0x58 (scan) | TSingleton<CItemEnchantLimitTable>, CValidData<CItemEnchantLimitTable> | source |
-| [CItemEnchantTransformTable](Class-Atlas---commonfiles-%280-9-C%29#citemenchanttransformtable) | 0xe0 (pin) | TSingleton<CItemEnchantTransformTable>, CValidData<CItemEnchantTransformTable> | source |
-| [CItemExchangeScrollTable](Class-Atlas---commonfiles-%280-9-C%29#citemexchangescrolltable) | 0x58 (pin) | TSingleton<CItemExchangeScrollTable>, CValidData<CItemExchangeScrollTable> | source |
-| [CItemExtractionTable](Class-Atlas---commonfiles-%280-9-C%29#citemextractiontable) | 0x80 (scan) | CCacheData, TSingleton<CItemExtractionTable>, CValidData<CItemExtractionTable> | source |
+| [CItemEnchantLimitTable](Class-Atlas---commonfiles-%280-9-C%29#citemenchantlimittable) | 0x58 (scan) | TSingleton<CItemEnchantLimitTable>,<br>CValidData<CItemEnchantLimitTable> | source |
+| [CItemEnchantTransformTable](Class-Atlas---commonfiles-%280-9-C%29#citemenchanttransformtable) | 0xe0 (pin) | TSingleton<CItemEnchantTransformTable>,<br>CValidData<CItemEnchantTransformTable> | source |
+| [CItemExchangeScrollTable](Class-Atlas---commonfiles-%280-9-C%29#citemexchangescrolltable) | 0x58 (pin) | TSingleton<CItemExchangeScrollTable>,<br>CValidData<CItemExchangeScrollTable> | source |
+| [CItemExtractionTable](Class-Atlas---commonfiles-%280-9-C%29#citemextractiontable) | 0x80 (scan) | CCacheData,<br>TSingleton<CItemExtractionTable>,<br>CValidData<CItemExtractionTable> | source |
 | [CItemGem](Class-Atlas---commonfiles-%280-9-C%29#citemgem) | 0x28 (pin) | CPtred | source |
 | [CItemGemStoneData](Class-Atlas---commonfiles-%280-9-C%29#citemgemstonedata) | 0x60 (pin) | CPtred | source |
-| [CItemGemStoneUpgradeTable](Class-Atlas---commonfiles-%280-9-C%29#citemgemstoneupgradetable) | 0xb0 (pin) | TSingleton<CItemGemStoneUpgradeTable>, CCacheData, CValidData<CItemGemStoneUpgradeTable> | source |
+| [CItemGemStoneUpgradeTable](Class-Atlas---commonfiles-%280-9-C%29#citemgemstoneupgradetable) | 0xb0 (pin) | TSingleton<CItemGemStoneUpgradeTable>,<br>CCacheData,<br>CValidData<CItemGemStoneUpgradeTable> | source |
 | [CItemLapenshardData](Class-Atlas---commonfiles-%280-9-C%29#citemlapensharddata) | 0x48 (pin) | CPtred | source |
-| [CItemLapenshardTable](Class-Atlas---commonfiles-%280-9-C%29#citemlapenshardtable) | 0x1b8 (pin) | TSingleton<CItemLapenshardTable>, CCacheData, CValidData<CItemLapenshardTable> | source |
+| [CItemLapenshardTable](Class-Atlas---commonfiles-%280-9-C%29#citemlapenshardtable) | 0x1b8 (pin) | TSingleton<CItemLapenshardTable>,<br>CCacheData,<br>CValidData<CItemLapenshardTable> | source |
 | [CItemLinkData](Class-Atlas---commonfiles-%280-9-C%29#citemlinkdata) | 0x28 (pin) | CHyperLinkData | source |
 | [CItemOption](Class-Atlas---commonfiles-%280-9-C%29#citemoption) | 0x2f8 (pin) | CPtred | source |
-| [CItemOptionTable](Class-Atlas---commonfiles-%28C%29#citemoptiontable) | 0x118 (pin) | TSingleton<CItemOptionTable>, CValidData<CItemOptionTable> | source |
+| [CItemOptionTable](Class-Atlas---commonfiles-%28C%29#citemoptiontable) | 0x118 (pin) | TSingleton<CItemOptionTable>,<br>CValidData<CItemOptionTable> | source |
 | [CItemRePackingScrollData](Class-Atlas---commonfiles-%28C%29#citemrepackingscrolldata) | 0x68 (pin) | CPtred | source |
-| [CItemRePackingScrollTable](Class-Atlas---commonfiles-%28C%29#citemrepackingscrolltable) | 0xb0 (pin) | TSingleton<CItemRePackingScrollTable>, CCacheData, CValidData<CItemRePackingScrollTable> | source |
+| [CItemRePackingScrollTable](Class-Atlas---commonfiles-%28C%29#citemrepackingscrolltable) | 0xb0 (pin) | TSingleton<CItemRePackingScrollTable>,<br>CCacheData,<br>CValidData<CItemRePackingScrollTable> | source |
 | [CItemSocket](Class-Atlas---commonfiles-%28C%29#citemsocket) | 0xf0 (pin) | CPtred | source |
 | [CItemSocketData](Class-Atlas---commonfiles-%28C%29#citemsocketdata) | 0x30 (pin) | CPtred | source |
 | [CItemSocketDataContainer](Class-Atlas---commonfiles-%28C%29#citemsocketdatacontainer) | 0x38 (pin) | CPtred | source |
 | [CItemSocketScrollData](Class-Atlas---commonfiles-%28C%29#citemsocketscrolldata) | 0x70 (pin) | CPtred | source |
 | [CItemSocketScrollDataServer](Class-Atlas---commonfiles-%28C%29#citemsocketscrolldataserver) | 0x90 (scan) | CItemSocketScrollData | source |
-| [CItemSocketScrollTable](Class-Atlas---commonfiles-%28C%29#citemsocketscrolltable) | 0xb0 (pin) | TSingleton<CItemSocketScrollTable>, CCacheData, CValidData<CItemSocketScrollTable> | source |
+| [CItemSocketScrollTable](Class-Atlas---commonfiles-%28C%29#citemsocketscrolltable) | 0xb0 (pin) | TSingleton<CItemSocketScrollTable>,<br>CCacheData,<br>CValidData<CItemSocketScrollTable> | source |
 | [CItemSocketSystemUtil::EnableSocketUnlockFunction](Class-Atlas---commonfiles-%28C%29#citemsocketsystemutilenablesocketunlockfunction) | 0x38 (pin) | CPtred | source |
-| [CItemSocketTable](Class-Atlas---commonfiles-%28C%29#citemsockettable) | 0xa8 (pin) | TSingleton<CItemSocketTable>, CCacheData | source |
+| [CItemSocketTable](Class-Atlas---commonfiles-%28C%29#citemsockettable) | 0xa8 (pin) | TSingleton<CItemSocketTable>,<br>CCacheData | source |
 | [CItemStatus](Class-Atlas---commonfiles-%28C%29#citemstatus) | 0x48 (pin) | CPtred | source |
 | [CItemTabNameTable](Class-Atlas---commonfiles-%28C%29#citemtabnametable) | 0x198 (pin) | - | source |
 | [CItemTransfer::CItemBinding](Class-Atlas---commonfiles-%28C%29#citemtransfercitembinding) | 0x28 (pin) | CPtred | source |
 | [CItemUgc](Class-Atlas---commonfiles-%28C%29#citemugc) | 0xd8 (pin) | CPtred | source |
-| [CJobConditionTable](Class-Atlas---commonfiles-%28C%29#cjobconditiontable) | 0x88 (pin) | TSingleton<CJobConditionTable>, CValidData<CJobConditionTable> | source |
+| [CJobConditionTable](Class-Atlas---commonfiles-%28C%29#cjobconditiontable) | 0x88 (pin) | TSingleton<CJobConditionTable>,<br>CValidData<CJobConditionTable> | source |
 | [CLearningQuestData](Class-Atlas---commonfiles-%28C%29#clearningquestdata) | 0x48 (pin) | CPtred | source |
 | [CLearningQuestTable](Class-Atlas---commonfiles-%28C%29#clearningquesttable) | 0x38 (pin) | TSingleton<CLearningQuestTable> | source |
 | [CLinkAchieveID](Class-Atlas---commonfiles-%28C%29#clinkachieveid) | 0x20 (pin) | CHyperLinkData | source |
@@ -239,32 +239,32 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [Club::PacketInvite](Class-Atlas---commonfiles-%28C%29#clubpacketinvite) | 0x38 (pin) | CPtred | source |
 | [Club::SaveMember](Class-Atlas---commonfiles-%28C%29#clubsavemember) | 0x48 (pin) | CPtred | source |
 | [CMaid](Class-Atlas---commonfiles-%28C%29#cmaid) | 0xf8 (pin) | CPtred | source |
-| [CMaidDescTable](Class-Atlas---commonfiles-%28C%29#cmaiddesctable) | 0x40 (pin) | TSingleton<CMaidDescTable>, CValidData<CMaidDescTable> | source |
-| [CMaidExpTable](Class-Atlas---commonfiles-%28C%29#cmaidexptable) | 0x40 (pin) | TSingleton<CMaidExpTable>, CValidData<CMaidExpTable> | source |
-| [CMaidGradeJockpotTable](Class-Atlas---commonfiles-%28C%29#cmaidgradejockpottable) | 0x70 (pin) | TSingleton<CMaidGradeJockpotTable>, CValidData<CMaidGradeJockpotTable> | source |
-| [CMaidInfoTable](Class-Atlas---commonfiles-%28C%29#cmaidinfotable) | 0x40 (pin) | TSingleton<CMaidInfoTable>, CValidData<CMaidInfoTable> | source |
-| [CMaidManufactureMsgTable](Class-Atlas---commonfiles-%28C%29#cmaidmanufacturemsgtable) | 0x40 (pin) | TSingleton<CMaidManufactureMsgTable>, CValidData<CMaidManufactureMsgTable> | source |
+| [CMaidDescTable](Class-Atlas---commonfiles-%28C%29#cmaiddesctable) | 0x40 (pin) | TSingleton<CMaidDescTable>,<br>CValidData<CMaidDescTable> | source |
+| [CMaidExpTable](Class-Atlas---commonfiles-%28C%29#cmaidexptable) | 0x40 (pin) | TSingleton<CMaidExpTable>,<br>CValidData<CMaidExpTable> | source |
+| [CMaidGradeJockpotTable](Class-Atlas---commonfiles-%28C%29#cmaidgradejockpottable) | 0x70 (pin) | TSingleton<CMaidGradeJockpotTable>,<br>CValidData<CMaidGradeJockpotTable> | source |
+| [CMaidInfoTable](Class-Atlas---commonfiles-%28C%29#cmaidinfotable) | 0x40 (pin) | TSingleton<CMaidInfoTable>,<br>CValidData<CMaidInfoTable> | source |
+| [CMaidManufactureMsgTable](Class-Atlas---commonfiles-%28C%29#cmaidmanufacturemsgtable) | 0x40 (pin) | TSingleton<CMaidManufactureMsgTable>,<br>CValidData<CMaidManufactureMsgTable> | source |
 | [CMaidRecipe](Class-Atlas---commonfiles-%28C%29#cmaidrecipe) | 0x60 (pin) | CPtred | source |
-| [CMaidRecipeGroupTable](Class-Atlas---commonfiles-%28C%29#cmaidrecipegrouptable) | 0x40 (pin) | TSingleton<CMaidRecipeGroupTable>, CValidData<CMaidRecipeGroupTable> | source |
-| [CMaidRecipeTable](Class-Atlas---commonfiles-%28C%29#cmaidrecipetable) | 0x40 (pin) | TSingleton<CMaidRecipeTable>, CValidData<CMaidRecipeTable> | source |
+| [CMaidRecipeGroupTable](Class-Atlas---commonfiles-%28C%29#cmaidrecipegrouptable) | 0x40 (pin) | TSingleton<CMaidRecipeGroupTable>,<br>CValidData<CMaidRecipeGroupTable> | source |
+| [CMaidRecipeTable](Class-Atlas---commonfiles-%28C%29#cmaidrecipetable) | 0x40 (pin) | TSingleton<CMaidRecipeTable>,<br>CValidData<CMaidRecipeTable> | source |
 | [CManufacture](Class-Atlas---commonfiles-%28C%29#cmanufacture) | 0x40 (pin) | CPtred | source |
 | [CMarketBuyLimitHistory](Class-Atlas---commonfiles-%28C%29#cmarketbuylimithistory) | 0x58 (pin) | CPtred | source |
 | [CMasteryInteriorTable](Class-Atlas---commonfiles-%28C%29#cmasteryinteriortable) | 0xe0 (pin) | TSingleton<CMasteryInteriorTable> | source |
 | [CMasteryReceipe](Class-Atlas---commonfiles-%28C%29#cmasteryreceipe) | 0xc0 (pin) | CPtred | source |
-| [CMasteryTable](Class-Atlas---commonfiles-%28C%29#cmasterytable) | 0x328 (pin) | TSingleton<CMasteryTable>, CValidData<CMasteryTable> | source |
+| [CMasteryTable](Class-Atlas---commonfiles-%28C%29#cmasterytable) | 0x328 (pin) | TSingleton<CMasteryTable>,<br>CValidData<CMasteryTable> | source |
 | [CMD5Checksum](Class-Atlas---commonfiles-%28C%29#cmd5checksum) | 0x60 (scan) | - | source |
 | [CMentor](Class-Atlas---commonfiles-%28C%29#cmentor) | 0x60 (pin) | CPtred, CInOutStreamInterface | source |
 | [CMentorPairModePacket](Class-Atlas---commonfiles-%28C%29#cmentorpairmodepacket) | - | - | source |
 | [CMeratMarketBasketInfo](Class-Atlas---commonfiles-%28C%29#cmeratmarketbasketinfo) | 0x60 (pin) | CPtred | source |
 | [CMeratMarketPacket::BuyPacket](Class-Atlas---commonfiles-%28C%29#cmeratmarketpacketbuypacket) | 0x90 (pin) | CPtred | source |
 | [CMeratMarketPacket::ErrorPacket](Class-Atlas---commonfiles-%28C%29#cmeratmarketpacketerrorpacket) | 0x40 (pin) | CPtred | source |
-| [CMeratMarketPremium](Class-Atlas---commonfiles-%28C%29#cmeratmarketpremium) | 0x130 (pin) | TSingleton<CMeratMarketPremium>, CCacheData | source |
+| [CMeratMarketPremium](Class-Atlas---commonfiles-%28C%29#cmeratmarketpremium) | 0x130 (pin) | TSingleton<CMeratMarketPremium>,<br>CCacheData | source |
 | [CMeratMarketPremiumProduct](Class-Atlas---commonfiles-%28C%29#cmeratmarketpremiumproduct) | 0x238 (pin) | CDBPremiumProduct | source |
 | [CMeratMarketProduct](Class-Atlas---commonfiles-%28C%29#cmeratmarketproduct) | 0x4b0 (pin) | CPtred | source |
 | [CMeratMarketRandomSaleData](Class-Atlas---commonfiles-%28C%29#cmeratmarketrandomsaledata) | 0x30 (pin) | CPtred | source |
 | [CMS2FileString](Class-Atlas---commonfiles-%28C%29#cms2filestring) | 0x30 (pin) | - | source |
 | [CNametagSymbolData](Class-Atlas---commonfiles-%28C%29#cnametagsymboldata) | 0x40 (pin) | CPtred | source |
-| [CNametagSymbolTable](Class-Atlas---commonfiles-%28C%29#cnametagsymboltable) | 0x60 (pin) | TSingleton<CNametagSymbolTable>, CValidData<CNametagSymbolTable> | source |
+| [CNametagSymbolTable](Class-Atlas---commonfiles-%28C%29#cnametagsymboltable) | 0x60 (pin) | TSingleton<CNametagSymbolTable>,<br>CValidData<CNametagSymbolTable> | source |
 | [CNpcData](Class-Atlas---commonfiles-%28C%29#cnpcdata) | 0x520 (pin) | CPtred | source |
 | [CNpcDataTable](Class-Atlas---commonfiles-%28C%29#cnpcdatatable) | 0x118 (pin) | - | source |
 | [CNpcRegionSpawnData](Class-Atlas---commonfiles-%28C%29#cnpcregionspawndata) | 0x70 (pin) | CPtred | source |
@@ -275,9 +275,9 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CNpcShopMeratItemSvr](Class-Atlas---commonfiles-%28C%29#cnpcshopmeratitemsvr) | 0x40 (pin) | CNpcShopMeratItemBase | source |
 | [CNpcShopProductProxy](Class-Atlas---commonfiles-%28C%29#cnpcshopproductproxy) | 0x28 (pin) | CPtred | source |
 | [CObjectData](Class-Atlas---commonfiles-%28C%29#cobjectdata) | 0x2e0 (pin) | CCacheData | source |
-| [CObjectDataTable](Class-Atlas---commonfiles-%28C%29#cobjectdatatable) | 0xf0 (pin) | CCacheData, TSingleton<CObjectDataTable>, CValidData<CObjectDataTable> | source |
+| [CObjectDataTable](Class-Atlas---commonfiles-%28C%29#cobjectdatatable) | 0xf0 (pin) | CCacheData,<br>TSingleton<CObjectDataTable>,<br>CValidData<CObjectDataTable> | source |
 | [CollectItemGroupContext](Class-Atlas---commonfiles-%28C%29#collectitemgroupcontext) | 0x90 (pin) | CPtred | source |
-| [CommonString](Class-Atlas---commonfiles-%28C%29#commonstring) | 0xf8 (pin) | CCacheData, TSingleton<CommonString>, CValidData<CommonString> | source |
+| [CommonString](Class-Atlas---commonfiles-%28C%29#commonstring) | 0xf8 (pin) | CCacheData,<br>TSingleton<CommonString>,<br>CValidData<CommonString> | source |
 | [CommonUserEvent::DTRewardEventContext](Class-Atlas---commonfiles-%28C%29#commonusereventdtrewardeventcontext) | 0x58 (pin) | CPtred | source |
 | [ContinentInfo](Class-Atlas---commonfiles-%28C%29#continentinfo) | 0x28 (pin) | CPtred | source |
 | [COSInfo](Class-Atlas---commonfiles-%28C%29#cosinfo) | 0x18 (pin) | TSingleton<COSInfo> | source |
@@ -308,13 +308,13 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CPortalData](Class-Atlas---commonfiles-%28C%29#cportaldata) | 0x120 (pin) | CPtred | source |
 | [CPortalHistoryData](Class-Atlas---commonfiles-%28C%29#cportalhistorydata) | 0x140 (pin) | CPtred | source |
 | [CPortalTable](Class-Atlas---commonfiles-%28C%29#cportaltable) | 0x28 (pin) | TSingleton<CPortalTable> | source |
-| [CPriceTable](Class-Atlas---commonfiles-%28C%29#cpricetable) | 0xc8 (pin) | CCacheData, TSingleton<CPriceTable>, CValidData<CPriceTable> | source |
+| [CPriceTable](Class-Atlas---commonfiles-%28C%29#cpricetable) | 0xc8 (pin) | CCacheData,<br>TSingleton<CPriceTable>,<br>CValidData<CPriceTable> | source |
 | [CPvPInfo](Class-Atlas---commonfiles-%28C%29#cpvpinfo) | 0x40 (pin) | CPtred | source |
 | [CQuestMaskTable](Class-Atlas---commonfiles-%28C%29#cquestmasktable) | 0x98 (pin) | TSingleton<CQuestMaskTable> | source |
-| [CRankingArenaDataTable](Class-Atlas---commonfiles-%28C%29#crankingarenadatatable) | 0x1d0 (pin) | TSingleton<CRankingArenaDataTable>, CValidData<CRankingArenaDataTable> | source |
+| [CRankingArenaDataTable](Class-Atlas---commonfiles-%28C%29#crankingarenadatatable) | 0x1d0 (pin) | TSingleton<CRankingArenaDataTable>,<br>CValidData<CRankingArenaDataTable> | source |
 | [CRankUgcMarketBuy](Class-Atlas---commonfiles-%28C%29#crankugcmarketbuy) | 0x48 (pin) | CPtred | source |
 | [CRankViewer](Class-Atlas---commonfiles-%28C%29#crankviewer) | 0x78 (pin) | TSingleton<CRankViewer> | source |
-| [CReactorDataTable](Class-Atlas---commonfiles-%28C%29#creactordatatable) | 0x110 (scan) | TSingleton<CReactorDataTable>, CValidData<ReactorData> | source |
+| [CReactorDataTable](Class-Atlas---commonfiles-%28C%29#creactordatatable) | 0x110 (scan) | TSingleton<CReactorDataTable>,<br>CValidData<ReactorData> | source |
 | [CRearrangeCrypter](Class-Atlas---commonfiles-%28C%29#crearrangecrypter) | - | IBufferCrypter | source |
 | [CRegionSpawnProb](Class-Atlas---commonfiles-%28C%29#cregionspawnprob) | 0x30 (pin) | CPtred | source |
 | [CRegionSpawnResult](Class-Atlas---commonfiles-%28C%29#cregionspawnresult) | 0x50 (pin) | CPtred | source |
@@ -326,10 +326,10 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CSeasonReward](Class-Atlas---commonfiles-%28C%29#cseasonreward) | 0x60 (pin) | CPtred | source |
 | [CSeasonRewardData](Class-Atlas---commonfiles-%28C%29#cseasonrewarddata) | 0xa8 (pin) | CPtred | source |
 | [CSEReduceSkillGroupCooltime](Class-Atlas---commonfiles-%28C%29#csereduceskillgroupcooltime) | 0x18 (pin) | CSpecialEffectFunction | source |
-| [CShopCategoryTable](Class-Atlas---commonfiles-%28C%29#cshopcategorytable) | 0xa0 (pin) | TSingleton<CShopCategoryTable>, CValidData<CShopCategoryTable>, CCacheData | source |
+| [CShopCategoryTable](Class-Atlas---commonfiles-%28C%29#cshopcategorytable) | 0xa0 (pin) | TSingleton<CShopCategoryTable>,<br>CValidData<CShopCategoryTable>,<br>CCacheData | source |
 | [CSkillBookTreeTabConfig](Class-Atlas---commonfiles-%28C%29#cskillbooktreetabconfig) | 0x70 (pin) | CPtred | source |
 | [CSkillCompactControlConfig](Class-Atlas---commonfiles-%28C%29#cskillcompactcontrolconfig) | 0x38 (pin) | CPtred | source |
-| [CSkillCompactControlTable](Class-Atlas---commonfiles-%28C%29#cskillcompactcontroltable) | 0x10 (pin) | TSingleton<CSkillCompactControlTable>, CValidData<CSkillCompactControlTable> | source |
+| [CSkillCompactControlTable](Class-Atlas---commonfiles-%28C%29#cskillcompactcontroltable) | 0x10 (pin) | TSingleton<CSkillCompactControlTable>,<br>CValidData<CSkillCompactControlTable> | source |
 | [CSoundDataEntry](Class-Atlas---commonfiles-%28C%29#csounddataentry) | 0x18 (pin) | - | source |
 | [CSoundDataTable](Class-Atlas---commonfiles-%28C%29#csounddatatable) | 0x40 (pin) | TSingleton<CSoundDataTable> | source |
 | [CSpawnNpcGuaranteeInfo](Class-Atlas---commonfiles-%28C%29#cspawnnpcguaranteeinfo) | 0x30 (pin) | CPtred | source |
@@ -338,7 +338,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CStopWatch](Class-Atlas---commonfiles-%28C%29#cstopwatch) | 0x20 (pin) | - | source |
 | [CStopWatchEx](Class-Atlas---commonfiles-%28C%29#cstopwatchex) | 0x60 (pin) | CStopWatch | source |
 | [CStringToStringMap](Class-Atlas---commonfiles-%28C%29#cstringtostringmap) | - | - | source |
-| [CSystemMailContent](Class-Atlas---commonfiles-%28C%29#csystemmailcontent) | 0x50 (pin) | CCacheData, CValidData<CSystemMailContent> | source |
+| [CSystemMailContent](Class-Atlas---commonfiles-%28C%29#csystemmailcontent) | 0x50 (pin) | CCacheData,<br>CValidData<CSystemMailContent> | source |
 | [CTableCrypter](Class-Atlas---commonfiles-%28C%29#ctablecrypter) | - | IBufferCrypter | source |
 | [CTailEffectDataTable](Class-Atlas---commonfiles-%28C%29#ctaileffectdatatable) | 0x78 (pin) | TSingleton<CTailEffectDataTable> | source |
 | [CTalkScript](Class-Atlas---commonfiles-%28C%29#ctalkscript) | 0x90 (pin) | CPtred, CValidData<CTalkScript> | source |
@@ -359,7 +359,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CUGCBuildValidatorCli](Class-Atlas---commonfiles-%28C%29#cugcbuildvalidatorcli) | 0x48 (pin) | CUGCBuildValidator | source |
 | [CUgcCharBookMark](Class-Atlas---commonfiles-%28C%29#cugccharbookmark) | 0x78 (pin) | CPtred | source |
 | [CUGCDesignData](Class-Atlas---commonfiles-%28C%29#cugcdesigndata) | 0x58 (pin) | CPtred | source |
-| [CUGCDesignTable](Class-Atlas---commonfiles-%28C%29#cugcdesigntable) | 0xb0 (pin) | TSingleton<CUGCDesignTable>, CCacheData, CValidData<CUGCDesignTable> | source |
+| [CUGCDesignTable](Class-Atlas---commonfiles-%28C%29#cugcdesigntable) | 0xb0 (pin) | TSingleton<CUGCDesignTable>,<br>CCacheData,<br>CValidData<CUGCDesignTable> | source |
 | [CUgcGuildMarkProxy](Class-Atlas---commonfiles-%28C%29#cugcguildmarkproxy) | 0x28 (pin) | IUgcProxy | source |
 | [CUgcGuildPosterProxy](Class-Atlas---commonfiles-%28C%29#cugcguildposterproxy) | 0x30 (pin) | IUgcProxy | source |
 | [CUgcItemCube](Class-Atlas---commonfiles-%28C%29#cugcitemcube) | 0x50 (pin) | CUgcItemProxy | source |
@@ -372,7 +372,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CUGCMapPackageData](Class-Atlas---commonfiles-%28C%29#cugcmappackagedata) | 0x50 (pin) | CCacheData | source |
 | [CUGCMapSetItemData](Class-Atlas---commonfiles-%28C%29#cugcmapsetitemdata) | 0x38 (pin) | CPtred | source |
 | [CUGCMapSetItemInfo](Class-Atlas---commonfiles-%28C%29#cugcmapsetiteminfo) | 0x40 (pin) | CPtred | source |
-| [CUGCMapSetItemTable](Class-Atlas---commonfiles-%28C%29#cugcmapsetitemtable) | 0x90 (pin) | CCacheData, TSingleton<CUGCMapSetItemTable> | source |
+| [CUGCMapSetItemTable](Class-Atlas---commonfiles-%28C%29#cugcmapsetitemtable) | 0x90 (pin) | CCacheData,<br>TSingleton<CUGCMapSetItemTable> | source |
 | [CUgcMarketProduct](Class-Atlas---commonfiles-%28C%29#cugcmarketproduct) | 0x248 (pin) | CPtred | source |
 | [CUgcMarketSchCond](Class-Atlas---commonfiles-%28C%29#cugcmarketschcond) | 0x38 (pin) | CPtred | source |
 | [CUgcMarketSeller](Class-Atlas---commonfiles-%28C%29#cugcmarketseller) | 0x98 (pin) | CPtred | source |
@@ -384,12 +384,12 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CUgcUploadProxy](Class-Atlas---commonfiles-%28C%29#cugcuploadproxy) | 0x38 (pin) | IUgcProxy | source |
 | [CUgcUserProxy](Class-Atlas---commonfiles-%28C%29#cugcuserproxy) | 0x40 (pin) | IUgcProxy | source |
 | [CUserChangeableItemHistory](Class-Atlas---commonfiles-%28C%29#cuserchangeableitemhistory) | 0x50 (pin) | CPtred | source |
-| [CUserConditionEventData](Class-Atlas---commonfiles-%28C%29#cuserconditioneventdata) | 0xb8 (pin) | CCacheData, CValidData<CUserConditionEventData> | source |
+| [CUserConditionEventData](Class-Atlas---commonfiles-%28C%29#cuserconditioneventdata) | 0xb8 (pin) | CCacheData,<br>CValidData<CUserConditionEventData> | source |
 | [CUserMail](Class-Atlas---commonfiles-%28C%29#cusermail) | 0xe0 (pin) | - | source |
 | [CVIPBenefitEffect](Class-Atlas---commonfiles-%28C%29#cvipbenefiteffect) | 0x20 (pin) | CPtred | source |
 | [CVIPBenefitItem](Class-Atlas---commonfiles-%28C%29#cvipbenefititem) | 0x30 (pin) | CPtred | source |
 | [CVIPGoods](Class-Atlas---commonfiles-%28C%29#cvipgoods) | 0xf0 (pin) | CPtred | source |
-| [CVIPTable](Class-Atlas---commonfiles-%28C%29#cviptable) | 0x140 (pin) | TSingleton<CVIPTable>, CValidData<CVIPTable> | source |
+| [CVIPTable](Class-Atlas---commonfiles-%28C%29#cviptable) | 0x140 (pin) | TSingleton<CVIPTable>,<br>CValidData<CVIPTable> | source |
 | [CXORCrypter](Class-Atlas---commonfiles-%28C%29#cxorcrypter) | - | IBufferCrypter | source |
 | [DamageCalculatorInfo](Class-Atlas---commonfiles-%28D-G%29#damagecalculatorinfo) | 0x178 (pin) | CPtred | source |
 | [DefaultItemData](Class-Atlas---commonfiles-%28D-G%29#defaultitemdata) | 0x28 (pin) | CPtred | source |
@@ -419,7 +419,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [DungeonRewardInfo](Class-Atlas---commonfiles-%28D-G%29#dungeonrewardinfo) | 0x40 (pin) | CPtred | source |
 | [DungeonRoom](Class-Atlas---commonfiles-%28D-G%29#dungeonroom) | 0x208 (pin) | CPtred | source |
 | [DungeonRoomLess](Class-Atlas---commonfiles-%28D-G%29#dungeonroomless) | - | - | source |
-| [DungeonRoomTable](Class-Atlas---commonfiles-%28D-G%29#dungeonroomtable) | 0x108 (pin) | TSingleton<DungeonRoomTable>, CValidData<DungeonRoomTable> | source |
+| [DungeonRoomTable](Class-Atlas---commonfiles-%28D-G%29#dungeonroomtable) | 0x108 (pin) | TSingleton<DungeonRoomTable>,<br>CValidData<DungeonRoomTable> | source |
 | [DungeonRoundData](Class-Atlas---commonfiles-%28D-G%29#dungeonrounddata) | 0x20 (pin) | CPtred | source |
 | [DungeonRoundGroup](Class-Atlas---commonfiles-%28D-G%29#dungeonroundgroup) | 0x38 (pin) | CPtred | source |
 | [DungeonSeason](Class-Atlas---commonfiles-%28D-G%29#dungeonseason) | 0x68 (pin) | CPtred | source |
@@ -451,7 +451,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [FieldPropertyUserTagSymbol](Class-Atlas---commonfiles-%28D-G%29#fieldpropertyusertagsymbol) | 0x28 (pin) | FieldProperty | source |
 | [FieldPropertyWeather](Class-Atlas---commonfiles-%28D-G%29#fieldpropertyweather) | 0x20 (pin) | FieldProperty | source |
 | [FieldWarData](Class-Atlas---commonfiles-%28D-G%29#fieldwardata) | 0x38 (pin) | CPtred | source |
-| [FieldWarDataTable](Class-Atlas---commonfiles-%28D-G%29#fieldwardatatable) | 0x40 (pin) | TSingleton<FieldWarDataTable>, CValidData<FieldWarDataTable> | source |
+| [FieldWarDataTable](Class-Atlas---commonfiles-%28D-G%29#fieldwardatatable) | 0x40 (pin) | TSingleton<FieldWarDataTable>,<br>CValidData<FieldWarDataTable> | source |
 | [FieldWarGroup](Class-Atlas---commonfiles-%28D-G%29#fieldwargroup) | 0x50 (pin) | CPtred | source |
 | [GachaBoxData](Class-Atlas---commonfiles-%28D-G%29#gachaboxdata) | 0x60 (pin) | CPtred | source |
 | [GalleryContext](Class-Atlas---commonfiles-%28D-G%29#gallerycontext) | 0x78 (pin) | CPtred | source |
@@ -610,7 +610,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [ItemDropItemLife](Class-Atlas---commonfiles-%28G-T%29#itemdropitemlife) | 0x30 (pin) | CPtred | source |
 | [ItemDropPicker](Class-Atlas---commonfiles-%28G-T%29#itemdroppicker) | - | - | source |
 | [ItemDropResult](Class-Atlas---commonfiles-%28G-T%29#itemdropresult) | 0x70 (pin) | ItemAble, CPtred | source |
-| [ItemDropTable](Class-Atlas---commonfiles-%28G-T%29#itemdroptable) | 0x110 (pin) | TSingleton<ItemDropTable>, CValidData<ItemDropTable> | source |
+| [ItemDropTable](Class-Atlas---commonfiles-%28G-T%29#itemdroptable) | 0x110 (pin) | TSingleton<ItemDropTable>,<br>CValidData<ItemDropTable> | source |
 | [ItemDummyInfo](Class-Atlas---commonfiles-%28G-T%29#itemdummyinfo) | 0x38 (pin) | - | source |
 | [ItemEntity](Class-Atlas---commonfiles-%28G-T%29#itementity) | 0x30 (pin) | CPtred, ItemAble | source |
 | [ItemGachaBoxTable](Class-Atlas---commonfiles-%28G-T%29#itemgachaboxtable) | 0x18 (pin) | TSingleton<ItemGachaBoxTable> | source |
@@ -630,11 +630,11 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [JobSkill](Class-Atlas---commonfiles-%28G-T%29#jobskill) | 0x48 (pin) | CPtred | source |
 | [JobSkillData](Class-Atlas---commonfiles-%28G-T%29#jobskilldata) | 0xb0 (pin) | CPtred | source |
 | [JobSystem](Class-Atlas---commonfiles-%28G-T%29#jobsystem) | 0xb0 (pin) | CPtred | source |
-| [JobTable](Class-Atlas---commonfiles-%28G-T%29#jobtable) | 0x50 (pin) | TSingleton<JobTable>, CValidData<JobTable> | source |
+| [JobTable](Class-Atlas---commonfiles-%28G-T%29#jobtable) | 0x50 (pin) | TSingleton<JobTable>,<br>CValidData<JobTable> | source |
 | [LimitedQuantityContext](Class-Atlas---commonfiles-%28G-T%29#limitedquantitycontext) | 0x38 (pin) | CPtred | source |
 | [LinearCalculator](Class-Atlas---commonfiles-%28G-T%29#linearcalculator) | - | IDistanceCalculator | source |
 | [LoginBgBgmData](Class-Atlas---commonfiles-%28G-T%29#loginbgbgmdata) | 0x40 (pin) | CPtred | source |
-| [LoginBgBgmTable](Class-Atlas---commonfiles-%28G-T%29#loginbgbgmtable) | 0x30 (pin) | TSingleton<LoginBgBgmTable>, CValidData<LoginBgBgmTable> | source |
+| [LoginBgBgmTable](Class-Atlas---commonfiles-%28G-T%29#loginbgbgmtable) | 0x30 (pin) | TSingleton<LoginBgBgmTable>,<br>CValidData<LoginBgBgmTable> | source |
 | [LongTermAttendGiftContext](Class-Atlas---commonfiles-%28G-T%29#longtermattendgiftcontext) | 0x88 (pin) | CPtred | source |
 | [MaidDesc](Class-Atlas---commonfiles-%28G-T%29#maiddesc) | 0x80 (pin) | - | source |
 | [MaidInfo](Class-Atlas---commonfiles-%28G-T%29#maidinfo) | 0x14 (pin) | - | source |
@@ -667,7 +667,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [PreminmMarketSaleEventContext](Class-Atlas---commonfiles-%28G-T%29#preminmmarketsaleeventcontext) | 0x38 (pin) | CPtred | source |
 | [Probability::LogContext](Class-Atlas---commonfiles-%28G-T%29#probabilitylogcontext) | 0x38 (pin) | CPtred | source |
 | [QuestAdditionalRewardContext](Class-Atlas---commonfiles-%28G-T%29#questadditionalrewardcontext) | 0x80 (pin) | CPtred | source |
-| [QuestDataTable](Class-Atlas---commonfiles-%28G-T%29#questdatatable) | 0x440 (pin) | TSingleton<QuestDataTable>, CValidData<QuestDataTable> | source |
+| [QuestDataTable](Class-Atlas---commonfiles-%28G-T%29#questdatatable) | 0x440 (pin) | TSingleton<QuestDataTable>,<br>CValidData<QuestDataTable> | source |
 | [QuestMask](Class-Atlas---commonfiles-%28G-T%29#questmask) | 0x40 (pin) | CPtred | source |
 | [RankingArenaData](Class-Atlas---commonfiles-%28G-T%29#rankingarenadata) | 0x38 (pin) | CPtred | source |
 | [ReactorCondition](Class-Atlas---commonfiles-%28G-T%29#reactorcondition) | 0x20 (pin) | CPtred | source |
@@ -780,7 +780,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [TSocketGemStoneInfo](Class-Atlas---commonfiles-%28T-W%29#tsocketgemstoneinfo) | 0x48 (pin) | CPtred | source |
 | [TSocketGemStoneLock](Class-Atlas---commonfiles-%28T-W%29#tsocketgemstonelock) | 0x28 (pin) | CPtred | source |
 | [TUgcGetCostInfo](Class-Atlas---commonfiles-%28T-W%29#tugcgetcostinfo) | 0x30 (pin) | CPtred | source |
-| [UGCCubeCategoryTable](Class-Atlas---commonfiles-%28T-W%29#ugccubecategorytable) | 0x140 (scan) | TSingleton<UGCCubeCategoryTable>, CValidData<UGCCubeCategoryTable>, CCacheData | source |
+| [UGCCubeCategoryTable](Class-Atlas---commonfiles-%28T-W%29#ugccubecategorytable) | 0x140 (scan) | TSingleton<UGCCubeCategoryTable>,<br>CValidData<UGCCubeCategoryTable>,<br>CCacheData | source |
 | [UgcItemIcon::CallBackData](Class-Atlas---commonfiles-%28T-W%29#ugcitemiconcallbackdata) | 0x40 (pin) | CPtred | source |
 | [UGCMapBlock](Class-Atlas---commonfiles-%28T-W%29#ugcmapblock) | 0x40 (pin) | CPtred | source |
 | [UGCMapBlueprintInfo](Class-Atlas---commonfiles-%28T-W%29#ugcmapblueprintinfo) | 0x30 (pin) | CPtred | source |
@@ -1252,7 +1252,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [Unk_TOList](Class-Atlas---commonfiles-%28T-W%29#unk_tolist) | - | - | source |
 | [Unk_TOPtr](Class-Atlas---commonfiles-%28T-W%29#unk_toptr) | - | - | source |
 | [Unk_TORecord](Class-Atlas---commonfiles-%28T-W%29#unk_torecord) | 0x20 (pin) | - | source |
-| [Unk_TOTraits](Class-Atlas---commonfiles-%28T-W%29#unk_totraits) | - | ATL::CElementTraits<unsigned int> | source |
+| [Unk_TOTraits](Class-Atlas---commonfiles-%28T-W%29#unk_totraits) | - | ATL::CElementTraits<unsigned<br>int> | source |
 | [Unk_TreeLayout](Class-Atlas---commonfiles-%28T-W%29#unk_treelayout) | - | - | source |
 | [Unk_TreeValue](Class-Atlas---commonfiles-%28T-W%29#unk_treevalue) | - | - | source |
 | [Unk_TrigPvpA](Class-Atlas---commonfiles-%28T-W%29#unk_trigpvpa) | 0x40 (pin) | - | source |
@@ -1298,7 +1298,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [Unk_Z16i](Class-Atlas---commonfiles-%28T-W%29#unk_z16i) | - | - | source |
 | [Unk_Z24](Class-Atlas---commonfiles-%28T-W%29#unk_z24) | - | - | source |
 | [UnlimitedEnchantOption](Class-Atlas---commonfiles-%28T-W%29#unlimitedenchantoption) | 0x38 (pin) | CPtred | source |
-| [UnlimitedEnchantTable](Class-Atlas---commonfiles-%28T-W%29#unlimitedenchanttable) | 0x68 (pin) | TSingleton<UnlimitedEnchantTable>, CValidData<UnlimitedEnchantTable> | source |
+| [UnlimitedEnchantTable](Class-Atlas---commonfiles-%28T-W%29#unlimitedenchanttable) | 0x68 (pin) | TSingleton<UnlimitedEnchantTable>,<br>CValidData<UnlimitedEnchantTable> | source |
 | [UserEventContext](Class-Atlas---commonfiles-%28T-W%29#usereventcontext) | - | - | source |
 | [WeddingHallReservationFee](Class-Atlas---commonfiles-%28T-W%29#weddinghallreservationfee) | 0x40 (pin) | CPtred | source |
 

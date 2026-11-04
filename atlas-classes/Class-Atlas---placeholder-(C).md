@@ -18,8 +18,8 @@ RTTI `CGameMenuTable` · TD `0x143a75000` · 1 RTTI vftables, 1 slots · flags: 
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x08 | `ATL::CRBMap<int, MS2Ptr<CGameMenuDef>, ATL::CDefaultElementTraits<int> >` | `m_defs` | (key by const&) |
-| +0x38 | `ATL::CAtlArray<MS2Ptr<CGameMenuItem> >` | `m_sets[GAMEMENU_SET_COUNT]` |  |
+| +0x08 | `ATL::CRBMap<int, MS2Ptr<CGameMenuDef>`<br>`, ATL::CDefaultElementTraits<int> >` | `m_defs` | (key by const&) |
+| +0x38 | `ATL::CAtlArray<MS2Ptr<CGameMenuItem>`<br>`>` | `m_sets[GAMEMENU_SET_COUNT]` |  |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -146,7 +146,7 @@ RTTI `CGameRankingParam` · TD `0x143a6d618` · 1 RTTI vftables, 1 slots · flag
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| - | `struct` | `Key` | the real key (client/ms2/gamerankingcli.h); Unk_RankKey here |
+| - | `struct` | `Key` | the real key (client/ms2/gamerankingcli.h); Unk_RankKey<br>here |
 | +0x18 | `Unk_RankKey` | `m_key` |  |
 | +0x24 | `int` | `m_24` | (DAT_143ab2830) |
 | +0x28 | `__int64` | `m_28` | (DAT_143ab2820) |
@@ -291,14 +291,14 @@ RTTI `CGraphicOptionTable` · TD `0x143a885b8` · 1 RTTI vftables, 1 slots · fl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `TSingleton<class CGraphicOptionTable>` | 0 | -1 | 0 | 0 | 64 | yes |
+| 1 | `TSingleton<class`<br>`CGraphicOptionTable>` | 0 | -1 | 0 | 0 | 64 | yes |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0x08 | `TiXmlDocument` | `m_doc` |  |
-| +0x78 | `ATL::CAtlMap<CString, unsigned int, ATL::CStringElementTraits<CString> >` | `m_mapLevel` |  |
-| +0xc0 | `ATL::CAtlMap<CString, int, ATL::CStringElementTraits<CString> >` | `m_mapShadow1` |  |
-| +0x108 | `ATL::CAtlMap<CString, int, ATL::CStringElementTraits<CString> >` | `m_mapShadow2` |  |
+| +0x78 | `ATL::CAtlMap<CString, unsigned int, ATL::`<br>`CStringElementTraits<CString> >` | `m_mapLevel` |  |
+| +0xc0 | `ATL::CAtlMap<CString, int, ATL::CStringElementTraits<`<br>`CString> >` | `m_mapShadow1` |  |
+| +0x108 | `ATL::CAtlMap<CString, int, ATL::CStringElementTraits<`<br>`CString> >` | `m_mapShadow2` |  |
 | +0x150 | `int` | `m_multisample[5]` |  |
 | - | `int` | `m_pad_164` |  |
 
@@ -504,7 +504,7 @@ COL `0x143294e50` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x141387d90` | `CGuideActionEquipWeaponTutorial::~CGuideActionEquipWeaponTutorial` | - |
+| 0 | `0x141387d90` | `CGuideActionEquipWeaponTutorial::`<br>`~CGuideActionEquipWeaponTutorial` | - |
 | 1 | `0x1413853b0` | `CGuideActionEquipWeaponTutorial::GetTypeName` | yes |
 | 2 | `0x141385400` | `CGuideActionEquipWeaponTutorial::vfunc_2` | yes |
 | 3 | `0x141385460` | `CGuideActionEquipWeaponTutorial::vfunc_3` | yes |
@@ -777,7 +777,7 @@ COL `0x1432951b0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x141387f50` | `CGuideActionRequestTutorialItem::~CGuideActionRequestTutorialItem` | - |
+| 0 | `0x141387f50` | `CGuideActionRequestTutorialItem::`<br>`~CGuideActionRequestTutorialItem` | - |
 | 1 | `0x1413860d0` | `CGuideActionRequestTutorialItem::GetTypeName` | yes |
 | 2 | `0x141386120` | `CGuideActionRequestTutorialItem::vfunc_2` | yes |
 | 3 | `0x141386150` | `CGuideActionRequestTutorialItem::vfunc_3` | yes |
@@ -1273,7 +1273,7 @@ RTTI `CGuideCondition` · TD `0x143a88ea8` · 1 RTTI vftables, 9 slots · flags:
 | 3 | own | `vfunc_3` | `0x1413a56d0` | `virtual int vfunc_3()` |
 | 4 | own | `vfunc_4` | `0x1413a56e0` | `virtual void vfunc_4()` |
 | 5 | own | `vfunc_5` | `0x1413a56f0` | `virtual void vfunc_5()` |
-| 6 | own | `vfunc_6` | `0x1413a5740` | `virtual bool vfunc_6(Unk_GcCondList* pFailed)` |
+| 6 | own | `vfunc_6` | `0x1413a5740` | `virtual bool vfunc_6(Unk_GcCondList*`<br>`pFailed)` |
 | 7 | own | `vfunc_7` | `0x1413a5760` | `virtual CStringW vfunc_7()` |
 | 8 | own | `vfunc_8` | `0x1413a5810` | `virtual int vfunc_8()` |
 
@@ -1326,7 +1326,7 @@ COL `0x143296b90` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1413b4240` | `CGuideConditionAchieveExistTrophy::~CGuideConditionAchieveExistTrophy` | - |
+| 0 | `0x1413b4240` | `CGuideConditionAchieveExistTrophy::`<br>`~CGuideConditionAchieveExistTrophy` | - |
 | 1 | `0x1413aa5e0` | `CGuideConditionAchieveExistTrophy::GetTypeName` | yes |
 | 2 | `0x1413aa630` | `CGuideConditionAchieveExistTrophy::vfunc_2` | yes |
 | 3 | `0x1413aa680` | `CGuideConditionAchieveExistTrophy::vfunc_3` | yes |
@@ -1887,7 +1887,7 @@ COL `0x1432968b8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1413b45c0` | `CGuideConditionCountInDoorInstallItem::~CGuideConditionCountInDoorInstallItem` | - |
+| 0 | `0x1413b45c0` | `CGuideConditionCountInDoorInstallItem::`<br>`~CGuideConditionCountInDoorInstallItem` | - |
 | 1 | `0x1413a9960` | `CGuideConditionCountInDoorInstallItem::GetTypeName` | yes |
 | 2 | `0x1413a96c0` | `CGuideConditionCountItem::vfunc_2` | yes |
 | 3 | `0x1413a99b0` | `CGuideConditionCountInDoorInstallItem::vfunc_3` | yes |
@@ -1971,7 +1971,7 @@ COL `0x143297e20` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1413b4640` | `CGuideConditionCubeHolderSelectItem::~CGuideConditionCubeHolderSelectItem` | - |
+| 0 | `0x1413b4640` | `CGuideConditionCubeHolderSelectItem::`<br>`~CGuideConditionCubeHolderSelectItem` | - |
 | 1 | `0x1413ae790` | `CGuideConditionCubeHolderSelectItem::GetTypeName` | yes |
 | 2 | `0x1413a5670` | `CGuideCondition::vfunc_2` | yes |
 | 3 | `0x1413ae7e0` | `CGuideConditionCubeHolderSelectItem::vfunc_3` | yes |
@@ -2088,7 +2088,7 @@ RTTI `CGuideConditionDialog` · TD `0x143a88f60` · 1 RTTI vftables, 9 slots · 
 | +0x30 | `CStringA` | `m_strDialog` | "dialogName" |
 | +0x38 | `int` | `m_nSubIndex` | "subIndex" (-1) |
 | - | `int` | `m_pad_3c` |  |
-| +0x40 | `ATL::CAtlArray<CString>` | `m_arrControl` | "control": the child names that must be visible |
+| +0x40 | `ATL::CAtlArray<CString>` | `m_arrControl` | "control": the child names that must be<br>visible |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -3052,7 +3052,7 @@ COL `0x143297250` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1413b4cc0` | `CGuideConditionLastClosedTextTip::~CGuideConditionLastClosedTextTip` | - |
+| 0 | `0x1413b4cc0` | `CGuideConditionLastClosedTextTip::`<br>`~CGuideConditionLastClosedTextTip` | - |
 | 1 | `0x1413ac180` | `CGuideConditionLastClosedTextTip::GetTypeName` | yes |
 | 2 | `0x1413ac1d0` | `CGuideConditionLastClosedTextTip::vfunc_2` | yes |
 | 3 | `0x1413ac290` | `CGuideConditionLastClosedTextTip::vfunc_3` | yes |
@@ -3089,7 +3089,7 @@ COL `0x143297b50` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1413b4d00` | `CGuideConditionMasteryMainTabIndex::~CGuideConditionMasteryMainTabIndex` | - |
+| 0 | `0x1413b4d00` | `CGuideConditionMasteryMainTabIndex::`<br>`~CGuideConditionMasteryMainTabIndex` | - |
 | 1 | `0x1413ae230` | `CGuideConditionMasteryMainTabIndex::GetTypeName` | yes |
 | 2 | `0x1413a5670` | `CGuideCondition::vfunc_2` | yes |
 | 3 | `0x1413ae280` | `CGuideConditionMasteryMainTabIndex::vfunc_3` | yes |
@@ -3126,7 +3126,7 @@ COL `0x143297be0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1413b4d40` | `CGuideConditionMasterySubTabIndex::~CGuideConditionMasterySubTabIndex` | - |
+| 0 | `0x1413b4d40` | `CGuideConditionMasterySubTabIndex::`<br>`~CGuideConditionMasterySubTabIndex` | - |
 | 1 | `0x1413ae340` | `CGuideConditionMasterySubTabIndex::GetTypeName` | yes |
 | 2 | `0x1413a5670` | `CGuideCondition::vfunc_2` | yes |
 | 3 | `0x1413ae390` | `CGuideConditionMasterySubTabIndex::vfunc_3` | yes |
@@ -3462,7 +3462,7 @@ COL `0x143297130` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1413b4f40` | `CGuideConditionPlaceUgcCubeByIconType::~CGuideConditionPlaceUgcCubeByIconType` | - |
+| 0 | `0x1413b4f40` | `CGuideConditionPlaceUgcCubeByIconType::`<br>`~CGuideConditionPlaceUgcCubeByIconType` | - |
 | 1 | `0x1413abbe0` | `CGuideConditionPlaceUgcCubeByIconType::GetTypeName` | yes |
 | 2 | `0x1413abc30` | `CGuideConditionPlaceUgcCubeByIconType::vfunc_2` | yes |
 | 3 | `0x1413abc90` | `CGuideConditionPlaceUgcCubeByIconType::vfunc_3` | yes |
@@ -3506,7 +3506,7 @@ COL `0x1432970a0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1413b4f80` | `CGuideConditionPlaceUgcCubeItem::~CGuideConditionPlaceUgcCubeItem` | - |
+| 0 | `0x1413b4f80` | `CGuideConditionPlaceUgcCubeItem::`<br>`~CGuideConditionPlaceUgcCubeItem` | - |
 | 1 | `0x1413ab7b0` | `CGuideConditionPlaceUgcCubeItem::GetTypeName` | yes |
 | 2 | `0x1413ab800` | `CGuideConditionPlaceUgcCubeItem::vfunc_2` | yes |
 | 3 | `0x1413ab870` | `CGuideConditionPlaceUgcCubeItem::vfunc_3` | yes |
@@ -3543,7 +3543,7 @@ COL `0x143297d90` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1413b5040` | `CGuideConditionPlayingInstrument::~CGuideConditionPlayingInstrument` | - |
+| 0 | `0x1413b5040` | `CGuideConditionPlayingInstrument::`<br>`~CGuideConditionPlayingInstrument` | - |
 | 1 | `0x1413ae660` | `CGuideConditionPlayingInstrument::GetTypeName` | yes |
 | 2 | `0x1413a5670` | `CGuideCondition::vfunc_2` | yes |
 | 3 | `0x1413ae6b0` | `CGuideConditionPlayingInstrument::vfunc_3` | yes |
@@ -3580,7 +3580,7 @@ COL `0x143297d00` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1413b4fc0` | `CGuideConditionPlayInstrumentHasSelectItem::~CGuideConditionPlayInstrumentHasSelectItem` | - |
+| 0 | `0x1413b4fc0` | `CGuideConditionPlayInstrumentHasSelectItem::`<br>`~CGuideConditionPlayInstrumentHasSelectItem` | - |
 | 1 | `0x1413ae560` | `CGuideConditionPlayInstrumentHasSelectItem::GetTypeName` | yes |
 | 2 | `0x1413a5670` | `CGuideCondition::vfunc_2` | yes |
 | 3 | `0x1413ae5b0` | `CGuideConditionPlayInstrumentHasSelectItem::vfunc_3` | yes |
@@ -3617,7 +3617,7 @@ COL `0x143297c70` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1413b5000` | `CGuideConditionPlayInstrumentTabIndex::~CGuideConditionPlayInstrumentTabIndex` | - |
+| 0 | `0x1413b5000` | `CGuideConditionPlayInstrumentTabIndex::`<br>`~CGuideConditionPlayInstrumentTabIndex` | - |
 | 1 | `0x1413ae450` | `CGuideConditionPlayInstrumentTabIndex::GetTypeName` | yes |
 | 2 | `0x1413a5670` | `CGuideCondition::vfunc_2` | yes |
 | 3 | `0x1413ae4a0` | `CGuideConditionPlayInstrumentTabIndex::vfunc_3` | yes |
@@ -3849,7 +3849,7 @@ COL `0x143297640` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1413b51c0` | `CGuideConditionRealEstateExpireDays::~CGuideConditionRealEstateExpireDays` | - |
+| 0 | `0x1413b51c0` | `CGuideConditionRealEstateExpireDays::`<br>`~CGuideConditionRealEstateExpireDays` | - |
 | 1 | `0x1413ad520` | `CGuideConditionRealEstateExpireDays::GetTypeName` | yes |
 | 2 | `0x1413a5670` | `CGuideCondition::vfunc_2` | yes |
 | 3 | `0x1413ad570` | `CGuideConditionRealEstateExpireDays::vfunc_3` | yes |
@@ -3923,7 +3923,7 @@ COL `0x143297ac0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1413b5240` | `CGuideConditionSelectItemEnchant::~CGuideConditionSelectItemEnchant` | - |
+| 0 | `0x1413b5240` | `CGuideConditionSelectItemEnchant::`<br>`~CGuideConditionSelectItemEnchant` | - |
 | 1 | `0x1413ae120` | `CGuideConditionSelectItemEnchant::GetTypeName` | yes |
 | 2 | `0x1413a5670` | `CGuideCondition::vfunc_2` | yes |
 | 3 | `0x1413ae170` | `CGuideConditionSelectItemEnchant::vfunc_3` | yes |
@@ -4285,7 +4285,7 @@ COL `0x143296678` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1413b5480` | `CGuideConditionUgcManagementTab::~CGuideConditionUgcManagementTab` | - |
+| 0 | `0x1413b5480` | `CGuideConditionUgcManagementTab::`<br>`~CGuideConditionUgcManagementTab` | - |
 | 1 | `0x1413a8f10` | `CGuideConditionUgcManagementTab::GetTypeName` | yes |
 | 2 | `0x1413a5670` | `CGuideCondition::vfunc_2` | yes |
 | 3 | `0x1413a8f60` | `CGuideConditionUgcManagementTab::vfunc_3` | yes |
@@ -4322,7 +4322,7 @@ COL `0x1432976d0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1413b54c0` | `CGuideConditionUgcProductExpireDays::~CGuideConditionUgcProductExpireDays` | - |
+| 0 | `0x1413b54c0` | `CGuideConditionUgcProductExpireDays::`<br>`~CGuideConditionUgcProductExpireDays` | - |
 | 1 | `0x1413ad6c0` | `CGuideConditionUgcProductExpireDays::GetTypeName` | yes |
 | 2 | `0x1413a5670` | `CGuideCondition::vfunc_2` | yes |
 | 3 | `0x1413ad710` | `CGuideConditionUgcProductExpireDays::vfunc_3` | yes |
@@ -4357,19 +4357,19 @@ RTTI `CGuideManager` · TD `0x143a88df0` · 4 RTTI vftables, 76 slots · flags: 
 | +0x24 | `int` | `m_n24` |  |
 | +0x28 | `int` | `m_nDebug` | nonzero logs every trigger |
 | +0x2c | `char` | `m_pad_2c` |  |
-| +0x2d | `Unk_PartyBits` | `m_bits` | (a 1-byte bitset, ctor 0x1402e49d0; ReceiveStates reads it) |
+| +0x2d | `Unk_PartyBits` | `m_bits` | (a 1-byte bitset, ctor<br>0x1402e49d0; ReceiveStates reads<br>it) |
 | +0x2e | `char` | `m_pad_2e[2]` |  |
-| +0x30 | `ATL::CRBMap<unsigned, MS2Ptr<CGuideEntity> >` | `m_entities` | guide id -> entity |
+| +0x30 | `ATL::CRBMap<unsigned, MS2Ptr<`<br>`CGuideEntity> >` | `m_entities` | guide id -> entity |
 | +0x60 | `ATL::CRBMap<unsigned, unsigned>` | `m_map60` |  |
 | +0x90 | `ATL::CRBMap<unsigned, unsigned>` | `m_map90` |  |
-| +0xc0 | `ATL::CAtlArray<MS2Ptr<CCacheData> >` | `m_caches` | the loaded guide xml files |
-| +0xe0 | `ATL::CAtlMap<TriggerType, MS2Ptr<GuideTriggerEventGroup> >` | `m_triggers` |  |
+| +0xc0 | `ATL::CAtlArray<MS2Ptr<CCacheData>`<br>`>` | `m_caches` | the loaded guide xml files |
+| +0xe0 | `ATL::CAtlMap<TriggerType, MS2Ptr<`<br>`GuideTriggerEventGroup> >` | `m_triggers` |  |
 | +0x128 | `ATL::CAtlArray<CStringW>` | `m_names` |  |
-| +0x148 | `std::set<Occurrence>` | `m_setPending` | occurrences raised since the last update |
+| +0x148 | `std::set<Occurrence>` | `m_setPending` | occurrences raised since the last<br>update |
 | +0x158 | `std::set<Occurrence>` | `m_setPlain` | raised without a sub value |
-| +0x168 | `std::set<Occurrence>` | `m_setIndexed` | occurrences with a sub-value index |
-| +0x178 | `std::vector<std::pair<Occurrence, int> >` | `m_vecSub` | raised (occurrence, sub value) pairs |
-| +0x190 | `std::map<Occurrence, GuideOccurContainer>` | `m_byOccur` |  |
+| +0x168 | `std::set<Occurrence>` | `m_setIndexed` | occurrences with a sub-value<br>index |
+| +0x178 | `std::vector<std::pair<Occurrence,`<br>`int> >` | `m_vecSub` | raised (occurrence, sub value)<br>pairs |
+| +0x190 | `std::map<Occurrence,`<br>`GuideOccurContainer>` | `m_byOccur` |  |
 | +0x1a0 | `std::set<unsigned int>` | `m_setQueued` | ids of the queued entities |
 | +0x1b0 | `std::list<MS2Ptr<CGuideEntity> >` | `m_listQueued` |  |
 | +0x1c0 | `std::map<CStringA, int>` | `m_mapNames` | interned occurrence names |
@@ -4601,7 +4601,7 @@ RTTI `CGuildXmlData` · TD `0x143a5c420` · 2 RTTI vftables, 2 slots · flags: v
 | - | `std::map<int,std::vector<Unk_PayloadPtr<GuildSkill>>>` | `skill` |  |
 | - | `std::map<int,Unk_PayloadPtr<GuildEvent>>` | `event` |  |
 | - | `std::map<std::pair<int,int>,Unk_PayloadPtr<GuildHouse>>` | `house` |  |
-| - | `std::map<std::pair<Unk_GuildNpcKind,int>,Unk_PayloadPtr<GuildNpc>>` | `npc` |  |
+| - | `std::map<std::pair<Unk_GuildNpcKind,int>,Unk_PayloadPtr<`<br>`GuildNpc>>` | `npc` |  |
 | - | `std::map<unsigned,Unk_PayloadPtr<GuildRaid>>` | `raid` |  |
 | - | `std::map<int,Unk_PayloadPtr<GuildRaidReward>>` | `reward` |  |
 | +0x17f0 | `int` | `contribution[10]` |  |
@@ -4648,7 +4648,7 @@ RTTI `CHairExtraData` · TD `0x143a5e0f8` · 1 RTTI vftables, 9 slots · flags: 
 | +0x58 | `float` | `m_fScale[2]` |  |
 | +0x60 | `Vector3` | `m_aPt1[2]` |  |
 | +0x78 | `Vector3` | `m_aPt2[2]` |  |
-| +0x90 | `int m_bUseScale, m_bUsePt2,` | `m_bUsePt1` | +0x94 +0x98 which of the values the item lets the player override |
+| +0x90 | `int m_bUseScale, m_bUsePt2,` | `m_bUsePt1` | +0x94 +0x98 which of the values the item<br>lets the player override |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -4737,7 +4737,7 @@ RTTI `CHeadEmotionAction` · TD `0x143a8a2e0` · 1 RTTI vftables, 7 slots · fla
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~CHeadEmotionAction` | `0x1413f9300` | `virtual ~CHeadEmotionAction()` |
-| 1 | own | `vfunc_1` | `0x1413f9340` | `virtual bool vfunc_1(int nA, int nB, int nC)` |
+| 1 | own | `vfunc_1` | `0x1413f9340` | `virtual bool vfunc_1(int nA, int nB, int`<br>`nC)` |
 | 2 | own | `vfunc_2` | `0x1413f93b0` | `virtual void vfunc_2()` |
 | 3 | own | `vfunc_3` | `0x1413f93c0` | `virtual bool vfunc_3()` |
 | 4 | own | `vfunc_4` | `0x1413f93d0` | `virtual bool vfunc_4()` |
@@ -4819,9 +4819,9 @@ RTTI `IChromaManager::ChromaSDK` · TD `0x143a6bb98` · 1 RTTI vftables, 29 slot
 | 2 | own | `Finalize` | - | `virtual void Finalize() = 0` |
 | 3 | own | `GetKeyboardKey` | - | `virtual int GetKeyboardKey(int nKey) = 0` |
 | 4 | own | `DeleteReservedEffects` | - | `virtual void DeleteReservedEffects() = 0` |
-| 5 | own | `ReserveDeleteEffect` | - | `virtual void ReserveDeleteEffect(RZEFFECTID effectId) = 0` |
-| 6 | own | `OnKeyName` | - | `virtual void OnKeyName(const CStringW& strName) = 0` |
-| 7 | own | `OnKeySkill` | - | `virtual void OnKeySkill(int nSkill, bool bKeep) = 0` |
+| 5 | own | `ReserveDeleteEffect` | - | `virtual void ReserveDeleteEffect(`<br>`RZEFFECTID effectId) = 0` |
+| 6 | own | `OnKeyName` | - | `virtual void OnKeyName(const CStringW&`<br>`strName) = 0` |
+| 7 | own | `OnKeySkill` | - | `virtual void OnKeySkill(int nSkill, bool`<br>`bKeep) = 0` |
 | 8 | own | `ResetKeys` | - | `virtual void ResetKeys(bool bForce) = 0` |
 | 9 | own | `RefreshKeys` | - | `virtual void RefreshKeys() = 0` |
 | 10 | own | `SetState` | - | `virtual void SetState(int nState) = 0` |
@@ -4830,19 +4830,19 @@ RTTI `IChromaManager::ChromaSDK` · TD `0x143a6bb98` · 1 RTTI vftables, 29 slot
 | 13 | own | `Resume` | - | `virtual void Resume() = 0` |
 | 14 | own | `SetColorMode` | - | `virtual void SetColorMode(int nMode) = 0` |
 | 15 | own | `GetColor` | - | `virtual COLORREF GetColor(int nIndex) = 0` |
-| 16 | own | `SetCooldown` | - | `virtual void SetCooldown(int nSlot, int a2, __int64 a3, float fTime) = 0` |
+| 16 | own | `SetCooldown` | - | `virtual void SetCooldown(int nSlot, int`<br>`a2, __int64 a3, float fTime) = 0` |
 | 17 | own | `ResetCooldown` | - | `virtual void ResetCooldown(int nSlot) = 0` |
-| 18 | own | `CreateEffect` | - | `virtual RZRESULT CreateEffect(RZDEVICEID DeviceId, ChromaSDK::EFFECT_TYPE Effect, PRZPARAM pParam, RZEFFECTID* pEffectId) = 0` |
-| 19 | own | `CreateChromaLinkEffect` | - | `virtual RZRESULT CreateChromaLinkEffect(int Effect, PRZPARAM pParam, RZEFFECTID* pEffectId) = 0` |
-| 20 | own | `CreateHeadsetEffect` | - | `virtual RZRESULT CreateHeadsetEffect(int Effect, PRZPARAM pParam, RZEFFECTID* pEffectId) = 0` |
-| 21 | own | `CreateKeyboardEffect` | - | `virtual RZRESULT CreateKeyboardEffect(int Effect, PRZPARAM pParam, RZEFFECTID* pEffectId) = 0` |
-| 22 | own | `CreateKeypadEffect` | - | `virtual RZRESULT CreateKeypadEffect(int Effect, PRZPARAM pParam, RZEFFECTID* pEffectId) = 0` |
-| 23 | own | `CreateMouseEffect` | - | `virtual RZRESULT CreateMouseEffect(int Effect, PRZPARAM pParam, RZEFFECTID* pEffectId) = 0` |
-| 24 | own | `CreateMousepadEffect` | - | `virtual RZRESULT CreateMousepadEffect(int Effect, PRZPARAM pParam, RZEFFECTID* pEffectId) = 0` |
-| 25 | own | `SetEffect` | - | `virtual RZRESULT SetEffect(RZEFFECTID EffectId) = 0` |
-| 26 | own | `DeleteEffect` | - | `virtual RZRESULT DeleteEffect(RZEFFECTID EffectId) = 0` |
-| 27 | own | `PlayEffect` | - | `virtual RZRESULT PlayEffect(RZEFFECTID EffectId) = 0` |
-| 28 | own | `RemoveEffect` | - | `virtual RZRESULT RemoveEffect(RZEFFECTID EffectId) = 0` |
+| 18 | own | `CreateEffect` | - | `virtual RZRESULT CreateEffect(RZDEVICEID`<br>`DeviceId, ChromaSDK::EFFECT_TYPE Effect,`<br>`PRZPARAM pParam, RZEFFECTID* pEffectId) =`<br>`0` |
+| 19 | own | `CreateChromaLinkEffect` | - | `virtual RZRESULT CreateChromaLinkEffect(`<br>`int Effect, PRZPARAM pParam, RZEFFECTID*`<br>`pEffectId) = 0` |
+| 20 | own | `CreateHeadsetEffect` | - | `virtual RZRESULT CreateHeadsetEffect(int`<br>`Effect, PRZPARAM pParam, RZEFFECTID*`<br>`pEffectId) = 0` |
+| 21 | own | `CreateKeyboardEffect` | - | `virtual RZRESULT CreateKeyboardEffect(int`<br>`Effect, PRZPARAM pParam, RZEFFECTID*`<br>`pEffectId) = 0` |
+| 22 | own | `CreateKeypadEffect` | - | `virtual RZRESULT CreateKeypadEffect(int`<br>`Effect, PRZPARAM pParam, RZEFFECTID*`<br>`pEffectId) = 0` |
+| 23 | own | `CreateMouseEffect` | - | `virtual RZRESULT CreateMouseEffect(int`<br>`Effect, PRZPARAM pParam, RZEFFECTID*`<br>`pEffectId) = 0` |
+| 24 | own | `CreateMousepadEffect` | - | `virtual RZRESULT CreateMousepadEffect(int`<br>`Effect, PRZPARAM pParam, RZEFFECTID*`<br>`pEffectId) = 0` |
+| 25 | own | `SetEffect` | - | `virtual RZRESULT SetEffect(RZEFFECTID`<br>`EffectId) = 0` |
+| 26 | own | `DeleteEffect` | - | `virtual RZRESULT DeleteEffect(RZEFFECTID`<br>`EffectId) = 0` |
+| 27 | own | `PlayEffect` | - | `virtual RZRESULT PlayEffect(RZEFFECTID`<br>`EffectId) = 0` |
+| 28 | own | `RemoveEffect` | - | `virtual RZRESULT RemoveEffect(RZEFFECTID`<br>`EffectId) = 0` |
 
 ### Vftable `0x142dcf828` · subobject +0x0 · 29 slots
 
@@ -5108,8 +5108,8 @@ RTTI `CInstrumentDataTable` · TD `0x143a62458` · 2 RTTI vftables, 2 slots · f
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `TSingleton<class CInstrumentDataTable>` | 0 | -1 | 0 | 0 | 64 | yes |
-| 2 | `CValidData<class CInstrumentDataTable>` | 8 | -1 | 0 | 0 | 77 | yes |
+| 1 | `TSingleton<class`<br>`CInstrumentDataTable>` | 0 | -1 | 0 | 0 | 64 | yes |
+| 2 | `CValidData<class`<br>`CInstrumentDataTable>` | 8 | -1 | 0 | 0 | 77 | yes |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
@@ -5153,17 +5153,17 @@ RTTI `CInteractObjectData` · TD `0x143a5cc50` · 2 RTTI vftables, 2 slots · fl
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `CCacheData` | 0 | -1 | 0 | 1 | 64 | yes |
 | 2 | `CPtred` | 0 | -1 | 0 | 0 | 64 | - |
-| 3 | `CValidData<class CInteractObjectData>` | 40 | -1 | 0 | 0 | 77 | yes |
+| 3 | `CValidData<class`<br>`CInteractObjectData>` | 40 | -1 | 0 | 0 | 77 | yes |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| static | `ATL::CAtlMap<int, MS2Ptr<CInteractObjectData> >` | `s_table` |  |
+| static | `ATL::CAtlMap<int, MS2Ptr<`<br>`CInteractObjectData> >` | `s_table` |  |
 | static | `CLockCriticalSection` | `s_lock` |  |
 | static | `bool` | `s_bInit` |  |
 | +0x30 | `unsigned` | `m_nId` | "id" (the table key) |
 | +0x34 | `Unk_InteractObjectType` | `m_eType` | "type" |
-| +0x38 | `QuestMask` | `m_maskUse` | <quest> condition to use the object at all |
-| +0x78 | `int` | `m_nCollection` | "collection" (scenestategame 0x63 mode 13 announces the first use) |
+| +0x38 | `QuestMask` | `m_maskUse` | <quest> condition to use the<br>object at all |
+| +0x78 | `int` | `m_nCollection` | "collection" (scenestategame<br>0x63 mode 13 announces the first<br>use) |
 | +0x7c | `unsigned` | `m_nReactCount` | "reactCount" |
 | +0x80 | `Mesh` | `m_mesh` |  |
 | +0xa0 | `Ui` | `m_ui` |  |
@@ -5191,7 +5191,7 @@ RTTI `CInteractObjectData` · TD `0x143a5cc50` · 2 RTTI vftables, 2 slots · fl
 | +0x2d4 | `Weapon` | `m_weapon` |  |
 | +0x2d8 | `Mastery` | `m_mastery` |  |
 | +0x2e0 | `ATL::CAtlArray<Spawn>` | `m_aSpawn` |  |
-| +0x300 | `ATL::CAtlArray<AdditionalEffect>` | `m_aInvoke` | <additionalEffect><invoke> |
+| +0x300 | `ATL::CAtlArray<`<br>`AdditionalEffect>` | `m_aInvoke` | <additionalEffect><invoke> |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -5314,8 +5314,8 @@ RTTI `CItem` · TD `0x143a5ccc0` · 1 RTTI vftables, 6 slots · flags: offsets-i
 | - | `int` | `m_d8` |  |
 | - | `int` | `m_dc` |  |
 | +0xe0 | `CStringW` | `m_strE0` |  |
-| +0xe8 | `MS2Ptr<CItemData>` | `m_spData` | (the pointer is at +0xf0): the item's table row |
-| +0xf8 | `MS2Ptr<CItemStatus>` | `m_spStatus` | enchant/status block (CItemStatus, 0x48) |
+| +0xe8 | `MS2Ptr<CItemData>` | `m_spData` | (the pointer is at +0xf0): the<br>item's table row |
+| +0xf8 | `MS2Ptr<CItemStatus>` | `m_spStatus` | enchant/status block<br>(CItemStatus, 0x48) |
 | +0x108 | `MS2Ptr<Unk_UserProxyItemData>` | `m_spProxy` |  |
 | +0x118 | `MS2Ptr<CItemUgc>` | `m_spUgc` | (CItemUgc, 0xd8) |
 | +0x128 | `MS2Ptr<CItemGem>` | `m_spGem` | (CItemGem, 0x28) |
@@ -5323,8 +5323,8 @@ RTTI `CItem` · TD `0x143a5ccc0` · 1 RTTI vftables, 6 slots · flags: offsets-i
 | +0x148 | `MS2Ptr<CItemCustomMusicScore>` | `m_spMusic` | (0x78) |
 | +0x158 | `MS2Ptr<CItemSocket>` | `m_spSocket` | (CItemSocket, 0xf0) |
 | +0x168 | `MS2Ptr<CItemCoupleInfo>` | `m_spCouple` | (CItemCoupleInfo, 0x30) |
-| +0x178 | `MS2Ptr<CItemTransfer::CItemBinding>` | `m_spBinding` | (CItemTransfer::CItemBinding, 0x28) |
-| +0x188 | `Unk_ItemSlot188` | `m_slot188` | (ctor 0x14052c0d0 zeroes +8; dtor 0x14027e150) |
+| +0x178 | `MS2Ptr<CItemTransfer::`<br>`CItemBinding>` | `m_spBinding` | (CItemTransfer::CItemBinding,<br>0x28) |
+| +0x188 | `Unk_ItemSlot188` | `m_slot188` | (ctor 0x14052c0d0 zeroes +8; dtor<br>0x14027e150) |
 | - | `unsigned char` | `m_198` |  |
 | - | `char` | `m_pad_199[3]` |  |
 | - | `int` | `m_19c` |  |
@@ -5382,7 +5382,7 @@ RTTI `and` · TD `0x143a5d1d0` · 2 RTTI vftables, 2 slots · flags: vtable-base
 | +0x38 | `int` | `rank` |  |
 | +0x3c | `int` | `itemPreset` | <tool itemPreset> |
 | +0x40 | `int` | `originID` | <basic originID> |
-| +0x44 | `int` | `stringTag` | <basic stringTag> (looked up in the string tag table) |
+| +0x44 | `int` | `stringTag` | <basic stringTag> (looked up in the<br>string tag table) |
 | +0x48 | `int` | `param1` |  |
 | +0x4c | `int` | `param2` |  |
 | +0x50 | `ItemSkill` | `skill` | <skill skillID skillLevel> |
@@ -5395,8 +5395,8 @@ RTTI `and` · TD `0x143a5d1d0` · 2 RTTI vftables, 2 slots · flags: vtable-base
 | +0x108 | `ItemMaterial` | `material` | <material> |
 | +0x110 | `ItemPeriod` | `period` | <usePeriod ...> |
 | +0x138 | `ItemLimit` | `limit` | <limit ...> |
-| +0x1a8 | `ItemInstallData` | `install` | <install> (CItemData operator!= 0x14053c170 compares it with 0x140548aa0) |
-| +0x208 | `ItemUccMesh` | `cubeTextureName` | <ucc mesh>, read by CNifCubeGuide::FUN_1410b0680 |
+| +0x1a8 | `ItemInstallData` | `install` | <install> (CItemData operator!=<br>0x14053c170 compares it with<br>0x140548aa0) |
+| +0x208 | `ItemUccMesh` | `cubeTextureName` | <ucc mesh>, read by<br>CNifCubeGuide::FUN_1410b0680 |
 | +0x210 | `ItemEffect` | `effect` | <effect ...> |
 | +0x240 | `ItemFusion` | `fusion` | <fusion> |
 | +0x248 | `ItemAdditionalEffect` | `additionalEffect` | <AdditionalEffect> |
@@ -5527,15 +5527,15 @@ RTTI `CItemGemPropertyTable` · TD `0x143a5e4b0` · 2 RTTI vftables, 2 slots · 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `TSingleton<class CItemGemPropertyTable>` | 0 | -1 | 0 | 0 | 64 | yes |
-| 2 | `CValidData<class CItemGemPropertyTable>` | 8 | -1 | 0 | 0 | 64 | yes |
+| 1 | `TSingleton<class`<br>`CItemGemPropertyTable>` | 0 | -1 | 0 | 0 | 64 | yes |
+| 2 | `CValidData<class`<br>`CItemGemPropertyTable>` | 8 | -1 | 0 | 0 | 64 | yes |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | static | `bool` | `s_bInit` | DAT_143aafd10 |
 | +0x10 | `CLockCriticalSection` | `m_lock` |  |
-| +0x40 | `ATL::CAtlArray<MS2Ptr<CCacheData> >` | `m_caches` | one per loaded xml (path, write time) |
-| +0x60 | `ATL::CAtlMap<int, MS2Ptr<CGemDataBase> >` | `m_gems` | gem id -> row |
+| +0x40 | `ATL::CAtlArray<MS2Ptr<CCacheData> >` | `m_caches` | one per loaded xml (path, write<br>time) |
+| +0x60 | `ATL::CAtlMap<int, MS2Ptr<`<br>`CGemDataBase> >` | `m_gems` | gem id -> row |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -5573,12 +5573,12 @@ RTTI `CItemMergeOption` · TD `0x143a5ea48` · 1 RTTI vftables, 1 slots · flags
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x18 | `int` | `m_nNormal` | the stat id of a normal option, -1 for a special one |
-| +0x1c | `int` | `m_nSpecial` | the special ability id (0 for a normal option) |
-| +0x20 | `CItemMergeOptionVariation` | `m_kFirst` | the whole range (first min .. last max) |
-| +0x48 | `CItemMergeOptionVariation` | `m_kSecond` | the range of the rolled step (see Data::LoadXml) |
+| +0x18 | `int` | `m_nNormal` | the stat id of a normal option, -1<br>for a special one |
+| +0x1c | `int` | `m_nSpecial` | the special ability id (0 for a<br>normal option) |
+| +0x20 | `CItemMergeOptionVariation` | `m_kFirst` | the whole range (first min .. last<br>max) |
+| +0x48 | `CItemMergeOptionVariation` | `m_kSecond` | the range of the rolled step (see<br>Data::LoadXml) |
 | +0x70 | `CItemMergeOptionVariation` | `m_kThird` | the last step |
-| +0x98 | `MergePoolRecord<CItemMergeOptionVariation>` | `m_pool` |  |
+| +0x98 | `MergePoolRecord<`<br>`CItemMergeOptionVariation>` | `m_pool` |  |
 
 ### Vftable `0x142d65268` · subobject +0x0 · 1 slots
 
@@ -5642,8 +5642,8 @@ RTTI `CItemMergeOptionProxy` · TD `0x143a5ea18` · 1 RTTI vftables, 1 slots · 
 | +0x18 | `__int64` | `m_nMeso` | the price |
 | +0x20 | `CIngredientContainer` | `m_ingredients` | the needed ingredients |
 | +0x50 | `ATL::CAtlArray<int>` | `m_values` |  |
-| +0x70 | `ATL::CAtlMap<MergeNormalOption, CItemMergeOptionVariation>` | `m_normal` | normal stat ranges |
-| +0xb8 | `ATL::CAtlMap<MergeSpecialOption, CItemMergeOptionVariation>` | `m_special` | special ability ranges |
+| +0x70 | `ATL::CAtlMap<MergeNormalOption,`<br>`CItemMergeOptionVariation>` | `m_normal` | normal stat ranges |
+| +0xb8 | `ATL::CAtlMap<MergeSpecialOption,`<br>`CItemMergeOptionVariation>` | `m_special` | special ability ranges |
 
 ### Vftable `0x142d65258` · subobject +0x0 · 1 slots
 
@@ -5667,13 +5667,13 @@ RTTI `CItemMergeOptionTable` · TD `0x143a5e988` · 2 RTTI vftables, 2 slots · 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `TSingleton<class CItemMergeOptionTable>` | 0 | -1 | 0 | 0 | 64 | yes |
-| 2 | `CValidData<class CItemMergeOptionTable>` | 8 | -1 | 0 | 0 | 77 | yes |
+| 1 | `TSingleton<class`<br>`CItemMergeOptionTable>` | 0 | -1 | 0 | 0 | 64 | yes |
+| 2 | `CValidData<class`<br>`CItemMergeOptionTable>` | 8 | -1 | 0 | 0 | 77 | yes |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| static | `bool` | `s_bInit` | the "initialized" flag of CValidData |
-| +0x10 | `std::map<std::pair<int, int>, DataPtr>` | `m_data` | (item category, part) -> slot data |
+| static | `bool` | `s_bInit` | the "initialized" flag of<br>CValidData |
+| +0x10 | `std::map<std::pair<int, int>,`<br>`DataPtr>` | `m_data` | (item category, part) -> slot data |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -5801,13 +5801,13 @@ RTTI `CItemRemakeScrollData` · TD `0x143a5fc08` · 1 RTTI vftables, 1 slots · 
 |---|---|---|---|
 | +0x18 | `unsigned short` | `m_nLevelMin` | "minLv" |
 | +0x1a | `unsigned short` | `m_nLevelMax` | "maxLv" |
-| +0x1c | `int` | `m_nPetKind` | "onlyPet" nonzero: the scroll is for pets |
-| +0x20 | `ATL::CAtlArray<unsigned>` | `m_arrSlots` | "slot" the equipment slots (item scrolls) |
-| +0x40 | `ATL::CAtlArray<unsigned>` | `m_arrItemTypes` | "item" the allowed item ids (empty: unrestricted) |
+| +0x1c | `int` | `m_nPetKind` | "onlyPet" nonzero: the scroll is for<br>pets |
+| +0x20 | `ATL::CAtlArray<unsigned>` | `m_arrSlots` | "slot" the equipment slots (item<br>scrolls) |
+| +0x40 | `ATL::CAtlArray<unsigned>` | `m_arrItemTypes` | "item" the allowed item ids (empty:<br>unrestricted) |
 | +0x60 | `ATL::CAtlArray<unsigned>` | `m_arrRanks` | "rank" the allowed ranks |
-| +0x80 | `RemakeScrollOpValue` | `m_nLockOption` | "representOpValue" option locking enabled |
-| +0x84 | `RemakeScrollOpKind` | `m_nOptionKind` | "addOpKind" index for the kind text (kind_x / kind_o) |
-| +0x88 | `RemakeScrollOpValue` | `m_nOptionValue` | "addOpValue" index for the value text; 0: none |
+| +0x80 | `RemakeScrollOpValue` | `m_nLockOption` | "representOpValue" option locking<br>enabled |
+| +0x84 | `RemakeScrollOpKind` | `m_nOptionKind` | "addOpKind" index for the kind text<br>(kind_x / kind_o) |
+| +0x88 | `RemakeScrollOpValue` | `m_nOptionValue` | "addOpValue" index for the value text;<br>0: none |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -5835,10 +5835,10 @@ RTTI `CItemRemakeScrollTable` · TD `0x143a5fbd8` · 3 RTTI vftables, 3 slots ·
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `TSingleton<class CItemRemakeScrollTable>` | 0 | -1 | 0 | 0 | 64 | yes |
+| 1 | `TSingleton<class`<br>`CItemRemakeScrollTable>` | 0 | -1 | 0 | 0 | 64 | yes |
 | 2 | `CCacheData` | 8 | -1 | 0 | 1 | 64 | yes |
 | 3 | `CPtred` | 8 | -1 | 0 | 0 | 64 | - |
-| 4 | `CValidData<class CItemRemakeScrollTable>` | 48 | -1 | 0 | 0 | 77 | yes |
+| 4 | `CValidData<class`<br>`CItemRemakeScrollTable>` | 48 | -1 | 0 | 0 | 77 | yes |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
@@ -5895,15 +5895,15 @@ RTTI `CItemService` · TD `0x143a8a780` · 2 RTTI vftables, 17 slots · flags: a
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x28 | `efd::Category` | `m_catGlobal` | the message service's unique category |
-| +0x30 | `efd::SmartPointer<efd::MessageService>` | `m_spMessages` |  |
-| +0x38 | `ATL::CRBMap<unsigned __int64, MS2Ptr<CKfmModel> >` | `m_mapModels` | entity id -> loading KFM model |
+| +0x28 | `efd::Category` | `m_catGlobal` | the message service's unique<br>category |
+| +0x30 | `efd::SmartPointer<efd::`<br>`MessageService>` | `m_spMessages` |  |
+| +0x38 | `ATL::CRBMap<unsigned __int64,`<br>`MS2Ptr<CKfmModel> >` | `m_mapModels` | entity id -> loading KFM model |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~CItemService` | `0x141419ea0` | `virtual ~CItemService()` |
 | 1 | own | `GetDisplayName` | `0x141419f30` | `virtual const char* GetDisplayName() const` |
-| 2 | own | `OnPreInit` | `0x14141b360` | `virtual efd::SyncResult OnPreInit(efd::IDependencyRegistrar* pRegistrar)` |
+| 2 | own | `OnPreInit` | `0x14141b360` | `virtual efd::SyncResult OnPreInit(efd::`<br>`IDependencyRegistrar* pRegistrar)` |
 | 3 | own | `OnInit` | `0x14141b3e0` | `virtual efd::AsyncResult OnInit()` |
 | 4 | own | `OnTick` | `0x14141b660` | `virtual efd::AsyncResult OnTick()` |
 | 5 | own | `OnShutdown` | `0x14141b680` | `virtual efd::AsyncResult OnShutdown()` |

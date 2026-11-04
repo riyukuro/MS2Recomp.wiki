@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `keySetting_{0}.xml` |
 | Source unit | `src/ms2/client/ms2/keytable.cpp` |
-| Loader | `SaveKeySetting` (0x14142f8b0) in `src/ms2/client/ms2/keytable.cpp`; `LoadKeySetting` (0x14142fc10) in `src/ms2/client/ms2/keytable.cpp` |
+| Loader | `SaveKeySetting` (0x14142f8b0) in `src/ms2/client/ms2/keytable.cpp`; `LoadKeySetting`<br>(0x14142fc10) in `src/ms2/client/ms2/keytable.cpp` |
 | Category | client |
 | Attributes | 3 (0 partial) |
 

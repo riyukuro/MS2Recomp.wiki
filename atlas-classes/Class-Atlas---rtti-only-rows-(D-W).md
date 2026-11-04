@@ -8,38 +8,38 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 
 | Class | Size | Base(s) | Data |
 |---|---:|---|---|
-| [DragSlot](Class-Atlas---rtti-only-%28D%29-2#dragslot) | 0x88 (scan) | NotifyContext::BindData, NiRefObject, efd::MemObject, ITooltip | RTTI only |
-| [DragSlotBag](Class-Atlas---rtti-only-%28D%29-2#dragslotbag) | 0x88 (scan) | NotifyContext::BindData, NiRefObject, efd::MemObject | RTTI only |
-| [DungeonMissionDamageBySkill](Class-Atlas---rtti-only-%28D%29-2#dungeonmissiondamagebyskill) | 0x30 (scan) | DungeonMissionEvent, DungeonMissionCli, ClassObject, CPtred | RTTI only |
-| [DungeonMissionDamageCount](Class-Atlas---rtti-only-%28D%29-2#dungeonmissiondamagecount) | 0x30 (scan) | DungeonMissionEvent, DungeonMissionCli, ClassObject, CPtred | RTTI only |
-| [DungeonMissionDamageToNpc](Class-Atlas---rtti-only-%28D%29-2#dungeonmissiondamagetonpc) | 0x30 (scan) | DungeonMissionEvent, DungeonMissionCli, ClassObject, CPtred | RTTI only |
-| [DungeonMissionDeathCount](Class-Atlas---rtti-only-%28D%29-2#dungeonmissiondeathcount) | 0x30 (scan) | DungeonMissionEvent, DungeonMissionCli, ClassObject, CPtred | RTTI only |
-| [DungeonMissionGainBuff](Class-Atlas---rtti-only-%28D%29-2#dungeonmissiongainbuff) | 0x30 (scan) | DungeonMissionEvent, DungeonMissionCli, ClassObject, CPtred | RTTI only |
-| [DungeonMissionHealingPotion](Class-Atlas---rtti-only-%28D%29-2#dungeonmissionhealingpotion) | 0x30 (scan) | DungeonMissionEvent, DungeonMissionCli, ClassObject, CPtred | RTTI only |
-| [DungeonMissionKillNpc](Class-Atlas---rtti-only-%28D%29-2#dungeonmissionkillnpc) | 0x30 (scan) | DungeonMissionEvent, DungeonMissionCli, ClassObject, CPtred | RTTI only |
-| [DungeonMissionLastHitNpc](Class-Atlas---rtti-only-%28D%29-2#dungeonmissionlasthitnpc) | 0x30 (scan) | DungeonMissionEvent, DungeonMissionCli, ClassObject, CPtred | RTTI only |
-| [DungeonMissionTrigger](Class-Atlas---rtti-only-%28D%29-2#dungeonmissiontrigger) | 0x30 (scan) | DungeonMissionEvent, DungeonMissionCli, ClassObject, CPtred | RTTI only |
-| [DungeonMissionUseEp](Class-Atlas---rtti-only-%28D%29-2#dungeonmissionuseep) | 0x30 (scan) | DungeonMissionEvent, DungeonMissionCli, ClassObject, CPtred | RTTI only |
-| [DungeonMissionUseInteractObject](Class-Atlas---rtti-only-%28D%29-2#dungeonmissionuseinteractobject) | 0x30 (scan) | DungeonMissionEvent, DungeonMissionCli, ClassObject, CPtred | RTTI only |
-| [DungeonMissionUseSkill](Class-Atlas---rtti-only-%28D%29-2#dungeonmissionuseskill) | 0x30 (scan) | DungeonMissionEvent, DungeonMissionCli, ClassObject, CPtred | RTTI only |
-| [DungeonMissionUseSp](Class-Atlas---rtti-only-%28D-T%29#dungeonmissionusesp) | 0x30 (scan) | DungeonMissionEvent, DungeonMissionCli, ClassObject, CPtred | RTTI only |
+| [DragSlot](Class-Atlas---rtti-only-%28D%29-2#dragslot) | 0x88 (scan) | NotifyContext::BindData,<br>NiRefObject, efd::MemObject,<br>ITooltip | RTTI only |
+| [DragSlotBag](Class-Atlas---rtti-only-%28D%29-2#dragslotbag) | 0x88 (scan) | NotifyContext::BindData,<br>NiRefObject, efd::MemObject | RTTI only |
+| [DungeonMissionDamageBySkill](Class-Atlas---rtti-only-%28D%29-2#dungeonmissiondamagebyskill) | 0x30 (scan) | DungeonMissionEvent,<br>DungeonMissionCli, ClassObject,<br>CPtred | RTTI only |
+| [DungeonMissionDamageCount](Class-Atlas---rtti-only-%28D%29-2#dungeonmissiondamagecount) | 0x30 (scan) | DungeonMissionEvent,<br>DungeonMissionCli, ClassObject,<br>CPtred | RTTI only |
+| [DungeonMissionDamageToNpc](Class-Atlas---rtti-only-%28D%29-2#dungeonmissiondamagetonpc) | 0x30 (scan) | DungeonMissionEvent,<br>DungeonMissionCli, ClassObject,<br>CPtred | RTTI only |
+| [DungeonMissionDeathCount](Class-Atlas---rtti-only-%28D%29-2#dungeonmissiondeathcount) | 0x30 (scan) | DungeonMissionEvent,<br>DungeonMissionCli, ClassObject,<br>CPtred | RTTI only |
+| [DungeonMissionGainBuff](Class-Atlas---rtti-only-%28D%29-2#dungeonmissiongainbuff) | 0x30 (scan) | DungeonMissionEvent,<br>DungeonMissionCli, ClassObject,<br>CPtred | RTTI only |
+| [DungeonMissionHealingPotion](Class-Atlas---rtti-only-%28D%29-2#dungeonmissionhealingpotion) | 0x30 (scan) | DungeonMissionEvent,<br>DungeonMissionCli, ClassObject,<br>CPtred | RTTI only |
+| [DungeonMissionKillNpc](Class-Atlas---rtti-only-%28D%29-2#dungeonmissionkillnpc) | 0x30 (scan) | DungeonMissionEvent,<br>DungeonMissionCli, ClassObject,<br>CPtred | RTTI only |
+| [DungeonMissionLastHitNpc](Class-Atlas---rtti-only-%28D%29-2#dungeonmissionlasthitnpc) | 0x30 (scan) | DungeonMissionEvent,<br>DungeonMissionCli, ClassObject,<br>CPtred | RTTI only |
+| [DungeonMissionTrigger](Class-Atlas---rtti-only-%28D%29-2#dungeonmissiontrigger) | 0x30 (scan) | DungeonMissionEvent,<br>DungeonMissionCli, ClassObject,<br>CPtred | RTTI only |
+| [DungeonMissionUseEp](Class-Atlas---rtti-only-%28D%29-2#dungeonmissionuseep) | 0x30 (scan) | DungeonMissionEvent,<br>DungeonMissionCli, ClassObject,<br>CPtred | RTTI only |
+| [DungeonMissionUseInteractObject](Class-Atlas---rtti-only-%28D%29-2#dungeonmissionuseinteractobject) | 0x30 (scan) | DungeonMissionEvent,<br>DungeonMissionCli, ClassObject,<br>CPtred | RTTI only |
+| [DungeonMissionUseSkill](Class-Atlas---rtti-only-%28D%29-2#dungeonmissionuseskill) | 0x30 (scan) | DungeonMissionEvent,<br>DungeonMissionCli, ClassObject,<br>CPtred | RTTI only |
+| [DungeonMissionUseSp](Class-Atlas---rtti-only-%28D-T%29#dungeonmissionusesp) | 0x30 (scan) | DungeonMissionEvent,<br>DungeonMissionCli, ClassObject,<br>CPtred | RTTI only |
 | [EntityHelper::SceneGraphMeshFunctor<class NiMesh>](Class-Atlas---rtti-only-%28D-T%29#entityhelperscenegraphmeshfunctorclass-nimesh) | - | efd::MemObject | RTTI only |
 | [EntityHelper::SceneGraphMeshFunctor<class NiMeshHWInstance>](Class-Atlas---rtti-only-%28D-T%29#entityhelperscenegraphmeshfunctorclass-nimeshhwinstance) | - | efd::MemObject | RTTI only |
-| [FieldPropertyEnableLocalCameraCli](Class-Atlas---rtti-only-%28D-T%29#fieldpropertyenablelocalcameracli) | 0x20 (scan) | FieldPropertyEnableLocalCamera, FieldProperty, CPtred | RTTI only |
-| [FieldPropertyGravityCli](Class-Atlas---rtti-only-%28D-T%29#fieldpropertygravitycli) | 0x20 (scan) | FieldPropertyGravity, FieldProperty, CPtred | RTTI only |
-| [FieldPropertyHideMyPCCli](Class-Atlas---rtti-only-%28D-T%29#fieldpropertyhidemypccli) | 0x18 (scan) | FieldPropertyHideMyPC, FieldProperty, CPtred | RTTI only |
-| [FieldPropertyLockMyPCCli](Class-Atlas---rtti-only-%28D-T%29#fieldpropertylockmypccli) | 0x18 (scan) | FieldPropertyLockMyPC, FieldProperty, CPtred | RTTI only |
-| [FieldPropertyMusicConcertCli](Class-Atlas---rtti-only-%28D-T%29#fieldpropertymusicconcertcli) | 0x28 (scan) | FieldPropertyMusicConcert, FieldProperty, CPtred | RTTI only |
-| [FieldPropertyPhotoStudioCli](Class-Atlas---rtti-only-%28D-T%29#fieldpropertyphotostudiocli) | 0x20 (scan) | FieldPropertyPhotoStudio, FieldProperty, CPtred | RTTI only |
-| [FieldPropertyUserTagSymbolCli](Class-Atlas---rtti-only-%28D-T%29#fieldpropertyusertagsymbolcli) | 0x28 (scan) | FieldPropertyUserTagSymbol, FieldProperty, CPtred | RTTI only |
-| [FieldPropertyWeatherCli](Class-Atlas---rtti-only-%28D-T%29#fieldpropertyweathercli) | 0x20 (scan) | FieldPropertyWeather, FieldProperty, CPtred | RTTI only |
-| [FunctorHandler<class TFunctor<bool, class ParamList<class TiXmlDocument &, class EmptyParam>>, bool (__cdecl *)(class TiXmlDocument &)>](Class-Atlas---rtti-only-%28D-T%29#functorhandlerclass-tfunctorbool-class-paramlistclass-tixmldocument--class-emptyparam-bool-__cdecl-class-tixmldocument-) | 0x10 (scan) | FunctorImpl<bool, class ParamList<class TiXmlDocument &, class EmptyParam>>, FunctorImplBase<bool> | RTTI only |
-| [FunctorHandler<class TFunctor<class ATL::CStringT<char, class StrTraitMFC_DLL<char, class ATL::ChTraitsCRT<char>>>, class ParamList<class ATL::CStringT<char, class StrTraitMFC_DLL<char, class ATL::ChTraitsCRT<char>>>, class ParamList<bool, class EmptyParam>>>, class ATL::CStringT<char, class StrTraitMFC_DLL<char, class ATL::ChTraitsCRT<char>>> (__cdecl *)(class ATL::CStringT<char, class StrTraitMFC_DLL<char, class ATL::ChTraitsCRT<char>>>, bool)>](Class-Atlas---rtti-only-%28D-T%29#functorhandlerclass-tfunctorclass-atlcstringtchar-class-strtraitmfc_dllchar-class-atlchtraitscrtchar-class-paramlistclass-atlcstringtchar-class-strtraitmfc_dllchar-class-atlchtraitscrtchar-class-paramlistbool-class-emptyparam-class-atlcstringtchar-class-strtraitmfc_dllchar-class-atlchtraitscrtchar-__cdecl-class-atlcstringtchar-class-strtraitmfc_dllchar-class-atlchtraitscrtchar-bool) | 0x10 (scan) | FunctorImpl<class ATL::CStringT<char, class StrTraitMFC_DLL<char, class ATL::ChTraitsCRT<char>>>, class ParamList<class ATL::CStringT<char, class StrTraitMFC_DLL<char, class ATL::ChTraitsCRT<char>>>, class ParamList<bool, class EmptyParam>>>, FunctorImplBase<class ATL::CStringT<char, class StrTraitMFC_DLL<char, class ATL::ChTraitsCRT<char>>>> | RTTI only |
-| [FunctorHandler<class TFunctor<class Scaleform::Render::Image *, class ParamList<class GFxImageLoader::Protocol const &, class ParamList<class Scaleform::Render::TextureManager *, class EmptyParam>>>, class Scaleform::Render::Image * (__cdecl *)(class GFxImageLoader::Protocol const &, class Scaleform::Render::TextureManager *)>](Class-Atlas---rtti-only-%28D-T%29#functorhandlerclass-tfunctorclass-scaleformrenderimage--class-paramlistclass-gfximageloaderprotocol-const--class-paramlistclass-scaleformrendertexturemanager--class-emptyparam-class-scaleformrenderimage--__cdecl-class-gfximageloaderprotocol-const--class-scaleformrendertexturemanager-) | 0x10 (scan) | FunctorImpl<class Scaleform::Render::Image *, class ParamList<class GFxImageLoader::Protocol const &, class ParamList<class Scaleform::Render::TextureManager *, class EmptyParam>>>, FunctorImplBase<class Scaleform::Render::Image *> | RTTI only |
+| [FieldPropertyEnableLocalCameraCli](Class-Atlas---rtti-only-%28D-T%29#fieldpropertyenablelocalcameracli) | 0x20 (scan) | FieldPropertyEnableLocalCamera,<br>FieldProperty, CPtred | RTTI only |
+| [FieldPropertyGravityCli](Class-Atlas---rtti-only-%28D-T%29#fieldpropertygravitycli) | 0x20 (scan) | FieldPropertyGravity,<br>FieldProperty, CPtred | RTTI only |
+| [FieldPropertyHideMyPCCli](Class-Atlas---rtti-only-%28D-T%29#fieldpropertyhidemypccli) | 0x18 (scan) | FieldPropertyHideMyPC,<br>FieldProperty, CPtred | RTTI only |
+| [FieldPropertyLockMyPCCli](Class-Atlas---rtti-only-%28D-T%29#fieldpropertylockmypccli) | 0x18 (scan) | FieldPropertyLockMyPC,<br>FieldProperty, CPtred | RTTI only |
+| [FieldPropertyMusicConcertCli](Class-Atlas---rtti-only-%28D-T%29#fieldpropertymusicconcertcli) | 0x28 (scan) | FieldPropertyMusicConcert,<br>FieldProperty, CPtred | RTTI only |
+| [FieldPropertyPhotoStudioCli](Class-Atlas---rtti-only-%28D-T%29#fieldpropertyphotostudiocli) | 0x20 (scan) | FieldPropertyPhotoStudio,<br>FieldProperty, CPtred | RTTI only |
+| [FieldPropertyUserTagSymbolCli](Class-Atlas---rtti-only-%28D-T%29#fieldpropertyusertagsymbolcli) | 0x28 (scan) | FieldPropertyUserTagSymbol,<br>FieldProperty, CPtred | RTTI only |
+| [FieldPropertyWeatherCli](Class-Atlas---rtti-only-%28D-T%29#fieldpropertyweathercli) | 0x20 (scan) | FieldPropertyWeather,<br>FieldProperty, CPtred | RTTI only |
+| [FunctorHandler<class TFunctor<bool, class ParamList<class TiXmlDocument &, class EmptyParam>>, bool (__cdecl *)(class TiXmlDocument &)>](Class-Atlas---rtti-only-%28D-T%29#functorhandlerclass-tfunctorbool-class-paramlistclass-tixmldocument--class-emptyparam-bool-__cdecl-class-tixmldocument-) | 0x10 (scan) | FunctorImpl<bool, class<br>ParamList<class TiXmlDocument<br>&, class EmptyParam>>,<br>FunctorImplBase<bool> | RTTI only |
+| [FunctorHandler<class TFunctor<class ATL::CStringT<char, class StrTraitMFC_DLL<char, class ATL::ChTraitsCRT<char>>>, class ParamList<class ATL::CStringT<char, class StrTraitMFC_DLL<char, class ATL::ChTraitsCRT<char>>>, class ParamList<bool, class EmptyParam>>>, class ATL::CStringT<char, class StrTraitMFC_DLL<char, class ATL::ChTraitsCRT<char>>> (__cdecl *)(class ATL::CStringT<char, class StrTraitMFC_DLL<char, class ATL::ChTraitsCRT<char>>>, bool)>](Class-Atlas---rtti-only-%28D-T%29#functorhandlerclass-tfunctorclass-atlcstringtchar-class-strtraitmfc_dllchar-class-atlchtraitscrtchar-class-paramlistclass-atlcstringtchar-class-strtraitmfc_dllchar-class-atlchtraitscrtchar-class-paramlistbool-class-emptyparam-class-atlcstringtchar-class-strtraitmfc_dllchar-class-atlchtraitscrtchar-__cdecl-class-atlcstringtchar-class-strtraitmfc_dllchar-class-atlchtraitscrtchar-bool) | 0x10 (scan) | FunctorImpl<class<br>ATL::CStringT<char, class<br>StrTraitMFC_DLL<char, class<br>ATL::ChTraitsCRT<char>>>, class<br>ParamList<class<br>ATL::CStringT<char, class<br>StrTraitMFC_DLL<char, class<br>ATL::ChTraitsCRT<char>>>, class<br>ParamList<bool, class<br>EmptyParam>>>,<br>FunctorImplBase<class<br>ATL::CStringT<char, class<br>StrTraitMFC_DLL<char, class<br>ATL::ChTraitsCRT<char>>>> | RTTI only |
+| [FunctorHandler<class TFunctor<class Scaleform::Render::Image *, class ParamList<class GFxImageLoader::Protocol const &, class ParamList<class Scaleform::Render::TextureManager *, class EmptyParam>>>, class Scaleform::Render::Image * (__cdecl *)(class GFxImageLoader::Protocol const &, class Scaleform::Render::TextureManager *)>](Class-Atlas---rtti-only-%28D-T%29#functorhandlerclass-tfunctorclass-scaleformrenderimage--class-paramlistclass-gfximageloaderprotocol-const--class-paramlistclass-scaleformrendertexturemanager--class-emptyparam-class-scaleformrenderimage--__cdecl-class-gfximageloaderprotocol-const--class-scaleformrendertexturemanager-) | 0x10 (scan) | FunctorImpl<class<br>Scaleform::Render::Image *,<br>class ParamList<class<br>GFxImageLoader::Protocol const<br>&, class ParamList<class<br>Scaleform::Render::TextureManager<br>*, class EmptyParam>>>,<br>FunctorImplBase<class<br>Scaleform::Render::Image *> | RTTI only |
 | [FunctorImpl<bool, class ParamList<class TiXmlDocument &, class EmptyParam>>](Class-Atlas---rtti-only-%28D-T%29#functorimplbool-class-paramlistclass-tixmldocument--class-emptyparam) | 0x8 (scan) | FunctorImplBase<bool> | RTTI only |
 | [FunctorImpl<bool, class ParamList<struct HWND__*, class EmptyParam>>](Class-Atlas---rtti-only-%28D-T%29#functorimplbool-class-paramliststruct-hwnd__-class-emptyparam) | 0x8 (scan) | FunctorImplBase<bool> | RTTI only |
-| [FunctorImpl<class ATL::CStringT<char, class StrTraitMFC_DLL<char, class ATL::ChTraitsCRT<char>>>, class ParamList<class ATL::CStringT<char, class StrTraitMFC_DLL<char, class ATL::ChTraitsCRT<char>>>, class ParamList<bool, class EmptyParam>>>](Class-Atlas---rtti-only-%28D-T%29#functorimplclass-atlcstringtchar-class-strtraitmfc_dllchar-class-atlchtraitscrtchar-class-paramlistclass-atlcstringtchar-class-strtraitmfc_dllchar-class-atlchtraitscrtchar-class-paramlistbool-class-emptyparam) | 0x8 (scan) | FunctorImplBase<class ATL::CStringT<char, class StrTraitMFC_DLL<char, class ATL::ChTraitsCRT<char>>>> | RTTI only |
-| [FunctorImpl<class Scaleform::Render::Image *, class ParamList<class GFxImageLoader::Protocol const &, class ParamList<class Scaleform::Render::TextureManager *, class EmptyParam>>>](Class-Atlas---rtti-only-%28D-T%29#functorimplclass-scaleformrenderimage--class-paramlistclass-gfximageloaderprotocol-const--class-paramlistclass-scaleformrendertexturemanager--class-emptyparam) | 0x8 (scan) | FunctorImplBase<class Scaleform::Render::Image *> | RTTI only |
+| [FunctorImpl<class ATL::CStringT<char, class StrTraitMFC_DLL<char, class ATL::ChTraitsCRT<char>>>, class ParamList<class ATL::CStringT<char, class StrTraitMFC_DLL<char, class ATL::ChTraitsCRT<char>>>, class ParamList<bool, class EmptyParam>>>](Class-Atlas---rtti-only-%28D-T%29#functorimplclass-atlcstringtchar-class-strtraitmfc_dllchar-class-atlchtraitscrtchar-class-paramlistclass-atlcstringtchar-class-strtraitmfc_dllchar-class-atlchtraitscrtchar-class-paramlistbool-class-emptyparam) | 0x8 (scan) | FunctorImplBase<class<br>ATL::CStringT<char, class<br>StrTraitMFC_DLL<char, class<br>ATL::ChTraitsCRT<char>>>> | RTTI only |
+| [FunctorImpl<class Scaleform::Render::Image *, class ParamList<class GFxImageLoader::Protocol const &, class ParamList<class Scaleform::Render::TextureManager *, class EmptyParam>>>](Class-Atlas---rtti-only-%28D-T%29#functorimplclass-scaleformrenderimage--class-paramlistclass-gfximageloaderprotocol-const--class-paramlistclass-scaleformrendertexturemanager--class-emptyparam) | 0x8 (scan) | FunctorImplBase<class<br>Scaleform::Render::Image *> | RTTI only |
 | [FunctorImpl<int, class EmptyParam>](Class-Atlas---rtti-only-%28D-T%29#functorimplint-class-emptyparam) | 0x8 (scan) | FunctorImplBase<int> | RTTI only |
 | [FunctorImpl<unsigned int, class ParamList<class ATL::CStringT<char, class StrTraitMFC_DLL<char, class ATL::ChTraitsCRT<char>>> const &, class ParamList<class ATL::CStringT<char, class StrTraitMFC_DLL<char, class ATL::ChTraitsCRT<char>>> const &, class EmptyParam>>>](Class-Atlas---rtti-only-%28D-T%29#functorimplunsigned-int-class-paramlistclass-atlcstringtchar-class-strtraitmfc_dllchar-class-atlchtraitscrtchar-const--class-paramlistclass-atlcstringtchar-class-strtraitmfc_dllchar-class-atlchtraitscrtchar-const--class-emptyparam) | 0x8 (scan) | FunctorImplBase<unsigned int> | RTTI only |
 | [FunctorImpl<unsigned long, class ParamList<unsigned long, class ParamList<unsigned char *, class ParamList<unsigned long, class ParamList<unsigned char **, class ParamList<unsigned long, class EmptyParam>>>>>>](Class-Atlas---rtti-only-%28D-T%29#functorimplunsigned-long-class-paramlistunsigned-long-class-paramlistunsigned-char--class-paramlistunsigned-long-class-paramlistunsigned-char--class-paramlistunsigned-long-class-emptyparam) | 0x8 (scan) | FunctorImplBase<unsigned long> | RTTI only |
@@ -56,15 +56,15 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [FunctorImplBase<unsigned long>](Class-Atlas---rtti-only-%28D-T%29#functorimplbaseunsigned-long) | 0x8 (scan) | - | RTTI only |
 | [FunctorImplBase<void>](Class-Atlas---rtti-only-%28D-T%29#functorimplbasevoid) | 0x8 (scan) | - | RTTI only |
 | [GalleryContext::Card](Class-Atlas---rtti-only-%28D-T%29#gallerycontextcard) | 0x20 (scan) | CPtred | RTTI only |
-| [GameEventShutdownDesignersMarket](Class-Atlas---rtti-only-%28D-T%29#gameeventshutdowndesignersmarket) | 0xf8 (scan) | GameEventShutdownNoParam, GameEvent, ClassObject, CPtred | RTTI only |
-| [GameEventShutdownEnchantScroll](Class-Atlas---rtti-only-%28D-T%29#gameeventshutdownenchantscroll) | 0xf8 (scan) | GameEventShutdown, GameEvent, ClassObject, CPtred | RTTI only |
-| [GameEventShutdownItemSocketTarget](Class-Atlas---rtti-only-%28D-T%29#gameeventshutdownitemsockettarget) | 0xf8 (scan) | GameEventShutdown, GameEvent, ClassObject, CPtred | RTTI only |
-| [GameEventShutdownItemSocketTargetGemStone](Class-Atlas---rtti-only-%28D-T%29#gameeventshutdownitemsockettargetgemstone) | 0xf8 (scan) | GameEventShutdown, GameEvent, ClassObject, CPtred | RTTI only |
-| [GameEventShutdownMastery](Class-Atlas---rtti-only-%28D-T%29#gameeventshutdownmastery) | 0xf8 (scan) | GameEventShutdown, GameEvent, ClassObject, CPtred | RTTI only |
-| [GameEventShutdownMasteryReward](Class-Atlas---rtti-only-%28D-T%29#gameeventshutdownmasteryreward) | 0xf8 (scan) | GameEventShutdown, GameEvent, ClassObject, CPtred | RTTI only |
-| [GameEventShutdownMusicScoreMarket](Class-Atlas---rtti-only-%28D-T%29#gameeventshutdownmusicscoremarket) | 0xf8 (scan) | GameEventShutdownNoParam, GameEvent, ClassObject, CPtred | RTTI only |
-| [GameEventShutdownNpcTalk](Class-Atlas---rtti-only-%28D-T%29#gameeventshutdownnpctalk) | 0xf8 (scan) | GameEventShutdown, GameEvent, ClassObject, CPtred | RTTI only |
-| [GameEventShutdownShop](Class-Atlas---rtti-only-%28D-T%29#gameeventshutdownshop) | 0xf8 (scan) | GameEventShutdown, GameEvent, ClassObject, CPtred | RTTI only |
+| [GameEventShutdownDesignersMarket](Class-Atlas---rtti-only-%28D-T%29#gameeventshutdowndesignersmarket) | 0xf8 (scan) | GameEventShutdownNoParam,<br>GameEvent, ClassObject, CPtred | RTTI only |
+| [GameEventShutdownEnchantScroll](Class-Atlas---rtti-only-%28D-T%29#gameeventshutdownenchantscroll) | 0xf8 (scan) | GameEventShutdown, GameEvent,<br>ClassObject, CPtred | RTTI only |
+| [GameEventShutdownItemSocketTarget](Class-Atlas---rtti-only-%28D-T%29#gameeventshutdownitemsockettarget) | 0xf8 (scan) | GameEventShutdown, GameEvent,<br>ClassObject, CPtred | RTTI only |
+| [GameEventShutdownItemSocketTargetGemStone](Class-Atlas---rtti-only-%28D-T%29#gameeventshutdownitemsockettargetgemstone) | 0xf8 (scan) | GameEventShutdown, GameEvent,<br>ClassObject, CPtred | RTTI only |
+| [GameEventShutdownMastery](Class-Atlas---rtti-only-%28D-T%29#gameeventshutdownmastery) | 0xf8 (scan) | GameEventShutdown, GameEvent,<br>ClassObject, CPtred | RTTI only |
+| [GameEventShutdownMasteryReward](Class-Atlas---rtti-only-%28D-T%29#gameeventshutdownmasteryreward) | 0xf8 (scan) | GameEventShutdown, GameEvent,<br>ClassObject, CPtred | RTTI only |
+| [GameEventShutdownMusicScoreMarket](Class-Atlas---rtti-only-%28D-T%29#gameeventshutdownmusicscoremarket) | 0xf8 (scan) | GameEventShutdownNoParam,<br>GameEvent, ClassObject, CPtred | RTTI only |
+| [GameEventShutdownNpcTalk](Class-Atlas---rtti-only-%28D-T%29#gameeventshutdownnpctalk) | 0xf8 (scan) | GameEventShutdown, GameEvent,<br>ClassObject, CPtred | RTTI only |
+| [GameEventShutdownShop](Class-Atlas---rtti-only-%28D-T%29#gameeventshutdownshop) | 0xf8 (scan) | GameEventShutdown, GameEvent,<br>ClassObject, CPtred | RTTI only |
 | [GameRanking::Arcade](Class-Atlas---rtti-only-%28D-T%29#gamerankingarcade) | 0x88 (scan) | GameRanking::IResponse, CPtred | RTTI only |
 | [GameRanking::BossColosseum](Class-Atlas---rtti-only-%28D-T%29#gamerankingbosscolosseum) | 0x88 (scan) | GameRanking::IResponse, CPtred | RTTI only |
 | [GameRanking::BossDamageAmount](Class-Atlas---rtti-only-%28D-T%29#gamerankingbossdamageamount) | 0x58 (scan) | GameRanking::IResponse, CPtred | RTTI only |
@@ -90,29 +90,29 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [ITooltip](Class-Atlas---rtti-only-%28D-T%29#itooltip) | - | - | RTTI only |
 | [IUnknown](Class-Atlas---rtti-only-%28D-T%29#iunknown) | - | - | RTTI only |
 | [LongTermAttendGiftContext::Reward](Class-Atlas---rtti-only-%28D-T%29#longtermattendgiftcontextreward) | 0x80 (scan) | CPtred | RTTI only |
-| [MS2KFMFactory::ResponseData](Class-Atlas---rtti-only-%28D-T%29#ms2kfmfactoryresponsedata) | 0x48 (scan) | egmAnimation::KFMFactory::ResponseData, efd::IAssetResponseData, efd::IBase, efd::MemObject | RTTI only |
-| [MS2Renderer](Class-Atlas---rtti-only-%28D-T%29#ms2renderer) | 0x1080 (scan) | NiDX9Renderer, NiRenderer, NiObject, NiRefObject, efd::MemObject | RTTI only |
+| [MS2KFMFactory::ResponseData](Class-Atlas---rtti-only-%28D-T%29#ms2kfmfactoryresponsedata) | 0x48 (scan) | egmAnimation::KFMFactory::ResponseData,<br>efd::IAssetResponseData,<br>efd::IBase, efd::MemObject | RTTI only |
+| [MS2Renderer](Class-Atlas---rtti-only-%28D-T%29#ms2renderer) | 0x1080 (scan) | NiDX9Renderer, NiRenderer,<br>NiObject, NiRefObject,<br>efd::MemObject | RTTI only |
 | [MS2SearchPath](Class-Atlas---rtti-only-%28D-T%29#ms2searchpath) | - | - | RTTI only |
-| [NotifyBinding](Class-Atlas---rtti-only-%28D-T%29#notifybinding) | 0x48 (scan) | NotifyHandler, Scaleform::GFx::FunctionHandler, Scaleform::RefCountBase<class Scaleform::GFx::FunctionHandler, 2>, Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountImpl, 2>, Scaleform::RefCountImpl, Scaleform::RefCountImplCore | RTTI only |
+| [NotifyBinding](Class-Atlas---rtti-only-%28D-T%29#notifybinding) | 0x48 (scan) | NotifyHandler,<br>Scaleform::GFx::FunctionHandler,<br>Scaleform::RefCountBase<class<br>Scaleform::GFx::FunctionHandler,<br>2>,<br>Scaleform::RefCountBaseStatImpl<class<br>Scaleform::RefCountImpl, 2>,<br>Scaleform::RefCountImpl,<br>Scaleform::RefCountImplCore | RTTI only |
 | [NotifyContext](Class-Atlas---rtti-only-%28D-T%29#notifycontext) | 0x10 (scan) | NiRefObject, efd::MemObject | RTTI only |
 | [NotifyContext::BindData](Class-Atlas---rtti-only-%28D-T%29#notifycontextbinddata) | 0x78 (scan) | NiRefObject, efd::MemObject | RTTI only |
-| [NotifyDragSlot](Class-Atlas---rtti-only-%28D-T%29#notifydragslot) | 0x48 (scan) | NotifyHandler, Scaleform::GFx::FunctionHandler, Scaleform::RefCountBase<class Scaleform::GFx::FunctionHandler, 2>, Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountImpl, 2>, Scaleform::RefCountImpl, Scaleform::RefCountImplCore | RTTI only |
-| [NotifyHandler](Class-Atlas---rtti-only-%28D-T%29#notifyhandler) | 0x48 (scan) | Scaleform::GFx::FunctionHandler, Scaleform::RefCountBase<class Scaleform::GFx::FunctionHandler, 2>, Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountImpl, 2>, Scaleform::RefCountImpl, Scaleform::RefCountImplCore | RTTI only |
-| [NotifySwfEntity](Class-Atlas---rtti-only-%28D-T%29#notifyswfentity) | 0x48 (scan) | NotifyHandler, Scaleform::GFx::FunctionHandler, Scaleform::RefCountBase<class Scaleform::GFx::FunctionHandler, 2>, Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountImpl, 2>, Scaleform::RefCountImpl, Scaleform::RefCountImplCore | RTTI only |
-| [PackFileHeader<class CPackFileHeaderVer1>](Class-Atlas---rtti-only-%28D-T%29#packfileheaderclass-cpackfileheaderver1) | 0x40 (scan) | CPackFileHeaderVerBase, CPackFileHeaderVer1 | RTTI only |
-| [PackFileHeader<class CPackFileHeaderVer2>](Class-Atlas---rtti-only-%28D-T%29#packfileheaderclass-cpackfileheaderver2) | 0x38 (scan) | CPackFileHeaderVerBase, CPackFileHeaderVer2 | RTTI only |
-| [PackFileHeader<class CPackFileHeaderVer3>](Class-Atlas---rtti-only-%28D-T%29#packfileheaderclass-cpackfileheaderver3) | 0x38 (scan) | CPackFileHeaderVerBase, CPackFileHeaderVer3 | RTTI only |
-| [PackFileStream<class CPackStreamVer1>](Class-Atlas---rtti-only-%28D-T%29#packfilestreamclass-cpackstreamver1) | 0x58 (scan) | CPackStreamVerBase, CPackStreamVer1 | RTTI only |
-| [PackFileStream<class CPackStreamVer2>](Class-Atlas---rtti-only-%28D-T%29#packfilestreamclass-cpackstreamver2) | 0x50 (scan) | CPackStreamVerBase, CPackStreamVer2 | RTTI only |
-| [PackFileStream<class CPackStreamVer3>](Class-Atlas---rtti-only-%28D-T%29#packfilestreamclass-cpackstreamver3) | 0x50 (scan) | CPackStreamVerBase, CPackStreamVer3 | RTTI only |
+| [NotifyDragSlot](Class-Atlas---rtti-only-%28D-T%29#notifydragslot) | 0x48 (scan) | NotifyHandler,<br>Scaleform::GFx::FunctionHandler,<br>Scaleform::RefCountBase<class<br>Scaleform::GFx::FunctionHandler,<br>2>,<br>Scaleform::RefCountBaseStatImpl<class<br>Scaleform::RefCountImpl, 2>,<br>Scaleform::RefCountImpl,<br>Scaleform::RefCountImplCore | RTTI only |
+| [NotifyHandler](Class-Atlas---rtti-only-%28D-T%29#notifyhandler) | 0x48 (scan) | Scaleform::GFx::FunctionHandler,<br>Scaleform::RefCountBase<class<br>Scaleform::GFx::FunctionHandler,<br>2>,<br>Scaleform::RefCountBaseStatImpl<class<br>Scaleform::RefCountImpl, 2>,<br>Scaleform::RefCountImpl,<br>Scaleform::RefCountImplCore | RTTI only |
+| [NotifySwfEntity](Class-Atlas---rtti-only-%28D-T%29#notifyswfentity) | 0x48 (scan) | NotifyHandler,<br>Scaleform::GFx::FunctionHandler,<br>Scaleform::RefCountBase<class<br>Scaleform::GFx::FunctionHandler,<br>2>,<br>Scaleform::RefCountBaseStatImpl<class<br>Scaleform::RefCountImpl, 2>,<br>Scaleform::RefCountImpl,<br>Scaleform::RefCountImplCore | RTTI only |
+| [PackFileHeader<class CPackFileHeaderVer1>](Class-Atlas---rtti-only-%28D-T%29#packfileheaderclass-cpackfileheaderver1) | 0x40 (scan) | CPackFileHeaderVerBase,<br>CPackFileHeaderVer1 | RTTI only |
+| [PackFileHeader<class CPackFileHeaderVer2>](Class-Atlas---rtti-only-%28D-T%29#packfileheaderclass-cpackfileheaderver2) | 0x38 (scan) | CPackFileHeaderVerBase,<br>CPackFileHeaderVer2 | RTTI only |
+| [PackFileHeader<class CPackFileHeaderVer3>](Class-Atlas---rtti-only-%28D-T%29#packfileheaderclass-cpackfileheaderver3) | 0x38 (scan) | CPackFileHeaderVerBase,<br>CPackFileHeaderVer3 | RTTI only |
+| [PackFileStream<class CPackStreamVer1>](Class-Atlas---rtti-only-%28D-T%29#packfilestreamclass-cpackstreamver1) | 0x58 (scan) | CPackStreamVerBase,<br>CPackStreamVer1 | RTTI only |
+| [PackFileStream<class CPackStreamVer2>](Class-Atlas---rtti-only-%28D-T%29#packfilestreamclass-cpackstreamver2) | 0x50 (scan) | CPackStreamVerBase,<br>CPackStreamVer2 | RTTI only |
+| [PackFileStream<class CPackStreamVer3>](Class-Atlas---rtti-only-%28D-T%29#packfilestreamclass-cpackstreamver3) | 0x50 (scan) | CPackStreamVerBase,<br>CPackStreamVer3 | RTTI only |
 | [Probability::LogContext::TrialResult](Class-Atlas---rtti-only-%28D-T%29#probabilitylogcontexttrialresult) | 0x48 (scan) | CPtred | RTTI only |
 | [RpsContext::RewardData](Class-Atlas---rtti-only-%28D-T%29#rpscontextrewarddata) | 0x40 (scan) | CPtred | RTTI only |
-| [SeparateNode](Class-Atlas---rtti-only-%28D-T%29#separatenode) | 0x138 (scan) | NiNode, NiAVObject, NiObjectNET, NiObject, NiRefObject, efd::MemObject | RTTI only |
-| [ServiceUpdate<class CEffectService>](Class-Atlas---rtti-only-%28D-T%29#serviceupdateclass-ceffectservice) | 0x8 (scan) | NiVisualTracker::GraphCallbackObject, efd::MemObject | RTTI only |
-| [ServiceUpdate<class ecrPhysX::PropService>](Class-Atlas---rtti-only-%28D-T%29#serviceupdateclass-ecrphysxpropservice) | 0x8 (scan) | NiVisualTracker::GraphCallbackObject, efd::MemObject | RTTI only |
-| [ServiceUpdate<class egfPhysX::SceneService>](Class-Atlas---rtti-only-%28D-T%29#serviceupdateclass-egfphysxsceneservice) | 0x8 (scan) | NiVisualTracker::GraphCallbackObject, efd::MemObject | RTTI only |
-| [ServiceUpdate<class GFxService>](Class-Atlas---rtti-only-%28D-T%29#serviceupdateclass-gfxservice) | 0x8 (scan) | NiVisualTracker::GraphCallbackObject, efd::MemObject | RTTI only |
-| [ServiceUpdate<class WorldService>](Class-Atlas---rtti-only-%28D-T%29#serviceupdateclass-worldservice) | 0x8 (scan) | NiVisualTracker::GraphCallbackObject, efd::MemObject | RTTI only |
+| [SeparateNode](Class-Atlas---rtti-only-%28D-T%29#separatenode) | 0x138 (scan) | NiNode, NiAVObject,<br>NiObjectNET, NiObject,<br>NiRefObject, efd::MemObject | RTTI only |
+| [ServiceUpdate<class CEffectService>](Class-Atlas---rtti-only-%28D-T%29#serviceupdateclass-ceffectservice) | 0x8 (scan) | NiVisualTracker::GraphCallbackObject,<br>efd::MemObject | RTTI only |
+| [ServiceUpdate<class ecrPhysX::PropService>](Class-Atlas---rtti-only-%28D-T%29#serviceupdateclass-ecrphysxpropservice) | 0x8 (scan) | NiVisualTracker::GraphCallbackObject,<br>efd::MemObject | RTTI only |
+| [ServiceUpdate<class egfPhysX::SceneService>](Class-Atlas---rtti-only-%28D-T%29#serviceupdateclass-egfphysxsceneservice) | 0x8 (scan) | NiVisualTracker::GraphCallbackObject,<br>efd::MemObject | RTTI only |
+| [ServiceUpdate<class GFxService>](Class-Atlas---rtti-only-%28D-T%29#serviceupdateclass-gfxservice) | 0x8 (scan) | NiVisualTracker::GraphCallbackObject,<br>efd::MemObject | RTTI only |
+| [ServiceUpdate<class WorldService>](Class-Atlas---rtti-only-%28D-T%29#serviceupdateclass-worldservice) | 0x8 (scan) | NiVisualTracker::GraphCallbackObject,<br>efd::MemObject | RTTI only |
 | [SingletonClass<class GFxManager>](Class-Atlas---rtti-only-%28D-T%29#singletonclassclass-gfxmanager) | - | - | RTTI only |
 | [SingletonClass<class GFxSceneService>](Class-Atlas---rtti-only-%28D-T%29#singletonclassclass-gfxsceneservice) | - | - | RTTI only |
 | [SingletonClass<class GFxService>](Class-Atlas---rtti-only-%28D-T%29#singletonclassclass-gfxservice) | - | - | RTTI only |
@@ -124,8 +124,8 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [StampEventContext::Stamp](Class-Atlas---rtti-only-%28D-T%29#stampeventcontextstamp) | 0x28 (scan) | CPtred | RTTI only |
 | [StringXmlProc<enum IndividualArenaStringId>](Class-Atlas---rtti-only-%28D-T%29#stringxmlprocenum-individualarenastringid) | 0x40 (scan) | StringXmlProcBase, CPtred | RTTI only |
 | [StringXmlProc<enum PVPStringId>](Class-Atlas---rtti-only-%28D-T%29#stringxmlprocenum-pvpstringid) | 0x40 (scan) | StringXmlProcBase, CPtred | RTTI only |
-| [TabContentsPetInfo::EquipSlot](Class-Atlas---rtti-only-%28D-T%29#tabcontentspetinfoequipslot) | 0x98 (scan) | MS2DragSlot, DragSlot, NotifyContext::BindData, NiRefObject, efd::MemObject, ITooltip | RTTI only |
-| [TabContentsPetInfo::EquipSlotBag](Class-Atlas---rtti-only-%28D-T%29#tabcontentspetinfoequipslotbag) | 0x90 (scan) | DragSlotBag, NotifyContext::BindData, NiRefObject, efd::MemObject | RTTI only |
+| [TabContentsPetInfo::EquipSlot](Class-Atlas---rtti-only-%28D-T%29#tabcontentspetinfoequipslot) | 0x98 (scan) | MS2DragSlot, DragSlot,<br>NotifyContext::BindData,<br>NiRefObject, efd::MemObject,<br>ITooltip | RTTI only |
+| [TabContentsPetInfo::EquipSlotBag](Class-Atlas---rtti-only-%28D-T%29#tabcontentspetinfoequipslotbag) | 0x90 (scan) | DragSlotBag,<br>NotifyContext::BindData,<br>NiRefObject, efd::MemObject | RTTI only |
 | [TCircleList<class efd::SmartPointer<class NiAVObject>>](Class-Atlas---rtti-only-%28D-T%29#tcirclelistclass-efdsmartpointerclass-niavobject) | 0x38 (scan) | - | RTTI only |
 | [TExpInterpolator<class CameraData>](Class-Atlas---rtti-only-%28D-T%29#texpinterpolatorclass-cameradata) | 0x78 (scan) | TInterpolator<class CameraData> | RTTI only |
 | [TimeRunEventContext::QuestContext](Class-Atlas---rtti-only-%28D-T%29#timeruneventcontextquestcontext) | 0x28 (scan) | CPtred | RTTI only |
@@ -500,18 +500,18 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [UGCCubeCategoryTable::TabInfo](Class-Atlas---rtti-only-%28T-W%29#ugccubecategorytabletabinfo) | 0x50 (scan) | CPtred | RTTI only |
 | [UGCCubePalette::UGCCube](Class-Atlas---rtti-only-%28T-W%29#ugccubepaletteugccube) | 0x50 (scan) | CPtred | RTTI only |
 | [UIAlignWidget](Class-Atlas---rtti-only-%28T-W%29#uialignwidget) | 0x58 (scan) | CPtred | RTTI only |
-| [UIAlignWidgetManager](Class-Atlas---rtti-only-%28T-W%29#uialignwidgetmanager) | 0x48 (scan) | efd::MemObject, SingletonClass<class UIAlignWidgetManager> | RTTI only |
+| [UIAlignWidgetManager](Class-Atlas---rtti-only-%28T-W%29#uialignwidgetmanager) | 0x48 (scan) | efd::MemObject,<br>SingletonClass<class<br>UIAlignWidgetManager> | RTTI only |
 | [UIBanner::Entity](Class-Atlas---rtti-only-%28T-W%29#uibannerentity) | 0x68 (scan) | UIHudEntity::Entity, CPtred | RTTI only |
 | [UIBillDialog::TData](Class-Atlas---rtti-only-%28T-W%29#uibilldialogtdata) | 0x68 (scan) | CPtred | RTTI only |
-| [UIBossRewardPreviewDialog::Slot](Class-Atlas---rtti-only-%28T-W%29#uibossrewardpreviewdialogslot) | 0xa0 (scan) | MS2DragSlot, DragSlot, NotifyContext::BindData, NiRefObject, efd::MemObject, ITooltip | RTTI only |
-| [UIBossRewardPreviewDialog::SlotBag](Class-Atlas---rtti-only-%28T-W%29#uibossrewardpreviewdialogslotbag) | 0xb0 (scan) | DragSlotBag, NotifyContext::BindData, NiRefObject, efd::MemObject | RTTI only |
-| [UIBuffBalloon::Entity](Class-Atlas---rtti-only-%28T-W%29#uibuffballoonentity) | 0xb0 (scan) | UIHudEntity::TimerEntity, UIHudEntity::Entity, CPtred | RTTI only |
+| [UIBossRewardPreviewDialog::Slot](Class-Atlas---rtti-only-%28T-W%29#uibossrewardpreviewdialogslot) | 0xa0 (scan) | MS2DragSlot, DragSlot,<br>NotifyContext::BindData,<br>NiRefObject, efd::MemObject,<br>ITooltip | RTTI only |
+| [UIBossRewardPreviewDialog::SlotBag](Class-Atlas---rtti-only-%28T-W%29#uibossrewardpreviewdialogslotbag) | 0xb0 (scan) | DragSlotBag,<br>NotifyContext::BindData,<br>NiRefObject, efd::MemObject | RTTI only |
+| [UIBuffBalloon::Entity](Class-Atlas---rtti-only-%28T-W%29#uibuffballoonentity) | 0xb0 (scan) | UIHudEntity::TimerEntity,<br>UIHudEntity::Entity, CPtred | RTTI only |
 | [UICameraEditDialog::CameraData](Class-Atlas---rtti-only-%28T-W%29#uicameraeditdialogcameradata) | 0x48 (scan) | CPtred | RTTI only |
 | [UICardReverseGameDialog::CardReward](Class-Atlas---rtti-only-%28T-W%29#uicardreversegamedialogcardreward) | 0x30 (scan) | CPtred | RTTI only |
 | [UICharacterCreateSelectDialog::TJobData](Class-Atlas---rtti-only-%28T-W%29#uicharactercreateselectdialogtjobdata) | 0x40 (scan) | CPtred | RTTI only |
 | [UICharacterListDialog::CCharacterInfo](Class-Atlas---rtti-only-%28T-W%29#uicharacterlistdialogccharacterinfo) | 0x390 (scan) | CPtred | RTTI only |
 | [UICharacterListDialog::CDeleteCharacterInfo](Class-Atlas---rtti-only-%28T-W%29#uicharacterlistdialogcdeletecharacterinfo) | 0x38 (scan) | CPtred | RTTI only |
-| [UIChatBalloon::Entity](Class-Atlas---rtti-only-%28T-W%29#uichatballoonentity) | 0xb8 (scan) | UIHudEntity::TimerEntity, UIHudEntity::Entity, CPtred | RTTI only |
+| [UIChatBalloon::Entity](Class-Atlas---rtti-only-%28T-W%29#uichatballoonentity) | 0xb8 (scan) | UIHudEntity::TimerEntity,<br>UIHudEntity::Entity, CPtred | RTTI only |
 | [UICutSceneCinematic::BalloonGroup](Class-Atlas---rtti-only-%28T-W%29#uicutscenecinematicballoongroup) | 0x40 (scan) | CPtred | RTTI only |
 | [UICutSceneCinematic::BalloonTalk](Class-Atlas---rtti-only-%28T-W%29#uicutscenecinematicballoontalk) | 0x40 (scan) | CPtred | RTTI only |
 | [UICutSceneCinematic::CinematicTalk](Class-Atlas---rtti-only-%28T-W%29#uicutscenecinematiccinematictalk) | 0x40 (scan) | CPtred | RTTI only |
@@ -519,15 +519,15 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [UIDamageText::DamageInfo](Class-Atlas---rtti-only-%28T-W%29#uidamagetextdamageinfo) | 0x78 (scan) | CPtred | RTTI only |
 | [UIDamageText::DamageQueueParam](Class-Atlas---rtti-only-%28T-W%29#uidamagetextdamagequeueparam) | 0x28 (scan) | CPtred | RTTI only |
 | [UIDTEventDialog::RewardItem](Class-Atlas---rtti-only-%28T-W%29#uidteventdialogrewarditem) | 0x40 (scan) | CPtred | RTTI only |
-| [UIEmoticon::Entity](Class-Atlas---rtti-only-%28T-W%29#uiemoticonentity) | 0xc8 (scan) | UIHudEntity::TimerEntity, UIHudEntity::Entity, CPtred, UIStatusEventListener, UIQuestEventListener | RTTI only |
-| [UIHpBar::Entity](Class-Atlas---rtti-only-%28T-W%29#uihpbarentity) | 0xc8 (scan) | UIHudEntity::TimerEntity, UIHudEntity::Entity, CPtred | RTTI only |
+| [UIEmoticon::Entity](Class-Atlas---rtti-only-%28T-W%29#uiemoticonentity) | 0xc8 (scan) | UIHudEntity::TimerEntity,<br>UIHudEntity::Entity, CPtred,<br>UIStatusEventListener,<br>UIQuestEventListener | RTTI only |
+| [UIHpBar::Entity](Class-Atlas---rtti-only-%28T-W%29#uihpbarentity) | 0xc8 (scan) | UIHudEntity::TimerEntity,<br>UIHudEntity::Entity, CPtred | RTTI only |
 | [UIHudEntity::Entity](Class-Atlas---rtti-only-%28T-W%29#uihudentityentity) | 0x60 (scan) | CPtred | RTTI only |
 | [UIHudEntity::TimerEntity](Class-Atlas---rtti-only-%28T-W%29#uihudentitytimerentity) | 0xa0 (scan) | UIHudEntity::Entity, CPtred | RTTI only |
 | [UIIntroMovie::MovieInfo](Class-Atlas---rtti-only-%28T-W%29#uiintromoviemovieinfo) | 0x58 (scan) | CPtred | RTTI only |
-| [UIItemAutoUseOptionDialog::Slot](Class-Atlas---rtti-only-%28T-W%29#uiitemautouseoptiondialogslot) | 0x98 (scan) | MS2DragSlot, DragSlot, NotifyContext::BindData, NiRefObject, efd::MemObject, ITooltip | RTTI only |
-| [UIItemAutoUseOptionDialog::SlotBag](Class-Atlas---rtti-only-%28T-W%29#uiitemautouseoptiondialogslotbag) | 0x88 (scan) | DragSlotBag, NotifyContext::BindData, NiRefObject, efd::MemObject | RTTI only |
-| [UIItemExtractionScrollDialog::Slot](Class-Atlas---rtti-only-%28T-W%29#uiitemextractionscrolldialogslot) | 0xa8 (scan) | MS2DragSlot, DragSlot, NotifyContext::BindData, NiRefObject, efd::MemObject, ITooltip | RTTI only |
-| [UIItemExtractionScrollDialog::SlotBag](Class-Atlas---rtti-only-%28T-W%29#uiitemextractionscrolldialogslotbag) | 0xa8 (scan) | DragSlotBag, NotifyContext::BindData, NiRefObject, efd::MemObject | RTTI only |
+| [UIItemAutoUseOptionDialog::Slot](Class-Atlas---rtti-only-%28T-W%29#uiitemautouseoptiondialogslot) | 0x98 (scan) | MS2DragSlot, DragSlot,<br>NotifyContext::BindData,<br>NiRefObject, efd::MemObject,<br>ITooltip | RTTI only |
+| [UIItemAutoUseOptionDialog::SlotBag](Class-Atlas---rtti-only-%28T-W%29#uiitemautouseoptiondialogslotbag) | 0x88 (scan) | DragSlotBag,<br>NotifyContext::BindData,<br>NiRefObject, efd::MemObject | RTTI only |
+| [UIItemExtractionScrollDialog::Slot](Class-Atlas---rtti-only-%28T-W%29#uiitemextractionscrolldialogslot) | 0xa8 (scan) | MS2DragSlot, DragSlot,<br>NotifyContext::BindData,<br>NiRefObject, efd::MemObject,<br>ITooltip | RTTI only |
+| [UIItemExtractionScrollDialog::SlotBag](Class-Atlas---rtti-only-%28T-W%29#uiitemextractionscrolldialogslotbag) | 0xa8 (scan) | DragSlotBag,<br>NotifyContext::BindData,<br>NiRefObject, efd::MemObject | RTTI only |
 | [UIJobChangeDialog::JobDescription](Class-Atlas---rtti-only-%28T-W%29#uijobchangedialogjobdescription) | 0x38 (scan) | CPtred | RTTI only |
 | [UIJobChangeDialog::JobPreview](Class-Atlas---rtti-only-%28T-W%29#uijobchangedialogjobpreview) | 0x60 (scan) | CPtred | RTTI only |
 | [UILapenshardSystemDialog::TabInfo](Class-Atlas---rtti-only-%28T-W%29#uilapenshardsystemdialogtabinfo) | 0x38 (scan) | CPtred | RTTI only |
@@ -537,21 +537,21 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [UIMinimapDialog::TShowAttr](Class-Atlas---rtti-only-%28T-W%29#uiminimapdialogtshowattr) | 0x30 (scan) | CPtred | RTTI only |
 | [UIMsg](Class-Atlas---rtti-only-%28T-W%29#uimsg) | 0x50 (scan) | ASData, CPtred | RTTI only |
 | [UINameTag::Entity](Class-Atlas---rtti-only-%28T-W%29#uinametagentity) | 0x80 (scan) | UIHudEntity::Entity, CPtred | RTTI only |
-| [UIPetExtractionScrollDialog::Slot](Class-Atlas---rtti-only-%28T-W%29#uipetextractionscrolldialogslot) | 0xa8 (scan) | MS2DragSlot, DragSlot, NotifyContext::BindData, NiRefObject, efd::MemObject, ITooltip | RTTI only |
-| [UIPetExtractionScrollDialog::SlotBag](Class-Atlas---rtti-only-%28T-W%29#uipetextractionscrolldialogslotbag) | 0xa8 (scan) | DragSlotBag, NotifyContext::BindData, NiRefObject, efd::MemObject | RTTI only |
+| [UIPetExtractionScrollDialog::Slot](Class-Atlas---rtti-only-%28T-W%29#uipetextractionscrolldialogslot) | 0xa8 (scan) | MS2DragSlot, DragSlot,<br>NotifyContext::BindData,<br>NiRefObject, efd::MemObject,<br>ITooltip | RTTI only |
+| [UIPetExtractionScrollDialog::SlotBag](Class-Atlas---rtti-only-%28T-W%29#uipetextractionscrolldialogslotbag) | 0xa8 (scan) | DragSlotBag,<br>NotifyContext::BindData,<br>NiRefObject, efd::MemObject | RTTI only |
 | [UIPetSystemDialog::TabInfo](Class-Atlas---rtti-only-%28T-W%29#uipetsystemdialogtabinfo) | 0x38 (scan) | CPtred | RTTI only |
-| [UIPopupProfileImage::Entity](Class-Atlas---rtti-only-%28T-W%29#uipopupprofileimageentity) | 0xa8 (scan) | UIHudEntity::TimerEntity, UIHudEntity::Entity, CPtred | RTTI only |
-| [UIShieldBar::Entity](Class-Atlas---rtti-only-%28T-W%29#uishieldbarentity) | 0xc0 (scan) | UIHudEntity::TimerEntity, UIHudEntity::Entity, CPtred | RTTI only |
+| [UIPopupProfileImage::Entity](Class-Atlas---rtti-only-%28T-W%29#uipopupprofileimageentity) | 0xa8 (scan) | UIHudEntity::TimerEntity,<br>UIHudEntity::Entity, CPtred | RTTI only |
+| [UIShieldBar::Entity](Class-Atlas---rtti-only-%28T-W%29#uishieldbarentity) | 0xc0 (scan) | UIHudEntity::TimerEntity,<br>UIHudEntity::Entity, CPtred | RTTI only |
 | [UISkillBookTreeDialog::AutoDistribute](Class-Atlas---rtti-only-%28T-W%29#uiskillbooktreedialogautodistribute) | 0x70 (scan) | CPtred | RTTI only |
-| [UISlimeEventBar::Entity](Class-Atlas---rtti-only-%28T-W%29#uislimeeventbarentity) | 0xe0 (scan) | UIHpBar::Entity, UIHudEntity::TimerEntity, UIHudEntity::Entity, CPtred | RTTI only |
+| [UISlimeEventBar::Entity](Class-Atlas---rtti-only-%28T-W%29#uislimeeventbarentity) | 0xe0 (scan) | UIHpBar::Entity,<br>UIHudEntity::TimerEntity,<br>UIHudEntity::Entity, CPtred | RTTI only |
 | [UISwfEntity](Class-Atlas---rtti-only-%28T-W%29#uiswfentity) | 0x68 (scan) | CPtred, IMessageListener | RTTI only |
 | [UITalkManager::CTalkRewardData](Class-Atlas---rtti-only-%28T-W%29#uitalkmanagerctalkrewarddata) | 0x58 (scan) | CPtred | RTTI only |
-| [UITamingBar::Entity](Class-Atlas---rtti-only-%28T-W%29#uitamingbarentity) | 0xc0 (scan) | UIHudEntity::TimerEntity, UIHudEntity::Entity, CPtred | RTTI only |
-| [UITombStoneBar::Entity](Class-Atlas---rtti-only-%28T-W%29#uitombstonebarentity) | 0xd0 (scan) | UIHpBar::Entity, UIHudEntity::TimerEntity, UIHudEntity::Entity, CPtred | RTTI only |
+| [UITamingBar::Entity](Class-Atlas---rtti-only-%28T-W%29#uitamingbarentity) | 0xc0 (scan) | UIHudEntity::TimerEntity,<br>UIHudEntity::Entity, CPtred | RTTI only |
+| [UITombStoneBar::Entity](Class-Atlas---rtti-only-%28T-W%29#uitombstonebarentity) | 0xd0 (scan) | UIHpBar::Entity,<br>UIHudEntity::TimerEntity,<br>UIHudEntity::Entity, CPtred | RTTI only |
 | [UIUGCCubeBillDialog::Cost](Class-Atlas---rtti-only-%28T-W%29#uiugccubebilldialogcost) | 0x58 (scan) | UIUGCCubeBillDialog::PendingCost | RTTI only |
 | [UIUGCCubeBillDialog::PendingCost](Class-Atlas---rtti-only-%28T-W%29#uiugccubebilldialogpendingcost) | 0x20 (scan) | - | RTTI only |
 | [WaterGunBattleInfo](Class-Atlas---rtti-only-%28T-W%29#watergunbattleinfo) | 0x20 (scan) | CPtred | RTTI only |
-| [WorldMapManager](Class-Atlas---rtti-only-%28T-W%29#worldmapmanager) | 0xf8 (scan) | TSingleton<class WorldMapManager> | RTTI only |
+| [WorldMapManager](Class-Atlas---rtti-only-%28T-W%29#worldmapmanager) | 0xf8 (scan) | TSingleton<class<br>WorldMapManager> | RTTI only |
 
 ---
 [Class Atlas](Class-Atlas) · [Class Atlas - rtti-only](Class-Atlas---rtti-only)

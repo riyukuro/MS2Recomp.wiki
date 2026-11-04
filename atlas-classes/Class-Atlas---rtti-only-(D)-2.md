@@ -31,7 +31,7 @@ RTTI `Delegate<void __cdecl(class ItemScrollSlot &, class DragSlot *)>::Delegate
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class ItemScrollSlot &, class DragSlot *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`ItemScrollSlot &, class DragSlot`<br>`*)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e4ccb0` · subobject +0x0 · 4 slots
 
@@ -54,7 +54,7 @@ RTTI `Delegate<void __cdecl(class ItemScrollSlot &, class DragSlot *)>::Delegate
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class ItemScrollSlot &, class DragSlot *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`ItemScrollSlot &, class DragSlot`<br>`*)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e4e230` · subobject +0x0 · 4 slots
 
@@ -77,7 +77,7 @@ RTTI `Delegate<void __cdecl(class ItemScrollSlot &, class DragSlot *)>::Delegate
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class ItemScrollSlot &, class DragSlot *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`ItemScrollSlot &, class DragSlot`<br>`*)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e4eb50` · subobject +0x0 · 4 slots
 
@@ -100,7 +100,7 @@ RTTI `Delegate<void __cdecl(class ItemScrollSlot &, class DragSlot *)>::Delegate
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class ItemScrollSlot &, class DragSlot *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`ItemScrollSlot &, class DragSlot`<br>`*)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e7fed8` · subobject +0x0 · 4 slots
 
@@ -123,7 +123,7 @@ RTTI `Delegate<void __cdecl(class ItemScrollSlot &, class DragSlot *)>::Delegate
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class ItemScrollSlot &, class DragSlot *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`ItemScrollSlot &, class DragSlot`<br>`*)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e80d58` · subobject +0x0 · 4 slots
 
@@ -146,7 +146,7 @@ RTTI `Delegate<void __cdecl(class ItemScrollSlot &, class DragSlot *)>::Delegate
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class ItemScrollSlot &, class DragSlot *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`ItemScrollSlot &, class DragSlot`<br>`*)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e82030` · subobject +0x0 · 4 slots
 
@@ -169,7 +169,7 @@ RTTI `Delegate<void __cdecl(class ItemScrollSlot &, class DragSlot *)>::Delegate
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class ItemScrollSlot &, class DragSlot *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`ItemScrollSlot &, class DragSlot`<br>`*)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e8c110` · subobject +0x0 · 4 slots
 
@@ -209,7 +209,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e72b48` · subobject +0x0 · 4 slots
 
@@ -232,7 +232,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142dc1618` · subobject +0x0 · 4 slots
 
@@ -255,7 +255,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e1eb60` · subobject +0x0 · 4 slots
 
@@ -278,7 +278,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142efdfe0` · subobject +0x0 · 4 slots
 
@@ -301,7 +301,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f00f10` · subobject +0x0 · 4 slots
 
@@ -324,7 +324,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f0a608` · subobject +0x0 · 4 slots
 
@@ -347,7 +347,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f0d7c8` · subobject +0x0 · 4 slots
 
@@ -370,7 +370,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e2f7a8` · subobject +0x0 · 4 slots
 
@@ -393,7 +393,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f577d8` · subobject +0x0 · 4 slots
 
@@ -416,7 +416,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e15360` · subobject +0x0 · 4 slots
 
@@ -439,7 +439,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f60968` · subobject +0x0 · 4 slots
 
@@ -462,7 +462,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e20f20` · subobject +0x0 · 4 slots
 
@@ -485,7 +485,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e20e58` · subobject +0x0 · 4 slots
 
@@ -508,7 +508,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e20e80` · subobject +0x0 · 4 slots
 
@@ -531,7 +531,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e20ea8` · subobject +0x0 · 4 slots
 
@@ -554,7 +554,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e84d50` · subobject +0x0 · 4 slots
 
@@ -577,7 +577,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f4f010` · subobject +0x0 · 4 slots
 
@@ -600,7 +600,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142dd2ac8` · subobject +0x0 · 4 slots
 
@@ -623,7 +623,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e4b188` · subobject +0x0 · 4 slots
 
@@ -646,7 +646,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fa0e80` · subobject +0x0 · 4 slots
 
@@ -669,7 +669,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f941f8` · subobject +0x0 · 4 slots
 
@@ -692,7 +692,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e6f828` · subobject +0x0 · 4 slots
 
@@ -715,7 +715,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142df00e0` · subobject +0x0 · 4 slots
 
@@ -738,7 +738,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e750d0` · subobject +0x0 · 4 slots
 
@@ -761,7 +761,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142df7468` · subobject +0x0 · 4 slots
 
@@ -784,7 +784,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f9df60` · subobject +0x0 · 4 slots
 
@@ -807,7 +807,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142dfa230` · subobject +0x0 · 4 slots
 
@@ -830,7 +830,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142dfae98` · subobject +0x0 · 4 slots
 
@@ -853,7 +853,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142edc500` · subobject +0x0 · 4 slots
 
@@ -876,7 +876,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e452b8` · subobject +0x0 · 4 slots
 
@@ -899,7 +899,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fa2d08` · subobject +0x0 · 4 slots
 
@@ -922,7 +922,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e784b0` · subobject +0x0 · 4 slots
 
@@ -945,7 +945,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fdd620` · subobject +0x0 · 4 slots
 
@@ -968,7 +968,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fa6dc8` · subobject +0x0 · 4 slots
 
@@ -991,7 +991,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e000d8` · subobject +0x0 · 4 slots
 
@@ -1014,7 +1014,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fa96e0` · subobject +0x0 · 4 slots
 
@@ -1037,7 +1037,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e01130` · subobject +0x0 · 4 slots
 
@@ -1060,7 +1060,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ef2c48` · subobject +0x0 · 4 slots
 
@@ -1083,7 +1083,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fb7090` · subobject +0x0 · 4 slots
 
@@ -1106,7 +1106,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fb8890` · subobject +0x0 · 4 slots
 
@@ -1129,7 +1129,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fba588` · subobject +0x0 · 4 slots
 
@@ -1152,7 +1152,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e4b978` · subobject +0x0 · 4 slots
 
@@ -1175,7 +1175,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ed6c48` · subobject +0x0 · 4 slots
 
@@ -1198,7 +1198,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e5f7f0` · subobject +0x0 · 4 slots
 
@@ -1221,7 +1221,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e0e0d0` · subobject +0x0 · 4 slots
 
@@ -1244,7 +1244,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fc08e0` · subobject +0x0 · 4 slots
 
@@ -1267,7 +1267,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e632b0` · subobject +0x0 · 4 slots
 
@@ -1290,7 +1290,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ee8538` · subobject +0x0 · 4 slots
 
@@ -1313,7 +1313,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fc64b0` · subobject +0x0 · 4 slots
 
@@ -1336,7 +1336,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fcd870` · subobject +0x0 · 4 slots
 
@@ -1359,7 +1359,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142eebd70` · subobject +0x0 · 4 slots
 
@@ -1382,7 +1382,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e554b8` · subobject +0x0 · 4 slots
 
@@ -1405,7 +1405,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fd9d08` · subobject +0x0 · 4 slots
 
@@ -1428,7 +1428,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e56498` · subobject +0x0 · 4 slots
 
@@ -1451,7 +1451,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fdd5f8` · subobject +0x0 · 4 slots
 
@@ -1474,7 +1474,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fdeeb8` · subobject +0x0 · 4 slots
 
@@ -1497,7 +1497,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fe5848` · subobject +0x0 · 4 slots
 
@@ -1520,7 +1520,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e5a458` · subobject +0x0 · 4 slots
 
@@ -1543,7 +1543,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e67710` · subobject +0x0 · 4 slots
 
@@ -1566,7 +1566,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ed7610` · subobject +0x0 · 4 slots
 
@@ -1589,7 +1589,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e8c098` · subobject +0x0 · 4 slots
 
@@ -1612,7 +1612,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ef3968` · subobject +0x0 · 4 slots
 
@@ -1635,7 +1635,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fef240` · subobject +0x0 · 4 slots
 
@@ -1658,7 +1658,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ef4e90` · subobject +0x0 · 4 slots
 
@@ -1681,7 +1681,7 @@ RTTI `Delegate<void __cdecl(class NotifyObject *)>::DelegateImpl<struct std::pai
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(class NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(class`<br>`NotifyObject *)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ff0760` · subobject +0x0 · 4 slots
 
@@ -1721,7 +1721,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e4b1d8` · subobject +0x0 · 4 slots
 
@@ -1744,7 +1744,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142db8020` · subobject +0x0 · 4 slots
 
@@ -1767,7 +1767,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142db6fe0` · subobject +0x0 · 4 slots
 
@@ -1790,7 +1790,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142db7ff8` · subobject +0x0 · 4 slots
 
@@ -1813,7 +1813,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e503b8` · subobject +0x0 · 4 slots
 
@@ -1836,7 +1836,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fd2718` · subobject +0x0 · 4 slots
 
@@ -1859,7 +1859,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e712a0` · subobject +0x0 · 4 slots
 
@@ -1882,7 +1882,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e72b98` · subobject +0x0 · 4 slots
 
@@ -1905,7 +1905,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e72af8` · subobject +0x0 · 4 slots
 
@@ -1928,7 +1928,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x14310ab00` · subobject +0x0 · 4 slots
 
@@ -1951,7 +1951,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e83bc8` · subobject +0x0 · 4 slots
 
@@ -1974,7 +1974,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e84d78` · subobject +0x0 · 4 slots
 
@@ -1997,7 +1997,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e09420` · subobject +0x0 · 4 slots
 
@@ -2020,7 +2020,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e86110` · subobject +0x0 · 4 slots
 
@@ -2043,7 +2043,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f90ed8` · subobject +0x0 · 4 slots
 
@@ -2066,7 +2066,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e4b1b0` · subobject +0x0 · 4 slots
 
@@ -2089,7 +2089,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f91630` · subobject +0x0 · 4 slots
 
@@ -2112,7 +2112,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e6d498` · subobject +0x0 · 4 slots
 
@@ -2135,7 +2135,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ea04a0` · subobject +0x0 · 4 slots
 
@@ -2158,7 +2158,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142dee688` · subobject +0x0 · 4 slots
 
@@ -2181,7 +2181,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f955e8` · subobject +0x0 · 4 slots
 
@@ -2204,7 +2204,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142df00b8` · subobject +0x0 · 4 slots
 
@@ -2227,7 +2227,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142df1fd0` · subobject +0x0 · 4 slots
 
@@ -2250,7 +2250,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142df1f58` · subobject +0x0 · 4 slots
 
@@ -2273,7 +2273,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142df5558` · subobject +0x0 · 4 slots
 
@@ -2296,7 +2296,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142df5e08` · subobject +0x0 · 4 slots
 
@@ -2319,7 +2319,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142df6538` · subobject +0x0 · 4 slots
 
@@ -2342,7 +2342,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142df7490` · subobject +0x0 · 4 slots
 
@@ -2365,7 +2365,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f9df88` · subobject +0x0 · 4 slots
 
@@ -2388,7 +2388,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ed1dc0` · subobject +0x0 · 4 slots
 
@@ -2411,7 +2411,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ed2878` · subobject +0x0 · 4 slots
 
@@ -2434,7 +2434,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fa18f0` · subobject +0x0 · 4 slots
 
@@ -2457,7 +2457,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ed3db8` · subobject +0x0 · 4 slots
 
@@ -2480,7 +2480,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142dfaec0` · subobject +0x0 · 4 slots
 
@@ -2503,7 +2503,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e77618` · subobject +0x0 · 4 slots
 
@@ -2526,7 +2526,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e466c0` · subobject +0x0 · 4 slots
 
@@ -2549,7 +2549,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142edc4d8` · subobject +0x0 · 4 slots
 
@@ -2572,7 +2572,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142edc460` · subobject +0x0 · 4 slots
 
@@ -2595,7 +2595,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e452e0` · subobject +0x0 · 4 slots
 
@@ -2618,7 +2618,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e45268` · subobject +0x0 · 4 slots
 
@@ -2641,7 +2641,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e47420` · subobject +0x0 · 4 slots
 
@@ -2664,7 +2664,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142dfd3a8` · subobject +0x0 · 4 slots
 
@@ -2687,7 +2687,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e43748` · subobject +0x0 · 4 slots
 
@@ -2710,7 +2710,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fa2d30` · subobject +0x0 · 4 slots
 
@@ -2733,7 +2733,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e479c0` · subobject +0x0 · 4 slots
 
@@ -2756,7 +2756,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142dff918` · subobject +0x0 · 4 slots
 
@@ -2779,7 +2779,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142edcbb8` · subobject +0x0 · 4 slots
 
@@ -2802,7 +2802,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142faf470` · subobject +0x0 · 4 slots
 
@@ -2825,7 +2825,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e4a300` · subobject +0x0 · 4 slots
 
@@ -2848,7 +2848,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142faff60` · subobject +0x0 · 4 slots
 
@@ -2871,7 +2871,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ed42e0` · subobject +0x0 · 4 slots
 
@@ -2894,7 +2894,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fb1168` · subobject +0x0 · 4 slots
 
@@ -2917,7 +2917,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142edf048` · subobject +0x0 · 4 slots
 
@@ -2940,7 +2940,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fb37f0` · subobject +0x0 · 4 slots
 
@@ -2963,7 +2963,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e04460` · subobject +0x0 · 4 slots
 
@@ -2986,7 +2986,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e05188` · subobject +0x0 · 4 slots
 
@@ -3009,7 +3009,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fb70e0` · subobject +0x0 · 4 slots
 
@@ -3032,7 +3032,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fb8000` · subobject +0x0 · 4 slots
 
@@ -3055,7 +3055,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e05c80` · subobject +0x0 · 4 slots
 
@@ -3078,7 +3078,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fba5d8` · subobject +0x0 · 4 slots
 
@@ -3101,7 +3101,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e4b9c8` · subobject +0x0 · 4 slots
 
@@ -3124,7 +3124,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e7d230` · subobject +0x0 · 4 slots
 
@@ -3147,7 +3147,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e5ecc8` · subobject +0x0 · 4 slots
 
@@ -3170,7 +3170,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e4d9d0` · subobject +0x0 · 4 slots
 
@@ -3193,7 +3193,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ee04b0` · subobject +0x0 · 4 slots
 
@@ -3216,7 +3216,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ed6c70` · subobject +0x0 · 4 slots
 
@@ -3239,7 +3239,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e09e98` · subobject +0x0 · 4 slots
 
@@ -3262,7 +3262,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e0a378` · subobject +0x0 · 4 slots
 
@@ -3285,7 +3285,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e604d8` · subobject +0x0 · 4 slots
 
@@ -3308,7 +3308,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ee8588` · subobject +0x0 · 4 slots
 
@@ -3331,7 +3331,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fc64d8` · subobject +0x0 · 4 slots
 
@@ -3354,7 +3354,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fcaf68` · subobject +0x0 · 4 slots
 
@@ -3377,7 +3377,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fcaf40` · subobject +0x0 · 4 slots
 
@@ -3400,7 +3400,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e51f18` · subobject +0x0 · 4 slots
 
@@ -3423,7 +3423,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fcd898` · subobject +0x0 · 4 slots
 
@@ -3446,7 +3446,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e9b8b8` · subobject +0x0 · 4 slots
 
@@ -3469,7 +3469,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ee9f10` · subobject +0x0 · 4 slots
 
@@ -3492,7 +3492,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fd2740` · subobject +0x0 · 4 slots
 
@@ -3515,7 +3515,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142eeaf78` · subobject +0x0 · 4 slots
 
@@ -3538,7 +3538,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142eebdc0` · subobject +0x0 · 4 slots
 
@@ -3561,7 +3561,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142eed930` · subobject +0x0 · 4 slots
 
@@ -3584,7 +3584,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fd9d58` · subobject +0x0 · 4 slots
 
@@ -3607,7 +3607,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e890e0` · subobject +0x0 · 4 slots
 
@@ -3630,7 +3630,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e898b8` · subobject +0x0 · 4 slots
 
@@ -3653,7 +3653,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e5aa68` · subobject +0x0 · 4 slots
 
@@ -3676,7 +3676,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fe5870` · subobject +0x0 · 4 slots
 
@@ -3699,7 +3699,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e66d98` · subobject +0x0 · 4 slots
 
@@ -3722,7 +3722,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fe6788` · subobject +0x0 · 4 slots
 
@@ -3745,7 +3745,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ed7638` · subobject +0x0 · 4 slots
 
@@ -3768,7 +3768,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fe72d0` · subobject +0x0 · 4 slots
 
@@ -3791,7 +3791,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fea1e0` · subobject +0x0 · 4 slots
 
@@ -3814,7 +3814,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142feb288` · subobject +0x0 · 4 slots
 
@@ -3837,7 +3837,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fef268` · subobject +0x0 · 4 slots
 
@@ -3860,7 +3860,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ef4eb8` · subobject +0x0 · 4 slots
 
@@ -3883,7 +3883,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e91ae8` · subobject +0x0 · 4 slots
 
@@ -3906,7 +3906,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ff0788` · subobject +0x0 · 4 slots
 
@@ -3929,7 +3929,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e988e8` · subobject +0x0 · 4 slots
 
@@ -3952,7 +3952,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ff3648` · subobject +0x0 · 4 slots
 
@@ -3975,7 +3975,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e9b048` · subobject +0x0 · 4 slots
 
@@ -3998,7 +3998,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142feffd0` · subobject +0x0 · 4 slots
 
@@ -4021,7 +4021,7 @@ RTTI `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(struct Scaleform::GFx::FunctionHandler::Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(struct`<br>`Scaleform::GFx::FunctionHandler::`<br>`Params const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ef1558` · subobject +0x0 · 4 slots
 
@@ -4061,7 +4061,7 @@ RTTI `Delegate<void __cdecl(unsigned int, class ATL::CStringT<char, class StrTra
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(unsigned int, class ATL::CStringT<char, class StrTraitMFC_DLL<char, class ATL::ChTraitsCRT<char>>>, bool)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(unsigned`<br>`int, class ATL::CStringT<char,`<br>`class StrTraitMFC_DLL<char, class`<br>`ATL::ChTraitsCRT<char>>>, bool)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ec0458` · subobject +0x0 · 4 slots
 
@@ -4101,7 +4101,7 @@ RTTI `Delegate<void __cdecl(void)>::DelegateImpl<struct std::pair<class UIPopUpM
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void __cdecl(void)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void __cdecl(void)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fd4958` · subobject +0x0 · 4 slots
 
@@ -4165,7 +4165,7 @@ RTTI `DelegateLib::DelegateMember2<class CQuestConditionCheckerUserFind, class A
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `DelegateLib::Delegate2<class ATL::CStringT<char, class StrTraitMFC_DLL<char, class ATL::ChTraitsCRT<char>>> const &, struct ConditionUserFindContext *, bool>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `DelegateLib::Delegate2<class ATL::`<br>`CStringT<char, class`<br>`StrTraitMFC_DLL<char, class ATL::`<br>`ChTraitsCRT<char>>> const &,`<br>`struct ConditionUserFindContext *,`<br>`bool>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `DelegateLib::DelegateBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142d19840` · subobject +0x0 · 5 slots
@@ -4564,7 +4564,7 @@ COL `0x14325f560` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140b204d0` | `DungeonMissionUseInteractObject::~DungeonMissionUseInteractObject` | - |
+| 0 | `0x140b204d0` | `DungeonMissionUseInteractObject::`<br>`~DungeonMissionUseInteractObject` | - |
 | 1 | `0x140b1ef80` | `DungeonMissionUseInteractObject::GetTypeName` | - |
 | 2 | `0x140b1e520` | `DungeonMissionEvent::vfunc_2` | yes |
 | 3 | `0x140b1df60` | `DungeonMissionCli::vfunc_3` | yes |

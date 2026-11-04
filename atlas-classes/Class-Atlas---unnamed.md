@@ -11,7 +11,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [_cef_string_utf16_t](Class-Atlas---unnamed-%280-9-U%29#_cef_string_utf16_t) | - | - | source |
 | [AdPushEntityBase](Class-Atlas---unnamed-%280-9-U%29#adpushentitybase) | 0x28 (pin) | CPtred | source |
 | [AdPushEntityLimitedBundle](Class-Atlas---unnamed-%280-9-U%29#adpushentitylimitedbundle) | 0xa0 (pin) | AdPushEntityBase | source |
-| [AssetLoaderThreadFunctorBases](Class-Atlas---unnamed-%280-9-U%29#assetloaderthreadfunctorbases) | - | efd::ThreadFunctor, efd::AssetFactoryManager | source |
+| [AssetLoaderThreadFunctorBases](Class-Atlas---unnamed-%280-9-U%29#assetloaderthreadfunctorbases) | - | efd::ThreadFunctor,<br>efd::AssetFactoryManager | source |
 | [AssetLoaderThreadFunctorLayout](Class-Atlas---unnamed-%280-9-U%29#assetloaderthreadfunctorlayout) | - | - | source |
 | [AtlComModuleCtor](Class-Atlas---unnamed-%280-9-U%29#atlcommodulector) | - | ATL::_ATL_COM_MODULE | source |
 | [AtlComModuleDtor](Class-Atlas---unnamed-%280-9-U%29#atlcommoduledtor) | - | ATL::_ATL_COM_MODULE | source |
@@ -34,7 +34,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CefV8ExceptionStruct](Class-Atlas---unnamed-%280-9-U%29#cefv8exceptionstruct) | - | - | source |
 | [CefVBase](Class-Atlas---unnamed-%280-9-U%29#cefvbase) | - | - | source |
 | [CEnchantOption](Class-Atlas---unnamed-%280-9-U%29#cenchantoption) | 0x68 (pin) | CPtred | source |
-| [CFieldBannerData](Class-Atlas---unnamed-%280-9-U%29#cfieldbannerdata) | 0x70 (pin) | CPtred, CValidData<CFieldBannerData> | source |
+| [CFieldBannerData](Class-Atlas---unnamed-%280-9-U%29#cfieldbannerdata) | 0x70 (pin) | CPtred,<br>CValidData<CFieldBannerData> | source |
 | [CHiddenStringA](Class-Atlas---unnamed-%280-9-U%29#chiddenstringa) | - | - | source |
 | [CHiddenStringW](Class-Atlas---unnamed-%280-9-U%29#chiddenstringw) | - | - | source |
 | [ChromaSDK::ChromaEffectBase](Class-Atlas---unnamed-%280-9-U%29#chromasdkchromaeffectbase) | 0x30 (pin) | - | source |
@@ -51,7 +51,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [ChromaSDK::ChromaEffectTalking](Class-Atlas---unnamed-%280-9-U%29#chromasdkchromaeffecttalking) | 0x30 (pin) | ChromaEffectBase | source |
 | [ChromaSDK::ChromaLinkEffect](Class-Atlas---unnamed-%280-9-U%29#chromasdkchromalinkeffect) | 0x1c (pin) | - | source |
 | [ChromaSDK::ChromaManagerDummy](Class-Atlas---unnamed-%280-9-U%29#chromasdkchromamanagerdummy) | 0x8 (pin) | IChromaManager | source |
-| [ChromaSDK::ChromaManagerImpl](Class-Atlas---unnamed-%280-9-U%29#chromasdkchromamanagerimpl) | 0x3a8 (pin) | UIStatusEventListener, IChromaManager | source |
+| [ChromaSDK::ChromaManagerImpl](Class-Atlas---unnamed-%280-9-U%29#chromasdkchromamanagerimpl) | 0x3a8 (pin) | UIStatusEventListener,<br>IChromaManager | source |
 | [CItemLockManager](Class-Atlas---unnamed-%280-9-U%29#citemlockmanager) | 0x50 (pin) | TSingleton<CItemLockManager> | source |
 | [CMeshUpdateGate](Class-Atlas---unnamed-%280-9-U%29#cmeshupdategate) | 0x18 (pin) | - | source |
 | [CMouseController](Class-Atlas---unnamed-%280-9-U%29#cmousecontroller) | 0x88 (scan) | TSingleton<CMouseController> | source |
@@ -150,8 +150,8 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [swig_type_info](Class-Atlas---unnamed-%280-9-U%29#swig_type_info) | - | - | source |
 | [U1020Object](Class-Atlas---unnamed-%280-9-U%29#u1020object) | - | - | source |
 | [U1020PagedArray](Class-Atlas---unnamed-%280-9-U%29#u1020pagedarray) | - | - | source |
-| [UIAdPushDialog](Class-Atlas---unnamed-%280-9-U%29#uiadpushdialog) | 0x3f0 (pin) | UIDialog, UIDialogEventDispatcher | source |
-| [UIAdventureLevelExpBar](Class-Atlas---unnamed-%280-9-U%29#uiadventurelevelexpbar) | 0x78 (pin) | UIHeadUpDisplay, UIStatusEventListener | source |
+| [UIAdPushDialog](Class-Atlas---unnamed-%280-9-U%29#uiadpushdialog) | 0x3f0 (pin) | UIDialog,<br>UIDialogEventDispatcher | source |
+| [UIAdventureLevelExpBar](Class-Atlas---unnamed-%280-9-U%29#uiadventurelevelexpbar) | 0x78 (pin) | UIHeadUpDisplay,<br>UIStatusEventListener | source |
 | [UIBuffBalloon](Class-Atlas---unnamed-%280-9-U%29#uibuffballoon) | 0xf0 (pin) | UIHudEntity | source |
 | [UIChangeJobDialog](Class-Atlas---unnamed-%280-9-U%29#uichangejobdialog) | 0x1c8 (pin) | UIDialog | source |
 | [UIHomeSaveSlotDialog](Class-Atlas---unnamed-%280-9-U%29#uihomesaveslotdialog) | 0x180 (pin) | UIDialog | source |
@@ -159,8 +159,8 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [UIHouseDemolishDialog](Class-Atlas---unnamed-%280-9-U%29#uihousedemolishdialog) | 0x188 (pin) | UIDialog | source |
 | [UIIGuideMovieDialog](Class-Atlas---unnamed-%280-9-U%29#uiiguidemoviedialog) | 0x180 (pin) | UIModalDialog | source |
 | [UILapenshardEquipTab](Class-Atlas---unnamed-%280-9-U%29#uilapenshardequiptab) | 0x58 (pin) | LapenshardSystemTabContents | source |
-| [UILapenshardShieldBar](Class-Atlas---unnamed-%280-9-U%29#uilapenshardshieldbar) | 0xa8 (pin) | UIHeadUpDisplay, UIEntityEventListener | source |
-| [UILapenshardSystemDialog](Class-Atlas---unnamed-%280-9-U%29#uilapenshardsystemdialog) | 0x1c0 (scan) | UIModalDialog, UIItemEventListener | source |
+| [UILapenshardShieldBar](Class-Atlas---unnamed-%280-9-U%29#uilapenshardshieldbar) | 0xa8 (pin) | UIHeadUpDisplay,<br>UIEntityEventListener | source |
+| [UILapenshardSystemDialog](Class-Atlas---unnamed-%280-9-U%29#uilapenshardsystemdialog) | 0x1c0 (scan) | UIModalDialog,<br>UIItemEventListener | source |
 | [UILapenshardUpgradeTab](Class-Atlas---unnamed-%280-9-U%29#uilapenshardupgradetab) | 0xc8 (pin) | LapenshardSystemTabContents | source |
 | [UILightDialog](Class-Atlas---unnamed-%280-9-U%29#uilightdialog) | 0x178 (scan) | UIDialog | source |
 | [UIntUIntTreeNode](Class-Atlas---unnamed-%280-9-U%29#uintuinttreenode) | - | - | source |
@@ -262,7 +262,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [Unk_CMISAnchorS34](Class-Atlas---unnamed-%28U%29#unk_cmisanchors34) | - | Unk_McS<34> | source |
 | [Unk_CMISAnchorS35](Class-Atlas---unnamed-%28U%29#unk_cmisanchors35) | - | Unk_McS<35> | source |
 | [Unk_CMISAnchorS37](Class-Atlas---unnamed-%28U%29#unk_cmisanchors37) | - | Unk_McS<37> | source |
-| [Unk_CMISAnchorStdEntVec](Class-Atlas---unnamed-%28U%29#unk_cmisanchorstdentvec) | - | std::vector<egf::EntityID, efd::CustomAllocator<egf::EntityID> > | source |
+| [Unk_CMISAnchorStdEntVec](Class-Atlas---unnamed-%28U%29#unk_cmisanchorstdentvec) | - | std::vector<egf::EntityID,<br>efd::CustomAllocator<egf::EntityID><br>> | source |
 | [Unk_CMISAnchorSvc](Class-Atlas---unnamed-%28U%29#unk_cmisanchorsvc) | - | efd::ISystemService | source |
 | [Unk_CMISCellInit](Class-Atlas---unnamed-%28U%29#unk_cmiscellinit) | 0x38 (pin) | - | source |
 | [Unk_CMISCellName](Class-Atlas---unnamed-%28U%29#unk_cmiscellname) | - | - | source |
@@ -568,7 +568,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [Unk_ScreenKey](Class-Atlas---unnamed-%28U%29#unk_screenkey) | 0x8 (pin) | - | source |
 | [Unk_ScreenKeyTraits](Class-Atlas---unnamed-%28U%29#unk_screenkeytraits) | - | ATL::CElementTraitsBase<Unk_ScreenKey> | source |
 | [Unk_SecondaryDtorBase](Class-Atlas---unnamed-%28U%29#unk_secondarydtorbase) | - | - | source |
-| [Unk_SecondaryDtorSingleton](Class-Atlas---unnamed-%28U%29#unk_secondarydtorsingleton) | - | Unk_PrimaryBase, Unk_SecondaryDtorBase | source |
+| [Unk_SecondaryDtorSingleton](Class-Atlas---unnamed-%28U%29#unk_secondarydtorsingleton) | - | Unk_PrimaryBase,<br>Unk_SecondaryDtorBase | source |
 | [Unk_SeedCbc](Class-Atlas---unnamed-%28U%29#unk_seedcbc) | 0xbc (pin) | - | source |
 | [Unk_ServiceManagerView](Class-Atlas---unnamed-%28U%29#unk_servicemanagerview) | - | - | source |
 | [Unk_ShActor](Class-Atlas---unnamed-%28U%29#unk_shactor) | - | - | source |

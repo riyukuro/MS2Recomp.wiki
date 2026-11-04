@@ -2325,7 +2325,7 @@ RTTI `UIAlignWidgetManager` · TD `0x143aa03d0` · 1 RTTI vftables, 1 slots · f
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
-| 2 | `SingletonClass<class UIAlignWidgetManager>` | 9 | -1 | 0 | 0 | 64 | - |
+| 2 | `SingletonClass<class`<br>`UIAlignWidgetManager>` | 9 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x143116048` · subobject +0x0 · 1 slots
 
@@ -2573,7 +2573,7 @@ COL `0x14327f580` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140f30b10` | `TJobData::UICharacterCreateSelectDialog::~UICharacterCreateSelectDialog` | - |
+| 0 | `0x140f30b10` | `TJobData::UICharacterCreateSelectDialog::`<br>`~UICharacterCreateSelectDialog` | - |
 
 ## UICharacterListDialog::CCharacterInfo
 
@@ -2613,7 +2613,7 @@ COL `0x1432be5e0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1418f9450` | `CDeleteCharacterInfo::UICharacterListDialog::~UICharacterListDialog` | - |
+| 0 | `0x1418f9450` | `CDeleteCharacterInfo::UICharacterListDialog::`<br>`~UICharacterListDialog` | - |
 
 ## UIChatBalloon::Entity
 
@@ -3113,7 +3113,7 @@ COL `0x143278288` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140e4ba70` | `Slot::UIItemExtractionScrollDialog::~UIItemExtractionScrollDialog` | - |
+| 0 | `0x140e4ba70` | `Slot::UIItemExtractionScrollDialog::`<br>`~UIItemExtractionScrollDialog` | - |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
 | 2 | `0x140e4bb70` | `UIItemExtractionScrollDialog::Slot::GetClassDesc` | - |
 | 3 | `0x140e4bcb0` | `UIItemExtractionScrollDialog::Slot::TypeCast` | - |
@@ -3169,7 +3169,7 @@ COL `0x143278358` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140e4bad0` | `SlotBag::UIItemExtractionScrollDialog::~UIItemExtractionScrollDialog` | - |
+| 0 | `0x140e4bad0` | `SlotBag::UIItemExtractionScrollDialog::`<br>`~UIItemExtractionScrollDialog` | - |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
 | 2 | `0x140e4bb80` | `UIItemExtractionScrollDialog::SlotBag::GetClassDesc` | - |
 | 3 | `0x140e4bd50` | `UIItemExtractionScrollDialog::SlotBag::TypeCast` | - |
@@ -3402,7 +3402,7 @@ COL `0x143279d68` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140e72f30` | `Slot::UIPetExtractionScrollDialog::~UIPetExtractionScrollDialog` | - |
+| 0 | `0x140e72f30` | `Slot::UIPetExtractionScrollDialog::`<br>`~UIPetExtractionScrollDialog` | - |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
 | 2 | `0x140e73030` | `UIPetExtractionScrollDialog::Slot::GetClassDesc` | - |
 | 3 | `0x140e73120` | `UIPetExtractionScrollDialog::Slot::TypeCast` | - |
@@ -3458,7 +3458,7 @@ COL `0x143279e38` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140e72f90` | `SlotBag::UIPetExtractionScrollDialog::~UIPetExtractionScrollDialog` | - |
+| 0 | `0x140e72f90` | `SlotBag::UIPetExtractionScrollDialog::`<br>`~UIPetExtractionScrollDialog` | - |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
 | 2 | `0x140e73040` | `UIPetExtractionScrollDialog::SlotBag::GetClassDesc` | - |
 | 3 | `0x140e731c0` | `UIPetExtractionScrollDialog::SlotBag::TypeCast` | - |

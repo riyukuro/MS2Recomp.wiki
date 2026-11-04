@@ -32,116 +32,116 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `enable` | `bool` | `m_config.m_bEnabled` |  |  | `FUN_140704ec0` 0x140704ec0 | 384 |
-| `id` | `CString` | `m_config.m_strId` |  |  | `FUN_140704ec0` 0x140704ec0 | 385 |
+| `enable` | `bool` | `m_config.m_bEnabled` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 384 |
+| `id` | `CString` | `m_config.m_strId` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 385 |
 
 ## Element `ms2 > FunctionCube`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `UseKfm` | `int` | `m_cube.m_bUseKfm` |  |  | `FUN_140704ec0` 0x140704ec0 | 118 |
-| `DefaultState` | `int` | `m_cube.m_nDefaultState` |  |  | `FUN_140704ec0` 0x140704ec0 | 119 |
-| `StateChangeActionPermissionType` | `int` | `nPermission` |  |  | `FUN_140704ec0` 0x140704ec0 | 154 |
-| `ZeroPhysics` | `int` | `m_cube.m_anPhysics` |  |  | `FUN_140704ec0` 0x140704ec0 | 188 |
-| `FirstPhysics` | `int` | `m_cube.m_anPhysics` |  |  | `FUN_140704ec0` 0x140704ec0 | 189 |
-| `SecondPhysics` | `int` | `m_cube.m_anPhysics` |  |  | `FUN_140704ec0` 0x140704ec0 | 190 |
-| `AutoStateChangeTime` | `__int64` | `m_cube.m_autoState.m_nTime` |  |  | `FUN_140704ec0` 0x140704ec0 | 199 |
-| `enableTriggerControl` | `int` | `m_cube.m_bEnableTriggerControl` |  |  | `FUN_140704ec0` 0x140704ec0 | 200 |
-| `receipeID` | `int` | `m_cube.m_reactable.m_nRecipeId` |  |  | `FUN_140704ec0` 0x140704ec0 | 201 |
-| `reactableEffect` | `CString` | `m_cube.m_reactable.m_strEffect` |  |  | `FUN_140704ec0` 0x140704ec0 | 202 |
+| `UseKfm` | `int` | `m_cube.m_bUseKfm` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 118 |
+| `DefaultState` | `int` | `m_cube.m_nDefaultState` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 119 |
+| `StateChangeActionPermissionType` | `int` | `nPermission` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 154 |
+| `ZeroPhysics` | `int` | `m_cube.m_anPhysics` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 188 |
+| `FirstPhysics` | `int` | `m_cube.m_anPhysics` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 189 |
+| `SecondPhysics` | `int` | `m_cube.m_anPhysics` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 190 |
+| `AutoStateChangeTime` | `__int64` | `m_cube.m_autoState.m_nTime` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 199 |
+| `enableTriggerControl` | `int` | `m_cube.m_bEnableTriggerControl` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 200 |
+| `receipeID` | `int` | `m_cube.m_reactable.m_nRecipeId` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 201 |
+| `reactableEffect` | `CString` | `m_cube.m_reactable.m_strEffect` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 202 |
 
 ## Element `ms2 > FunctionCube > firstAdditionalEffect`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `firstAdditionalEffectID` | `int` | `m_cube.m_firstEffect.m_nEffectId` |  |  | `FUN_140704ec0` 0x140704ec0 | 291 |
-| `firstAdditionalEffectLevel` | `unsigned short` | `m_cube.m_firstEffect.m_nLevel` |  |  | `FUN_140704ec0` 0x140704ec0 | 292 |
-| `firstAdditionalTarget` | `int` | `m_cube.m_firstEffect.m_nTarget` |  |  | `FUN_140704ec0` 0x140704ec0 | 293 |
-| `firstAdditionalRange` | `float` | `m_cube.m_firstEffect.m_fRange` |  |  | `FUN_140704ec0` 0x140704ec0 | 294 |
-| `firstAdditionalPopup` | `bool` | `m_cube.m_firstEffect.m_bPopup` |  |  | `FUN_140704ec0` 0x140704ec0 | 295 |
+| `firstAdditionalEffectID` | `int` | `m_cube.m_firstEffect.m_nEffectId` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 291 |
+| `firstAdditionalEffectLevel` | `unsigned short` | `m_cube.m_firstEffect.m_nLevel` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 292 |
+| `firstAdditionalTarget` | `int` | `m_cube.m_firstEffect.m_nTarget` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 293 |
+| `firstAdditionalRange` | `float` | `m_cube.m_firstEffect.m_fRange` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 294 |
+| `firstAdditionalPopup` | `bool` | `m_cube.m_firstEffect.m_bPopup` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 295 |
 
 ## Element `ms2 > FunctionCube > firstPCAnimation`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `firstUsePCMove` | `int` | `m_cube.m_firstAnimation.m_nUsePcMove` |  |  | `FUN_140704ec0` 0x140704ec0 | 271 |
-| `firstEmotionID` | `CString` | `m_cube.m_firstAnimation.m_strEmotionId` |  |  | `FUN_140704ec0` 0x140704ec0 | 283 |
-| `firstEffectStart` | `CString` | `m_cube.m_firstAnimation.m_strEffectStart` |  |  | `FUN_140704ec0` 0x140704ec0 | 284 |
-| `firstEffectEnd` | `CString` | `m_cube.m_firstAnimation.m_strEffectEnd` |  |  | `FUN_140704ec0` 0x140704ec0 | 285 |
+| `firstUsePCMove` | `int` | `m_cube.m_firstAnimation.m_nUsePcMove` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 271 |
+| `firstEmotionID` | `CString` | `m_cube.m_firstAnimation.m_strEmotionId` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 283 |
+| `firstEffectStart` | `CString` | `m_cube.m_firstAnimation.m_strEffectStart` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 284 |
+| `firstEffectEnd` | `CString` | `m_cube.m_firstAnimation.m_strEffectEnd` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 285 |
 
 ## Element `ms2 > FunctionCube > fittingdoll`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `fittingdollGender` | `int` | `m_cube.m_fittingDoll.m_nGender` |  |  | `FUN_140704ec0` 0x140704ec0 | 237 |
-| `fittingdollType` | `int` | `m_cube.m_fittingDoll.m_nType` |  |  | `FUN_140704ec0` 0x140704ec0 | 238 |
-| `fittingdollAsset` | `CString` | `strAsset` |  |  | `FUN_140704ec0` 0x140704ec0 | 240 |
-| `fittingdollSkinColor0` | `CString` | `strColor` | `(empty)` |  | `FUN_140704ec0` 0x140704ec0 | 253 |
-| `fittingdollSkinColor1` | `CString` | `strColor` | `(empty)` |  | `FUN_140704ec0` 0x140704ec0 | 255 |
-| `fittingdollSkinColor2` | `CString` | `strColor` | `(empty)` |  | `FUN_140704ec0` 0x140704ec0 | 257 |
+| `fittingdollGender` | `int` | `m_cube.m_fittingDoll.m_nGender` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 237 |
+| `fittingdollType` | `int` | `m_cube.m_fittingDoll.m_nType` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 238 |
+| `fittingdollAsset` | `CString` | `strAsset` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 240 |
+| `fittingdollSkinColor0` | `CString` | `strColor` | `(empty)` |  | `FUN_140704ec0`<br>0x140704ec0 | 253 |
+| `fittingdollSkinColor1` | `CString` | `strColor` | `(empty)` |  | `FUN_140704ec0`<br>0x140704ec0 | 255 |
+| `fittingdollSkinColor2` | `CString` | `strColor` | `(empty)` |  | `FUN_140704ec0`<br>0x140704ec0 | 257 |
 
 ## Element `ms2 > FunctionCube > forbidden`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `forbidJump` | `int` | `m_cube.m_bForbidJump` |  |  | `FUN_140704ec0` 0x140704ec0 | 300 |
-| `forbidClimb` | `int` | `m_cube.m_bForbidClimb` |  |  | `FUN_140704ec0` 0x140704ec0 | 301 |
-| `forbidSkill` | `int` | `m_cube.m_bForbidSkill` |  |  | `FUN_140704ec0` 0x140704ec0 | 302 |
-| `forbidPlayInstrument` | `int` | `m_cube.m_bForbidPlayInstrument` |  |  | `FUN_140704ec0` 0x140704ec0 | 303 |
-| `forbidExceptOwner` | `int` | `m_cube.m_bForbidExceptOwner` |  |  | `FUN_140704ec0` 0x140704ec0 | 304 |
+| `forbidJump` | `int` | `m_cube.m_bForbidJump` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 300 |
+| `forbidClimb` | `int` | `m_cube.m_bForbidClimb` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 301 |
+| `forbidSkill` | `int` | `m_cube.m_bForbidSkill` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 302 |
+| `forbidPlayInstrument` | `int` | `m_cube.m_bForbidPlayInstrument` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 303 |
+| `forbidExceptOwner` | `int` | `m_cube.m_bForbidExceptOwner` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 304 |
 
 ## Element `ms2 > FunctionCube > fusioner`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `temperature` | `int` | `m_cube.m_fusioner.m_nTemperature` |  |  | `FUN_140704ec0` 0x140704ec0 | 231 |
-| `sacrifice` | `int` | `m_cube.m_fusioner.m_nSacrifice` |  |  | `FUN_140704ec0` 0x140704ec0 | 232 |
+| `temperature` | `int` | `m_cube.m_fusioner.m_nTemperature` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 231 |
+| `sacrifice` | `int` | `m_cube.m_fusioner.m_nSacrifice` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 232 |
 
 ## Element `ms2 > FunctionCube > noticePopup`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `type` | `CString` | `m_cube.m_notice.m_strType` |  |  | `FUN_140704ec0` 0x140704ec0 | 321 |
+| `type` | `CString` | `m_cube.m_notice.m_strType` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 321 |
 
 ## Element `ms2 > FunctionCube > nurturing`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `pluralNpcID` | `ATL::CAtlArray<unsigned>` | `list` |  |  | `FUN_140704ec0` 0x140704ec0 | 326 |
-| `nurturingQuestTag` | `CStringW` | `m_cube.m_nurturing.m_strQuestTag` |  |  | `FUN_140704ec0` 0x140704ec0 | 336 |
-| `rewardItemByFeeding` | `ATL::CAtlArray<unsigned>` | `list` |  |  | `FUN_140704ec0` 0x140704ec0 | 337 |
-| `rewardItem` | `ATL::CAtlArray<unsigned>` | `list` |  |  | `FUN_140704ec0` 0x140704ec0 | 347 |
-| `requiredGrowth` | `ATL::CAtlArray<unsigned>` | `list` |  |  | `FUN_140704ec0` 0x140704ec0 | 357 |
-| `rewardItemByGrowth` | `ATL::CAtlArray<unsigned>` | `list` |  |  | `FUN_140704ec0` 0x140704ec0 | 367 |
+| `pluralNpcID` | `ATL::CAtlArray<`<br>`unsigned>` | `list` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 326 |
+| `nurturingQuestTag` | `CStringW` | `m_cube.m_nurturing.m_strQuestTag` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 336 |
+| `rewardItemByFeeding` | `ATL::CAtlArray<`<br>`unsigned>` | `list` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 337 |
+| `rewardItem` | `ATL::CAtlArray<`<br>`unsigned>` | `list` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 347 |
+| `requiredGrowth` | `ATL::CAtlArray<`<br>`unsigned>` | `list` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 357 |
+| `rewardItemByGrowth` | `ATL::CAtlArray<`<br>`unsigned>` | `list` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 367 |
 
 ## Element `ms2 > FunctionCube > openWeb`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `opentype` | `int` | `m_cube.m_openWeb.m_nOpenType` |  |  | `FUN_140704ec0` 0x140704ec0 | 315 |
-| `target` | `CStringW` | `m_cube.m_openWeb.m_strTarget` |  |  | `FUN_140704ec0` 0x140704ec0 | 316 |
-| `webURL` | `CString` | `m_cube.m_openWeb.m_strUrl` |  |  | `FUN_140704ec0` 0x140704ec0 | 317 |
+| `opentype` | `int` | `m_cube.m_openWeb.m_nOpenType` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 315 |
+| `target` | `CStringW` | `m_cube.m_openWeb.m_strTarget` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 316 |
+| `webURL` | `CString` | `m_cube.m_openWeb.m_strUrl` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 317 |
 
 ## Element `ms2 > FunctionCube > pvp`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `enable` | `bool` | `m_cube.m_pvp.m_bEnabled` |  |  | `FUN_140704ec0` 0x140704ec0 | 309 |
-| `team` | `int` | `m_cube.m_pvp.m_nTeam` |  |  | `FUN_140704ec0` 0x140704ec0 | 310 |
+| `enable` | `bool` | `m_cube.m_pvp.m_bEnabled` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 309 |
+| `team` | `int` | `m_cube.m_pvp.m_nTeam` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 310 |
 
 ## Element `ms2 > FunctionCube > skillobject`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `skillID` | `int` | `m_cube.m_skill.m_nSkillId` |  |  | `FUN_140704ec0` 0x140704ec0 | 263 |
-| `skillLevel` | `short` | `m_cube.m_skill.m_nSkillLevel` |  |  | `FUN_140704ec0` 0x140704ec0 | 264 |
-| `friendly` | `int` | `m_cube.m_skill.m_bFriendly` |  |  | `FUN_140704ec0` 0x140704ec0 | 265 |
+| `skillID` | `int` | `m_cube.m_skill.m_nSkillId` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 263 |
+| `skillLevel` | `short` | `m_cube.m_skill.m_nSkillLevel` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 264 |
+| `friendly` | `int` | `m_cube.m_skill.m_bFriendly` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 265 |
 
 ## Element `ms2 > FunctionCube > spawner`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `radius` | `float` | `m_cube.m_spawner.m_fRadius` |  |  | `FUN_140704ec0` 0x140704ec0 | 223 |
-| `npcCount` | `int` | `m_cube.m_spawner.m_nNpcCount` |  |  | `FUN_140704ec0` 0x140704ec0 | 224 |
-| `npcID` | `int` | `m_cube.m_spawner.m_nNpcId` |  |  | `FUN_140704ec0` 0x140704ec0 | 225 |
-| `regenCheckTime` | `float` | `m_cube.m_spawner.m_fRegenCheckTime` |  |  | `FUN_140704ec0` 0x140704ec0 | 226 |
+| `radius` | `float` | `m_cube.m_spawner.m_fRadius` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 223 |
+| `npcCount` | `int` | `m_cube.m_spawner.m_nNpcCount` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 224 |
+| `npcID` | `int` | `m_cube.m_spawner.m_nNpcId` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 225 |
+| `regenCheckTime` | `float` | `m_cube.m_spawner.m_fRegenCheckTime` |  |  | `FUN_140704ec0`<br>0x140704ec0 | 226 |

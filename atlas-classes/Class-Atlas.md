@@ -8,12 +8,12 @@ This page is a summary. The per-class rows are on the subsystem hub pages; the f
 
 | Subsystem | Hub | Classes | Source | RTTI only | With size | With vftable | RTTI vftables | RTTI slots |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Client gameplay (src/ms2/client/ms2) | [Class Atlas - client-ms2](Class-Atlas---client-ms2) | 4664 | 4664 | 0 | 1884 | 1472 | 2175 | 49897 |
-| Shared game data (src/ms2/commonfiles) | [Class Atlas - commonfiles](Class-Atlas---commonfiles) | 1293 | 1293 | 0 | 947 | 677 | 758 | 2617 |
-| Unnamed/recovery units (src/ms2/unnamed) | [Class Atlas - unnamed](Class-Atlas---unnamed) | 658 | 658 | 0 | 151 | 86 | 102 | 1790 |
-| Recovered placeholders (src/ms2/placeholder) | [Class Atlas - placeholder](Class-Atlas---placeholder) | 1088 | 1088 | 0 | 991 | 865 | 936 | 7855 |
-| RTTI only (game types with no source view) | [Class Atlas - rtti-only](Class-Atlas---rtti-only) | 1247 | 0 | 1247 | 1200 | 1212 | 1227 | 4049 |
-| SDK / third-party (RTTI only) | [Class Atlas - sdk](Class-Atlas---sdk) | 851 | 0 | 851 | 475 | 561 | 735 | 7197 |
+| Client<br>gameplay<br>(src/ms2/client/ms2) | [Class Atlas - client-ms2](Class-Atlas---client-ms2) | 4664 | 4664 | 0 | 1884 | 1472 | 2175 | 49897 |
+| Shared<br>game data<br>(src/ms2/commonfiles) | [Class Atlas - commonfiles](Class-Atlas---commonfiles) | 1293 | 1293 | 0 | 947 | 677 | 758 | 2617 |
+| Unnamed/recovery<br>units<br>(src/ms2/unnamed) | [Class Atlas - unnamed](Class-Atlas---unnamed) | 658 | 658 | 0 | 151 | 86 | 102 | 1790 |
+| Recovered<br>placeholders<br>(src/ms2/placeholder) | [Class Atlas - placeholder](Class-Atlas---placeholder) | 1088 | 1088 | 0 | 991 | 865 | 936 | 7855 |
+| RTTI only<br>(game<br>types with<br>no source<br>view) | [Class Atlas - rtti-only](Class-Atlas---rtti-only) | 1247 | 0 | 1247 | 1200 | 1212 | 1227 | 4049 |
+| SDK /<br>third-party<br>(RTTI<br>only) | [Class Atlas - sdk](Class-Atlas---sdk) | 851 | 0 | 851 | 475 | 561 | 735 | 7197 |
 
 ## Totals
 

@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `(path passed in)` |
 | Source unit | `src/ms2/commonfiles/meratmarketbasketinfo.cpp` |
-| Loader | no single loader; readers: `LoadXml` (0x1406a12a0), `LoadXml` (0x1406a2900), `LoadUgcXml` (0x1406a2c50), `FUN_1406a4b50` (0x1406a4b50) |
+| Loader | no single loader; readers: `LoadXml` (0x1406a12a0), `LoadXml` (0x1406a2900),<br>`LoadUgcXml` (0x1406a2c50), `FUN_1406a4b50` (0x1406a4b50) |
 | Category | common |
 | Attributes | 15 (0 partial) |
 

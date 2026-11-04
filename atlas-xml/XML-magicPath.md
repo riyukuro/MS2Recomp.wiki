@@ -27,25 +27,25 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `fireNode` | `CString` | `m_strFireNode` | `(empty)` |  | `LoadMagicPath` 0x14145c4d0 | 325 |
-| `direction` | `CString` | `strDirection` |  |  | `LoadMagicPath` 0x14145c4d0 | 327 |
-| `dirRotZDegree` | `float` | `m_fDirRotZ` |  |  | `LoadMagicPath` 0x14145c4d0 | 331 |
-| `lifeTime` | `float` | `m_fLifeTime` |  |  | `LoadMagicPath` 0x14145c4d0 | 335 |
-| `delayTime` | `float` | `m_fDelayTime` |  |  | `LoadMagicPath` 0x14145c4d0 | 336 |
-| `spawnTime` | `float` | `m_fSpawnTime` |  |  | `LoadMagicPath` 0x14145c4d0 | 337 |
-| `ignoreCancelAtSpawnTime` | `int` | `m_nIgnoreCancelAtSpawnTime` |  |  | `LoadMagicPath` 0x14145c4d0 | 338 |
-| `vel` | `float` | `m_fVelocity` |  |  | `LoadMagicPath` 0x14145c4d0 | 339 |
-| `distance` | `float` | `m_fDistance` |  |  | `LoadMagicPath` 0x14145c4d0 | 340 |
-| `nonTargetMoveDistance` | `float` | `m_fNonTargetMoveDistance` |  |  | `LoadMagicPath` 0x14145c4d0 | 341 |
-| `destroyTime` | `float` | `m_fDestroyTime` |  |  | `LoadMagicPath` 0x14145c4d0 | 342 |
-| `controlRate` | `float` | `m_fControlRate` |  |  | `LoadMagicPath` 0x14145c4d0 | 343 |
-| `lookAtType` | `int` | `m_nLookAtType` |  |  | `LoadMagicPath` 0x14145c4d0 | 344 |
-| `catmullrom` | `int` | `m_nCatmullRom` |  |  | `LoadMagicPath` 0x14145c4d0 | 345 |
-| `rotation` | `int` | `m_nRotation` |  |  | `LoadMagicPath` 0x14145c4d0 | 346 |
-| `traceTargetDuration` | `float` | `m_fTraceTargetDuration` |  |  | `LoadMagicPath` 0x14145c4d0 | 347 |
-| `explosionByDestroy` | `int` | `m_nExplosionByDestroy` |  |  | `LoadMagicPath` 0x14145c4d0 | 348 |
-| `traceTargetOffsetPos` | `int` | `m_nTraceTargetOffsetPos` |  |  | `LoadMagicPath` 0x14145c4d0 | 349 |
-| `ignorePhysxTestInitPosition` | `int` | `m_nIgnorePhysxTestInitPosition` |  |  | `LoadMagicPath` 0x14145c4d0 | 350 |
-| `piercingAttackInterval` | `unsigned` | `m_nPiercingAttackInterval` |  |  | `LoadMagicPath` 0x14145c4d0 | 351 |
-| `piercingAttackMaxTargetCount` | `unsigned char` | `m_nPiercingAttackMaxTargetCount` |  |  | `LoadMagicPath` 0x14145c4d0 | 352 |
-| `moveEndHoldDuration` | `unsigned` | `m_nMoveEndHoldDuration` |  |  | `LoadMagicPath` 0x14145c4d0 | 353 |
+| `fireNode` | `CString` | `m_strFireNode` | `(empty)` |  | `LoadMagicPath`<br>0x14145c4d0 | 325 |
+| `direction` | `CString` | `strDirection` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 327 |
+| `dirRotZDegree` | `float` | `m_fDirRotZ` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 331 |
+| `lifeTime` | `float` | `m_fLifeTime` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 335 |
+| `delayTime` | `float` | `m_fDelayTime` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 336 |
+| `spawnTime` | `float` | `m_fSpawnTime` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 337 |
+| `ignoreCancelAtSpawnTime` | `int` | `m_nIgnoreCancelAtSpawnTime` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 338 |
+| `vel` | `float` | `m_fVelocity` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 339 |
+| `distance` | `float` | `m_fDistance` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 340 |
+| `nonTargetMoveDistance` | `float` | `m_fNonTargetMoveDistance` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 341 |
+| `destroyTime` | `float` | `m_fDestroyTime` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 342 |
+| `controlRate` | `float` | `m_fControlRate` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 343 |
+| `lookAtType` | `int` | `m_nLookAtType` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 344 |
+| `catmullrom` | `int` | `m_nCatmullRom` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 345 |
+| `rotation` | `int` | `m_nRotation` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 346 |
+| `traceTargetDuration` | `float` | `m_fTraceTargetDuration` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 347 |
+| `explosionByDestroy` | `int` | `m_nExplosionByDestroy` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 348 |
+| `traceTargetOffsetPos` | `int` | `m_nTraceTargetOffsetPos` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 349 |
+| `ignorePhysxTestInitPosition` | `int` | `m_nIgnorePhysxTestInitPosition` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 350 |
+| `piercingAttackInterval` | `unsigned` | `m_nPiercingAttackInterval` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 351 |
+| `piercingAttackMaxTargetCount` | `unsigned char` | `m_nPiercingAttackMaxTargetCount` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 352 |
+| `moveEndHoldDuration` | `unsigned` | `m_nMoveEndHoldDuration` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 353 |

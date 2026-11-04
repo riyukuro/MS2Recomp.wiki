@@ -14,6 +14,6 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `int` | `m_id` |  |  | `FUN_140211280` 0x140211280 | 1391 |
-| `additionalEffectId` | `RZEFFECTID` | `m_effectId` |  |  | `FUN_140211280` 0x140211280 | 1392 |
-| `additionalEffectLevel` | `int` | `m_effectLevel` |  |  | `FUN_140211280` 0x140211280 | 1393 |
+| `id` | `int` | `m_id` |  |  | `FUN_140211280`<br>0x140211280 | 1391 |
+| `additionalEffectId` | `RZEFFECTID` | `m_effectId` |  |  | `FUN_140211280`<br>0x140211280 | 1392 |
+| `additionalEffectLevel` | `int` | `m_effectLevel` |  |  | `FUN_140211280`<br>0x140211280 | 1393 |

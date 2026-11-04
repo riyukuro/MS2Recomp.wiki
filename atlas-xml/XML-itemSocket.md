@@ -29,5 +29,5 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 | `id` | `int` | `nItemId` |  |  | `Load` 0x14062cbc0 | 1393 |
 | `maxCount` | `int` | `m_nMaxCount` |  |  | `Load` 0x14062cbc0 | 1403 |
 | `openType` | `int` | `nOpenType` |  |  | `Load` 0x14062cbc0 | 1405 |
-| `randomOpenRange` | `ATL::CAtlArray<unsigned>` | `range` |  |  | `Load` 0x14062cbc0 | 1410 |
+| `randomOpenRange` | `ATL::CAtlArray<`<br>`unsigned>` | `range` |  |  | `Load` 0x14062cbc0 | 1410 |
 | `fixOpenCount` | `int` | `nCount` |  |  | `Load` 0x14062cbc0 | 1417 |

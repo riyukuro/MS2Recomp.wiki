@@ -356,7 +356,7 @@ RTTI `StateGrabTarget` · TD `0x143a811c0` · 1 RTTI vftables, 36 slots · flags
 | 5 | own | `vfunc_5` | `0x1410245e0` | `virtual void vfunc_5(int n)` |
 | 8 | own | `vfunc_8` | `0x141024940` | `virtual void vfunc_8(double fTime)` |
 | 17 | own | `vfunc_17` | `0x141024a20` | `virtual int vfunc_17()` |
-| 22 | own | `vfunc_22` | `0x1410249f0` | `virtual int vfunc_22(MS2Ptr<Unk_StateArg22> p)` |
+| 22 | own | `vfunc_22` | `0x1410249f0` | `virtual int vfunc_22(MS2Ptr<Unk_StateArg22>`<br>`p)` |
 | 27 | own | `vfunc_27` | `0x141024960` | `virtual MS2Ptr<StateData> vfunc_27()` |
 
 ### Vftable `0x142e9df50` · subobject +0x0 · 36 slots
@@ -442,7 +442,7 @@ RTTI `StateHit` · TD `0x143a95f60` · 1 RTTI vftables, 37 slots · flags: rtti-
 | 5 | own | `vfunc_5` | `0x1417caa10` | `virtual void vfunc_5(int n)` |
 | 8 | own | `vfunc_8` | `0x1417cad10` | `virtual void vfunc_8(double fTime)` |
 | 9 | own | `vfunc_9` | `0x1417caa80` | `virtual void vfunc_9(double fTime)` |
-| 13 | own | `EndOfSequence` | `0x1417caaf0` | `virtual void EndOfSequence(NiActorManager* pkManager, unsigned int eSequenceID, NiControllerSequence* pkSeq, float fEventTime)` |
+| 13 | own | `EndOfSequence` | `0x1417caaf0` | `virtual void EndOfSequence(NiActorManager*`<br>`pkManager, unsigned int eSequenceID,`<br>`NiControllerSequence* pkSeq, float fEventTime)` |
 | 15 | own | `vfunc_15` | `0x1417cb950` | `virtual int vfunc_15()` |
 | 32 | own | `vfunc_32` | `0x1417cb980` | `virtual bool vfunc_32()` |
 | 33 | own | `vfunc_33` | `0x1417cb9a0` | `virtual void vfunc_33(bool b)` |
@@ -563,7 +563,7 @@ RTTI `StateHitNPC` · TD `0x143a95f80` · 1 RTTI vftables, 36 slots · flags: rt
 | 1 | own | `vfunc_1` | `0x1417cb970` | `virtual int vfunc_1()` |
 | 3 | own | `vfunc_3` | `0x1417cb4c0` | `virtual void vfunc_3(double fTime)` |
 | 4 | own | `vfunc_4` | `0x1417cb3a0` | `virtual void vfunc_4(StateData* pData)` |
-| 13 | own | `EndOfSequence` | `0x1417cb5d0` | `virtual void EndOfSequence(NiActorManager* pkManager, unsigned int eSequenceID, NiControllerSequence* pkSeq, float fEventTime)` |
+| 13 | own | `EndOfSequence` | `0x1417cb5d0` | `virtual void EndOfSequence(NiActorManager*`<br>`pkManager, unsigned int eSequenceID,`<br>`NiControllerSequence* pkSeq, float fEventTime)` |
 
 ### Vftable `0x142f6ecc8` · subobject +0x0 · 36 slots
 
@@ -859,7 +859,7 @@ RTTI `StateHomemade` · TD `0x143a73aa8` · 2 RTTI vftables, 38 slots · flags: 
 |---|---|---|---|
 | +0x48 | `int` | `m_n48` | casting finished |
 | +0x50 | `MS2Ptr<StateHomemadeData>` | `m_spHarvest` | the data of the running harvest |
-| +0x60 | `std::vector<MS2Ptr<CHomemadeCubeObject> >` | `m_aCubes` | homemade cubes in reach |
+| +0x60 | `std::vector<MS2Ptr<`<br>`CHomemadeCubeObject> >` | `m_aCubes` | homemade cubes in reach |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -870,7 +870,7 @@ RTTI `StateHomemade` · TD `0x143a73aa8` · 2 RTTI vftables, 38 slots · flags: 
 | 5 | own | `vfunc_5` | `0x140ca4930` | `virtual void vfunc_5(int n)` |
 | 7 | own | `vfunc_7` | `0x140ca48c0` | `virtual void vfunc_7(int n)` |
 | 8 | own | `vfunc_8` | `0x140ca4ad0` | `virtual void vfunc_8(double fTime)` |
-| 13 | own | `EndOfSequence` | `0x140ca4d50` | `virtual void EndOfSequence(NiActorManager* pkManager, unsigned int eSequenceID, NiControllerSequence* pkSeq, float fEventTime)` |
+| 13 | own | `EndOfSequence` | `0x140ca4d50` | `virtual void EndOfSequence(`<br>`NiActorManager* pkManager, unsigned int`<br>`eSequenceID, NiControllerSequence* pkSeq,`<br>`float fEventTime)` |
 | 25 | own | `vfunc_25` | `0x140ca4de0` | `virtual bool vfunc_25(int n, void* p)` |
 | 27 | own | `vfunc_27` | `0x140ca64d0` | `virtual MS2Ptr<StateData> vfunc_27()` |
 | 0 | listener | `OnCastingFinished` | `0x140ca4d30` | `virtual void OnCastingFinished()` |
@@ -993,7 +993,7 @@ RTTI `StateIdle` · TD `0x143a95ff0` · 1 RTTI vftables, 36 slots · flags: assu
 | 5 | own | `vfunc_5` | `0x1417cd700` | `virtual void vfunc_5(int n)` |
 | 8 | own | `vfunc_8` | `0x1417cd770` | `virtual void vfunc_8(double fTime)` |
 | 9 | own | `vfunc_9` | `0x1417cdbb0` | `virtual void vfunc_9(double fTime)` |
-| 13 | own | `EndOfSequence` | `0x1417ce460` | `virtual void EndOfSequence(NiActorManager* pkManager, unsigned int eSequenceID, NiControllerSequence* pkSeq, float fEventTime)` |
+| 13 | own | `EndOfSequence` | `0x1417ce460` | `virtual void EndOfSequence(NiActorManager*`<br>`pkManager, unsigned int eSequenceID,`<br>`NiControllerSequence* pkSeq, float fEventTime)` |
 | 14 | own | `vfunc_14` | `0x1417ce600` | `virtual int vfunc_14()` |
 | 15 | own | `vfunc_15` | `0x1417cd740` | `virtual int vfunc_15()` |
 | 16 | own | `vfunc_16` | `0x1417ce630` | `virtual int vfunc_16()` |
@@ -1202,7 +1202,7 @@ RTTI `StateIdlePet` · TD `0x143a96038` · 1 RTTI vftables, 36 slots · flags: r
 | 4 | own | `vfunc_4` | `0x1417cfa30` | `virtual void vfunc_4(StateData* pData)` |
 | 5 | own | `vfunc_5` | `0x1417cfaf0` | `virtual void vfunc_5(int n)` |
 | 9 | own | `vfunc_9` | `0x1417cfb30` | `virtual void vfunc_9(double fTime)` |
-| 13 | own | `EndOfSequence` | `0x1417cfd60` | `virtual void EndOfSequence(NiActorManager* pkManager, unsigned int eSequenceID, NiControllerSequence* pkSeq, float fEventTime)` |
+| 13 | own | `EndOfSequence` | `0x1417cfd60` | `virtual void EndOfSequence(NiActorManager*`<br>`pkManager, unsigned int eSequenceID,`<br>`NiControllerSequence* pkSeq, float fEventTime)` |
 
 ### Vftable `0x142f6f920` · subobject +0x0 · 36 slots
 
@@ -1273,7 +1273,7 @@ RTTI `StateIdleSpawnObject` · TD `0x143a6c0a0` · 1 RTTI vftables, 36 slots · 
 | 3 | own | `vfunc_3` | `0x140ac2050` | `virtual void vfunc_3(double fTime)` |
 | 4 | own | `vfunc_4` | `0x140ac1f30` | `virtual void vfunc_4(StateData* pData)` |
 | 5 | own | `vfunc_5` | `0x140ac2020` | `virtual void vfunc_5(int n)` |
-| 13 | own | `EndOfSequence` | `0x140ac21a0` | `virtual void EndOfSequence(NiActorManager* pkManager, unsigned int eSequenceID, NiControllerSequence* pkSeq, float fEventTime)` |
+| 13 | own | `EndOfSequence` | `0x140ac21a0` | `virtual void EndOfSequence(`<br>`NiActorManager* pkManager, unsigned int`<br>`eSequenceID, NiControllerSequence*`<br>`pkSeq, float fEventTime)` |
 
 ### Vftable `0x142dd23d0` · subobject +0x0 · 36 slots
 
@@ -1391,7 +1391,7 @@ RTTI `StateInteraction` · TD `0x143a96108` · 2 RTTI vftables, 38 slots · flag
 | 5 | own | `vfunc_5` | `0x1417d1780` | `virtual void vfunc_5(int n)` |
 | 6 | own | `vfunc_6` | `0x1417d1db0` | `virtual void vfunc_6()` |
 | 8 | own | `vfunc_8` | `0x1417d18c0` | `virtual void vfunc_8(double fTime)` |
-| 13 | own | `EndOfSequence` | `0x1417d1e00` | `virtual void EndOfSequence(NiActorManager* pkManager, unsigned int eSequenceID, NiControllerSequence* pkSeq, float fEventTime)` |
+| 13 | own | `EndOfSequence` | `0x1417d1e00` | `virtual void EndOfSequence(`<br>`NiActorManager* pkManager, unsigned int`<br>`eSequenceID, NiControllerSequence* pkSeq,`<br>`float fEventTime)` |
 | 25 | own | `vfunc_25` | `0x1417d1eb0` | `virtual bool vfunc_25(int n, void* p)` |
 | 27 | own | `vfunc_27` | `0x1417d48c0` | `virtual MS2Ptr<StateData> vfunc_27()` |
 | 0 | listener | `OnCastingFinished` | `0x1417d2210` | `virtual void OnCastingFinished()` |
@@ -1546,9 +1546,9 @@ RTTI `StateInterActionSpawnObject` · TD `0x143a6c068` · 1 RTTI vftables, 36 sl
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~StateInterActionSpawnObject` | `0x140ac1c70` | `virtual ~StateInterActionSpawnObject()` |
+| 0 | own | `~StateInterActionSpawnObject` | `0x140ac1c70` | `virtual`<br>`~StateInterActionSpawnObject()` |
 | 1 | own | `vfunc_1` | `0x140ac3220` | `virtual int vfunc_1()` |
-| 4 | own | `vfunc_4` | `0x140ac1ca0` | `virtual void vfunc_4(StateData* pData)` |
+| 4 | own | `vfunc_4` | `0x140ac1ca0` | `virtual void vfunc_4(StateData*`<br>`pData)` |
 | 5 | own | `vfunc_5` | `0x140ac1d40` | `virtual void vfunc_5(int n)` |
 
 ### Vftable `0x142dd22a8` · subobject +0x0 · 36 slots
@@ -1617,7 +1617,7 @@ RTTI `StateInteractNpcData` · TD `0x143a95b50` · 1 RTTI vftables, 3 slots · f
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~StateInteractNpcData` | `0x1417c1c20` | `virtual ~StateInteractNpcData() = default` |
+| 0 | own | `~StateInteractNpcData` | `0x1417c1c20` | `virtual ~StateInteractNpcData() =`<br>`default` |
 
 ### Vftable `0x142f6cea0` · subobject +0x0 · 3 slots
 
@@ -1847,7 +1847,7 @@ RTTI `StateJumpTo` · TD `0x143a961b0` · 1 RTTI vftables, 36 slots · flags: rt
 | 4 | own | `vfunc_4` | `0x1417d6d00` | `virtual void vfunc_4(StateData* pData)` |
 | 5 | own | `vfunc_5` | `0x1417d6f80` | `virtual void vfunc_5(int n)` |
 | 9 | own | `vfunc_9` | `0x1417d7230` | `virtual void vfunc_9(double fTime)` |
-| 13 | own | `EndOfSequence` | `0x1417d74a0` | `virtual void EndOfSequence(NiActorManager* pkManager, unsigned int eSequenceID, NiControllerSequence* pkSeq, float fEventTime)` |
+| 13 | own | `EndOfSequence` | `0x1417d74a0` | `virtual void EndOfSequence(NiActorManager*`<br>`pkManager, unsigned int eSequenceID,`<br>`NiControllerSequence* pkSeq, float fEventTime)` |
 
 ### Vftable `0x142f70bd8` · subobject +0x0 · 36 slots
 
@@ -1967,8 +1967,8 @@ RTTI `StateLadder` · TD `0x143a961d8` · 1 RTTI vftables, 36 slots · flags: rt
 | 5 | own | `vfunc_5` | `0x1417d82a0` | `virtual void vfunc_5(int n)` |
 | 8 | own | `vfunc_8` | `0x1417d8490` | `virtual void vfunc_8(double fTime)` |
 | 9 | own | `vfunc_9` | `0x1417d86d0` | `virtual void vfunc_9(double fTime)` |
-| 12 | own | `TextKeyEvent` | `0x1417d8840` | `virtual void TextKeyEvent(NiActorManager* pkManager, unsigned int eSequenceID, const NiFixedString& kTextKey, const NiTextKeyMatch* pkMatchObject, NiControllerSequence* pkSeq, floa` |
-| 13 | own | `EndOfSequence` | `0x1417d8980` | `virtual void EndOfSequence(NiActorManager* pkManager, unsigned int eSequenceID, NiControllerSequence* pkSeq, float fEventTime)` |
+| 12 | own | `TextKeyEvent` | `0x1417d8840` | `virtual void TextKeyEvent(NiActorManager*`<br>`pkManager, unsigned int eSequenceID, const`<br>`NiFixedString& kTextKey, const NiTextKeyMatch*`<br>`pkMatchObject, NiControllerSequence* pkSeq,`<br>`floa` |
+| 13 | own | `EndOfSequence` | `0x1417d8980` | `virtual void EndOfSequence(NiActorManager*`<br>`pkManager, unsigned int eSequenceID,`<br>`NiControllerSequence* pkSeq, float fEventTime)` |
 | 18 | own | `vfunc_18` | `0x1417d9c40` | `virtual int vfunc_18()` |
 | 34 | own | `vfunc_34` | `0x1417d9c50` | `virtual void vfunc_34()` |
 
@@ -2041,7 +2041,7 @@ RTTI `StateLand` · TD `0x143a96200` · 1 RTTI vftables, 36 slots · flags: rtti
 | 4 | own | `vfunc_4` | `0x1417d9d20` | `virtual void vfunc_4(StateData* pData)` |
 | 8 | own | `vfunc_8` | `0x1417da0f0` | `virtual void vfunc_8(double fTime)` |
 | 9 | own | `vfunc_9` | `0x1417da290` | `virtual void vfunc_9(double fTime)` |
-| 13 | own | `EndOfSequence` | `0x1417da580` | `virtual void EndOfSequence(NiActorManager* pkManager, unsigned int eSequenceID, NiControllerSequence* pkSeq, float fEventTime)` |
+| 13 | own | `EndOfSequence` | `0x1417da580` | `virtual void EndOfSequence(NiActorManager*`<br>`pkManager, unsigned int eSequenceID,`<br>`NiControllerSequence* pkSeq, float fEventTime)` |
 | 15 | own | `vfunc_15` | `0x1417da780` | `virtual int vfunc_15()` |
 
 ### Vftable `0x142f70fe8` · subobject +0x0 · 36 slots
@@ -2167,26 +2167,26 @@ RTTI `StateMicroGameCoupleDance` · TD `0x143a6e338` · 1 RTTI vftables, 36 slot
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0x40 | `CStringA` | `m_strAnim` | the animation of the stage |
-| +0x48 | `MS2Ptr<StateMicroGameCoupleDanceData>` | `m_spDance` |  |
+| +0x48 | `MS2Ptr<`<br>`StateMicroGameCoupleDanceData>` | `m_spDance` |  |
 | +0x58 | `std::vector<int>` | `m_aStages` |  |
 | +0x70 | `int` | `m_nStage` |  |
-| +0x74 | `int` | `m_nDeadline` | clock tick of the next advance (0: none) |
+| +0x74 | `int` | `m_nDeadline` | clock tick of the next advance (0:<br>none) |
 | +0x78 | `int` | `m_nScore` |  |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~StateMicroGameCoupleDance` | `0x140b88b40` | `virtual ~StateMicroGameCoupleDance()` |
+| 0 | own | `~StateMicroGameCoupleDance` | `0x140b88b40` | `virtual`<br>`~StateMicroGameCoupleDance()` |
 | 1 | own | `vfunc_1` | `0x140b8be10` | `virtual int vfunc_1()` |
 | 3 | own | `vfunc_3` | `0x140b88c90` | `virtual void vfunc_3(double fTime)` |
-| 4 | own | `vfunc_4` | `0x140b88bb0` | `virtual void vfunc_4(StateData* pData)` |
+| 4 | own | `vfunc_4` | `0x140b88bb0` | `virtual void vfunc_4(StateData*`<br>`pData)` |
 | 5 | own | `vfunc_5` | `0x140b88c50` | `virtual void vfunc_5(int n)` |
 | 6 | own | `vfunc_6` | `0x140b892f0` | `virtual void vfunc_6()` |
 | 8 | own | `vfunc_8` | `0x140b89040` | `virtual void vfunc_8(double fTime)` |
 | 9 | own | `vfunc_9` | `0x140b89160` | `virtual void vfunc_9(double fTime)` |
-| 13 | own | `EndOfSequence` | `0x140b88f30` | `virtual void EndOfSequence(NiActorManager* pkManager, unsigned int eSequenceID, NiControllerSequence* pkSeq, float fEventTime)` |
-| 22 | own | `vfunc_22` | `0x140b88e20` | `virtual int vfunc_22(MS2Ptr<Unk_StateArg22> p)` |
-| 27 | own | `vfunc_27` | `0x140b8bd10` | `virtual MS2Ptr<StateData> vfunc_27()` |
-| 28 | own | `vfunc_28` | `0x140b89350` | `virtual bool vfunc_28(MS2Ptr<Unk_StateArg22> p)` |
+| 13 | own | `EndOfSequence` | `0x140b88f30` | `virtual void EndOfSequence(`<br>`NiActorManager* pkManager,`<br>`unsigned int eSequenceID,`<br>`NiControllerSequence* pkSeq, float`<br>`fEventTime)` |
+| 22 | own | `vfunc_22` | `0x140b88e20` | `virtual int vfunc_22(MS2Ptr<`<br>`Unk_StateArg22> p)` |
+| 27 | own | `vfunc_27` | `0x140b8bd10` | `virtual MS2Ptr<StateData>`<br>`vfunc_27()` |
+| 28 | own | `vfunc_28` | `0x140b89350` | `virtual bool vfunc_28(MS2Ptr<`<br>`Unk_StateArg22> p)` |
 
 ### Vftable `0x142de7458` · subobject +0x0 · 36 slots
 
@@ -2256,9 +2256,9 @@ RTTI `StateMicroGameCoupleDanceData` · TD `0x143a6e620` · 1 RTTI vftables, 3 s
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~StateMicroGameCoupleDanceData` | `0x1417c1c40` | `virtual ~StateMicroGameCoupleDanceData() = default` |
-| 1 | own | `vfunc_1` | `0x1417c1890` | `virtual void vfunc_1(Unk_StateDataArg* p)` |
-| 2 | own | `vfunc_2` | `0x1417c1910` | `virtual void vfunc_2(Unk_StateDataArg* p)` |
+| 0 | own | `~StateMicroGameCoupleDanceData` | `0x1417c1c40` | `virtual`<br>`~StateMicroGameCoupleDanceData(`<br>`) = default` |
+| 1 | own | `vfunc_1` | `0x1417c1890` | `virtual void vfunc_1(`<br>`Unk_StateDataArg* p)` |
+| 2 | own | `vfunc_2` | `0x1417c1910` | `virtual void vfunc_2(`<br>`Unk_StateDataArg* p)` |
 
 ### Vftable `0x142f6d020` · subobject +0x0 · 3 slots
 
@@ -2302,10 +2302,10 @@ RTTI `StateMicroGameRps` · TD `0x143a6e6e8` · 1 RTTI vftables, 36 slots · fla
 | 6 | own | `vfunc_6` | `0x140b870a0` | `virtual void vfunc_6()` |
 | 8 | own | `vfunc_8` | `0x140b86d80` | `virtual void vfunc_8(double fTime)` |
 | 9 | own | `vfunc_9` | `0x140b86ea0` | `virtual void vfunc_9(double fTime)` |
-| 13 | own | `EndOfSequence` | `0x140b86ad0` | `virtual void EndOfSequence(NiActorManager* pkManager, unsigned int eSequenceID, NiControllerSequence* pkSeq, float fEventTime)` |
-| 22 | own | `vfunc_22` | `0x140b869c0` | `virtual int vfunc_22(MS2Ptr<Unk_StateArg22> p)` |
+| 13 | own | `EndOfSequence` | `0x140b86ad0` | `virtual void EndOfSequence(NiActorManager*`<br>`pkManager, unsigned int eSequenceID,`<br>`NiControllerSequence* pkSeq, float`<br>`fEventTime)` |
+| 22 | own | `vfunc_22` | `0x140b869c0` | `virtual int vfunc_22(MS2Ptr<`<br>`Unk_StateArg22> p)` |
 | 27 | own | `vfunc_27` | `0x140b8bd90` | `virtual MS2Ptr<StateData> vfunc_27()` |
-| 28 | own | `vfunc_28` | `0x140b87100` | `virtual bool vfunc_28(MS2Ptr<Unk_StateArg22> p)` |
+| 28 | own | `vfunc_28` | `0x140b87100` | `virtual bool vfunc_28(MS2Ptr<`<br>`Unk_StateArg22> p)` |
 
 ### Vftable `0x142de7330` · subobject +0x0 · 36 slots
 
@@ -2374,9 +2374,9 @@ RTTI `StateMicroGameRpsData` · TD `0x143a6e5f0` · 1 RTTI vftables, 3 slots · 
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~StateMicroGameRpsData` | `0x1417c1c70` | `virtual ~StateMicroGameRpsData() = default` |
-| 1 | own | `vfunc_1` | `0x1417c1590` | `virtual void vfunc_1(Unk_StateDataArg* p)` |
-| 2 | own | `vfunc_2` | `0x1417c1620` | `virtual void vfunc_2(Unk_StateDataArg* p)` |
+| 0 | own | `~StateMicroGameRpsData` | `0x1417c1c70` | `virtual ~StateMicroGameRpsData() =`<br>`default` |
+| 1 | own | `vfunc_1` | `0x1417c1590` | `virtual void vfunc_1(Unk_StateDataArg*`<br>`p)` |
+| 2 | own | `vfunc_2` | `0x1417c1620` | `virtual void vfunc_2(Unk_StateDataArg*`<br>`p)` |
 
 ### Vftable `0x142f6d000` · subobject +0x0 · 3 slots
 
@@ -2567,7 +2567,7 @@ RTTI `StateNurturing` · TD `0x143a6c040` · 2 RTTI vftables, 38 slots · flags:
 | 5 | own | `vfunc_5` | `0x140ac0f80` | `virtual void vfunc_5(int n)` |
 | 7 | own | `vfunc_7` | `0x140ac0f10` | `virtual void vfunc_7(int n)` |
 | 8 | own | `vfunc_8` | `0x140ac11c0` | `virtual void vfunc_8(double fTime)` |
-| 13 | own | `EndOfSequence` | `0x140ac12c0` | `virtual void EndOfSequence(NiActorManager* pkManager, unsigned int eSequenceID, NiControllerSequence* pkSeq, float fEventTime)` |
+| 13 | own | `EndOfSequence` | `0x140ac12c0` | `virtual void EndOfSequence(`<br>`NiActorManager* pkManager, unsigned int`<br>`eSequenceID, NiControllerSequence* pkSeq,`<br>`float fEventTime)` |
 | 0 | listener | `OnCastingFinished` | `0x140ac12a0` | `virtual void OnCastingFinished()` |
 
 ### Vftable `0x142dd2168` · subobject +0x0 · 36 slots
@@ -2769,7 +2769,7 @@ RTTI `StatePlayInstrument` · TD `0x143a78aa0` · 1 RTTI vftables, 36 slots · f
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x40 | `MS2Ptr<StatePlayInstrumentData>` | `m_spInstrumentData` |  |
+| +0x40 | `MS2Ptr<`<br>`StatePlayInstrumentData>` | `m_spInstrumentData` |  |
 | +0x50 | `efd::SmartPointer<NiNode>` | `m_spEffect` |  |
 | +0x58 | `MS2Ptr<CItem>` | `m_spItem` |  |
 | +0x68 | `int` | `m_nEffect68` | id of the ready / play effect |
@@ -2778,10 +2778,10 @@ RTTI `StatePlayInstrument` · TD `0x143a78aa0` · 1 RTTI vftables, 36 slots · f
 | +0x80 | `CString` | `m_str80` |  |
 | +0x88 | `Vector3` | `m_vPos` |  |
 | +0x98 | `egf::EntityPtr` | `m_spEntity` |  |
-| +0xa0 | `bool` | `m_bA0` | the first level animation was requested |
+| +0xa0 | `bool` | `m_bA0` | the first level animation was<br>requested |
 | +0xa8 | `CString` | `m_strLastAnim` |  |
-| +0xb0 | `int` | `m_nB0` | the owner's slot 25 value (visibility) |
-| +0xb4 | `bool` | `m_bB4` | the entity is attached to the avatar |
+| +0xb0 | `int` | `m_nB0` | the owner's slot 25 value<br>(visibility) |
+| +0xb4 | `bool` | `m_bB4` | the entity is attached to the<br>avatar |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -2791,9 +2791,9 @@ RTTI `StatePlayInstrument` · TD `0x143a78aa0` · 1 RTTI vftables, 36 slots · f
 | 3 | own | `vfunc_3` | `0x140ddf4b0` | `virtual void vfunc_3(double fTime)` |
 | 4 | own | `vfunc_4` | `0x140dde460` | `virtual void vfunc_4(StateData* pData)` |
 | 5 | own | `vfunc_5` | `0x140ddf110` | `virtual void vfunc_5(int n)` |
-| 13 | own | `EndOfSequence` | `0x140ddfae0` | `virtual void EndOfSequence(NiActorManager* pkManager, unsigned int eSequenceID, NiControllerSequence* pkSeq, float fEventTime)` |
+| 13 | own | `EndOfSequence` | `0x140ddfae0` | `virtual void EndOfSequence(`<br>`NiActorManager* pkManager, unsigned int`<br>`eSequenceID, NiControllerSequence*`<br>`pkSeq, float fEventTime)` |
 | 19 | own | `vfunc_19` | `0x140de0c90` | `virtual int vfunc_19()` |
-| 22 | own | `vfunc_22` | `0x140ddfb10` | `virtual int vfunc_22(MS2Ptr<Unk_StateArg22> p)` |
+| 22 | own | `vfunc_22` | `0x140ddfb10` | `virtual int vfunc_22(MS2Ptr<`<br>`Unk_StateArg22> p)` |
 | 27 | own | `vfunc_27` | `0x140de0c00` | `virtual MS2Ptr<StateData> vfunc_27()` |
 
 ### Vftable `0x142e3c408` · subobject +0x0 · 36 slots
@@ -2893,7 +2893,7 @@ RTTI `StatePuppetNpc` · TD `0x143a96088` · 1 RTTI vftables, 36 slots · flags:
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 1 | own | `vfunc_1` | `0x1417d0ab0` | `virtual int vfunc_1()` |
-| 13 | own | `EndOfSequence` | `0x1417d0720` | `virtual void EndOfSequence(NiActorManager* pkManager, unsigned int eSequenceID, NiControllerSequence* pkSeq, float fEventTime)` |
+| 13 | own | `EndOfSequence` | `0x1417d0720` | `virtual void EndOfSequence(NiActorManager*`<br>`pkManager, unsigned int eSequenceID,`<br>`NiControllerSequence* pkSeq, float fEventTime)` |
 
 ### Vftable `0x142f6fb70` · subobject +0x0 · 36 slots
 
@@ -3021,7 +3021,7 @@ RTTI `StatePvPWinLose` · TD `0x143a85460` · 1 RTTI vftables, 36 slots · flags
 | 1 | own | `vfunc_1` | `0x1412827d0` | `virtual int vfunc_1()` |
 | 3 | own | `vfunc_3` | `0x141282670` | `virtual void vfunc_3(double fTime)` |
 | 4 | own | `vfunc_4` | `0x1412824c0` | `virtual void vfunc_4(StateData* pData)` |
-| 13 | own | `EndOfSequence` | `0x1412826f0` | `virtual void EndOfSequence(NiActorManager* pkManager, unsigned int eSequenceID, NiControllerSequence* pkSeq, float fEventTime)` |
+| 13 | own | `EndOfSequence` | `0x1412826f0` | `virtual void EndOfSequence(NiActorManager*`<br>`pkManager, unsigned int eSequenceID,`<br>`NiControllerSequence* pkSeq, float`<br>`fEventTime)` |
 | 15 | own | `vfunc_15` | `0x1412827c0` | `virtual int vfunc_15()` |
 
 ### Vftable `0x142ecfe78` · subobject +0x0 · 36 slots
@@ -3096,7 +3096,7 @@ RTTI `StateReact` · TD `0x143a6e7f0` · 2 RTTI vftables, 38 slots · flags: vta
 | 5 | own | `vfunc_5` | `0x140b8d9c0` | `virtual void vfunc_5(int n)` |
 | 6 | own | `vfunc_6` | `0x140b8dde0` | `virtual void vfunc_6()` |
 | 8 | own | `vfunc_8` | `0x140b8da40` | `virtual void vfunc_8(double fTime)` |
-| 13 | own | `EndOfSequence` | `0x140b8de30` | `virtual void EndOfSequence(NiActorManager* pkManager, unsigned int eSequenceID, NiControllerSequence* pkSeq, float fEventTime)` |
+| 13 | own | `EndOfSequence` | `0x140b8de30` | `virtual void EndOfSequence(`<br>`NiActorManager* pkManager, unsigned int`<br>`eSequenceID, NiControllerSequence* pkSeq,`<br>`float fEventTime)` |
 | 25 | own | `vfunc_25` | `0x140b8deb0` | `virtual bool vfunc_25(int n, void* p)` |
 | 27 | own | `vfunc_27` | `0x140b8e560` | `virtual MS2Ptr<StateData> vfunc_27()` |
 | 0 | listener | `OnCastingFinished` | `0x140b8dfb0` | `virtual void OnCastingFinished()` |
@@ -3326,7 +3326,7 @@ RTTI `StateRegen` · TD `0x143a96288` · 1 RTTI vftables, 36 slots · flags: rtt
 | 4 | own | `vfunc_4` | `0x1417dfd50` | `virtual void vfunc_4(StateData* pData)` |
 | 5 | own | `vfunc_5` | `0x1417e0120` | `virtual void vfunc_5(int n)` |
 | 9 | own | `vfunc_9` | `0x1417e01d0` | `virtual void vfunc_9(double fTime)` |
-| 13 | own | `EndOfSequence` | `0x1417e04e0` | `virtual void EndOfSequence(NiActorManager* pkManager, unsigned int eSequenceID, NiControllerSequence* pkSeq, float fEventTime)` |
+| 13 | own | `EndOfSequence` | `0x1417e04e0` | `virtual void EndOfSequence(NiActorManager*`<br>`pkManager, unsigned int eSequenceID,`<br>`NiControllerSequence* pkSeq, float fEventTime)` |
 
 ### Vftable `0x142f71c60` · subobject +0x0 · 36 slots
 
@@ -3390,7 +3390,7 @@ RTTI `StateRevival` · TD `0x143a95d38` · 1 RTTI vftables, 36 slots · flags: n
 | 0 | own | `~StateRevival` | `0x1417c3270` | `virtual ~StateRevival()` |
 | 1 | own | `vfunc_1` | `0x1417c3540` | `virtual int vfunc_1()` |
 | 4 | own | `vfunc_4` | `0x1417c32a0` | `virtual void vfunc_4(StateData* pData)` |
-| 13 | own | `EndOfSequence` | `0x1417c3350` | `virtual void EndOfSequence(NiActorManager* pkManager, unsigned int eSequenceID, NiControllerSequence* pkSeq, float fEventTime)` |
+| 13 | own | `EndOfSequence` | `0x1417c3350` | `virtual void EndOfSequence(NiActorManager*`<br>`pkManager, unsigned int eSequenceID,`<br>`NiControllerSequence* pkSeq, float fEventTime)` |
 | 15 | own | `vfunc_15` | `0x1417c3510` | `virtual int vfunc_15()` |
 
 ### Vftable `0x142f6d460` · subobject +0x0 · 36 slots
@@ -3564,8 +3564,8 @@ RTTI `StateRope` · TD `0x143a962d0` · 1 RTTI vftables, 36 slots · flags: offs
 | 5 | own | `vfunc_5` | `0x1417e1330` | `virtual void vfunc_5(int n)` |
 | 8 | own | `vfunc_8` | `0x1417e18d0` | `virtual void vfunc_8(double fTime)` |
 | 9 | own | `vfunc_9` | `0x1417e1ba0` | `virtual void vfunc_9(double fTime)` |
-| 12 | own | `TextKeyEvent` | `0x1417e1c70` | `virtual void TextKeyEvent(NiActorManager* pkManager, unsigned int eSequenceID, const NiFixedString& kTextKey, const NiTextKeyMatch* pkMatchObject, NiControllerSequence* pkSeq, floa` |
-| 13 | own | `EndOfSequence` | `0x1417e1d00` | `virtual void EndOfSequence(NiActorManager* pkManager, unsigned int eSequenceID, NiControllerSequence* pkSeq, float fEventTime)` |
+| 12 | own | `TextKeyEvent` | `0x1417e1c70` | `virtual void TextKeyEvent(NiActorManager*`<br>`pkManager, unsigned int eSequenceID, const`<br>`NiFixedString& kTextKey, const NiTextKeyMatch*`<br>`pkMatchObject, NiControllerSequence* pkSeq,`<br>`floa` |
+| 13 | own | `EndOfSequence` | `0x1417e1d00` | `virtual void EndOfSequence(NiActorManager*`<br>`pkManager, unsigned int eSequenceID,`<br>`NiControllerSequence* pkSeq, float fEventTime)` |
 
 ### Vftable `0x142f72008` · subobject +0x0 · 36 slots
 
@@ -3632,7 +3632,7 @@ RTTI `StateSkill` · TD `0x143a8d968` · 2 RTTI vftables, 38 slots · 36 recover
 | +0x48 | `bool` | `m_b48` | the chain input is held |
 | +0x49 | `bool` | `m_b49` | the combo input |
 | +0x4a | `bool` | `m_b4a` | the self combo input |
-| +0x4b | `bool` | `m_bMoved` | the motion controller moved the actor this tick |
+| +0x4b | `bool` | `m_bMoved` | the motion controller moved the<br>actor this tick |
 | +0x50 | `MS2Ptr<CSkillRecord>` | `m_spNext` | the queued next cast |
 | +0x60 | `MS2Ptr<CSkillRecord>` | `m_spRecord` | the running cast |
 | +0x70 | `MS2Ptr<CSkillRecord>` | `m_spCharge` | the charging cast |
@@ -3694,9 +3694,9 @@ RTTI `StateSkill` · TD `0x143a8d968` · 2 RTTI vftables, 38 slots · 36 recover
 | 5 | own | `vfunc_5` | `0x1417e5ee0` | `virtual void vfunc_5(int n)` |
 | 7 | own | `vfunc_7` | `0x1417e6690` | `virtual void vfunc_7(int n)` |
 | 8 | own | `vfunc_8` | `0x1417e6990` | `virtual void vfunc_8(double fTime)` |
-| 11 | own | `AnimActivated` | `0x1417e71d0` | `virtual void AnimActivated(NiActorManager* pkManager, unsigned int eSequenceID, NiControllerSequence* pkSeq, float fEventTime)` |
-| 12 | own | `TextKeyEvent` | `0x1417e7660` | `virtual void TextKeyEvent(NiActorManager* pkManager, unsigned int eSequenceID, const NiFixedString& kTextKey, const NiTextKeyMatch* pkMatchObject, NiControllerSequence* pkSeq, floa` |
-| 13 | own | `EndOfSequence` | `0x1417e9130` | `virtual void EndOfSequence(NiActorManager* pkManager, unsigned int eSequenceID, NiControllerSequence* pkSeq, float fEventTime)` |
+| 11 | own | `AnimActivated` | `0x1417e71d0` | `virtual void AnimActivated(NiActorManager*`<br>`pkManager, unsigned int eSequenceID,`<br>`NiControllerSequence* pkSeq, float fEventTime)` |
+| 12 | own | `TextKeyEvent` | `0x1417e7660` | `virtual void TextKeyEvent(NiActorManager*`<br>`pkManager, unsigned int eSequenceID, const`<br>`NiFixedString& kTextKey, const NiTextKeyMatch*`<br>`pkMatchObject, NiControllerSequence* pkSeq,`<br>`floa` |
+| 13 | own | `EndOfSequence` | `0x1417e9130` | `virtual void EndOfSequence(NiActorManager*`<br>`pkManager, unsigned int eSequenceID,`<br>`NiControllerSequence* pkSeq, float fEventTime)` |
 | 14 | own | `vfunc_14` | `0x1417ecbd0` | `virtual int vfunc_14()` |
 | 15 | own | `vfunc_15` | `0x1417e92c0` | `virtual int vfunc_15()` |
 | 18 | own | `vfunc_18` | `0x1417e7150` | `virtual int vfunc_18()` |
@@ -3814,7 +3814,7 @@ RTTI `StateSkillMagicControl` · TD `0x143a6bf98` · 1 RTTI vftables, 36 slots �
 | 0 | own | `~StateSkillMagicControl` | `0x140ac0320` | `virtual ~StateSkillMagicControl()` |
 | 1 | own | `vfunc_1` | `0x140ac0790` | `virtual int vfunc_1()` |
 | 3 | own | `vfunc_3` | `0x140ac0380` | `virtual void vfunc_3(double fTime)` |
-| 4 | own | `vfunc_4` | `0x140ac0350` | `virtual void vfunc_4(StateData* pData)` |
+| 4 | own | `vfunc_4` | `0x140ac0350` | `virtual void vfunc_4(StateData*`<br>`pData)` |
 | 8 | own | `vfunc_8` | `0x140ac0640` | `virtual void vfunc_8(double fTime)` |
 | 15 | own | `vfunc_15` | `0x140ac0780` | `virtual int vfunc_15()` |
 
@@ -3986,7 +3986,7 @@ RTTI `StateStun` · TD `0x143a96438` · 1 RTTI vftables, 36 slots · flags: rtti
 | 4 | own | `vfunc_4` | `0x1417f6870` | `virtual void vfunc_4(StateData* pData)` |
 | 5 | own | `vfunc_5` | `0x1417f6b70` | `virtual void vfunc_5(int n)` |
 | 8 | own | `vfunc_8` | `0x1417f70a0` | `virtual void vfunc_8(double fTime)` |
-| 13 | own | `EndOfSequence` | `0x1417f6e60` | `virtual void EndOfSequence(NiActorManager* pkManager, unsigned int eSequenceID, NiControllerSequence* pkSeq, float fEventTime)` |
+| 13 | own | `EndOfSequence` | `0x1417f6e60` | `virtual void EndOfSequence(NiActorManager*`<br>`pkManager, unsigned int eSequenceID,`<br>`NiControllerSequence* pkSeq, float fEventTime)` |
 
 ### Vftable `0x142f73930` · subobject +0x0 · 36 slots
 
@@ -4499,7 +4499,7 @@ RTTI `StateSwim` · TD `0x143a965a0` · 1 RTTI vftables, 36 slots · flags: rtti
 | 5 | own | `vfunc_5` | `0x1417fa600` | `virtual void vfunc_5(int n)` |
 | 8 | own | `vfunc_8` | `0x1417fa950` | `virtual void vfunc_8(double fTime)` |
 | 9 | own | `vfunc_9` | `0x1417fac90` | `virtual void vfunc_9(double fTime)` |
-| 10 | own | `vfunc_10` | `0x1417fafb0` | `virtual void vfunc_10(float a, float b, float c, float d, int e)` |
+| 10 | own | `vfunc_10` | `0x1417fafb0` | `virtual void vfunc_10(float a, float b, float c,`<br>`float d, int e)` |
 | 14 | own | `vfunc_14` | `0x1417fb570` | `virtual int vfunc_14()` |
 | 19 | own | `vfunc_19` | `0x1417fb590` | `virtual int vfunc_19()` |
 | 22 | own | `vfunc_22` | `0x1417fb040` | `virtual int vfunc_22(MS2Ptr<Unk_StateArg22> p)` |
@@ -4580,7 +4580,7 @@ RTTI `StateSwimDash` · TD `0x143a965c0` · 1 RTTI vftables, 39 slots · flags: 
 | 5 | own | `vfunc_5` | `0x1417fb6d0` | `virtual void vfunc_5(int n)` |
 | 8 | own | `vfunc_8` | `0x1417fb910` | `virtual void vfunc_8(double fTime)` |
 | 9 | own | `vfunc_9` | `0x1417fbb50` | `virtual void vfunc_9(double fTime)` |
-| 10 | own | `vfunc_10` | `0x1417fbd70` | `virtual void vfunc_10(float a, float b, float c, float d, int e)` |
+| 10 | own | `vfunc_10` | `0x1417fbd70` | `virtual void vfunc_10(float a, float b, float`<br>`c, float d, int e)` |
 | 14 | own | `vfunc_14` | `0x1417fbff0` | `virtual int vfunc_14()` |
 | 36 | own | `vfunc_36` | `0x1417fbe00` | `virtual int vfunc_36()` |
 
@@ -4687,7 +4687,7 @@ RTTI `StateTalk` · TD `0x143a965e8` · 1 RTTI vftables, 36 slots · flags: rtti
 | 6 | own | `vfunc_6` | `0x1417fc960` | `virtual void vfunc_6()` |
 | 8 | own | `vfunc_8` | `0x1417fc9a0` | `virtual void vfunc_8(double fTime)` |
 | 9 | own | `vfunc_9` | `0x1417fc560` | `virtual void vfunc_9(double fTime)` |
-| 13 | own | `EndOfSequence` | `0x1417fc9c0` | `virtual void EndOfSequence(NiActorManager* pkManager, unsigned int eSequenceID, NiControllerSequence* pkSeq, float fEventTime)` |
+| 13 | own | `EndOfSequence` | `0x1417fc9c0` | `virtual void EndOfSequence(NiActorManager*`<br>`pkManager, unsigned int eSequenceID,`<br>`NiControllerSequence* pkSeq, float fEventTime)` |
 
 ### Vftable `0x142f74e78` · subobject +0x0 · 36 slots
 
@@ -4941,7 +4941,7 @@ RTTI `StateTransform` · TD `0x143a96680` · 1 RTTI vftables, 36 slots · flags:
 | 3 | own | `vfunc_3` | `0x1417fe640` | `virtual void vfunc_3(double fTime)` |
 | 4 | own | `vfunc_4` | `0x1417fe4d0` | `virtual void vfunc_4(StateData* pData)` |
 | 5 | own | `vfunc_5` | `0x1417fe610` | `virtual void vfunc_5(int n)` |
-| 13 | own | `EndOfSequence` | `0x1417fe670` | `virtual void EndOfSequence(NiActorManager* pkManager, unsigned int eSequenceID, NiControllerSequence* pkSeq, float fEventTime)` |
+| 13 | own | `EndOfSequence` | `0x1417fe670` | `virtual void EndOfSequence(NiActorManager*`<br>`pkManager, unsigned int eSequenceID,`<br>`NiControllerSequence* pkSeq, float`<br>`fEventTime)` |
 
 ### Vftable `0x142f755a0` · subobject +0x0 · 36 slots
 
@@ -5075,7 +5075,7 @@ RTTI `StateTriggerEmotion` · TD `0x143a95e10` · 1 RTTI vftables, 36 slots · f
 | +0x40 | `ATL::CAtlArray<CStringA>` | `m_aEmotions` | emotion names |
 | +0x60 | `int` | `m_nIndex` | current name |
 | +0x64 | `int` | `m_nFlag` |  |
-| +0x68 | `int` | `m_nMode` | 0 = list, else hold the first for m_nDuration |
+| +0x68 | `int` | `m_nMode` | 0 = list, else hold the first for<br>m_nDuration |
 | +0x6c | `int` | `m_nDuration` | ms |
 | +0x70 | `unsigned` | `m_nStart` | start time |
 | - | `int` | `m_pad_74` |  |
@@ -5087,7 +5087,7 @@ RTTI `StateTriggerEmotion` · TD `0x143a95e10` · 1 RTTI vftables, 36 slots · f
 | 1 | own | `vfunc_1` | `0x1417c5790` | `virtual int vfunc_1()` |
 | 4 | own | `vfunc_4` | `0x1417c4500` | `virtual void vfunc_4(StateData* pData)` |
 | 5 | own | `vfunc_5` | `0x1417c4770` | `virtual void vfunc_5(int n)` |
-| 13 | own | `EndOfSequence` | `0x1417c47d0` | `virtual void EndOfSequence(NiActorManager* pkManager, unsigned int eSequenceID, NiControllerSequence* pkSeq, float fEventTime)` |
+| 13 | own | `EndOfSequence` | `0x1417c47d0` | `virtual void EndOfSequence(`<br>`NiActorManager* pkManager, unsigned int`<br>`eSequenceID, NiControllerSequence*`<br>`pkSeq, float fEventTime)` |
 | 16 | own | `vfunc_16` | `0x1417c47b0` | `virtual int vfunc_16()` |
 | 27 | own | `vfunc_27` | `0x1417c5680` | `virtual MS2Ptr<StateData> vfunc_27()` |
 
@@ -5273,7 +5273,7 @@ RTTI `StateUseFurniture` · TD `0x143a854b8` · 1 RTTI vftables, 36 slots · fla
 | 4 | own | `vfunc_4` | `0x141282ca0` | `virtual void vfunc_4(StateData* pData)` |
 | 5 | own | `vfunc_5` | `0x141284050` | `virtual void vfunc_5(int n)` |
 | 8 | own | `vfunc_8` | `0x141283d80` | `virtual void vfunc_8(double fTime)` |
-| 11 | own | `AnimActivated` | `0x141284470` | `virtual void AnimActivated(NiActorManager* pkManager, unsigned int eSequenceID, NiControllerSequence* pkSeq, float fEventTime)` |
+| 11 | own | `AnimActivated` | `0x141284470` | `virtual void AnimActivated(NiActorManager*`<br>`pkManager, unsigned int eSequenceID,`<br>`NiControllerSequence* pkSeq, float`<br>`fEventTime)` |
 | 27 | own | `vfunc_27` | `0x141284920` | `virtual MS2Ptr<StateData> vfunc_27()` |
 
 ### Vftable `0x142ed01a8` · subobject +0x0 · 36 slots
@@ -5377,7 +5377,7 @@ RTTI `StateWaitingSelect` · TD `0x143a966d8` · 1 RTTI vftables, 36 slots · fl
 | 3 | own | `vfunc_3` | `0x1417ff3f0` | `virtual void vfunc_3(double fTime)` |
 | 4 | own | `vfunc_4` | `0x1417ff2e0` | `virtual void vfunc_4(StateData* pData)` |
 | 5 | own | `vfunc_5` | `0x1417ff370` | `virtual void vfunc_5(int n)` |
-| 13 | own | `EndOfSequence` | `0x1417ff470` | `virtual void EndOfSequence(NiActorManager* pkManager, unsigned int eSequenceID, NiControllerSequence* pkSeq, float fEventTime)` |
+| 13 | own | `EndOfSequence` | `0x1417ff470` | `virtual void EndOfSequence(`<br>`NiActorManager* pkManager, unsigned int`<br>`eSequenceID, NiControllerSequence* pkSeq,`<br>`float fEventTime)` |
 | 15 | own | `vfunc_15` | `0x1417ff6c0` | `virtual int vfunc_15()` |
 
 ### Vftable `0x142f75a88` · subobject +0x0 · 36 slots
@@ -5454,7 +5454,7 @@ RTTI `StateWalk` · TD `0x143a96708` · 1 RTTI vftables, 38 slots · flags: rtti
 | 5 | own | `vfunc_5` | `0x1417ffb40` | `virtual void vfunc_5(int n)` |
 | 8 | own | `vfunc_8` | `0x1417fff20` | `virtual void vfunc_8(double fTime)` |
 | 9 | own | `vfunc_9` | `0x141800580` | `virtual void vfunc_9(double fTime)` |
-| 10 | own | `vfunc_10` | `0x141800ac0` | `virtual void vfunc_10(float a, float b, float c, float d, int e)` |
+| 10 | own | `vfunc_10` | `0x141800ac0` | `virtual void vfunc_10(float a, float b, float c,`<br>`float d, int e)` |
 | 15 | own | `vfunc_15` | `0x141800a90` | `virtual int vfunc_15()` |
 | 19 | own | `vfunc_19` | `0x141801010` | `virtual int vfunc_19()` |
 | 22 | own | `vfunc_22` | `0x141800b60` | `virtual int vfunc_22(MS2Ptr<Unk_StateArg22> p)` |
@@ -5535,7 +5535,7 @@ RTTI `StateWalkNPC` · TD `0x143a96728` · 1 RTTI vftables, 36 slots · flags: r
 | 1 | own | `vfunc_1` | `0x141801000` | `virtual int vfunc_1()` |
 | 4 | own | `vfunc_4` | `0x141800c50` | `virtual void vfunc_4(StateData* pData)` |
 | 9 | own | `vfunc_9` | `0x141800cb0` | `virtual void vfunc_9(double fTime)` |
-| 10 | own | `vfunc_10` | `0x141800ed0` | `virtual void vfunc_10(float a, float b, float c, float d, int e)` |
+| 10 | own | `vfunc_10` | `0x141800ed0` | `virtual void vfunc_10(float a, float b, float`<br>`c, float d, int e)` |
 
 ### Vftable `0x142f75e30` · subobject +0x0 · 36 slots
 
@@ -5844,15 +5844,15 @@ RTTI `TabContentsPetCollect` · TD `0x143a73b88` · 2 RTTI vftables, 15 slots ·
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~TabContentsPetCollect` | `0x140cb0000` | `virtual ~TabContentsPetCollect() = default` |
-| 0 | own | `vfunc_o178_0` | `0x140caec50` | `virtual int vfunc_o178_0(void* pAvatar)` |
+| 0 | own | `~TabContentsPetCollect` | `0x140cb0000` | `virtual ~TabContentsPetCollect() =`<br>`default` |
+| 0 | own | `vfunc_o178_0` | `0x140caec50` | `virtual int vfunc_o178_0(void*`<br>`pAvatar)` |
 | 1 | own | `vfunc_1` | `0x140cac660` | `virtual void vfunc_1()` |
-| 1 | own | `vfunc_o178_1` | `0x140caec10` | `virtual int vfunc_o178_1(void* pAvatar)` |
-| 3 | own | `vfunc_3` | `0x140cac5c0` | `virtual void vfunc_3(MS2Ptr<ASUIComponent> ui)` |
+| 1 | own | `vfunc_o178_1` | `0x140caec10` | `virtual int vfunc_o178_1(void*`<br>`pAvatar)` |
+| 3 | own | `vfunc_3` | `0x140cac5c0` | `virtual void vfunc_3(MS2Ptr<`<br>`ASUIComponent> ui)` |
 | 4 | own | `vfunc_4` | `0x140cad910` | `virtual void vfunc_4()` |
-| 5 | own | `vfunc_5` | `0x140cad9a0` | `virtual void vfunc_5(void* pOut, void* pName, void* pData)` |
-| 6 | own | `vfunc_6` | `0x140cae560` | `virtual int vfunc_6(const char* szEvent, const Scaleform::GFx::Value* pArgs, unsigned nArgs)` |
-| 7 | own | `vfunc_7` | `0x140cae970` | `virtual void vfunc_7(void* a1, TPtr<Unk_UISwfEntity_25> a2, void* a3, void* a4)` |
+| 5 | own | `vfunc_5` | `0x140cad9a0` | `virtual void vfunc_5(void* pOut, void*`<br>`pName, void* pData)` |
+| 6 | own | `vfunc_6` | `0x140cae560` | `virtual int vfunc_6(const char*`<br>`szEvent, const Scaleform::GFx::Value*`<br>`pArgs, unsigned nArgs)` |
+| 7 | own | `vfunc_7` | `0x140cae970` | `virtual void vfunc_7(void* a1, TPtr<`<br>`Unk_UISwfEntity_25> a2, void* a3,`<br>`void* a4)` |
 | 8 | own | `vfunc_8` | `0x140caed20` | `virtual int vfunc_8()` |
 
 ### Vftable `0x142e17aa0` · subobject +0x0 · 11 slots
@@ -5919,7 +5919,7 @@ RTTI `TabContentsPetCompose` · TD `0x143a73bb8` · 1 RTTI vftables, 11 slots ·
 | 2 | own | `vfunc_2` | `0x140cb4290` | `virtual void vfunc_2(int nTab)` |
 | 3 | own | `vfunc_3` | `0x140cb43f0` | `virtual void vfunc_3(MS2Ptr<ASUIComponent> ui)` |
 | 4 | own | `vfunc_4` | `0x140cb4150` | `virtual void vfunc_4()` |
-| 6 | own | `vfunc_6` | `0x140cb4590` | `virtual int vfunc_6(const char* szEvent, const Scaleform::GFx::Value* pArgs, unsigned nArgs)` |
+| 6 | own | `vfunc_6` | `0x140cb4590` | `virtual int vfunc_6(const char* szEvent, const`<br>`Scaleform::GFx::Value* pArgs, unsigned nArgs)` |
 | 8 | own | `vfunc_8` | `0x140cb4790` | `virtual int vfunc_8()` |
 
 ### Vftable `0x142e186c8` · subobject +0x0 · 11 slots

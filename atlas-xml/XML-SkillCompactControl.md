@@ -27,7 +27,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `code` | `Unk_CcJob` | `nCode` |  | `Unk_CcJob` (Unk_CcJob_None=0) | `Load` 0x140dca800 | 119 |
+| `code` | `Unk_CcJob` | `nCode` |  | `Unk_CcJob`<br>(Unk_CcJob_None=0) | `Load` 0x140dca800 | 119 |
 | `baseSP` | `__int64` | `nBaseSP` |  |  | `Load` 0x140dca800 | 121 |
 
 ## Element `ms2 > job > skill`

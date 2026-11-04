@@ -14,7 +14,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710` 0x14028f710 | 1048 |
+| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710`<br>0x14028f710 | 1048 |
 | `nightReward` | `bool` | `m_bNightReward` |  |  | `Read` 0x140906580 | 187 |
 | `id` | `int` | `m_nId` |  |  | `Read` 0x140906740 | 206 |
 | `fieldID` | `int` | `m_nFieldId` |  |  | `Read` 0x140906740 | 207 |

@@ -20,6 +20,6 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `value` | `int` | `m_nValue` |  |  | `LoadMastery` 0x140661df0 | 132 |
-| `grade` | `int` | `m_nGrade` |  |  | `LoadMastery` 0x140661df0 | 133 |
-| `rewardJobItemID` | `ATL::CAtlArray<unsigned>` | `ids` |  |  | `LoadMastery` 0x140661df0 | 137 |
+| `value` | `int` | `m_nValue` |  |  | `LoadMastery`<br>0x140661df0 | 132 |
+| `grade` | `int` | `m_nGrade` |  |  | `LoadMastery`<br>0x140661df0 | 133 |
+| `rewardJobItemID` | `ATL::CAtlArray<`<br>`unsigned>` | `ids` |  |  | `LoadMastery`<br>0x140661df0 | 137 |

@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `(path passed in)` |
 | Source unit | `src/ms2/client/ms2/triggeractioncli.cpp` |
-| Loader | no single loader; readers: `vfunc_2` (0x140de5010), `Create` (0x140de5690), `vfunc_2` (0x140de5aa0), `Load` (0x140de9490), `AddTransition` (0x140dea630) |
+| Loader | no single loader; readers: `vfunc_2` (0x140de5010), `Create` (0x140de5690), `vfunc_2`<br>(0x140de5aa0), `Load` (0x140de9490), `AddTransition` (0x140dea630) |
 | Category | client |
 | Attributes | 8 (0 partial) |
 

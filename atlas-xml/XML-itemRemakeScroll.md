@@ -20,13 +20,13 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `int` | `nId` |  |  | `Load` 0x140615700 | 167 |
-| `minLv` | `unsigned short` | `m_nLevelMin` |  |  | `Load` 0x140615700 | 173 |
-| `maxLv` | `unsigned short` | `m_nLevelMax` |  |  | `Load` 0x140615700 | 174 |
-| `rank` | `ATL::CAtlArray<unsigned>` | `m_arrRanks` |  |  | `Load` 0x140615700 | 175 |
-| `slot` | `ATL::CAtlArray<unsigned>` | `m_arrSlots` |  |  | `Load` 0x140615700 | 176 |
-| `onlyPet` | `int` | `m_nPetKind` |  |  | `Load` 0x140615700 | 177 |
-| `item` | `ATL::CAtlArray<unsigned>` | `m_arrItemTypes` |  |  | `Load` 0x140615700 | 178 |
-| `representOpValue` | `RemakeScrollOpValue` | `m_nLockOption` |  | `RemakeScrollOpValue` (RemakeScrollOpValueNone=0) | `Load` 0x140615700 | 179 |
-| `addOpKind` | `RemakeScrollOpKind` | `m_nOptionKind` |  | `RemakeScrollOpKind` (RemakeScrollOpKindNone=0) | `Load` 0x140615700 | 180 |
-| `addOpValue` | `RemakeScrollOpValue` | `m_nOptionValue` |  | `RemakeScrollOpValue` (RemakeScrollOpValueNone=0) | `Load` 0x140615700 | 181 |
+| `id` | `int` | `nId` |  |  | `Load`<br>0x140615700 | 167 |
+| `minLv` | `unsigned`<br>`short` | `m_nLevelMin` |  |  | `Load`<br>0x140615700 | 173 |
+| `maxLv` | `unsigned`<br>`short` | `m_nLevelMax` |  |  | `Load`<br>0x140615700 | 174 |
+| `rank` | `ATL::`<br>`CAtlArray<`<br>`unsigned>` | `m_arrRanks` |  |  | `Load`<br>0x140615700 | 175 |
+| `slot` | `ATL::`<br>`CAtlArray<`<br>`unsigned>` | `m_arrSlots` |  |  | `Load`<br>0x140615700 | 176 |
+| `onlyPet` | `int` | `m_nPetKind` |  |  | `Load`<br>0x140615700 | 177 |
+| `item` | `ATL::`<br>`CAtlArray<`<br>`unsigned>` | `m_arrItemTypes` |  |  | `Load`<br>0x140615700 | 178 |
+| `representOpValue` | `RemakeScrollOpValue` | `m_nLockOption` |  | `RemakeScrollOpValue`<br>(RemakeScrollOpValueNone=0) | `Load`<br>0x140615700 | 179 |
+| `addOpKind` | `RemakeScrollOpKind` | `m_nOptionKind` |  | `RemakeScrollOpKind`<br>(RemakeScrollOpKindNone=0) | `Load`<br>0x140615700 | 180 |
+| `addOpValue` | `RemakeScrollOpValue` | `m_nOptionValue` |  | `RemakeScrollOpValue`<br>(RemakeScrollOpValueNone=0) | `Load`<br>0x140615700 | 181 |

@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `InteractObject.xml` |
 | Source unit | `src/ms2/commonfiles/interactobjectdata.cpp` |
-| Loader | `Load` (0x14051ce70) in `src/ms2/commonfiles/interactobjectdata.cpp`; `LoadAll` (0x14051f2b0) in `src/ms2/commonfiles/interactobjectdata.cpp` |
+| Loader | `Load` (0x14051ce70) in `src/ms2/commonfiles/interactobjectdata.cpp`; `LoadAll`<br>(0x14051f2b0) in `src/ms2/commonfiles/interactobjectdata.cpp` |
 | Category | common |
 | Attributes | 74 (0 partial) |
 
@@ -43,11 +43,11 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710` 0x14028f710 | 1048 |
-| `id` | `unsigned int` | `m_nId` |  |  | `Load` 0x14051ce70 | 137 |
-| `type` | `DotDamageType` | `m_eType` |  | `DotDamageType` (DotDamageType_None) | `Load` 0x14051ce70 | 138 |
-| `collection` | `int` | `m_nCollection` |  |  | `Load` 0x14051ce70 | 139 |
-| `reactCount` | `unsigned int` | `m_nReactCount` |  |  | `Load` 0x14051ce70 | 140 |
+| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710`<br>0x14028f710 | 1048 |
+| `id` | `unsigned int` | `m_nId` |  |  | `Load`<br>0x14051ce70 | 137 |
+| `type` | `DotDamageType` | `m_eType` |  | `DotDamageType`<br>(DotDamageType_None) | `Load`<br>0x14051ce70 | 138 |
+| `collection` | `int` | `m_nCollection` |  |  | `Load`<br>0x14051ce70 | 139 |
+| `reactCount` | `unsigned int` | `m_nReactCount` |  |  | `Load`<br>0x14051ce70 | 140 |
 
 ## Element `additionalEffect > invoke`
 
@@ -88,12 +88,12 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `globalDropBoxId` | `std::vector<unsigned>` | `m_drop.m_aGlobalDropBoxId` |  |  | `Load` 0x14051ce70 | 230 |
-| `individualDropBoxId` | `std::vector<unsigned>` | `m_drop.m_aIndividualDropBoxId` |  |  | `Load` 0x14051ce70 | 231 |
-| `objectLevel` | `CString` | `strLevel` | `(empty)` |  | `Load` 0x14051ce70 | 232 |
-| `objectDropRank` | `int` | `m_drop.m_nObjectDropRank` |  |  | `Load` 0x14051ce70 | 237 |
-| `dropHeight` | `int` | `m_drop.m_nDropHeight` |  |  | `Load` 0x14051ce70 | 238 |
-| `dropDistance` | `int` | `m_drop.m_nDropDistance` |  |  | `Load` 0x14051ce70 | 239 |
+| `globalDropBoxId` | `std::vector<`<br>`unsigned>` | `m_drop.m_aGlobalDropBoxId` |  |  | `Load`<br>0x14051ce70 | 230 |
+| `individualDropBoxId` | `std::vector<`<br>`unsigned>` | `m_drop.m_aIndividualDropBoxId` |  |  | `Load`<br>0x14051ce70 | 231 |
+| `objectLevel` | `CString` | `strLevel` | `(empty)` |  | `Load`<br>0x14051ce70 | 232 |
+| `objectDropRank` | `int` | `m_drop.m_nObjectDropRank` |  |  | `Load`<br>0x14051ce70 | 237 |
+| `dropHeight` | `int` | `m_drop.m_nDropHeight` |  |  | `Load`<br>0x14051ce70 | 238 |
+| `dropDistance` | `int` | `m_drop.m_nDropDistance` |  |  | `Load`<br>0x14051ce70 | 239 |
 
 ## Element `effect`
 
@@ -146,8 +146,8 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `type` | `DotDamageType` | `m_mastery.m_eType` |  | `DotDamageType` (DotDamageType_None) | `Load` 0x14051ce70 | 388 |
-| `value` | `int` | `m_mastery.m_nValue` |  |  | `Load` 0x14051ce70 | 389 |
+| `type` | `DotDamageType` | `m_mastery.m_eType` |  | `DotDamageType`<br>(DotDamageType_None) | `Load`<br>0x14051ce70 | 388 |
+| `value` | `int` | `m_mastery.m_nValue` |  |  | `Load`<br>0x14051ce70 | 389 |
 
 ## Element `mesh`
 
@@ -227,7 +227,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `reactAni` | `ATL::CAtlArray<CString>` | `m_user.m_aReactAni` |  |  | `Load` 0x14051ce70 | 218 |
+| `reactAni` | `ATL::CAtlArray<`<br>`CString>` | `m_user.m_aReactAni` |  |  | `Load` 0x14051ce70 | 218 |
 | `successAni` | `CString` | `m_user.m_strSuccessAni` |  |  | `Load` 0x14051ce70 | 219 |
 | `failAni` | `CString` | `m_user.m_strFailAni` |  |  | `Load` 0x14051ce70 | 220 |
 

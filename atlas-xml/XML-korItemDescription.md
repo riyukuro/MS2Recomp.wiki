@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `korItemDescription.xml` |
 | Source unit | `src/ms2/client/ms2/stringtable.cpp` |
-| Loader | `Load` (0x141810f70) in `src/ms2/client/ms2/stringtable.cpp`; `GetItemDescription` (0x141811c90) in `src/ms2/client/ms2/stringtable.cpp` |
+| Loader | `Load` (0x141810f70) in `src/ms2/client/ms2/stringtable.cpp`; `GetItemDescription`<br>(0x141811c90) in `src/ms2/client/ms2/stringtable.cpp` |
 | Category | client |
 | Attributes | 16 (0 partial) |
 

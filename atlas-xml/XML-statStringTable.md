@@ -16,8 +16,8 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|---|---|---|---|---:|
 | `id` | `int` | `nId` |  |  | `LoadStatNames` 0x14082e5b0 | 165 |
 | `name` | `CStringW` | `strName` |  |  | `LoadStatNames` 0x14082e5b0 | 166 |
-| `id` | `int` | `nId` |  |  | `LoadStatDefinitions` 0x14082e7b0 | 193 |
-| `option` | `CStringA` | `strOption` |  |  | `LoadStatDefinitions` 0x14082e7b0 | 194 |
-| `valueType` | `int` | `nValueType` |  |  | `LoadStatDefinitions` 0x14082e7b0 | 195 |
-| `commonStringID` | `int` | `nCommonId` |  |  | `LoadStatDefinitions` 0x14082e7b0 | 196 |
-| `valueStringID` | `int` | `nValueId` |  |  | `LoadStatDefinitions` 0x14082e7b0 | 197 |
+| `id` | `int` | `nId` |  |  | `LoadStatDefinitions`<br>0x14082e7b0 | 193 |
+| `option` | `CStringA` | `strOption` |  |  | `LoadStatDefinitions`<br>0x14082e7b0 | 194 |
+| `valueType` | `int` | `nValueType` |  |  | `LoadStatDefinitions`<br>0x14082e7b0 | 195 |
+| `commonStringID` | `int` | `nCommonId` |  |  | `LoadStatDefinitions`<br>0x14082e7b0 | 196 |
+| `valueStringID` | `int` | `nValueId` |  |  | `LoadStatDefinitions`<br>0x14082e7b0 | 197 |

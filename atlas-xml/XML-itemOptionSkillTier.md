@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `itemOptionSkillTier.xml` |
 | Source unit | `src/ms2/client/ms2/skilltieroptionmanager.cpp` |
-| Loader | `LoadItemOptionSkillTier` (0x14080bc00) in `src/ms2/client/ms2/skilltieroptionmanager.cpp` |
+| Loader | `LoadItemOptionSkillTier` (0x14080bc00) in `src/ms2/client/ms2/`<br>`skilltieroptionmanager.cpp` |
 | Category | client |
 | Attributes | 3 (0 partial) |
 
@@ -26,5 +26,5 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `unsigned` | `nId` |  |  | `LoadItemOptionSkillTier` 0x14080bc00 | 187 |
-| `skillIDs` | `CString` | `strSkills` |  |  | `LoadItemOptionSkillTier` 0x14080bc00 | 188 |
+| `id` | `unsigned` | `nId` |  |  | `LoadItemOptionSkillTier`<br>0x14080bc00 | 187 |
+| `skillIDs` | `CString` | `strSkills` |  |  | `LoadItemOptionSkillTier`<br>0x14080bc00 | 188 |

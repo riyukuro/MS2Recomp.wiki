@@ -530,7 +530,7 @@ COL `0x1432be238` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1418e8090` | `Create::CCCharacterManagementPacket::~CCCharacterManagementPacket` | - |
+| 0 | `0x1418e8090` | `Create::CCCharacterManagementPacket::`<br>`~CCCharacterManagementPacket` | - |
 
 ## CCharacterMeshMerger::TexNode
 
@@ -768,7 +768,7 @@ COL `0x1432389f0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x14044abc0` | `SpawnContext::CGameEventValueBattlePetSpawn::~CGameEventValueBattlePetSpawn` | - |
+| 0 | `0x14044abc0` | `SpawnContext::CGameEventValueBattlePetSpawn::`<br>`~CGameEventValueBattlePetSpawn` | - |
 
 ## CGameEventValueIDIPEvent::IDIPEventContext
 
@@ -788,7 +788,7 @@ COL `0x143238a70` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x14044ab40` | `IDIPEventContext::CGameEventValueIDIPEvent::~CGameEventValueIDIPEvent` | - |
+| 0 | `0x14044ab40` | `IDIPEventContext::CGameEventValueIDIPEvent::`<br>`~CGameEventValueIDIPEvent` | - |
 
 ## CGameEventValueItemTradeRestriction::RestrictionData
 
@@ -808,7 +808,7 @@ COL `0x143238af0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x14044ab80` | `RestrictionData::CGameEventValueItemTradeRestriction::~CGameEventValueItemTradeRestriction` | - |
+| 0 | `0x14044ab80` | `RestrictionData::CGameEventValueItemTradeRestriction::`<br>`~CGameEventValueItemTradeRestriction` | - |
 
 ## CGemTombStoneData::TModelAttr
 
@@ -1120,7 +1120,7 @@ RTTI `ClassFunHandler<class TFunctor<bool, class ParamList<struct HWND__*, class
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImpl<bool, class ParamList<struct HWND__*, class EmptyParam>>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `FunctorImpl<bool, class ParamList<`<br>`struct HWND__*, class EmptyParam>>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `FunctorImplBase<bool>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fe2640` · subobject +0x0 · 3 slots
@@ -1304,7 +1304,7 @@ RTTI `ClassFunHandler<class TFunctor<unsigned int, class ParamList<class ATL::CS
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImpl<unsigned int, class ParamList<class ATL::CStringT<char, class StrTraitMFC_DLL<char, class ATL::ChTraitsCRT<char>>> const &, class ParamList<class ATL::CStringT<char, class StrTraitMFC_DLL<char, class ATL::ChTraitsCRT<char>>> const &, class EmptyParam>>>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `FunctorImpl<unsigned int, class`<br>`ParamList<class ATL::CStringT<`<br>`char, class StrTraitMFC_DLL<char,`<br>`class ATL::ChTraitsCRT<char>>>`<br>`const &, class ParamList<class`<br>`ATL::CStringT<char, class`<br>`StrTraitMFC_DLL<char, class ATL::`<br>`ChTraitsCRT<char>>> const &, class`<br>`EmptyParam>>>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `FunctorImplBase<unsigned int>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ebbaf0` · subobject +0x0 · 3 slots
@@ -1327,7 +1327,7 @@ RTTI `ClassFunHandler<class TFunctor<unsigned long, class ParamList<unsigned lon
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImpl<unsigned long, class ParamList<unsigned long, class ParamList<unsigned char *, class ParamList<unsigned long, class ParamList<unsigned char **, class ParamList<unsigned long, class EmptyParam>>>>>>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `FunctorImpl<unsigned long, class`<br>`ParamList<unsigned long, class`<br>`ParamList<unsigned char *, class`<br>`ParamList<unsigned long, class`<br>`ParamList<unsigned char **, class`<br>`ParamList<unsigned long, class`<br>`EmptyParam>>>>>>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `FunctorImplBase<unsigned long>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142d33d28` · subobject +0x0 · 3 slots
@@ -1350,7 +1350,7 @@ RTTI `ClassFunHandler<class TFunctor<void, class EmptyParam>, class CAutoFindTax
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImpl<void, class EmptyParam>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `FunctorImpl<void, class`<br>`EmptyParam>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `FunctorImplBase<void>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142dbfbe0` · subobject +0x0 · 3 slots
@@ -1373,7 +1373,7 @@ RTTI `ClassFunHandler<class TFunctor<void, class EmptyParam>, class CEffectServi
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImpl<void, class EmptyParam>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `FunctorImpl<void, class`<br>`EmptyParam>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `FunctorImplBase<void>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ebbb10` · subobject +0x0 · 3 slots
@@ -1396,7 +1396,7 @@ RTTI `ClassFunHandler<class TFunctor<void, class EmptyParam>, class CFlyByCamera
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImpl<void, class EmptyParam>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `FunctorImpl<void, class`<br>`EmptyParam>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `FunctorImplBase<void>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ec3910` · subobject +0x0 · 3 slots
@@ -1419,7 +1419,7 @@ RTTI `ClassFunHandler<class TFunctor<void, class EmptyParam>, class CGameOption 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImpl<void, class EmptyParam>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `FunctorImpl<void, class`<br>`EmptyParam>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `FunctorImplBase<void>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ec70b0` · subobject +0x0 · 3 slots
@@ -1442,7 +1442,7 @@ RTTI `ClassFunHandler<class TFunctor<void, class EmptyParam>, class CNifLoadingS
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImpl<void, class EmptyParam>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `FunctorImpl<void, class`<br>`EmptyParam>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `FunctorImplBase<void>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f2e288` · subobject +0x0 · 3 slots
@@ -1465,7 +1465,7 @@ RTTI `ClassFunHandler<class TFunctor<void, class EmptyParam>, class COptimizer *
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImpl<void, class EmptyParam>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `FunctorImpl<void, class`<br>`EmptyParam>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `FunctorImplBase<void>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fff020` · subobject +0x0 · 3 slots
@@ -1488,7 +1488,7 @@ RTTI `ClassFunHandler<class TFunctor<void, class EmptyParam>, class CUIService *
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImpl<void, class EmptyParam>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `FunctorImpl<void, class`<br>`EmptyParam>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `FunctorImplBase<void>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fe2660` · subobject +0x0 · 3 slots
@@ -1511,7 +1511,7 @@ RTTI `ClassFunHandler<class TFunctor<void, class EmptyParam>, class EntityWorldM
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImpl<void, class EmptyParam>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `FunctorImpl<void, class`<br>`EmptyParam>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `FunctorImplBase<void>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ebe270` · subobject +0x0 · 3 slots
@@ -1534,7 +1534,7 @@ RTTI `ClassFunHandler<class TFunctor<void, class EmptyParam>, class MS2RenderSer
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImpl<void, class EmptyParam>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `FunctorImpl<void, class`<br>`EmptyParam>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `FunctorImplBase<void>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f25498` · subobject +0x0 · 3 slots
@@ -1557,7 +1557,7 @@ RTTI `ClassFunHandler<class TFunctor<void, class EmptyParam>, class MS2SceneGrap
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImpl<void, class EmptyParam>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `FunctorImpl<void, class`<br>`EmptyParam>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `FunctorImplBase<void>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f267b0` · subobject +0x0 · 3 slots
@@ -1580,7 +1580,7 @@ RTTI `ClassFunHandler<class TFunctor<void, class EmptyParam>, class UIGameMenuDi
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImpl<void, class EmptyParam>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `FunctorImpl<void, class`<br>`EmptyParam>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `FunctorImplBase<void>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e23bf8` · subobject +0x0 · 3 slots
@@ -1603,7 +1603,7 @@ RTTI `ClassFunHandler<class TFunctor<void, class EmptyParam>, class WorldService
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImpl<void, class EmptyParam>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `FunctorImpl<void, class`<br>`EmptyParam>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `FunctorImplBase<void>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fff000` · subobject +0x0 · 3 slots
@@ -1626,7 +1626,7 @@ RTTI `ClassFunHandler<class TFunctor<void, class ParamList<class ATL::CStringT<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImpl<void, class ParamList<class ATL::CStringT<char, class StrTraitMFC_DLL<char, class ATL::ChTraitsCRT<char>>>, class EmptyParam>>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `FunctorImpl<void, class ParamList<`<br>`class ATL::CStringT<char, class`<br>`StrTraitMFC_DLL<char, class ATL::`<br>`ChTraitsCRT<char>>>, class`<br>`EmptyParam>>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `FunctorImplBase<void>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e12678` · subobject +0x0 · 3 slots
@@ -1649,7 +1649,7 @@ RTTI `ClassFunHandler<class TFunctor<void, class ParamList<class ATL::CStringT<c
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImpl<void, class ParamList<class ATL::CStringT<char, class StrTraitMFC_DLL<char, class ATL::ChTraitsCRT<char>>>, class ParamList<struct _FILETIME, class EmptyParam>>>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `FunctorImpl<void, class ParamList<`<br>`class ATL::CStringT<char, class`<br>`StrTraitMFC_DLL<char, class ATL::`<br>`ChTraitsCRT<char>>>, class`<br>`ParamList<struct _FILETIME, class`<br>`EmptyParam>>>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `FunctorImplBase<void>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f46870` · subobject +0x0 · 3 slots
@@ -1672,7 +1672,7 @@ RTTI `ClassFunHandler<class TFunctor<void, class ParamList<int, class EmptyParam
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImpl<void, class ParamList<int, class EmptyParam>>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `FunctorImpl<void, class ParamList<`<br>`int, class EmptyParam>>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `FunctorImplBase<void>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fe03c0` · subobject +0x0 · 3 slots
@@ -1695,7 +1695,7 @@ RTTI `ClassFunHandler<class TFunctor<void, class ParamList<void *, class EmptyPa
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImpl<void, class ParamList<void *, class EmptyParam>>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `FunctorImpl<void, class ParamList<`<br>`void *, class EmptyParam>>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `FunctorImplBase<void>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ec2448` · subobject +0x0 · 3 slots
@@ -1987,7 +1987,7 @@ RTTI `CMeratMarketPacket::UgcAddProduct` · TD `0x143a874e0` · 1 RTTI vftables,
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CMeratMarketPacket::UgcAddProductBase` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `CMeratMarketPacket::`<br>`UgcAddProductBase` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `CPtred` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ee92f0` · subobject +0x0 · 3 slots
@@ -2032,7 +2032,7 @@ RTTI `CMeratMarketPacket::UgcResaleProduct` · TD `0x143a87518` · 1 RTTI vftabl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CMeratMarketPacket::UgcAddProductBase` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `CMeratMarketPacket::`<br>`UgcAddProductBase` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `CPtred` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ee9310` · subobject +0x0 · 3 slots
@@ -2083,7 +2083,7 @@ RTTI `CNMCOClientObject` · TD `0x143a91658` · 1 RTTI vftables, 1 slots · flag
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CNMSingleton<class CNMCOClientObject>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `CNMSingleton<class`<br>`CNMCOClientObject>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f435c8` · subobject +0x0 · 1 slots
 
@@ -5154,7 +5154,7 @@ RTTI `Delegate<bool __cdecl(class ItemColorEx const &, class TPtr<class CItemDat
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(class ItemColorEx const &, class TPtr<class CItemData>)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool __cdecl(class`<br>`ItemColorEx const &, class TPtr<`<br>`class CItemData>)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f11a30` · subobject +0x0 · 4 slots
 
@@ -5194,7 +5194,7 @@ RTTI `Delegate<bool __cdecl(class Scaleform::GFx::Value *, class ASData &, class
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(class Scaleform::GFx::Value *, class ASData &, class TPtr<struct TMarketBillDataParam>)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool __cdecl(class`<br>`Scaleform::GFx::Value *, class`<br>`ASData &, class TPtr<struct`<br>`TMarketBillDataParam>)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142defff0` · subobject +0x0 · 4 slots
 
@@ -5217,7 +5217,7 @@ RTTI `Delegate<bool __cdecl(class Scaleform::GFx::Value *, class ASData &, class
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(class Scaleform::GFx::Value *, class ASData &, class TPtr<struct TMarketBillDataParam>)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool __cdecl(class`<br>`Scaleform::GFx::Value *, class`<br>`ASData &, class TPtr<struct`<br>`TMarketBillDataParam>)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e400a0` · subobject +0x0 · 4 slots
 
@@ -5240,7 +5240,7 @@ RTTI `Delegate<bool __cdecl(class Scaleform::GFx::Value *, class ASData &, class
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(class Scaleform::GFx::Value *, class ASData &, class TPtr<struct TMarketBillDataParam>)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool __cdecl(class`<br>`Scaleform::GFx::Value *, class`<br>`ASData &, class TPtr<struct`<br>`TMarketBillDataParam>)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ea2438` · subobject +0x0 · 4 slots
 
@@ -5263,7 +5263,7 @@ RTTI `Delegate<bool __cdecl(class Scaleform::GFx::Value *, class ASData &, class
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(class Scaleform::GFx::Value *, class ASData &, class TPtr<struct TMarketBillDataParam>)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool __cdecl(class`<br>`Scaleform::GFx::Value *, class`<br>`ASData &, class TPtr<struct`<br>`TMarketBillDataParam>)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fbefe8` · subobject +0x0 · 4 slots
 
@@ -5286,7 +5286,7 @@ RTTI `Delegate<bool __cdecl(class Scaleform::GFx::Value *, class ASData &, class
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(class Scaleform::GFx::Value *, class ASData &, class TPtr<struct TMarketBillDataParam>)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool __cdecl(class`<br>`Scaleform::GFx::Value *, class`<br>`ASData &, class TPtr<struct`<br>`TMarketBillDataParam>)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ee8678` · subobject +0x0 · 4 slots
 
@@ -5309,7 +5309,7 @@ RTTI `Delegate<bool __cdecl(class Scaleform::GFx::Value *, class ASData &, class
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(class Scaleform::GFx::Value *, class ASData &, class TPtr<struct TMarketBillDataParam>)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool __cdecl(class`<br>`Scaleform::GFx::Value *, class`<br>`ASData &, class TPtr<struct`<br>`TMarketBillDataParam>)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fe5898` · subobject +0x0 · 4 slots
 
@@ -5332,7 +5332,7 @@ RTTI `Delegate<bool __cdecl(class Scaleform::GFx::Value *, class ASData &, class
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(class Scaleform::GFx::Value *, class ASData &, class TPtr<struct TMarketBillDataParam>)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool __cdecl(class`<br>`Scaleform::GFx::Value *, class`<br>`ASData &, class TPtr<struct`<br>`TMarketBillDataParam>)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e913e8` · subobject +0x0 · 4 slots
 
@@ -5372,7 +5372,7 @@ RTTI `Delegate<bool __cdecl(class TPtr<struct TMarketBillDataParam>)>::DelegateI
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(class TPtr<struct TMarketBillDataParam>)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool __cdecl(class TPtr<`<br>`struct TMarketBillDataParam>)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ee8600` · subobject +0x0 · 4 slots
 
@@ -5412,7 +5412,7 @@ RTTI `Delegate<bool __cdecl(class TPtr<struct TMarketBillDataParam>, class ATL::
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(class TPtr<struct TMarketBillDataParam>, class ATL::CAtlMap<enum ePayType, __int64, class ATL::CElementTraits<enum ePayType>, class ATL::CElementTraits<__int64>> const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool __cdecl(class TPtr<`<br>`struct TMarketBillDataParam>,`<br>`class ATL::CAtlMap<enum ePayType,`<br>`__int64, class ATL::`<br>`CElementTraits<enum ePayType>,`<br>`class ATL::CElementTraits<__int64>`<br>`> const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142df0090` · subobject +0x0 · 4 slots
 
@@ -5435,7 +5435,7 @@ RTTI `Delegate<bool __cdecl(class TPtr<struct TMarketBillDataParam>, class ATL::
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(class TPtr<struct TMarketBillDataParam>, class ATL::CAtlMap<enum ePayType, __int64, class ATL::CElementTraits<enum ePayType>, class ATL::CElementTraits<__int64>> const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool __cdecl(class TPtr<`<br>`struct TMarketBillDataParam>,`<br>`class ATL::CAtlMap<enum ePayType,`<br>`__int64, class ATL::`<br>`CElementTraits<enum ePayType>,`<br>`class ATL::CElementTraits<__int64>`<br>`> const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e40078` · subobject +0x0 · 4 slots
 
@@ -5458,7 +5458,7 @@ RTTI `Delegate<bool __cdecl(class TPtr<struct TMarketBillDataParam>, class ATL::
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(class TPtr<struct TMarketBillDataParam>, class ATL::CAtlMap<enum ePayType, __int64, class ATL::CElementTraits<enum ePayType>, class ATL::CElementTraits<__int64>> const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool __cdecl(class TPtr<`<br>`struct TMarketBillDataParam>,`<br>`class ATL::CAtlMap<enum ePayType,`<br>`__int64, class ATL::`<br>`CElementTraits<enum ePayType>,`<br>`class ATL::CElementTraits<__int64>`<br>`> const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ea2410` · subobject +0x0 · 4 slots
 
@@ -5481,7 +5481,7 @@ RTTI `Delegate<bool __cdecl(class TPtr<struct TMarketBillDataParam>, class ATL::
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(class TPtr<struct TMarketBillDataParam>, class ATL::CAtlMap<enum ePayType, __int64, class ATL::CElementTraits<enum ePayType>, class ATL::CElementTraits<__int64>> const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool __cdecl(class TPtr<`<br>`struct TMarketBillDataParam>,`<br>`class ATL::CAtlMap<enum ePayType,`<br>`__int64, class ATL::`<br>`CElementTraits<enum ePayType>,`<br>`class ATL::CElementTraits<__int64>`<br>`> const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fbefc0` · subobject +0x0 · 4 slots
 
@@ -5504,7 +5504,7 @@ RTTI `Delegate<bool __cdecl(class TPtr<struct TMarketBillDataParam>, class ATL::
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(class TPtr<struct TMarketBillDataParam>, class ATL::CAtlMap<enum ePayType, __int64, class ATL::CElementTraits<enum ePayType>, class ATL::CElementTraits<__int64>> const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool __cdecl(class TPtr<`<br>`struct TMarketBillDataParam>,`<br>`class ATL::CAtlMap<enum ePayType,`<br>`__int64, class ATL::`<br>`CElementTraits<enum ePayType>,`<br>`class ATL::CElementTraits<__int64>`<br>`> const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ee8628` · subobject +0x0 · 4 slots
 
@@ -5527,7 +5527,7 @@ RTTI `Delegate<bool __cdecl(class TPtr<struct TMarketBillDataParam>, class ATL::
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(class TPtr<struct TMarketBillDataParam>, class ATL::CAtlMap<enum ePayType, __int64, class ATL::CElementTraits<enum ePayType>, class ATL::CElementTraits<__int64>> const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool __cdecl(class TPtr<`<br>`struct TMarketBillDataParam>,`<br>`class ATL::CAtlMap<enum ePayType,`<br>`__int64, class ATL::`<br>`CElementTraits<enum ePayType>,`<br>`class ATL::CElementTraits<__int64>`<br>`> const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fe58c0` · subobject +0x0 · 4 slots
 
@@ -5550,7 +5550,7 @@ RTTI `Delegate<bool __cdecl(class TPtr<struct TMarketBillDataParam>, class ATL::
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(class TPtr<struct TMarketBillDataParam>, class ATL::CAtlMap<enum ePayType, __int64, class ATL::CElementTraits<enum ePayType>, class ATL::CElementTraits<__int64>> const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool __cdecl(class TPtr<`<br>`struct TMarketBillDataParam>,`<br>`class ATL::CAtlMap<enum ePayType,`<br>`__int64, class ATL::`<br>`CElementTraits<enum ePayType>,`<br>`class ATL::CElementTraits<__int64>`<br>`> const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e913c0` · subobject +0x0 · 4 slots
 
@@ -5590,7 +5590,7 @@ RTTI `Delegate<bool __cdecl(class TPtr<struct TMarketBillDataParam>, class ATL::
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(class TPtr<struct TMarketBillDataParam>, class ATL::CAtlMap<enum ePayType, __int64, class ATL::CElementTraits<enum ePayType>, class ATL::CElementTraits<__int64>> const &, class ATL::CStringT<wchar_t, class StrTraitMFC_DLL<wchar_t, class ATL::ChTraitsCRT<wchar_t>>> const &, class ATL::CStringT<wchar_t, class StrTraitMFC_DLL<wchar_t, class ATL::ChTraitsCRT<wchar_t>>> const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool __cdecl(class TPtr<`<br>`struct TMarketBillDataParam>,`<br>`class ATL::CAtlMap<enum ePayType,`<br>`__int64, class ATL::`<br>`CElementTraits<enum ePayType>,`<br>`class ATL::CElementTraits<__int64>`<br>`> const &, class ATL::CStringT<`<br>`wchar_t, class StrTraitMFC_DLL<`<br>`wchar_t, class ATL::ChTraitsCRT<`<br>`wchar_t>>> const &, class ATL::`<br>`CStringT<wchar_t, class`<br>`StrTraitMFC_DLL<wchar_t, class`<br>`ATL::ChTraitsCRT<wchar_t>>> const`<br>`&)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142df0040` · subobject +0x0 · 4 slots
 
@@ -5613,7 +5613,7 @@ RTTI `Delegate<bool __cdecl(class TPtr<struct TMarketBillDataParam>, class ATL::
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(class TPtr<struct TMarketBillDataParam>, class ATL::CAtlMap<enum ePayType, __int64, class ATL::CElementTraits<enum ePayType>, class ATL::CElementTraits<__int64>> const &, class ATL::CStringT<wchar_t, class StrTraitMFC_DLL<wchar_t, class ATL::ChTraitsCRT<wchar_t>>> const &, class ATL::CStringT<wchar_t, class StrTraitMFC_DLL<wchar_t, class ATL::ChTraitsCRT<wchar_t>>> const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool __cdecl(class TPtr<`<br>`struct TMarketBillDataParam>,`<br>`class ATL::CAtlMap<enum ePayType,`<br>`__int64, class ATL::`<br>`CElementTraits<enum ePayType>,`<br>`class ATL::CElementTraits<__int64>`<br>`> const &, class ATL::CStringT<`<br>`wchar_t, class StrTraitMFC_DLL<`<br>`wchar_t, class ATL::ChTraitsCRT<`<br>`wchar_t>>> const &, class ATL::`<br>`CStringT<wchar_t, class`<br>`StrTraitMFC_DLL<wchar_t, class`<br>`ATL::ChTraitsCRT<wchar_t>>> const`<br>`&)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ea2460` · subobject +0x0 · 4 slots
 
@@ -5636,7 +5636,7 @@ RTTI `Delegate<bool __cdecl(class TPtr<struct TMarketBillDataParam>, class ATL::
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(class TPtr<struct TMarketBillDataParam>, class ATL::CAtlMap<enum ePayType, __int64, class ATL::CElementTraits<enum ePayType>, class ATL::CElementTraits<__int64>> const &, class ATL::CStringT<wchar_t, class StrTraitMFC_DLL<wchar_t, class ATL::ChTraitsCRT<wchar_t>>> const &, class ATL::CStringT<wchar_t, class StrTraitMFC_DLL<wchar_t, class ATL::ChTraitsCRT<wchar_t>>> const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool __cdecl(class TPtr<`<br>`struct TMarketBillDataParam>,`<br>`class ATL::CAtlMap<enum ePayType,`<br>`__int64, class ATL::`<br>`CElementTraits<enum ePayType>,`<br>`class ATL::CElementTraits<__int64>`<br>`> const &, class ATL::CStringT<`<br>`wchar_t, class StrTraitMFC_DLL<`<br>`wchar_t, class ATL::ChTraitsCRT<`<br>`wchar_t>>> const &, class ATL::`<br>`CStringT<wchar_t, class`<br>`StrTraitMFC_DLL<wchar_t, class`<br>`ATL::ChTraitsCRT<wchar_t>>> const`<br>`&)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ee8650` · subobject +0x0 · 4 slots
 
@@ -5659,7 +5659,7 @@ RTTI `Delegate<bool __cdecl(class TPtr<struct TMarketBillDataParam>, class ATL::
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(class TPtr<struct TMarketBillDataParam>, class ATL::CAtlMap<enum ePayType, __int64, class ATL::CElementTraits<enum ePayType>, class ATL::CElementTraits<__int64>> const &, class ATL::CStringT<wchar_t, class StrTraitMFC_DLL<wchar_t, class ATL::ChTraitsCRT<wchar_t>>> const &, class ATL::CStringT<wchar_t, class StrTraitMFC_DLL<wchar_t, class ATL::ChTraitsCRT<wchar_t>>> const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool __cdecl(class TPtr<`<br>`struct TMarketBillDataParam>,`<br>`class ATL::CAtlMap<enum ePayType,`<br>`__int64, class ATL::`<br>`CElementTraits<enum ePayType>,`<br>`class ATL::CElementTraits<__int64>`<br>`> const &, class ATL::CStringT<`<br>`wchar_t, class StrTraitMFC_DLL<`<br>`wchar_t, class ATL::ChTraitsCRT<`<br>`wchar_t>>> const &, class ATL::`<br>`CStringT<wchar_t, class`<br>`StrTraitMFC_DLL<wchar_t, class`<br>`ATL::ChTraitsCRT<wchar_t>>> const`<br>`&)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142fe58e8` · subobject +0x0 · 4 slots
 
@@ -5699,7 +5699,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<bool 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142de1f70` · subobject +0x0 · 4 slots
 
@@ -5722,7 +5722,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e712c8` · subobject +0x0 · 4 slots
 
@@ -5745,7 +5745,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e71278` · subobject +0x0 · 4 slots
 
@@ -5768,7 +5768,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e72be8` · subobject +0x0 · 4 slots
 
@@ -5791,7 +5791,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e72b70` · subobject +0x0 · 4 slots
 
@@ -5814,7 +5814,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142dd89a0` · subobject +0x0 · 4 slots
 
@@ -5837,7 +5837,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ddad38` · subobject +0x0 · 4 slots
 
@@ -5860,7 +5860,7 @@ RTTI `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImpl<struc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<bool __cdecl(int, class CMsgBoxData const &)>::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<bool __cdecl(int, class`<br>`CMsgBoxData const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ec8908` · subobject +0x0 · 4 slots
 

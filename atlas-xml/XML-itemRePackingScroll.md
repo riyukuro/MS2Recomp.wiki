@@ -29,6 +29,6 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 | `id` | `int` | `m_nId` |  |  | `Load` 0x14061d130 | 103 |
 | `minLv` | `unsigned short` | `m_nMinLv` |  |  | `Load` 0x14061d130 | 104 |
 | `maxLv` | `unsigned short` | `m_nMaxLv` |  |  | `Load` 0x14061d130 | 105 |
-| `rank` | `ATL::CAtlArray<unsigned int>` | `m_arrRank` |  |  | `Load` 0x14061d130 | 106 |
-| `slot` | `ATL::CAtlArray<unsigned int>` | `m_arrSlot` |  |  | `Load` 0x14061d130 | 107 |
+| `rank` | `ATL::CAtlArray<unsigned`<br>`int>` | `m_arrRank` |  |  | `Load` 0x14061d130 | 106 |
+| `slot` | `ATL::CAtlArray<unsigned`<br>`int>` | `m_arrSlot` |  |  | `Load` 0x14061d130 | 107 |
 | `petType` | `int` | `nPetType` |  |  | `Load` 0x14061d130 | 109 |

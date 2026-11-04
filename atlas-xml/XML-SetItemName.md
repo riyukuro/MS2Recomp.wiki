@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `SetItemName.xml` |
 | Source unit | `src/ms2/client/ms2/stringtable.cpp` |
-| Loader | `Load` (0x141810f70) in `src/ms2/client/ms2/stringtable.cpp`; `GetSetItemName` (0x1418128c0) in `src/ms2/client/ms2/stringtable.cpp` |
+| Loader | `Load` (0x141810f70) in `src/ms2/client/ms2/stringtable.cpp`; `GetSetItemName`<br>(0x1418128c0) in `src/ms2/client/ms2/stringtable.cpp` |
 | Category | client |
 | Attributes | 16 (0 partial) |
 

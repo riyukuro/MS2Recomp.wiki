@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `itemOptionVariation.xml` |
 | Source unit | `src/ms2/commonfiles/itemoptiondata_3.cpp` |
-| Loader | `LoadItemOptionVariation` (0x1405f8780) in `src/ms2/commonfiles/itemoptiondata_3.cpp` |
+| Loader | `LoadItemOptionVariation` (0x1405f8780) in `src/ms2/commonfiles/`<br>`itemoptiondata_3.cpp` |
 | Category | common |
 | Attributes | 5 (0 partial) |
 

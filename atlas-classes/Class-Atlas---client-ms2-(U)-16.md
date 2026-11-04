@@ -59,7 +59,7 @@ flags: placeholder-name, unit-local-view
 | +0x00 | `CString` | `m_strName` |  |
 | +0x08 | `int` | `m_nType` |  |
 | +0x0c | `int` | `m_nPad0c` |  |
-| +0x10 | `void*` | `m_unk[12]` | node (assigned by SmartPointer<NiAVObject>::operator=, 0x1409fabf0) .. +0x68; 0x70 bytes (NoticeMess |
+| +0x10 | `void*` | `m_unk[12]` | node (assigned by SmartPointer<NiAVObject>::operator=,<br>0x1409fabf0) .. +0x68; 0x70 bytes (NoticeMess |
 
 ## Unk_LightColor
 
@@ -96,7 +96,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 |---|---|---|---|
 | - | `char` | `m_pad_00[0x10]` |  |
 | +0x10 | `void*` | `m_hNode` | handle of the owner's scene node |
-| +0x18 | `const NiTransform*` | `m_pPreData` | transform before the animation (usePreDataTransform) |
+| +0x18 | `const NiTransform*` | `m_pPreData` | transform before the animation<br>(usePreDataTransform) |
 
 ## Unk_LightUpdateBits
 
@@ -627,7 +627,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 |---|---|---|---|---|
 | 0 | own | `vfunc_0` | - | `virtual void vfunc_0()` |
 | 1 | own | `vfunc_1` | - | `virtual void vfunc_1()` |
-| 2 | own | `vfunc_2` | `0x140ada910` | `virtual void vfunc_2(NiPoint3 ptPos, const NiMatrix3& kRot, float fScale)` |
+| 2 | own | `vfunc_2` | `0x140ada910` | `virtual void vfunc_2(NiPoint3 ptPos, const`<br>`NiMatrix3& kRot, float fScale)` |
 
 ## Unk_MagicConfig
 
@@ -696,7 +696,7 @@ flags: placeholder-name, unit-local-view, size-unknown
 | 2 | own | `vf2` | - | `virtual void vf2()` |
 | 3 | own | `vf3` | - | `virtual void vf3()` |
 | 4 | own | `vf4` | - | `virtual void vf4()` |
-| 5 | own | `vf5_GetProperty` | - | `virtual bool vf5_GetProperty(int nProp, unsigned long long* pOut)` |
+| 5 | own | `vf5_GetProperty` | - | `virtual bool vf5_GetProperty(int nProp,`<br>`unsigned long long* pOut)` |
 | 6 | own | `vf6` | - | `virtual void vf6()` |
 | 7 | own | `vf7_GetClassId` | - | `virtual int vf7_GetClassId()` |
 | 8 | own | `vf8` | - | `virtual void vf8()` |
@@ -718,18 +718,18 @@ flags: placeholder-name, unit-local-view, size-unknown
 | 24 | own | `vf24` | - | `virtual void vf24()` |
 | 25 | own | `vf25_IsDead` | - | `virtual int vf25_IsDead()` |
 | 26 | own | `vf26` | - | `virtual void vf26()` |
-| 27 | own | `vf27_CollectPartsA` | - | `virtual void vf27_CollectPartsA(ATL::CAtlArray<MS2Ptr<CBoxCollision> >* pOut)` |
-| 28 | own | `vf28_CollectPartsB` | - | `virtual void vf28_CollectPartsB(ATL::CAtlArray<MS2Ptr<CBoxCollision> >* pOut)` |
+| 27 | own | `vf27_CollectPartsA` | - | `virtual void vf27_CollectPartsA(ATL::`<br>`CAtlArray<MS2Ptr<CBoxCollision> >* pOut)` |
+| 28 | own | `vf28_CollectPartsB` | - | `virtual void vf28_CollectPartsB(ATL::`<br>`CAtlArray<MS2Ptr<CBoxCollision> >* pOut)` |
 | 29 | own | `vf29` | - | `virtual void vf29()` |
 | 30 | own | `vf30` | - | `virtual void vf30()` |
 | 31 | own | `vf31` | - | `virtual void vf31()` |
 | 32 | own | `vf32` | - | `virtual void vf32()` |
-| 33 | own | `vf33_Hit` | - | `virtual void vf33_Hit(Unk_MagicTag* pTag, Vector3 ptAt)` |
+| 33 | own | `vf33_Hit` | - | `virtual void vf33_Hit(Unk_MagicTag* pTag,`<br>`Vector3 ptAt)` |
 | 34 | own | `vf34_Cast` | - | `virtual void vf34_Cast(Unk_MagicTag* pTag)` |
 | 35 | own | `vf35_End` | - | `virtual void vf35_End(Unk_MagicTag* pTag)` |
-| 36 | own | `vf36_GetNodePosition` | - | `virtual void vf36_GetNodePosition(CString strNode, Vector3* pOut)` |
+| 36 | own | `vf36_GetNodePosition` | - | `virtual void vf36_GetNodePosition(CString`<br>`strNode, Vector3* pOut)` |
 | 37 | own | `vf37_GetExtent` | - | `virtual Vector3 vf37_GetExtent()` |
-| 38 | own | `vf38_Trace` | - | `virtual Vector3 vf38_Trace(Vector3 ptFrom, Vector3 ptTo, float fRange)` |
+| 38 | own | `vf38_Trace` | - | `virtual Vector3 vf38_Trace(Vector3 ptFrom,`<br>`Vector3 ptTo, float fRange)` |
 | 39 | own | `vf39` | - | `virtual void vf39()` |
 | 40 | own | `vf40` | - | `virtual void vf40()` |
 | 41 | own | `vf41` | - | `virtual void vf41()` |
@@ -913,7 +913,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 | +0x10c | `int` | `m_n10c` |  |
 | +0x110 | `int` | `m_n110` | hit count limit |
 | - | `char` | `m_pad114[8]` |  |
-| +0x11c | `int` | `m_n11c` | beam mode (0: from the caster, 1: chained, 2: along the aim) |
+| +0x11c | `int` | `m_n11c` | beam mode (0: from the caster, 1: chained, 2:<br>along the aim) |
 | +0x120 | `int` | `m_n120` |  |
 | +0x124 | `Vector3` | `m_ptBox` | box collision size |
 | +0x130 | `Vector3` | `m_ptBoxSize` | box collision extent (y, z) |
@@ -1144,11 +1144,11 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `vfunc_0` | - | `virtual void vfunc_0(CItemCustomizeController* pController, int nValue)` |
-| 1 | own | `vfunc_1` | - | `virtual void vfunc_1(CItemCustomizeController* pController)` |
-| 2 | own | `vfunc_2` | - | `virtual void vfunc_2(CItemCustomizeController* pController, float fValue, int nIndex)` |
-| 3 | own | `vfunc_3` | - | `virtual void vfunc_3(CItemCustomizeController* pController, float fDegrees)` |
-| 4 | own | `vfunc_4` | - | `virtual void vfunc_4(CItemCustomizeController* pController, const NiPoint3& kPos)` |
+| 0 | own | `vfunc_0` | - | `virtual void vfunc_0(CItemCustomizeController*`<br>`pController, int nValue)` |
+| 1 | own | `vfunc_1` | - | `virtual void vfunc_1(CItemCustomizeController*`<br>`pController)` |
+| 2 | own | `vfunc_2` | - | `virtual void vfunc_2(CItemCustomizeController*`<br>`pController, float fValue, int nIndex)` |
+| 3 | own | `vfunc_3` | - | `virtual void vfunc_3(CItemCustomizeController*`<br>`pController, float fDegrees)` |
+| 4 | own | `vfunc_4` | - | `virtual void vfunc_4(CItemCustomizeController*`<br>`pController, const NiPoint3& kPos)` |
 
 ## Unk_MakeupPlayer
 
@@ -2108,7 +2108,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 | - | `char` | `m_pad_120[0x1c4 - 0x120]` |  |
 | +0x1c4 | `int` | `m_n1c4` | the seller notice days (7) |
 | - | `int` | `m_pad_1c8[2]` |  |
-| +0x1d0 | `ATL::CAtlArray<MS2Ptr<CMeratMarketBasket> >` | `m_basket` |  |
+| +0x1d0 | `ATL::CAtlArray<MS2Ptr<`<br>`CMeratMarketBasket> >` | `m_basket` |  |
 | - | `char` | `m_pad_1f0[0x228 - 0x1f0]` |  |
 | +0x228 | `Unk_MmProductArray` | `m_premium` |  |
 | +0x248 | `Unk_MmProductArray` | `m_second` |  |
@@ -2140,7 +2140,7 @@ flags: placeholder-name, unit-local-view, offsets-incomplete
 | - | `char` | `m_pad_00[0x18]` |  |
 | +0x18 | `int` | `m_nSn` |  |
 | - | `char` | `m_pad_1c[0x0c]` |  |
-| +0x28 | `int` | `m_nType` | 3 limited, 6 home timed, 7 random payback, 8 random coupon |
+| +0x28 | `int` | `m_nType` | 3 limited, 6 home timed, 7 random payback, 8<br>random coupon |
 | - | `char` | `m_pad_2c[0x10]` |  |
 | +0x3c | `int` | `m_nSaleTag` | (2 special, 4 sale) |
 | - | `char` | `m_pad_40[0x20]` |  |
@@ -3267,7 +3267,7 @@ flags: placeholder-name
 | 9 | own | `vfunc_9` | - | `virtual void vfunc_9()` |
 | 10 | own | `vfunc_10` | - | `virtual void vfunc_10()` |
 | 11 | own | `vfunc_11` | - | `virtual void vfunc_11()` |
-| 12 | own | `vfunc_12` | - | `virtual void vfunc_12(const ATL::CAtlArray<NiNode*>& arr, NiNodePtr spRoot)` |
+| 12 | own | `vfunc_12` | - | `virtual void vfunc_12(const ATL::CAtlArray<NiNode*>&`<br>`arr, NiNodePtr spRoot)` |
 
 ## Unk_MomPlayer
 
@@ -3328,7 +3328,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 |---|---|---|---|---|
 | 0 | own | `vfunc_0` | - | `virtual void vfunc_0()` |
 | 1 | own | `vfunc_1` | - | `virtual void vfunc_1()` |
-| 2 | own | `vfunc_2` | - | `virtual void vfunc_2(CItemCustomizeController* pController, float fValue, int nIndex)` |
+| 2 | own | `vfunc_2` | - | `virtual void vfunc_2(CItemCustomizeController*`<br>`pController, float fValue, int nIndex)` |
 
 ## Unk_MotionData
 
@@ -3407,7 +3407,7 @@ flags: placeholder-name, assumed-names, unit-local-view, size-unknown, no-fields
 | 10 | own | `vfunc_10` | - | `virtual void vfunc_10()` |
 | 11 | own | `vfunc_11` | - | `virtual void vfunc_11()` |
 | 12 | own | `vfunc_12` | - | `virtual void vfunc_12()` |
-| 13 | own | `vfunc_13` | - | `virtual void vfunc_13(UINT, int, int, unsigned, unsigned, int)` |
+| 13 | own | `vfunc_13` | - | `virtual void vfunc_13(UINT, int, int, unsigned,`<br>`unsigned, int)` |
 
 ## Unk_MpAchieve
 
@@ -3891,7 +3891,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | - | `char` | `m_pad_00[0x38]` |  |
-| +0x38 | `int` | `m_nNewTabMode` | why the new tab dialog opened (1 menu, 2 button) |
+| +0x38 | `int` | `m_nNewTabMode` | why the new tab dialog opened (1 menu, 2<br>button) |
 | +0x40 | `UIMessenger*` | `m_pNewTabWindow` | the window asking for a new tab |
 | +0x48 | `UIMessengerBrowser*` | `m_pBrowser` |  |
 
@@ -4460,8 +4460,8 @@ flags: placeholder-name, unit-local-view, offsets-incomplete
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| - | `__int64` | `account` | 16-byte machine id (exe copies it with a 0x10 rep movsb, and the frame carries a GS cookie) |
-| - | `unsigned char` | `machineId[16]` | 16-byte machine id (exe copies it with a 0x10 rep movsb, and the frame carries a GS cookie) |
+| - | `__int64` | `account` | 16-byte machine id (exe copies it with a 0x10 rep<br>movsb, and the frame carries a GS cookie) |
+| - | `unsigned char` | `machineId[16]` | 16-byte machine id (exe copies it with a 0x10 rep<br>movsb, and the frame carries a GS cookie) |
 
 ## Unk_NetworkCallbacks
 
@@ -4833,7 +4833,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 | - | `char` | `m_pad_28[8]` |  |
 | +0x30 | `bool` | `m_bNoCull` |  |
 | - | `char` | `m_pad_31` |  |
-| +0x32 | `bool` | `m_bTagLod` | tag the loaded model with the Eff_LOD extra data |
+| +0x32 | `bool` | `m_bTagLod` | tag the loaded model with the Eff_LOD extra<br>data |
 
 ## Unk_NifTexKey
 
@@ -4874,7 +4874,7 @@ flags: placeholder-name, unit-local-view, offsets-incomplete
 | - | `char` | `pad0[0x238]` |  |
 | +0x238 | `NiSearchPath*` | `m_pkSearchPath` |  |
 | - | `char` | `pad240[0x280 - 0x240]` |  |
-| +0x280 | `NiTLargeArray<NiObjectPtr, NiTNewInterface<NiObjectPtr> >` | `m_kTopObjects` |  |
+| +0x280 | `NiTLargeArray<NiObjectPtr, NiTNewInterface<`<br>`NiObjectPtr> >` | `m_kTopObjects` |  |
 
 ## Unk_NodeQueue
 
@@ -5246,7 +5246,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 20 | own | `MS2_NU_SLOTS` | - | `#define MS2_NU_SLOTS(a, b, c, d, e) virtual void vfunc_##a(); virtual void vfunc_##b(); virtual void vfunc_##c(); \ virtual void vfunc_##d(); virtual void vfunc_##e(); MS2_NU_SLOTS` |
+| 20 | own | `MS2_NU_SLOTS` | - | `#define MS2_NU_SLOTS(a, b, c, d, e) virtual void`<br>`vfunc_##a(); virtual void vfunc_##b(); virtual void`<br>`vfunc_##c(); \ virtual void vfunc_##d(); virtual`<br>`void vfunc_##e(); MS2_NU_SLOTS` |
 | 21 | own | `vfunc_21` | - | `virtual void vfunc_21()` |
 | 22 | own | `vfunc_22` | - | `virtual void vfunc_22(Vector3 kPos)` |
 
@@ -5373,7 +5373,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 22 | own | `NX_V` | - | `#define NX_V(n) virtual void vfunc_##n(); NX_V(0) NX_V(1) NX_V(2) NX_V(3) NX_V(4) NX_V(5) NX_V(6) NX_V(7) NX_V(8) NX_V(9) NX_V(10) NX_V(11) NX_V(12) NX_V(13) NX_V(14) NX_V(15) NX_V` |
+| 22 | own | `NX_V` | - | `#define NX_V(n) virtual void vfunc_##n(); NX_V(0) NX_V(`<br>`1) NX_V(2) NX_V(3) NX_V(4) NX_V(5) NX_V(6) NX_V(7) NX_V(`<br>`8) NX_V(9) NX_V(10) NX_V(11) NX_V(12) NX_V(13) NX_V(14)`<br>`NX_V(15) NX_V` |
 
 ## Unk_NxString
 
@@ -5451,7 +5451,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 77 | own | `OP_V` | - | `#define OP_V(n) virtual void vfunc_##n(); OP_V(0) OP_V(1) OP_V(2) OP_V(3) OP_V(4) OP_V(5) OP_V(6) OP_V(7) OP_V(8) OP_V(9) OP_V(10) OP_V(11) OP_V(12) OP_V(13) OP_V(14) OP_V(15) OP_V` |
+| 77 | own | `OP_V` | - | `#define OP_V(n) virtual void vfunc_##n(); OP_V(0) OP_V(`<br>`1) OP_V(2) OP_V(3) OP_V(4) OP_V(5) OP_V(6) OP_V(7) OP_V(`<br>`8) OP_V(9) OP_V(10) OP_V(11) OP_V(12) OP_V(13) OP_V(14)`<br>`OP_V(15) OP_V` |
 
 ## Unk_OptionProfile
 
@@ -5783,7 +5783,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 25 | own | `vfunc_25` | - | `virtual void vfunc_25()` |
 | 26 | own | `vfunc_26` | - | `virtual void vfunc_26()` |
 | 27 | own | `vfunc_27` | - | `virtual void vfunc_27()` |
-| 28 | own | `vfunc_28` | - | `virtual void vfunc_28(void*, TPtr<Unk_UISwfEntity_25>, void*, void*)` |
+| 28 | own | `vfunc_28` | - | `virtual void vfunc_28(void*, TPtr<Unk_UISwfEntity_25>,`<br>`void*, void*)` |
 
 ## Unk_PcBangTimer
 
@@ -5968,12 +5968,12 @@ flags: placeholder-name, unit-local-view, offsets-incomplete
 | - | `char` | `m_pad_90[0x94 - 0x90]` |  |
 | +0x94 | `unsigned int` | `m_n94` | (packet 0x75) |
 | - | `char` | `m_pad_98[0xa0 - 0x98]` |  |
-| +0xa0 | `int` | `m_nA0` | nonzero: the cast is finished (no new projectiles) |
+| +0xa0 | `int` | `m_nA0` | nonzero: the cast is<br>finished (no new<br>projectiles) |
 | - | `char` | `m_pad_a4[0xb0 - 0xa4]` |  |
-| +0xb0 | `int` | `m_nExtra` | option 0xae: the extra id of the cast |
+| +0xb0 | `int` | `m_nExtra` | option 0xae: the extra id of<br>the cast |
 | +0xb8 | `CString` | `m_strExtra` | option 0xae: its name |
 | - | `char` | `m_pad_c0[0x108 - 0xc0]` |  |
-| +0x108 | `ATL::CAtlList<Unk_SocketPtr<CMagicModel> >` | `m_listModels` | the projectiles started by this cast |
+| +0x108 | `ATL::CAtlList<Unk_SocketPtr<`<br>`CMagicModel> >` | `m_listModels` | the projectiles started by<br>this cast |
 
 *Other unit-local views:* `src/ms2/client/ms2/actionkeyobject.cpp:216`, `src/ms2/client/ms2/mypc.cpp:198`, `src/ms2/client/ms2/pcbase.cpp:143`, `src/ms2/client/ms2/ridee.cpp:150`, `src/ms2/client/ms2/skillslot.cpp:1682`, `src/ms2/client/ms2/statefall.cpp:72`, `src/ms2/client/ms2/statemanager.cpp:160`, `src/ms2/client/ms2/stateskill.cpp:97`, `src/ms2/client/ms2/stateusefurnituredata.cpp:52`, `src/ms2/client/ms2/ugcmanager_4.cpp:303`
 
@@ -6142,7 +6142,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 | +0x34 | `bool` | `m_b34` | keeps the running skill's aim |
 | - | `char` | `m_pad_35[0x74 - 0x35]` |  |
 | +0x74 | `int` | `m_n74` | nonzero: vfunc_101 auto-targets the cast |
-| +0x78 | `int` | `m_n78` | the target pick (0/3 cone by angle, 1/2 by distance) |
+| +0x78 | `int` | `m_n78` | the target pick (0/3 cone by angle, 1/2 by<br>distance) |
 | - | `char` | `m_pad_7c[0x88 - 0x7c]` |  |
 | +0x88 | `int` | `m_n88` | the aim mode (0, or 2 with option 0xca) |
 | - | `char` | `m_pad_8c[0x160 - 0x8c]` |  |
@@ -6326,7 +6326,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 28 | own | `PCI_V` | - | `#define PCI_V(n) virtual void vfunc_##n(); PCI_V(0) PCI_V(1) PCI_V(2) PCI_V(3) PCI_V(4) PCI_V(5) PCI_V(6) PCI_V(7) PCI_V(8) PCI_V(9) PCI_V(10) PCI_V(11) PCI_V(12) PCI_V(13) PCI_V(1` |
+| 28 | own | `PCI_V` | - | `#define PCI_V(n) virtual void vfunc_##n(); PCI_V(0)`<br>`PCI_V(1) PCI_V(2) PCI_V(3) PCI_V(4) PCI_V(5) PCI_V(6)`<br>`PCI_V(7) PCI_V(8) PCI_V(9) PCI_V(10) PCI_V(11) PCI_V(12)`<br>`PCI_V(13) PCI_V(1` |
 
 ## Unk_PciComboSlots
 
@@ -6336,7 +6336,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 24 | own | `PCI_V` | - | `#define PCI_V(n) virtual void vfunc_##n(); PCI_V(0) PCI_V(1) PCI_V(2) PCI_V(3) PCI_V(4) PCI_V(5) PCI_V(6) PCI_V(7) PCI_V(8) PCI_V(9) PCI_V(10) PCI_V(11) PCI_V(12) PCI_V(13) PCI_V(1` |
+| 24 | own | `PCI_V` | - | `#define PCI_V(n) virtual void vfunc_##n(); PCI_V(0)`<br>`PCI_V(1) PCI_V(2) PCI_V(3) PCI_V(4) PCI_V(5) PCI_V(6)`<br>`PCI_V(7) PCI_V(8) PCI_V(9) PCI_V(10) PCI_V(11) PCI_V(12)`<br>`PCI_V(13) PCI_V(1` |
 
 ## Unk_PciComp
 
@@ -6353,7 +6353,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | - | `char` | `m_pad_0[0x9298]` |  |
-| +0x9298 | `Unk_PciCfgU16` | `m_9298` | the adventure level of the reason text |
+| +0x9298 | `Unk_PciCfgU16` | `m_9298` | the adventure level of the reason<br>text |
 | - | `char` | `m_pad_9299[0xae10 - 0x9299]` |  |
 | +0xae10 | `Unk_PciCfgFloat` | `m_ae10` | the doubled ring divisor |
 
@@ -6671,7 +6671,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 25 | own | `vfunc_25` | - | `virtual void vfunc_25()` |
 | 26 | own | `vfunc_26` | - | `virtual void vfunc_26()` |
 | 27 | own | `vfunc_27` | - | `virtual void vfunc_27()` |
-| 28 | own | `vfunc_28` | - | `virtual void vfunc_28(void*, TPtr<Unk_UISwfEntity_25>, void*, void*)` |
+| 28 | own | `vfunc_28` | - | `virtual void vfunc_28(void*, TPtr<Unk_UISwfEntity_25>,`<br>`void*, void*)` |
 
 ## Unk_PetBoxButton
 
@@ -6832,7 +6832,7 @@ flags: placeholder-name, unit-local-view, offsets-incomplete
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 24 | own | `PB_V` | - | `#define PB_V(n) virtual void vfunc_##n(); PB_V(16) PB_V(17) PB_V(18) PB_V(19) PB_V(20) PB_V(21) PB_V(22) PB_V(23) #undef PB_V virtual void vfunc_24(bool bShow)` |
+| 24 | own | `PB_V` | - | `#define PB_V(n) virtual void vfunc_##n(); PB_V(16) PB_V(`<br>`17) PB_V(18) PB_V(19) PB_V(20) PB_V(21) PB_V(22) PB_V(`<br>`23) #undef PB_V virtual void vfunc_24(bool bShow)` |
 
 ## Unk_PetItemInfo
 
@@ -6852,7 +6852,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 77 | own | `PP_V` | - | `#define PP_V(n) virtual void vfunc_##n(); PP_V(0) PP_V(1) PP_V(2) PP_V(3) PP_V(4) PP_V(5) PP_V(6) PP_V(7) PP_V(8) PP_V(9) PP_V(10) PP_V(11) PP_V(12) PP_V(13) PP_V(14) PP_V(15) PP_V` |
+| 77 | own | `PP_V` | - | `#define PP_V(n) virtual void vfunc_##n(); PP_V(0) PP_V(`<br>`1) PP_V(2) PP_V(3) PP_V(4) PP_V(5) PP_V(6) PP_V(7) PP_V(`<br>`8) PP_V(9) PP_V(10) PP_V(11) PP_V(12) PP_V(13) PP_V(14)`<br>`PP_V(15) PP_V` |
 
 *Other unit-local views:* `src/ms2/client/ms2/tabcontentspetevolution.cpp:110`, `src/ms2/client/ms2/tabcontentspetinfo.cpp:158`, `src/ms2/client/ms2/tabcontentspetremakeoption.cpp:128`
 
@@ -6864,7 +6864,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 28 | own | `NV` | - | `#define NV(n) virtual void vfunc_##n(); NV(0) NV(1) NV(2) NV(3) NV(4) NV(5) NV(6) NV(7) NV(8) NV(9) NV(10) NV(11) NV(12) NV(13) NV(14) NV(15) NV(16) NV(17) NV(18) NV(19) NV(20) NV(` |
+| 28 | own | `NV` | - | `#define NV(n) virtual void vfunc_##n(); NV(0) NV(1) NV(`<br>`2) NV(3) NV(4) NV(5) NV(6) NV(7) NV(8) NV(9) NV(10) NV(`<br>`11) NV(12) NV(13) NV(14) NV(15) NV(16) NV(17) NV(18) NV(`<br>`19) NV(20) NV(` |
 
 ## Unk_PetRecipe
 

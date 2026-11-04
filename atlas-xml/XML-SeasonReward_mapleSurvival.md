@@ -20,12 +20,12 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `rewardID` | `int` | `m_nRewardID` |  |  | `ReadRewards` 0x140793990 | 705 |
-| `rankType` | `int` | `m_nRankType` |  |  | `ReadRewards` 0x140793990 | 706 |
-| `rewardType` | `int` | `m_nRewardType` |  |  | `ReadRewards` 0x140793990 | 707 |
-| `value` | `int` | `m_nValue` |  |  | `ReadRewards` 0x140793990 | 708 |
-| `startdate` | `CMsTime` | `m_startDate` |  |  | `ReadRewards` 0x140793990 | 709 |
-| `systemMailSender` | `CStringW` | `m_strMailSender` |  |  | `ReadRewards` 0x140793990 | 710 |
-| `systemMailSubject` | `CStringW` | `m_strMailSubject` |  |  | `ReadRewards` 0x140793990 | 711 |
-| `systemMailContent` | `CStringW` | `m_strMailContent` |  |  | `ReadRewards` 0x140793990 | 712 |
-| `rewardMeso` | `__int64` | `m_nRewardMeso` |  |  | `ReadRewards` 0x140793990 | 713 |
+| `rewardID` | `int` | `m_nRewardID` |  |  | `ReadRewards`<br>0x140793990 | 705 |
+| `rankType` | `int` | `m_nRankType` |  |  | `ReadRewards`<br>0x140793990 | 706 |
+| `rewardType` | `int` | `m_nRewardType` |  |  | `ReadRewards`<br>0x140793990 | 707 |
+| `value` | `int` | `m_nValue` |  |  | `ReadRewards`<br>0x140793990 | 708 |
+| `startdate` | `CMsTime` | `m_startDate` |  |  | `ReadRewards`<br>0x140793990 | 709 |
+| `systemMailSender` | `CStringW` | `m_strMailSender` |  |  | `ReadRewards`<br>0x140793990 | 710 |
+| `systemMailSubject` | `CStringW` | `m_strMailSubject` |  |  | `ReadRewards`<br>0x140793990 | 711 |
+| `systemMailContent` | `CStringW` | `m_strMailContent` |  |  | `ReadRewards`<br>0x140793990 | 712 |
+| `rewardMeso` | `__int64` | `m_nRewardMeso` |  |  | `ReadRewards`<br>0x140793990 | 713 |

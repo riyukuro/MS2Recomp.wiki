@@ -255,8 +255,8 @@ flags: placeholder-name, unit-local-view, offsets-incomplete
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| - | `efd::SmartPointer<NiTexturingProperty>` | `m_spTexturing` | +0 |
-| - | `efd::map<NiMesh*, Unk_UVRect>` | `m_kPlacement` | +8; keyed by NiMesh*: its tree calls the NiMesh-map comparator copy 0x14106a370, set<NiAVObject*> ca |
+| - | `efd::SmartPointer<`<br>`NiTexturingProperty>` | `m_spTexturing` | +0 |
+| - | `efd::map<NiMesh*, Unk_UVRect>` | `m_kPlacement` | +8; keyed by NiMesh*: its tree<br>calls the NiMesh-map comparator<br>copy 0x14106a370,<br>set<NiAVObject*> ca |
 
 *Other unit-local views:* `src/ms2/unnamed/unit_141073440_charactermeshmergercomdattail.cpp:176`, `src/ms2/unnamed/unit_1410799d0_charactermeshmergercomdattail2.cpp:50`
 
@@ -884,8 +884,8 @@ flags: placeholder-name, unit-local-view, size-unknown
 |---|---|---|---|---|
 | 0 | own | `vfunc_0` | - | `virtual void vfunc_0()` |
 | 1 | own | `vfunc_1` | - | `virtual void vfunc_1()` |
-| 2 | own | `vfunc_2` | - | `virtual void vfunc_2(NiPoint3 kPos, const NiMatrix3& kRot, float fScale)` |
-| 3 | own | `vfunc_3` | - | `virtual void vfunc_3(NiPoint3 kPos, efd::Point3 kRot, float fScale)` |
+| 2 | own | `vfunc_2` | - | `virtual void vfunc_2(NiPoint3 kPos, const NiMatrix3&`<br>`kRot, float fScale)` |
+| 3 | own | `vfunc_3` | - | `virtual void vfunc_3(NiPoint3 kPos, efd::Point3 kRot,`<br>`float fScale)` |
 
 ## Unk_BdActor
 
@@ -1033,7 +1033,7 @@ flags: placeholder-name, size-unknown, offsets-incomplete
 | - | `char` | `m_pad_00[0x10]` |  |
 | +0x10 | `void*` | `m_hNode` | handle of the owner's scene node |
 | - | `char` | `m_pad_18[0x10]` |  |
-| +0x28 | `ATL::CAtlArray<Vector3>*` | `m_pPoints` | the points of the beam (first and last are the end points) |
+| +0x28 | `ATL::CAtlArray<Vector3>*` | `m_pPoints` | the points of the beam (first and last<br>are the end points) |
 
 ## Unk_BgComPtr
 
@@ -1126,7 +1126,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 58 | own | `vfunc_58` | - | `virtual void vfunc_58()` |
 | 59 | own | `vfunc_59` | - | `virtual void vfunc_59()` |
 | 60 | own | `vfunc_60` | - | `virtual void vfunc_60(MS2Ptr<AScript> spScript)` |
-| 61 | own | `vfunc_61` | - | `virtual void vfunc_61(MS2Ptr<AScript> spScript, const Scaleform::GFx::Value* pArgs, unsigned nArgs)` |
+| 61 | own | `vfunc_61` | - | `virtual void vfunc_61(MS2Ptr<AScript> spScript, const`<br>`Scaleform::GFx::Value* pArgs, unsigned nArgs)` |
 
 ## Unk_BgServiceCell
 
@@ -1366,7 +1366,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 0 | own | `vfunc_0` | - | `virtual void vfunc_0()` |
 | 1 | own | `vfunc_1` | - | `virtual void vfunc_1()` |
 | 2 | own | `vfunc_2` | - | `virtual void vfunc_2()` |
-| 3 | own | `vfunc_3` | - | `virtual void vfunc_3(NiPoint3 ptPos, NiPoint3 ptDir, float fScale)` |
+| 3 | own | `vfunc_3` | - | `virtual void vfunc_3(NiPoint3 ptPos, NiPoint3 ptDir,`<br>`float fScale)` |
 
 ## Unk_BootyMovie
 
@@ -1387,7 +1387,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 2 | own | `vfunc_2` | - | `virtual void vfunc_2()` |
 | 3 | own | `vfunc_3` | - | `virtual void vfunc_3()` |
 | 4 | own | `vfunc_4` | - | `virtual void vfunc_4()` |
-| 5 | own | `vfunc_5` | - | `virtual bool vfunc_5(unsigned nHash, Unk_CameraTargetEntity** ppValue)` |
+| 5 | own | `vfunc_5` | - | `virtual bool vfunc_5(unsigned nHash,`<br>`Unk_CameraTargetEntity** ppValue)` |
 
 ## Unk_BpAScript
 
@@ -6631,7 +6631,7 @@ flags: placeholder-name, assumed-names, size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 1 | own | `vfunc_1` | - | `virtual bool vfunc_1(int nOwnerId, int nTargetId, int nParam)` |
+| 1 | own | `vfunc_1` | - | `virtual bool vfunc_1(int nOwnerId, int nTargetId, int`<br>`nParam)` |
 | 2 | own | `vfunc_2` | - | `virtual void vfunc_2()` |
 | 3 | own | `vfunc_3` | - | `virtual bool vfunc_3()` |
 | 4 | own | `vfunc_4` | - | `virtual void vfunc_4()` |
@@ -6729,7 +6729,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 34 | own | `s34` | - | `virtual void s34()` |
 | 35 | own | `s35` | - | `virtual void s35()` |
 | 36 | own | `s36` | - | `virtual void s36()` |
-| 37 | own | `s37` | - | `virtual Unk_BrushHandle* s37(Unk_BrushHandle* pOut, NiMeshHWInstance* pInstance)` |
+| 37 | own | `s37` | - | `virtual Unk_BrushHandle* s37(Unk_BrushHandle* pOut,`<br>`NiMeshHWInstance* pInstance)` |
 | 38 | own | `s38` | - | `virtual void s38()` |
 | 39 | own | `s39` | - | `virtual void s39()` |
 | 40 | own | `s40` | - | `virtual void s40()` |
@@ -6913,7 +6913,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 | - | `char` | `m_pad_6510[0x6518 - 0x6510]` |  |
 | +0x6518 | `Unk_BSConstInt` | `m_extendCount` | slots per extension |
 | +0x6570 | `Unk_BSConstInt` | `m_baseSlots` | free slots |
-| +0x65c8 | `Unk_BSConstUInt` | `m_maxExtend` | extra slots that can be bought |
+| +0x65c8 | `Unk_BSConstUInt` | `m_maxExtend` | extra slots that can be<br>bought |
 | - | `char` | `m_pad_6620[0xccb0 - 0x6620]` |  |
 | +0xccb0 | `Unk_StringOptionEntry` | `m_hairGuide` | the hair guide movie |
 | - | `char` | `m_pad_cd08[0xcd10 - 0xcd08]` |  |
@@ -7781,7 +7781,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 34 | own | `vfunc_34` | - | `virtual void vfunc_34()` |
 | 35 | own | `vfunc_35` | - | `virtual void vfunc_35()` |
 | 36 | own | `vfunc_36` | - | `virtual void vfunc_36()` |
-| 37 | own | `vfunc_37` | `0x1405a85c0` | `virtual efd::SmartPointer<NiAVObject> vfunc_37(void* pNode)` |
+| 37 | own | `vfunc_37` | `0x1405a85c0` | `virtual efd::SmartPointer<NiAVObject>`<br>`vfunc_37(void* pNode)` |
 
 ## Unk_C2Reason
 

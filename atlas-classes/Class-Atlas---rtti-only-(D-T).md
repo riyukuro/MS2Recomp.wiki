@@ -91,7 +91,7 @@ COL `0x14325fd48` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140b283a0` | `FieldPropertyEnableLocalCameraCli::~FieldPropertyEnableLocalCameraCli` | - |
+| 0 | `0x140b283a0` | `FieldPropertyEnableLocalCameraCli::`<br>`~FieldPropertyEnableLocalCameraCli` | - |
 | 1 | `0x140381a60` | `FieldPropertyEnableLocalCamera::vfunc_1` | yes |
 | 2 | `0x140381aa0` | `FieldPropertyEnableLocalCamera::vfunc_2` | yes |
 | 3 | `0x140381af0` | `FieldPropertyEnableLocalCamera::vfunc_3` | yes |
@@ -297,7 +297,7 @@ RTTI `FunctorHandler<class TFunctor<bool, class ParamList<class TiXmlDocument &,
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImpl<bool, class ParamList<class TiXmlDocument &, class EmptyParam>>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `FunctorImpl<bool, class ParamList<`<br>`class TiXmlDocument &, class`<br>`EmptyParam>>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `FunctorImplBase<bool>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f46850` · subobject +0x0 · 3 slots
@@ -320,8 +320,8 @@ RTTI `FunctorHandler<class TFunctor<class ATL::CStringT<char, class StrTraitMFC_
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImpl<class ATL::CStringT<char, class StrTraitMFC_DLL<char, class ATL::ChTraitsCRT<char>>>, class ParamList<class ATL::CStringT<char, class StrTraitMFC_DLL<char, class ATL::ChTraitsCRT<char>>>, class ParamList<bool, class EmptyParam>>>` | 0 | -1 | 0 | 1 | 64 | - |
-| 2 | `FunctorImplBase<class ATL::CStringT<char, class StrTraitMFC_DLL<char, class ATL::ChTraitsCRT<char>>>>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `FunctorImpl<class ATL::CStringT<`<br>`char, class StrTraitMFC_DLL<char,`<br>`class ATL::ChTraitsCRT<char>>>,`<br>`class ParamList<class ATL::`<br>`CStringT<char, class`<br>`StrTraitMFC_DLL<char, class ATL::`<br>`ChTraitsCRT<char>>>, class`<br>`ParamList<bool, class EmptyParam>>`<br>`>` | 0 | -1 | 0 | 1 | 64 | - |
+| 2 | `FunctorImplBase<class ATL::`<br>`CStringT<char, class`<br>`StrTraitMFC_DLL<char, class ATL::`<br>`ChTraitsCRT<char>>>>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f46890` · subobject +0x0 · 3 slots
 
@@ -343,8 +343,8 @@ RTTI `FunctorHandler<class TFunctor<class Scaleform::Render::Image *, class Para
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImpl<class Scaleform::Render::Image *, class ParamList<class GFxImageLoader::Protocol const &, class ParamList<class Scaleform::Render::TextureManager *, class EmptyParam>>>` | 0 | -1 | 0 | 1 | 64 | - |
-| 2 | `FunctorImplBase<class Scaleform::Render::Image *>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `FunctorImpl<class Scaleform::`<br>`Render::Image *, class ParamList<`<br>`class GFxImageLoader::Protocol`<br>`const &, class ParamList<class`<br>`Scaleform::Render::TextureManager`<br>`*, class EmptyParam>>>` | 0 | -1 | 0 | 1 | 64 | - |
+| 2 | `FunctorImplBase<class Scaleform::`<br>`Render::Image *>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f1e6c0` · subobject +0x0 · 3 slots
 
@@ -410,7 +410,7 @@ RTTI `FunctorImpl<class ATL::CStringT<char, class StrTraitMFC_DLL<char, class AT
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImplBase<class ATL::CStringT<char, class StrTraitMFC_DLL<char, class ATL::ChTraitsCRT<char>>>>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `FunctorImplBase<class ATL::`<br>`CStringT<char, class`<br>`StrTraitMFC_DLL<char, class ATL::`<br>`ChTraitsCRT<char>>>>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f466f0` · subobject +0x0 · 3 slots
 
@@ -432,7 +432,7 @@ RTTI `FunctorImpl<class Scaleform::Render::Image *, class ParamList<class GFxIma
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImplBase<class Scaleform::Render::Image *>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `FunctorImplBase<class Scaleform::`<br>`Render::Image *>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f1e070` · subobject +0x0 · 3 slots
 
@@ -766,7 +766,7 @@ COL `0x143238180` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x14041e630` | `GameEventShutdownDesignersMarket::~GameEventShutdownDesignersMarket` | - |
+| 0 | `0x14041e630` | `GameEventShutdownDesignersMarket::`<br>`~GameEventShutdownDesignersMarket` | - |
 | 1 | `0x14041db10` | `GameEventShutdownDesignersMarket::GetTypeName` | - |
 | 2 | `0x14041d780` | `GameEventShutdownNoParam::vfunc_2` | yes |
 | 3 | `0x1402e2190` | `GameEvent::vfunc_3` | yes |
@@ -830,7 +830,7 @@ COL `0x143238510` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x14041e6f0` | `GameEventShutdownItemSocketTarget::~GameEventShutdownItemSocketTarget` | - |
+| 0 | `0x14041e6f0` | `GameEventShutdownItemSocketTarget::`<br>`~GameEventShutdownItemSocketTarget` | - |
 | 1 | `0x14041e0b0` | `GameEventShutdownItemSocketTarget::GetTypeName` | - |
 | 2 | `0x14041d540` | `GameEventShutdown::vfunc_2` | yes |
 | 3 | `0x1402e2190` | `GameEvent::vfunc_3` | yes |
@@ -862,7 +862,7 @@ COL `0x1432385a8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x14041e730` | `GameEventShutdownItemSocketTargetGemStone::~GameEventShutdownItemSocketTargetGemStone` | - |
+| 0 | `0x14041e730` | `GameEventShutdownItemSocketTargetGemStone::`<br>`~GameEventShutdownItemSocketTargetGemStone` | - |
 | 1 | `0x14041e1a0` | `GameEventShutdownItemSocketTargetGemStone::GetTypeName` | - |
 | 2 | `0x14041d540` | `GameEventShutdown::vfunc_2` | yes |
 | 3 | `0x1402e2190` | `GameEvent::vfunc_3` | yes |
@@ -958,7 +958,7 @@ COL `0x143238218` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x14041e7f0` | `GameEventShutdownMusicScoreMarket::~GameEventShutdownMusicScoreMarket` | - |
+| 0 | `0x14041e7f0` | `GameEventShutdownMusicScoreMarket::`<br>`~GameEventShutdownMusicScoreMarket` | - |
 | 1 | `0x14041dc00` | `GameEventShutdownMusicScoreMarket::GetTypeName` | - |
 | 2 | `0x14041d780` | `GameEventShutdownNoParam::vfunc_2` | yes |
 | 3 | `0x1402e2190` | `GameEvent::vfunc_3` | yes |
@@ -1615,7 +1615,7 @@ RTTI `MS2KFMFactory::ResponseData` · TD `0x143a77240` · 1 RTTI vftables, 10 sl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egmAnimation::KFMFactory::ResponseData` | 0 | -1 | 0 | 3 | 64 | - |
+| 1 | `egmAnimation::KFMFactory::`<br>`ResponseData` | 0 | -1 | 0 | 3 | 64 | - |
 | 2 | `efd::IAssetResponseData` | 0 | -1 | 0 | 2 | 64 | - |
 | 3 | `efd::IBase` | 0 | -1 | 0 | 1 | 64 | - |
 | 4 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
@@ -1781,8 +1781,8 @@ RTTI `NotifyBinding` · TD `0x143aa0c00` · 1 RTTI vftables, 2 slots · flags: r
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `NotifyHandler` | 0 | -1 | 0 | 5 | 64 | - |
 | 2 | `Scaleform::GFx::FunctionHandler` | 0 | -1 | 0 | 4 | 64 | - |
-| 3 | `Scaleform::RefCountBase<class Scaleform::GFx::FunctionHandler, 2>` | 0 | -1 | 0 | 3 | 64 | - |
-| 4 | `Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
+| 3 | `Scaleform::RefCountBase<class`<br>`Scaleform::GFx::FunctionHandler,`<br>`2>` | 0 | -1 | 0 | 3 | 64 | - |
+| 4 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
 | 5 | `Scaleform::RefCountImpl` | 0 | -1 | 0 | 1 | 64 | - |
 | 6 | `Scaleform::RefCountImplCore` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -1859,8 +1859,8 @@ RTTI `NotifyDragSlot` · TD `0x143aa0c28` · 1 RTTI vftables, 2 slots · flags: 
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `NotifyHandler` | 0 | -1 | 0 | 5 | 64 | - |
 | 2 | `Scaleform::GFx::FunctionHandler` | 0 | -1 | 0 | 4 | 64 | - |
-| 3 | `Scaleform::RefCountBase<class Scaleform::GFx::FunctionHandler, 2>` | 0 | -1 | 0 | 3 | 64 | - |
-| 4 | `Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
+| 3 | `Scaleform::RefCountBase<class`<br>`Scaleform::GFx::FunctionHandler,`<br>`2>` | 0 | -1 | 0 | 3 | 64 | - |
+| 4 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
 | 5 | `Scaleform::RefCountImpl` | 0 | -1 | 0 | 1 | 64 | - |
 | 6 | `Scaleform::RefCountImplCore` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -1884,8 +1884,8 @@ RTTI `NotifyHandler` · TD `0x143aa0bd8` · 1 RTTI vftables, 2 slots · flags: r
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `Scaleform::GFx::FunctionHandler` | 0 | -1 | 0 | 4 | 64 | - |
-| 2 | `Scaleform::RefCountBase<class Scaleform::GFx::FunctionHandler, 2>` | 0 | -1 | 0 | 3 | 64 | - |
-| 3 | `Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `Scaleform::RefCountBase<class`<br>`Scaleform::GFx::FunctionHandler,`<br>`2>` | 0 | -1 | 0 | 3 | 64 | - |
+| 3 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
 | 4 | `Scaleform::RefCountImpl` | 0 | -1 | 0 | 1 | 64 | - |
 | 5 | `Scaleform::RefCountImplCore` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -1910,8 +1910,8 @@ RTTI `NotifySwfEntity` · TD `0x143aa0c50` · 1 RTTI vftables, 2 slots · flags:
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `NotifyHandler` | 0 | -1 | 0 | 5 | 64 | - |
 | 2 | `Scaleform::GFx::FunctionHandler` | 0 | -1 | 0 | 4 | 64 | - |
-| 3 | `Scaleform::RefCountBase<class Scaleform::GFx::FunctionHandler, 2>` | 0 | -1 | 0 | 3 | 64 | - |
-| 4 | `Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
+| 3 | `Scaleform::RefCountBase<class`<br>`Scaleform::GFx::FunctionHandler,`<br>`2>` | 0 | -1 | 0 | 3 | 64 | - |
+| 4 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
 | 5 | `Scaleform::RefCountImpl` | 0 | -1 | 0 | 1 | 64 | - |
 | 6 | `Scaleform::RefCountImplCore` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -2309,7 +2309,7 @@ RTTI `ServiceUpdate<class CEffectService>` · TD `0x143a8d878` · 1 RTTI vftable
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `NiVisualTracker::GraphCallbackObject` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `NiVisualTracker::`<br>`GraphCallbackObject` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f28438` · subobject +0x0 · 3 slots
@@ -2332,7 +2332,7 @@ RTTI `ServiceUpdate<class ecrPhysX::PropService>` · TD `0x143a8d8e8` · 1 RTTI 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `NiVisualTracker::GraphCallbackObject` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `NiVisualTracker::`<br>`GraphCallbackObject` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f28478` · subobject +0x0 · 3 slots
@@ -2355,7 +2355,7 @@ RTTI `ServiceUpdate<class egfPhysX::SceneService>` · TD `0x143a8d928` · 1 RTTI
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `NiVisualTracker::GraphCallbackObject` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `NiVisualTracker::`<br>`GraphCallbackObject` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f28498` · subobject +0x0 · 3 slots
@@ -2378,7 +2378,7 @@ RTTI `ServiceUpdate<class GFxService>` · TD `0x143a8d8b0` · 1 RTTI vftables, 3
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `NiVisualTracker::GraphCallbackObject` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `NiVisualTracker::`<br>`GraphCallbackObject` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f28458` · subobject +0x0 · 3 slots
@@ -2401,7 +2401,7 @@ RTTI `ServiceUpdate<class WorldService>` · TD `0x143a8d840` · 1 RTTI vftables,
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `NiVisualTracker::GraphCallbackObject` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `NiVisualTracker::`<br>`GraphCallbackObject` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f28418` · subobject +0x0 · 3 slots

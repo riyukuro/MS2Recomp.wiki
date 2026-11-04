@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `gameRankingCategory.xml` |
 | Source unit | `src/ms2/client/ms2/uigamerankingdialog.cpp` |
-| Loader | `LoadGameRankingCategory` (0x140e2e1d0) in `src/ms2/client/ms2/uigamerankingdialog.cpp` |
+| Loader | `LoadGameRankingCategory` (0x140e2e1d0) in `src/ms2/client/ms2/`<br>`uigamerankingdialog.cpp` |
 | Category | client |
 | Attributes | 8 (0 partial) |
 
@@ -27,10 +27,10 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `feature` | `CStringW` | `strFeature` |  |  | `LoadGameRankingCategory` 0x140e2e1d0 | 521 |
-| `categoryid` | `int` | `m_nId` |  |  | `LoadGameRankingCategory` 0x140e2e1d0 | 525 |
-| `type` | `int` | `m_nType` |  |  | `LoadGameRankingCategory` 0x140e2e1d0 | 526 |
-| `url` | `CString` | `m_strUrl` |  |  | `LoadGameRankingCategory` 0x140e2e1d0 | 527 |
+| `feature` | `CStringW` | `strFeature` |  |  | `LoadGameRankingCategory`<br>0x140e2e1d0 | 521 |
+| `categoryid` | `int` | `m_nId` |  |  | `LoadGameRankingCategory`<br>0x140e2e1d0 | 525 |
+| `type` | `int` | `m_nType` |  |  | `LoadGameRankingCategory`<br>0x140e2e1d0 | 526 |
+| `url` | `CString` | `m_strUrl` |  |  | `LoadGameRankingCategory`<br>0x140e2e1d0 | 527 |
 
 ## Element `ms2 > key`
 

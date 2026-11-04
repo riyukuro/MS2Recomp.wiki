@@ -20,14 +20,14 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `itemID` | `int` | `m_nItemId` |  |  | `FUN_1408b98f0` 0x1408b98f0 | 97 |
-| `itemCount` | `int` | `m_nItemCount` |  |  | `FUN_1408b98f0` 0x1408b98f0 | 98 |
-| `offsetCubePoint3` | `CString` | `strPoint` |  |  | `FUN_1408b98f0` 0x1408b98f0 | 100 |
-| `rotation` | `float` | `m_fRotation` |  |  | `FUN_1408b98f0` 0x1408b98f0 | 104 |
-| `isNotPlace` | `bool` | `m_bNotPlace` |  |  | `FUN_1408b98f0` 0x1408b98f0 | 106 |
+| `itemID` | `int` | `m_nItemId` |  |  | `FUN_1408b98f0`<br>0x1408b98f0 | 97 |
+| `itemCount` | `int` | `m_nItemCount` |  |  | `FUN_1408b98f0`<br>0x1408b98f0 | 98 |
+| `offsetCubePoint3` | `CString` | `strPoint` |  |  | `FUN_1408b98f0`<br>0x1408b98f0 | 100 |
+| `rotation` | `float` | `m_fRotation` |  |  | `FUN_1408b98f0`<br>0x1408b98f0 | 104 |
+| `isNotPlace` | `bool` | `m_bNotPlace` |  |  | `FUN_1408b98f0`<br>0x1408b98f0 | 106 |
 
 ## Element `ugcmap`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `indoorSizeType` | `CString` | `m_strIndoorSizeType` |  |  | `LoadExportedUGCMap` 0x1408b9cb0 | 176 |
+| `indoorSizeType` | `CString` | `m_strIndoorSizeType` |  |  | `LoadExportedUGCMap`<br>0x1408b9cb0 | 176 |

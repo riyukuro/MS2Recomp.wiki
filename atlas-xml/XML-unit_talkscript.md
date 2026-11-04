@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `(path passed in)` |
 | Source unit | `src/ms2/commonfiles/talkscript.cpp` |
-| Loader | no single loader; readers: `FUN_140859160` (0x140859160), `FUN_140857f20` (0x140857f20), `FUN_140858440` (0x140858440) |
+| Loader | no single loader; readers: `FUN_140859160` (0x140859160), `FUN_140857f20`<br>(0x140857f20), `FUN_140858440` (0x140858440) |
 | Category | common |
 | Attributes | 13 (0 partial) |
 

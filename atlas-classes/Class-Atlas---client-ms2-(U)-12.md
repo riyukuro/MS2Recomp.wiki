@@ -6801,7 +6801,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | - | `char` | `m_pad_00[0x38]` |  |
-| +0x38 | `ATL::CAtlMap<CString, MS2Ptr<Unk_WebGuideEntry>, ATL::CStringElementTraits<CString> >` | `m_map` |  |
+| +0x38 | `ATL::CAtlMap<CString, MS2Ptr<Unk_WebGuideEntry>, ATL::`<br>`CStringElementTraits<CString> >` | `m_map` |  |
 
 ## Unk_1414b4620
 
@@ -7056,7 +7056,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 37 | own | `AC_V` | - | `#define AC_V(n) virtual void vfunc_##n(); AC_V(0) AC_V(1) AC_V(2) AC_V(3) AC_V(4) AC_V(5) AC_V(6) AC_V(7) AC_V(8) AC_V(9) AC_V(10) AC_V(11) AC_V(12) AC_V(13) AC_V(14) AC_V(15) AC_V` |
+| 37 | own | `AC_V` | - | `#define AC_V(n) virtual void vfunc_##n(); AC_V(0) AC_V(`<br>`1) AC_V(2) AC_V(3) AC_V(4) AC_V(5) AC_V(6) AC_V(7) AC_V(`<br>`8) AC_V(9) AC_V(10) AC_V(11) AC_V(12) AC_V(13) AC_V(14)`<br>`AC_V(15) AC_V` |
 
 ## Unk_AcQuestMgr
 
@@ -7593,8 +7593,8 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 78 | own | `AL_V` | - | `#define AL_V(n) virtual void vfunc_##n(); AL_V(0) AL_V(1) AL_V(2) AL_V(3) AL_V(4) AL_V(5) AL_V(6) AL_V(7) AL_V(8) AL_V(9) AL_V(10) AL_V(11) AL_V(12) AL_V(13) AL_V(14) AL_V(15) AL_V` |
-| 141 | own | `AL_V` | - | `AL_V(79) AL_V(80) AL_V(81) AL_V(82) AL_V(83) AL_V(84) AL_V(85) AL_V(86) AL_V(87) AL_V(88) AL_V(89) AL_V(90) AL_V(91) AL_V(92) AL_V(93) AL_V(94) AL_V(95) AL_V(96) AL_V(97) AL_V(98) ` |
+| 78 | own | `AL_V` | - | `#define AL_V(n) virtual void vfunc_##n(); AL_V(0) AL_V(`<br>`1) AL_V(2) AL_V(3) AL_V(4) AL_V(5) AL_V(6) AL_V(7) AL_V(`<br>`8) AL_V(9) AL_V(10) AL_V(11) AL_V(12) AL_V(13) AL_V(14)`<br>`AL_V(15) AL_V` |
+| 141 | own | `AL_V` | - | `AL_V(79) AL_V(80) AL_V(81) AL_V(82) AL_V(83) AL_V(84)`<br>`AL_V(85) AL_V(86) AL_V(87) AL_V(88) AL_V(89) AL_V(90)`<br>`AL_V(91) AL_V(92) AL_V(93) AL_V(94) AL_V(95) AL_V(96)`<br>`AL_V(97) AL_V(98)` |
 
 *Other unit-local views:* `src/ms2/client/ms2/uiadventurelevelolddialog.cpp:43`
 
@@ -7702,7 +7702,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 133 | own | `vfunc_133` | - | `virtual void vfunc_133()` |
 | 134 | own | `vfunc_134` | - | `virtual void vfunc_134()` |
 | 135 | own | `vfunc_135` | - | `virtual void vfunc_135()` |
-| 136 | own | `vfunc_136` | - | `virtual void vfunc_136(const CString& strModel, const efd::utf8string& kAnim, float fScale)` |
+| 136 | own | `vfunc_136` | - | `virtual void vfunc_136(const CString& strModel, const`<br>`efd::utf8string& kAnim, float fScale)` |
 | 137 | own | `vfunc_137` | - | `virtual void vfunc_137()` |
 | 138 | own | `vfunc_138` | - | `virtual void vfunc_138()` |
 | 139 | own | `vfunc_139` | - | `virtual void vfunc_139()` |

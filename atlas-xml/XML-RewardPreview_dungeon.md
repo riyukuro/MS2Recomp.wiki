@@ -20,9 +20,9 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `reqJobs` | `ATL::CAtlArray<unsigned>` | `m_reqJobs` |  |  | `Load` 0x140dc2f80 | 74 |
+| `reqJobs` | `ATL::CAtlArray<`<br>`unsigned>` | `m_reqJobs` |  |  | `Load` 0x140dc2f80 | 74 |
 | `id` | `unsigned int` | `m_id` |  |  | `Load` 0x140dc37b0 | 180 |
-| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710` 0x14028f710 | 1048 |
+| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710`<br>0x14028f710 | 1048 |
 
 ## Element `ms2 > preview`
 

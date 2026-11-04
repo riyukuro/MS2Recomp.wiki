@@ -22,7 +22,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710` 0x14028f710 | 1048 |
+| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710`<br>0x14028f710 | 1048 |
 | `id` | `int` | `m_nId` |  |  | `Load` 0x1403b1100 | 98 |
 | `fishMastery` | `unsigned` | `m_nMastery` |  |  | `Load` 0x1403b1100 | 99 |
 | `ignoreSpotMastery` | `int` | `m_nIgnoreSpotMastery` |  |  | `Load` 0x1403b1100 | 101 |

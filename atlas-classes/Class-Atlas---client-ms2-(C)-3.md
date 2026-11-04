@@ -106,7 +106,7 @@ flags: unit-local-view
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0x00 | `bool` | `m_bAgreeVisitHome` |  |
-| +0x04 | `unsigned` | `m_nFlags` | the agreement bits (2/4: group 0, 8/0x10/0x20: group 1) |
+| +0x04 | `unsigned` | `m_nFlags` | the agreement bits (2/4: group 0, 8/0x10/0x20: group<br>1) |
 | +0x08 | `bool` | `m_bAnswered` | the house visit question was answered |
 
 ## CPhysXHelper
@@ -311,9 +311,9 @@ RTTI `CPonyTailController` · TD `0x143a92d88` · 1 RTTI vftables, 42 slots · f
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0xb8 | `float` | `m_fSensitivity` | drag speed (client config) |
-| +0xbc | `int` | `m_bBusy` | 1 once the parts are in the rest pose |
+| +0xbc | `int` | `m_bBusy` | 1 once the parts are in the rest<br>pose |
 | +0xc0 | `int` | `m_nValue` | the slider value (-1 none) |
-| +0xc8 | `efd::SmartPointer<NiSourceTexture>` | `m_kControlMap` | the "_control.dds" mask |
+| +0xc8 | `efd::SmartPointer<`<br>`NiSourceTexture>` | `m_kControlMap` | the "_control.dds" mask |
 | +0xd0 | `Unk_PonyPart` | `m_kFirst` |  |
 | +0x190 | `Unk_PonyPart` | `m_kSecond` |  |
 
@@ -328,12 +328,12 @@ RTTI `CPonyTailController` · TD `0x143a92d88` · 1 RTTI vftables, 42 slots · f
 | 17 | own | `vfunc_17` | `0x1416925c0` | `virtual int vfunc_17()` |
 | 19 | own | `vfunc_19` | `0x1416923e0` | `virtual float vfunc_19()` |
 | 20 | own | `vfunc_20` | `0x141692410` | `virtual float vfunc_20()` |
-| 23 | own | `vfunc_23` | `0x141692440` | `virtual const Unk_CustomizeRange* vfunc_23()` |
-| 25 | own | `vfunc_25` | `0x141692560` | `virtual void vfunc_25(float* pfMin, float* pfMax)` |
+| 23 | own | `vfunc_23` | `0x141692440` | `virtual const Unk_CustomizeRange*`<br>`vfunc_23()` |
+| 25 | own | `vfunc_25` | `0x141692560` | `virtual void vfunc_25(float* pfMin,`<br>`float* pfMax)` |
 | 28 | own | `vfunc_28` | `0x141692a90` | `virtual void vfunc_28()` |
 | 29 | own | `vfunc_29` | `0x1416929b0` | `virtual int vfunc_29()` |
-| 30 | own | `vfunc_30` | `0x141692db0` | `virtual void vfunc_30(const NiPoint3& kPos)` |
-| 32 | own | `vfunc_32` | - | `virtual void vfunc_32(const NiPoint3& kHit, const NiPoint3& kNormal, const NiPoint2& kUV, float fValue)` |
+| 30 | own | `vfunc_30` | `0x141692db0` | `virtual void vfunc_30(const NiPoint3&`<br>`kPos)` |
+| 32 | own | `vfunc_32` | - | `virtual void vfunc_32(const NiPoint3&`<br>`kHit, const NiPoint3& kNormal, const`<br>`NiPoint2& kUV, float fValue)` |
 | 33 | own | `vfunc_33` | `0x141694380` | `virtual void vfunc_33()` |
 | 37 | own | `vfunc_37` | `0x141692b60` | `virtual void vfunc_37()` |
 | 40 | own | `vfunc_40` | `0x141692b40` | `virtual float vfunc_40()` |
@@ -476,7 +476,7 @@ RTTI `CPostEffect` · TD `0x143a77cf0` · 1 RTTI vftables, 13 slots · 13 recove
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~CPostEffect` | `0x140dbcfa0` | `virtual ~CPostEffect()` |
-| 3 | own | `vfunc_3` | `0x140dbcfd0` | `virtual bool vfunc_3(const CEffectParam* pParam, Unk_EffectTarget* pTarget)` |
+| 3 | own | `vfunc_3` | `0x140dbcfd0` | `virtual bool vfunc_3(const CEffectParam* pParam,`<br>`Unk_EffectTarget* pTarget)` |
 | 4 | own | `vfunc_4` | `0x140dbd400` | `virtual void vfunc_4()` |
 | 5 | own | `vfunc_5` | `0x140dbd440` | `virtual void vfunc_5()` |
 | 7 | own | `vfunc_7` | `0x140dbd480` | `virtual void vfunc_7()` |
@@ -926,10 +926,10 @@ RTTI `CQuestAcceptCinematicComponent` · TD `0x143a81fe8` · 1 RTTI vftables, 6 
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CQuestAcceptCinematicComponent` | `0x14107e830` | `virtual ~CQuestAcceptCinematicComponent()` |
+| 0 | own | `~CQuestAcceptCinematicComponent` | `0x14107e830` | `virtual`<br>`~CQuestAcceptCinematicComponent(`<br>`)` |
 | 2 | own | `vfunc_2` | `0x14107e860` | `virtual int vfunc_2(int nMsg)` |
 | 3 | own | `vfunc_3` | `0x141082e00` | `virtual int vfunc_3()` |
-| 5 | own | `vfunc_5` | `0x14107ebd0` | `virtual void vfunc_5(ASObj& obj)` |
+| 5 | own | `vfunc_5` | `0x14107ebd0` | `virtual void vfunc_5(ASObj&`<br>`obj)` |
 
 ### Vftable `0x142ea6b40` · subobject +0x0 · 6 slots
 
@@ -1001,10 +1001,10 @@ RTTI `CQuestCompleteCinematicComponent` · TD `0x143a82058` · 1 RTTI vftables, 
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CQuestCompleteCinematicComponent` | `0x14107efd0` | `virtual ~CQuestCompleteCinematicComponent()` |
+| 0 | own | `~CQuestCompleteCinematicComponent` | `0x14107efd0` | `virtual`<br>`~CQuestCompleteCinematicComponent(`<br>`)` |
 | 2 | own | `vfunc_2` | `0x14107f000` | `virtual int vfunc_2(int nMsg)` |
 | 3 | own | `vfunc_3` | `0x141082e10` | `virtual int vfunc_3()` |
-| 5 | own | `vfunc_5` | `0x14107f270` | `virtual void vfunc_5(ASObj& obj)` |
+| 5 | own | `vfunc_5` | `0x14107f270` | `virtual void vfunc_5(ASObj&`<br>`obj)` |
 
 ### Vftable `0x142ea6bb0` · subobject +0x0 · 6 slots
 
@@ -1012,7 +1012,7 @@ COL `0x143286d00` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x141082940` | `CQuestCompleteCinematicComponent::~CQuestCompleteCinematicComponent` | yes |
+| 0 | `0x141082940` | `CQuestCompleteCinematicComponent::`<br>`~CQuestCompleteCinematicComponent` | yes |
 | 1 | `0x141083070` | `CCinematicComponent::vfunc_1` | yes |
 | 2 | `0x14107f000` | `CQuestCompleteCinematicComponent::vfunc_2` | yes |
 | 3 | `0x141082e10` | `CQuestCompleteCinematicComponent::vfunc_3` | yes |
@@ -1037,8 +1037,8 @@ RTTI `CQuestManager` · TD `0x143a94540` · 3 RTTI vftables, 61 slots · flags: 
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| - | `QuestMap m_quests20, m_quests50, m_quests80,` | `m_questsb0` |  |
-| +0x140 | `QuestMap m_questse0, m_quests110,` | `m_quests140` |  |
+| - | `QuestMap m_quests20,`<br>`m_quests50, m_quests80,` | `m_questsb0` |  |
+| +0x140 | `QuestMap m_questse0,`<br>`m_quests110,` | `m_quests140` |  |
 | +0x170 | `int` | `m_levelDirty` | +170 |
 | - | `int` | `m_availableDirty` | +174 |
 | - | `int` | `m_field178` |  |
@@ -1053,8 +1053,8 @@ RTTI `CQuestManager` · TD `0x143a94540` · 3 RTTI vftables, 61 slots · flags: 
 | +0x1a0 | `ATL::CAtlArray<unsigned>` | `m_pinnedQuests` | +1a0 |
 | +0x1c0 | `ATL::CAtlMap<int, int>` | `m_dailyCounts` | +1c0 |
 | +0x208 | `ATL::CAtlMap<int, int>` | `m_weeklyCounts` | +208 |
-| +0x250 | `std::map<unsigned, std::set<unsigned __int64>>` | `m_targets250` | key unsigned: the exe tree calls less<unsigned> |
-| +0x260 | `std::map<int, Unk_PayloadPtr<CQuest>>` | `m_quests260` |  |
+| +0x250 | `std::map<unsigned, std::set<`<br>`unsigned __int64>>` | `m_targets250` | key unsigned: the exe tree<br>calls less<unsigned> |
+| +0x260 | `std::map<int, Unk_PayloadPtr<`<br>`CQuest>>` | `m_quests260` |  |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -1161,7 +1161,7 @@ RTTI `CQuestProgressCinematicComponent` · TD `0x143a82020` · 1 RTTI vftables, 
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CQuestProgressCinematicComponent` | `0x14107ee30` | `virtual ~CQuestProgressCinematicComponent()` |
+| 0 | own | `~CQuestProgressCinematicComponent` | `0x14107ee30` | `virtual`<br>`~CQuestProgressCinematicComponent(`<br>`)` |
 | 2 | own | `vfunc_2` | `0x14107ee60` | `virtual int vfunc_2(int nMsg)` |
 | 3 | own | `vfunc_3` | `0x141082e20` | `virtual int vfunc_3()` |
 
@@ -1171,7 +1171,7 @@ COL `0x143286c70` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x141082980` | `CQuestProgressCinematicComponent::~CQuestProgressCinematicComponent` | yes |
+| 0 | `0x141082980` | `CQuestProgressCinematicComponent::`<br>`~CQuestProgressCinematicComponent` | yes |
 | 1 | `0x141083070` | `CCinematicComponent::vfunc_1` | yes |
 | 2 | `0x14107ee60` | `CQuestProgressCinematicComponent::vfunc_2` | yes |
 | 3 | `0x141082e20` | `CQuestProgressCinematicComponent::vfunc_3` | yes |
@@ -1200,10 +1200,10 @@ RTTI `CQuestUIData` · TD `0x143a946b0` · 2 RTTI vftables, 2 slots · flags: vt
 | static | `bool` | `s_bInit` |  |
 | +0x20 | `int` | `m_nQuestId` | "questID" |
 | +0x28 | `CStringW` | `m_strName` | "name" |
-| +0x30 | `CStringW` | `m_strSummary` | "name" (second copy, the mission summary) |
+| +0x30 | `CStringW` | `m_strSummary` | "name" (second copy, the mission<br>summary) |
 | +0x38 | `CStringW` | `m_strDesc` | "desc" |
 | +0x40 | `CStringW` | `m_strComplete` | "complete" |
-| +0x48 | `ATL::CAtlArray<CStringW>` | `m_manual` | "manual" (per condition, '\|' separated) |
+| +0x48 | `ATL::CAtlArray<CStringW>` | `m_manual` | "manual" (per condition, '\|'<br>separated) |
 | +0x68 | `ATL::CAtlArray<int>` | `m_counts` | "count" (per condition, '\|' separated) |
 | +0x88 | `CStringW` | `m_strDescFameUI` | "descFameUI" |
 
@@ -1250,7 +1250,7 @@ RTTI `CRandomEffect` · TD `0x143a94878` · 1 RTTI vftables, 13 slots · 13 reco
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~CRandomEffect` | `0x1416f48a0` | `virtual ~CRandomEffect()` |
-| 3 | own | `vfunc_3` | `0x1416f48e0` | `virtual bool vfunc_3(const CEffectParam* pParam, Unk_EffectTarget* pTarget)` |
+| 3 | own | `vfunc_3` | `0x1416f48e0` | `virtual bool vfunc_3(const CEffectParam*`<br>`pParam, Unk_EffectTarget* pTarget)` |
 | 5 | own | `vfunc_5` | `0x1416f4ba0` | `virtual void vfunc_5()` |
 | 7 | own | `vfunc_7` | `0x1416f4be0` | `virtual void vfunc_7()` |
 | 8 | own | `vfunc_8` | `0x1416f4c20` | `virtual int vfunc_8(void* p)` |
@@ -1383,7 +1383,7 @@ RTTI `CRandomTargetEffectController` · TD `0x143a6bdd8` · 1 RTTI vftables, 1 s
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CRandomTargetEffectController` | `0x140aab4b0` | `virtual ~CRandomTargetEffectController()` |
+| 0 | own | `~CRandomTargetEffectController` | `0x140aab4b0` | `virtual`<br>`~CRandomTargetEffectController(`<br>`)` |
 
 ### Vftable `0x142dcfed8` · subobject +0x0 · 1 slots
 
@@ -1426,7 +1426,7 @@ RTTI `CReactor` · TD `0x143a6e518` · 2 RTTI vftables, 63 slots · flags: vtabl
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~CReactor` | `0x140b789c0` | `virtual ~CReactor()` |
-| 1 | own | `EndOfSequence` | `0x140b7a1b0` | `virtual void EndOfSequence(NiActorManager* pkManager, NiActorManager::SequenceID eSequenceID, NiControllerSequence* pkSeq, float fEventTime)` |
+| 1 | own | `EndOfSequence` | `0x140b7a1b0` | `virtual void EndOfSequence(NiActorManager*`<br>`pkManager, NiActorManager::SequenceID`<br>`eSequenceID, NiControllerSequence* pkSeq, float`<br>`fEventTime)` |
 | 9 | own | `vfunc_9` | `0x140b7a160` | `virtual void vfunc_9(void* p)` |
 | 53 | own | `vfunc_53` | `0x140b7a120` | `virtual void vfunc_53(float f)` |
 
@@ -1521,7 +1521,7 @@ RTTI `inferred` · TD `0x143a6be40` · 1 RTTI vftables, 1 slots · flags: offset
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `TSingleton<class CReconnectionManagerCli>` | 0 | -1 | 0 | 0 | 64 | yes |
+| 1 | `TSingleton<class`<br>`CReconnectionManagerCli>` | 0 | -1 | 0 | 0 | 64 | yes |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
@@ -1638,8 +1638,8 @@ RTTI `CResearchAndDevelopmentDialog` · TD `0x143a73928` · 1 RTTI vftables, 101
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CResearchAndDevelopmentDialog` | `0x140c9c350` | `virtual ~CResearchAndDevelopmentDialog()` |
-| 66 | own | `DoDataExchange` | `0x140c9c5a0` | `virtual void DoDataExchange(CDataExchange* pDX)` |
+| 0 | own | `~CResearchAndDevelopmentDialog` | `0x140c9c350` | `virtual`<br>`~CResearchAndDevelopmentDialog(`<br>`)` |
+| 66 | own | `DoDataExchange` | `0x140c9c5a0` | `virtual void DoDataExchange(`<br>`CDataExchange* pDX)` |
 | 96 | own | `OnInitDialog` | `0x140c9c400` | `virtual BOOL OnInitDialog()` |
 
 ### Vftable `0x142e158f8` · subobject +0x0 · 101 slots
@@ -1764,14 +1764,14 @@ RTTI `CRewardPreviewTable` · TD `0x143a77df8` · 2 RTTI vftables, 2 slots · fl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `TSingleton<class CRewardPreviewTable>` | 0 | -1 | 0 | 0 | 64 | yes |
-| 2 | `CValidData<class CRewardPreviewTable>` | 8 | -1 | 0 | 0 | 77 | yes |
+| 1 | `TSingleton<class`<br>`CRewardPreviewTable>` | 0 | -1 | 0 | 0 | 64 | yes |
+| 2 | `CValidData<class`<br>`CRewardPreviewTable>` | 8 | -1 | 0 | 0 | 77 | yes |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | static | `bool` | `s_bInit` | DAT_143ac4900 |
-| +0x10 | `ATL::CAtlMap<unsigned, MS2Ptr<RewardPreviewInfo> >` | `m_boss` | npc id -> preview |
-| +0x58 | `ATL::CRBMap<unsigned, MS2Ptr<RewardPreviewInfo> >` | `m_dungeon` | dungeon room id -> preview |
+| +0x10 | `ATL::CAtlMap<unsigned, MS2Ptr<`<br>`RewardPreviewInfo> >` | `m_boss` | npc id -> preview |
+| +0x58 | `ATL::CRBMap<unsigned, MS2Ptr<`<br>`RewardPreviewInfo> >` | `m_dungeon` | dungeon room id -> preview |
 
 ### Vftable `0x142e38708` · subobject +0x0 · 1 slots
 
@@ -1809,7 +1809,7 @@ RTTI `CRibbonEffect` · TD `0x143a949d0` · 1 RTTI vftables, 13 slots · 13 reco
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x30 | `NiNodePtr` | `m_spOwner` | node the root is attached to (owner node or the effect scene root) |
+| +0x30 | `NiNodePtr` | `m_spOwner` | node the root is attached to (owner node<br>or the effect scene root) |
 | +0x38 | `NiNodePtr` | `m_spRoot` | "Effect Root" EffectNode |
 | +0x40 | `NiNodePtr` | `m_spUnused40` | (never set) |
 | +0x48 | `NiPointer<CMesh>` | `m_spMesh` | "RibbonEffect" |
@@ -1826,7 +1826,7 @@ RTTI `CRibbonEffect` · TD `0x143a949d0` · 1 RTTI vftables, 13 slots · 13 reco
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~CRibbonEffect` | `0x1417017a0` | `virtual ~CRibbonEffect()` |
-| 3 | own | `vfunc_3` | `0x141701850` | `virtual bool vfunc_3(const CEffectParam* pParam, Unk_EffectTarget* pTarget)` |
+| 3 | own | `vfunc_3` | `0x141701850` | `virtual bool vfunc_3(const CEffectParam*`<br>`pParam, Unk_EffectTarget* pTarget)` |
 | 4 | own | `vfunc_4` | `0x141702ae0` | `virtual void vfunc_4()` |
 | 7 | own | `vfunc_7` | `0x141702bd0` | `virtual void vfunc_7()` |
 | 8 | own | `vfunc_8` | `0x141702c50` | `virtual int vfunc_8(void* p)` |
@@ -1921,7 +1921,7 @@ RTTI `CRouletteCinematicComponent` · TD `0x143a822d8` · 1 RTTI vftables, 6 slo
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CRouletteCinematicComponent` | `0x1410815f0` | `virtual ~CRouletteCinematicComponent()` |
+| 0 | own | `~CRouletteCinematicComponent` | `0x1410815f0` | `virtual`<br>`~CRouletteCinematicComponent()` |
 | 2 | own | `vfunc_2` | `0x141081620` | `virtual int vfunc_2(int nMsg)` |
 | 3 | own | `vfunc_3` | `0x141082e30` | `virtual int vfunc_3()` |
 | 5 | own | `vfunc_5` | `0x1410816c0` | `virtual void vfunc_5(ASObj& obj)` |
@@ -1957,9 +1957,9 @@ RTTI `CRouletteSkipCinematicComponent` · TD `0x143a82310` · 1 RTTI vftables, 6
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CRouletteSkipCinematicComponent` | `0x141081770` | `virtual ~CRouletteSkipCinematicComponent()` |
+| 0 | own | `~CRouletteSkipCinematicComponent` | `0x141081770` | `virtual`<br>`~CRouletteSkipCinematicComponent(`<br>`)` |
 | 3 | own | `vfunc_3` | `0x141082e40` | `virtual int vfunc_3()` |
-| 5 | own | `vfunc_5` | `0x1410817a0` | `virtual void vfunc_5(ASObj& obj)` |
+| 5 | own | `vfunc_5` | `0x1410817a0` | `virtual void vfunc_5(ASObj&`<br>`obj)` |
 
 ### Vftable `0x142ea6e88` · subobject +0x0 · 6 slots
 
@@ -1967,7 +1967,7 @@ COL `0x1432873f0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x141082a00` | `CRouletteSkipCinematicComponent::~CRouletteSkipCinematicComponent` | yes |
+| 0 | `0x141082a00` | `CRouletteSkipCinematicComponent::`<br>`~CRouletteSkipCinematicComponent` | yes |
 | 1 | `0x141083070` | `CCinematicComponent::vfunc_1` | yes |
 | 2 | `0x14107e3c0` | `CCloseCinematicComponent::vfunc_2` | yes |
 | 3 | `0x141082e40` | `CRouletteSkipCinematicComponent::vfunc_3` | yes |
@@ -2110,7 +2110,7 @@ RTTI `CSceneStateBase` · TD `0x143a6bee0` · 1 RTTI vftables, 16 slots · 16 re
 | 10 | own | `OnLeave` | `0x14170b930` | `virtual void OnLeave(int nNextState)` |
 | 11 | own | `OnUpdate` | `0x14170b940` | `virtual void OnUpdate(double fTime)` |
 | 12 | own | `OnPacket` | `0x14170b960` | `virtual void OnPacket(CInPacket& packet)` |
-| 13 | own | `OnWndMessage` | `0x14170b980` | `virtual void OnWndMessage(unsigned int nMsg, int wParam, int lParam)` |
+| 13 | own | `OnWndMessage` | `0x14170b980` | `virtual void OnWndMessage(unsigned int nMsg,`<br>`int wParam, int lParam)` |
 | 14 | own | `vfunc_14` | `0x14170b9a0` | `virtual int vfunc_14()` |
 | 15 | own | `vfunc_15` | `0x14170b9b0` | `virtual int vfunc_15()` |
 
@@ -2697,7 +2697,7 @@ RTTI `CScreenEffectBase` · TD `0x143a73540` · 1 RTTI vftables, 8 slots · 8 re
 | 4 | own | `vfunc_4` | `0x140dbda80` | `virtual void vfunc_4()` |
 | 5 | own | `vfunc_5` | - | `virtual int vfunc_5() = 0` |
 | 6 | own | `vfunc_6` | `0x140dbdab0` | `virtual bool vfunc_6(bool b)` |
-| 7 | own | `vfunc_7` | - | `virtual void vfunc_7(int nState, float fAlpha) = 0` |
+| 7 | own | `vfunc_7` | - | `virtual void vfunc_7(int nState, float`<br>`fAlpha) = 0` |
 
 ### Vftable `0x142e379f0` · subobject +0x0 · 8 slots
 
@@ -2733,10 +2733,10 @@ RTTI `CSelectableBeautyCinematicComponent` · TD `0x143a82118` · 1 RTTI vftable
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CSelectableBeautyCinematicComponent` | `0x14107fbf0` | `virtual ~CSelectableBeautyCinematicComponent()` |
-| 1 | own | `vfunc_1` | `0x14107fc20` | `virtual void vfunc_1(int nSelect)` |
+| 0 | own | `~CSelectableBeautyCinematicComponent` | `0x14107fbf0` | `virtual`<br>`~CSelectableBeautyCinematicComponent(`<br>`)` |
+| 1 | own | `vfunc_1` | `0x14107fc20` | `virtual void vfunc_1(int`<br>`nSelect)` |
 | 3 | own | `vfunc_3` | `0x141082e50` | `virtual int vfunc_3()` |
-| 5 | own | `vfunc_5` | `0x14107fc50` | `virtual void vfunc_5(ASObj& obj)` |
+| 5 | own | `vfunc_5` | `0x14107fc50` | `virtual void vfunc_5(ASObj&`<br>`obj)` |
 
 ### Vftable `0x142ea6c68` · subobject +0x0 · 7 slots
 
@@ -2744,7 +2744,7 @@ COL `0x143286eb0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x141082a40` | `CSelectableBeautyCinematicComponent::~CSelectableBeautyCinematicComponent` | yes |
+| 0 | `0x141082a40` | `CSelectableBeautyCinematicComponent::`<br>`~CSelectableBeautyCinematicComponent` | yes |
 | 1 | `0x14107fc20` | `CSelectableBeautyCinematicComponent::vfunc_1` | yes |
 | 2 | `0x14107e570` | `CDistractorCinematicComponent::vfunc_2` | yes |
 | 3 | `0x141082e50` | `CSelectableBeautyCinematicComponent::vfunc_3` | yes |
@@ -2770,10 +2770,10 @@ RTTI `CSelectableDistractorCinematicComponent` · TD `0x143a82090` · 1 RTTI vft
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CSelectableDistractorCinematicComponent` | `0x14107f7f0` | `virtual ~CSelectableDistractorCinematicComponent()` |
-| 1 | own | `vfunc_1` | `0x14107f820` | `virtual void vfunc_1(int nSelect)` |
+| 0 | own | `~CSelectableDistractorCinematicComponent` | `0x14107f7f0` | `virtual`<br>`~CSelectableDistractorCinemati`<br>`cComponent()` |
+| 1 | own | `vfunc_1` | `0x14107f820` | `virtual void vfunc_1(int`<br>`nSelect)` |
 | 3 | own | `vfunc_3` | `0x141082e60` | `virtual int vfunc_3()` |
-| 5 | own | `vfunc_5` | `0x14107f850` | `virtual void vfunc_5(ASObj& obj)` |
+| 5 | own | `vfunc_5` | `0x14107f850` | `virtual void vfunc_5(ASObj&`<br>`obj)` |
 
 ### Vftable `0x142ea6be8` · subobject +0x0 · 7 slots
 
@@ -2781,7 +2781,7 @@ COL `0x143286d88` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x141082a80` | `CSelectableDistractorCinematicComponent::~CSelectableDistractorCinematicComponent` | yes |
+| 0 | `0x141082a80` | `CSelectableDistractorCinematicComponent::`<br>`~CSelectableDistractorCinematicComponent` | yes |
 | 1 | `0x14107f820` | `CSelectableDistractorCinematicComponent::vfunc_1` | yes |
 | 2 | `0x14107e570` | `CDistractorCinematicComponent::vfunc_2` | yes |
 | 3 | `0x141082e60` | `CSelectableDistractorCinematicComponent::vfunc_3` | yes |
@@ -2807,10 +2807,10 @@ RTTI `CSelectableTalkCinematicComponent` · TD `0x143a82158` · 1 RTTI vftables,
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CSelectableTalkCinematicComponent` | `0x14107fcc0` | `virtual ~CSelectableTalkCinematicComponent()` |
-| 1 | own | `vfunc_1` | `0x14107fcf0` | `virtual void vfunc_1(int nSelect)` |
+| 0 | own | `~CSelectableTalkCinematicComponent` | `0x14107fcc0` | `virtual`<br>`~CSelectableTalkCinematicComponent(`<br>`)` |
+| 1 | own | `vfunc_1` | `0x14107fcf0` | `virtual void vfunc_1(int`<br>`nSelect)` |
 | 3 | own | `vfunc_3` | `0x141082e70` | `virtual int vfunc_3()` |
-| 5 | own | `vfunc_5` | `0x14107fd20` | `virtual void vfunc_5(ASObj& obj)` |
+| 5 | own | `vfunc_5` | `0x14107fd20` | `virtual void vfunc_5(ASObj&`<br>`obj)` |
 
 ### Vftable `0x142ea6ca8` · subobject +0x0 · 7 slots
 
@@ -2818,7 +2818,7 @@ COL `0x143286f48` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x141082ac0` | `CSelectableTalkCinematicComponent::~CSelectableTalkCinematicComponent` | yes |
+| 0 | `0x141082ac0` | `CSelectableTalkCinematicComponent::`<br>`~CSelectableTalkCinematicComponent` | yes |
 | 1 | `0x14107fcf0` | `CSelectableTalkCinematicComponent::vfunc_1` | yes |
 | 2 | `0x14107e570` | `CDistractorCinematicComponent::vfunc_2` | yes |
 | 3 | `0x141082e70` | `CSelectableTalkCinematicComponent::vfunc_3` | yes |
@@ -2843,10 +2843,10 @@ RTTI `CSellUGCMapCinematicComponent` · TD `0x143a822a0` · 1 RTTI vftables, 6 s
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CSellUGCMapCinematicComponent` | `0x141081450` | `virtual ~CSellUGCMapCinematicComponent()` |
+| 0 | own | `~CSellUGCMapCinematicComponent` | `0x141081450` | `virtual`<br>`~CSellUGCMapCinematicComponent(`<br>`)` |
 | 2 | own | `vfunc_2` | `0x141081480` | `virtual int vfunc_2(int nMsg)` |
 | 3 | own | `vfunc_3` | `0x141082e80` | `virtual int vfunc_3()` |
-| 5 | own | `vfunc_5` | `0x141081530` | `virtual void vfunc_5(ASObj& obj)` |
+| 5 | own | `vfunc_5` | `0x141081530` | `virtual void vfunc_5(ASObj&`<br>`obj)` |
 
 ### Vftable `0x142ea6e18` · subobject +0x0 · 6 slots
 
@@ -3045,7 +3045,7 @@ COL `0x14327b888` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140e91770` | `CSidePopupConditionQuestComplete::~CSidePopupConditionQuestComplete` | - |
+| 0 | `0x140e91770` | `CSidePopupConditionQuestComplete::`<br>`~CSidePopupConditionQuestComplete` | - |
 | 1 | `0x140e8db90` | `CSidePopupConditionQuestComplete::GetTypeName` | yes |
 | 2 | `0x140e8d860` | `CSidePopupCondition::vfunc_2` | yes |
 | 3 | `0x140e91ba0` | `CSidePopupCondition::vfunc_3` | - |
@@ -3084,7 +3084,7 @@ COL `0x14327b9a8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140e917b0` | `CSidePopupConditionQuestProgress::~CSidePopupConditionQuestProgress` | - |
+| 0 | `0x140e917b0` | `CSidePopupConditionQuestProgress::`<br>`~CSidePopupConditionQuestProgress` | - |
 | 1 | `0x140e8dd70` | `CSidePopupConditionQuestProgress::GetTypeName` | yes |
 | 2 | `0x140e8de10` | `CSidePopupConditionQuestProgress::vfunc_2` | yes |
 | 3 | `0x140e8de60` | `CSidePopupConditionQuestProgress::vfunc_3` | yes |
@@ -3117,7 +3117,7 @@ COL `0x14327b7f8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140e917f0` | `CSidePopupConditionQuestSatisfied::~CSidePopupConditionQuestSatisfied` | - |
+| 0 | `0x140e917f0` | `CSidePopupConditionQuestSatisfied::`<br>`~CSidePopupConditionQuestSatisfied` | - |
 | 1 | `0x140e8d9f0` | `CSidePopupConditionQuestSatisfied::GetTypeName` | yes |
 | 2 | `0x140e8d860` | `CSidePopupCondition::vfunc_2` | yes |
 | 3 | `0x140e91ba0` | `CSidePopupCondition::vfunc_3` | - |
@@ -3190,7 +3190,7 @@ RTTI `name` · TD `0x143a95258` · 1 RTTI vftables, 1 slots · flags: rtti-vftab
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `TSingleton<class CSkillCollisionManager>` | 0 | -1 | 0 | 0 | 64 | yes |
+| 1 | `TSingleton<class`<br>`CSkillCollisionManager>` | 0 | -1 | 0 | 0 | 64 | yes |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
@@ -3233,7 +3233,7 @@ RTTI `CSkillMagicControlGuide` · TD `0x143a82630` · 2 RTTI vftables, 136 slots
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0xda8 | `MS2Ptr<Unk_SkillMagicInfo>` | `m_spInfo` |  |
-| +0xdb8 | `efd::Point3` | `m_kAim` | (assigned with Point3::operator= 0x140194470) |
+| +0xdb8 | `efd::Point3` | `m_kAim` | (assigned with Point3::operator=<br>0x140194470) |
 | +0xdc4 | `bool` | `m_bControl` |  |
 | +0xdc8 | `float` | `m_fDc8` |  |
 | +0xdcc | `float` | `m_fDcc` |  |
@@ -3243,9 +3243,9 @@ RTTI `CSkillMagicControlGuide` · TD `0x143a82630` · 2 RTTI vftables, 136 slots
 |---|---|---|---|---|
 | 0 | own | `~CSkillMagicControlGuide` | `0x1410a5e50` | `virtual ~CSkillMagicControlGuide()` |
 | 11 | own | `vfunc_11` | `0x1410a65c0` | `virtual int vfunc_11() override` |
-| 24 | own | `vfunc_24` | `0x1410a65e0` | `virtual void vfunc_24(int n) override` |
-| 53 | own | `vfunc_53` | `0x1410a6840` | `virtual void vfunc_53(float f) override` |
-| 125 | own | `vfunc_125` | `0x1410a64d0` | `virtual void vfunc_125(double fTime) override` |
+| 24 | own | `vfunc_24` | `0x1410a65e0` | `virtual void vfunc_24(int n)`<br>`override` |
+| 53 | own | `vfunc_53` | `0x1410a6840` | `virtual void vfunc_53(float f)`<br>`override` |
+| 125 | own | `vfunc_125` | `0x1410a64d0` | `virtual void vfunc_125(double fTime)`<br>`override` |
 | 127 | own | `vfunc_127` | `0x1410a60e0` | `virtual void vfunc_127() override` |
 | 128 | own | `vfunc_128` | `0x1410a63d0` | `virtual void vfunc_128() override` |
 
@@ -3561,7 +3561,7 @@ RTTI `CSkillSystem` · TD `0x143a953b8` · 1 RTTI vftables, 1 slots · flags: rt
 | +0x10 | `float` | `m_fLastCastTime` |  |
 | +0x14 | `int` | `m_nLastCastSkill` |  |
 | +0x18 | `int` | `m_nShowError` | (1) |
-| +0x20 | `ATL::CAtlMap<unsigned __int64, Unk_SkillCooltime>` | `m_mapCooltime` | by the cooldown key |
+| +0x20 | `ATL::CAtlMap<unsigned __int64,`<br>`Unk_SkillCooltime>` | `m_mapCooltime` | by the cooldown key |
 | +0x68 | `std::vector<MS2Ptr<stEmotion> >` | `m_vEmotions` |  |
 | +0x80 | `int` | `m_nGroundState` |  |
 | +0x84 | `float` | `m_fGroundDistance` |  |
@@ -3570,7 +3570,7 @@ RTTI `CSkillSystem` · TD `0x143a953b8` · 1 RTTI vftables, 1 slots · flags: rt
 | +0xc0 | `ATL::CAtlList<unsigned>` | `m_lstLapenChains` |  |
 | +0xf0 | `int` | `m_nLapenJob` | (1) |
 | +0xf4 | `int` | `m_nf4` |  |
-| +0xf8 | `ATL::CAtlList<MS2Ptr<CSkillCompactControlConfig> >` | `m_lstCompact` |  |
+| +0xf8 | `ATL::CAtlList<MS2Ptr<`<br>`CSkillCompactControlConfig> >` | `m_lstCompact` |  |
 | +0x128 | `MS2Ptr<CSkillCompactControlConfig>` | `m_spCompact` |  |
 | +0x138 | `unsigned` | `m_nLapenTick` |  |
 | +0x13c | `int` | `m_nLapenDirty` | (1) |
@@ -3679,7 +3679,7 @@ RTTI `CSliderProp` · TD `0x143a97278` · 1 RTTI vftables, 50 slots · flags: rt
 |---|---|---|---|---|
 | 0 | own | `~CSliderProp` | `0x141856ac0` | `virtual ~CSliderProp() = default` |
 | 1 | own | `OnUpdateValue` | `0x141855a30` | `virtual BOOL OnUpdateValue()` |
-| 2 | own | `CreateInPlaceEdit` | `0x141855ba0` | `virtual CWnd* CreateInPlaceEdit(CRect rectEdit, BOOL& bDefaultFormat)` |
+| 2 | own | `CreateInPlaceEdit` | `0x141855ba0` | `virtual CWnd* CreateInPlaceEdit(CRect`<br>`rectEdit, BOOL& bDefaultFormat)` |
 | 3 | own | `OnSetCursor` | `0x141856de0` | `virtual BOOL OnSetCursor() const` |
 
 ### Vftable `0x142f864e8` · subobject +0x0 · 50 slots
@@ -4058,7 +4058,7 @@ COL `0x143274a30` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140dd75d0` | `CSmartPushAutoFunctionCubeObject::~CSmartPushAutoFunctionCubeObject` | - |
+| 0 | `0x140dd75d0` | `CSmartPushAutoFunctionCubeObject::`<br>`~CSmartPushAutoFunctionCubeObject` | - |
 | 1 | `0x1401f8450` | `ClassObject::GetTypeName` | yes |
 | 2 | `0x140dd7930` | `CSmartPush::vfunc_2` | yes |
 | 3 | `0x140dd2fc0` | `CSmartPushAutoInteraction::vfunc_3` | yes |
@@ -4107,7 +4107,7 @@ COL `0x143274de8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140dd7610` | `CSmartPushAutoFunctionCubeObjectBuffItem::~CSmartPushAutoFunctionCubeObjectBuffItem` | - |
+| 0 | `0x140dd7610` | `CSmartPushAutoFunctionCubeObjectBuffItem::`<br>`~CSmartPushAutoFunctionCubeObjectBuffItem` | - |
 | 1 | `0x1401f8450` | `ClassObject::GetTypeName` | yes |
 | 2 | `0x140dd7930` | `CSmartPush::vfunc_2` | yes |
 | 3 | `0x140dd4c00` | `CSmartPushAutoFunctionCubeObjectBuffItem::vfunc_3` | yes |
@@ -4336,7 +4336,7 @@ COL `0x143274d48` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140dd7710` | `CSmartPushAutoInteractObjectBuffItem::~CSmartPushAutoInteractObjectBuffItem` | - |
+| 0 | `0x140dd7710` | `CSmartPushAutoInteractObjectBuffItem::`<br>`~CSmartPushAutoInteractObjectBuffItem` | - |
 | 1 | `0x1401f8450` | `ClassObject::GetTypeName` | yes |
 | 2 | `0x140dd7930` | `CSmartPush::vfunc_2` | yes |
 | 3 | `0x140dd4780` | `CSmartPushAutoInteractObjectBuffItem::vfunc_3` | yes |
@@ -4464,10 +4464,10 @@ RTTI `CSmartPushAutoPlayInstrument` · TD `0x143a78590` · 1 RTTI vftables, 13 s
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `GetTypeName` | `0x140dd0c90` | `virtual CStringW GetTypeName()` |
-| 1 | own | `~CSmartPushAutoPlayInstrument` | `0x140dd0d20` | `virtual ~CSmartPushAutoPlayInstrument()` |
+| 1 | own | `~CSmartPushAutoPlayInstrument` | `0x140dd0d20` | `virtual`<br>`~CSmartPushAutoPlayInstrument()` |
 | 2 | own | `vfunc_2` | `0x140dd0d50` | `virtual void vfunc_2()` |
 | 3 | own | `vfunc_3` | `0x140dd1100` | `virtual void vfunc_3()` |
-| 4 | own | `vfunc_4` | `0x140dd1800` | `virtual void vfunc_4(int nValue)` |
+| 4 | own | `vfunc_4` | `0x140dd1800` | `virtual void vfunc_4(int`<br>`nValue)` |
 | 6 | own | `vfunc_6` | `0x140dd1830` | `virtual int vfunc_6()` |
 | 7 | own | `vfunc_7` | `0x140dd18d0` | `virtual CStringW vfunc_7()` |
 | 8 | own | `vfunc_8` | `0x140dd1990` | `virtual CStringW vfunc_8()` |
@@ -4539,7 +4539,7 @@ RTTI `CSmartPushManager` · TD `0x143a78938` · 1 RTTI vftables, 1 slots · flag
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `TSingleton<class CSmartPushManager>` | 0 | -1 | 0 | 0 | 64 | yes |
+| 1 | `TSingleton<class`<br>`CSmartPushManager>` | 0 | -1 | 0 | 0 | 64 | yes |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
@@ -4624,7 +4624,7 @@ RTTI `CSmartPushSafeWaterRiding` · TD `0x143a785f8` · 1 RTTI vftables, 13 slot
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `GetTypeName` | `0x140dd2540` | `virtual CStringW GetTypeName()` |
-| 1 | own | `~CSmartPushSafeWaterRiding` | `0x140dd25d0` | `virtual ~CSmartPushSafeWaterRiding()` |
+| 1 | own | `~CSmartPushSafeWaterRiding` | `0x140dd25d0` | `virtual`<br>`~CSmartPushSafeWaterRiding()` |
 | 6 | own | `vfunc_6` | `0x140dd2600` | `virtual int vfunc_6()` |
 | 7 | own | `vfunc_7` | `0x140dd2790` | `virtual CStringW vfunc_7()` |
 | 9 | own | `vfunc_9` | `0x140dd2850` | `virtual CStringW vfunc_9()` |
@@ -4668,9 +4668,9 @@ RTTI `CSmartPushSafeWaterRidingToggle` · TD `0x143a78628` · 1 RTTI vftables, 1
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `GetTypeName` | `0x140dd29c0` | `virtual CStringW GetTypeName()` |
-| 1 | own | `~CSmartPushSafeWaterRidingToggle` | `0x140dd2a50` | `virtual ~CSmartPushSafeWaterRidingToggle()` |
+| 1 | own | `~CSmartPushSafeWaterRidingToggle` | `0x140dd2a50` | `virtual`<br>`~CSmartPushSafeWaterRidingToggle(`<br>`)` |
 | 3 | own | `vfunc_3` | `0x140dd2a80` | `virtual void vfunc_3()` |
-| 4 | own | `vfunc_4` | `0x140dd2d90` | `virtual void vfunc_4(int nValue)` |
+| 4 | own | `vfunc_4` | `0x140dd2d90` | `virtual void vfunc_4(int`<br>`nValue)` |
 | 6 | own | `vfunc_6` | `0x140dd2b30` | `virtual int vfunc_6()` |
 | 7 | own | `vfunc_7` | `0x140dd2cc0` | `virtual CStringW vfunc_7()` |
 | 11 | own | `vfunc_11` | `0x140dd2d80` | `virtual bool vfunc_11()` |
@@ -4682,7 +4682,7 @@ COL `0x143274878` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140dd78d0` | `CSmartPushSafeWaterRidingToggle::~CSmartPushSafeWaterRidingToggle` | yes |
+| 0 | `0x140dd78d0` | `CSmartPushSafeWaterRidingToggle::`<br>`~CSmartPushSafeWaterRidingToggle` | yes |
 | 1 | `0x140dd29c0` | `CSmartPushSafeWaterRidingToggle::GetTypeName` | yes |
 | 2 | `0x140dd7930` | `CSmartPush::vfunc_2` | yes |
 | 3 | `0x140dd2a80` | `CSmartPushSafeWaterRidingToggle::vfunc_3` | yes |
@@ -4867,8 +4867,8 @@ RTTI `CSoundDlg` · TD `0x143a95540` · 2 RTTI vftables, 102 slots · flags: vta
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~CSoundDlg` | `0x141774460` | `virtual ~CSoundDlg()` |
-| 66 | own | `DoDataExchange` | - | `virtual void DoDataExchange(CDataExchange* pDX)` |
-| 69 | own | `PreTranslateMessage` | - | `virtual BOOL PreTranslateMessage(MSG* pMsg)` |
+| 66 | own | `DoDataExchange` | - | `virtual void DoDataExchange(`<br>`CDataExchange* pDX)` |
+| 69 | own | `PreTranslateMessage` | - | `virtual BOOL PreTranslateMessage(MSG*`<br>`pMsg)` |
 | 96 | own | `OnInitDialog` | - | `virtual BOOL OnInitDialog()` |
 
 ### Vftable `0x142f63698` · subobject +0x0 · 101 slots
@@ -5003,7 +5003,7 @@ RTTI `CSoundEvent` · TD `0x143a955e8` · 1 RTTI vftables, 1 slots · flags: rtt
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x18 | `CTwoCircleCollision*` | `m_pRange` | attenuation shape (null when the event has no 3D distances) |
+| +0x18 | `CTwoCircleCollision*` | `m_pRange` | attenuation shape (null when the event has no 3D<br>distances) |
 | +0x20 | `FMOD::Event*` | `m_pEvent` |  |
 | +0x28 | `int` | `m_nStarted` |  |
 | +0x2c | `int` | `m_nStopped` |  |
@@ -5046,13 +5046,13 @@ RTTI `CSoundEventEffect` · TD `0x143a955c0` · 1 RTTI vftables, 13 slots · fla
 | +0x40 | `MS2Ptr<CSoundEvent>` | `m_spSound` |  |
 | +0x50 | `bool` | `m_bDoNotStop` |  |
 | +0x51 | `bool` | `m_bStopRequested` |  |
-| +0x58 | `double` | `m_dStopTime` | stop requested: the sound is released at this time |
+| +0x58 | `double` | `m_dStopTime` | stop requested: the sound is released<br>at this time |
 | +0x60 | `CString` | `m_strExtra` | param m_strExtra |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~CSoundEventEffect` | `0x1417766e0` | `virtual ~CSoundEventEffect()` |
-| 3 | own | `vfunc_3` | `0x141776760` | `virtual bool vfunc_3(const CEffectParam* pParam, Unk_EffectTarget* pTarget)` |
+| 3 | own | `vfunc_3` | `0x141776760` | `virtual bool vfunc_3(const CEffectParam*`<br>`pParam, Unk_EffectTarget* pTarget)` |
 | 4 | own | `vfunc_4` | `0x141777370` | `virtual void vfunc_4()` |
 | 5 | own | `vfunc_5` | `0x141777520` | `virtual void vfunc_5()` |
 | 7 | own | `vfunc_7` | `0x141777670` | `virtual void vfunc_7()` |
@@ -5101,7 +5101,7 @@ RTTI `CSoundEventEffectParam` · TD `0x143a95590` · 1 RTTI vftables, 8 slots ·
 | +0x49 | `bool` | `m_bApplyNodeTransform` | "applyNodeTransform" |
 | +0x4a | `bool` | `m_bDoNotStop` | "doNotStop" |
 | +0x4c | `float` | `m_fVolume` | = 1 |
-| +0x50 | `float` | `m_fViewDistance` | "forceHearDistance" (0 = use the table) |
+| +0x50 | `float` | `m_fViewDistance` | "forceHearDistance" (0 = use<br>the table) |
 | +0x58 | `CString` | `m_strExtra` |  |
 | +0x60 | `CString` | `m_strEvent` | "event" |
 | +0x68 | `CString` | `m_strGroup` | "group" |
@@ -5109,8 +5109,8 @@ RTTI `CSoundEventEffectParam` · TD `0x143a95590` · 1 RTTI vftables, 8 slots ·
 | +0x78 | `bool` | `m_bByJob` | "byJob" |
 | +0x79 | `bool` | `m_bSkipMusicConcert` | "isSkipMusicConcert" |
 | +0x7c | `unsigned` | `m_nCooltimeId` | "cooltimeID" |
-| +0x80 | `ATL::CAtlMap<Unk_SoundJobCode, CString>` | `m_mapJobEvent` | job -> event |
-| +0xc8 | `ATL::CAtlMap<Unk_SoundJobCode, float>` | `m_mapJobDelay` | job -> start delay |
+| +0x80 | `ATL::CAtlMap<`<br>`Unk_SoundJobCode, CString>` | `m_mapJobEvent` | job -> event |
+| +0xc8 | `ATL::CAtlMap<`<br>`Unk_SoundJobCode, float>` | `m_mapJobDelay` | job -> start delay |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -5160,12 +5160,12 @@ RTTI `CSoundEventMgr` · TD `0x143a95610` · 1 RTTI vftables, 1 slots · flags: 
 | +0x30 | `bool` | `m_b30` | = true |
 | +0x38 | `TToolHistory<MusicData>` | `m_histMusic` |  |
 | +0x58 | `TToolHistory<ReverbData>` | `m_histReverb` |  |
-| +0x78 | `std::map<unsigned int, TToolHistory<ParamVaule> >` | `m_mapParams` | music parameter histories by id |
+| +0x78 | `std::map<unsigned int,`<br>`TToolHistory<ParamVaule> >` | `m_mapParams` | music parameter histories by<br>id |
 | +0x88 | `int` | `m_bMusicPlaying` |  |
 | +0x8c | `int` | `m_bReady` |  |
 | +0x90 | `FMOD::EventCategory*` | `m_apCategory[11]` | effect, environment, ... |
-| +0xe8 | `std::map<Unk_EntityPtr, MS2Ptr<CSoundEvent> >` | `m_mapEnvSounds` |  |
-| +0xf8 | `std::map<std::string, FMOD::EventGroup*>` | `m_mapGroups` |  |
+| +0xe8 | `std::map<Unk_EntityPtr, MS2Ptr<`<br>`CSoundEvent> >` | `m_mapEnvSounds` |  |
+| +0xf8 | `std::map<std::string, FMOD::`<br>`EventGroup*>` | `m_mapGroups` |  |
 | +0x108 | `std::map<int, Unk_SoundFade>` | `m_mapFades` |  |
 | +0x118 | `int` | `m_n118` |  |
 
@@ -5210,7 +5210,7 @@ RTTI `CSoundMusicEffect` · TD `0x143a95748` · 1 RTTI vftables, 13 slots · 13 
 |---|---|---|---|---|
 | 0 | own | `~CSoundMusicEffect` | `0x141790060` | `virtual ~CSoundMusicEffect()` |
 | 2 | own | `GetRTTI` | `0x141790760` | `virtual const NiRTTI* GetRTTI() const` |
-| 3 | own | `vfunc_3` | `0x1417900e0` | `virtual bool vfunc_3(const CEffectParam* pParam, Unk_EffectTarget* pTarget)` |
+| 3 | own | `vfunc_3` | `0x1417900e0` | `virtual bool vfunc_3(const CEffectParam*`<br>`pParam, Unk_EffectTarget* pTarget)` |
 | 9 | own | `vfunc_9` | `0x1417902b0` | `virtual bool vfunc_9()` |
 | 12 | own | `vfunc_12` | `0x141790750` | `virtual int vfunc_12()` |
 
@@ -5319,7 +5319,7 @@ RTTI `CSoundService` · TD `0x143a95968` · 2 RTTI vftables, 17 slots · flags: 
 |---|---|---|---|---|
 | 0 | own | `~CSoundService` | `0x1417ae650` | `virtual ~CSoundService()` |
 | 1 | own | `GetDisplayName` | `0x1417ae6e0` | `virtual const char* GetDisplayName() const` |
-| 2 | own | `OnPreInit` | `0x1417b0650` | `virtual efd::SyncResult OnPreInit(efd::IDependencyRegistrar* pRegistrar)` |
+| 2 | own | `OnPreInit` | `0x1417b0650` | `virtual efd::SyncResult OnPreInit(efd::`<br>`IDependencyRegistrar* pRegistrar)` |
 | 3 | own | `OnInit` | `0x1417b06b0` | `virtual efd::AsyncResult OnInit()` |
 | 4 | own | `OnTick` | `0x1417b0730` | `virtual efd::AsyncResult OnTick()` |
 | 5 | own | `OnShutdown` | `0x1417b0d70` | `virtual efd::AsyncResult OnShutdown()` |
@@ -5443,14 +5443,14 @@ RTTI `CStateService` · TD `0x143a96328` · 2 RTTI vftables, 17 slots · flags: 
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x28 | `ATL::CRBMap<unsigned, efd::SmartPointer<CSceneStateBase>, Unk_SMSceneTraits>` | `m_mapScenes` | scene id -> scene state |
+| +0x28 | `ATL::CRBMap<unsigned, efd::SmartPointer<`<br>`CSceneStateBase>, Unk_SMSceneTraits>` | `m_mapScenes` | scene id -> scene state |
 | +0x58 | `efd::SmartPointer<CSceneStateBase>` | `m_spCurrent` |  |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~CStateService` | `0x1417e2510` | `virtual ~CStateService()` |
 | 1 | own | `GetDisplayName` | `0x1417e2580` | `virtual const char* GetDisplayName() const` |
-| 2 | own | `OnPreInit` | `0x1417e2a60` | `virtual efd::SyncResult OnPreInit(efd::IDependencyRegistrar* pRegistrar)` |
+| 2 | own | `OnPreInit` | `0x1417e2a60` | `virtual efd::SyncResult OnPreInit(efd::`<br>`IDependencyRegistrar* pRegistrar)` |
 | 3 | own | `OnInit` | `0x1417e30c0` | `virtual efd::AsyncResult OnInit()` |
 | 4 | own | `OnTick` | `0x1417e3160` | `virtual efd::AsyncResult OnTick()` |
 | 5 | own | `OnShutdown` | `0x1417e3200` | `virtual efd::AsyncResult OnShutdown()` |
@@ -5573,7 +5573,7 @@ RTTI `CStatusEffect` · TD `0x143a96780` · 1 RTTI vftables, 13 slots · 13 reco
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x30 | `int` | `m_nKind` | 0 ice, 1 fire, 2 poison, 3 dark, 4 super, 7 other |
+| +0x30 | `int` | `m_nKind` | 0 ice, 1 fire, 2 poison, 3 dark, 4 super,<br>7 other |
 | +0x38 | `efd::SmartPointer<NiNode>` | `m_spNode` | target node |
 | +0x40 | `bool` | `m_bSuper` | category "super": blinks |
 | +0x41 | `bool` | `m_bFlag` | blink phase |
@@ -5582,7 +5582,7 @@ RTTI `CStatusEffect` · TD `0x143a96780` · 1 RTTI vftables, 13 slots · 13 reco
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~CStatusEffect` | `0x1418011e0` | `virtual ~CStatusEffect()` |
-| 3 | own | `vfunc_3` | `0x141801220` | `virtual bool vfunc_3(const CEffectParam* pParam, Unk_EffectTarget* pTarget)` |
+| 3 | own | `vfunc_3` | `0x141801220` | `virtual bool vfunc_3(const CEffectParam*`<br>`pParam, Unk_EffectTarget* pTarget)` |
 | 4 | own | `vfunc_4` | `0x141801520` | `virtual void vfunc_4()` |
 | 7 | own | `vfunc_7` | `0x141801720` | `virtual void vfunc_7()` |
 | 8 | own | `vfunc_8` | `0x1418018b0` | `virtual int vfunc_8(void* pOut)` |
@@ -5719,7 +5719,7 @@ RTTI `CStoryBookData` · TD `0x143a96aa8` · 1 RTTI vftables, 1 slots · flags: 
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x18 | `int` | `m_nType` | 1 book, 2 sketchbook, 3 magazine, 4 adpaper |
+| +0x18 | `int` | `m_nType` | 1 book, 2 sketchbook, 3 magazine, 4<br>adpaper |
 | +0x1c | `int` | `m_nMaxPage` | the highest page number |
 | +0x20 | `ATL::CAtlMap<int, BookPagePtr>` | `m_pages` | page number -> page |
 
@@ -5795,15 +5795,15 @@ RTTI `CSwooshEffect` · TD `0x143a96eb8` · 1 RTTI vftables, 13 slots · 13 reco
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x30 | `NiNodePtr` | `m_spRoot` | "Effect Root" EffectNode (a SeparateNode child holds the mesh) |
+| +0x30 | `NiNodePtr` | `m_spRoot` | "Effect Root" EffectNode (a SeparateNode<br>child holds the mesh) |
 | +0x38 | `NiNodePtr` | `m_spUnused38` | (initialised, never used here) |
 | +0x40 | `NiPointer<CMesh>` | `m_spMesh` | "SwooshEffect" |
-| +0x48 | `NiAVObjectPtr` | `m_spTrail1` | TrailNode1 (node named by the param's node1) |
+| +0x48 | `NiAVObjectPtr` | `m_spTrail1` | TrailNode1 (node named by the param's<br>node1) |
 | +0x50 | `NiAVObjectPtr` | `m_spTrail2` | TrailNode2 |
 | +0x58 | `NiNodePtr` | `m_spTarget` | node the effect follows |
-| +0x60 | `int` | `m_nUVSets` | = 1 (taken from the nif's mesh when there is one) |
-| +0x64 | `int` | `m_nCurveSamples` | samples kept in the ribbon (segments * quality) |
-| +0x68 | `int` | `m_nSegments` | control segments kept (length * sampling rate) |
+| +0x60 | `int` | `m_nUVSets` | = 1 (taken from the nif's mesh when there<br>is one) |
+| +0x64 | `int` | `m_nCurveSamples` | samples kept in the ribbon (segments *<br>quality) |
+| +0x68 | `int` | `m_nSegments` | control segments kept (length * sampling<br>rate) |
 | +0x6c | `int` | `m_unk_6c` |  |
 | +0x70 | `efd::vector<Vector3>` | `m_kPointsA` | trail 1 control points (reserved 0x28) |
 | +0x88 | `efd::vector<Vector3>` | `m_kPointsB` | trail 2 control points |
@@ -5817,7 +5817,7 @@ RTTI `CSwooshEffect` · TD `0x143a96eb8` · 1 RTTI vftables, 13 slots · 13 reco
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~CSwooshEffect` | `0x14181d650` | `virtual ~CSwooshEffect()` |
-| 3 | own | `vfunc_3` | `0x14181d760` | `virtual bool vfunc_3(const CEffectParam* pParam, Unk_EffectTarget* pTarget)` |
+| 3 | own | `vfunc_3` | `0x14181d760` | `virtual bool vfunc_3(const CEffectParam*`<br>`pParam, Unk_EffectTarget* pTarget)` |
 | 4 | own | `vfunc_4` | `0x14181ed70` | `virtual void vfunc_4()` |
 | 7 | own | `vfunc_7` | `0x14181f0c0` | `virtual void vfunc_7()` |
 | 8 | own | `vfunc_8` | `0x14181f140` | `virtual int vfunc_8(void* p)` |
@@ -5863,11 +5863,11 @@ RTTI `CSwooshEffectParam` · TD `0x143a96e88` · 1 RTTI vftables, 8 slots · fla
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0x48 | `CString` | `m_strTexturePath` | "texturePath" (used when there is no nif) |
-| +0x50 | `CString` | `m_strNifPath` | "nifPath" (a model whose first mesh supplies the material) |
+| +0x50 | `CString` | `m_strNifPath` | "nifPath" (a model whose first mesh supplies the<br>material) |
 | +0x58 | `CString` | `m_strNode1` | "node1" |
 | +0x60 | `CString` | `m_strNode2` | "node2" |
 | +0x68 | `float` | `m_fLength` | "length" = 0.1 (seconds of trail) |
-| +0x6c | `int` | `m_nQuality` | "quality" = 4, at most 4 (curve samples per control segment) |
+| +0x6c | `int` | `m_nQuality` | "quality" = 4, at most 4 (curve samples per control<br>segment) |
 | +0x70 | `int` | `m_nAlphaMode` | "alphaMode": SWOOSH 0, STANDARD 1, ADD 2 |
 | +0x74 | `int` | `m_nSampling` | "sampling" = 15, at most 60 (control points per second) |
 
@@ -5959,7 +5959,7 @@ RTTI `name` · TD `0x143a6c578` · 1 RTTI vftables, 2 slots · flags: rtti-vftab
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CTailEffectObjectFromAdditional` | `0x140ad5e80` | `virtual ~CTailEffectObjectFromAdditional()` |
+| 0 | own | `~CTailEffectObjectFromAdditional` | `0x140ad5e80` | `virtual`<br>`~CTailEffectObjectFromAdditional(`<br>`)` |
 
 ### Vftable `0x142dd4b00` · subobject +0x0 · 2 slots
 
@@ -5967,7 +5967,7 @@ COL `0x14325d490` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140ad5ec0` | `CTailEffectObjectFromAdditional::~CTailEffectObjectFromAdditional` | yes |
+| 0 | `0x140ad5ec0` | `CTailEffectObjectFromAdditional::`<br>`~CTailEffectObjectFromAdditional` | yes |
 | 1 | `0x140ad5eb0` | `CTailEffectObjectFromAdditional::vfunc_1` | - |
 
 Vftable symbol(s): `??_7CTailEffectObjectFromAdditional@@6B@`
@@ -5987,7 +5987,7 @@ RTTI `CTakeBoatCinematicComponent` · TD `0x143a82268` · 1 RTTI vftables, 6 slo
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~CTakeBoatCinematicComponent` | `0x141081290` | `virtual ~CTakeBoatCinematicComponent()` |
+| 0 | own | `~CTakeBoatCinematicComponent` | `0x141081290` | `virtual`<br>`~CTakeBoatCinematicComponent()` |
 | 2 | own | `vfunc_2` | `0x1410812c0` | `virtual int vfunc_2(int nMsg)` |
 | 3 | own | `vfunc_3` | `0x141082ea0` | `virtual int vfunc_3()` |
 | 5 | own | `vfunc_5` | `0x1410813a0` | `virtual void vfunc_5(ASObj& obj)` |

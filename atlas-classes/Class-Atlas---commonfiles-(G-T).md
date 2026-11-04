@@ -328,7 +328,7 @@ RTTI `GameEventShutdownInteractObjectId` · TD `0x143a5ab28` · 1 RTTI vftables,
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| - | `std::set<std::pair<unsigned, int> >` | `m_d0` | (field id, object id) of the <v fieldId objectId> rows of m_68 |
+| - | `std::set<std::pair<unsigned, int> >` | `m_d0` | (field id, object id) of the <v fieldId<br>objectId> rows of m_68 |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -345,7 +345,7 @@ COL `0x1432352c0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1403eb010` | `GameEventShutdownInteractObjectId::~GameEventShutdownInteractObjectId` | - |
+| 0 | `0x1403eb010` | `GameEventShutdownInteractObjectId::`<br>`~GameEventShutdownInteractObjectId` | - |
 | 1 | `0x1403cac50` | `GameEventShutdownInteractObjectId::GetTypeName` | yes |
 | 2 | `0x1403cad10` | `GameEventShutdownInteractObjectId::vfunc_2` | yes |
 | 3 | `0x1403cae60` | `GameEventShutdownInteractObjectId::vfunc_3` | yes |
@@ -638,7 +638,7 @@ RTTI `GameEventStampEvent` · TD `0x143a5a5a8` · 1 RTTI vftables, 10 slots · f
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| - | `bool` | `m_d0` | copied to the context (+0x9c); GameEventStampEventChar clears it |
+| - | `bool` | `m_d0` | copied to the context (+0x9c);<br>GameEventStampEventChar clears it |
 | - | `char` | `m_pad_d1[7]` |  |
 | - | `MS2Ptr<StampEventContext>` | `m_d8` |  |
 
@@ -775,7 +775,7 @@ RTTI `GameEventStringBoard` · TD `0x143a5be68` · 1 RTTI vftables, 10 slots · 
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~GameEventStringBoard` | `0x14041edf0` | `virtual ~GameEventStringBoard() = default` |
+| 0 | own | `~GameEventStringBoard` | `0x14041edf0` | `virtual ~GameEventStringBoard() =`<br>`default` |
 | 1 | own | `GetTypeName` | `0x14041e990` | `virtual CStringW GetTypeName()` |
 | 2 | own | `vfunc_2` | `0x14041ea50` | `virtual void vfunc_2()` |
 | 3 | own | `vfunc_3` | `0x14041eaa0` | `virtual void vfunc_3(Unk_GEOut* out)` |
@@ -818,10 +818,10 @@ RTTI `GameEventStringBoardLink` · TD `0x143a5be98` · 1 RTTI vftables, 10 slots
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~GameEventStringBoardLink` | `0x14041ee10` | `virtual ~GameEventStringBoardLink() = default` |
+| 0 | own | `~GameEventStringBoardLink` | `0x14041ee10` | `virtual ~GameEventStringBoardLink()`<br>`= default` |
 | 1 | own | `GetTypeName` | `0x14041ebe0` | `virtual CStringW GetTypeName()` |
 | 2 | own | `vfunc_2` | `0x14041ec90` | `virtual void vfunc_2()` |
-| 3 | own | `vfunc_3` | `0x14041eca0` | `virtual void vfunc_3(Unk_GEOut* out)` |
+| 3 | own | `vfunc_3` | `0x14041eca0` | `virtual void vfunc_3(Unk_GEOut*`<br>`out)` |
 | 4 | own | `vfunc_4` | `0x14041ece0` | `virtual void vfunc_4(Unk_GEIn* in)` |
 | 5 | own | `OnStart` | `0x14041ed30` | `virtual void OnStart()` |
 | 6 | own | `vfunc_6` | `0x14041ed90` | `virtual void vfunc_6()` |
@@ -1332,7 +1332,7 @@ RTTI `GameEventUserValue` · TD `0x143a5bef0` · 1 RTTI vftables, 2 slots · fla
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~GameEventUserValue` | `0x140420300` | `virtual ~GameEventUserValue() = default` |
-| 1 | own | `OnChanged` | `0x14041fbf0` | `virtual void OnChanged(VariablePtr variable)` |
+| 1 | own | `OnChanged` | `0x14041fbf0` | `virtual void OnChanged(VariablePtr`<br>`variable)` |
 
 ### Vftable `0x142d45cd0` · subobject +0x0 · 2 slots
 
@@ -1476,7 +1476,7 @@ RTTI `ObjectData::HideAndSeek` · TD `0x143a5c9a8` · 1 RTTI vftables, 1 slots �
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CObjectCount<class HideAndSeek::ObjectData>` | 40 | -1 | 0 | 0 | 64 | - |
+| 1 | `CObjectCount<class HideAndSeek::`<br>`ObjectData>` | 40 | -1 | 0 | 0 | 64 | - |
 | 2 | `CCacheData` | 0 | -1 | 0 | 1 | 64 | yes |
 | 3 | `CPtred` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -1533,8 +1533,8 @@ RTTI `IBufferCrypter` · TD `0x143a546c0` · 1 RTTI vftables, 3 slots · 3 recov
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `Init` | - | `virtual void Init() = 0` |
-| 1 | own | `Encrypt` | - | `virtual void Encrypt(BYTE* pBuffer, UINT nSize, unsigned* pKey) = 0` |
-| 2 | own | `Decrypt` | - | `virtual BOOL Decrypt(BYTE* pBuffer, UINT nSize, unsigned* pKey) = 0` |
+| 1 | own | `Encrypt` | - | `virtual void Encrypt(BYTE* pBuffer, UINT nSize,`<br>`unsigned* pKey) = 0` |
+| 2 | own | `Decrypt` | - | `virtual BOOL Decrypt(BYTE* pBuffer, UINT nSize,`<br>`unsigned* pKey) = 0` |
 
 ### Vftable `0x142cee440` · subobject +0x0 · 3 slots
 
@@ -1905,14 +1905,14 @@ RTTI `ItemDropData` · TD `0x143a56798` · 1 RTTI vftables, 5 slots · flags: rt
 | +0x3c | `bool` | `m_showIconOnGachaUI` |  |
 | +0x40 | `std::set<unsigned>` | `m_mapDependency` |  |
 | +0x50 | `ItemDropCount` | `m_count` | minCount/maxCount |
-| +0x58 | `ItemDropPicker<ItemDropGrade>` | `m_grade` | grade/gradeProbability |
+| +0x58 | `ItemDropPicker<`<br>`ItemDropGrade>` | `m_grade` | grade/gradeProbability |
 | +0x70 | `MS2Ptr<ItemDropItemLife>` | `m_itemLife` |  |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `Load` | - | `virtual bool Load(Unk_140165cf0* pElem)` |
 | 1 | own | `GetTypeName` | - | `virtual CString GetTypeName()` |
-| 2 | own | `GetDropRank` | - | `virtual int GetDropRank(int nArg, int nLevel, bool bAssist)` |
+| 2 | own | `GetDropRank` | - | `virtual int GetDropRank(int nArg, int nLevel, bool`<br>`bAssist)` |
 | 3 | own | `PickGrade` | - | `virtual int PickGrade()` |
 
 ### Vftable `0x142d24a60` · subobject +0x0 · 5 slots
@@ -2077,7 +2077,7 @@ RTTI `ItemDropGlobalBox` · TD `0x143a56850` · 1 RTTI vftables, 1 slots · flag
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0x18 | `unsigned` | `m_unk_18` |  |
-| +0x20 | `std::map<int, ItemDropPicker<int>>` | `m_dropCount` | keyed by the drop rate in percent |
+| +0x20 | `std::map<int, ItemDropPicker<`<br>`int>>` | `m_dropCount` | keyed by the drop rate in<br>percent |
 | +0x30 | `unsigned` | `m_dropGroupIDs` |  |
 | +0x34 | `bool` | `m_isOwnerDrop` |  |
 | +0x38 | `unsigned` | `m_minLevel` |  |
@@ -2193,8 +2193,8 @@ RTTI `ItemDropIndividualGroup` · TD `0x143a568a8` · 1 RTTI vftables, 1 slots �
 |---|---|---|---|
 | +0x18 | `unsigned` | `m_dropGroupID` |  |
 | +0x20 | `ItemDropPicker<int>` | `m_dropCount` | dropCount/dropCountProbability |
-| +0x38 | `ItemDropPicker<ItemDropDataIndividual*>` | `m_dataPicker` |  |
-| +0x50 | `std::vector<MS2Ptr<ItemDropDataIndividual>>` | `m_items` |  |
+| +0x38 | `ItemDropPicker<`<br>`ItemDropDataIndividual*>` | `m_dataPicker` |  |
+| +0x50 | `std::vector<MS2Ptr<`<br>`ItemDropDataIndividual>>` | `m_items` |  |
 | +0x68 | `unsigned` | `m_dropGroupMinLevel` |  |
 | +0x6c | `unsigned` | `m_smartDropRate` |  |
 | +0x70 | `bool` | `m_isApplySmartGenderDrop` |  |
@@ -2335,9 +2335,9 @@ RTTI `ItemDropTable` · TD `0x143a56770` · 2 RTTI vftables, 2 slots · flags: v
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | static | `bool` | `s_bInit` |  |
-| +0x10 | `std::unordered_map<unsigned, MS2Ptr<ItemDropGlobalGroup>>` | `m_globalGroups` |  |
-| +0x50 | `std::unordered_map<unsigned, MS2Ptr<ItemDropGlobalBoxGroup>>` | `m_globalBoxes` |  |
-| +0x90 | `std::unordered_map<unsigned, MS2Ptr<ItemDropIndividualBox>>` | `m_individualBoxes` |  |
+| +0x10 | `std::unordered_map<unsigned, MS2Ptr<ItemDropGlobalGroup>`<br>`>` | `m_globalGroups` |  |
+| +0x50 | `std::unordered_map<unsigned, MS2Ptr<`<br>`ItemDropGlobalBoxGroup>>` | `m_globalBoxes` |  |
+| +0x90 | `std::unordered_map<unsigned, MS2Ptr<`<br>`ItemDropIndividualBox>>` | `m_individualBoxes` |  |
 | +0xd0 | `CLockCriticalSection` | `m_lock` |  |
 | - | `std::map<unsigned long, bool>` | `m_unk_100` |  |
 
@@ -2442,7 +2442,7 @@ RTTI `ItemGachaBoxTable` · TD `0x143a5e170` · 1 RTTI vftables, 1 slots · flag
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `TSingleton<class ItemGachaBoxTable>` | 0 | -1 | 0 | 0 | 64 | yes |
+| 1 | `TSingleton<class`<br>`ItemGachaBoxTable>` | 0 | -1 | 0 | 0 | 64 | yes |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
@@ -2684,7 +2684,7 @@ RTTI `ItemOptionRandomContext` · TD `0x143a5eb48` · 1 RTTI vftables, 1 slots �
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x18 | `int` | `m_nType` | which table value FUN_1405d2800 reads (1, 2 or other) |
+| +0x18 | `int` | `m_nType` | which table value FUN_1405d2800 reads (1, 2<br>or other) |
 | +0x20 | `MS2Ptr<CItemOption>` | `m_spOption` |  |
 | +0x30 | `MS2Ptr<Unk_1405e74c0>` | `m_spTarget` |  |
 | +0x40 | `MS2Ptr<ItemOptionRandom>` | `m_spRandom` |  |
@@ -2876,7 +2876,7 @@ RTTI `JobData` · TD `0x143a60480` · 1 RTTI vftables, 1 slots · flags: offsets
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| static | `ATL::CAtlMap<unsigned, unsigned short>` | `s_skillMaxLevel` | maxLevel by skill id (all jobs) |
+| static | `ATL::CAtlMap<unsigned,`<br>`unsigned short>` | `s_skillMaxLevel` | maxLevel by skill id (all<br>jobs) |
 | +0x18 | `CString` | `m_characterVoice` |  |
 | +0x20 | `int` | `m_defaultWeaponSlot` |  |
 | +0x28 | `std::vector<unsigned>` | `m_startItems` |  |
@@ -2989,7 +2989,7 @@ RTTI `class` · TD `0x143a60418` · 1 RTTI vftables, 8 slots · flags: assumed-n
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0x18 | `CLockCriticalSection` | `m_lock` |  |
-| +0x48 | `std::map<int, long>` | `m_usedPoints` | by job level (not map<int,int>: the exe has a separate copy of |
+| +0x48 | `std::map<int, long>` | `m_usedPoints` | by job level (not map<int,int>: the exe has a<br>separate copy of |
 | +0x58 | `int` | `m_nTotalPoint` |  |
 | +0x5c | `int` | `m_nRank` |  |
 | +0x60 | `JobDataPtr` | `m_spJob` |  |
@@ -2998,9 +2998,9 @@ RTTI `class` · TD `0x143a60418` · 1 RTTI vftables, 8 slots · flags: assumed-n
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~JobSystem` | `0x140638180` | `virtual ~JobSystem()` |
-| 1 | own | `vfunc_1` | `0x140638690` | `virtual MS2Ptr<SkillLevelData> vfunc_1(unsigned nSkillId)` |
+| 1 | own | `vfunc_1` | `0x140638690` | `virtual MS2Ptr<SkillLevelData> vfunc_1(unsigned`<br>`nSkillId)` |
 | 2 | own | `vfunc_2` | `0x140638980` | `virtual bool vfunc_2(unsigned nSkillId)` |
-| 3 | own | `vfunc_3` | `0x140638a30` | `virtual void vfunc_3(int nJobGroup, unsigned nSkillId, unsigned short nLevel)` |
+| 3 | own | `vfunc_3` | `0x140638a30` | `virtual void vfunc_3(int nJobGroup, unsigned`<br>`nSkillId, unsigned short nLevel)` |
 | 4 | own | `vfunc_4` | `0x140638c70` | `virtual void vfunc_4(unsigned short nLevel)` |
 | 5 | own | `vfunc_5` | `0x140638c90` | `virtual unsigned short vfunc_5(unsigned nSkillId)` |
 | 6 | own | `vfunc_6` | `0x140638cb0` | `virtual void vfunc_6(COutputStream& os)` |
@@ -3081,8 +3081,8 @@ RTTI `LimitedQuantityContext` · TD `0x143a5b8c8` · 1 RTTI vftables, 1 slots ·
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x18 | `unsigned` | `m_eventId` | (unsigned: CGameEventValueLimitedQuantity::Add indexes its map<unsigned> with it) |
-| - | `unsigned` | `m_1c` | key of CGameEventValueLimitedQuantity::m_keys |
+| +0x18 | `unsigned` | `m_eventId` | (unsigned:<br>CGameEventValueLimitedQuantity::Add<br>indexes its map<unsigned> with it) |
+| - | `unsigned` | `m_1c` | key of<br>CGameEventValueLimitedQuantity::m_keys |
 | - | `int` | `m_20` |  |
 | - | `int` | `m_pad_24` |  |
 | +0x28 | `std::map<unsigned long, int>` | `m_items` | item id -> quantity |
@@ -3111,7 +3111,7 @@ RTTI `LinearCalculator` · TD `0x143a55928` · 1 RTTI vftables, 1 slots · flags
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `vfunc_0` | - | `virtual float vfunc_0(float fDelta, float fTime, float fDuration, float fDistance)` |
+| 0 | own | `vfunc_0` | - | `virtual float vfunc_0(float fDelta, float fTime, float`<br>`fDuration, float fDistance)` |
 
 ### Vftable `0x142d17598` · subobject +0x0 · 1 slots
 
@@ -3495,7 +3495,7 @@ Vftable symbol(s): `??_7MesoRevivalEventContext@@6B@`
 | +0x08 | `CString` | `name8` | "selfnode" |
 | +0x10 | `CString` | `name10` | "targetnode" |
 | +0x18 | `CString` | `name18` | "attachnode" |
-| +0x20 | `int` | `isNif` | the name ends in ".nif" (otherwise an animation urn) |
+| +0x20 | `int` | `isNif` | the name ends in ".nif" (otherwise<br>an animation urn) |
 | +0x24 | `int` | `pony` | "pony" |
 | +0x28 | `unsigned` | `zalign` | "zalign" |
 | +0x2c | `int` | `replace` | "replace" |
@@ -3505,7 +3505,7 @@ Vftable symbol(s): `??_7MesoRevivalEventContext@@6B@`
 | +0x3c | `unsigned` | `gender` | "gender" (default 2 = both) |
 | +0x40 | `float` | `capscale` | "capscale" (default 1.0) |
 | +0x44 | `float` | `mantlescale` | "mantlescale" (default 1.0) |
-| +0x48 | `int` | `ponyIndex` | running index of the pony parts of a group |
+| +0x48 | `int` | `ponyIndex` | running index of the pony parts of<br>a group |
 | +0x4c | `int` | `weapon` | "weapon" |
 | +0x50 | `int` | `placeable` | "placeable" |
 | +0x58 | `std::vector<MS2Ptr<ItemCustom> >` | `customs` | <custom> children |
@@ -3514,7 +3514,7 @@ Vftable symbol(s): `??_7MesoRevivalEventContext@@6B@`
 | +0x88 | `std::vector<efd::Point3>` | `points` | <userrotation axis> "default" lists |
 | +0xa0 | `std::vector<CString>` | `names` | <physx action> |
 | +0xb8 | `ModelNamedColor` | `colors[4]` | <jointangle> |
-| +0x118 | `std::map<CString, CString>` | `properties` | "capHair" values keyed "B", "C", ... |
+| +0x118 | `std::map<CString, CString>` | `properties` | "capHair" values keyed "B", "C",<br>... |
 | +0x128 | `std::vector<ModelNameEntry>` | `entries[2]` | <dummy> |
 
 ## MsTransform
@@ -3905,7 +3905,7 @@ RTTI `LogContext::Probability` · TD `0x143a626e0` · 1 RTTI vftables, 1 slots �
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x18 | `CString` | `m_strName` | the log name ("ItemOptionRandom_Option", ...) |
+| +0x18 | `CString` | `m_strName` | the log name<br>("ItemOptionRandom_Option", ...) |
 | +0x20 | `std::vector<MS2Ptr<TrialResult> >` | `m_vTrials` |  |
 
 ### Vftable `0x142d84358` · subobject +0x0 · 1 slots
@@ -3936,7 +3936,7 @@ RTTI `QuestAdditionalRewardContext` · TD `0x143a5b788` · 1 RTTI vftables, 1 sl
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x18 | `unsigned` | `m_rates[8]` | exp, meso, guild_fund, guild_exp, guild_coin, lu, karma, menteeCoin |
+| +0x18 | `unsigned` | `m_rates[8]` | exp, meso, guild_fund, guild_exp,<br>guild_coin, lu, karma, menteeCoin |
 | +0x38 | `ATL::CAtlMap<unsigned, unsigned>` | `m_itemRates` | item id -> rate |
 
 ### Vftable `0x142d441a0` · subobject +0x0 · 1 slots
@@ -3968,24 +3968,24 @@ RTTI `name` · TD `0x143a62770` · 2 RTTI vftables, 2 slots · flags: vtable-bas
 |---|---|---|---|
 | static | `bool` | `s_bInit` |  |
 | +0x10 | `CLockCriticalSection` | `m_lock` |  |
-| +0x40 | `std::map<unsigned, MS2Ptr<CQuestData> >` | `m_quests` | by quest id |
+| +0x40 | `std::map<unsigned, MS2Ptr<`<br>`CQuestData> >` | `m_quests` | by quest id |
 | +0x50 | `ATL::CAtlMap<int, IdsPtr>` | `m_chapter` | chapter -> quest ids |
 | +0x98 | `ATL::CAtlMap<int, unsigned>` | `m_98` | chapter -> value |
 | +0xe0 | `ATL::CAtlMap<int, unsigned>` | `m_e0` | chapter -> value |
 | +0x128 | `ATL::CAtlArray<unsigned>` | `m_128` | auto-start quests |
-| +0x148 | `ATL::CAtlMap<unsigned, IdsPtr>` | `m_148[2]` | item id -> quest ids (0 accept, 1 complete) |
+| +0x148 | `ATL::CAtlMap<unsigned, IdsPtr>` | `m_148[2]` | item id -> quest ids (0 accept, 1<br>complete) |
 | +0x1d8 | `ATL::CAtlArray<unsigned>` | `m_1d8` |  |
 | +0x1f8 | `ATL::CAtlMap<unsigned, IdsPtr>` | `m_1f8` |  |
 | +0x240 | `ATL::CAtlMap<unsigned, IdsPtr>` | `m_240` |  |
 | +0x288 | `ATL::CAtlMap<unsigned, unsigned>` | `m_288` |  |
-| +0x2d0 | `ATL::CAtlMap<unsigned, int>` | `m_2d0` | quest id -> 0/1 (finished-dependency cache) |
-| +0x318 | `ATL::CAtlMap<Unk_FameAlliance, IdsPtr>` | `m_318` | alliance -> quest ids |
+| +0x2d0 | `ATL::CAtlMap<unsigned, int>` | `m_2d0` | quest id -> 0/1<br>(finished-dependency cache) |
+| +0x318 | `ATL::CAtlMap<Unk_FameAlliance,`<br>`IdsPtr>` | `m_318` | alliance -> quest ids |
 | +0x360 | `std::vector<unsigned>` | `m_360` |  |
 | +0x378 | `std::vector<MS2Ptr<CQuestData> >` | `m_378` | sorted by level |
 | +0x390 | `ATL::CAtlMap<int, IdsPtr>` | `m_390` | group id -> quest ids |
-| +0x3d8 | `ATL::CAtlMap<int, Unk_SocketPtr<CQuestData::GroupPickData> >` | `m_3d8` | group id -> pick data |
+| +0x3d8 | `ATL::CAtlMap<int, Unk_SocketPtr<`<br>`CQuestData::GroupPickData> >` | `m_3d8` | group id -> pick data |
 | +0x420 | `std::map<int, unsigned>` | `m_420` |  |
-| +0x430 | `std::map<unsigned, std::vector<unsigned> >` | `m_430` | npc id -> quest ids |
+| +0x430 | `std::map<unsigned, std::vector<`<br>`unsigned> >` | `m_430` | npc id -> quest ids |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -4132,7 +4132,7 @@ RTTI `ReactorConditionItem` · TD `0x143a62ba8` · 1 RTTI vftables, 1 slots · f
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~ReactorConditionItem` | `0x14076cdc0` | `virtual ~ReactorConditionItem() = default` |
+| 0 | own | `~ReactorConditionItem` | `0x14076cdc0` | `virtual ~ReactorConditionItem() =`<br>`default` |
 
 ### Vftable `0x142d88840` · subobject +0x0 · 1 slots
 
@@ -4196,7 +4196,7 @@ RTTI `ReactorData` · TD `0x143a62b58` · 1 RTTI vftables, 1 slots · flags: rtt
 | +0x60 | `int` | `m_nReactTimeMSec` | "reactTimeMSec" (15000) |
 | +0x68 | `CStringA` | `m_strConnectedEffect` | "connectedEffect" |
 | +0x70 | `int` | `m_nGameEventId` | "gameEventId" |
-| +0x78 | `ATL::CAtlArray<StatePtr>` | `m_states` | "reactorStateList" (ids resolved through the state table) |
+| +0x78 | `ATL::CAtlArray<StatePtr>` | `m_states` | "reactorStateList" (ids resolved<br>through the state table) |
 | +0x98 | `ATL::CAtlArray<ItemEntity>` | `m_rewards` | "rewardItemListXml" |
 
 | Slot | Vtable | Function | Address | Signature |
@@ -4375,7 +4375,7 @@ RTTI `RewardContentsItemGroup` · TD `0x143a62c30` · 1 RTTI vftables, 1 slots �
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~RewardContentsItemGroup` | `0x140778280` | `virtual ~RewardContentsItemGroup() = default` |
+| 0 | own | `~RewardContentsItemGroup` | `0x140778280` | `virtual ~RewardContentsItemGroup() =`<br>`default` |
 
 ### Vftable `0x142d89618` · subobject +0x0 · 1 slots
 
@@ -4406,7 +4406,7 @@ RTTI `RewardContentsItemTable` · TD `0x143a62c60` · 1 RTTI vftables, 1 slots �
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `~RewardContentsItemTable` | `0x1407782b0` | `virtual ~RewardContentsItemTable() = default` |
+| 0 | own | `~RewardContentsItemTable` | `0x1407782b0` | `virtual ~RewardContentsItemTable() =`<br>`default` |
 
 ### Vftable `0x142d89628` · subobject +0x0 · 1 slots
 
@@ -4430,13 +4430,13 @@ RTTI `RewardContentsTable` · TD `0x143a62cb8` · 1 RTTI vftables, 1 slots · fl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `TSingleton<class RewardContentsTable>` | 0 | -1 | 0 | 0 | 64 | yes |
+| 1 | `TSingleton<class`<br>`RewardContentsTable>` | 0 | -1 | 0 | 0 | 64 | yes |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x08 | `std::map<unsigned, std::vector<__int64> >` | `m_mesoTables` | meso table id -> meso by level |
-| +0x18 | `std::map<unsigned, MS2Ptr<RewardContentsItemTable> >` | `m_itemTables` |  |
-| +0x28 | `std::map<unsigned, MS2Ptr<RewardContents> >` | `m_rewards` |  |
+| +0x08 | `std::map<unsigned, std::vector<`<br>`__int64> >` | `m_mesoTables` | meso table id -> meso by level |
+| +0x18 | `std::map<unsigned, MS2Ptr<`<br>`RewardContentsItemTable> >` | `m_itemTables` |  |
+| +0x28 | `std::map<unsigned, MS2Ptr<`<br>`RewardContents> >` | `m_rewards` |  |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -5528,8 +5528,8 @@ RTTI `SetItemInfo` · TD `0x143a639d0` · 1 RTTI vftables, 1 slots · flags: rtt
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0x18 | `unsigned` | `m_nId` | "id" |
-| +0x20 | `std::vector<unsigned>` | `m_items` | "itemIDs", the item ids of the pieces |
-| +0x38 | `ATL::CAtlMap<unsigned, MS2Ptr<SetItemOptionPart> >` | `m_parts` | the <part>s by piece count |
+| +0x20 | `std::vector<unsigned>` | `m_items` | "itemIDs", the item ids of the<br>pieces |
+| +0x38 | `ATL::CAtlMap<unsigned, MS2Ptr<`<br>`SetItemOptionPart> >` | `m_parts` | the <part>s by piece count |
 | +0x80 | `bool` | `m_bShowEffect` | "showEffectIfItsSetItemMotion" |
 | +0x81 | `bool` | `m_bDisableTooltip` | "isDisableTooltip" |
 
@@ -5753,8 +5753,8 @@ RTTI `SkillAttackData` · TD `0x143a64520` · 1 RTTI vftables, 1 slots · flags:
 | +0x88 | `Unk_RangeProperty` | `m_range` |  |
 | +0x100 | `SkillArrow` | `m_arrow` |  |
 | +0x168 | `SkillDamage` | `m_damage` |  |
-| +0x218 | `std::vector<MS2Ptr<SkillActionAdditional> >` | `m_vAdditional` |  |
-| +0x230 | `std::vector<MS2Ptr<SkillActionSkill> >` | `m_vSkill` |  |
+| +0x218 | `std::vector<MS2Ptr<`<br>`SkillActionAdditional> >` | `m_vAdditional` |  |
+| +0x230 | `std::vector<MS2Ptr<`<br>`SkillActionSkill> >` | `m_vSkill` |  |
 | +0x248 | `SkillPause` | `m_pause` |  |
 | +0x258 | `std::vector<unsigned>` | `m_vSplashActiveSkillID` |  |
 | +0x270 | `SkillChain` | `m_chain` |  |
@@ -5822,7 +5822,7 @@ flags: offsets-incomplete
 | +0x04 | `int` | `m_nHand` |  |
 | +0x08 | `float` | `m_fRate` |  |
 | +0x10 | `__int64` | `m_nValue` |  |
-| +0x18 | `int` | `m_nNameIndex` | numbered by SkillDataTable from m_strEffectHit |
+| +0x18 | `int` | `m_nNameIndex` | numbered by SkillDataTable<br>from m_strEffectHit |
 | +0x20 | `CString` | `m_strEffectHit` |  |
 | +0x28 | `CString` | `m_strEffectRemain` |  |
 | +0x30 | `int` | `m_nIsConstDamageValue` |  |
@@ -5958,7 +5958,7 @@ RTTI `SkillDataTable` · TD `0x143a645d0` · 1 RTTI vftables, 1 slots · flags: 
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `LoadAdditionalFile` | - | `virtual void LoadAdditionalFile(CString strPath) = 0` |
+| 0 | own | `LoadAdditionalFile` | - | `virtual void LoadAdditionalFile(CString`<br>`strPath) = 0` |
 
 ### Vftable `0x142d92e48` · subobject +0x0 · 1 slots
 
@@ -6096,7 +6096,7 @@ RTTI `SkillMotionData` · TD `0x143a655a8` · 1 RTTI vftables, 1 slots · flags:
 | +0x40 | `CString` | `m_strEndEffect` |  |
 | +0x48 | `CString` | `m_strSplashEndEffect` |  |
 | +0x50 | `CString` | `m_strWeaponSequenceName` |  |
-| +0x58 | `ATL::CRBMap<CString, CString>` | `m_mapTagEffects` | "strTagEffects" |
+| +0x58 | `ATL::CRBMap<CString,`<br>`CString>` | `m_mapTagEffects` | "strTagEffects" |
 | +0x88 | `CString` | `m_strLoopKeepEffect` |  |
 | +0x90 | `CString` | `m_strLoopEndEffect` |  |
 | +0x98 | `CString` | `m_strSplashDurationCastEffect` |  |
@@ -6104,10 +6104,10 @@ RTTI `SkillMotionData` · TD `0x143a655a8` · 1 RTTI vftables, 1 slots · flags:
 | +0xa1 | `bool` | `m_bSplashCastEffectStartDelay` |  |
 | +0xa4 | `unsigned` | `m_nSplashLifeTick` |  |
 | +0xa8 | `unsigned` | `m_nSplashInvokeCoolTick` |  |
-| +0xac | `float` | `m_fAC` | "keyMove" the default cooldown |
+| +0xac | `float` | `m_fAC` | "keyMove" the default<br>cooldown |
 | +0xb0 | `SkillMoveType` | `m_eMoveType` |  |
 | +0xb4 | `float` | `m_fMoveAngle` |  |
-| +0xb8 | `float` | `m_fB8` | "movedistance" the cooldown (0: m_fAC) |
+| +0xb8 | `float` | `m_fB8` | "movedistance" the<br>cooldown (0: m_fAC) |
 | +0xbc | `SkillPushEaseType` | `m_eMoveEaseType` |  |
 | +0xc0 | `unsigned` | `m_nIgnoreCollisionGroups` |  |
 | +0xc4 | `int` | `m_nHoldWeapon` |  |
@@ -6122,7 +6122,7 @@ RTTI `SkillMotionData` · TD `0x143a655a8` · 1 RTTI vftables, 1 slots · flags:
 | +0xec | `int` | `m_nFaceTarget` |  |
 | +0xf0 | `int` | `m_nStartNoneBlendDelay` |  |
 | +0xf4 | `float` | `m_fAniSkipTime` |  |
-| +0xf8 | `std::vector<MS2Ptr<SkillAttackData> >` | `m_vAttack` |  |
+| +0xf8 | `std::vector<MS2Ptr<`<br>`SkillAttackData> >` | `m_vAttack` |  |
 
 ### Vftable `0x142d944b8` · subobject +0x0 · 1 slots
 
@@ -6322,10 +6322,10 @@ RTTI `StanceData` · TD `0x143a65bf8` · 1 RTTI vftables, 1 slots · flags: rtti
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0x18 | `unsigned` | `m_nStanceAdditionalID` | "stanceAdditionalID" |
-| +0x1c | `unsigned` | `m_nHitCountAdditionalID` | "hitCountAdditinoalID" (sic) |
+| +0x1c | `unsigned` | `m_nHitCountAdditionalID` | "hitCountAdditinoalID"<br>(sic) |
 | +0x20 | `std::set<unsigned>` | `m_damageSkillIDs` | "damageSkillIDs" |
 | +0x30 | `std::set<unsigned>` | `m_finishStanceSkillIDs` | "finishStanceSkillIDs" |
-| +0x40 | `std::vector<MS2Ptr<StanceLevelData> >` | `m_levels` | the <level> children |
+| +0x40 | `std::vector<MS2Ptr<`<br>`StanceLevelData> >` | `m_levels` | the <level> children |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -6478,7 +6478,7 @@ COL `0x14324cf60` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140837330` | `StateSyncObjectMicroGameCoupleDance::~StateSyncObjectMicroGameCoupleDance` | - |
+| 0 | `0x140837330` | `StateSyncObjectMicroGameCoupleDance::`<br>`~StateSyncObjectMicroGameCoupleDance` | - |
 | 1 | `0x140836c50` | `StateSyncObjectMicroGameCoupleDance::vfunc_1` | - |
 | 2 | `0x140836ce0` | `StateSyncObjectMicroGameCoupleDance::vfunc_2` | - |
 
@@ -6611,7 +6611,7 @@ RTTI `TextFilterUnit` · TD `0x143a551e8` · 1 RTTI vftables, 1 slots · flags: 
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x18 | `ATL::CAtlMap<wchar_t, MS2Ptr<TextFilterUnit> >` | `m_children` | keyed by the lower-cased character |
+| +0x18 | `ATL::CAtlMap<wchar_t, MS2Ptr<`<br>`TextFilterUnit> >` | `m_children` | keyed by the lower-cased<br>character |
 | +0x60 | `wchar_t` | `m_ch` |  |
 | +0x64 | `int` | `m_nDepth` |  |
 | +0x68 | `int` | `m_bWordEnd` |  |
@@ -6731,7 +6731,7 @@ RTTI `TiXmlAttribute` · TD `0x143a66440` · 1 RTTI vftables, 3 slots · flags: 
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `Parse` | - | `virtual const char* Parse( const char* p, TiXmlParsingData* data, TiXmlEncoding encoding )` |
+| 0 | own | `Parse` | - | `virtual const char* Parse( const char* p,`<br>`TiXmlParsingData* data, TiXmlEncoding encoding )` |
 
 ### Vftable `0x142d9c088` · subobject +0x0 · 3 slots
 
@@ -6773,7 +6773,7 @@ RTTI `TiXmlBase` · TD `0x143a53960` · 1 RTTI vftables, 3 slots · flags: offse
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `Print` | - | `virtual void Print( FILE* cfile, int depth ) const = 0` |
-| 1 | own | `Parse` | - | `virtual const char* Parse( const char* p, TiXmlParsingData* data, TiXmlEncoding encoding ) = 0` |
+| 1 | own | `Parse` | - | `virtual const char* Parse( const char* p,`<br>`TiXmlParsingData* data, TiXmlEncoding encoding ) = 0` |
 
 ### Vftable `0x142d9bfd8` · subobject +0x0 · 3 slots
 
@@ -6819,10 +6819,10 @@ RTTI `TiXmlDeclaration` · TD `0x143a65980` · 1 RTTI vftables, 18 slots · flag
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 0 | own | `Parse` | - | `virtual const char* Parse(const char*, class TiXmlParsingData*, enum TiXmlEncoding)` |
+| 0 | own | `Parse` | - | `virtual const char* Parse(const char*, class`<br>`TiXmlParsingData*, enum TiXmlEncoding)` |
 | 1 | own | `Clone` | - | `virtual TiXmlNode* Clone() const` |
 | 2 | own | `Accept` | `0x140870920` | `virtual bool Accept(class TiXmlVisitor*) const` |
-| 3 | own | `Print` | `0x140870700` | `virtual void Print(FILE*, int, class TiXmlString*) const` |
+| 3 | own | `Print` | `0x140870700` | `virtual void Print(FILE*, int, class TiXmlString*)`<br>`const` |
 
 ### Vftable `0x142d95cd8` · subobject +0x0 · 18 slots
 

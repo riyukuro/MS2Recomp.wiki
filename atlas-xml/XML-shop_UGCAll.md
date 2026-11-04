@@ -20,10 +20,10 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `unsigned` | `nId` |  |  | `LoadHousing` 0x140738e60 | 125 |
-| `ugcHousingBuy` | `bool` | `bBuy` |  |  | `LoadHousing` 0x140738e60 | 127 |
-| `ugcHousingDefaultPrice` | `__int64` | `nPrice` |  |  | `LoadHousing` 0x140738e60 | 129 |
-| `ugcHousingMoneyType` | `unsigned` | `nMoneyType` |  |  | `LoadHousing` 0x140738e60 | 131 |
-| `id` | `int` | `nId` |  |  | `LoadSalary` 0x1407390e0 | 158 |
-| `SalaryType` | `int` | `salary.m_nType` |  |  | `LoadSalary` 0x1407390e0 | 160 |
-| `SalaryAmount` | `int` | `salary.m_nAmount` |  |  | `LoadSalary` 0x1407390e0 | 161 |
+| `id` | `unsigned` | `nId` |  |  | `LoadHousing`<br>0x140738e60 | 125 |
+| `ugcHousingBuy` | `bool` | `bBuy` |  |  | `LoadHousing`<br>0x140738e60 | 127 |
+| `ugcHousingDefaultPrice` | `__int64` | `nPrice` |  |  | `LoadHousing`<br>0x140738e60 | 129 |
+| `ugcHousingMoneyType` | `unsigned` | `nMoneyType` |  |  | `LoadHousing`<br>0x140738e60 | 131 |
+| `id` | `int` | `nId` |  |  | `LoadSalary`<br>0x1407390e0 | 158 |
+| `SalaryType` | `int` | `salary.m_nType` |  |  | `LoadSalary`<br>0x1407390e0 | 160 |
+| `SalaryAmount` | `int` | `salary.m_nAmount` |  |  | `LoadSalary`<br>0x1407390e0 | 161 |

@@ -55,44 +55,44 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `giftID` | `unsigned` | `m_nGiftId` |  |  | `Load` 0x1401ae040 | 66 |
-| `id` | `int` | `m_id` |  |  | `FUN_140211280` 0x140211280 | 1391 |
-| `additionalEffectId` | `RZEFFECTID` | `m_effectId` |  |  | `FUN_140211280` 0x140211280 | 1392 |
-| `additionalEffectLevel` | `int` | `m_effectLevel` |  |  | `FUN_140211280` 0x140211280 | 1393 |
-| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710` 0x14028f710 | 1048 |
-| `feature` | `CStringW` | `strFeatureA` |  |  | `FUN_14036e160` 0x14036e160 | 1058 |
-| `feature` | `CStringW` | `strFeatureB` |  |  | `FUN_14036e160` 0x14036e160 | 1059 |
-| `locale` | `CStringW` | `strLocaleA` |  |  | `FUN_14036e160` 0x14036e160 | 1070 |
-| `locale` | `CStringW` | `strLocaleB` |  |  | `FUN_14036e160` 0x14036e160 | 1071 |
-| `locale` | `CString` | `m_strLocale` | `(empty)` |  | `vfunc_1` 0x140374530 | 654 |
-| `probVer` | `unsigned int` | `m_nProbVer` |  |  | `Load` 0x1405bf470 | 294 |
-| `part` | `int` | `m_nId` |  |  | `Load` 0x1405bf470 | 295 |
-| `partLimit` | `ATL::CAtlArray<unsigned>` | `m_aPartLimit` |  |  | `Load` 0x1405bf470 | 296 |
-| `id` | `int` | `nItemType` |  |  | `LoadItemMergeOptionBase` 0x1405bfc70 | 416 |
-| `id` | `unsigned short` | `m_nId` |  |  | `Load` 0x1406c54d0 | 151 |
-| `icon` | `CString` | `m_strIcon` |  |  | `Load` 0x1406c54d0 | 152 |
-| `code` | `unsigned int` | `m_nCode` |  |  | `Load` 0x1406c54d0 | 154 |
-| `hideSymbol` | `int` | `m_nHideSymbol` |  |  | `Load` 0x1406c54d0 | 155 |
-| `buffID` | `unsigned int` | `m_nBuffId` |  |  | `Load` 0x1406c54d0 | 156 |
-| `buffLv` | `unsigned short` | `m_nBuffLv` |  |  | `Load` 0x1406c54d0 | 157 |
-| `pushSymbol` | `int` | `m_nPushSymbol` |  |  | `Load` 0x1406c54d0 | 158 |
-| `id` | `int` | `nId` |  |  | `LoadStatNames` 0x14082e5b0 | 165 |
-| `name` | `CStringW` | `strName` |  |  | `LoadStatNames` 0x14082e5b0 | 166 |
-| `id` | `int` | `nId` |  |  | `LoadStatDefinitions` 0x14082e7b0 | 193 |
-| `option` | `CStringA` | `strOption` |  |  | `LoadStatDefinitions` 0x14082e7b0 | 194 |
-| `valueType` | `int` | `nValueType` |  |  | `LoadStatDefinitions` 0x14082e7b0 | 195 |
-| `commonStringID` | `int` | `nCommonId` |  |  | `LoadStatDefinitions` 0x14082e7b0 | 196 |
-| `valueStringID` | `int` | `nValueId` |  |  | `LoadStatDefinitions` 0x14082e7b0 | 197 |
-| `id` | `int` | `m_nId` |  |  | `Load` 0x1401b6f20 | 137 |
-| `field` | `int` | `m_nField` |  |  | `Load` 0x1401b6f20 | 138 |
-| `ad` | `int` | `m_nAd` |  |  | `Load` 0x1401b6f20 | 139 |
-| `size` | `unsigned` | `m_nSize` |  |  | `Load` 0x1401b6f20 | 140 |
-| `default` | `CStringW` | `m_strDefault` |  |  | `Load` 0x1401b6f20 | 141 |
-| `webOpenURL` | `CStringA` | `m_strWebOpenURL` |  |  | `Load` 0x1401b6f20 | 142 |
-| `admin` | `bool` | `m_bAdmin` |  |  | `Load` 0x1401b6f20 | 143 |
-| `isManage` | `bool` | `m_bManage` |  |  | `Load` 0x1401b6f20 | 144 |
-| `isVisible` | `bool` | `m_bVisible` |  |  | `Load` 0x1401b6f20 | 145 |
-| `price` | `CString` | `strPrice` |  |  | `Load` 0x1401b6f20 | 147 |
+| `giftID` | `unsigned` | `m_nGiftId` |  |  | `Load`<br>0x1401ae040 | 66 |
+| `id` | `int` | `m_id` |  |  | `FUN_140211280`<br>0x140211280 | 1391 |
+| `additionalEffectId` | `RZEFFECTID` | `m_effectId` |  |  | `FUN_140211280`<br>0x140211280 | 1392 |
+| `additionalEffectLevel` | `int` | `m_effectLevel` |  |  | `FUN_140211280`<br>0x140211280 | 1393 |
+| `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710`<br>0x14028f710 | 1048 |
+| `feature` | `CStringW` | `strFeatureA` |  |  | `FUN_14036e160`<br>0x14036e160 | 1058 |
+| `feature` | `CStringW` | `strFeatureB` |  |  | `FUN_14036e160`<br>0x14036e160 | 1059 |
+| `locale` | `CStringW` | `strLocaleA` |  |  | `FUN_14036e160`<br>0x14036e160 | 1070 |
+| `locale` | `CStringW` | `strLocaleB` |  |  | `FUN_14036e160`<br>0x14036e160 | 1071 |
+| `locale` | `CString` | `m_strLocale` | `(empty)` |  | `vfunc_1`<br>0x140374530 | 654 |
+| `probVer` | `unsigned int` | `m_nProbVer` |  |  | `Load`<br>0x1405bf470 | 294 |
+| `part` | `int` | `m_nId` |  |  | `Load`<br>0x1405bf470 | 295 |
+| `partLimit` | `ATL::CAtlArray<`<br>`unsigned>` | `m_aPartLimit` |  |  | `Load`<br>0x1405bf470 | 296 |
+| `id` | `int` | `nItemType` |  |  | `LoadItemMergeOptionBase`<br>0x1405bfc70 | 416 |
+| `id` | `unsigned short` | `m_nId` |  |  | `Load`<br>0x1406c54d0 | 151 |
+| `icon` | `CString` | `m_strIcon` |  |  | `Load`<br>0x1406c54d0 | 152 |
+| `code` | `unsigned int` | `m_nCode` |  |  | `Load`<br>0x1406c54d0 | 154 |
+| `hideSymbol` | `int` | `m_nHideSymbol` |  |  | `Load`<br>0x1406c54d0 | 155 |
+| `buffID` | `unsigned int` | `m_nBuffId` |  |  | `Load`<br>0x1406c54d0 | 156 |
+| `buffLv` | `unsigned short` | `m_nBuffLv` |  |  | `Load`<br>0x1406c54d0 | 157 |
+| `pushSymbol` | `int` | `m_nPushSymbol` |  |  | `Load`<br>0x1406c54d0 | 158 |
+| `id` | `int` | `nId` |  |  | `LoadStatNames`<br>0x14082e5b0 | 165 |
+| `name` | `CStringW` | `strName` |  |  | `LoadStatNames`<br>0x14082e5b0 | 166 |
+| `id` | `int` | `nId` |  |  | `LoadStatDefinitions`<br>0x14082e7b0 | 193 |
+| `option` | `CStringA` | `strOption` |  |  | `LoadStatDefinitions`<br>0x14082e7b0 | 194 |
+| `valueType` | `int` | `nValueType` |  |  | `LoadStatDefinitions`<br>0x14082e7b0 | 195 |
+| `commonStringID` | `int` | `nCommonId` |  |  | `LoadStatDefinitions`<br>0x14082e7b0 | 196 |
+| `valueStringID` | `int` | `nValueId` |  |  | `LoadStatDefinitions`<br>0x14082e7b0 | 197 |
+| `id` | `int` | `m_nId` |  |  | `Load`<br>0x1401b6f20 | 137 |
+| `field` | `int` | `m_nField` |  |  | `Load`<br>0x1401b6f20 | 138 |
+| `ad` | `int` | `m_nAd` |  |  | `Load`<br>0x1401b6f20 | 139 |
+| `size` | `unsigned` | `m_nSize` |  |  | `Load`<br>0x1401b6f20 | 140 |
+| `default` | `CStringW` | `m_strDefault` |  |  | `Load`<br>0x1401b6f20 | 141 |
+| `webOpenURL` | `CStringA` | `m_strWebOpenURL` |  |  | `Load`<br>0x1401b6f20 | 142 |
+| `admin` | `bool` | `m_bAdmin` |  |  | `Load`<br>0x1401b6f20 | 143 |
+| `isManage` | `bool` | `m_bManage` |  |  | `Load`<br>0x1401b6f20 | 144 |
+| `isVisible` | `bool` | `m_bVisible` |  |  | `Load`<br>0x1401b6f20 | 145 |
+| `price` | `CString` | `strPrice` |  |  | `Load`<br>0x1401b6f20 | 147 |
 
 ## Element `DebugLevel`
 
@@ -152,19 +152,19 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `cashTaxiNotDeparture` | `int` | `m_nCashTaxiNotDeparture` |  |  | `vfunc_1` 0x140374530 | 736 |
-| `cashTaxiNotDestination` | `int` | `m_nCashTaxiNotDestination` |  |  | `vfunc_1` 0x140374530 | 737 |
-| `cashCallMedicProhibit` | `int` | `m_nCashCallMedicProhibit` |  |  | `vfunc_1` 0x140374530 | 738 |
-| `cashCallMarketProhibit` | `int` | `m_nCashCallMarketProhibit` |  |  | `vfunc_1` 0x140374530 | 739 |
-| `RecallOtherUserProhibit` | `int` | `m_nRecallOtherUserProhibit` |  |  | `vfunc_1` 0x140374530 | 740 |
+| `cashTaxiNotDeparture` | `int` | `m_nCashTaxiNotDeparture` |  |  | `vfunc_1`<br>0x140374530 | 736 |
+| `cashTaxiNotDestination` | `int` | `m_nCashTaxiNotDestination` |  |  | `vfunc_1`<br>0x140374530 | 737 |
+| `cashCallMedicProhibit` | `int` | `m_nCashCallMedicProhibit` |  |  | `vfunc_1`<br>0x140374530 | 738 |
+| `cashCallMarketProhibit` | `int` | `m_nCashCallMarketProhibit` |  |  | `vfunc_1`<br>0x140374530 | 739 |
+| `RecallOtherUserProhibit` | `int` | `m_nRecallOtherUserProhibit` |  |  | `vfunc_1`<br>0x140374530 | 740 |
 
 ## Element `drop`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `maplevel` | `unsigned` | `m_nMapLevel` |  |  | `vfunc_1` 0x140374530 | 725 |
-| `dropRank` | `unsigned` | `m_nDropRank` |  |  | `vfunc_1` 0x140374530 | 726 |
-| `globalDropBoxID` | `std::vector<unsigned>` | `m_globalDropBoxIds` |  |  | `vfunc_1` 0x140374530 | 727 |
+| `maplevel` | `unsigned` | `m_nMapLevel` |  |  | `vfunc_1`<br>0x140374530 | 725 |
+| `dropRank` | `unsigned` | `m_nDropRank` |  |  | `vfunc_1`<br>0x140374530 | 726 |
+| `globalDropBoxID` | `std::vector<`<br>`unsigned>` | `m_globalDropBoxIds` |  |  | `vfunc_1`<br>0x140374530 | 727 |
 
 ## Element `element`
 
@@ -230,22 +230,22 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 | `id` | `CString` | `strId` |  |  | `FUN_141813f10` 0x141813f10 | 1069 |
 | `name` | `CStringW` | `strText` |  |  | `FUN_141813f10` 0x141813f10 | 1070 |
 | `id` | `int` | `nId` |  |  | `FUN_141814310` 0x141814310 | 1105 |
-| `id` | `int` | `nId` |  |  | `LoadSpecialAbilityStringTable` 0x14081ccd0 | 190 |
-| `option` | `CStringA` | `strOption` |  |  | `LoadSpecialAbilityStringTable` 0x14081ccd0 | 191 |
-| `valueType` | `int` | `nValueType` |  |  | `LoadSpecialAbilityStringTable` 0x14081ccd0 | 192 |
-| `commonStringID` | `int` | `nCommonId` |  |  | `LoadSpecialAbilityStringTable` 0x14081ccd0 | 193 |
-| `valueStringID` | `int` | `nValueId` |  |  | `LoadSpecialAbilityStringTable` 0x14081ccd0 | 194 |
-| `id` | `int` | `nId` |  |  | `LoadStringSpecialAbilityName` 0x14081d060 | 216 |
-| `name` | `CStringW` | `strName` |  |  | `LoadStringSpecialAbilityName` 0x14081d060 | 217 |
+| `id` | `int` | `nId` |  |  | `LoadSpecialAbilityStringTable`<br>0x14081ccd0 | 190 |
+| `option` | `CStringA` | `strOption` |  |  | `LoadSpecialAbilityStringTable`<br>0x14081ccd0 | 191 |
+| `valueType` | `int` | `nValueType` |  |  | `LoadSpecialAbilityStringTable`<br>0x14081ccd0 | 192 |
+| `commonStringID` | `int` | `nCommonId` |  |  | `LoadSpecialAbilityStringTable`<br>0x14081ccd0 | 193 |
+| `valueStringID` | `int` | `nValueId` |  |  | `LoadSpecialAbilityStringTable`<br>0x14081ccd0 | 194 |
+| `id` | `int` | `nId` |  |  | `LoadStringSpecialAbilityName`<br>0x14081d060 | 216 |
+| `name` | `CStringW` | `strName` |  |  | `LoadStringSpecialAbilityName`<br>0x14081d060 | 217 |
 
 ## Element `ms2 > mail`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `int` | `m_nId` |  |  | `LoadSystemMailContent` 0x140851750 | 99 |
-| `sender` | `CStringW` | `m_strSender` |  |  | `LoadSystemMailContent` 0x140851750 | 100 |
-| `subject` | `CStringW` | `m_strSubject` |  |  | `LoadSystemMailContent` 0x140851750 | 101 |
-| `content` | `CStringW` | `m_strContent` |  |  | `LoadSystemMailContent` 0x140851750 | 102 |
+| `id` | `int` | `m_nId` |  |  | `LoadSystemMailContent`<br>0x140851750 | 99 |
+| `sender` | `CStringW` | `m_strSender` |  |  | `LoadSystemMailContent`<br>0x140851750 | 100 |
+| `subject` | `CStringW` | `m_strSubject` |  |  | `LoadSystemMailContent`<br>0x140851750 | 101 |
+| `content` | `CStringW` | `m_strContent` |  |  | `LoadSystemMailContent`<br>0x140851750 | 102 |
 
 ## Element `ms2 > round`
 
@@ -272,8 +272,8 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `unsigned` | `nId` |  |  | `LoadItemOptionSkillTier` 0x14080bc00 | 187 |
-| `skillIDs` | `CString` | `strSkills` |  |  | `LoadItemOptionSkillTier` 0x14080bc00 | 188 |
+| `id` | `unsigned` | `nId` |  |  | `LoadItemOptionSkillTier`<br>0x14080bc00 | 187 |
+| `skillIDs` | `CString` | `strSkills` |  |  | `LoadItemOptionSkillTier`<br>0x14080bc00 | 188 |
 
 ## Element `ms2 > type`
 
@@ -285,34 +285,34 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `fireNode` | `CString` | `m_strFireNode` | `(empty)` |  | `LoadMagicPath` 0x14145c4d0 | 325 |
-| `direction` | `CString` | `strDirection` |  |  | `LoadMagicPath` 0x14145c4d0 | 327 |
-| `dirRotZDegree` | `float` | `m_fDirRotZ` |  |  | `LoadMagicPath` 0x14145c4d0 | 331 |
-| `lifeTime` | `float` | `m_fLifeTime` |  |  | `LoadMagicPath` 0x14145c4d0 | 335 |
-| `delayTime` | `float` | `m_fDelayTime` |  |  | `LoadMagicPath` 0x14145c4d0 | 336 |
-| `spawnTime` | `float` | `m_fSpawnTime` |  |  | `LoadMagicPath` 0x14145c4d0 | 337 |
-| `ignoreCancelAtSpawnTime` | `int` | `m_nIgnoreCancelAtSpawnTime` |  |  | `LoadMagicPath` 0x14145c4d0 | 338 |
-| `vel` | `float` | `m_fVelocity` |  |  | `LoadMagicPath` 0x14145c4d0 | 339 |
-| `distance` | `float` | `m_fDistance` |  |  | `LoadMagicPath` 0x14145c4d0 | 340 |
-| `nonTargetMoveDistance` | `float` | `m_fNonTargetMoveDistance` |  |  | `LoadMagicPath` 0x14145c4d0 | 341 |
-| `destroyTime` | `float` | `m_fDestroyTime` |  |  | `LoadMagicPath` 0x14145c4d0 | 342 |
-| `controlRate` | `float` | `m_fControlRate` |  |  | `LoadMagicPath` 0x14145c4d0 | 343 |
-| `lookAtType` | `int` | `m_nLookAtType` |  |  | `LoadMagicPath` 0x14145c4d0 | 344 |
-| `catmullrom` | `int` | `m_nCatmullRom` |  |  | `LoadMagicPath` 0x14145c4d0 | 345 |
-| `rotation` | `int` | `m_nRotation` |  |  | `LoadMagicPath` 0x14145c4d0 | 346 |
-| `traceTargetDuration` | `float` | `m_fTraceTargetDuration` |  |  | `LoadMagicPath` 0x14145c4d0 | 347 |
-| `explosionByDestroy` | `int` | `m_nExplosionByDestroy` |  |  | `LoadMagicPath` 0x14145c4d0 | 348 |
-| `traceTargetOffsetPos` | `int` | `m_nTraceTargetOffsetPos` |  |  | `LoadMagicPath` 0x14145c4d0 | 349 |
-| `ignorePhysxTestInitPosition` | `int` | `m_nIgnorePhysxTestInitPosition` |  |  | `LoadMagicPath` 0x14145c4d0 | 350 |
-| `piercingAttackInterval` | `unsigned` | `m_nPiercingAttackInterval` |  |  | `LoadMagicPath` 0x14145c4d0 | 351 |
-| `piercingAttackMaxTargetCount` | `unsigned char` | `m_nPiercingAttackMaxTargetCount` |  |  | `LoadMagicPath` 0x14145c4d0 | 352 |
-| `moveEndHoldDuration` | `unsigned` | `m_nMoveEndHoldDuration` |  |  | `LoadMagicPath` 0x14145c4d0 | 353 |
+| `fireNode` | `CString` | `m_strFireNode` | `(empty)` |  | `LoadMagicPath`<br>0x14145c4d0 | 325 |
+| `direction` | `CString` | `strDirection` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 327 |
+| `dirRotZDegree` | `float` | `m_fDirRotZ` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 331 |
+| `lifeTime` | `float` | `m_fLifeTime` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 335 |
+| `delayTime` | `float` | `m_fDelayTime` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 336 |
+| `spawnTime` | `float` | `m_fSpawnTime` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 337 |
+| `ignoreCancelAtSpawnTime` | `int` | `m_nIgnoreCancelAtSpawnTime` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 338 |
+| `vel` | `float` | `m_fVelocity` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 339 |
+| `distance` | `float` | `m_fDistance` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 340 |
+| `nonTargetMoveDistance` | `float` | `m_fNonTargetMoveDistance` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 341 |
+| `destroyTime` | `float` | `m_fDestroyTime` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 342 |
+| `controlRate` | `float` | `m_fControlRate` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 343 |
+| `lookAtType` | `int` | `m_nLookAtType` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 344 |
+| `catmullrom` | `int` | `m_nCatmullRom` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 345 |
+| `rotation` | `int` | `m_nRotation` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 346 |
+| `traceTargetDuration` | `float` | `m_fTraceTargetDuration` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 347 |
+| `explosionByDestroy` | `int` | `m_nExplosionByDestroy` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 348 |
+| `traceTargetOffsetPos` | `int` | `m_nTraceTargetOffsetPos` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 349 |
+| `ignorePhysxTestInitPosition` | `int` | `m_nIgnorePhysxTestInitPosition` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 350 |
+| `piercingAttackInterval` | `unsigned` | `m_nPiercingAttackInterval` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 351 |
+| `piercingAttackMaxTargetCount` | `unsigned char` | `m_nPiercingAttackMaxTargetCount` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 352 |
+| `moveEndHoldDuration` | `unsigned` | `m_nMoveEndHoldDuration` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 353 |
 
 ## Element `ms2 > v`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `unsigned int` | `nId` |  |  | `LoadBlackMarketSearchable` 0x140557050 | 514 |
+| `id` | `unsigned int` | `nId` |  |  | `LoadBlackMarketSearchable`<br>0x140557050 | 514 |
 
 ## Element `multiSceneUpdate`
 
@@ -332,45 +332,45 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `mapCategoryCode` | `unsigned` | `m_nMapCategoryCode` |  |  | `vfunc_1` 0x140374530 | 664 |
-| `revivalreturnid` | `unsigned` | `m_nRevivalReturnId` |  |  | `vfunc_1` 0x140374530 | 665 |
-| `enterreturnid` | `unsigned` | `m_nEnterReturnId` |  |  | `vfunc_1` 0x140374530 | 666 |
-| `capacity` | `int` | `m_nCapacity` |  |  | `vfunc_1` 0x140374530 | 667 |
-| `channelGroupID` | `int` | `m_nChannelGroupId` |  |  | `vfunc_1` 0x140374530 | 668 |
-| `enterAdminLevel` | `int` | `m_nEnterAdminLevel` |  |  | `vfunc_1` 0x140374530 | 669 |
-| `enterMinLevel` | `short` | `m_nEnterMinLevel` |  |  | `vfunc_1` 0x140374530 | 674 |
-| `enterMaxLevel` | `short` | `m_nEnterMaxLevel` |  |  | `vfunc_1` 0x140374530 | 675 |
-| `massiveEventField` | `int` | `m_nMassiveEventField` |  |  | `vfunc_1` 0x140374530 | 676 |
-| `recoveryFullHP` | `int` | `m_nRecoveryFullHP` |  |  | `vfunc_1` 0x140374530 | 677 |
-| `continentCode` | `int` | `m_nContinentCode` |  |  | `vfunc_1` 0x140374530 | 678 |
-| `regionCode` | `int` | `m_nRegionCode` |  |  | `vfunc_1` 0x140374530 | 679 |
-| `homeReturnable` | `int` | `m_nHomeReturnable` |  |  | `vfunc_1` 0x140374530 | 680 |
-| `deathPenalty` | `int` | `m_nDeathPenalty` |  |  | `vfunc_1` 0x140374530 | 681 |
-| `minimapInvisible` | `int` | `m_nMinimapInvisible` |  |  | `vfunc_1` 0x140374530 | 682 |
-| `autoRevivalType` | `int` | `autoType` |  |  | `vfunc_1` 0x140374530 | 684 |
-| `autoRevivalTime` | `int` | `m_nAutoRevivalTime` |  |  | `vfunc_1` 0x140374530 | 686 |
-| `onlyDarkTomb` | `int` | `m_nOnlyDarkTomb` |  |  | `vfunc_1` 0x140374530 | 687 |
-| `pkMode` | `int` | `m_nPkMode` |  |  | `vfunc_1` 0x140374530 | 688 |
-| `webFinder` | `int` | `m_nWebFinder` |  |  | `vfunc_1` 0x140374530 | 689 |
-| `checkFly` | `int` | `m_nCheckFly` |  |  | `vfunc_1` 0x140374530 | 690 |
-| `checkClimb` | `int` | `m_nCheckClimb` |  |  | `vfunc_1` 0x140374530 | 691 |
-| `limitMove` | `unsigned` | `m_nLimitMove` |  |  | `vfunc_1` 0x140374530 | 692 |
-| `checkPartyObserve` | `int` | `m_nCheckPartyObserve` |  |  | `vfunc_1` 0x140374530 | 693 |
-| `doNotRevivalHere` | `int` | `m_nDoNotRevivalHere` |  |  | `vfunc_1` 0x140374530 | 694 |
-| `cubeSkillIntervalTime` | `float` | `m_fCubeSkillIntervalTime` |  |  | `vfunc_1` 0x140374530 | 695 |
-| `limitContent` | `unsigned` | `m_nLimitContent` |  |  | `vfunc_1` 0x140374530 | 696 |
-| `mapSearch` | `bool` | `m_bMapSearch` |  |  | `vfunc_1` 0x140374530 | 697 |
-| `mapType` | `int` | `m_nMapType` |  |  | `vfunc_1` 0x140374530 | 698 |
-| `infinityMeratRevival` | `int` | `m_nInfinityMeratRevival` |  |  | `vfunc_1` 0x140374530 | 699 |
-| `bigCity` | `int` | `m_nBigCity` |  |  | `vfunc_1` 0x140374530 | 700 |
-| `requireQuest` | `unsigned` | `m_nRequireQuest` |  |  | `vfunc_1` 0x140374530 | 703 |
-| `minimapPing` | `bool` | `m_bMinimapPing` |  |  | `vfunc_1` 0x140374530 | 704 |
-| `popupMenu` | `bool` | `m_bPopupMenu` |  |  | `vfunc_1` 0x140374530 | 705 |
-| `gemSystem` | `bool` | `m_bGemSystem` |  |  | `vfunc_1` 0x140374530 | 706 |
-| `skillUseDisable` | `ATL::CAtlArray<unsigned>` | `disabled` |  |  | `vfunc_1` 0x140374530 | 708 |
-| `enteranceBuffIDs` | `std::vector<unsigned>` | `m_enteranceBuffIds` |  |  | `vfunc_1` 0x140374530 | 712 |
-| `setItemRestrainID` | `unsigned` | `m_nSetItemRestrainId` |  |  | `vfunc_1` 0x140374530 | 718 |
-| `bigDataCharacterSkillUseLog` | `bool` | `m_bBigDataCharacterSkillUseLog` |  |  | `vfunc_1` 0x140374530 | 721 |
+| `mapCategoryCode` | `unsigned` | `m_nMapCategoryCode` |  |  | `vfunc_1`<br>0x140374530 | 664 |
+| `revivalreturnid` | `unsigned` | `m_nRevivalReturnId` |  |  | `vfunc_1`<br>0x140374530 | 665 |
+| `enterreturnid` | `unsigned` | `m_nEnterReturnId` |  |  | `vfunc_1`<br>0x140374530 | 666 |
+| `capacity` | `int` | `m_nCapacity` |  |  | `vfunc_1`<br>0x140374530 | 667 |
+| `channelGroupID` | `int` | `m_nChannelGroupId` |  |  | `vfunc_1`<br>0x140374530 | 668 |
+| `enterAdminLevel` | `int` | `m_nEnterAdminLevel` |  |  | `vfunc_1`<br>0x140374530 | 669 |
+| `enterMinLevel` | `short` | `m_nEnterMinLevel` |  |  | `vfunc_1`<br>0x140374530 | 674 |
+| `enterMaxLevel` | `short` | `m_nEnterMaxLevel` |  |  | `vfunc_1`<br>0x140374530 | 675 |
+| `massiveEventField` | `int` | `m_nMassiveEventField` |  |  | `vfunc_1`<br>0x140374530 | 676 |
+| `recoveryFullHP` | `int` | `m_nRecoveryFullHP` |  |  | `vfunc_1`<br>0x140374530 | 677 |
+| `continentCode` | `int` | `m_nContinentCode` |  |  | `vfunc_1`<br>0x140374530 | 678 |
+| `regionCode` | `int` | `m_nRegionCode` |  |  | `vfunc_1`<br>0x140374530 | 679 |
+| `homeReturnable` | `int` | `m_nHomeReturnable` |  |  | `vfunc_1`<br>0x140374530 | 680 |
+| `deathPenalty` | `int` | `m_nDeathPenalty` |  |  | `vfunc_1`<br>0x140374530 | 681 |
+| `minimapInvisible` | `int` | `m_nMinimapInvisible` |  |  | `vfunc_1`<br>0x140374530 | 682 |
+| `autoRevivalType` | `int` | `autoType` |  |  | `vfunc_1`<br>0x140374530 | 684 |
+| `autoRevivalTime` | `int` | `m_nAutoRevivalTime` |  |  | `vfunc_1`<br>0x140374530 | 686 |
+| `onlyDarkTomb` | `int` | `m_nOnlyDarkTomb` |  |  | `vfunc_1`<br>0x140374530 | 687 |
+| `pkMode` | `int` | `m_nPkMode` |  |  | `vfunc_1`<br>0x140374530 | 688 |
+| `webFinder` | `int` | `m_nWebFinder` |  |  | `vfunc_1`<br>0x140374530 | 689 |
+| `checkFly` | `int` | `m_nCheckFly` |  |  | `vfunc_1`<br>0x140374530 | 690 |
+| `checkClimb` | `int` | `m_nCheckClimb` |  |  | `vfunc_1`<br>0x140374530 | 691 |
+| `limitMove` | `unsigned` | `m_nLimitMove` |  |  | `vfunc_1`<br>0x140374530 | 692 |
+| `checkPartyObserve` | `int` | `m_nCheckPartyObserve` |  |  | `vfunc_1`<br>0x140374530 | 693 |
+| `doNotRevivalHere` | `int` | `m_nDoNotRevivalHere` |  |  | `vfunc_1`<br>0x140374530 | 694 |
+| `cubeSkillIntervalTime` | `float` | `m_fCubeSkillIntervalTime` |  |  | `vfunc_1`<br>0x140374530 | 695 |
+| `limitContent` | `unsigned` | `m_nLimitContent` |  |  | `vfunc_1`<br>0x140374530 | 696 |
+| `mapSearch` | `bool` | `m_bMapSearch` |  |  | `vfunc_1`<br>0x140374530 | 697 |
+| `mapType` | `int` | `m_nMapType` |  |  | `vfunc_1`<br>0x140374530 | 698 |
+| `infinityMeratRevival` | `int` | `m_nInfinityMeratRevival` |  |  | `vfunc_1`<br>0x140374530 | 699 |
+| `bigCity` | `int` | `m_nBigCity` |  |  | `vfunc_1`<br>0x140374530 | 700 |
+| `requireQuest` | `unsigned` | `m_nRequireQuest` |  |  | `vfunc_1`<br>0x140374530 | 703 |
+| `minimapPing` | `bool` | `m_bMinimapPing` |  |  | `vfunc_1`<br>0x140374530 | 704 |
+| `popupMenu` | `bool` | `m_bPopupMenu` |  |  | `vfunc_1`<br>0x140374530 | 705 |
+| `gemSystem` | `bool` | `m_bGemSystem` |  |  | `vfunc_1`<br>0x140374530 | 706 |
+| `skillUseDisable` | `ATL::CAtlArray<`<br>`unsigned>` | `disabled` |  |  | `vfunc_1`<br>0x140374530 | 708 |
+| `enteranceBuffIDs` | `std::vector<`<br>`unsigned>` | `m_enteranceBuffIds` |  |  | `vfunc_1`<br>0x140374530 | 712 |
+| `setItemRestrainID` | `unsigned` | `m_nSetItemRestrainId` |  |  | `vfunc_1`<br>0x140374530 | 718 |
+| `bigDataCharacterSkillUseLog` | `bool` | `m_bBigDataCharacterSkillUseLog` |  |  | `vfunc_1`<br>0x140374530 | 721 |
 
 ## Element `removeExtraData`
 

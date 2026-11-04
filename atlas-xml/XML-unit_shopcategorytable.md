@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `(path passed in)` |
 | Source unit | `src/ms2/commonfiles/shopcategorytable.cpp` |
-| Loader | no single loader; readers: `Load` (0x1407ca080), `Load` (0x1407ca590), `LoadCategories` (0x1407cad10), `LoadTabs` (0x1407cb000) |
+| Loader | no single loader; readers: `Load` (0x1407ca080), `Load` (0x1407ca590),<br>`LoadCategories` (0x1407cad10), `LoadTabs` (0x1407cb000) |
 | Category | common |
 | Attributes | 13 (0 partial) |
 

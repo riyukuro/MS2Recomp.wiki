@@ -20,9 +20,9 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `groom` | `CStringW` | `ticket.m_strGroom` |  |  | `ReadTicketMail` 0x141b873c0 | 1106 |
-| `bride` | `CStringW` | `ticket.m_strBride` |  |  | `ReadTicketMail` 0x141b873c0 | 1107 |
-| `date` | `__int64` | `ticket.m_nTime` |  |  | `ReadTicketMail` 0x141b873c0 | 1108 |
-| `package` | `int` | `ticket.m_nPackageId` |  |  | `ReadTicketMail` 0x141b873c0 | 1109 |
-| `hall` | `int` | `ticket.m_nHallId` |  |  | `ReadTicketMail` 0x141b873c0 | 1110 |
-| `cancelMail` | `bool` | `cancelMail` |  |  | `ReadTicketMail` 0x141b873c0 | 1111 |
+| `groom` | `CStringW` | `ticket.m_strGroom` |  |  | `ReadTicketMail`<br>0x141b873c0 | 1106 |
+| `bride` | `CStringW` | `ticket.m_strBride` |  |  | `ReadTicketMail`<br>0x141b873c0 | 1107 |
+| `date` | `__int64` | `ticket.m_nTime` |  |  | `ReadTicketMail`<br>0x141b873c0 | 1108 |
+| `package` | `int` | `ticket.m_nPackageId` |  |  | `ReadTicketMail`<br>0x141b873c0 | 1109 |
+| `hall` | `int` | `ticket.m_nHallId` |  |  | `ReadTicketMail`<br>0x141b873c0 | 1110 |
+| `cancelMail` | `bool` | `cancelMail` |  |  | `ReadTicketMail`<br>0x141b873c0 | 1111 |

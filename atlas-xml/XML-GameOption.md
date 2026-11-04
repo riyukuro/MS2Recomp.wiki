@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `GameOption.xml` |
 | Source unit | `src/ms2/client/ms2/gameoption.cpp` |
-| Loader | `LoadGameOption` (0x141241f30) in `src/ms2/client/ms2/gameoption.cpp`; `FUN_141242f60` (0x141242f60) in `src/ms2/client/ms2/gameoption.cpp` |
+| Loader | `LoadGameOption` (0x141241f30) in `src/ms2/client/ms2/gameoption.cpp`;<br>`FUN_141242f60` (0x141242f60) in `src/ms2/client/ms2/gameoption.cpp` |
 | Category | client |
 | Attributes | 6 (0 partial) |
 

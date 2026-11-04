@@ -33,8 +33,8 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `value` | `int` | `m_nValue` |  |  | `LoadMastery` 0x140669c90 | 196 |
-| `grade` | `int` | `m_nGrade` |  |  | `LoadMastery` 0x140669c90 | 197 |
-| `rewardJobItemID` | `ATL::CAtlArray<unsigned>` | `ids` |  |  | `LoadMastery` 0x140669c90 | 201 |
-| `rewardJobItemRank` | `ATL::CAtlArray<int>` | `ranks` |  |  | `LoadMastery` 0x140669c90 | 202 |
-| `rewardJobItemCount` | `ATL::CAtlArray<int>` | `counts` |  |  | `LoadMastery` 0x140669c90 | 203 |
+| `value` | `int` | `m_nValue` |  |  | `LoadMastery`<br>0x140669c90 | 196 |
+| `grade` | `int` | `m_nGrade` |  |  | `LoadMastery`<br>0x140669c90 | 197 |
+| `rewardJobItemID` | `ATL::CAtlArray<`<br>`unsigned>` | `ids` |  |  | `LoadMastery`<br>0x140669c90 | 201 |
+| `rewardJobItemRank` | `ATL::CAtlArray<`<br>`int>` | `ranks` |  |  | `LoadMastery`<br>0x140669c90 | 202 |
+| `rewardJobItemCount` | `ATL::CAtlArray<`<br>`int>` | `counts` |  |  | `LoadMastery`<br>0x140669c90 | 203 |

@@ -114,7 +114,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [Unk_GuildClientOptions](Class-Atlas---client-ms2-%28U%29-15#unk_guildclientoptions) | - | - | source |
 | [Unk_GuildConstInt](Class-Atlas---client-ms2-%28U%29-15#unk_guildconstint) | - | - | source |
 | [Unk_GuildGameEventMgr](Class-Atlas---client-ms2-%28U%29-15#unk_guildgameeventmgr) | - | CGameEventValueManager | source |
-| [Unk_GuildTarget](Class-Atlas---client-ms2-%28U%29-15#unk_guildtarget) | - | Unk_GuildTargetBase, Unk_GuildTargetInfo | source |
+| [Unk_GuildTarget](Class-Atlas---client-ms2-%28U%29-15#unk_guildtarget) | - | Unk_GuildTargetBase,<br>Unk_GuildTargetInfo | source |
 | [Unk_GuildTargetBase](Class-Atlas---client-ms2-%28U%29-15#unk_guildtargetbase) | - | - | source |
 | [Unk_GuildTargetInfo](Class-Atlas---client-ms2-%28U%29-15#unk_guildtargetinfo) | - | - | source |
 | [Unk_Handle](Class-Atlas---client-ms2-%28U%29-15#unk_handle) | 0x10 (comment) | - | source |
@@ -1117,7 +1117,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [Unk_QuestDebugAccess](Class-Atlas---client-ms2-%28U%29-17#unk_questdebugaccess) | - | CInputKeyHandler | source |
 | [Unk_QuestDebugGlobal](Class-Atlas---client-ms2-%28U%29-17#unk_questdebugglobal) | - | - | source |
 | [Unk_QuestDebugHandle](Class-Atlas---client-ms2-%28U%29-17#unk_questdebughandle) | - | - | source |
-| [Unk_QuestDebugMap](Class-Atlas---client-ms2-%28U%29-17#unk_questdebugmap) | - | ATL::CAtlMap<CString, CString, ATL::CStringElementTraitsI<CString>> | source |
+| [Unk_QuestDebugMap](Class-Atlas---client-ms2-%28U%29-17#unk_questdebugmap) | - | ATL::CAtlMap<CString, CString,<br>ATL::CStringElementTraitsI<CString>> | source |
 | [Unk_QuestDebugSort](Class-Atlas---client-ms2-%28U%29-17#unk_questdebugsort) | - | - | source |
 | [Unk_QuestItemLink](Class-Atlas---client-ms2-%28U%29-17#unk_questitemlink) | 0xc (pin) | - | source |
 | [Unk_QuestSkill](Class-Atlas---client-ms2-%28U%29-17#unk_questskill) | - | CPtred | source |
@@ -1639,7 +1639,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [Unk_UbPoint](Class-Atlas---client-ms2-%28U%29-18#unk_ubpoint) | - | - | source |
 | [Unk_UbTag](Class-Atlas---client-ms2-%28U%29-18#unk_ubtag) | - | - | source |
 | [Unk_UcCfg](Class-Atlas---client-ms2-%28U%29-18#unk_uccfg) | - | - | source |
-| [Unk_UccGuildDlg](Class-Atlas---client-ms2-%28U%29-18#unk_uccguilddlg) | - | Unk_UccGuildDlgHead, Unk_UccGuildDlgListener | source |
+| [Unk_UccGuildDlg](Class-Atlas---client-ms2-%28U%29-18#unk_uccguilddlg) | - | Unk_UccGuildDlgHead,<br>Unk_UccGuildDlgListener | source |
 | [Unk_UccGuildDlgHead](Class-Atlas---client-ms2-%28U%29-18#unk_uccguilddlghead) | - | - | source |
 | [Unk_UccGuildDlgListener](Class-Atlas---client-ms2-%28U%29-18#unk_uccguilddlglistener) | - | - | source |
 | [Unk_UcCubeSvc](Class-Atlas---client-ms2-%28U%29-18#unk_uccubesvc) | - | CubeMapInformationService | source |
@@ -2147,7 +2147,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [Unk_WsV990](Class-Atlas---client-ms2-%28U-X%29#unk_wsv990) | - | - | source |
 | [Unk_WsV9a0](Class-Atlas---client-ms2-%28U-X%29#unk_wsv9a0) | - | - | source |
 | [Unk_WsVa00](Class-Atlas---client-ms2-%28U-X%29#unk_wsva00) | - | std::pair<CStringA, CStringW> | source |
-| [Unk_WsVa18](Class-Atlas---client-ms2-%28U-X%29#unk_wsva18) | - | std::pair<CStringA, MS2Ptr<Unk_WsK_Rank> > | source |
+| [Unk_WsVa18](Class-Atlas---client-ms2-%28U-X%29#unk_wsva18) | - | std::pair<CStringA,<br>MS2Ptr<Unk_WsK_Rank> > | source |
 | [Unk_WsVab0](Class-Atlas---client-ms2-%28U-X%29#unk_wsvab0) | - | - | source |
 | [Unk_WsVac0](Class-Atlas---client-ms2-%28U-X%29#unk_wsvac0) | - | - | source |
 | [Unk_WsVad0](Class-Atlas---client-ms2-%28U-X%29#unk_wsvad0) | - | - | source |
@@ -2158,7 +2158,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [Unk_XmlFiles](Class-Atlas---client-ms2-%28U-X%29#unk_xmlfiles) | - | CFileSystem | source |
 | [Unk_XmlNodeBuf](Class-Atlas---client-ms2-%28U-X%29#unk_xmlnodebuf) | - | - | source |
 | [Unk_ZeroInt](Class-Atlas---client-ms2-%28U-X%29#unk_zeroint) | - | - | source |
-| [UpdateAffectsFunctor](Class-Atlas---client-ms2-%28U-X%29#updateaffectsfunctor) | 0x10 (scan) | ecr::SceneGraphService::EntitySceneGraphFunctor, ecr::SceneGraphService::HandleSceneGraphFunctor | source |
+| [UpdateAffectsFunctor](Class-Atlas---client-ms2-%28U-X%29#updateaffectsfunctor) | 0x10 (scan) | ecr::SceneGraphService::EntitySceneGraphFunctor,<br>ecr::SceneGraphService::HandleSceneGraphFunctor | source |
 | [UpdateSceneTProc](Class-Atlas---client-ms2-%28U-X%29#updatescenetproc) | 0x78 (pin) | efd::LoopedThreadProcedure | source |
 | [UpperHpBarEntity](Class-Atlas---client-ms2-%28U-X%29#upperhpbarentity) | 0xd0 (pin) | - | source |
 | [ViewCubeMapProfileAction](Class-Atlas---client-ms2-%28U-X%29#viewcubemapprofileaction) | 0x20 (pin) | ActionKeyObject | source |
@@ -2166,7 +2166,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [WeatherEffect](Class-Atlas---client-ms2-%28U-X%29#weathereffect) | 0x38 (pin) | CEffect | source |
 | [WeatherEffectParam](Class-Atlas---client-ms2-%28U-X%29#weathereffectparam) | 0x50 (pin) | CEffectParam | source |
 | [WorldFadeOutRenderStep](Class-Atlas---client-ms2-%28U-X%29#worldfadeoutrenderstep) | 0xa8 (pin) | PostProcessEffect | source |
-| [WorldService](Class-Atlas---client-ms2-%28U-X%29#worldservice) | 0xaf0 (pin) | efd::ISystemService, TSingleton<WorldService>, IMessageListener | source |
+| [WorldService](Class-Atlas---client-ms2-%28U-X%29#worldservice) | 0xaf0 (pin) | efd::ISystemService,<br>TSingleton<WorldService>,<br>IMessageListener | source |
 | [WsReal::Ent738](Class-Atlas---client-ms2-%28U-X%29#wsrealent738) | 0x4 (comment) | - | source |
 | [WsReal::Rec058](Class-Atlas---client-ms2-%28U-X%29#wsrealrec058) | - | CPtred | source |
 | [WsReal::Rec1f8](Class-Atlas---client-ms2-%28U-X%29#wsrealrec1f8) | - | CPtred | source |

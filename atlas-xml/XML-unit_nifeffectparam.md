@@ -24,14 +24,14 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `filePath` | `CString` | `m_strFilePath` |  |  | `vfunc_1` 0x141548b90 | 367 |
-| `effectObjectKfmName` | `CString` | `m_strEffectObjectKfm` |  |  | `vfunc_1` 0x141548b90 | 373 |
-| `notForceStop` | `bool` | `m_bNotForceStop` |  |  | `vfunc_1` 0x141548b90 | 374 |
-| `bipedLoop` | `bool` | `m_bBipedLoop` |  |  | `vfunc_1` 0x141548b90 | 375 |
-| `viewDistance` | `float` | `m_fViewDistance` |  |  | `vfunc_1` 0x141548b90 | 376 |
-| `offFadeOut` | `bool` | `m_bOffFadeOut` |  |  | `vfunc_1` 0x141548b90 | 377 |
-| `myReferCount` | `int` | `m_nMyReferCount` |  |  | `vfunc_1` 0x141548b90 | 378 |
-| `otherReferCount` | `int` | `m_nOtherReferCount` |  |  | `vfunc_1` 0x141548b90 | 379 |
+| `filePath` | `CString` | `m_strFilePath` |  |  | `vfunc_1`<br>0x141548b90 | 367 |
+| `effectObjectKfmName` | `CString` | `m_strEffectObjectKfm` |  |  | `vfunc_1`<br>0x141548b90 | 373 |
+| `notForceStop` | `bool` | `m_bNotForceStop` |  |  | `vfunc_1`<br>0x141548b90 | 374 |
+| `bipedLoop` | `bool` | `m_bBipedLoop` |  |  | `vfunc_1`<br>0x141548b90 | 375 |
+| `viewDistance` | `float` | `m_fViewDistance` |  |  | `vfunc_1`<br>0x141548b90 | 376 |
+| `offFadeOut` | `bool` | `m_bOffFadeOut` |  |  | `vfunc_1`<br>0x141548b90 | 377 |
+| `myReferCount` | `int` | `m_nMyReferCount` |  |  | `vfunc_1`<br>0x141548b90 | 378 |
+| `otherReferCount` | `int` | `m_nOtherReferCount` |  |  | `vfunc_1`<br>0x141548b90 | 379 |
 
 ## Element `applyNodeTransform`
 
@@ -45,12 +45,12 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `applyNodeTransform` | `bool` | `m_bApplyNodeTransform` |  |  | `vfunc_1` 0x141548b90 | 391 |
-| `parentNode` | `CString` | `m_strParentNode` |  |  | `vfunc_1` 0x141548b90 | 392 |
-| `onGround` | `int` | `m_bOnGround` |  |  | `vfunc_1` 0x141548b90 | 393 |
-| `useLighting` | `bool` | `m_bUseLighting` |  |  | `vfunc_1` 0x141548b90 | 394 |
-| `useShadow` | `bool` | `m_bUseShadow` |  |  | `vfunc_1` 0x141548b90 | 395 |
-| `attachToNode` | `bool` | `bAttachToNode` |  |  | `vfunc_1` 0x141548b90 | 397 |
+| `applyNodeTransform` | `bool` | `m_bApplyNodeTransform` |  |  | `vfunc_1`<br>0x141548b90 | 391 |
+| `parentNode` | `CString` | `m_strParentNode` |  |  | `vfunc_1`<br>0x141548b90 | 392 |
+| `onGround` | `int` | `m_bOnGround` |  |  | `vfunc_1`<br>0x141548b90 | 393 |
+| `useLighting` | `bool` | `m_bUseLighting` |  |  | `vfunc_1`<br>0x141548b90 | 394 |
+| `useShadow` | `bool` | `m_bUseShadow` |  |  | `vfunc_1`<br>0x141548b90 | 395 |
+| `attachToNode` | `bool` | `bAttachToNode` |  |  | `vfunc_1`<br>0x141548b90 | 397 |
 
 ## Element `lerp`
 

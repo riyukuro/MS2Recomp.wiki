@@ -20,7 +20,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `categoryIndex` | `int` | `nCategory` |  |  | `LoadInteriors` 0x140886fc0 | 298 |
-| `requireHousingLevel` | `unsigned short` | `m_nRequireLevel` |  |  | `LoadInteriors` 0x140886fc0 | 299 |
-| `housingBonusCount` | `int` | `m_nBonusCount` |  |  | `LoadInteriors` 0x140886fc0 | 300 |
-| `housingBonusPoint` | `int` | `m_nBonusPoint` |  |  | `LoadInteriors` 0x140886fc0 | 301 |
+| `categoryIndex` | `int` | `nCategory` |  |  | `LoadInteriors`<br>0x140886fc0 | 298 |
+| `requireHousingLevel` | `unsigned short` | `m_nRequireLevel` |  |  | `LoadInteriors`<br>0x140886fc0 | 299 |
+| `housingBonusCount` | `int` | `m_nBonusCount` |  |  | `LoadInteriors`<br>0x140886fc0 | 300 |
+| `housingBonusPoint` | `int` | `m_nBonusPoint` |  |  | `LoadInteriors`<br>0x140886fc0 | 301 |

@@ -100,7 +100,7 @@ flags: placeholder-name, size-unknown, offsets-incomplete
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x18 | `Unk_AdSn` | `m_id` | the 16-byte market serial (copied into the lookup key) |
+| +0x18 | `Unk_AdSn` | `m_id` | the 16-byte market serial (copied into<br>the lookup key) |
 | - | `char` | `m_pad_28[8]` |  |
 | +0x30 | `Unk_AdItemInfo` | `m_info` | (0x18 bytes, up to m_nSn) |
 | +0x48 | `int` | `m_nSn` |  |
@@ -516,7 +516,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 0 | own | `vfunc_0` | - | `virtual void vfunc_0()` |
 | 1 | own | `vfunc_1` | - | `virtual void vfunc_1()` |
 | 2 | own | `vfunc_2` | - | `virtual void vfunc_2()` |
-| 3 | own | `vfunc_3` | - | `virtual void vfunc_3(NiPoint3 kPos, NiPoint3 kDir, float fScale)` |
+| 3 | own | `vfunc_3` | - | `virtual void vfunc_3(NiPoint3 kPos, NiPoint3 kDir, float`<br>`fScale)` |
 
 ## Unk_BoxedPointer
 
@@ -867,7 +867,7 @@ flags: placeholder-name, unit-local-view, offsets-incomplete
 | - | `void*` | `prefix0` |  |
 | - | `void*` | `prefix8` |  |
 | - | `void*` | `prefix10` |  |
-| +0x18 | `ATL::CAtlArray<Unk_PayloadPtr<CCItemColoringPacket::ChangeColorItem>>` | `items` |  |
+| +0x18 | `ATL::CAtlArray<Unk_PayloadPtr<CCItemColoringPacket::`<br>`ChangeColorItem>>` | `items` |  |
 
 ## Unk_CommandArgs
 
@@ -979,13 +979,13 @@ flags: placeholder-name, unit-local-view, offsets-incomplete
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0x00 | `CRITICAL_SECTION` | `m_cs` |  |
-| +0x28 | `volatile DWORD` | `m_nBusy` | (winnt.h's out-of-line InterlockedExchange overload) |
+| +0x28 | `volatile DWORD` | `m_nBusy` | (winnt.h's out-of-line<br>InterlockedExchange<br>overload) |
 | +0x2c | `char` | `m_szDumpPath[MAX_PATH]` |  |
 | +0x130 | `LPTOP_LEVEL_EXCEPTION_FILTER` | `m_pPrevFilter` |  |
 | +0x138 | `HANDLE` | `m_hFile` |  |
-| +0x140 | `int` | `m_bHandled` | EXCEPTION_EXECUTE_HANDLER instead of the previous filter's |
+| +0x140 | `int` | `m_bHandled` | EXCEPTION_EXECUTE_HANDLER<br>instead of the previous<br>filter's |
 | +0x148 | `Callback` | `m_pfnCallback` | 0 before / 1 after the dump |
-| +0x150 | `void*` | `m_150` | (+0x150..+0x188 cleared by the ctor, otherwise unused) |
+| +0x150 | `void*` | `m_150` | (+0x150..+0x188 cleared by<br>the ctor, otherwise unused) |
 | - | `void*` | `m_158` |  |
 | - | `void*` | `m_160` |  |
 | - | `void*` | `m_168` |  |
@@ -1201,7 +1201,7 @@ flags: placeholder-name, unit-local-view
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x00 | `void*` | `m_nPacked` | date and hour packed as "%08d%05d" (a pointer-sized field: keeps /GS off the locals) |
+| +0x00 | `void*` | `m_nPacked` | date and hour packed as "%08d%05d" (a pointer-sized field:<br>keeps /GS off the locals) |
 | +0x08 | `int` | `m_nDate` | YYYYMMDD |
 | +0x0c | `int` | `m_nHour` |  |
 | +0x10 | `void*` | `m_time` | the __time64_t |
@@ -2989,7 +2989,7 @@ flags: placeholder-name, assumed-names, unit-local-view, offsets-incomplete
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| - | `int m_00, m_04, m_08, m_0c, m_10, m_14, m_18, m_1c, m_20, m_24, m_28, m_2c, m_30,` | `m_34` |  |
+| - | `int m_00, m_04, m_08, m_0c, m_10, m_14, m_18, m_1c, m_20, m_24, m_28,`<br>`m_2c, m_30,` | `m_34` |  |
 | - | `int` | `m_38` |  |
 | - | `int` | `m_3c` |  |
 | - | `int` | `m_40` |  |
@@ -4340,7 +4340,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 | +0x08 | `unsigned int` | `m_nWidth` |  |
 | +0x0c | `unsigned int` | `m_nHeight` |  |
 | +0x10 | `int` | `m_nStride` |  |
-| +0x14 | `int` | `m_14` | (never touched here; the exe frame holds a 0x20-byte description) |
+| +0x14 | `int` | `m_14` | (never touched here; the exe frame holds a 0x20-byte<br>description) |
 | - | `__int64` | `m_18` |  |
 
 ## Unk_PlaneSet
@@ -4357,7 +4357,7 @@ flags: placeholder-name, assumed-names, unit-local-view, size-unknown, offsets-i
 | +0x18 | `int` | `m_nPitch0` |  |
 | +0x1c | `int` | `m_nPitch1` |  |
 | +0x20 | `int` | `m_nPitch2` |  |
-| +0x24 | `int` | `m_24` | (never touched here; the exe frame holds a 0x30-byte set) |
+| +0x24 | `int` | `m_24` | (never touched here; the exe frame holds a 0x30-byte<br>set) |
 | - | `int` | `m_28` |  |
 | - | `int` | `m_2c` |  |
 
@@ -4569,7 +4569,7 @@ flags: placeholder-name, unit-local-view, offsets-incomplete
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | - | `efd::AtomicRefCount` | `m_refCount` |  |
-| - | `char` | `m_aRest[0x8c]` | status, llid/physicalID/filePath, objects, request list (not touched here) |
+| - | `char` | `m_aRest[0x8c]` | status, llid/physicalID/filePath, objects,<br>request list (not touched here) |
 
 ## Unk_ScreenKey
 
@@ -4727,7 +4727,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 15 | own | `s15` | - | `virtual void s15()` |
 | 16 | own | `s16` | - | `virtual void s16()` |
 | 17 | own | `s17` | - | `virtual void s17()` |
-| 18 | own | `vfunc_18` | - | `virtual int vfunc_18(const NiCamera* camera, NiAVObject* o)` |
+| 18 | own | `vfunc_18` | - | `virtual int vfunc_18(const NiCamera* camera, NiAVObject*`<br>`o)` |
 
 ## Unk_ShadowModel
 

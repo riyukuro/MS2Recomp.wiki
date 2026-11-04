@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `stringSpecialAbilityName.xml` |
 | Source unit | `src/ms2/commonfiles/specialability.cpp` |
-| Loader | `LoadStringSpecialAbilityName` (0x14081d060) in `src/ms2/commonfiles/specialability.cpp` |
+| Loader | `LoadStringSpecialAbilityName` (0x14081d060) in `src/ms2/commonfiles/`<br>`specialability.cpp` |
 | Category | common |
 | Attributes | 2 (0 partial) |
 
@@ -20,5 +20,5 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `int` | `nId` |  |  | `LoadStringSpecialAbilityName` 0x14081d060 | 216 |
-| `name` | `CStringW` | `strName` |  |  | `LoadStringSpecialAbilityName` 0x14081d060 | 217 |
+| `id` | `int` | `nId` |  |  | `LoadStringSpecialAbilityName`<br>0x14081d060 | 216 |
+| `name` | `CStringW` | `strName` |  |  | `LoadStringSpecialAbilityName`<br>0x14081d060 | 217 |

@@ -6,7 +6,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 |---|---|
 | Data file | `(path passed in)` |
 | Source unit | `src/ms2/client/ms2/stringtable.cpp` |
-| Loader | no single loader; readers: `LoadDescEntries` (0x141815a20), `FUN_141815b30` (0x141815b30), `FUN_141814a20` (0x141814a20) |
+| Loader | no single loader; readers: `LoadDescEntries` (0x141815a20), `FUN_141815b30`<br>(0x141815b30), `FUN_141814a20` (0x141814a20) |
 | Category | client |
 | Attributes | 4 (0 partial) |
 

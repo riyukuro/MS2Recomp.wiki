@@ -42,10 +42,10 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `name` | `int` | `nName` |  |  | `ReadTabs` 0x1401c4670 | 1187 |
-| `category` | `CStringA` | `m_strCategory` | `(empty)` |  | `ReadTabs` 0x1401c4670 | 1199 |
-| `priority` | `int` | `m_nPriority` |  |  | `ReadTabs` 0x1401c4670 | 1200 |
-| `id` | `int` | `m_nId` |  |  | `ReadTabs` 0x1401c4670 | 1201 |
-| `option_id` | `int` | `m_nOptionId` |  |  | `ReadTabs` 0x1401c4670 | 1202 |
-| `auto_complete_name` | `bool` | `m_bAutoCompleteName` |  |  | `ReadTabs` 0x1401c4670 | 1203 |
-| `showIncludeLowTab` | `bool` | `m_bShowIncludeLowTab` |  |  | `ReadTabs` 0x1401c4670 | 1204 |
+| `name` | `int` | `nName` |  |  | `ReadTabs`<br>0x1401c4670 | 1187 |
+| `category` | `CStringA` | `m_strCategory` | `(empty)` |  | `ReadTabs`<br>0x1401c4670 | 1199 |
+| `priority` | `int` | `m_nPriority` |  |  | `ReadTabs`<br>0x1401c4670 | 1200 |
+| `id` | `int` | `m_nId` |  |  | `ReadTabs`<br>0x1401c4670 | 1201 |
+| `option_id` | `int` | `m_nOptionId` |  |  | `ReadTabs`<br>0x1401c4670 | 1202 |
+| `auto_complete_name` | `bool` | `m_bAutoCompleteName` |  |  | `ReadTabs`<br>0x1401c4670 | 1203 |
+| `showIncludeLowTab` | `bool` | `m_bShowIncludeLowTab` |  |  | `ReadTabs`<br>0x1401c4670 | 1204 |

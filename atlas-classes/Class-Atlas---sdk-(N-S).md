@@ -700,7 +700,7 @@ RTTI `NiTList<int>` · TD `0x143a93268` · 1 RTTI vftables, 3 slots · flags: rt
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `NiTPointerListBase<class DFALL<int>, int>` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `NiTPointerListBase<class DFALL<`<br>`int>, int>` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `NiTListBase<class DFALL<int>, int>` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
@@ -1026,7 +1026,7 @@ RTTI `NiTObjectArray<class NiFixedString>` · TD `0x143a8cd88` · 1 RTTI vftable
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `NiTArray<class NiFixedString, class NiTNewInterface<class NiFixedString>>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `NiTArray<class NiFixedString,`<br>`class NiTNewInterface<class`<br>`NiFixedString>>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f252e0` · subobject +0x0 · 1 slots
@@ -1047,8 +1047,8 @@ RTTI `NiTPointerList<class efd::SmartPointer<class NiAVObject>>` · TD `0x143a77
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `NiTPointerListBase<class NiTPointerAllocator<unsigned __int64>, class efd::SmartPointer<class NiAVObject>>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `NiTListBase<class NiTPointerAllocator<unsigned __int64>, class efd::SmartPointer<class NiAVObject>>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `NiTPointerListBase<class`<br>`NiTPointerAllocator<unsigned`<br>`__int64>, class efd::SmartPointer<`<br>`class NiAVObject>>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `NiTListBase<class`<br>`NiTPointerAllocator<unsigned`<br>`__int64>, class efd::SmartPointer<`<br>`class NiAVObject>>` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e33ec0` · subobject +0x0 · 3 slots
@@ -1071,8 +1071,8 @@ RTTI `NiTPointerList<class efd::SmartPointer<class NiRenderClick>>` · TD `0x143
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `NiTPointerListBase<class NiTPointerAllocator<unsigned __int64>, class efd::SmartPointer<class NiRenderClick>>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `NiTListBase<class NiTPointerAllocator<unsigned __int64>, class efd::SmartPointer<class NiRenderClick>>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `NiTPointerListBase<class`<br>`NiTPointerAllocator<unsigned`<br>`__int64>, class efd::SmartPointer<`<br>`class NiRenderClick>>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `NiTListBase<class`<br>`NiTPointerAllocator<unsigned`<br>`__int64>, class efd::SmartPointer<`<br>`class NiRenderClick>>` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f179a0` · subobject +0x0 · 3 slots
@@ -1095,8 +1095,8 @@ RTTI `NiTPointerList<class efd::SmartPointer<class NiRenderView>>` · TD `0x143a
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `NiTPointerListBase<class NiTPointerAllocator<unsigned __int64>, class efd::SmartPointer<class NiRenderView>>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `NiTListBase<class NiTPointerAllocator<unsigned __int64>, class efd::SmartPointer<class NiRenderView>>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `NiTPointerListBase<class`<br>`NiTPointerAllocator<unsigned`<br>`__int64>, class efd::SmartPointer<`<br>`class NiRenderView>>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `NiTListBase<class`<br>`NiTPointerAllocator<unsigned`<br>`__int64>, class efd::SmartPointer<`<br>`class NiRenderView>>` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f17a70` · subobject +0x0 · 3 slots
@@ -1119,8 +1119,8 @@ RTTI `NiTPointerList<class NiAVObject *>` · TD `0x143a8cc10` · 1 RTTI vftables
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `NiTPointerListBase<class NiTPointerAllocator<unsigned __int64>, class NiAVObject *>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `NiTListBase<class NiTPointerAllocator<unsigned __int64>, class NiAVObject *>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `NiTPointerListBase<class`<br>`NiTPointerAllocator<unsigned`<br>`__int64>, class NiAVObject *>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `NiTListBase<class`<br>`NiTPointerAllocator<unsigned`<br>`__int64>, class NiAVObject *>` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f25330` · subobject +0x0 · 3 slots
@@ -1166,7 +1166,7 @@ RTTI `NiTPointerListBase<class NiTPointerAllocator<unsigned __int64>, class efd:
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `NiTListBase<class NiTPointerAllocator<unsigned __int64>, class efd::SmartPointer<class NiAVObject>>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `NiTListBase<class`<br>`NiTPointerAllocator<unsigned`<br>`__int64>, class efd::SmartPointer<`<br>`class NiAVObject>>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e33ea0` · subobject +0x0 · 3 slots
@@ -1189,7 +1189,7 @@ RTTI `NiTPointerListBase<class NiTPointerAllocator<unsigned __int64>, class efd:
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `NiTListBase<class NiTPointerAllocator<unsigned __int64>, class efd::SmartPointer<class NiRenderClick>>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `NiTListBase<class`<br>`NiTPointerAllocator<unsigned`<br>`__int64>, class efd::SmartPointer<`<br>`class NiRenderClick>>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f17980` · subobject +0x0 · 3 slots
@@ -1212,7 +1212,7 @@ RTTI `NiTPointerListBase<class NiTPointerAllocator<unsigned __int64>, class efd:
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `NiTListBase<class NiTPointerAllocator<unsigned __int64>, class efd::SmartPointer<class NiRenderView>>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `NiTListBase<class`<br>`NiTPointerAllocator<unsigned`<br>`__int64>, class efd::SmartPointer<`<br>`class NiRenderView>>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f17a50` · subobject +0x0 · 3 slots
@@ -1235,7 +1235,7 @@ RTTI `NiTPointerListBase<class NiTPointerAllocator<unsigned __int64>, class NiAV
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `NiTListBase<class NiTPointerAllocator<unsigned __int64>, class NiAVObject *>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `NiTListBase<class`<br>`NiTPointerAllocator<unsigned`<br>`__int64>, class NiAVObject *>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f25310` · subobject +0x0 · 3 slots
@@ -1258,7 +1258,7 @@ RTTI `NiTPointerMap<char const *, class NiSequenceData *, class NiStringHashFunc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `NiTMapBase<class NiTPointerAllocator<unsigned __int64>, char const *, class NiSequenceData *, class NiStringHashFunctor, class NiStringEqualsFunctor>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `NiTMapBase<class`<br>`NiTPointerAllocator<unsigned`<br>`__int64>, char const *, class`<br>`NiSequenceData *, class`<br>`NiStringHashFunctor, class`<br>`NiStringEqualsFunctor>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e32128` · subobject +0x0 · 5 slots
@@ -1283,7 +1283,7 @@ RTTI `NiTPointerMap<class NiDynamicEffectState *, class NiShaderSortProcessor::P
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `NiTMapBase<class NiTPointerAllocator<unsigned __int64>, class NiDynamicEffectState *, class NiShaderSortProcessor::PerEffectBucket *, class NiTMapHashFunctor<class NiDynamicEffectState *>, class NiTMapEqualsFunctor<class NiDynamicEffectState *>>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `NiTMapBase<class`<br>`NiTPointerAllocator<unsigned`<br>`__int64>, class`<br>`NiDynamicEffectState *, class`<br>`NiShaderSortProcessor::`<br>`PerEffectBucket *, class`<br>`NiTMapHashFunctor<class`<br>`NiDynamicEffectState *>, class`<br>`NiTMapEqualsFunctor<class`<br>`NiDynamicEffectState *>>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f22e48` · subobject +0x0 · 5 slots
@@ -1308,7 +1308,7 @@ RTTI `NiTPointerMap<class NiObject *, bool, class NiTMapHashFunctor<class NiObje
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `NiTMapBase<class NiTPointerAllocator<unsigned __int64>, class NiObject *, bool, class NiTMapHashFunctor<class NiObject *>, class NiTMapEqualsFunctor<class NiObject *>>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `NiTMapBase<class`<br>`NiTPointerAllocator<unsigned`<br>`__int64>, class NiObject *, bool,`<br>`class NiTMapHashFunctor<class`<br>`NiObject *>, class`<br>`NiTMapEqualsFunctor<class NiObject`<br>`*>>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e32248` · subobject +0x0 · 5 slots
@@ -1333,7 +1333,7 @@ RTTI `NiTPointerMap<class NiObject *, class NiObject *, class NiTMapHashFunctor<
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `NiTMapBase<class NiTPointerAllocator<unsigned __int64>, class NiObject *, class NiObject *, class NiTMapHashFunctor<class NiObject *>, class NiTMapEqualsFunctor<class NiObject *>>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `NiTMapBase<class`<br>`NiTPointerAllocator<unsigned`<br>`__int64>, class NiObject *, class`<br>`NiObject *, class`<br>`NiTMapHashFunctor<class NiObject`<br>`*>, class NiTMapEqualsFunctor<`<br>`class NiObject *>>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e321e8` · subobject +0x0 · 5 slots
@@ -1358,7 +1358,7 @@ RTTI `NiTPointerMap<class NiRenderObject *, class NiMaterial const *, class NiTM
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `NiTMapBase<class NiTPointerAllocator<unsigned __int64>, class NiRenderObject *, class NiMaterial const *, class NiTMapHashFunctor<class NiRenderObject *>, class NiTMapEqualsFunctor<class NiRenderObject *>>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `NiTMapBase<class`<br>`NiTPointerAllocator<unsigned`<br>`__int64>, class NiRenderObject *,`<br>`class NiMaterial const *, class`<br>`NiTMapHashFunctor<class`<br>`NiRenderObject *>, class`<br>`NiTMapEqualsFunctor<class`<br>`NiRenderObject *>>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f218d8` · subobject +0x0 · 5 slots
@@ -1383,7 +1383,7 @@ RTTI `NiTPointerMap<unsigned int, class NiKFMTool::Sequence *, class NiTMapHashF
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `NiTMapBase<class NiTPointerAllocator<unsigned __int64>, unsigned int, class NiKFMTool::Sequence *, class NiTMapHashFunctor<unsigned int>, class NiTMapEqualsFunctor<unsigned int>>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `NiTMapBase<class`<br>`NiTPointerAllocator<unsigned`<br>`__int64>, unsigned int, class`<br>`NiKFMTool::Sequence *, class`<br>`NiTMapHashFunctor<unsigned int>,`<br>`class NiTMapEqualsFunctor<unsigned`<br>`int>>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e32050` · subobject +0x0 · 5 slots
@@ -1408,7 +1408,7 @@ RTTI `NiTPointerMap<unsigned int, class NiKFMTool::SequenceGroup *, class NiTMap
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `NiTMapBase<class NiTPointerAllocator<unsigned __int64>, unsigned int, class NiKFMTool::SequenceGroup *, class NiTMapHashFunctor<unsigned int>, class NiTMapEqualsFunctor<unsigned int>>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `NiTMapBase<class`<br>`NiTPointerAllocator<unsigned`<br>`__int64>, unsigned int, class`<br>`NiKFMTool::SequenceGroup *, class`<br>`NiTMapHashFunctor<unsigned int>,`<br>`class NiTMapEqualsFunctor<unsigned`<br>`int>>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e320b0` · subobject +0x0 · 5 slots
@@ -1433,7 +1433,7 @@ RTTI `NiTPointerMap<unsigned int, class NiKFMTool::Transition *, class NiTMapHas
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `NiTMapBase<class NiTPointerAllocator<unsigned __int64>, unsigned int, class NiKFMTool::Transition *, class NiTMapHashFunctor<unsigned int>, class NiTMapEqualsFunctor<unsigned int>>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `NiTMapBase<class`<br>`NiTPointerAllocator<unsigned`<br>`__int64>, unsigned int, class`<br>`NiKFMTool::Transition *, class`<br>`NiTMapHashFunctor<unsigned int>,`<br>`class NiTMapEqualsFunctor<unsigned`<br>`int>>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e31ff0` · subobject +0x0 · 5 slots
@@ -1466,9 +1466,9 @@ RTTI `NiTStringPointerMap<class NiSequenceData *, class NiStringHashFunctor, cla
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `NiTStringTemplateMap<class NiTPointerMap<char const *, class NiSequenceData *, class NiStringHashFunctor, class NiStringEqualsFunctor>, class NiSequenceData *, class NiStringHashFunctor, class NiStringEqualsFunctor>` | 0 | -1 | 0 | 3 | 64 | - |
-| 2 | `NiTPointerMap<char const *, class NiSequenceData *, class NiStringHashFunctor, class NiStringEqualsFunctor>` | 0 | -1 | 0 | 2 | 64 | - |
-| 3 | `NiTMapBase<class NiTPointerAllocator<unsigned __int64>, char const *, class NiSequenceData *, class NiStringHashFunctor, class NiStringEqualsFunctor>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `NiTStringTemplateMap<class`<br>`NiTPointerMap<char const *, class`<br>`NiSequenceData *, class`<br>`NiStringHashFunctor, class`<br>`NiStringEqualsFunctor>, class`<br>`NiSequenceData *, class`<br>`NiStringHashFunctor, class`<br>`NiStringEqualsFunctor>` | 0 | -1 | 0 | 3 | 64 | - |
+| 2 | `NiTPointerMap<char const *, class`<br>`NiSequenceData *, class`<br>`NiStringHashFunctor, class`<br>`NiStringEqualsFunctor>` | 0 | -1 | 0 | 2 | 64 | - |
+| 3 | `NiTMapBase<class`<br>`NiTPointerAllocator<unsigned`<br>`__int64>, char const *, class`<br>`NiSequenceData *, class`<br>`NiStringHashFunctor, class`<br>`NiStringEqualsFunctor>` | 0 | -1 | 0 | 1 | 64 | - |
 | 4 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e32188` · subobject +0x0 · 5 slots
@@ -1493,8 +1493,8 @@ RTTI `NiTStringTemplateMap<class NiTPointerMap<char const *, class NiSequenceDat
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `NiTPointerMap<char const *, class NiSequenceData *, class NiStringHashFunctor, class NiStringEqualsFunctor>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `NiTMapBase<class NiTPointerAllocator<unsigned __int64>, char const *, class NiSequenceData *, class NiStringHashFunctor, class NiStringEqualsFunctor>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `NiTPointerMap<char const *, class`<br>`NiSequenceData *, class`<br>`NiStringHashFunctor, class`<br>`NiStringEqualsFunctor>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `NiTMapBase<class`<br>`NiTPointerAllocator<unsigned`<br>`__int64>, char const *, class`<br>`NiSequenceData *, class`<br>`NiStringHashFunctor, class`<br>`NiStringEqualsFunctor>` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e32158` · subobject +0x0 · 5 slots
@@ -2128,8 +2128,8 @@ RTTI `Scaleform::File` · TD `0x143a91d08` · 1 RTTI vftables, 20 slots · flags
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Scaleform::RefCountBase<class Scaleform::File, 2>` | 0 | -1 | 0 | 3 | 64 | - |
-| 2 | `Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `Scaleform::RefCountBase<class`<br>`Scaleform::File, 2>` | 0 | -1 | 0 | 3 | 64 | - |
+| 2 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
 | 3 | `Scaleform::RefCountImpl` | 0 | -1 | 0 | 1 | 64 | - |
 | 4 | `Scaleform::RefCountImplCore` | 0 | -1 | 0 | 0 | 64 | - |
 | 5 | `Scaleform::FileConstants` | 16 | -1 | 0 | 0 | 64 | - |
@@ -2180,8 +2180,8 @@ RTTI `Scaleform::GFx::ActionControl` · TD `0x143a9fc08` · 1 RTTI vftables, 1 s
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `Scaleform::GFx::State` | 0 | -1 | 0 | 4 | 64 | - |
-| 2 | `Scaleform::RefCountBase<class Scaleform::GFx::State, 2>` | 0 | -1 | 0 | 3 | 64 | - |
-| 3 | `Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `Scaleform::RefCountBase<class`<br>`Scaleform::GFx::State, 2>` | 0 | -1 | 0 | 3 | 64 | - |
+| 3 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
 | 4 | `Scaleform::RefCountImpl` | 0 | -1 | 0 | 1 | 64 | - |
 | 5 | `Scaleform::RefCountImplCore` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -2204,8 +2204,8 @@ RTTI `Scaleform::GFx::ExternalInterface` · TD `0x143a9fbd0` · 1 RTTI vftables,
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `Scaleform::GFx::State` | 0 | -1 | 0 | 4 | 64 | - |
-| 2 | `Scaleform::RefCountBase<class Scaleform::GFx::State, 2>` | 0 | -1 | 0 | 3 | 64 | - |
-| 3 | `Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `Scaleform::RefCountBase<class`<br>`Scaleform::GFx::State, 2>` | 0 | -1 | 0 | 3 | 64 | - |
+| 3 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
 | 4 | `Scaleform::RefCountImpl` | 0 | -1 | 0 | 1 | 64 | - |
 | 5 | `Scaleform::RefCountImplCore` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -2230,8 +2230,8 @@ RTTI `Scaleform::GFx::FileOpener` · TD `0x143a9f880` · 1 RTTI vftables, 4 slot
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `Scaleform::GFx::FileOpenerBase` | 0 | -1 | 0 | 5 | 64 | - |
 | 2 | `Scaleform::GFx::State` | 0 | -1 | 0 | 4 | 64 | - |
-| 3 | `Scaleform::RefCountBase<class Scaleform::GFx::State, 2>` | 0 | -1 | 0 | 3 | 64 | - |
-| 4 | `Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
+| 3 | `Scaleform::RefCountBase<class`<br>`Scaleform::GFx::State, 2>` | 0 | -1 | 0 | 3 | 64 | - |
+| 4 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
 | 5 | `Scaleform::RefCountImpl` | 0 | -1 | 0 | 1 | 64 | - |
 | 6 | `Scaleform::RefCountImplCore` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -2257,8 +2257,8 @@ RTTI `Scaleform::GFx::FileOpenerBase` · TD `0x143a9f848` · 1 RTTI vftables, 4 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `Scaleform::GFx::State` | 0 | -1 | 0 | 4 | 64 | - |
-| 2 | `Scaleform::RefCountBase<class Scaleform::GFx::State, 2>` | 0 | -1 | 0 | 3 | 64 | - |
-| 3 | `Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `Scaleform::RefCountBase<class`<br>`Scaleform::GFx::State, 2>` | 0 | -1 | 0 | 3 | 64 | - |
+| 3 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
 | 4 | `Scaleform::RefCountImpl` | 0 | -1 | 0 | 1 | 64 | - |
 | 5 | `Scaleform::RefCountImplCore` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -2283,8 +2283,8 @@ RTTI `Scaleform::GFx::FunctionHandler` · TD `0x143a9fd48` · 1 RTTI vftables, 2
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Scaleform::RefCountBase<class Scaleform::GFx::FunctionHandler, 2>` | 0 | -1 | 0 | 3 | 64 | - |
-| 2 | `Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `Scaleform::RefCountBase<class`<br>`Scaleform::GFx::FunctionHandler,`<br>`2>` | 0 | -1 | 0 | 3 | 64 | - |
+| 2 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
 | 3 | `Scaleform::RefCountImpl` | 0 | -1 | 0 | 1 | 64 | - |
 | 4 | `Scaleform::RefCountImplCore` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -2316,11 +2316,11 @@ RTTI `Scaleform::GFx::ImageFileHandlerRegistry` · TD `0x143a9f790` · 2 RTTI vf
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `Scaleform::GFx::State` | 0 | -1 | 0 | 4 | 64 | - |
-| 2 | `Scaleform::RefCountBase<class Scaleform::GFx::State, 2>` | 0 | -1 | 0 | 3 | 64 | - |
-| 3 | `Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `Scaleform::RefCountBase<class`<br>`Scaleform::GFx::State, 2>` | 0 | -1 | 0 | 3 | 64 | - |
+| 3 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
 | 4 | `Scaleform::RefCountImpl` | 0 | -1 | 0 | 1 | 64 | - |
 | 5 | `Scaleform::RefCountImplCore` | 0 | -1 | 0 | 0 | 64 | - |
-| 6 | `Scaleform::Render::ImageFileHandlerRegistry` | 24 | -1 | 0 | 0 | 64 | - |
+| 6 | `Scaleform::Render::`<br>`ImageFileHandlerRegistry` | 24 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x1431094e8` · subobject +0x0 · 1 slots
 
@@ -2350,8 +2350,8 @@ RTTI `Scaleform::GFx::ParseControl` · TD `0x143a9f8b0` · 1 RTTI vftables, 1 sl
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `Scaleform::GFx::State` | 0 | -1 | 0 | 4 | 64 | - |
-| 2 | `Scaleform::RefCountBase<class Scaleform::GFx::State, 2>` | 0 | -1 | 0 | 3 | 64 | - |
-| 3 | `Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `Scaleform::RefCountBase<class`<br>`Scaleform::GFx::State, 2>` | 0 | -1 | 0 | 3 | 64 | - |
+| 3 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
 | 4 | `Scaleform::RefCountImpl` | 0 | -1 | 0 | 1 | 64 | - |
 | 5 | `Scaleform::RefCountImplCore` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -2373,8 +2373,8 @@ RTTI `Scaleform::GFx::State` · TD `0x143a9f680` · 1 RTTI vftables, 1 slots · 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Scaleform::RefCountBase<class Scaleform::GFx::State, 2>` | 0 | -1 | 0 | 3 | 64 | - |
-| 2 | `Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `Scaleform::RefCountBase<class`<br>`Scaleform::GFx::State, 2>` | 0 | -1 | 0 | 3 | 64 | - |
+| 2 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
 | 3 | `Scaleform::RefCountImpl` | 0 | -1 | 0 | 1 | 64 | - |
 | 4 | `Scaleform::RefCountImplCore` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -2405,8 +2405,8 @@ RTTI `Scaleform::GFx::Translator` · TD `0x143aa08c0` · 1 RTTI vftables, 4 slot
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `Scaleform::GFx::State` | 0 | -1 | 0 | 4 | 64 | - |
-| 2 | `Scaleform::RefCountBase<class Scaleform::GFx::State, 2>` | 0 | -1 | 0 | 3 | 64 | - |
-| 3 | `Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `Scaleform::RefCountBase<class`<br>`Scaleform::GFx::State, 2>` | 0 | -1 | 0 | 3 | 64 | - |
+| 3 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
 | 4 | `Scaleform::RefCountImpl` | 0 | -1 | 0 | 1 | 64 | - |
 | 5 | `Scaleform::RefCountImplCore` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -2449,7 +2449,7 @@ COL `0x1432d11b8` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x1422f2300` | `ObjVisitor::ObjectInterface::Value::GFx::Scaleform::~Scaleform` | - |
-| 1 | `0x1422f2430` | `Scaleform::GFx::Value::ObjectInterface::ObjVisitor::IncludeAS3PublicMembers` | - |
+| 1 | `0x1422f2430` | `Scaleform::GFx::Value::ObjectInterface::ObjVisitor::`<br>`IncludeAS3PublicMembers` | - |
 | 2 | `0x14280ef52` | `Unk_CMISAnchorSvc::DecRefCount` | - |
 
 ## Scaleform::GFx::Video::MS2VideoSoundDX8
@@ -2462,10 +2462,10 @@ RTTI `Scaleform::GFx::Video::MS2VideoSoundDX8` · TD `0x143aa0b58` · 1 RTTI vft
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Scaleform::GFx::Video::VideoSoundStream` | 0 | -1 | 0 | 5 | 64 | - |
+| 1 | `Scaleform::GFx::Video::`<br>`VideoSoundStream` | 0 | -1 | 0 | 5 | 64 | - |
 | 2 | `Scaleform::GFx::Video::VideoSound` | 0 | -1 | 0 | 4 | 64 | - |
-| 3 | `Scaleform::RefCountBaseNTS<class Scaleform::GFx::Video::VideoSound, 6>` | 0 | -1 | 0 | 3 | 64 | - |
-| 4 | `Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountNTSImpl, 6>` | 0 | -1 | 0 | 2 | 64 | - |
+| 3 | `Scaleform::RefCountBaseNTS<class`<br>`Scaleform::GFx::Video::VideoSound,`<br>`6>` | 0 | -1 | 0 | 3 | 64 | - |
+| 4 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountNTSImpl,`<br>`6>` | 0 | -1 | 0 | 2 | 64 | - |
 | 5 | `Scaleform::RefCountNTSImpl` | 0 | -1 | 0 | 1 | 64 | - |
 | 6 | `Scaleform::RefCountNTSImplCore` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -2499,9 +2499,9 @@ RTTI `Scaleform::GFx::Video::MS2VideoSoundSystemDX8` · TD `0x143aa0b10` · 1 RT
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Scaleform::GFx::Video::VideoSoundSystem` | 0 | -1 | 0 | 4 | 64 | - |
-| 2 | `Scaleform::RefCountBaseNTS<class Scaleform::GFx::Video::VideoSoundSystem, 6>` | 0 | -1 | 0 | 3 | 64 | - |
-| 3 | `Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountNTSImpl, 6>` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `Scaleform::GFx::Video::`<br>`VideoSoundSystem` | 0 | -1 | 0 | 4 | 64 | - |
+| 2 | `Scaleform::RefCountBaseNTS<class`<br>`Scaleform::GFx::Video::`<br>`VideoSoundSystem, 6>` | 0 | -1 | 0 | 3 | 64 | - |
+| 3 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountNTSImpl,`<br>`6>` | 0 | -1 | 0 | 2 | 64 | - |
 | 4 | `Scaleform::RefCountNTSImpl` | 0 | -1 | 0 | 1 | 64 | - |
 | 5 | `Scaleform::RefCountNTSImplCore` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -2541,8 +2541,8 @@ RTTI `Scaleform::GFx::Video::VideoSoundSystem` · TD `0x143aa0a68` · 1 RTTI vft
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Scaleform::RefCountBaseNTS<class Scaleform::GFx::Video::VideoSoundSystem, 6>` | 0 | -1 | 0 | 3 | 64 | - |
-| 2 | `Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountNTSImpl, 6>` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `Scaleform::RefCountBaseNTS<class`<br>`Scaleform::GFx::Video::`<br>`VideoSoundSystem, 6>` | 0 | -1 | 0 | 3 | 64 | - |
+| 2 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountNTSImpl,`<br>`6>` | 0 | -1 | 0 | 2 | 64 | - |
 | 3 | `Scaleform::RefCountNTSImpl` | 0 | -1 | 0 | 1 | 64 | - |
 | 4 | `Scaleform::RefCountNTSImplCore` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -2566,8 +2566,8 @@ RTTI `Scaleform::GFx::XML::Parser` · TD `0x143a9f918` · 1 RTTI vftables, 3 slo
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Scaleform::RefCountBaseNTS<class Scaleform::GFx::XML::Parser, 2>` | 0 | -1 | 0 | 3 | 64 | - |
-| 2 | `Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountNTSImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `Scaleform::RefCountBaseNTS<class`<br>`Scaleform::GFx::XML::Parser, 2>` | 0 | -1 | 0 | 3 | 64 | - |
+| 2 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountNTSImpl,`<br>`2>` | 0 | -1 | 0 | 2 | 64 | - |
 | 3 | `Scaleform::RefCountNTSImpl` | 0 | -1 | 0 | 1 | 64 | - |
 | 4 | `Scaleform::RefCountNTSImplCore` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -2592,8 +2592,8 @@ RTTI `Scaleform::GFx::XML::ParserExpat` · TD `0x143a9f9a8` · 1 RTTI vftables, 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `Scaleform::GFx::XML::Parser` | 0 | -1 | 0 | 4 | 64 | - |
-| 2 | `Scaleform::RefCountBaseNTS<class Scaleform::GFx::XML::Parser, 2>` | 0 | -1 | 0 | 3 | 64 | - |
-| 3 | `Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountNTSImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `Scaleform::RefCountBaseNTS<class`<br>`Scaleform::GFx::XML::Parser, 2>` | 0 | -1 | 0 | 3 | 64 | - |
+| 3 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountNTSImpl,`<br>`2>` | 0 | -1 | 0 | 2 | 64 | - |
 | 4 | `Scaleform::RefCountNTSImpl` | 0 | -1 | 0 | 1 | 64 | - |
 | 5 | `Scaleform::RefCountNTSImplCore` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -2619,8 +2619,8 @@ RTTI `Scaleform::GFx::XML::Support` · TD `0x143a9f9e0` · 1 RTTI vftables, 3 sl
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `Scaleform::GFx::XML::SupportBase` | 0 | -1 | 0 | 5 | 64 | - |
 | 2 | `Scaleform::GFx::State` | 0 | -1 | 0 | 4 | 64 | - |
-| 3 | `Scaleform::RefCountBase<class Scaleform::GFx::State, 2>` | 0 | -1 | 0 | 3 | 64 | - |
-| 4 | `Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
+| 3 | `Scaleform::RefCountBase<class`<br>`Scaleform::GFx::State, 2>` | 0 | -1 | 0 | 3 | 64 | - |
+| 4 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
 | 5 | `Scaleform::RefCountImpl` | 0 | -1 | 0 | 1 | 64 | - |
 | 6 | `Scaleform::RefCountImplCore` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -2645,8 +2645,8 @@ RTTI `Scaleform::GFx::XML::SupportBase` · TD `0x143a9f810` · 1 RTTI vftables, 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `Scaleform::GFx::State` | 0 | -1 | 0 | 4 | 64 | - |
-| 2 | `Scaleform::RefCountBase<class Scaleform::GFx::State, 2>` | 0 | -1 | 0 | 3 | 64 | - |
-| 3 | `Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `Scaleform::RefCountBase<class`<br>`Scaleform::GFx::State, 2>` | 0 | -1 | 0 | 3 | 64 | - |
+| 3 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
 | 4 | `Scaleform::RefCountImpl` | 0 | -1 | 0 | 1 | 64 | - |
 | 5 | `Scaleform::RefCountImplCore` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -2672,8 +2672,8 @@ RTTI `Scaleform::GFx::ZlibSupport` · TD `0x143a9f8e8` · 1 RTTI vftables, 3 slo
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `Scaleform::GFx::ZlibSupportBase` | 0 | -1 | 0 | 5 | 64 | - |
 | 2 | `Scaleform::GFx::State` | 0 | -1 | 0 | 4 | 64 | - |
-| 3 | `Scaleform::RefCountBase<class Scaleform::GFx::State, 2>` | 0 | -1 | 0 | 3 | 64 | - |
-| 4 | `Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
+| 3 | `Scaleform::RefCountBase<class`<br>`Scaleform::GFx::State, 2>` | 0 | -1 | 0 | 3 | 64 | - |
+| 4 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
 | 5 | `Scaleform::RefCountImpl` | 0 | -1 | 0 | 1 | 64 | - |
 | 6 | `Scaleform::RefCountImplCore` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -2698,8 +2698,8 @@ RTTI `Scaleform::GFx::ZlibSupportBase` · TD `0x143a9f758` · 1 RTTI vftables, 3
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `Scaleform::GFx::State` | 0 | -1 | 0 | 4 | 64 | - |
-| 2 | `Scaleform::RefCountBase<class Scaleform::GFx::State, 2>` | 0 | -1 | 0 | 3 | 64 | - |
-| 3 | `Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `Scaleform::RefCountBase<class`<br>`Scaleform::GFx::State, 2>` | 0 | -1 | 0 | 3 | 64 | - |
+| 3 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
 | 4 | `Scaleform::RefCountImpl` | 0 | -1 | 0 | 1 | 64 | - |
 | 5 | `Scaleform::RefCountImplCore` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -2723,8 +2723,8 @@ RTTI `Scaleform::Log` · TD `0x143a6af60` · 1 RTTI vftables, 2 slots · flags: 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Scaleform::RefCountBase<class Scaleform::Log, 2>` | 0 | -1 | 0 | 3 | 64 | - |
-| 2 | `Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `Scaleform::RefCountBase<class`<br>`Scaleform::Log, 2>` | 0 | -1 | 0 | 3 | 64 | - |
+| 2 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
 | 3 | `Scaleform::RefCountImpl` | 0 | -1 | 0 | 1 | 64 | - |
 | 4 | `Scaleform::RefCountImplCore` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -2748,8 +2748,8 @@ RTTI `Scaleform::MemoryFile` · TD `0x143a91da8` · 1 RTTI vftables, 20 slots ·
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `Scaleform::File` | 0 | -1 | 0 | 5 | 64 | - |
-| 2 | `Scaleform::RefCountBase<class Scaleform::File, 2>` | 0 | -1 | 0 | 3 | 64 | - |
-| 3 | `Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `Scaleform::RefCountBase<class`<br>`Scaleform::File, 2>` | 0 | -1 | 0 | 3 | 64 | - |
+| 3 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
 | 4 | `Scaleform::RefCountImpl` | 0 | -1 | 0 | 1 | 64 | - |
 | 5 | `Scaleform::RefCountImplCore` | 0 | -1 | 0 | 0 | 64 | - |
 | 6 | `Scaleform::FileConstants` | 16 | -1 | 0 | 0 | 64 | - |
@@ -2791,7 +2791,7 @@ RTTI `Scaleform::RefCountBase<class FontConfig, 2>` · TD `0x143aa0940` · 1 RTT
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `Scaleform::RefCountImpl` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `Scaleform::RefCountImplCore` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -2813,7 +2813,7 @@ RTTI `Scaleform::RefCountBase<class Scaleform::File, 2>` · TD `0x143a91d30` · 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `Scaleform::RefCountImpl` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `Scaleform::RefCountImplCore` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -2835,7 +2835,7 @@ RTTI `Scaleform::RefCountBase<class Scaleform::GFx::FunctionHandler, 2>` · TD `
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `Scaleform::RefCountImpl` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `Scaleform::RefCountImplCore` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -2857,7 +2857,7 @@ RTTI `Scaleform::RefCountBase<class Scaleform::GFx::State, 2>` · TD `0x143a9f6b
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `Scaleform::RefCountImpl` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `Scaleform::RefCountImplCore` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -2879,7 +2879,7 @@ RTTI `Scaleform::RefCountBase<class Scaleform::Log, 2>` · TD `0x143a6af90` · 1
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `Scaleform::RefCountImpl` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `Scaleform::RefCountImplCore` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -2909,7 +2909,7 @@ RTTI `Scaleform::RefCountBaseNTS<class Scaleform::GFx::Video::VideoSoundSystem, 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountNTSImpl, 6>` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountNTSImpl,`<br>`6>` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `Scaleform::RefCountNTSImpl` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `Scaleform::RefCountNTSImplCore` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -2931,7 +2931,7 @@ RTTI `Scaleform::RefCountBaseNTS<class Scaleform::GFx::XML::Parser, 2>` · TD `0
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Scaleform::RefCountBaseStatImpl<class Scaleform::RefCountNTSImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `Scaleform::RefCountBaseStatImpl<`<br>`class Scaleform::RefCountNTSImpl,`<br>`2>` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `Scaleform::RefCountNTSImpl` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `Scaleform::RefCountNTSImplCore` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -3166,7 +3166,7 @@ RTTI `Scaleform::SysAllocMalloc` · TD `0x143a96928` · 1 RTTI vftables, 6 slots
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Scaleform::SysAllocBase_SingletonSupport<class Scaleform::SysAllocMalloc, class Scaleform::SysAlloc>` | 0 | -1 | 0 | 2 | 64 | - |
+| 1 | `Scaleform::`<br>`SysAllocBase_SingletonSupport<`<br>`class Scaleform::SysAllocMalloc,`<br>`class Scaleform::SysAlloc>` | 0 | -1 | 0 | 2 | 64 | - |
 | 2 | `Scaleform::SysAlloc` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `Scaleform::SysAllocBase` | 0 | -1 | 0 | 0 | 64 | - |
 
@@ -3225,7 +3225,7 @@ RTTI `std::_Func_impl_no_alloc<class <lambda_03eb0072f39f8872e6b55dea2f74cf9e>, 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `std::_Func_base<void, struct std::pair<enum eStat, class TPtr<class BaseOption>> const &>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `std::_Func_base<void, struct std::`<br>`pair<enum eStat, class TPtr<class`<br>`BaseOption>> const &>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142dbf450` · subobject +0x0 · 6 slots
 
@@ -3250,7 +3250,7 @@ RTTI `std::_Func_impl_no_alloc<class <lambda_0fca27616fd65d0cfbb38fe0b0ba4dfb>, 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `std::_Func_base<void, struct std::pair<enum eSpecialAbility, class TPtr<class BaseOption>> const &>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `std::_Func_base<void, struct std::`<br>`pair<enum eSpecialAbility, class`<br>`TPtr<class BaseOption>> const &>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142d8d488` · subobject +0x0 · 6 slots
 
@@ -3275,7 +3275,7 @@ RTTI `std::_Func_impl_no_alloc<class <lambda_58d375a7489c579c0c230e89898827dc>, 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `std::_Func_base<void, struct std::pair<enum eStat, class TPtr<class BaseOption>> const &>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `std::_Func_base<void, struct std::`<br>`pair<enum eStat, class TPtr<class`<br>`BaseOption>> const &>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142d8d450` · subobject +0x0 · 6 slots
 
@@ -3300,7 +3300,7 @@ RTTI `std::_Func_impl_no_alloc<class <lambda_5a0c34716cb65c2d6eab20bbf1f1dbd2>, 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `std::_Func_base<void, struct std::pair<enum eSpecialAbility, class TPtr<class BaseOption>> const &>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `std::_Func_base<void, struct std::`<br>`pair<enum eSpecialAbility, class`<br>`TPtr<class BaseOption>> const &>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142dbf488` · subobject +0x0 · 6 slots
 
@@ -3325,7 +3325,7 @@ RTTI `std::_Func_impl_no_alloc<class <lambda_75546efc8d004833fa2224d1c13300a1>, 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `std::_Func_base<void, class ItemOptionValueRandom *>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `std::_Func_base<void, class`<br>`ItemOptionValueRandom *>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142edfe18` · subobject +0x0 · 6 slots
 
@@ -3350,7 +3350,7 @@ RTTI `std::_Func_impl_no_alloc<class <lambda_de27fbd2143ea5628303206743bf349a>, 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `std::_Func_base<void, class ItemOptionValue *>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `std::_Func_base<void, class`<br>`ItemOptionValue *>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142edfe50` · subobject +0x0 · 6 slots
 
@@ -3489,8 +3489,8 @@ RTTI `std::basic_ostringstream<char, struct std::char_traits<char>, class std::a
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `std::basic_ostream<char, struct std::char_traits<char>>` | 0 | -1 | 0 | 3 | 64 | - |
-| 2 | `std::basic_ios<char, struct std::char_traits<char>>` | 0 | 0 | 4 | 2 | 80 | - |
+| 1 | `std::basic_ostream<char, struct`<br>`std::char_traits<char>>` | 0 | -1 | 0 | 3 | 64 | - |
+| 2 | `std::basic_ios<char, struct std::`<br>`char_traits<char>>` | 0 | 0 | 4 | 2 | 80 | - |
 | 3 | `std::ios_base` | 0 | 0 | 4 | 1 | 64 | - |
 | 4 | `std::_Iosb<int>` | 8 | 0 | 4 | 0 | 64 | - |
 
@@ -3512,8 +3512,8 @@ RTTI `std::basic_ostringstream<wchar_t, struct std::char_traits<wchar_t>, class 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `std::basic_ostream<wchar_t, struct std::char_traits<wchar_t>>` | 0 | -1 | 0 | 3 | 64 | - |
-| 2 | `std::basic_ios<wchar_t, struct std::char_traits<wchar_t>>` | 0 | 0 | 4 | 2 | 80 | - |
+| 1 | `std::basic_ostream<wchar_t, struct`<br>`std::char_traits<wchar_t>>` | 0 | -1 | 0 | 3 | 64 | - |
+| 2 | `std::basic_ios<wchar_t, struct`<br>`std::char_traits<wchar_t>>` | 0 | 0 | 4 | 2 | 80 | - |
 | 3 | `std::ios_base` | 0 | 0 | 4 | 1 | 64 | - |
 | 4 | `std::_Iosb<int>` | 8 | 0 | 4 | 0 | 64 | - |
 
@@ -3551,7 +3551,7 @@ RTTI `std::basic_stringbuf<char, struct std::char_traits<char>, class std::alloc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `std::basic_streambuf<char, struct std::char_traits<char>>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `std::basic_streambuf<char, struct`<br>`std::char_traits<char>>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142d603f0` · subobject +0x0 · 15 slots
 
@@ -3585,7 +3585,7 @@ RTTI `std::basic_stringbuf<wchar_t, struct std::char_traits<wchar_t>, class std:
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `std::basic_streambuf<wchar_t, struct std::char_traits<wchar_t>>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `std::basic_streambuf<wchar_t,`<br>`struct std::char_traits<wchar_t>>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ceaaf0` · subobject +0x0 · 15 slots
 
@@ -3619,13 +3619,13 @@ RTTI `std::basic_stringstream<char, struct std::char_traits<char>, class std::al
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `std::basic_iostream<char, struct std::char_traits<char>>` | 0 | -1 | 0 | 8 | 64 | - |
-| 2 | `std::basic_istream<char, struct std::char_traits<char>>` | 0 | -1 | 0 | 3 | 64 | - |
-| 3 | `std::basic_ios<char, struct std::char_traits<char>>` | 0 | 0 | 4 | 2 | 80 | - |
+| 1 | `std::basic_iostream<char, struct`<br>`std::char_traits<char>>` | 0 | -1 | 0 | 8 | 64 | - |
+| 2 | `std::basic_istream<char, struct`<br>`std::char_traits<char>>` | 0 | -1 | 0 | 3 | 64 | - |
+| 3 | `std::basic_ios<char, struct std::`<br>`char_traits<char>>` | 0 | 0 | 4 | 2 | 80 | - |
 | 4 | `std::ios_base` | 0 | 0 | 4 | 1 | 64 | - |
 | 5 | `std::_Iosb<int>` | 8 | 0 | 4 | 0 | 64 | - |
-| 6 | `std::basic_ostream<char, struct std::char_traits<char>>` | 16 | -1 | 0 | 3 | 64 | - |
-| 7 | `std::basic_ios<char, struct std::char_traits<char>>` | 0 | 0 | 4 | 2 | 80 | - |
+| 6 | `std::basic_ostream<char, struct`<br>`std::char_traits<char>>` | 16 | -1 | 0 | 3 | 64 | - |
+| 7 | `std::basic_ios<char, struct std::`<br>`char_traits<char>>` | 0 | 0 | 4 | 2 | 80 | - |
 | 8 | `std::ios_base` | 0 | 0 | 4 | 1 | 64 | - |
 | 9 | `std::_Iosb<int>` | 8 | 0 | 4 | 0 | 64 | - |
 
@@ -3647,13 +3647,13 @@ RTTI `std::basic_stringstream<wchar_t, struct std::char_traits<wchar_t>, class s
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `std::basic_iostream<wchar_t, struct std::char_traits<wchar_t>>` | 0 | -1 | 0 | 8 | 64 | - |
-| 2 | `std::basic_istream<wchar_t, struct std::char_traits<wchar_t>>` | 0 | -1 | 0 | 3 | 64 | - |
-| 3 | `std::basic_ios<wchar_t, struct std::char_traits<wchar_t>>` | 0 | 0 | 4 | 2 | 80 | - |
+| 1 | `std::basic_iostream<wchar_t,`<br>`struct std::char_traits<wchar_t>>` | 0 | -1 | 0 | 8 | 64 | - |
+| 2 | `std::basic_istream<wchar_t, struct`<br>`std::char_traits<wchar_t>>` | 0 | -1 | 0 | 3 | 64 | - |
+| 3 | `std::basic_ios<wchar_t, struct`<br>`std::char_traits<wchar_t>>` | 0 | 0 | 4 | 2 | 80 | - |
 | 4 | `std::ios_base` | 0 | 0 | 4 | 1 | 64 | - |
 | 5 | `std::_Iosb<int>` | 8 | 0 | 4 | 0 | 64 | - |
-| 6 | `std::basic_ostream<wchar_t, struct std::char_traits<wchar_t>>` | 16 | -1 | 0 | 3 | 64 | - |
-| 7 | `std::basic_ios<wchar_t, struct std::char_traits<wchar_t>>` | 0 | 0 | 4 | 2 | 80 | - |
+| 6 | `std::basic_ostream<wchar_t, struct`<br>`std::char_traits<wchar_t>>` | 16 | -1 | 0 | 3 | 64 | - |
+| 7 | `std::basic_ios<wchar_t, struct`<br>`std::char_traits<wchar_t>>` | 0 | 0 | 4 | 2 | 80 | - |
 | 8 | `std::ios_base` | 0 | 0 | 4 | 1 | 64 | - |
 | 9 | `std::_Iosb<int>` | 8 | 0 | 4 | 0 | 64 | - |
 
