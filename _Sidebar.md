@@ -7,3 +7,4 @@
 * [[Schema Atlas]]
   * [[XML Tables Index|XML-Tables-Index]]
   * [[XML Enums|XML-Enums]]
+  * [[Class Atlas|Class-Atlas]]

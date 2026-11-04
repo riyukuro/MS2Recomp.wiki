@@ -16,4 +16,13 @@ In progress: the opcode list of this client (send and receive) with the field la
 
 ## Classes and structs
 
-In progress: the client's classes and structs with their sizes, base classes, member offsets and vtables, joined with the executable's RTTI.
+Start at [[Class Atlas]]. It covers the client's classes and structs, with their sizes, base classes, member offsets and vtables. The source views are joined with the executable's RTTI.
+
+- 9,801 classes and structs: 7,703 from the source, 2,098 known only from RTTI (1,247 game, 851 SDK or third-party).
+- 4,827 of the exe's 5,162 RTTI classes are joined to a source class.
+- 5,933 RTTI vftables with 73,405 slots. 68,259 slots carry a name from the symbol table; the rest are left as `FUN_<address>`.
+- 5,648 classes have a size: 3,670 from `MS2_CHECK_SIZE` pins, the rest from a scan.
+
+Known limits: a size is unknown for about 42% of classes, mostly unit-local views. Some field offsets come from declaration order, not a pin. Nested classes are listed under their outer class only. SDK classes appear only when they have RTTI.
+
+Raw data: [atlas-classes.json.gz](https://raw.githubusercontent.com/wiki/riyukuro/MS2Recomp/data/atlas-classes.json.gz) (gzip, 2.3 MB).
