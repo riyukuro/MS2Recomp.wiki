@@ -6,7 +6,7 @@
 - KMS2 value: 0x2c
 - GMS2 value: 0x2c
 - Opcode status: confirmed
-- Handler: `CQuestManager::FUN_1416cf980` (src/ms2/client/ms2/questmanager_2.cpp:1472; VA 0x1416cf980)
+- Handler: `CQuestManager::FUN_1416cf980` (src/ms2/client/ms2/questmanager_2.cpp:1485; VA 0x1416cf980)
 - Layout status: partial
 - Ordered fields: WriteUInt8 0x22, WriteUInt8 0x20, WriteInt32 1, WriteInt32 , WriteBool false
 - Opaque/helper calls: FUN_140710590, FUN_140764020, Unk_ClubBuffTypeOf, WorldService::GetInstance

@@ -26,10 +26,10 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `locale` | `CStringW` | `strLocale` |  |  | `LoadKeySettingTable`<br>0x14142fff0 | 2163 |
-| `type` | `int` | `nType` |  |  | `LoadKeySettingTable`<br>0x14142fff0 | 2170 |
-| `category` | `int` | `nCategory` |  |  | `LoadKeySettingTable`<br>0x14142fff0 | 2171 |
-| `keyGuid` | `int` | `nKeyGuid` |  |  | `LoadKeySettingTable`<br>0x14142fff0 | 2172 |
-| `disableprimary` | `int` | `m_nPrimaryLocked` |  |  | `LoadKeySettingTable`<br>0x14142fff0 | 2173 |
-| `disablesecondary` | `int` | `m_nSecondaryLocked` |  |  | `LoadKeySettingTable`<br>0x14142fff0 | 2174 |
-| `disablethirdly` | `int` | `m_nThirdlyLocked` |  |  | `LoadKeySettingTable`<br>0x14142fff0 | 2175 |
+| `locale` | `CStringW` | `strLocale` |  |  | `LoadKeySettingTable`<br>0x14142fff0 | 2164 |
+| `type` | `int` | `nType` |  |  | `LoadKeySettingTable`<br>0x14142fff0 | 2171 |
+| `category` | `int` | `nCategory` |  |  | `LoadKeySettingTable`<br>0x14142fff0 | 2172 |
+| `keyGuid` | `int` | `nKeyGuid` |  |  | `LoadKeySettingTable`<br>0x14142fff0 | 2173 |
+| `disableprimary` | `int` | `m_nPrimaryLocked` |  |  | `LoadKeySettingTable`<br>0x14142fff0 | 2174 |
+| `disablesecondary` | `int` | `m_nSecondaryLocked` |  |  | `LoadKeySettingTable`<br>0x14142fff0 | 2175 |
+| `disablethirdly` | `int` | `m_nThirdlyLocked` |  |  | `LoadKeySettingTable`<br>0x14142fff0 | 2176 |

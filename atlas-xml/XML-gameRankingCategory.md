@@ -27,15 +27,15 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `feature` | `CStringW` | `strFeature` |  |  | `LoadGameRankingCategory`<br>0x140e2e1d0 | 521 |
-| `categoryid` | `int` | `m_nId` |  |  | `LoadGameRankingCategory`<br>0x140e2e1d0 | 525 |
-| `type` | `int` | `m_nType` |  |  | `LoadGameRankingCategory`<br>0x140e2e1d0 | 526 |
-| `url` | `CString` | `m_strUrl` |  |  | `LoadGameRankingCategory`<br>0x140e2e1d0 | 527 |
+| `feature` | `CStringW` | `strFeature` |  |  | `LoadGameRankingCategory`<br>0x140e2e1d0 | 509 |
+| `categoryid` | `int` | `m_nId` |  |  | `LoadGameRankingCategory`<br>0x140e2e1d0 | 513 |
+| `type` | `int` | `m_nType` |  |  | `LoadGameRankingCategory`<br>0x140e2e1d0 | 514 |
+| `url` | `CString` | `m_strUrl` |  |  | `LoadGameRankingCategory`<br>0x140e2e1d0 | 515 |
 
 ## Element `ms2 > key`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `CString` | `strId` |  |  | `FUN_141813f10`<br>0x141813f10 | 1069 |
-| `name` | `CStringW` | `strText` |  |  | `FUN_141813f10`<br>0x141813f10 | 1070 |
-| `id` | `int` | `nId` |  |  | `FUN_141814310`<br>0x141814310 | 1105 |
+| `id` | `CString` | `strId` |  |  | `FUN_141813f10`<br>0x141813f10 | 1064 |
+| `name` | `CStringW` | `strText` |  |  | `FUN_141813f10`<br>0x141813f10 | 1065 |
+| `id` | `int` | `nId` |  |  | `FUN_141814310`<br>0x141814310 | 1100 |

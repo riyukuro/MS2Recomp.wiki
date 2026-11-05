@@ -32,7 +32,7 @@
 - KMS2 value: 0x34
 - GMS2 value: 0x34
 - Opcode status: by-model
-- Handler: `PCBase::FUN_141676140` (src/ms2/client/ms2/pcbase.cpp:4351; VA 0x141676140)
+- Handler: `PCBase::FUN_141676140` (src/ms2/client/ms2/pcbase.cpp:4350; VA 0x141676140)
 - Layout status: partial
 - Ordered fields: —
 - Opaque/helper calls: FUN_1401fc710, FUN_140710590, FUN_14166ccb0, FUN_141671a30, FUN_141675ed0, WorldService::GetInstance
@@ -45,7 +45,7 @@
 - KMS2 value: 0x80
 - GMS2 value: 0x81
 - Opcode status: by-model
-- Handler: `MyPC::SendStateChange` (src/ms2/client/ms2/mypc.cpp:3679; VA 0x14152e170)
+- Handler: `MyPC::SendStateChange` (src/ms2/client/ms2/mypc.cpp:3655; VA 0x14152e170)
 - Layout status: partial
 - Ordered fields: Encode1 nMode, Encode1 nArg
 - Opaque/helper calls: FUN_140710590, FUN_141473390, FUN_14152e0c0

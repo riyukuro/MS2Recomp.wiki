@@ -36,8 +36,8 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `CString` | `strId` |  |  | `FUN_141813f10`<br>0x141813f10 | 1069 |
-| `name` | `CStringW` | `strText` |  |  | `FUN_141813f10`<br>0x141813f10 | 1070 |
-| `id` | `int` | `nId` |  |  | `FUN_141814310`<br>0x141814310 | 1105 |
+| `id` | `CString` | `strId` |  |  | `FUN_141813f10`<br>0x141813f10 | 1064 |
+| `name` | `CStringW` | `strText` |  |  | `FUN_141813f10`<br>0x141813f10 | 1065 |
+| `id` | `int` | `nId` |  |  | `FUN_141814310`<br>0x141814310 | 1100 |
 
 > 1 attribute(s) on this page have an unresolved C++ type (`?`). They are still listed with their XML name and output field.

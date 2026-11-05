@@ -296,7 +296,7 @@ RTTI `CGraphicOptionTable` · TD `0x143a885b8` · 1 RTTI vftables, 1 slots · fl
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0x08 | `TiXmlDocument` | `m_doc` |  |
-| +0x78 | `ATL::CAtlMap<CString, unsigned int,`<br>`ATL::CStringElementTraits<CString>`<br>`>` | `m_mapLevel` |  |
+| +0x78 | `ATL::CAtlMap<CString, unsigned int,`<br>`ATL::CStringElementTraits<CString> >` | `m_mapLevel` |  |
 | +0xc0 | `ATL::CAtlMap<CString, int, ATL::`<br>`CStringElementTraits<CString> >` | `m_mapShadow1` |  |
 | +0x108 | `ATL::CAtlMap<CString, int, ATL::`<br>`CStringElementTraits<CString> >` | `m_mapShadow2` |  |
 | +0x150 | `int` | `m_multisample[5]` |  |
@@ -405,7 +405,7 @@ RTTI `CGuideActionConditionAction` · TD `0x143a88ac0` · 1 RTTI vftables, 6 slo
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0x18 | `int` | `m_started` |  |
-| +0x20 | `ATL::CAtlArray<MS2Ptr<CGuideCondition>`<br>`>` | `m_conditions` |  |
+| +0x20 | `ATL::CAtlArray<MS2Ptr<CGuideCondition> >` | `m_conditions` |  |
 | +0x40 | `ATL::CAtlArray<MS2Ptr<CGuideAction> >` | `m_actions` |  |
 
 | Slot | Vtable | Function | Address | Signature |
@@ -505,7 +505,7 @@ COL `0x143294e50` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x141387d90` | `CGuideActionEquipWeaponTutorial::`<br>`~CGuideActionEquipWeaponTutorial` | - |
-| 1 | `0x1413853b0` | `CGuideActionEquipWeaponTutorial::`<br>`GetTypeName` | yes |
+| 1 | `0x1413853b0` | `CGuideActionEquipWeaponTutorial::GetTypeName` | yes |
 | 2 | `0x141385400` | `CGuideActionEquipWeaponTutorial::vfunc_2` | yes |
 | 3 | `0x141385460` | `CGuideActionEquipWeaponTutorial::vfunc_3` | yes |
 | 4 | `0x141385490` | `CGuideActionEquipWeaponTutorial::vfunc_4` | yes |
@@ -778,7 +778,7 @@ COL `0x1432951b0` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x141387f50` | `CGuideActionRequestTutorialItem::`<br>`~CGuideActionRequestTutorialItem` | - |
-| 1 | `0x1413860d0` | `CGuideActionRequestTutorialItem::`<br>`GetTypeName` | yes |
+| 1 | `0x1413860d0` | `CGuideActionRequestTutorialItem::GetTypeName` | yes |
 | 2 | `0x141386120` | `CGuideActionRequestTutorialItem::vfunc_2` | yes |
 | 3 | `0x141386150` | `CGuideActionRequestTutorialItem::vfunc_3` | yes |
 | 4 | `0x141382dc0` | `CGuideAction::vfunc_4` | yes |
@@ -1113,7 +1113,7 @@ COL `0x143294ac8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x141388150` | `CGuideActionUISummary::`<br>`~CGuideActionUISummary` | - |
+| 0 | `0x141388150` | `CGuideActionUISummary::~CGuideActionUISummary` | - |
 | 1 | `0x141384300` | `CGuideActionUISummary::GetTypeName` | yes |
 | 2 | `0x141384350` | `CGuideActionUISummary::vfunc_2` | yes |
 | 3 | `0x141384390` | `CGuideActionUISummary::vfunc_3` | yes |
@@ -1190,7 +1190,7 @@ COL `0x143294bf8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1413881d0` | `CGuideActionUITextTip::`<br>`~CGuideActionUITextTip` | - |
+| 0 | `0x1413881d0` | `CGuideActionUITextTip::~CGuideActionUITextTip` | - |
 | 1 | `0x1413848b0` | `CGuideActionUITextTip::GetTypeName` | yes |
 | 2 | `0x141384130` | `CGuideActionUITextBase::vfunc_2` | yes |
 | 3 | `0x141384900` | `CGuideActionUITextTip::vfunc_3` | yes |
@@ -1247,7 +1247,7 @@ Vftable symbol(s): `??_7CGuideActionUITutorial@@6B@`
 
 ## CGuideCondition
 
-**class** · size 0x28 (pin) · bases `ClassObject` (source) · vftable `0x142f05b80` · source `src/ms2/placeholder/cguidecondition.h:32` · status partial
+**class** · size 0x28 (pin) · bases `ClassObject` (source) · vftable `0x142f05b80` · source `src/ms2/placeholder/cguidecondition.h:33` · status partial
 
 RTTI `CGuideCondition` · TD `0x143a88ea8` · 1 RTTI vftables, 9 slots · flags: assumed-names, rtti-vftables
 
@@ -1297,7 +1297,7 @@ Vftable symbol(s): `??_7CGuideCondition@@6B@`
 
 ## CGuideConditionAchieveExistTrophy
 
-**class** · size 0x30 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06670` · source `src/ms2/placeholder/cguidecondition.h:553` · status partial
+**class** · size 0x30 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06670` · source `src/ms2/placeholder/cguidecondition.h:539` · status partial
 
 RTTI `CGuideConditionAchieveExistTrophy` · TD `0x143a895a0` · 1 RTTI vftables, 9 slots · flags: rtti-vftables
 
@@ -1340,7 +1340,7 @@ Vftable symbol(s): `??_7CGuideConditionAchieveExistTrophy@@6B@`
 
 ## CGuideConditionAchieveTab
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06300` · source `src/ms2/placeholder/cguidecondition.h:376` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06300` · source `src/ms2/placeholder/cguidecondition.h:377` · status partial
 
 RTTI `CGuideConditionAchieveTab` · TD `0x143a89370` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -1377,7 +1377,7 @@ Vftable symbol(s): `??_7CGuideConditionAchieveTab@@6B@`
 
 ## CGuideConditionActionInput
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f05d60` · source `src/ms2/placeholder/cguidecondition.h:123` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f05d60` · source `src/ms2/placeholder/cguidecondition.h:124` · status partial
 
 RTTI `CGuideConditionActionInput` · TD `0x143a88fc0` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -1414,7 +1414,7 @@ Vftable symbol(s): `??_7CGuideConditionActionInput@@6B@`
 
 ## CGuideConditionAllOf
 
-**class** · size 0x48 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06620` · source `src/ms2/placeholder/cguidecondition.h:538` · status partial
+**class** · size 0x48 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06620` · source `src/ms2/placeholder/cguidecondition.h:524` · status partial
 
 RTTI `CGuideConditionAllOf` · TD `0x143a89570` · 1 RTTI vftables, 9 slots · flags: rtti-vftables
 
@@ -1457,7 +1457,7 @@ Vftable symbol(s): `??_7CGuideConditionAllOf@@6B@`
 
 ## CGuideConditionAnyOne
 
-**class** · size 0x48 (pin) · bases `CGuideCondition` (source) · vftable `0x142f065d0` · source `src/ms2/placeholder/cguidecondition.h:523` · status partial
+**class** · size 0x48 (pin) · bases `CGuideCondition` (source) · vftable `0x142f065d0` · source `src/ms2/placeholder/cguidecondition.h:509` · status partial
 
 RTTI `CGuideConditionAnyOne` · TD `0x143a89540` · 1 RTTI vftables, 9 slots · flags: rtti-vftables
 
@@ -1486,7 +1486,7 @@ COL `0x143296a70` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1413b4340` | `CGuideConditionAnyOne::`<br>`~CGuideConditionAnyOne` | - |
+| 0 | `0x1413b4340` | `CGuideConditionAnyOne::~CGuideConditionAnyOne` | - |
 | 1 | `0x1413aa0d0` | `CGuideConditionAnyOne::GetTypeName` | yes |
 | 2 | `0x1413aa120` | `CGuideConditionAnyOne::vfunc_2` | yes |
 | 3 | `0x1413aa1d0` | `CGuideConditionAnyOne::vfunc_3` | yes |
@@ -1500,7 +1500,7 @@ Vftable symbol(s): `??_7CGuideConditionAnyOne@@6B@`
 
 ## CGuideConditionBattleState
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06da0` · source `src/ms2/placeholder/cguidecondition.h:818` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06da0` · source `src/ms2/placeholder/cguidecondition.h:804` · status partial
 
 RTTI `CGuideConditionBattleState` · TD `0x143a89a80` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -1539,7 +1539,7 @@ Vftable symbol(s): `??_7CGuideConditionBattleState@@6B@`
 
 ## CGuideConditionButtonSelected
 
-**class** · size 0x50 (pin) · bases `CGuideCondition` (source) · vftable `0x142f071b0` · source `src/ms2/placeholder/cguidecondition.h:1041` · status partial
+**class** · size 0x50 (pin) · bases `CGuideCondition` (source) · vftable `0x142f071b0` · source `src/ms2/placeholder/cguidecondition.h:1027` · status partial
 
 RTTI `CGuideConditionButtonSelected` · TD `0x143a89d70` · 1 RTTI vftables, 9 slots · flags: rtti-vftables
 
@@ -1583,7 +1583,7 @@ Vftable symbol(s): `??_7CGuideConditionButtonSelected@@6B@`
 
 ## CGuideConditionCanObserveMode
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06800` · source `src/ms2/placeholder/cguidecondition.h:627` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06800` · source `src/ms2/placeholder/cguidecondition.h:613` · status partial
 
 RTTI `CGuideConditionCanObserveMode` · TD `0x143a896a8` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -1620,7 +1620,7 @@ Vftable symbol(s): `??_7CGuideConditionCanObserveMode@@6B@`
 
 ## CGuideConditionChatEmoticon
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f072f0` · source `src/ms2/placeholder/cguidecondition.h:1101` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f072f0` · source `src/ms2/placeholder/cguidecondition.h:1087` · status partial
 
 RTTI `CGuideConditionChatEmoticon` · TD `0x143a89e40` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -1659,7 +1659,7 @@ Vftable symbol(s): `??_7CGuideConditionChatEmoticon@@6B@`
 
 ## CGuideConditionConstructable
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06260` · source `src/ms2/placeholder/cguidecondition.h:354` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06260` · source `src/ms2/placeholder/cguidecondition.h:355` · status partial
 
 RTTI `CGuideConditionConstructable` · TD `0x143a89308` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -1696,7 +1696,7 @@ Vftable symbol(s): `??_7CGuideConditionConstructable@@6B@`
 
 ## CGuideConditionConstructMode
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f061c0` · source `src/ms2/placeholder/cguidecondition.h:258` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f061c0` · source `src/ms2/placeholder/cguidecondition.h:259` · status partial
 
 RTTI `CGuideConditionConstructMode` · TD `0x143a892a0` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -1733,7 +1733,7 @@ Vftable symbol(s): `??_7CGuideConditionConstructMode@@6B@`
 
 ## CGuideConditionConstructSlot
 
-**class** · size 0x30 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06a80` · source `src/ms2/placeholder/cguidecondition.h:742` · status partial
+**class** · size 0x30 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06a80` · source `src/ms2/placeholder/cguidecondition.h:728` · status partial
 
 RTTI `CGuideConditionConstructSlot` · TD `0x143a89868` · 1 RTTI vftables, 9 slots · flags: rtti-vftables
 
@@ -1779,7 +1779,7 @@ Vftable symbol(s): `??_7CGuideConditionConstructSlot@@6B@`
 
 ## CGuideConditionContinentCode
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06580` · source `src/ms2/placeholder/cguidecondition.h:512` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06580` · source `src/ms2/placeholder/cguidecondition.h:498` · status partial
 
 RTTI `CGuideConditionContinentCode` · TD `0x143a89508` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -1816,7 +1816,7 @@ Vftable symbol(s): `??_7CGuideConditionContinentCode@@6B@`
 
 ## CGuideConditionContract
 
-**class** · size 0x40 (pin) · bases `CGuideCondition` (source) · vftable `0x142f07200` · source `src/ms2/placeholder/cguidecondition.h:1056` · status partial
+**class** · size 0x40 (pin) · bases `CGuideCondition` (source) · vftable `0x142f07200` · source `src/ms2/placeholder/cguidecondition.h:1042` · status partial
 
 RTTI `CGuideConditionContract` · TD `0x143a89da8` · 1 RTTI vftables, 9 slots · flags: offsets-incomplete, rtti-vftables
 
@@ -1862,7 +1862,7 @@ Vftable symbol(s): `??_7CGuideConditionContract@@6B@`
 
 ## CGuideConditionCountInDoorInstallItem
 
-**class** · size 0x38 (pin) · bases `CGuideConditionCountItem` (source) · vftable `0x142f064e0` · source `src/ms2/placeholder/cguidecondition.h:92` · status partial
+**class** · size 0x38 (pin) · bases `CGuideConditionCountItem` (source) · vftable `0x142f064e0` · source `src/ms2/placeholder/cguidecondition.h:93` · status partial
 
 RTTI `CGuideConditionCountInDoorInstallItem` · TD `0x143a89498` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -1901,7 +1901,7 @@ Vftable symbol(s): `??_7CGuideConditionCountInDoorInstallItem@@6B@`
 
 ## CGuideConditionCountItem
 
-**class** · size 0x38 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06490` · source `src/ms2/placeholder/cguidecondition.h:73` · status partial
+**class** · size 0x38 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06490` · source `src/ms2/placeholder/cguidecondition.h:74` · status partial
 
 RTTI `CGuideConditionCountItem` · TD `0x143a89468` · 1 RTTI vftables, 9 slots · flags: offsets-incomplete, rtti-vftables
 
@@ -1948,7 +1948,7 @@ Vftable symbol(s): `??_7CGuideConditionCountItem@@6B@`
 
 ## CGuideConditionCubeHolderSelectItem
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f070c0` · source `src/ms2/placeholder/cguidecondition.h:831` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f070c0` · source `src/ms2/placeholder/cguidecondition.h:817` · status partial
 
 RTTI `CGuideConditionCubeHolderSelectItem` · TD `0x143a89cc0` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -1985,7 +1985,7 @@ Vftable symbol(s): `??_7CGuideConditionCubeHolderSelectItem@@6B@`
 
 ## CGuideConditionDead
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06170` · source `src/ms2/placeholder/cguidecondition.h:245` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06170` · source `src/ms2/placeholder/cguidecondition.h:246` · status partial
 
 RTTI `CGuideConditionDead` · TD `0x143a89270` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -2024,7 +2024,7 @@ Vftable symbol(s): `??_7CGuideConditionDead@@6B@`
 
 ## CGuideConditionDesignItem
 
-**class** · size 0x30 (pin) · bases `CGuideCondition` (source) · vftable `0x142f063f0` · source `src/ms2/placeholder/cguidecondition.h:420` · status partial
+**class** · size 0x30 (pin) · bases `CGuideCondition` (source) · vftable `0x142f063f0` · source `src/ms2/placeholder/cguidecondition.h:421` · status partial
 
 RTTI `CGuideConditionDesignItem` · TD `0x143a89408` · 1 RTTI vftables, 9 slots · flags: offsets-incomplete, rtti-vftables
 
@@ -2069,7 +2069,7 @@ Vftable symbol(s): `??_7CGuideConditionDesignItem@@6B@`
 
 ## CGuideConditionDialog
 
-**class** · size 0x60 (pin) · bases `CGuideCondition` (source) · vftable `0x142f05cc0` · source `src/ms2/placeholder/cguidecondition.h:270` · status partial
+**class** · size 0x60 (pin) · bases `CGuideCondition` (source) · vftable `0x142f05cc0` · source `src/ms2/placeholder/cguidecondition.h:271` · status partial
 
 RTTI `CGuideConditionDialog` · TD `0x143a88f60` · 1 RTTI vftables, 9 slots · flags: offsets-incomplete, rtti-vftables
 
@@ -2088,7 +2088,7 @@ RTTI `CGuideConditionDialog` · TD `0x143a88f60` · 1 RTTI vftables, 9 slots · 
 | +0x30 | `CStringA` | `m_strDialog` | "dialogName" |
 | +0x38 | `int` | `m_nSubIndex` | "subIndex" (-1) |
 | - | `int` | `m_pad_3c` |  |
-| +0x40 | `ATL::CAtlArray<`<br>`CString>` | `m_arrControl` | "control": the child names<br>that must be visible |
+| +0x40 | `ATL::CAtlArray<CString>` | `m_arrControl` | "control": the child names<br>that must be visible |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -2104,7 +2104,7 @@ COL `0x143295a18` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1413b4700` | `CGuideConditionDialog::`<br>`~CGuideConditionDialog` | - |
+| 0 | `0x1413b4700` | `CGuideConditionDialog::~CGuideConditionDialog` | - |
 | 1 | `0x1413a6070` | `CGuideConditionDialog::GetTypeName` | yes |
 | 2 | `0x1413a6480` | `CGuideConditionDialog::vfunc_2` | yes |
 | 3 | `0x1413a6140` | `CGuideConditionDialog::vfunc_3` | yes |
@@ -2118,7 +2118,7 @@ Vftable symbol(s): `??_7CGuideConditionDialog@@6B@`
 
 ## CGuideConditionEnterDungeon
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f072a0` · source `src/ms2/placeholder/cguidecondition.h:1088` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f072a0` · source `src/ms2/placeholder/cguidecondition.h:1074` · status partial
 
 RTTI `CGuideConditionEnterDungeon` · TD `0x143a89e08` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -2157,7 +2157,7 @@ Vftable symbol(s): `??_7CGuideConditionEnterDungeon@@6B@`
 
 ## CGuideConditionEquipItem
 
-**class** · size 0x48 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06350` · source `src/ms2/placeholder/cguidecondition.h:388` · status partial
+**class** · size 0x48 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06350` · source `src/ms2/placeholder/cguidecondition.h:389` · status partial
 
 RTTI `CGuideConditionEquipItem` · TD `0x143a893a0` · 1 RTTI vftables, 9 slots · flags: offsets-incomplete, rtti-vftables
 
@@ -2206,7 +2206,7 @@ Vftable symbol(s): `??_7CGuideConditionEquipItem@@6B@`
 
 ## CGuideConditionEquipSkill
 
-**class** · size 0x30 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06210` · source `src/ms2/placeholder/cguidecondition.h:338` · status partial
+**class** · size 0x30 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06210` · source `src/ms2/placeholder/cguidecondition.h:339` · status partial
 
 RTTI `CGuideConditionEquipSkill` · TD `0x143a892d8` · 1 RTTI vftables, 9 slots · flags: offsets-incomplete, rtti-vftables
 
@@ -2250,7 +2250,7 @@ Vftable symbol(s): `??_7CGuideConditionEquipSkill@@6B@`
 
 ## CGuideConditionExistItem
 
-**class** · size 0x38 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06440` · source `src/ms2/placeholder/cguidecondition.h:437` · status partial
+**class** · size 0x38 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06440` · source `src/ms2/placeholder/cguidecondition.h:438` · status partial
 
 RTTI `CGuideConditionExistItem` · TD `0x143a89438` · 1 RTTI vftables, 9 slots · flags: offsets-incomplete, rtti-vftables
 
@@ -2296,7 +2296,7 @@ Vftable symbol(s): `??_7CGuideConditionExistItem@@6B@`
 
 ## CGuideConditionExistShortcut
 
-**class** · size 0x30 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06760` · source `src/ms2/placeholder/cguidecondition.h:600` · status partial
+**class** · size 0x30 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06760` · source `src/ms2/placeholder/cguidecondition.h:586` · status partial
 
 RTTI `CGuideConditionExistShortcut` · TD `0x143a89638` · 1 RTTI vftables, 9 slots · flags: rtti-vftables
 
@@ -2340,7 +2340,7 @@ Vftable symbol(s): `??_7CGuideConditionExistShortcut@@6B@`
 
 ## CGuideConditionFalse
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f05bd0` · source `src/ms2/placeholder/cguidecondition.h:842` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f05bd0` · source `src/ms2/placeholder/cguidecondition.h:828` · status partial
 
 RTTI `CGuideConditionFalse` · TD `0x143a88ed0` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -2377,7 +2377,7 @@ Vftable symbol(s): `??_7CGuideConditionFalse@@6B@`
 
 ## CGuideConditionFieldId
 
-**class** · size 0x30 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06530` · source `src/ms2/placeholder/cguidecondition.h:56` · status partial
+**class** · size 0x30 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06530` · source `src/ms2/placeholder/cguidecondition.h:57` · status partial
 
 RTTI `CGuideConditionFieldId` · TD `0x143a894d8` · 1 RTTI vftables, 9 slots · flags: rtti-vftables
 
@@ -2422,7 +2422,7 @@ Vftable symbol(s): `??_7CGuideConditionFieldId@@6B@`
 
 ## CGuideConditionGameScene
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f05fe0` · source `src/ms2/placeholder/cguidecondition.h:182` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f05fe0` · source `src/ms2/placeholder/cguidecondition.h:183` · status partial
 
 RTTI `CGuideConditionGameScene` · TD `0x143a89168` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -2459,7 +2459,7 @@ Vftable symbol(s): `??_7CGuideConditionGameScene@@6B@`
 
 ## CGuideConditionGuideClear
 
-**class** · size 0x30 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06710` · source `src/ms2/placeholder/cguidecondition.h:584` · status partial
+**class** · size 0x30 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06710` · source `src/ms2/placeholder/cguidecondition.h:570` · status partial
 
 RTTI `CGuideConditionGuideClear` · TD `0x143a89608` · 1 RTTI vftables, 9 slots · flags: rtti-vftables
 
@@ -2503,7 +2503,7 @@ Vftable symbol(s): `??_7CGuideConditionGuideClear@@6B@`
 
 ## CGuideConditionGuideOpen
 
-**class** · size 0x30 (pin) · bases `CGuideCondition` (source) · vftable `0x142f066c0` · source `src/ms2/placeholder/cguidecondition.h:568` · status partial
+**class** · size 0x30 (pin) · bases `CGuideCondition` (source) · vftable `0x142f066c0` · source `src/ms2/placeholder/cguidecondition.h:554` · status partial
 
 RTTI `CGuideConditionGuideOpen` · TD `0x143a895d8` · 1 RTTI vftables, 9 slots · flags: rtti-vftables
 
@@ -2547,7 +2547,7 @@ Vftable symbol(s): `??_7CGuideConditionGuideOpen@@6B@`
 
 ## CGuideConditionGuildPvpPeriod
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06c10` · source `src/ms2/placeholder/cguidecondition.h:853` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06c10` · source `src/ms2/placeholder/cguidecondition.h:839` · status partial
 
 RTTI `CGuideConditionGuildPvpPeriod` · TD `0x143a89968` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -2584,7 +2584,7 @@ Vftable symbol(s): `??_7CGuideConditionGuildPvpPeriod@@6B@`
 
 ## CGuideConditionHasManufacture
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06b70` · source `src/ms2/placeholder/cguidecondition.h:788` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06b70` · source `src/ms2/placeholder/cguidecondition.h:774` · status partial
 
 RTTI `CGuideConditionHasManufacture` · TD `0x143a89900` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -2621,7 +2621,7 @@ Vftable symbol(s): `??_7CGuideConditionHasManufacture@@6B@`
 
 ## CGuideConditionHasMoney
 
-**class** · size 0x30 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06bc0` · source `src/ms2/placeholder/cguidecondition.h:800` · status partial
+**class** · size 0x30 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06bc0` · source `src/ms2/placeholder/cguidecondition.h:786` · status partial
 
 RTTI `CGuideConditionHasMoney` · TD `0x143a89938` · 1 RTTI vftables, 9 slots · flags: offsets-incomplete, rtti-vftables
 
@@ -2665,7 +2665,7 @@ Vftable symbol(s): `??_7CGuideConditionHasMoney@@6B@`
 
 ## CGuideConditionHasStatPoint
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f07110` · source `src/ms2/placeholder/cguidecondition.h:864` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f07110` · source `src/ms2/placeholder/cguidecondition.h:850` · status partial
 
 RTTI `CGuideConditionHasStatPoint` · TD `0x143a89d00` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -2702,7 +2702,7 @@ Vftable symbol(s): `??_7CGuideConditionHasStatPoint@@6B@`
 
 ## CGuideConditionHomeMode
 
-**class** · size 0x30 (pin) · bases `CGuideCondition` (source) · vftable `0x142f07250` · source `src/ms2/placeholder/cguidecondition.h:1073` · status partial
+**class** · size 0x30 (pin) · bases `CGuideCondition` (source) · vftable `0x142f07250` · source `src/ms2/placeholder/cguidecondition.h:1059` · status partial
 
 RTTI `CGuideConditionHomeMode` · TD `0x143a89dd8` · 1 RTTI vftables, 9 slots · flags: offsets-incomplete, rtti-vftables
 
@@ -2746,7 +2746,7 @@ Vftable symbol(s): `??_7CGuideConditionHomeMode@@6B@`
 
 ## CGuideConditionInput
 
-**class** · size 0x30 (pin) · bases `CGuideCondition` (source) · vftable `0x142f05d10` · source `src/ms2/placeholder/cguidecondition.h:106` · status partial
+**class** · size 0x30 (pin) · bases `CGuideCondition` (source) · vftable `0x142f05d10` · source `src/ms2/placeholder/cguidecondition.h:107` · status partial
 
 RTTI `CGuideConditionInput` · TD `0x143a88f90` · 1 RTTI vftables, 9 slots · flags: rtti-vftables
 
@@ -2791,7 +2791,7 @@ Vftable symbol(s): `??_7CGuideConditionInput@@6B@`
 
 ## CGuideConditionInteractable
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f05ef0` · source `src/ms2/placeholder/cguidecondition.h:327` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f05ef0` · source `src/ms2/placeholder/cguidecondition.h:328` · status partial
 
 RTTI `CGuideConditionInteractable` · TD `0x143a890c8` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -2828,7 +2828,7 @@ Vftable symbol(s): `??_7CGuideConditionInteractable@@6B@`
 
 ## CGuideConditionInteractObject
 
-**class** · size 0x38 (pin) · bases `CGuideCondition` (source) · vftable `0x142f069e0` · source `src/ms2/placeholder/cguidecondition.h:710` · status partial
+**class** · size 0x38 (pin) · bases `CGuideCondition` (source) · vftable `0x142f069e0` · source `src/ms2/placeholder/cguidecondition.h:696` · status partial
 
 RTTI `CGuideConditionInteractObject` · TD `0x143a897f8` · 1 RTTI vftables, 9 slots · flags: rtti-vftables
 
@@ -2873,7 +2873,7 @@ Vftable symbol(s): `??_7CGuideConditionInteractObject@@6B@`
 
 ## CGuideConditionInventoryTab
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f05f90` · source `src/ms2/placeholder/cguidecondition.h:171` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f05f90` · source `src/ms2/placeholder/cguidecondition.h:172` · status partial
 
 RTTI `CGuideConditionInventoryTab` · TD `0x143a89130` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -2910,7 +2910,7 @@ Vftable symbol(s): `??_7CGuideConditionInventoryTab@@6B@`
 
 ## CGuideConditionIsMyHome
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f062b0` · source `src/ms2/placeholder/cguidecondition.h:365` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f062b0` · source `src/ms2/placeholder/cguidecondition.h:366` · status partial
 
 RTTI `CGuideConditionIsMyHome` · TD `0x143a89340` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -2947,7 +2947,7 @@ Vftable symbol(s): `??_7CGuideConditionIsMyHome@@6B@`
 
 ## CGuideConditionJobCode
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06d00` · source `src/ms2/placeholder/cguidecondition.h:875` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06d00` · source `src/ms2/placeholder/cguidecondition.h:861` · status partial
 
 RTTI `CGuideConditionJobCode` · TD `0x143a89a20` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -2986,7 +2986,7 @@ Vftable symbol(s): `??_7CGuideConditionJobCode@@6B@`
 
 ## CGuideConditionJoinGuild
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06e40` · source `src/ms2/placeholder/cguidecondition.h:888` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06e40` · source `src/ms2/placeholder/cguidecondition.h:874` · status partial
 
 RTTI `CGuideConditionJoinGuild` · TD `0x143a89ae8` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -3023,7 +3023,7 @@ Vftable symbol(s): `??_7CGuideConditionJoinGuild@@6B@`
 
 ## CGuideConditionLastClosedTextTip
 
-**class** · size 0x30 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06a30` · source `src/ms2/placeholder/cguidecondition.h:727` · status partial
+**class** · size 0x30 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06a30` · source `src/ms2/placeholder/cguidecondition.h:713` · status partial
 
 RTTI `CGuideConditionLastClosedTextTip` · TD `0x143a89830` · 1 RTTI vftables, 9 slots · flags: rtti-vftables
 
@@ -3066,7 +3066,7 @@ Vftable symbol(s): `??_7CGuideConditionLastClosedTextTip@@6B@`
 
 ## CGuideConditionMasteryMainTabIndex
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06f30` · source `src/ms2/placeholder/cguidecondition.h:899` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06f30` · source `src/ms2/placeholder/cguidecondition.h:885` · status partial
 
 RTTI `CGuideConditionMasteryMainTabIndex` · TD `0x143a89b80` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -3092,7 +3092,7 @@ COL `0x143297b50` · cdOffset 0
 | 0 | `0x1413b4d00` | `CGuideConditionMasteryMainTabIndex::`<br>`~CGuideConditionMasteryMainTabIndex` | - |
 | 1 | `0x1413ae230` | `CGuideConditionMasteryMainTabIndex::`<br>`GetTypeName` | yes |
 | 2 | `0x1413a5670` | `CGuideCondition::vfunc_2` | yes |
-| 3 | `0x1413ae280` | `CGuideConditionMasteryMainTabIndex::`<br>`vfunc_3` | yes |
+| 3 | `0x1413ae280` | `CGuideConditionMasteryMainTabIndex::vfunc_3` | yes |
 | 4 | `0x1413a56e0` | `CGuideCondition::vfunc_4` | yes |
 | 5 | `0x1413a56f0` | `CGuideCondition::vfunc_5` | yes |
 | 6 | `0x1413a5740` | `CGuideCondition::vfunc_6` | yes |
@@ -3103,7 +3103,7 @@ Vftable symbol(s): `??_7CGuideConditionMasteryMainTabIndex@@6B@`
 
 ## CGuideConditionMasterySubTabIndex
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06f80` · source `src/ms2/placeholder/cguidecondition.h:910` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06f80` · source `src/ms2/placeholder/cguidecondition.h:896` · status partial
 
 RTTI `CGuideConditionMasterySubTabIndex` · TD `0x143a89bc0` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -3140,7 +3140,7 @@ Vftable symbol(s): `??_7CGuideConditionMasterySubTabIndex@@6B@`
 
 ## CGuideConditionMentoringPage
 
-**class** · size 0x30 (pin) · bases `CGuideCondition` (source) · vftable `0x142f07160` · source `src/ms2/placeholder/cguidecondition.h:921` · status partial
+**class** · size 0x30 (pin) · bases `CGuideCondition` (source) · vftable `0x142f07160` · source `src/ms2/placeholder/cguidecondition.h:907` · status partial
 
 RTTI `CGuideConditionMentoringPage` · TD `0x143a89d38` · 1 RTTI vftables, 9 slots · flags: rtti-vftables
 
@@ -3183,7 +3183,7 @@ Vftable symbol(s): `??_7CGuideConditionMentoringPage@@6B@`
 
 ## CGuideConditionMenuExpand
 
-**class** · size 0x30 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06e90` · source `src/ms2/placeholder/cguidecondition.h:935` · status partial
+**class** · size 0x30 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06e90` · source `src/ms2/placeholder/cguidecondition.h:921` · status partial
 
 RTTI `CGuideConditionMenuExpand` · TD `0x143a89b18` · 1 RTTI vftables, 9 slots · flags: rtti-vftables
 
@@ -3226,7 +3226,7 @@ Vftable symbol(s): `??_7CGuideConditionMenuExpand@@6B@`
 
 ## CGuideConditionMoney
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f068a0` · source `src/ms2/placeholder/cguidecondition.h:651` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f068a0` · source `src/ms2/placeholder/cguidecondition.h:637` · status partial
 
 RTTI `CGuideConditionMoney` · TD `0x143a89718` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -3263,7 +3263,7 @@ Vftable symbol(s): `??_7CGuideConditionMoney@@6B@`
 
 ## CGuideConditionMovement
 
-**class** · size 0x38 (pin) · bases `CGuideCondition` (source) · vftable `0x142f05f40` · source `src/ms2/placeholder/cguidecondition.h:156` · status partial
+**class** · size 0x38 (pin) · bases `CGuideCondition` (source) · vftable `0x142f05f40` · source `src/ms2/placeholder/cguidecondition.h:157` · status partial
 
 RTTI `CGuideConditionMovement` · TD `0x143a89100` · 1 RTTI vftables, 9 slots · flags: rtti-vftables
 
@@ -3306,7 +3306,7 @@ Vftable symbol(s): `??_7CGuideConditionMovement@@6B@`
 
 ## CGuideConditionMyPlayerLevel
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06850` · source `src/ms2/placeholder/cguidecondition.h:638` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06850` · source `src/ms2/placeholder/cguidecondition.h:624` · status partial
 
 RTTI `CGuideConditionMyPlayerLevel` · TD `0x143a896e0` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -3345,7 +3345,7 @@ Vftable symbol(s): `??_7CGuideConditionMyPlayerLevel@@6B@`
 
 ## CGuideConditionNext
 
-**class** · size 0x30 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06030` · source `src/ms2/placeholder/cguidecondition.h:193` · status partial
+**class** · size 0x30 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06030` · source `src/ms2/placeholder/cguidecondition.h:194` · status partial
 
 RTTI `CGuideConditionNext` · TD `0x143a89198` · 1 RTTI vftables, 9 slots · flags: offsets-incomplete, rtti-vftables
 
@@ -3388,7 +3388,7 @@ Vftable symbol(s): `??_7CGuideConditionNext@@6B@`
 
 ## CGuideConditionPlaceUgcCube
 
-**class** · size 0x40 (pin) · bases `CGuideCondition` (source) · vftable `0x142f068f0` · source `src/ms2/placeholder/cguidecondition.h:662` · status partial
+**class** · size 0x40 (pin) · bases `CGuideCondition` (source) · vftable `0x142f068f0` · source `src/ms2/placeholder/cguidecondition.h:648` · status partial
 
 RTTI `CGuideConditionPlaceUgcCube` · TD `0x143a89748` · 1 RTTI vftables, 9 slots · flags: rtti-vftables
 
@@ -3433,7 +3433,7 @@ Vftable symbol(s): `??_7CGuideConditionPlaceUgcCube@@6B@`
 
 ## CGuideConditionPlaceUgcCubeByIconType
 
-**class** · size 0x30 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06990` · source `src/ms2/placeholder/cguidecondition.h:695` · status partial
+**class** · size 0x30 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06990` · source `src/ms2/placeholder/cguidecondition.h:681` · status partial
 
 RTTI `CGuideConditionPlaceUgcCubeByIconType` · TD `0x143a897b8` · 1 RTTI vftables, 9 slots · flags: rtti-vftables
 
@@ -3476,7 +3476,7 @@ Vftable symbol(s): `??_7CGuideConditionPlaceUgcCubeByIconType@@6B@`
 
 ## CGuideConditionPlaceUgcCubeItem
 
-**class** · size 0x40 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06940` · source `src/ms2/placeholder/cguidecondition.h:679` · status partial
+**class** · size 0x40 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06940` · source `src/ms2/placeholder/cguidecondition.h:665` · status partial
 
 RTTI `CGuideConditionPlaceUgcCubeItem` · TD `0x143a89780` · 1 RTTI vftables, 9 slots · flags: rtti-vftables
 
@@ -3507,7 +3507,7 @@ COL `0x1432970a0` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x1413b4f80` | `CGuideConditionPlaceUgcCubeItem::`<br>`~CGuideConditionPlaceUgcCubeItem` | - |
-| 1 | `0x1413ab7b0` | `CGuideConditionPlaceUgcCubeItem::`<br>`GetTypeName` | yes |
+| 1 | `0x1413ab7b0` | `CGuideConditionPlaceUgcCubeItem::GetTypeName` | yes |
 | 2 | `0x1413ab800` | `CGuideConditionPlaceUgcCubeItem::vfunc_2` | yes |
 | 3 | `0x1413ab870` | `CGuideConditionPlaceUgcCubeItem::vfunc_3` | yes |
 | 4 | `0x1413a56e0` | `CGuideCondition::vfunc_4` | yes |
@@ -3520,7 +3520,7 @@ Vftable symbol(s): `??_7CGuideConditionPlaceUgcCubeItem@@6B@`
 
 ## CGuideConditionPlayingInstrument
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f07070` · source `src/ms2/placeholder/cguidecondition.h:949` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f07070` · source `src/ms2/placeholder/cguidecondition.h:935` · status partial
 
 RTTI `CGuideConditionPlayingInstrument` · TD `0x143a89c88` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -3557,7 +3557,7 @@ Vftable symbol(s): `??_7CGuideConditionPlayingInstrument@@6B@`
 
 ## CGuideConditionPlayInstrumentHasSelectItem
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f07020` · source `src/ms2/placeholder/cguidecondition.h:960` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f07020` · source `src/ms2/placeholder/cguidecondition.h:946` · status partial
 
 RTTI `CGuideConditionPlayInstrumentHasSelectItem` · TD `0x143a89c40` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -3594,7 +3594,7 @@ Vftable symbol(s): `??_7CGuideConditionPlayInstrumentHasSelectItem@@6B@`
 
 ## CGuideConditionPlayInstrumentTabIndex
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06fd0` · source `src/ms2/placeholder/cguidecondition.h:971` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06fd0` · source `src/ms2/placeholder/cguidecondition.h:957` · status partial
 
 RTTI `CGuideConditionPlayInstrumentTabIndex` · TD `0x143a89bf8` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -3631,7 +3631,7 @@ Vftable symbol(s): `??_7CGuideConditionPlayInstrumentTabIndex@@6B@`
 
 ## CGuideConditionPortalEnable
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f05e00` · source `src/ms2/placeholder/cguidecondition.h:145` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f05e00` · source `src/ms2/placeholder/cguidecondition.h:146` · status partial
 
 RTTI `CGuideConditionPortalEnable` · TD `0x143a89030` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -3668,7 +3668,7 @@ Vftable symbol(s): `??_7CGuideConditionPortalEnable@@6B@`
 
 ## CGuideConditionPosition
 
-**class** · size 0x48 (pin) · bases `CGuideCondition` (source) · vftable `0x142f05e50` · source `src/ms2/placeholder/cguidecondition.h:301` · status partial
+**class** · size 0x48 (pin) · bases `CGuideCondition` (source) · vftable `0x142f05e50` · source `src/ms2/placeholder/cguidecondition.h:302` · status partial
 
 RTTI `CGuideConditionPosition` · TD `0x143a89068` · 1 RTTI vftables, 9 slots · flags: rtti-vftables
 
@@ -3711,7 +3711,7 @@ Vftable symbol(s): `??_7CGuideConditionPosition@@6B@`
 
 ## CGuideConditionQuestComplete
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f060d0` · source `src/ms2/placeholder/cguidecondition.h:219` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f060d0` · source `src/ms2/placeholder/cguidecondition.h:220` · status partial
 
 RTTI `CGuideConditionQuestComplete` · TD `0x143a89200` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -3750,7 +3750,7 @@ Vftable symbol(s): `??_7CGuideConditionQuestComplete@@6B@`
 
 ## CGuideConditionQuestProgress
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06120` · source `src/ms2/placeholder/cguidecondition.h:232` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06120` · source `src/ms2/placeholder/cguidecondition.h:233` · status partial
 
 RTTI `CGuideConditionQuestProgress` · TD `0x143a89238` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -3789,7 +3789,7 @@ Vftable symbol(s): `??_7CGuideConditionQuestProgress@@6B@`
 
 ## CGuideConditionQuestSatisfied
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06080` · source `src/ms2/placeholder/cguidecondition.h:208` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06080` · source `src/ms2/placeholder/cguidecondition.h:209` · status partial
 
 RTTI `CGuideConditionQuestSatisfied` · TD `0x143a891c8` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -3826,7 +3826,7 @@ Vftable symbol(s): `??_7CGuideConditionQuestSatisfied@@6B@`
 
 ## CGuideConditionRealEstateExpireDays
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06c60` · source `src/ms2/placeholder/cguidecondition.h:982` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06c60` · source `src/ms2/placeholder/cguidecondition.h:968` · status partial
 
 RTTI `CGuideConditionRealEstateExpireDays` · TD `0x143a899a0` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -3863,7 +3863,7 @@ Vftable symbol(s): `??_7CGuideConditionRealEstateExpireDays@@6B@`
 
 ## CGuideConditionReturnPortal
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f05db0` · source `src/ms2/placeholder/cguidecondition.h:134` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f05db0` · source `src/ms2/placeholder/cguidecondition.h:135` · status partial
 
 RTTI `CGuideConditionReturnPortal` · TD `0x143a88ff8` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -3900,7 +3900,7 @@ Vftable symbol(s): `??_7CGuideConditionReturnPortal@@6B@`
 
 ## CGuideConditionSelectItemEnchant
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06ee0` · source `src/ms2/placeholder/cguidecondition.h:993` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06ee0` · source `src/ms2/placeholder/cguidecondition.h:979` · status partial
 
 RTTI `CGuideConditionSelectItemEnchant` · TD `0x143a89b48` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -3937,7 +3937,7 @@ Vftable symbol(s): `??_7CGuideConditionSelectItemEnchant@@6B@`
 
 ## CGuideConditionServerTime
 
-**class** · size 0x38 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06b20` · source `src/ms2/placeholder/cguidecondition.h:772` · status partial
+**class** · size 0x38 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06b20` · source `src/ms2/placeholder/cguidecondition.h:758` · status partial
 
 RTTI `CGuideConditionServerTime` · TD `0x143a898d0` · 1 RTTI vftables, 9 slots · flags: rtti-vftables
 
@@ -3981,7 +3981,7 @@ Vftable symbol(s): `??_7CGuideConditionServerTime@@6B@`
 
 ## CGuideConditionState
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f05ea0` · source `src/ms2/placeholder/cguidecondition.h:316` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f05ea0` · source `src/ms2/placeholder/cguidecondition.h:317` · status partial
 
 RTTI `CGuideConditionState` · TD `0x143a89098` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -4018,7 +4018,7 @@ Vftable symbol(s): `??_7CGuideConditionState@@6B@`
 
 ## CGuideConditionSubJobCode
 
-**class** · size 0x48 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06d50` · source `src/ms2/placeholder/cguidecondition.h:1004` · status partial
+**class** · size 0x48 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06d50` · source `src/ms2/placeholder/cguidecondition.h:990` · status partial
 
 RTTI `CGuideConditionSubJobCode` · TD `0x143a89a50` · 1 RTTI vftables, 9 slots · flags: rtti-vftables
 
@@ -4060,7 +4060,7 @@ Vftable symbol(s): `??_7CGuideConditionSubJobCode@@6B@`
 
 ## CGuideConditionSummonPet
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06df0` · source `src/ms2/placeholder/cguidecondition.h:1017` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06df0` · source `src/ms2/placeholder/cguidecondition.h:1003` · status partial
 
 RTTI `CGuideConditionSummonPet` · TD `0x143a89ab8` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -4097,7 +4097,7 @@ Vftable symbol(s): `??_7CGuideConditionSummonPet@@6B@`
 
 ## CGuideConditionTimeout
 
-**class** · size 0x30 (pin) · bases `CGuideCondition` (source) · vftable `0x142f05c70` · source `src/ms2/placeholder/cguidecondition.h:1133` · status partial
+**class** · size 0x30 (pin) · bases `CGuideCondition` (source) · vftable `0x142f05c70` · source `src/ms2/placeholder/cguidecondition.h:1119` · status partial
 
 RTTI `CGuideConditionTimeout` · TD `0x143a88f30` · 1 RTTI vftables, 9 slots · flags: offsets-incomplete, rtti-vftables
 
@@ -4140,7 +4140,7 @@ Vftable symbol(s): `??_7CGuideConditionTimeout@@6B@`
 
 ## CGuideConditionTitle
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06ad0` · source `src/ms2/placeholder/cguidecondition.h:760` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06ad0` · source `src/ms2/placeholder/cguidecondition.h:746` · status partial
 
 RTTI `CGuideConditionTitle` · TD `0x143a898a0` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -4178,7 +4178,7 @@ Vftable symbol(s): `??_7CGuideConditionTitle@@6B@`
 
 ## CGuideConditionTrigger
 
-**class** · size 0x48 (pin) · bases `CGuideCondition` (source) · vftable `0x142f05c20` · source `src/ms2/placeholder/cguidecondition.h:1114` · status partial
+**class** · size 0x48 (pin) · bases `CGuideCondition` (source) · vftable `0x142f05c20` · source `src/ms2/placeholder/cguidecondition.h:1100` · status partial
 
 RTTI `CGuideConditionTrigger` · TD `0x143a88f00` · 1 RTTI vftables, 9 slots · flags: offsets-incomplete, rtti-vftables
 
@@ -4225,7 +4225,7 @@ Vftable symbol(s): `??_7CGuideConditionTrigger@@6B@`
 
 ## CGuideConditionUgcCollectMoney
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f067b0` · source `src/ms2/placeholder/cguidecondition.h:616` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f067b0` · source `src/ms2/placeholder/cguidecondition.h:602` · status partial
 
 RTTI `CGuideConditionUgcCollectMoney` · TD `0x143a89670` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -4262,7 +4262,7 @@ Vftable symbol(s): `??_7CGuideConditionUgcCollectMoney@@6B@`
 
 ## CGuideConditionUgcManagementTab
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f063a0` · source `src/ms2/placeholder/cguidecondition.h:409` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f063a0` · source `src/ms2/placeholder/cguidecondition.h:410` · status partial
 
 RTTI `CGuideConditionUgcManagementTab` · TD `0x143a893d0` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -4286,7 +4286,7 @@ COL `0x143296678` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x1413b5480` | `CGuideConditionUgcManagementTab::`<br>`~CGuideConditionUgcManagementTab` | - |
-| 1 | `0x1413a8f10` | `CGuideConditionUgcManagementTab::`<br>`GetTypeName` | yes |
+| 1 | `0x1413a8f10` | `CGuideConditionUgcManagementTab::GetTypeName` | yes |
 | 2 | `0x1413a5670` | `CGuideCondition::vfunc_2` | yes |
 | 3 | `0x1413a8f60` | `CGuideConditionUgcManagementTab::vfunc_3` | yes |
 | 4 | `0x1413a56e0` | `CGuideCondition::vfunc_4` | yes |
@@ -4299,7 +4299,7 @@ Vftable symbol(s): `??_7CGuideConditionUgcManagementTab@@6B@`
 
 ## CGuideConditionUgcProductExpireDays
 
-**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06cb0` · source `src/ms2/placeholder/cguidecondition.h:1028` · status partial
+**class** · size 0x28 (pin) · bases `CGuideCondition` (source) · vftable `0x142f06cb0` · source `src/ms2/placeholder/cguidecondition.h:1014` · status partial
 
 RTTI `CGuideConditionUgcProductExpireDays` · TD `0x143a899e0` · 1 RTTI vftables, 9 slots · flags: no-fields, rtti-vftables
 
@@ -4368,11 +4368,11 @@ RTTI `CGuideManager` · TD `0x143a88df0` · 4 RTTI vftables, 76 slots · flags: 
 | +0x148 | `std::set<Occurrence>` | `m_setPending` | occurrences raised since<br>the last update |
 | +0x158 | `std::set<Occurrence>` | `m_setPlain` | raised without a sub value |
 | +0x168 | `std::set<Occurrence>` | `m_setIndexed` | occurrences with a<br>sub-value index |
-| +0x178 | `std::vector<std::`<br>`pair<Occurrence, int> >` | `m_vecSub` | raised (occurrence, sub<br>value) pairs |
+| +0x178 | `std::vector<std::pair<`<br>`Occurrence, int> >` | `m_vecSub` | raised (occurrence, sub<br>value) pairs |
 | +0x190 | `std::map<Occurrence,`<br>`GuideOccurContainer>` | `m_byOccur` |  |
 | +0x1a0 | `std::set<unsigned int>` | `m_setQueued` | ids of the queued entities |
 | +0x1b0 | `std::list<MS2Ptr<`<br>`CGuideEntity> >` | `m_listQueued` |  |
-| +0x1c0 | `std::map<CStringA,`<br>`int>` | `m_mapNames` | interned occurrence names |
+| +0x1c0 | `std::map<CStringA, int>` | `m_mapNames` | interned occurrence names |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -4601,7 +4601,7 @@ RTTI `CGuildXmlData` · TD `0x143a5c420` · 2 RTTI vftables, 2 slots · flags: v
 | - | `std::map<int,std::vector<`<br>`Unk_PayloadPtr<GuildSkill>>>` | `skill` |  |
 | - | `std::map<int,Unk_PayloadPtr<`<br>`GuildEvent>>` | `event` |  |
 | - | `std::map<std::pair<int,int>,`<br>`Unk_PayloadPtr<GuildHouse>>` | `house` |  |
-| - | `std::map<std::pair<`<br>`Unk_GuildNpcKind,int>,`<br>`Unk_PayloadPtr<GuildNpc>>` | `npc` |  |
+| - | `std::map<std::pair<Unk_GuildNpcKind,`<br>`int>,Unk_PayloadPtr<GuildNpc>>` | `npc` |  |
 | - | `std::map<unsigned,Unk_PayloadPtr<`<br>`GuildRaid>>` | `raid` |  |
 | - | `std::map<int,Unk_PayloadPtr<`<br>`GuildRaidReward>>` | `reward` |  |
 | +0x17f0 | `int` | `contribution[10]` |  |
@@ -4697,7 +4697,7 @@ RTTI `CharacterDecalData` · TD `0x143a54bb8` · 1 RTTI vftables, 1 slots · fla
 | +0x24 | `float` | `unknown24` |  |
 | +0x28 | `float` | `unknown28` |  |
 | +0x2c | `float` | `unknown2c` | (default 1.0) |
-| +0x30 | `std::vector<MS2Ptr<ItemCustom>`<br>`>` | `customs` | <custom> children |
+| +0x30 | `std::vector<MS2Ptr<ItemCustom> >` | `customs` | <custom> children |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -4792,7 +4792,7 @@ COL `0x14323a370` · cdOffset 0
 
 Vftable symbol(s): `??_7CHomePrivilege@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/actionkeyobject.cpp:507`, `src/ms2/client/ms2/mypc.cpp:138`, `src/ms2/client/ms2/pcbase.cpp:597`, `src/ms2/client/ms2/scenestategame.cpp:11834`
+*Other unit-local views:* `src/ms2/client/ms2/actionkeyobject.cpp:496`, `src/ms2/client/ms2/mypc.cpp:139`, `src/ms2/client/ms2/pcbase.cpp:596`, `src/ms2/client/ms2/scenestategame.cpp:11819`
 
 ## ChromaColorTable
 
@@ -4975,7 +4975,7 @@ COL `0x1432465a8` · cdOffset 0
 
 Vftable symbol(s): `??_7CInPacket@@6BCIOBuffer@@@`, `??_7CInPacket@@6BCInputStream@@@`
 
-*Other unit-local views:* `src/ms2/client/ms2/uiattendgiftdialog.cpp:78`, `src/ms2/client/ms2/uicashattenddialog.cpp:152`, `src/ms2/client/ms2/uidungeonlobby.cpp:28`, `src/ms2/client/ms2/uidungeonpopuprewarddialog.cpp:22`, `src/ms2/client/ms2/uidungeonrewarddialog.cpp:55`, `src/ms2/client/ms2/uidungeonsearchdialog.cpp:111`, `src/ms2/client/ms2/uimentoringrewardpage.cpp:35`, `src/ms2/client/ms2/uishadowexpeditionbossbar.cpp:44`, `src/ms2/client/ms2/uiworldchampionrewarddialog.cpp:54`
+*Other unit-local views:* `src/ms2/client/ms2/uiattendgiftdialog.cpp:80`, `src/ms2/client/ms2/uicashattenddialog.cpp:152`, `src/ms2/client/ms2/uidungeonlobby.cpp:28`, `src/ms2/client/ms2/uidungeonpopuprewarddialog.cpp:22`, `src/ms2/client/ms2/uidungeonrewarddialog.cpp:55`, `src/ms2/client/ms2/uidungeonsearchdialog.cpp:111`, `src/ms2/client/ms2/uimentoringrewardpage.cpp:35`, `src/ms2/client/ms2/uishadowexpeditionbossbar.cpp:44`, `src/ms2/client/ms2/uiworldchampionrewarddialog.cpp:50`
 
 ## CInputKeyHandler
 
@@ -5190,7 +5190,7 @@ RTTI `CInteractObjectData` · TD `0x143a5cc50` · 2 RTTI vftables, 2 slots · fl
 | +0x2d0 | `Guild` | `m_guild` |  |
 | +0x2d4 | `Weapon` | `m_weapon` |  |
 | +0x2d8 | `Mastery` | `m_mastery` |  |
-| +0x2e0 | `ATL::CAtlArray<`<br>`Spawn>` | `m_aSpawn` |  |
+| +0x2e0 | `ATL::CAtlArray<Spawn>` | `m_aSpawn` |  |
 | +0x300 | `ATL::CAtlArray<`<br>`AdditionalEffect>` | `m_aInvoke` | <additionalEffect><invoke> |
 
 | Slot | Vtable | Function | Address | Signature |
@@ -5323,7 +5323,7 @@ RTTI `CItem` · TD `0x143a5ccc0` · 1 RTTI vftables, 6 slots · flags: offsets-i
 | +0x148 | `MS2Ptr<`<br>`CItemCustomMusicScore>` | `m_spMusic` | (0x78) |
 | +0x158 | `MS2Ptr<CItemSocket>` | `m_spSocket` | (CItemSocket, 0xf0) |
 | +0x168 | `MS2Ptr<CItemCoupleInfo>` | `m_spCouple` | (CItemCoupleInfo, 0x30) |
-| +0x178 | `MS2Ptr<CItemTransfer:`<br>`:CItemBinding>` | `m_spBinding` | (CItemTransfer::CItemBinding,<br>0x28) |
+| +0x178 | `MS2Ptr<CItemTransfer::`<br>`CItemBinding>` | `m_spBinding` | (CItemTransfer::CItemBinding,<br>0x28) |
 | +0x188 | `Unk_ItemSlot188` | `m_slot188` | (ctor 0x14052c0d0 zeroes<br>+8; dtor 0x14027e150) |
 | - | `unsigned char` | `m_198` |  |
 | - | `char` | `m_pad_199[3]` |  |
@@ -5353,7 +5353,7 @@ COL `0x14323abc8` · cdOffset 0
 
 Vftable symbol(s): `??_7CItem@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/cashcallmanager.cpp:44`, `src/ms2/client/ms2/itemcustomizecontroller_4.cpp:55`, `src/ms2/client/ms2/magicdata.cpp:829`, `src/ms2/client/ms2/nifmodel.cpp:108`, `src/ms2/client/ms2/uiattendgiftdialog.cpp:80`, `src/ms2/client/ms2/uidteventdialog.cpp:77`, `src/ms2/client/ms2/uidungeonrewarddialog.cpp:226`
+*Other unit-local views:* `src/ms2/client/ms2/cashcallmanager.cpp:44`, `src/ms2/client/ms2/itemcustomizecontroller_4.cpp:58`, `src/ms2/client/ms2/magicdata.cpp:830`, `src/ms2/client/ms2/nifmodel.cpp:105`, `src/ms2/client/ms2/uiattendgiftdialog.cpp:82`, `src/ms2/client/ms2/uidteventdialog.cpp:77`, `src/ms2/client/ms2/uidungeonrewarddialog.cpp:226`
 
 ## CItemData
 
@@ -5535,7 +5535,7 @@ RTTI `CItemGemPropertyTable` · TD `0x143a5e4b0` · 2 RTTI vftables, 2 slots · 
 | static | `bool` | `s_bInit` | DAT_143aafd10 |
 | +0x10 | `CLockCriticalSection` | `m_lock` |  |
 | +0x40 | `ATL::CAtlArray<MS2Ptr<`<br>`CCacheData> >` | `m_caches` | one per loaded xml (path,<br>write time) |
-| +0x60 | `ATL::CAtlMap<int,`<br>`MS2Ptr<CGemDataBase> >` | `m_gems` | gem id -> row |
+| +0x60 | `ATL::CAtlMap<int, MS2Ptr<`<br>`CGemDataBase> >` | `m_gems` | gem id -> row |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -5547,7 +5547,7 @@ COL `0x14323dd08` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1405af940` | `CItemGemPropertyTable::`<br>`~CItemGemPropertyTable` | yes |
+| 0 | `0x1405af940` | `CItemGemPropertyTable::~CItemGemPropertyTable` | yes |
 
 ### Vftable `0x142d63520` · subobject +0x8 · 1 slots
 
@@ -5555,7 +5555,7 @@ COL `0x14323de58` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1405af770` | `CItemGemPropertyTable::`<br>`~CItemGemPropertyTable` | yes |
+| 0 | `0x1405af770` | `CItemGemPropertyTable::~CItemGemPropertyTable` | yes |
 
 Vftable symbol(s): `??_7CItemGemPropertyTable@@6B?$TSingleton@VCItemGemPropertyTable@@@@@`, `??_7CItemGemPropertyTable@@6B?$CValidData@VCItemGemPropertyTable@@@@@`
 
@@ -5651,7 +5651,7 @@ COL `0x14323ee28` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1405c5050` | `CItemMergeOptionProxy::`<br>`~CItemMergeOptionProxy` | - |
+| 0 | `0x1405c5050` | `CItemMergeOptionProxy::~CItemMergeOptionProxy` | - |
 
 Vftable symbol(s): `??_7CItemMergeOptionProxy@@6B@`
 
@@ -5685,7 +5685,7 @@ COL `0x14323ef28` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1405c5090` | `CItemMergeOptionTable::`<br>`~CItemMergeOptionTable` | yes |
+| 0 | `0x1405c5090` | `CItemMergeOptionTable::~CItemMergeOptionTable` | yes |
 
 ### Vftable `0x142d652b8` · subobject +0x8 · 1 slots
 
@@ -5693,7 +5693,7 @@ COL `0x14323f078` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1405c4df8` | `CItemMergeOptionTable::`<br>`~CItemMergeOptionTable` | yes |
+| 0 | `0x1405c4df8` | `CItemMergeOptionTable::~CItemMergeOptionTable` | yes |
 
 Vftable symbol(s): `??_7CItemMergeOptionTable@@6B?$TSingleton@VCItemMergeOptionTable@@@@@`, `??_7CItemMergeOptionTable@@6B?$CValidData@VCItemMergeOptionTable@@@@@`
 
@@ -5819,7 +5819,7 @@ COL `0x14323feb8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x14061af50` | `CItemRemakeScrollData::`<br>`~CItemRemakeScrollData` | yes |
+| 0 | `0x14061af50` | `CItemRemakeScrollData::~CItemRemakeScrollData` | yes |
 
 Vftable symbol(s): `??_7CItemRemakeScrollData@@6B@`
 
@@ -5896,7 +5896,7 @@ RTTI `CItemService` · TD `0x143a8a780` · 2 RTTI vftables, 17 slots · flags: a
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0x28 | `efd::Category` | `m_catGlobal` | the message service's<br>unique category |
-| +0x30 | `efd::SmartPointer<efd:`<br>`:MessageService>` | `m_spMessages` |  |
+| +0x30 | `efd::SmartPointer<efd::`<br>`MessageService>` | `m_spMessages` |  |
 | +0x38 | `ATL::CRBMap<unsigned`<br>`__int64, MS2Ptr<`<br>`CKfmModel> >` | `m_mapModels` | entity id -> loading KFM<br>model |
 
 | Slot | Vtable | Function | Address | Signature |

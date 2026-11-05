@@ -28,7 +28,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 |---|---|---|---|---|---|---:|
 | `slot` | `int` | `nSlot` |  |  | `Load`<br>0x1408c37f0 | 154 |
 | `grade` | `CString` | `strGrade` |  |  | `Load`<br>0x1408c37f0 | 155 |
-| `option{0}` | `UnlimitedEnchantInfo:`<br>`:OptionKey` | `nOption` |  |  | `Load`<br>0x1408c37f0 | 187 |
+| `option{0}` | `UnlimitedEnchantInfo::`<br>`OptionKey` | `nOption` |  |  | `Load`<br>0x1408c37f0 | 187 |
 | `value{0}` | `__int64` | `nValue` |  |  | `Load`<br>0x1408c37f0 | 188 |
 | `rate{0}` | `float` | `fRate` |  |  | `Load`<br>0x1408c37f0 | 189 |
 | `sa_option{0}` | `Unk_SocketSpecialStat` | `nSpecial` |  | `Unk_SocketSpecialStat`<br>(values not<br>recovered) | `Load`<br>0x1408c37f0 | 201 |

@@ -118,7 +118,7 @@ RTTI `PCBase` · TD `0x143a690f8` · 2 RTTI vftables, 130 slots · 124 recovered
 | +0xd00 | `MS2Ptr<`<br>`Unk_PCBaseActions>` | `m_spD00` | (init 0x14094d440 =<br>MS2Ptr()); vfunc_123<br>looks up here<br>(0x14094e040 = ->) |
 | +0xd10 | `MS2Ptr<`<br>`Unk_PCBaseFxSource>` | `m_spD10` | (init 0x1411bf870) |
 | +0xd20 | `int` | `m_unk_d20` |  |
-| +0xd28 | `std::vector<`<br>`unsigned>` | `m_vecD28` | (init 0x140182ed0) |
+| +0xd28 | `std::vector<unsigned>` | `m_vecD28` | (init 0x140182ed0) |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -190,7 +190,7 @@ RTTI `PCBase` · TD `0x143a690f8` · 2 RTTI vftables, 130 slots · 124 recovered
 | 102 | own | `vfunc_102` | `0x141673890` | `virtual bool vfunc_102(`<br>`MS2Ptr<CSkillRecord> skill)` |
 | 103 | own | `vfunc_103` | `0x1416738c0` | `virtual MS2Ptr<`<br>`Unk_PCBaseComp_b18>`<br>`vfunc_103()` |
 | 104 | own | `vfunc_104` | `0x1416739c0` | `virtual MS2Ptr<`<br>`Unk_PCBaseComp_b18>`<br>`vfunc_104(bool a, bool b,`<br>`bool c)` |
-| 105 | own | `vfunc_105` | `0x141673a10` | `virtual void vfunc_105(efd:`<br>`:Point3 kPos, void* b, void*`<br>`c, int d)` |
+| 105 | own | `vfunc_105` | `0x141673a10` | `virtual void vfunc_105(efd::`<br>`Point3 kPos, void* b, void* c,`<br>`int d)` |
 | 106 | own | `vfunc_106` | `0x141674750` | `virtual void vfunc_106(const`<br>`efd::Point3& kMove, double`<br>`dTime, int nFlags)` |
 | 107 | own | `vfunc_107` | `0x141674020` | `virtual void vfunc_107(`<br>`MS2Ptr<CDamageRecord>`<br>`spRecord, float fScale)` |
 | 108 | own | `vfunc_108` | `0x141674bf0` | `virtual int vfunc_108()` |
@@ -367,7 +367,7 @@ flags: unit-local-view, size-unknown, offsets-incomplete
 
 ## PCHitPoint
 
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/pc.cpp:873` · status partial
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/pc.cpp:877` · status partial
 
 flags: unit-local-view, size-unknown, offsets-incomplete
 
@@ -1117,7 +1117,7 @@ RTTI `PetInfoPreview` · TD `0x143a73eb8` · 2 RTTI vftables, 12 slots · flags:
 | 3 | own | `vfunc_3` | `0x140cbbb70` | `virtual void vfunc_3()` |
 | 4 | own | `vfunc_4` | `0x140cbbe20` | `virtual void vfunc_4()` |
 | 5 | own | `vfunc_5` | `0x140cbbf00` | `virtual void vfunc_5(int`<br>`nTab)` |
-| 6 | own | `vfunc_6` | `0x140cbbf70` | `virtual int vfunc_6(const`<br>`char* szEvent, const Scaleform:`<br>`:GFx::Value* pArgs, unsigned`<br>`nArgs)` |
+| 6 | own | `vfunc_6` | `0x140cbbf70` | `virtual int vfunc_6(const`<br>`char* szEvent, const`<br>`Scaleform::GFx::Value* pArgs,`<br>`unsigned nArgs)` |
 | 7 | own | `vfunc_7` | `0x140cbc010` | `virtual void vfunc_7(void*`<br>`a1, TPtr<Unk_UISwfEntity_25>`<br>`a2, void* a3, void* a4)` |
 
 ### Vftable `0x142e198b0` · subobject +0x0 · 8 slots
@@ -1916,7 +1916,7 @@ RTTI `PostProcessingService` · TD `0x143a931f8` · 3 RTTI vftables, 25 slots ·
 | +0x1c2 | `bool` | `m_b1c2` | extra MRT targets |
 | +0x1c3 | `bool` | `m_b1c3` | float target format |
 | +0x1c4 | `int` | `m_nFormat` | (2, or 0xd with<br>m_b1c3) |
-| +0x1c8 | `efd::map<int, efd:`<br>`:SmartPointer<`<br>`PostProcessEffect> >` | `m_kSteps` |  |
+| +0x1c8 | `efd::map<int, efd::`<br>`SmartPointer<`<br>`PostProcessEffect> >` | `m_kSteps` |  |
 | +0x1d8 | `Unk_AfterImageColor` | `m_kBackground` |  |
 | +0x1e8 | `efd::SmartPointer<`<br>`CPlaneReflectionSetting>` | `m_spReflection` |  |
 | +0x1f0 | `efd::SmartPointer<`<br>`NiTextureEffect>` | `m_spTextureEffect` |  |
@@ -1941,7 +1941,7 @@ COL `0x1432afa90` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1416b0330` | `PostProcessingService::`<br>`~PostProcessingService` | yes |
+| 0 | `0x1416b0330` | `PostProcessingService::~PostProcessingService` | yes |
 
 ### Vftable `0x142f52110` · subobject +0x8 · 16 slots
 
@@ -2206,8 +2206,8 @@ COL `0x14326a6a0` · cdOffset 0
 | 0 | `0x140c8f6a0` | `PostShimmerRenderStep::`<br>`~PostShimmerRenderStep` | yes |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
 | 2 | `0x140c8f870` | `PostShimmerRenderStep::GetRTTI` | yes |
-| 3 | `0x141d44560` | `NiClickRenderStep::`<br>`SetOutputRenderTargetGroup` | - |
-| 4 | `0x141d44380` | `NiClickRenderStep::`<br>`GetOutputRenderTargetGroup` | - |
+| 3 | `0x141d44560` | `NiClickRenderStep::SetOutputRenderTargetGroup` | - |
+| 4 | `0x141d44380` | `NiClickRenderStep::GetOutputRenderTargetGroup` | - |
 | 5 | `0x141d44370` | `NiClickRenderStep::GetNumObjectsDrawn` | - |
 | 6 | `0x141d44360` | `NiClickRenderStep::GetCullTime` | - |
 | 7 | `0x141d443e0` | `NiClickRenderStep::GetRenderTime` | - |
@@ -2338,15 +2338,15 @@ COL `0x14327a4e0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140e7c2f0` | `InteractNavigationEntity::QuestNavigation:`<br>`:~QuestNavigation` | - |
-| 1 | `0x140e79230` | `QuestNavigation::InteractNavigationEntity:`<br>`:vfunc_1` | yes |
-| 2 | `0x140e7c790` | `QuestNavigation::InteractNavigationEntity:`<br>`:vfunc_2` | - |
-| 3 | `0x140e786a0` | `QuestNavigation::NavigationEntity::`<br>`vfunc_3` | yes |
-| 4 | `0x140e78870` | `QuestNavigation::NavigationEntity::`<br>`vfunc_4` | yes |
-| 5 | `0x140e79280` | `QuestNavigation::InteractNavigationEntity:`<br>`:vfunc_5` | yes |
-| 6 | `0x140e79450` | `QuestNavigation::InteractNavigationEntity:`<br>`:vfunc_6` | yes |
-| 7 | `0x140e79590` | `QuestNavigation::InteractNavigationEntity:`<br>`:vfunc_7` | yes |
-| 8 | `0x140e78a40` | `QuestNavigation::NavigationEntity::`<br>`vfunc_8` | yes |
+| 0 | `0x140e7c2f0` | `InteractNavigationEntity::QuestNavigation::`<br>`~QuestNavigation` | - |
+| 1 | `0x140e79230` | `QuestNavigation::InteractNavigationEntity::`<br>`vfunc_1` | yes |
+| 2 | `0x140e7c790` | `QuestNavigation::InteractNavigationEntity::`<br>`vfunc_2` | - |
+| 3 | `0x140e786a0` | `QuestNavigation::NavigationEntity::vfunc_3` | yes |
+| 4 | `0x140e78870` | `QuestNavigation::NavigationEntity::vfunc_4` | yes |
+| 5 | `0x140e79280` | `QuestNavigation::InteractNavigationEntity::`<br>`vfunc_5` | yes |
+| 6 | `0x140e79450` | `QuestNavigation::InteractNavigationEntity::`<br>`vfunc_6` | yes |
+| 7 | `0x140e79590` | `QuestNavigation::InteractNavigationEntity::`<br>`vfunc_7` | yes |
+| 8 | `0x140e78a40` | `QuestNavigation::NavigationEntity::vfunc_8` | yes |
 
 Vftable symbol(s): `??_7InteractNavigationEntity@QuestNavigation@@6B@`
 
@@ -2382,15 +2382,15 @@ COL `0x14327a568` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140e7c330` | `LiftableNavigationEntity::QuestNavigation:`<br>`:~QuestNavigation` | - |
-| 1 | `0x140e79760` | `QuestNavigation::LiftableNavigationEntity:`<br>`:vfunc_1` | yes |
-| 2 | `0x140e7c7d0` | `QuestNavigation::LiftableNavigationEntity:`<br>`:vfunc_2` | - |
-| 3 | `0x140e786a0` | `QuestNavigation::NavigationEntity::`<br>`vfunc_3` | yes |
-| 4 | `0x140e78870` | `QuestNavigation::NavigationEntity::`<br>`vfunc_4` | yes |
-| 5 | `0x140e797b0` | `QuestNavigation::LiftableNavigationEntity:`<br>`:vfunc_5` | yes |
-| 6 | `0x140e799b0` | `QuestNavigation::LiftableNavigationEntity:`<br>`:vfunc_6` | yes |
-| 7 | `0x140e79b20` | `QuestNavigation::LiftableNavigationEntity:`<br>`:vfunc_7` | yes |
-| 8 | `0x140e78a40` | `QuestNavigation::NavigationEntity::`<br>`vfunc_8` | yes |
+| 0 | `0x140e7c330` | `LiftableNavigationEntity::QuestNavigation::`<br>`~QuestNavigation` | - |
+| 1 | `0x140e79760` | `QuestNavigation::LiftableNavigationEntity::`<br>`vfunc_1` | yes |
+| 2 | `0x140e7c7d0` | `QuestNavigation::LiftableNavigationEntity::`<br>`vfunc_2` | - |
+| 3 | `0x140e786a0` | `QuestNavigation::NavigationEntity::vfunc_3` | yes |
+| 4 | `0x140e78870` | `QuestNavigation::NavigationEntity::vfunc_4` | yes |
+| 5 | `0x140e797b0` | `QuestNavigation::LiftableNavigationEntity::`<br>`vfunc_5` | yes |
+| 6 | `0x140e799b0` | `QuestNavigation::LiftableNavigationEntity::`<br>`vfunc_6` | yes |
+| 7 | `0x140e79b20` | `QuestNavigation::LiftableNavigationEntity::`<br>`vfunc_7` | yes |
+| 8 | `0x140e78a40` | `QuestNavigation::NavigationEntity::vfunc_8` | yes |
 
 Vftable symbol(s): `??_7LiftableNavigationEntity@QuestNavigation@@6B@`
 
@@ -2431,14 +2431,14 @@ COL `0x14327a350` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x140e7c370` | `NavigationEntity::QuestNavigation::`<br>`~QuestNavigation` | - |
-| 1 | `0x140e7c910` | `QuestNavigation::NavigationEntity::`<br>`vfunc_1` | - |
-| 2 | `0x140e7c810` | `QuestNavigation::NavigationEntity::`<br>`vfunc_2` | - |
-| 3 | `0x140e786a0` | `QuestNavigation::NavigationEntity::`<br>`vfunc_3` | yes |
-| 4 | `0x140e78870` | `QuestNavigation::NavigationEntity::`<br>`vfunc_4` | yes |
-| 5 | `0x140e789d0` | `QuestNavigation::NavigationEntity::`<br>`vfunc_5` | yes |
-| 6 | `0x140e789f0` | `QuestNavigation::NavigationEntity::`<br>`vfunc_6` | yes |
-| 7 | `0x140e78a10` | `QuestNavigation::NavigationEntity::`<br>`vfunc_7` | yes |
-| 8 | `0x140e78a40` | `QuestNavigation::NavigationEntity::`<br>`vfunc_8` | yes |
+| 1 | `0x140e7c910` | `QuestNavigation::NavigationEntity::vfunc_1` | - |
+| 2 | `0x140e7c810` | `QuestNavigation::NavigationEntity::vfunc_2` | - |
+| 3 | `0x140e786a0` | `QuestNavigation::NavigationEntity::vfunc_3` | yes |
+| 4 | `0x140e78870` | `QuestNavigation::NavigationEntity::vfunc_4` | yes |
+| 5 | `0x140e789d0` | `QuestNavigation::NavigationEntity::vfunc_5` | yes |
+| 6 | `0x140e789f0` | `QuestNavigation::NavigationEntity::vfunc_6` | yes |
+| 7 | `0x140e78a10` | `QuestNavigation::NavigationEntity::vfunc_7` | yes |
+| 8 | `0x140e78a40` | `QuestNavigation::NavigationEntity::vfunc_8` | yes |
 
 Vftable symbol(s): `??_7NavigationEntity@QuestNavigation@@6B@`
 
@@ -2478,8 +2478,8 @@ COL `0x14327a458` · cdOffset 0
 | 0 | `0x140e7c3b0` | `NpcNavigationEntity::QuestNavigation::`<br>`~QuestNavigation` | - |
 | 1 | `0x140e78db0` | `QuestNavigation::NpcNavigationEntity::`<br>`vfunc_1` | yes |
 | 2 | `0x140e7c850` | `QuestNavigation::NpcNavigationEntity::`<br>`vfunc_2` | - |
-| 3 | `0x140e786a0` | `QuestNavigation::NavigationEntity::`<br>`vfunc_3` | yes |
-| 4 | `0x140e78870` | `QuestNavigation::NavigationEntity::`<br>`vfunc_4` | yes |
+| 3 | `0x140e786a0` | `QuestNavigation::NavigationEntity::vfunc_3` | yes |
+| 4 | `0x140e78870` | `QuestNavigation::NavigationEntity::vfunc_4` | yes |
 | 5 | `0x140e78e00` | `QuestNavigation::NpcNavigationEntity::`<br>`vfunc_5` | yes |
 | 6 | `0x140e78f50` | `QuestNavigation::NpcNavigationEntity::`<br>`vfunc_6` | yes |
 | 7 | `0x140e79010` | `QuestNavigation::NpcNavigationEntity::`<br>`vfunc_7` | yes |
@@ -2517,10 +2517,10 @@ COL `0x14327a3d0` · cdOffset 0
 | 0 | `0x140e7c3f0` | `PcHudNavigationEntity::QuestNavigation::`<br>`~QuestNavigation` | - |
 | 1 | `0x140e7c950` | `QuestNavigation::PcHudNavigationEntity::`<br>`vfunc_1` | - |
 | 2 | `0x140e7c890` | `QuestNavigation::PcHudNavigationEntity::`<br>`vfunc_2` | - |
-| 3 | `0x140e786a0` | `QuestNavigation::NavigationEntity::`<br>`vfunc_3` | yes |
+| 3 | `0x140e786a0` | `QuestNavigation::NavigationEntity::vfunc_3` | yes |
 | 4 | `0x140e78b40` | `QuestNavigation::PcHudNavigationEntity::`<br>`vfunc_4` | yes |
 | 5 | `0x140e78af0` | `QuestNavigation::PcHudNavigationEntity::`<br>`vfunc_5` | yes |
-| 6 | `0x140e789f0` | `QuestNavigation::NavigationEntity::`<br>`vfunc_6` | yes |
+| 6 | `0x140e789f0` | `QuestNavigation::NavigationEntity::vfunc_6` | yes |
 | 7 | `0x140e78c40` | `QuestNavigation::PcHudNavigationEntity::`<br>`vfunc_7` | yes |
 | 8 | `0x140e78cc0` | `QuestNavigation::PcHudNavigationEntity::`<br>`vfunc_8` | yes |
 
@@ -2559,12 +2559,12 @@ COL `0x14327a5f0` · cdOffset 0
 | 0 | `0x140e7c430` | `PortalNavigationEntity::QuestNavigation::`<br>`~QuestNavigation` | - |
 | 1 | `0x140e79cb0` | `QuestNavigation::PortalNavigationEntity::`<br>`vfunc_1` | yes |
 | 2 | `0x140e7c8d0` | `QuestNavigation::PortalNavigationEntity::`<br>`vfunc_2` | - |
-| 3 | `0x140e786a0` | `QuestNavigation::NavigationEntity::`<br>`vfunc_3` | yes |
-| 4 | `0x140e78870` | `QuestNavigation::NavigationEntity::`<br>`vfunc_4` | yes |
+| 3 | `0x140e786a0` | `QuestNavigation::NavigationEntity::vfunc_3` | yes |
+| 4 | `0x140e78870` | `QuestNavigation::NavigationEntity::vfunc_4` | yes |
 | 5 | `0x140e79d00` | `QuestNavigation::PortalNavigationEntity::`<br>`vfunc_5` | yes |
-| 6 | `0x140e789f0` | `QuestNavigation::NavigationEntity::`<br>`vfunc_6` | yes |
+| 6 | `0x140e789f0` | `QuestNavigation::NavigationEntity::vfunc_6` | yes |
 | 7 | `0x140e79e50` | `QuestNavigation::PortalNavigationEntity::`<br>`vfunc_7` | yes |
-| 8 | `0x140e78a40` | `QuestNavigation::NavigationEntity::`<br>`vfunc_8` | yes |
+| 8 | `0x140e78a40` | `QuestNavigation::NavigationEntity::vfunc_8` | yes |
 
 Vftable symbol(s): `??_7PortalNavigationEntity@QuestNavigation@@6B@`
 
@@ -2679,7 +2679,7 @@ COL `0x1432b21e0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1416ec410` | `RadialBlurEffectParam::`<br>`~RadialBlurEffectParam` | - |
+| 0 | `0x1416ec410` | `RadialBlurEffectParam::~RadialBlurEffectParam` | - |
 | 1 | `0x1416ec180` | `RadialBlurEffectParam::vfunc_1` | yes |
 | 2 | `0x1411a03d0` | `CEffectParam::vfunc_2` | yes |
 | 3 | `0x14119e920` | `CEffectParam::vfunc_3` | yes |
@@ -2730,8 +2730,8 @@ COL `0x1432b1368` · cdOffset 0
 | 0 | `0x1416ba080` | `RadialBlurRenderStep::~RadialBlurRenderStep` | yes |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
 | 2 | `0x1416ba0e0` | `RadialBlurRenderStep::GetRTTI` | yes |
-| 3 | `0x141d44560` | `NiClickRenderStep::`<br>`SetOutputRenderTargetGroup` | - |
-| 4 | `0x141d44380` | `NiClickRenderStep::`<br>`GetOutputRenderTargetGroup` | - |
+| 3 | `0x141d44560` | `NiClickRenderStep::SetOutputRenderTargetGroup` | - |
+| 4 | `0x141d44380` | `NiClickRenderStep::GetOutputRenderTargetGroup` | - |
 | 5 | `0x141d44370` | `NiClickRenderStep::GetNumObjectsDrawn` | - |
 | 6 | `0x141d44360` | `NiClickRenderStep::GetCullTime` | - |
 | 7 | `0x141d443e0` | `NiClickRenderStep::GetRenderTime` | - |
@@ -3375,7 +3375,7 @@ COL `0x1432b29d8` · cdOffset 0
 
 Vftable symbol(s): `??_7Ridee@@6BIBase@efd@@@`, `??_7Ridee@@6BCallbackObject@NiActorManager@@@`
 
-*Other unit-local views:* `src/ms2/client/ms2/uiexpbar.cpp:61`, `src/ms2/client/ms2/uihpbar.cpp:72`, `src/ms2/client/ms2/uimainplayerinfo.cpp:188`, `src/ms2/client/ms2/uinametag.cpp:153`, `src/ms2/unnamed/unit_140ba6b20_uiadventurelevelexpbar.cpp:76`
+*Other unit-local views:* `src/ms2/client/ms2/uiexpbar.cpp:61`, `src/ms2/client/ms2/uihpbar.cpp:72`, `src/ms2/client/ms2/uimainplayerinfo.cpp:190`, `src/ms2/client/ms2/uinametag.cpp:142`, `src/ms2/unnamed/unit_140ba6b20_uiadventurelevelexpbar.cpp:75`
 
 ## RideeInterpolator
 
@@ -3419,7 +3419,7 @@ COL `0x143285198` · cdOffset 0
 | 3 | `0x141c49af0` | `NiTransformInterpolator::CreateClone` | - |
 | 4 | `0x141c4a230` | `NiTransformInterpolator::LoadBinary` | - |
 | 5 | `0x141c4a220` | `NiTransformInterpolator::LinkObject` | - |
-| 6 | `0x141c4a2a0` | `NiTransformInterpolator::`<br>`RegisterStreamables` | - |
+| 6 | `0x141c4a2a0` | `NiTransformInterpolator::RegisterStreamables` | - |
 | 7 | `0x141c4a2f0` | `NiTransformInterpolator::SaveBinary` | - |
 | 8 | `0x141c4a150` | `NiTransformInterpolator::IsEqual` | - |
 | 9 | `0x141c4a0e0` | `NiTransformInterpolator::GetViewerStrings` | - |
@@ -3583,7 +3583,7 @@ COL `0x143274128` · cdOffset 0
 | 3 | `0x141c49af0` | `NiTransformInterpolator::CreateClone` | - |
 | 4 | `0x141c4a230` | `NiTransformInterpolator::LoadBinary` | - |
 | 5 | `0x141c4a220` | `NiTransformInterpolator::LinkObject` | - |
-| 6 | `0x141c4a2a0` | `NiTransformInterpolator::`<br>`RegisterStreamables` | - |
+| 6 | `0x141c4a2a0` | `NiTransformInterpolator::RegisterStreamables` | - |
 | 7 | `0x141c4a2f0` | `NiTransformInterpolator::SaveBinary` | - |
 | 8 | `0x141c4a150` | `NiTransformInterpolator::IsEqual` | - |
 | 9 | `0x141c4a0e0` | `NiTransformInterpolator::GetViewerStrings` | - |
@@ -3689,7 +3689,7 @@ COL `0x143288780` · cdOffset 0
 
 Vftable symbol(s): `??_7SalesInfo@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/cubemapinformationservice_3.cpp:2846`
+*Other unit-local views:* `src/ms2/client/ms2/cubemapinformationservice_3.cpp:2844`
 
 ## SaleStateData
 
@@ -3722,7 +3722,7 @@ COL `0x143288660` · cdOffset 0
 
 Vftable symbol(s): `??_7SaleStateData@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/cubemapinformationservice_3.cpp:2855`
+*Other unit-local views:* `src/ms2/client/ms2/cubemapinformationservice_3.cpp:2243`
 
 ## ScaleformMemFile
 
@@ -3902,8 +3902,8 @@ COL `0x1432b1410` · cdOffset 0
 | 0 | `0x1416ba760` | `ScreenMaskingRenderStep::`<br>`~ScreenMaskingRenderStep` | yes |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
 | 2 | `0x1416ba7c0` | `ScreenMaskingRenderStep::GetRTTI` | yes |
-| 3 | `0x141d44560` | `NiClickRenderStep::`<br>`SetOutputRenderTargetGroup` | - |
-| 4 | `0x141d44380` | `NiClickRenderStep::`<br>`GetOutputRenderTargetGroup` | - |
+| 3 | `0x141d44560` | `NiClickRenderStep::SetOutputRenderTargetGroup` | - |
+| 4 | `0x141d44380` | `NiClickRenderStep::GetOutputRenderTargetGroup` | - |
 | 5 | `0x141d44370` | `NiClickRenderStep::GetNumObjectsDrawn` | - |
 | 6 | `0x141d44360` | `NiClickRenderStep::GetCullTime` | - |
 | 7 | `0x141d443e0` | `NiClickRenderStep::GetRenderTime` | - |
@@ -3962,7 +3962,7 @@ COL `0x143288880` · cdOffset 0
 
 Vftable symbol(s): `??_7SetItemEffectInfo@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/cubemapinformationservice_3.cpp:2839`
+*Other unit-local views:* `src/ms2/client/ms2/cubemapinformationservice_3.cpp:2837`
 
 ## ShopBanner
 
@@ -4084,7 +4084,7 @@ RTTI `SkillDataTableCli` · TD `0x143a6bf08` · 2 RTTI vftables, 2 slots · flag
 |---|---|---|---|
 | +0x148 | `CLockCriticalSection` | `m_csAdditional` |  |
 | +0x178 | `std::unordered_map<`<br>`unsigned, MS2Ptr<`<br>`AdditionalData> >` | `m_additionals` |  |
-| +0x1b8 | `std::map<unsigned,`<br>`std::set<unsigned>`<br>`>` | `m_additionalGroups` | first-level group -><br>ids |
+| +0x1b8 | `std::map<unsigned,`<br>`std::set<unsigned> >` | `m_additionalGroups` | first-level group -><br>ids |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -4139,7 +4139,7 @@ RTTI `SkillSlot` · TD `0x143a95370` · 2 RTTI vftables, 27 slots · 26 recovere
 | +0xb0 | `__int64` | `m_nItemUid` |  |
 | +0xb8 | `int` | `m_nItemId` |  |
 | +0xbc | `int` | `m_bFixed` |  |
-| +0xc0 | `ATL::CRBMap<unsigned,`<br>`int, ATL::CElementTraits<`<br>`unsigned>,`<br>`Unk_SkillSlotValueTraits>` | `m_kKeys` | slot index -> key code |
+| +0xc0 | `ATL::CRBMap<unsigned, int,`<br>`ATL::CElementTraits<`<br>`unsigned>,`<br>`Unk_SkillSlotValueTraits>` | `m_kKeys` | slot index -> key code |
 | +0xf0 | `MS2Ptr<AScript>` | `m_spRoot` |  |
 | +0x100 | `MS2Ptr<AScript>` | `m_spUpdate` |  |
 | +0x110 | `MS2Ptr<AScript>` | `m_spClear` |  |
@@ -4314,7 +4314,7 @@ COL `0x1432b2e08` · cdOffset 0
 
 Vftable symbol(s): `??_7SkillTargetRecord@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:5483`
+*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:5476`
 
 ## SnowmanPtr
 
@@ -4390,8 +4390,8 @@ COL `0x1432b14b8` · cdOffset 0
 | 0 | `0x1416bac90` | `SSAORenderStep::~SSAORenderStep` | yes |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
 | 2 | `0x1416bacf0` | `SSAORenderStep::GetRTTI` | yes |
-| 3 | `0x141d44560` | `NiClickRenderStep::`<br>`SetOutputRenderTargetGroup` | - |
-| 4 | `0x141d44380` | `NiClickRenderStep::`<br>`GetOutputRenderTargetGroup` | - |
+| 3 | `0x141d44560` | `NiClickRenderStep::SetOutputRenderTargetGroup` | - |
+| 4 | `0x141d44380` | `NiClickRenderStep::GetOutputRenderTargetGroup` | - |
 | 5 | `0x141d44370` | `NiClickRenderStep::GetNumObjectsDrawn` | - |
 | 6 | `0x141d44360` | `NiClickRenderStep::GetCullTime` | - |
 | 7 | `0x141d443e0` | `NiClickRenderStep::GetRenderTime` | - |
@@ -4755,7 +4755,7 @@ COL `0x143285408` · cdOffset 0
 
 Vftable symbol(s): `??_7StateCashCallData@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/mypc.cpp:3359`
+*Other unit-local views:* `src/ms2/client/ms2/mypc.cpp:3335`
 
 ## StateClimb
 
@@ -5808,7 +5808,7 @@ COL `0x143275520` · cdOffset 0
 
 Vftable symbol(s): `??_7StateFishingData@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/avatarpc.cpp:285`, `src/ms2/client/ms2/scenestategame.cpp:1090`
+*Other unit-local views:* `src/ms2/client/ms2/avatarpc.cpp:278`, `src/ms2/client/ms2/scenestategame.cpp:1082`
 
 ---
 [Class Atlas](Class-Atlas) · [Class Atlas - client-ms2](Class-Atlas---client-ms2)

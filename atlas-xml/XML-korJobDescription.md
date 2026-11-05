@@ -20,4 +20,4 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `code` | `int` | `nJob` |  |  | `LoadJobDescription`<br>0x1419db970 | 255 |
+| `code` | `int` | `nJob` |  |  | `LoadJobDescription`<br>0x1419db970 | 253 |

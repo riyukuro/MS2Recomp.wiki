@@ -32,7 +32,7 @@
         "CNetworkService::SendResponseVersion",
         "CNetworkService::FUN_14153ad10"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:534",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:532",
       "va": "0x141538cb0",
       "fields": [],
       "opaque_helpers": [
@@ -58,7 +58,7 @@
         "CNetworkService::SendPatchFileList",
         "COnlinePatchManagerCli::RequestFile"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:541",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:539",
       "va": "0x141538d50",
       "fields": [
         {
@@ -99,7 +99,7 @@
         "UIServerListDialog::FUN_141ad28f0",
         "CClientPlatformNexonKorea::vfunc_20"
       ],
-      "handler_location": "src/ms2/client/ms2/uilogindialog.cpp:203",
+      "handler_location": "src/ms2/client/ms2/uilogindialog.cpp:204",
       "va": "0x1419e1160",
       "fields": [],
       "opaque_helpers": [
@@ -132,7 +132,7 @@
         "CNetworkService::FUN_14153b010",
         "CSceneStateGame::OnRequestLogin"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:861",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:859",
       "va": "0x14153b010",
       "fields": [
         {
@@ -222,7 +222,7 @@
       "handler_candidates": [
         "CNetworkService::OnPingRequest"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:878",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:876",
       "va": "0x14153b220",
       "fields": [
         {
@@ -323,7 +323,7 @@
         "UICharacterListDialog::CheckDelete",
         "UICharacterListDialog::SendCharacterManagementMode5"
       ],
-      "handler_location": "src/ms2/client/ms2/uicameraeditdialog.cpp:1688",
+      "handler_location": "src/ms2/client/ms2/uicameraeditdialog.cpp:1689",
       "va": "0x1418e3f50",
       "fields": [
         {
@@ -360,7 +360,7 @@
       "handler_candidates": [
         "CNetworkService::OnHeartbeatRequest"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:751",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:749",
       "va": "0x14153a2e0",
       "fields": [],
       "opaque_helpers": [
@@ -382,7 +382,7 @@
       "handler_candidates": [
         "CNetworkService::SendTimeSyncRequest"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:745",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:743",
       "va": "0x14153a250",
       "fields": [
         {
@@ -410,7 +410,7 @@
       "handler_candidates": [
         "CNetworkService::FUN_14153a780"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:794",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:792",
       "va": "0x14153a780",
       "fields": [],
       "opaque_helpers": [
@@ -481,7 +481,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnServerEnter"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:2075",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:2067",
       "va": "0x14170dd60",
       "fields": [],
       "opaque_helpers": [
@@ -515,7 +515,7 @@
       "handler_candidates": [
         "CSceneStateGame::vfunc_1"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:1999",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:1991",
       "va": "0x14170d9f0",
       "fields": [
         {
@@ -552,7 +552,7 @@
         "CubeMapInformationService::FUN_1410cf5c0",
         "CSceneStateGame::OnLoadUgcMap"
       ],
-      "handler_location": "src/ms2/client/ms2/cubemapinformationservice_3.cpp:5742",
+      "handler_location": "src/ms2/client/ms2/cubemapinformationservice_3.cpp:5726",
       "va": "0x1410cf5c0",
       "fields": [
         {
@@ -604,7 +604,7 @@
         "UIMeratMarketDialog::OnClickSaleCommand",
         "FUN_141276f80"
       ],
-      "handler_location": "src/ms2/client/ms2/uidebugpacketdialog.cpp:257",
+      "handler_location": "src/ms2/client/ms2/uidebugpacketdialog.cpp:251",
       "va": "0x141291240",
       "fields": [],
       "opaque_helpers": [
@@ -706,7 +706,7 @@
         "UICharacterListDialog::vfunc_79",
         "UICharacterListDialog::OnEndPopdown"
       ],
-      "handler_location": "src/ms2/client/ms2/uicharacterlistdialog.cpp:600",
+      "handler_location": "src/ms2/client/ms2/uicharacterlistdialog.cpp:585",
       "va": "0x1418ea860",
       "fields": [],
       "opaque_helpers": [
@@ -737,7 +737,7 @@
         "UIItemCreateDialog::SendRequestItemCreate",
         "UIItemOptionCreateDialog::FUN_1412d2e50"
       ],
-      "handler_location": "src/ms2/client/ms2/uiitemcreatedialog.cpp:478",
+      "handler_location": "src/ms2/client/ms2/uiitemcreatedialog.cpp:473",
       "va": "0x1419b5370",
       "fields": [],
       "opaque_helpers": [
@@ -797,7 +797,7 @@
         "UIInventoryDialog::SendRequestItemInventory",
         "InvenSlot::vfunc_18"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:516",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:514",
       "va": "0x141538930",
       "fields": [
         {
@@ -885,7 +885,7 @@
         "Unk_Inventory::FUN_140a61db0",
         "OpenInstrument"
       ],
-      "handler_location": "src/ms2/client/ms2/inventory.cpp:1202",
+      "handler_location": "src/ms2/client/ms2/inventory.cpp:1201",
       "va": "0x140a61db0",
       "fields": [],
       "opaque_helpers": [
@@ -957,7 +957,7 @@
       "handler_candidates": [
         "CDropItem::SendRequestItemPickup"
       ],
-      "handler_location": "src/ms2/client/ms2/dropitem.cpp:937",
+      "handler_location": "src/ms2/client/ms2/dropitem.cpp:936",
       "va": "0x141190830",
       "fields": [
         {
@@ -993,7 +993,7 @@
       "handler_candidates": [
         "MyPC::FUN_1415310e0"
       ],
-      "handler_location": "src/ms2/client/ms2/mypc.cpp:4821",
+      "handler_location": "src/ms2/client/ms2/mypc.cpp:4797",
       "va": "0x1415310e0",
       "fields": [
         {
@@ -1034,7 +1034,7 @@
       "handler_candidates": [
         "UIPopUpMenu::SendCharacterInfo"
       ],
-      "handler_location": "src/ms2/client/ms2/uipartydialog.cpp:3136",
+      "handler_location": "src/ms2/client/ms2/uipartydialog.cpp:3134",
       "va": "0x141a84df0",
       "fields": [
         {
@@ -1067,7 +1067,7 @@
         "StateSummonRevive::vfunc_3",
         "UIRevivalDialog::SendRevivalMode0"
       ],
-      "handler_location": "src/ms2/client/ms2/uirevivaldialog.cpp:230",
+      "handler_location": "src/ms2/client/ms2/uirevivaldialog.cpp:224",
       "va": "0x141abaa30",
       "fields": [
         {
@@ -1379,7 +1379,7 @@
         "UINpcCreateDialog::vfunc_28",
         "UINpcCreateDialog::vfunc_28"
       ],
-      "handler_location": "src/ms2/client/ms2/uinpccreatedialog.cpp:179",
+      "handler_location": "src/ms2/client/ms2/uinpccreatedialog.cpp:178",
       "va": "0x141a6a870",
       "fields": [
         {
@@ -1495,7 +1495,7 @@
       "handler_candidates": [
         "WorldService::FUN_141bc3560"
       ],
-      "handler_location": "src/ms2/client/ms2/worldservice_1.cpp:9199",
+      "handler_location": "src/ms2/client/ms2/worldservice_1.cpp:9170",
       "va": "0x141bc3560",
       "fields": [
         {
@@ -1550,7 +1550,7 @@
       "handler_candidates": [
         "WorldService::FUN_141bc3560"
       ],
-      "handler_location": "src/ms2/client/ms2/worldservice_1.cpp:9199",
+      "handler_location": "src/ms2/client/ms2/worldservice_1.cpp:9170",
       "va": "0x141bc3560",
       "fields": [
         {
@@ -1609,7 +1609,7 @@
         "UIShopDialog::vfunc_72",
         "UIShopDialog::RequestRepurchase"
       ],
-      "handler_location": "src/ms2/client/ms2/uishopdialog.cpp:2838",
+      "handler_location": "src/ms2/client/ms2/uishopdialog.cpp:2837",
       "va": "0x141b00060",
       "fields": [
         {
@@ -1657,7 +1657,7 @@
         "FUN_140761f60",
         "UIPopupNpcTalkDialog::vfunc_28"
       ],
-      "handler_location": "src/ms2/client/ms2/cinematiccomponent.cpp:635",
+      "handler_location": "src/ms2/client/ms2/cinematiccomponent.cpp:630",
       "va": "0x14107f000",
       "fields": [
         {
@@ -1696,8 +1696,7 @@
         "FUN_140710590",
         "FUN_14074b950",
         "FUN_14074bc40",
-        "FUN_140764020",
-        "Unk_AkoCutscene::GetInstance"
+        "FUN_140764020"
       ],
       "layout_status": "partial"
     },
@@ -1714,7 +1713,7 @@
       "handler_candidates": [
         "WorldService::FUN_141bc3560"
       ],
-      "handler_location": "src/ms2/client/ms2/worldservice_1.cpp:9199",
+      "handler_location": "src/ms2/client/ms2/worldservice_1.cpp:9170",
       "va": "0x141bc3560",
       "fields": [
         {
@@ -1817,7 +1816,7 @@
         "UIMessenger::FUN_141a17bc0",
         "UIMessenger::FUN_141a17c90"
       ],
-      "handler_location": "src/ms2/client/ms2/questmanager_2.cpp:1472",
+      "handler_location": "src/ms2/client/ms2/questmanager_2.cpp:1485",
       "va": "0x1416cf980",
       "fields": [
         {
@@ -1871,7 +1870,7 @@
         "UIMailListDialog::FUN_1419e7940",
         "UIMailListDialog::SendMailMode13"
       ],
-      "handler_location": "src/ms2/client/ms2/uimaillistdialog.cpp:1011",
+      "handler_location": "src/ms2/client/ms2/uimaillistdialog.cpp:1010",
       "va": "0x1419e6410",
       "fields": [
         {
@@ -1915,7 +1914,7 @@
         "StateUseFurniture::vfunc_5",
         "StateHomemade::SendFunctionCubeMode4"
       ],
-      "handler_location": "src/ms2/client/ms2/functioncubeobject.cpp:612",
+      "handler_location": "src/ms2/client/ms2/functioncubeobject.cpp:608",
       "va": "0x1412265d0",
       "fields": [
         {
@@ -2027,7 +2026,7 @@
         "StateInteraction::SendInteractObjectMode11",
         "StateInteraction::SendInteractObjectMode12"
       ],
-      "handler_location": "src/ms2/client/ms2/uiobjectcreatedialog.cpp:142",
+      "handler_location": "src/ms2/client/ms2/uiobjectcreatedialog.cpp:139",
       "va": "0x14131f800",
       "fields": [
         {
@@ -2078,7 +2077,7 @@
       "handler_candidates": [
         "CNpc::SendInteractNpc"
       ],
-      "handler_location": "src/ms2/unnamed/unit_14108e1e0_npcactorandvibrate.cpp:1446",
+      "handler_location": "src/ms2/unnamed/unit_14108e1e0_npcactorandvibrate.cpp:1439",
       "va": "0x141094730",
       "fields": [],
       "opaque_helpers": [
@@ -2117,7 +2116,7 @@
       "handler_candidates": [
         "PCBase::FUN_141676140"
       ],
-      "handler_location": "src/ms2/client/ms2/pcbase.cpp:4351",
+      "handler_location": "src/ms2/client/ms2/pcbase.cpp:4350",
       "va": "0x141676140",
       "fields": [],
       "opaque_helpers": [
@@ -2167,7 +2166,7 @@
         "MyPC::FUN_14152feb0",
         "MyPC::SendCraftModeOff"
       ],
-      "handler_location": "src/ms2/client/ms2/mypc.cpp:4176",
+      "handler_location": "src/ms2/client/ms2/mypc.cpp:4152",
       "va": "0x14152feb0",
       "fields": [
         {
@@ -2211,7 +2210,7 @@
         "UIMasteryDialog::vfunc_28",
         "CUgcSignCinematicComponent::vfunc_2"
       ],
-      "handler_location": "src/ms2/client/ms2/uihomeinsideoptiondialog.cpp:230",
+      "handler_location": "src/ms2/client/ms2/uihomeinsideoptiondialog.cpp:232",
       "va": "0x140c280d0",
       "fields": [
         {
@@ -2247,7 +2246,7 @@
       ],
       "opaque_helpers": [
         "FUN_140710590",
-        "FUN_140bb4b10"
+        "FUN_1422c1fe0"
       ],
       "layout_status": "partial"
     },
@@ -2268,7 +2267,7 @@
         "CUgcManager::SendUGCMode11",
         "CUgcManager::FUN_141883400"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:1999",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:1991",
       "va": "0x14170d9f0",
       "fields": [
         {
@@ -2308,7 +2307,7 @@
         "UIMeratMarketDialog::SendRandomSaleRequest",
         "FUN_140ebded0"
       ],
-      "handler_location": "src/ms2/client/ms2/uimeratmarketdialog.cpp:2802",
+      "handler_location": "src/ms2/client/ms2/uimeratmarketdialog.cpp:2801",
       "va": "0x1412f9990",
       "fields": [
         {
@@ -2424,7 +2423,7 @@
         "FUN_14092fac0",
         "SendKeyTableMode5"
       ],
-      "handler_location": "src/ms2/client/ms2/keytable.cpp:377",
+      "handler_location": "src/ms2/client/ms2/keytable.cpp:378",
       "va": "0x1414294e0",
       "fields": [
         {
@@ -2477,7 +2476,7 @@
         "WorldService::FUN_141bc80c0",
         "WorldService::OnMessage"
       ],
-      "handler_location": "src/ms2/client/ms2/worldservice_1.cpp:4945",
+      "handler_location": "src/ms2/client/ms2/worldservice_1.cpp:4934",
       "va": "0x141bc80c0",
       "fields": [],
       "opaque_helpers": [
@@ -2505,7 +2504,7 @@
       "handler_candidates": [
         "LiftCubeAction::vfunc_2"
       ],
-      "handler_location": "src/ms2/client/ms2/actionkeyobject.cpp:1309",
+      "handler_location": "src/ms2/client/ms2/actionkeyobject.cpp:1298",
       "va": "0x140957550",
       "fields": [
         {
@@ -2537,7 +2536,7 @@
       "handler_candidates": [
         "UIPCInfoDialog::OnMessage"
       ],
-      "handler_location": "src/ms2/client/ms2/uipcinfodialog.cpp:630",
+      "handler_location": "src/ms2/client/ms2/uipcinfodialog.cpp:629",
       "va": "0x14132e4d0",
       "fields": [
         {
@@ -2576,7 +2575,7 @@
       "handler_candidates": [
         "CNetworkService::FUN_14153b010"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:861",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:859",
       "va": "0x14153b010",
       "fields": [
         {
@@ -2616,7 +2615,7 @@
         "UIItemMergeOptionDialog::RequestSelection",
         "UIItemMergeOptionDialog::RequestChoice"
       ],
-      "handler_location": "src/ms2/client/ms2/uiitemmergeoptiondialog.cpp:981",
+      "handler_location": "src/ms2/client/ms2/uiitemmergeoptiondialog.cpp:980",
       "va": "0x1419d21e0",
       "fields": [
         {
@@ -2657,7 +2656,7 @@
         "MyPC::SendRequestRideMode1",
         "MyPC::SendRequestRideMode4"
       ],
-      "handler_location": "src/ms2/client/ms2/statesummon.cpp:301",
+      "handler_location": "src/ms2/client/ms2/statesummon.cpp:297",
       "va": "0x1417f7b60",
       "fields": [
         {
@@ -2680,7 +2679,6 @@
         "FUN_1401fea90",
         "FUN_1401febb0",
         "FUN_140527840",
-        "FUN_14052d210",
         "FUN_140710590",
         "FUN_1407844b0",
         "FUN_140a5d680",
@@ -2742,7 +2740,7 @@
         "UIFittingDollDialog::SendFittingDoll",
         "InvenSlot::FUN_141405a60"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:522",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:520",
       "va": "0x141538a90",
       "fields": [
         {
@@ -2781,7 +2779,7 @@
         "CRouletteCinematicComponent::vfunc_2",
         "UIRouletteDialog::vfunc_28"
       ],
-      "handler_location": "src/ms2/client/ms2/uitalkcinematic.cpp:1126",
+      "handler_location": "src/ms2/client/ms2/uitalkcinematic.cpp:1121",
       "va": "0x141b1eb90",
       "fields": [
         {
@@ -2832,7 +2830,7 @@
       "handler_candidates": [
         "CPaneltyResolveCinematicComponent::vfunc_2"
       ],
-      "handler_location": "src/ms2/client/ms2/cinematiccomponent.cpp:1075",
+      "handler_location": "src/ms2/client/ms2/cinematiccomponent.cpp:1069",
       "va": "0x141080d00",
       "fields": [],
       "opaque_helpers": [
@@ -2841,7 +2839,6 @@
         "FUN_141275260",
         "FUN_141276180",
         "FUN_141661aa0",
-        "Unk_AkoCutscene::GetInstance",
         "WorldService::GetInstance"
       ],
       "layout_status": "partial"
@@ -2859,14 +2856,13 @@
       "handler_candidates": [
         "CTakeBoatCinematicComponent::vfunc_2"
       ],
-      "handler_location": "src/ms2/client/ms2/cinematiccomponent.cpp:1155",
+      "handler_location": "src/ms2/client/ms2/cinematiccomponent.cpp:1149",
       "va": "0x1410812c0",
       "fields": [],
       "opaque_helpers": [
         "CCinematicComponent::vfunc_2",
         "CUserMail::FUN_1408e57f0",
         "FUN_140710590",
-        "Unk_AkoCutscene::GetInstance",
         "WorldService::GetInstance"
       ],
       "layout_status": "partial"
@@ -3095,7 +3091,7 @@
         "CTradeManagerEx::FUN_14185b8e0",
         "CTradeManagerEx::SendTradeMode10"
       ],
-      "handler_location": "src/ms2/client/ms2/trademanagerex_1.cpp:270",
+      "handler_location": "src/ms2/client/ms2/trademanagerex_1.cpp:269",
       "va": "0x14185b9d0",
       "fields": [
         {
@@ -3170,7 +3166,7 @@
         "CGuildManager::FUN_1413b6d10",
         "CGuildManager::FUN_1413b71c0"
       ],
-      "handler_location": "src/ms2/client/ms2/guildmanager.cpp:1107",
+      "handler_location": "src/ms2/client/ms2/guildmanager.cpp:1109",
       "va": "0x1413bbc10",
       "fields": [
         {
@@ -3214,7 +3210,7 @@
         "CGroupChatManager::SendGroupChatMode10",
         "CGroupChatManager::Create"
       ],
-      "handler_location": "src/ms2/client/ms2/groupchatmanager.cpp:506",
+      "handler_location": "src/ms2/client/ms2/groupchatmanager.cpp:504",
       "va": "0x14137eb00",
       "fields": [
         {
@@ -3234,8 +3230,8 @@
         }
       ],
       "opaque_helpers": [
-        "FUN_140534fc0",
         "FUN_140710590",
+        "FUN_140d73c60",
         "FUN_140d73d20",
         "FUN_14137bad0",
         "FUN_14151f820"
@@ -3255,7 +3251,7 @@
       "handler_candidates": [
         "StateHomeConvenient::Finish"
       ],
-      "handler_location": "src/ms2/client/ms2/statehomeconvenient.cpp:196",
+      "handler_location": "src/ms2/client/ms2/statehomeconvenient.cpp:187",
       "va": "0x140ddd950",
       "fields": [],
       "opaque_helpers": [
@@ -3283,7 +3279,7 @@
       "handler_candidates": [
         "CHomeDoctorCinematicComponent::vfunc_2"
       ],
-      "handler_location": "src/ms2/client/ms2/cinematiccomponent.cpp:1116",
+      "handler_location": "src/ms2/client/ms2/cinematiccomponent.cpp:1110",
       "va": "0x141080ff0",
       "fields": [],
       "opaque_helpers": [
@@ -3292,7 +3288,7 @@
         "FUN_141275260",
         "FUN_141276180",
         "FUN_141661aa0",
-        "Unk_AkoCutscene::GetInstance",
+        "FUN_141b20210",
         "WorldService::GetInstance"
       ],
       "layout_status": "partial"
@@ -3331,7 +3327,7 @@
         "AiDebugDialog::RequestTrace",
         "UINpcControlDialog::FUN_141a65000"
       ],
-      "handler_location": "src/ms2/client/ms2/uinpccreatedialog.cpp:179",
+      "handler_location": "src/ms2/client/ms2/uinpccreatedialog.cpp:178",
       "va": "0x141a6a870",
       "fields": [
         {
@@ -3407,7 +3403,7 @@
         "UIPopUpMenu::SendRequestHome",
         "CUserCommandCli::InviteHome"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7001",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6993",
       "va": "0x141740200",
       "fields": [
         {
@@ -3576,7 +3572,7 @@
         "CNetworkService::SendRetrieveFurnishingItem",
         "UIUGCCubePaletteDialog::FUN_140eec330"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:493",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:491",
       "va": "0x141538600",
       "fields": [
         {
@@ -3586,8 +3582,8 @@
         }
       ],
       "opaque_helpers": [
+        "FUN_140527840",
         "FUN_140528a90",
-        "FUN_14053fd90",
         "FUN_140710590",
         "FUN_140a612b0",
         "FUN_141276180",
@@ -3608,7 +3604,7 @@
       "handler_candidates": [
         "UIWorldMapDialog::FUN_141b5afe0"
       ],
-      "handler_location": "src/ms2/client/ms2/uiworldmapdialog.cpp:1517",
+      "handler_location": "src/ms2/client/ms2/uiworldmapdialog.cpp:1510",
       "va": "0x141b5afe0",
       "fields": [
         {
@@ -3804,7 +3800,7 @@
         "CItemBreakManager::SendItemDismantleMode3",
         "CItemBreakManager::SendItemDismantleMode6"
       ],
-      "handler_location": "src/ms2/commonfiles/itembreakmanager.cpp:520",
+      "handler_location": "src/ms2/commonfiles/itembreakmanager.cpp:444",
       "va": "0x140533210",
       "fields": [
         {
@@ -3860,7 +3856,7 @@
         "UIAdditionalControlDialog::vfunc_28",
         "UIAdditionalControlDialog::vfunc_28"
       ],
-      "handler_location": "src/ms2/client/ms2/uiadditionalcontroldialog.cpp:136",
+      "handler_location": "src/ms2/client/ms2/uiadditionalcontroldialog.cpp:129",
       "va": "0x1418b2860",
       "fields": [
         {
@@ -3897,7 +3893,7 @@
         "CNetworkService::SendRecallUserReply",
         "CNetworkService::SendRecallUserText"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:524",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:522",
       "va": "0x141538b10",
       "fields": [
         {
@@ -4048,7 +4044,7 @@
       "handler_candidates": [
         "UITalkManager::FUN_141b1eb90"
       ],
-      "handler_location": "src/ms2/client/ms2/uitalkcinematic.cpp:1126",
+      "handler_location": "src/ms2/client/ms2/uitalkcinematic.cpp:1121",
       "va": "0x141b1eb90",
       "fields": [
         {
@@ -4346,7 +4342,7 @@
         "UIAttendGiftDialog::SendSelectedEventRequest",
         "UIAttendGiftDialog::OnLoadComplete"
       ],
-      "handler_location": "src/ms2/client/ms2/uiattendgiftdialog.cpp:480",
+      "handler_location": "src/ms2/client/ms2/uiattendgiftdialog.cpp:472",
       "va": "0x14102d4e0",
       "fields": [
         {
@@ -4420,7 +4416,7 @@
         "CManufactureManager::SendRequest7",
         "CManufactureManager::SendRequest8"
       ],
-      "handler_location": "src/ms2/client/ms2/manufacturemanager.cpp:299",
+      "handler_location": "src/ms2/client/ms2/manufacturemanager.cpp:292",
       "va": "0x140d509b0",
       "fields": [
         {
@@ -4590,7 +4586,7 @@
         "MyPC::SendRequestMoveFieldMode4",
         "MyPC::SendRequestMoveFieldMode5"
       ],
-      "handler_location": "src/ms2/client/ms2/mypc.cpp:3106",
+      "handler_location": "src/ms2/client/ms2/mypc.cpp:3082",
       "va": "0x141529c80",
       "fields": [
         {
@@ -4702,7 +4698,7 @@
       "handler_candidates": [
         "UIMessageBox::HandleRecallscrollconfirmButton"
       ],
-      "handler_location": "src/ms2/client/ms2/uimessagebox.cpp:1641",
+      "handler_location": "src/ms2/client/ms2/uimessagebox.cpp:1640",
       "va": "0x1419fcf60",
       "fields": [],
       "opaque_helpers": [
@@ -4745,7 +4741,7 @@
         "UIEnchantScrollDialog::vfunc_28",
         "EnchantScrollSlot::vfunc_18"
       ],
-      "handler_location": "src/ms2/client/ms2/uimasterydialog.cpp:587",
+      "handler_location": "src/ms2/client/ms2/uimasterydialog.cpp:586",
       "va": "0x140eaf840",
       "fields": [
         {
@@ -4791,7 +4787,7 @@
       "handler_candidates": [
         "UIGlobalPortalDialog::SendGlobalPortal"
       ],
-      "handler_location": "src/ms2/client/ms2/uiglobalportaldialog.cpp:233",
+      "handler_location": "src/ms2/client/ms2/uiglobalportaldialog.cpp:234",
       "va": "0x1412c31a0",
       "fields": [
         {
@@ -4917,7 +4913,7 @@
         "UIItemRemakeOptionDialog::FUN_14129ed90",
         "TabContentsPetRemakeOption::vfunc_3"
       ],
-      "handler_location": "src/ms2/client/ms2/tabcontentspetremakeoption.cpp:501",
+      "handler_location": "src/ms2/client/ms2/tabcontentspetremakeoption.cpp:481",
       "va": "0x140b92740",
       "fields": [
         {
@@ -5007,13 +5003,12 @@
       "handler_candidates": [
         "UIItemEnchantTransformDialog::OnSubmitTransform"
       ],
-      "handler_location": "src/ms2/client/ms2/uiitemenchanttransformdialog.cpp:346",
+      "handler_location": "src/ms2/client/ms2/uiitemenchanttransformdialog.cpp:335",
       "va": "0x140c3e820",
       "fields": [],
       "opaque_helpers": [
         "FUN_14025e7b0",
         "FUN_140710590",
-        "FUN_140c02990",
         "FUN_141275260",
         "FUN_1422c1fe0"
       ],
@@ -5036,7 +5031,7 @@
         "StateSummon::vfunc_8",
         "UIPopUpMenu::SendRequestPet"
       ],
-      "handler_location": "src/ms2/client/ms2/tabcontentspetevolution.cpp:908",
+      "handler_location": "src/ms2/client/ms2/tabcontentspetevolution.cpp:893",
       "va": "0x140acaf50",
       "fields": [
         {
@@ -5097,7 +5092,7 @@
         "CPetInventory::SendRequestPetInventoryMode0",
         "CPetInventory::SendRequestPetInventoryMode7"
       ],
-      "handler_location": "src/ms2/client/ms2/petmanager.cpp:545",
+      "handler_location": "src/ms2/client/ms2/petmanager.cpp:543",
       "va": "0x140c88590",
       "fields": [
         {
@@ -5168,7 +5163,7 @@
         "UISkillCompactControlDialog::SendSkillMacroMode1",
         "UISkillCompactControlDialog::OnLoadComplete"
       ],
-      "handler_location": "src/ms2/client/ms2/uiskillcompactcontroldialog.cpp:669",
+      "handler_location": "src/ms2/client/ms2/uiskillcompactcontroldialog.cpp:667",
       "va": "0x140fa1240",
       "fields": [
         {
@@ -5227,7 +5222,7 @@
       "handler_candidates": [
         "UIMessageBox::FUN_1419feae0"
       ],
-      "handler_location": "src/ms2/client/ms2/uimessagebox.cpp:2086",
+      "handler_location": "src/ms2/client/ms2/uimessagebox.cpp:2085",
       "va": "0x1419feae0",
       "fields": [
         {
@@ -5298,7 +5293,7 @@
       "handler_candidates": [
         "MyPC::SendStateChange"
       ],
-      "handler_location": "src/ms2/client/ms2/mypc.cpp:3679",
+      "handler_location": "src/ms2/client/ms2/mypc.cpp:3655",
       "va": "0x14152e170",
       "fields": [
         {
@@ -5373,7 +5368,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnServerEnter"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:2075",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:2067",
       "va": "0x14170dd60",
       "fields": [],
       "opaque_helpers": [
@@ -5453,7 +5448,7 @@
         "UIMicroGameCoupleDance::SendPlayArcade",
         "UIArcadeMainDialog::OnLoadComplete"
       ],
-      "handler_location": "src/ms2/client/ms2/uiarcademaindialog.cpp:547",
+      "handler_location": "src/ms2/client/ms2/uiarcademaindialog.cpp:536",
       "va": "0x140ef7b00",
       "fields": [
         {
@@ -5687,7 +5682,7 @@
       "handler_candidates": [
         "UIItemSocketScrollDialog::SendItemSocketScroll"
       ],
-      "handler_location": "src/ms2/client/ms2/uiitemsocketscrolldialog.cpp:520",
+      "handler_location": "src/ms2/client/ms2/uiitemsocketscrolldialog.cpp:519",
       "va": "0x140f670e0",
       "fields": [
         {
@@ -5715,7 +5710,7 @@
       "handler_candidates": [
         "UIItemRePackingScrollDialog::vfunc_28"
       ],
-      "handler_location": "src/ms2/client/ms2/uiitemrepackingscrolldialog.cpp:259",
+      "handler_location": "src/ms2/client/ms2/uiitemrepackingscrolldialog.cpp:258",
       "va": "0x140f61b60",
       "fields": [
         {
@@ -5868,7 +5863,7 @@
         "FUN_140dffeb0",
         "FUN_140dffeb0"
       ],
-      "handler_location": "src/ms2/unnamed/unit_140dfef30_ugcoxevent.cpp:382",
+      "handler_location": "src/ms2/unnamed/unit_140dfef30_ugcoxevent.cpp:381",
       "va": "0x140dffeb0",
       "fields": [
         {
@@ -5955,7 +5950,7 @@
         "UIMasteryDialog::vfunc_28",
         "UIMasteryDialog::OnCastingFinished"
       ],
-      "handler_location": "src/ms2/client/ms2/uimasterydialog.cpp:480",
+      "handler_location": "src/ms2/client/ms2/uimasterydialog.cpp:479",
       "va": "0x140eaf090",
       "fields": [
         {
@@ -6111,7 +6106,7 @@
         "UIBingoEventDialog::SendEventRewardMode23",
         "UICommunityDialog::vfunc_28"
       ],
-      "handler_location": "src/ms2/client/ms2/uitimeruneventdialog.cpp:169",
+      "handler_location": "src/ms2/client/ms2/uitimeruneventdialog.cpp:158",
       "va": "0x140ee2b30",
       "fields": [
         {
@@ -6162,7 +6157,7 @@
       "handler_candidates": [
         "UIInventoryDialog::FUN_14199b4e0"
       ],
-      "handler_location": "src/ms2/client/ms2/uiinventorydialog.cpp:1413",
+      "handler_location": "src/ms2/client/ms2/uiinventorydialog.cpp:1394",
       "va": "0x14199b4e0",
       "fields": [
         {
@@ -6233,7 +6228,7 @@
       "handler_candidates": [
         "UIItemCreateDialog::FUN_1419b54a0"
       ],
-      "handler_location": "src/ms2/client/ms2/uiitemcreatedialog.cpp:501",
+      "handler_location": "src/ms2/client/ms2/uiitemcreatedialog.cpp:496",
       "va": "0x1419b54a0",
       "fields": [],
       "opaque_helpers": [
@@ -6375,7 +6370,7 @@
         "UIItemTreasureMapDialog::SendTreasureMapMode2",
         "UIItemTreasureMapDialog::FUN_140c55d20"
       ],
-      "handler_location": "src/ms2/client/ms2/uiitemtreasuremapdialog.cpp:232",
+      "handler_location": "src/ms2/client/ms2/uiitemtreasuremapdialog.cpp:220",
       "va": "0x140c55ba0",
       "fields": [
         {
@@ -6412,7 +6407,7 @@
       "handler_candidates": [
         "UIItemExtractionScrollDialog::SendItemExtractionScroll"
       ],
-      "handler_location": "src/ms2/client/ms2/uiitemextractionscrolldialog.cpp:285",
+      "handler_location": "src/ms2/client/ms2/uiitemextractionscrolldialog.cpp:278",
       "va": "0x140e4a4b0",
       "fields": [
         {
@@ -6448,7 +6443,7 @@
         "UIInviteMentoringDialog::vfunc_28",
         "UIInviteMentoringDialog::FUN_140c2f860"
       ],
-      "handler_location": "src/ms2/client/ms2/uigamemenudialog.cpp:2051",
+      "handler_location": "src/ms2/client/ms2/uigamemenudialog.cpp:2050",
       "va": "0x14193c930",
       "fields": [
         {
@@ -6529,7 +6524,7 @@
         "CNetworkService::FUN_14153e280",
         "CNetworkService::FUN_14153e280"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:1098",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:1096",
       "va": "0x14153e280",
       "fields": [
         {
@@ -6672,7 +6667,7 @@
         "CoupleEffectSystem::FUN_140b0f260",
         "CoupleEffectSystem::FUN_140b0f3a0"
       ],
-      "handler_location": "src/ms2/unnamed/unit_140b0e5f0_coupleeffectsystem.cpp:138",
+      "handler_location": "src/ms2/unnamed/unit_140b0e5f0_coupleeffectsystem.cpp:139",
       "va": "0x140b0ead0",
       "fields": [
         {
@@ -6690,7 +6685,6 @@
         "COutPacket::WriteInt64",
         "COutPacket::WriteUInt8",
         "FUN_140710590",
-        "FUN_1409613d0",
         "FUN_140b0ecd0"
       ],
       "layout_status": "partial"
@@ -6708,7 +6702,7 @@
       "handler_candidates": [
         "WorldService::SendSyncWorld"
       ],
-      "handler_location": "src/ms2/client/ms2/worldservice_1.cpp:753",
+      "handler_location": "src/ms2/client/ms2/worldservice_1.cpp:760",
       "va": "0x141bca110",
       "fields": [],
       "opaque_helpers": [
@@ -6761,7 +6755,7 @@
         "UISelectSuperWorldChatDialog::FUN_140e8c8e0",
         "CUserCommandCli::SendSuperWorldChat"
       ],
-      "handler_location": "src/ms2/client/ms2/uisidepopuptalk_2.cpp:138",
+      "handler_location": "src/ms2/client/ms2/uisidepopuptalk_2.cpp:140",
       "va": "0x140e8c790",
       "fields": [
         {
@@ -7117,7 +7111,7 @@
         "UILapenshardUpgradeTab::SendLapenshardMode4",
         "UILapenshardUpgradeTab::SendLapenshardMode3"
       ],
-      "handler_location": "src/ms2/guess/uilapenshardsystemdialog.cpp:1713",
+      "handler_location": "src/ms2/guess/uilapenshardsystemdialog.cpp:1711",
       "va": "0x140c68500",
       "fields": [
         {
@@ -7200,7 +7194,7 @@
         "UIWorldChampionRewardDialog::SendWorldChampionMode8",
         "UIWorldChampionRewardDialog::SendWorldChampionMode9"
       ],
-      "handler_location": "src/ms2/client/ms2/uiworldchampionrewarddialog.cpp:281",
+      "handler_location": "src/ms2/client/ms2/uiworldchampionrewarddialog.cpp:277",
       "va": "0x140feb5b0",
       "fields": [
         {
@@ -7228,7 +7222,7 @@
       "handler_candidates": [
         "CNetworkService::SendServerEnter"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:596",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:594",
       "va": "0x141539260",
       "fields": [
         {
@@ -7255,7 +7249,7 @@
       "handler_candidates": [
         "UIMinimapDialog::SendMinimapPing"
       ],
-      "handler_location": "src/ms2/client/ms2/uiminimapentity.cpp:2544",
+      "handler_location": "src/ms2/client/ms2/uiminimapentity.cpp:2545",
       "va": "0x141a45020",
       "fields": [],
       "opaque_helpers": [
@@ -7331,7 +7325,7 @@
       "handler_candidates": [
         "CNetworkService::OnSystemInfoRequest"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:1221",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:1219",
       "va": "0x14153fa20",
       "fields": [],
       "opaque_helpers": [
@@ -7466,7 +7460,7 @@
         "WeddingManager::OnActingAnswer",
         "UIWeddingGuestPageStranger::vfunc_4"
       ],
-      "handler_location": "src/ms2/client/ms2/weddingmanager.cpp:736",
+      "handler_location": "src/ms2/client/ms2/weddingmanager.cpp:735",
       "va": "0x141b89bd0",
       "fields": [
         {
@@ -7540,7 +7534,7 @@
         "UIUnlimitedEnchantDialog::SendLimitBreakMode0",
         "UIUnlimitedEnchantDialog::SendLimitBreakMode1"
       ],
-      "handler_location": "src/ms2/client/ms2/uiunlimitedenchantdialog.cpp:365",
+      "handler_location": "src/ms2/client/ms2/uiunlimitedenchantdialog.cpp:363",
       "va": "0x140fb7450",
       "fields": [
         {
@@ -7655,7 +7649,7 @@
       "handler_candidates": [
         "CNetworkService::FUN_14153ad10"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:837",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:835",
       "va": "0x14153ad10",
       "fields": [],
       "opaque_helpers": [
@@ -7684,7 +7678,7 @@
       "handler_candidates": [
         "CNetworkService::FUN_14153af70"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:856",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:854",
       "va": "0x14153af70",
       "fields": [],
       "opaque_helpers": [
@@ -7707,7 +7701,7 @@
       "handler_candidates": [
         "CNetworkService::FUN_14153af40"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:854",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:852",
       "va": "0x14153af40",
       "fields": [],
       "opaque_helpers": [
@@ -7728,7 +7722,7 @@
       "handler_candidates": [
         "CNetworkService::FUN_14153b010"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:861",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:859",
       "va": "0x14153b010",
       "fields": [],
       "opaque_helpers": [
@@ -7753,7 +7747,7 @@
       "handler_candidates": [
         "CNetworkService::FUN_14153b1c0"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:873",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:871",
       "va": "0x14153b1c0",
       "fields": [],
       "opaque_helpers": [
@@ -7774,7 +7768,7 @@
       "handler_candidates": [
         "CNetworkService::OnPingRequest"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:878",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:876",
       "va": "0x14153b220",
       "fields": [
         {
@@ -7801,7 +7795,7 @@
       "handler_candidates": [
         "CNetworkService::FUN_14153b2d0"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:884",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:882",
       "va": "0x14153b2d0",
       "fields": [
         {
@@ -7826,7 +7820,7 @@
       "handler_candidates": [
         "CNetworkService::OnRetransmitRequest"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:886",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:884",
       "va": "0x14153b310",
       "fields": [
         {
@@ -7856,7 +7850,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnRequestLogin"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:2061",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:2053",
       "va": "0x14170dc90",
       "fields": [],
       "opaque_helpers": [
@@ -7879,15 +7873,15 @@
       "handler_candidates": [
         "CNetworkService::OnLoginResult"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:993",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:991",
       "va": "0x14153c670",
       "fields": [],
       "opaque_helpers": [
         "CMsTime::SetTimeZone",
         "CUserMail::FUN_1408e57f0",
         "FUN_140166410",
-        "FUN_140534fc0",
         "FUN_1407a4740",
+        "FUN_140a30b80",
         "FUN_140cc1fb0",
         "FUN_140d73aa0",
         "FUN_140d73bc0",
@@ -7931,7 +7925,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnCharacterList"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6515",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6507",
       "va": "0x141731b20",
       "fields": [
         {
@@ -7965,7 +7959,7 @@
       "handler_candidates": [
         "CNetworkService::FUN_14153b440"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:899",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:897",
       "va": "0x14153b440",
       "fields": [
         {
@@ -7994,7 +7988,7 @@
       "handler_candidates": [
         "CNetworkService::FUN_14153b570"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:910",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:908",
       "va": "0x14153b570",
       "fields": [],
       "opaque_helpers": [
@@ -8022,7 +8016,7 @@
       "handler_candidates": [
         "CNetworkService::FUN_14153bc00"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:930",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:928",
       "va": "0x14153bc00",
       "fields": [
         {
@@ -8073,7 +8067,7 @@
       "handler_candidates": [
         "CNetworkService::FUN_14153be30"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:944",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:942",
       "va": "0x14153be30",
       "fields": [
         {
@@ -8134,7 +8128,7 @@
       "handler_candidates": [
         "CNetworkService::OnTimeSyncResponse"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:758",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:756",
       "va": "0x14153a380",
       "fields": [
         {
@@ -8218,7 +8212,7 @@
       "handler_candidates": [
         "CNetworkService::OnHeartbeatRequest"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:751",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:749",
       "va": "0x14153a2e0",
       "fields": [
         {
@@ -8246,7 +8240,7 @@
       "handler_candidates": [
         "CNetworkService::FUN_14153a780"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:794",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:792",
       "va": "0x14153a780",
       "fields": [],
       "opaque_helpers": [
@@ -8269,7 +8263,7 @@
       "handler_candidates": [
         "CNetworkService::FUN_14153a820"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:801",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:799",
       "va": "0x14153a820",
       "fields": [
         {
@@ -8297,7 +8291,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnServerEnter"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:2075",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:2067",
       "va": "0x14170dd60",
       "fields": [
         {
@@ -8467,7 +8461,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_14170f930"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:2342",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:2334",
       "va": "0x14170f930",
       "fields": [
         {
@@ -8512,7 +8506,7 @@
         "FUN_1409331e0",
         "FUN_140d73aa0",
         "FUN_141adc400",
-        "Unk_AkoCutscene::GetInstance",
+        "FUN_141b21390",
         "WorldService::GetInstance"
       ],
       "layout_status": "partial"
@@ -8530,7 +8524,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnAddUser"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:11106",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:11095",
       "va": "0x14170fda0",
       "fields": [
         {
@@ -8799,7 +8793,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnFieldRemoveUser"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:2394",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:2386",
       "va": "0x141711dc0",
       "fields": [
         {
@@ -8830,7 +8824,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnFieldEntrance"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:2373",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:2365",
       "va": "0x14170fc70",
       "fields": [
         {
@@ -8869,7 +8863,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnRoomDungeon"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4537",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4530",
       "va": "0x141737360",
       "fields": [],
       "opaque_helpers": [
@@ -8912,7 +8906,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnUserSync"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:2468",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:2460",
       "va": "0x141712690",
       "fields": [
         {
@@ -8943,7 +8937,7 @@
         "UIMeratMarketDialog::OnClickSaleCommand",
         "FUN_141276f80"
       ],
-      "handler_location": "src/ms2/client/ms2/uidebugpacketdialog.cpp:257",
+      "handler_location": "src/ms2/client/ms2/uidebugpacketdialog.cpp:251",
       "va": "0x141291240",
       "fields": [],
       "opaque_helpers": [
@@ -8982,7 +8976,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_141712a90"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:2540",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:2532",
       "va": "0x141712a90",
       "fields": [
         {
@@ -9072,7 +9066,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnItemPutOnOrOff"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:2582",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:2574",
       "va": "0x141712fb0",
       "fields": [
         {
@@ -9134,7 +9128,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnItemInventory"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:2813",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:2805",
       "va": "0x141713fb0",
       "fields": [
         {
@@ -9333,7 +9327,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_141715bd0"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:2743",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:2735",
       "va": "0x141715bd0",
       "fields": [
         {
@@ -9416,7 +9410,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnFurnishingInventory"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:9383",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:9372",
       "va": "0x141716200",
       "fields": [
         {
@@ -9482,7 +9476,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnItemPutOn"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3087",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3079",
       "va": "0x141716680",
       "fields": [],
       "opaque_helpers": [
@@ -9517,7 +9511,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnItemPutOff"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3151",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3143",
       "va": "0x141716b60",
       "fields": [
         {
@@ -9553,7 +9547,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_141716d10"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3174",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3166",
       "va": "0x141716d10",
       "fields": [
         {
@@ -9606,7 +9600,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnItemSkinPutOff"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3203",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3195",
       "va": "0x141717000",
       "fields": [
         {
@@ -9642,7 +9636,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_141717560"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3270",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3262",
       "va": "0x141717560",
       "fields": [],
       "opaque_helpers": [],
@@ -9661,7 +9655,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnItemUpdate"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3221",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3213",
       "va": "0x141717140",
       "fields": [
         {
@@ -9697,7 +9691,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnFieldAddItem"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:9585",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:9574",
       "va": "0x141711e70",
       "fields": [
         {
@@ -9775,7 +9769,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnFieldRemoveItem"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:2409",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:2401",
       "va": "0x141712340",
       "fields": [
         {
@@ -9804,7 +9798,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnFieldPickupItem"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:2427",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:2419",
       "va": "0x141712420",
       "fields": [
         {
@@ -9862,7 +9856,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnStat"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:9433",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:9422",
       "va": "0x1417176b0",
       "fields": [
         {
@@ -9901,7 +9895,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnUserBattle"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3276",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3268",
       "va": "0x141717580",
       "fields": [
         {
@@ -9935,7 +9929,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnUserSkinColor"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3246",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3238",
       "va": "0x141717340",
       "fields": [
         {
@@ -10004,7 +9998,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnAdventurerBar"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4088",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4081",
       "va": "0x14171a6c0",
       "fields": [
         {
@@ -10032,7 +10026,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnRevivalConfirm"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7362",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7354",
       "va": "0x14171a730",
       "fields": [
         {
@@ -10077,7 +10071,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnRevival"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7393",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7385",
       "va": "0x14171a900",
       "fields": [
         {
@@ -10114,7 +10108,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnRevivalCount"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4098",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4091",
       "va": "0x14171aa90",
       "fields": [
         {
@@ -10142,7 +10136,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnUserState"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:5765",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:5758",
       "va": "0x141721940",
       "fields": [
         {
@@ -10174,7 +10168,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_14171ab00"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4135",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4128",
       "va": "0x14171ab00",
       "fields": [
         {
@@ -10243,7 +10237,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnLevelUp"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:9520",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:9509",
       "va": "0x14171aec0",
       "fields": [
         {
@@ -10294,7 +10288,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnMeso"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7012",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7004",
       "va": "0x14171b630",
       "fields": [
         {
@@ -10330,7 +10324,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnMeret"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7031",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7023",
       "va": "0x14171b750",
       "fields": [
         {
@@ -10383,7 +10377,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnCurrencyToken"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7100",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7092",
       "va": "0x14171bd90",
       "fields": [
         {
@@ -10434,7 +10428,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnSkillUse"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3304",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3296",
       "va": "0x141717b40",
       "fields": [
         {
@@ -10508,7 +10502,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnSkillDamage"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:5446",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:5439",
       "va": "0x14171c0b0",
       "fields": [
         {
@@ -10542,7 +10536,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_141718150"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3368",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3360",
       "va": "0x141718150",
       "fields": [
         {
@@ -10609,7 +10603,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnSkillCancel"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3416",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3408",
       "va": "0x141718680",
       "fields": [
         {
@@ -10642,7 +10636,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnSkillUseFailed"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3432",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3424",
       "va": "0x1417187b0",
       "fields": [
         {
@@ -10701,7 +10695,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnStateSkill"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3483",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3475",
       "va": "0x141718b80",
       "fields": [
         {
@@ -10749,7 +10743,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnSkillCooldown"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7862",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7854",
       "va": "0x14172f030",
       "fields": [
         {
@@ -10793,7 +10787,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnSkillResetCooldown"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4237",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4230",
       "va": "0x14172f1c0",
       "fields": [],
       "opaque_helpers": [
@@ -10815,7 +10809,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_14172f210"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4247",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4240",
       "va": "0x14172f210",
       "fields": [
         {
@@ -10874,7 +10868,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnAttributePoint"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4276",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4269",
       "va": "0x14172f480",
       "fields": [],
       "opaque_helpers": [
@@ -10913,7 +10907,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnBuff"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7597",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7589",
       "va": "0x141720480",
       "fields": [
         {
@@ -10948,7 +10942,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnFieldPortal"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7233",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7225",
       "va": "0x14171ee80",
       "fields": [
         {
@@ -11075,7 +11069,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnJob"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7455",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7447",
       "va": "0x14171f8a0",
       "fields": [
         {
@@ -11153,11 +11147,11 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_141719a30"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3652",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3645",
       "va": "0x141719a30",
       "fields": [],
       "opaque_helpers": [
-        "Unk_AkoCutscene::GetInstance"
+        "FUN_141b1ddd0"
       ],
       "layout_status": "partial"
     },
@@ -11174,7 +11168,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnRegionSkill"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7724",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7716",
       "va": "0x141720e50",
       "fields": [
         {
@@ -11242,7 +11236,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_1417212a0"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3666",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3659",
       "va": "0x1417212a0",
       "fields": [],
       "opaque_helpers": [
@@ -11263,7 +11257,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_141721270"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3659",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3652",
       "va": "0x141721270",
       "fields": [],
       "opaque_helpers": [
@@ -11284,7 +11278,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_1417212d0"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3673",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3666",
       "va": "0x1417212d0",
       "fields": [
         {
@@ -11366,7 +11360,7 @@
         "UIShopDialog::FillNewProducts",
         "UIShopDialog::ResetList"
       ],
-      "handler_location": "src/ms2/client/ms2/itemugcmesh.cpp:1083",
+      "handler_location": "src/ms2/client/ms2/itemugcmesh.cpp:1084",
       "va": "0x141425fc0",
       "fields": [],
       "opaque_helpers": [
@@ -11392,7 +11386,7 @@
       "handler_candidates": [
         "CQuestManager::OnQuest"
       ],
-      "handler_location": "src/ms2/client/ms2/questmanager_2.cpp:928",
+      "handler_location": "src/ms2/client/ms2/questmanager_2.cpp:941",
       "va": "0x1416cbd90",
       "fields": [
         {
@@ -11633,8 +11627,8 @@
         "FUN_1416d37c0",
         "FUN_1416d38a0",
         "FUN_141abf6e0",
+        "FUN_141b217b0",
         "FUN_141b5be10",
-        "Unk_AkoCutscene::GetInstance",
         "WorldService::GetInstance"
       ],
       "layout_status": "partial"
@@ -11686,7 +11680,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_141721cd0"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:11509",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:11494",
       "va": "0x141721cd0",
       "fields": [
         {
@@ -11819,7 +11813,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnFieldAddNpc"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3539",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3532",
       "va": "0x141718cf0",
       "fields": [
         {
@@ -11927,7 +11921,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_1417195f0"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3593",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3586",
       "va": "0x1417195f0",
       "fields": [
         {
@@ -11938,7 +11932,6 @@
       ],
       "opaque_helpers": [
         "FUN_140939a10",
-        "FUN_141093270",
         "FUN_1410932c0",
         "FUN_141bbbcf0",
         "FUN_141bd1320",
@@ -11959,7 +11952,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnFieldDeadNpc"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3610",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3603",
       "va": "0x1417197c0",
       "fields": [
         {
@@ -11986,7 +11979,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnNpcControl"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3621",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3614",
       "va": "0x141719840",
       "fields": [
         {
@@ -12028,7 +12021,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnInteractNpc"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3640",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3633",
       "va": "0x141719990",
       "fields": [
         {
@@ -12061,7 +12054,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnFieldAddPet"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:9691",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:9680",
       "va": "0x141719a60",
       "fields": [
         {
@@ -12123,7 +12116,6 @@
       "opaque_helpers": [
         "FUN_14028d470",
         "FUN_140535320",
-        "FUN_140a33240",
         "FUN_140b10210",
         "FUN_140b10320",
         "FUN_140b10c80",
@@ -12137,6 +12129,7 @@
         "FUN_14174a580",
         "FUN_141bbb1e0",
         "FUN_141bd0cc0",
+        "NiMatrix3::NiMatrix3",
         "NiTransform::NiTransform",
         "WorldService::GetInstance",
         "efd::MemHint"
@@ -12156,7 +12149,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_14171a2e0"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:9623",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:9612",
       "va": "0x14171a2e0",
       "fields": [
         {
@@ -12166,13 +12159,12 @@
         }
       ],
       "opaque_helpers": [
-        "FUN_140a33240",
         "FUN_140b10320",
-        "FUN_141093270",
         "FUN_1410932c0",
         "FUN_1411a5110",
         "FUN_141bbbcf0",
         "FUN_141bd13a0",
+        "NiMatrix3::NiMatrix3",
         "NiTransform::NiTransform",
         "WorldService::GetInstance"
       ],
@@ -12191,7 +12183,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnSyncPetTamingPoint"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4074",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4067",
       "va": "0x14171a5f0",
       "fields": [
         {
@@ -12230,7 +12222,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnTombstone"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:9653",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:9642",
       "va": "0x1417215a0",
       "fields": [
         {
@@ -12260,11 +12252,11 @@
         }
       ],
       "opaque_helpers": [
-        "FUN_140a33240",
         "FUN_140b10320",
         "FUN_1411a5110",
         "FUN_14165d300",
         "FUN_141676a10",
+        "NiMatrix3::NiMatrix3",
         "NiTransform::NiTransform",
         "WorldService::GetInstance"
       ],
@@ -12321,7 +12313,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnUserMoveByPortal"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:5781",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:5774",
       "va": "0x141721a30",
       "fields": [
         {
@@ -12358,7 +12350,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnMassiveEvent"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3864",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3857",
       "va": "0x141722f70",
       "fields": [],
       "opaque_helpers": [
@@ -12380,7 +12372,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnBuddy"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3705",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3698",
       "va": "0x141721c50",
       "fields": [],
       "opaque_helpers": [
@@ -12401,7 +12393,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnAdminBlock"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3713",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3706",
       "va": "0x141721c90",
       "fields": [],
       "opaque_helpers": [
@@ -12422,7 +12414,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnInteractObject"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6224",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6216",
       "va": "0x14172d0f0",
       "fields": [
         {
@@ -12622,7 +12614,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnStateConsumeEp"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:5805",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:5798",
       "va": "0x141722fb0",
       "fields": [
         {
@@ -12652,7 +12644,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnStateFallDamage"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:5821",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:5814",
       "va": "0x141723050",
       "fields": [
         {
@@ -12691,7 +12683,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnCinematic"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3873",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3866",
       "va": "0x141723260",
       "fields": [],
       "opaque_helpers": [
@@ -12712,7 +12704,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnAdmin"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:5852",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:5845",
       "va": "0x1417232a0",
       "fields": [
         {
@@ -12744,7 +12736,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnSetCraftMode"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7833",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7825",
       "va": "0x141723410",
       "fields": [
         {
@@ -12782,7 +12774,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnResponseCube"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:9885",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:9874",
       "va": null,
       "fields": [
         {
@@ -13638,7 +13630,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnLoadCubes"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:10866",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:10855",
       "va": "0x141728110",
       "fields": [
         {
@@ -13801,7 +13793,7 @@
       "handler_candidates": [
         "CUgcManager::OnUgc"
       ],
-      "handler_location": "src/ms2/client/ms2/ugcmanager_4.cpp:2713",
+      "handler_location": "src/ms2/client/ms2/ugcmanager_4.cpp:2712",
       "va": "0x1418897f0",
       "fields": [
         {
@@ -13851,7 +13843,7 @@
       "handler_candidates": [
         "CMeratMarketMan::OnMeretMarket"
       ],
-      "handler_location": "src/ms2/client/ms2/meratmarketman.cpp:349",
+      "handler_location": "src/ms2/client/ms2/meratmarketman.cpp:338",
       "va": "0x140d53fb0",
       "fields": [
         {
@@ -13880,7 +13872,7 @@
       "handler_candidates": [
         "CNetworkService::OnGvg"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:813",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:811",
       "va": "0x14153a8f0",
       "fields": [
         {
@@ -13939,7 +13931,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_14172c170"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:12269",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:12254",
       "va": "0x14172c170",
       "fields": [
         {
@@ -14059,7 +14051,7 @@
       "handler_candidates": [
         "CKeyTable::OnKeyTable"
       ],
-      "handler_location": "src/ms2/client/ms2/keytable.cpp:284",
+      "handler_location": "src/ms2/client/ms2/keytable.cpp:285",
       "va": "0x141428bb0",
       "fields": [
         {
@@ -14198,7 +14190,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnFollowNpc"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:5868",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:5861",
       "va": "0x141723330",
       "fields": [
         {
@@ -14225,7 +14217,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_141728c20"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:9222",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:9214",
       "va": "0x141728c20",
       "fields": [
         {
@@ -14263,7 +14255,7 @@
       "handler_candidates": [
         "CNetworkService::FUN_14153c0c0"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:959",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:957",
       "va": "0x14153c0c0",
       "fields": [
         {
@@ -14323,7 +14315,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnLiftable"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:11954",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:11939",
       "va": "0x141729250",
       "fields": [
         {
@@ -14412,7 +14404,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnItemFusion"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:5912",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:5905",
       "va": "0x141729ce0",
       "fields": [
         {
@@ -14481,7 +14473,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_14172a1c0"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:5987",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:5980",
       "va": "0x14172a1c0",
       "fields": [
         {
@@ -14570,7 +14562,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnHideVibrate"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6024",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6017",
       "va": "0x14172a7b0",
       "fields": [
         {
@@ -14597,7 +14589,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnShowVibrate"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6032",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6025",
       "va": "0x14172a850",
       "fields": [
         {
@@ -14624,7 +14616,7 @@
       "handler_candidates": [
         "UIPopUpMenu::SendCharacterInfo"
       ],
-      "handler_location": "src/ms2/client/ms2/uipartydialog.cpp:3136",
+      "handler_location": "src/ms2/client/ms2/uipartydialog.cpp:3134",
       "va": "0x141a84df0",
       "fields": [],
       "opaque_helpers": [
@@ -14647,7 +14639,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnResponseRide"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:12039",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:12024",
       "va": "0x14172a8f0",
       "fields": [
         {
@@ -14750,7 +14742,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnRideSync"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:2479",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:2471",
       "va": "0x141712710",
       "fields": [
         {
@@ -14779,7 +14771,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_14172b350"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:12142",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:12127",
       "va": "0x14172b350",
       "fields": [
         {
@@ -14920,13 +14912,12 @@
         "UIRouletteDialog::vfunc_28",
         "UITalkManager::FUN_141b1eb90"
       ],
-      "handler_location": "src/ms2/client/ms2/cinematiccomponent.cpp:1217",
+      "handler_location": "src/ms2/client/ms2/cinematiccomponent.cpp:1211",
       "va": "0x141081620",
       "fields": [],
       "opaque_helpers": [
         "FUN_140710590",
-        "FUN_141adc9e0",
-        "Unk_AkoCutscene::GetInstance"
+        "FUN_141adc9e0"
       ],
       "layout_status": "partial"
     },
@@ -14943,7 +14934,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnLoadUgcMap"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:2179",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:2171",
       "va": null,
       "fields": [
         {
@@ -15102,7 +15093,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_14172f500"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:11348",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:11333",
       "va": "0x14172f500",
       "fields": [
         {
@@ -15307,7 +15298,6 @@
         }
       ],
       "opaque_helpers": [
-        "FUN_140267e70",
         "FUN_1406d6e90",
         "FUN_140c607b0",
         "FUN_1416c2990",
@@ -15328,7 +15318,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_141730920"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:11015",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:11004",
       "va": "0x141730920",
       "fields": [
         {
@@ -15406,7 +15396,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_141731470"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7908",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7900",
       "va": "0x141731470",
       "fields": [],
       "opaque_helpers": [
@@ -15432,7 +15422,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnFindFields"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6503",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6495",
       "va": "0x141731610",
       "fields": [],
       "opaque_helpers": [],
@@ -15451,7 +15441,7 @@
       "handler_candidates": [
         "CTradeManagerEx::OnTrade"
       ],
-      "handler_location": "src/ms2/client/ms2/trademanagerex_1.cpp:337",
+      "handler_location": "src/ms2/client/ms2/trademanagerex_1.cpp:336",
       "va": "0x14185bd20",
       "fields": [
         {
@@ -15490,7 +15480,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnInvincibleEffect"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4286",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4279",
       "va": "0x1417316d0",
       "fields": [],
       "opaque_helpers": [
@@ -15546,7 +15536,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_141731730"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4295",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4288",
       "va": "0x141731730",
       "fields": [
         {
@@ -15647,7 +15637,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_141731160"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3882",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3875",
       "va": "0x141731160",
       "fields": [],
       "opaque_helpers": [
@@ -15668,7 +15658,7 @@
       "handler_candidates": [
         "CGuildManager::FUN_1413b6370"
       ],
-      "handler_location": "src/ms2/client/ms2/guildmanager.cpp:299",
+      "handler_location": "src/ms2/client/ms2/guildmanager.cpp:301",
       "va": "0x1413b6370",
       "fields": [
         {
@@ -15767,7 +15757,7 @@
         "CGroupChatManager::SendGroupChatMode4",
         "CGroupChatManager::SendGroupChatMode10"
       ],
-      "handler_location": "src/ms2/client/ms2/groupchatmanager.cpp:487",
+      "handler_location": "src/ms2/client/ms2/groupchatmanager.cpp:485",
       "va": "0x14137e8a0",
       "fields": [],
       "opaque_helpers": [
@@ -15789,7 +15779,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_141731c10"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4739",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4732",
       "va": "0x141731c10",
       "fields": [
         {
@@ -16075,7 +16065,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnAppendClientLog"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6824",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6816",
       "va": "0x14173def0",
       "fields": [
         {
@@ -16152,7 +16142,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_141731190"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7884",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7876",
       "va": "0x141731190",
       "fields": [
         {
@@ -16189,7 +16179,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnPlayNpcSound"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7308",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7300",
       "va": "0x141731350",
       "fields": [
         {
@@ -16217,7 +16207,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_141731ac0"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3721",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3714",
       "va": "0x141731ac0",
       "fields": [],
       "opaque_helpers": [
@@ -16238,7 +16228,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnItemEnchant"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6107",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6099",
       "va": "0x141732b20",
       "fields": [
         {
@@ -16394,7 +16384,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnWebOpen"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3749",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3742",
       "va": "0x141733140",
       "fields": [
         {
@@ -16404,7 +16394,6 @@
         }
       ],
       "opaque_helpers": [
-        "FUN_14015eb90",
         "FUN_140166410",
         "FUN_140c43790",
         "FUN_140e2e030",
@@ -16427,7 +16416,7 @@
       "handler_candidates": [
         "UITalkManager::FUN_141b1eb90"
       ],
-      "handler_location": "src/ms2/client/ms2/uitalkcinematic.cpp:1126",
+      "handler_location": "src/ms2/client/ms2/uitalkcinematic.cpp:1121",
       "va": "0x141b1eb90",
       "fields": [],
       "opaque_helpers": [
@@ -16467,7 +16456,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_141732ac0"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3735",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3728",
       "va": "0x141732ac0",
       "fields": [],
       "opaque_helpers": [],
@@ -16486,7 +16475,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_141732af0"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3742",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3735",
       "va": "0x141732af0",
       "fields": [],
       "opaque_helpers": [],
@@ -16505,7 +16494,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_141733440"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3795",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3788",
       "va": "0x141733440",
       "fields": [
         {
@@ -16568,7 +16557,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnSystemShop"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7934",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7926",
       "va": "0x141733660",
       "fields": [
         {
@@ -16600,7 +16589,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnAutoRevive"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4338",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4331",
       "va": "0x1417337c0",
       "fields": [
         {
@@ -16628,7 +16617,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnPlayerKillNotice"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4350",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4343",
       "va": "0x141733850",
       "fields": [
         {
@@ -16674,7 +16663,7 @@
         "UIAttendGiftDialog::OnAttendanceMsgBox",
         "UICashAttendDialog::OnAttendMsgBox"
       ],
-      "handler_location": "src/ms2/client/ms2/uiattendgiftdialog.cpp:383",
+      "handler_location": "src/ms2/client/ms2/uiattendgiftdialog.cpp:375",
       "va": "0x14102f080",
       "fields": [],
       "opaque_helpers": [
@@ -16721,7 +16710,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnDeadUser"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6539",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6531",
       "va": "0x141736880",
       "fields": [
         {
@@ -16755,7 +16744,7 @@
       "handler_candidates": [
         "CNetworkService::FUN_14153c4b0"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:979",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:977",
       "va": "0x14153c4b0",
       "fields": [
         {
@@ -16799,7 +16788,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_141736940"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4418",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4411",
       "va": "0x141736940",
       "fields": [
         {
@@ -16966,7 +16955,7 @@
         "CManufactureManager::SendRequest7",
         "CManufactureManager::SendRequest8"
       ],
-      "handler_location": "src/ms2/client/ms2/manufacturemanager.cpp:299",
+      "handler_location": "src/ms2/client/ms2/manufacturemanager.cpp:292",
       "va": "0x140d509b0",
       "fields": [],
       "opaque_helpers": [
@@ -16996,7 +16985,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_1417373d0"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4587",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4580",
       "va": "0x1417373d0",
       "fields": [
         {
@@ -17080,7 +17069,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_141739910"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:8609",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:8601",
       "va": "0x141739910",
       "fields": [
         {
@@ -17120,7 +17109,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnItemBox"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:8413",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:8405",
       "va": "0x141739e40",
       "fields": [
         {
@@ -17183,7 +17172,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnMyInfo"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4201",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4194",
       "va": "0x14171b380",
       "fields": [
         {
@@ -17246,7 +17235,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_141733b30"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:9765",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:9754",
       "va": "0x141733b30",
       "fields": [
         {
@@ -17277,7 +17266,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnNametag"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7320",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7312",
       "va": "0x141733e40",
       "fields": [
         {
@@ -17386,7 +17375,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnSetPcbang"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7958",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7950",
       "va": "0x141733f50",
       "fields": [
         {
@@ -17422,7 +17411,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnPvp"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4992",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4985",
       "va": "0x141732350",
       "fields": [
         {
@@ -17490,7 +17479,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_1417340f0"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7981",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7973",
       "va": "0x1417340f0",
       "fields": [
         {
@@ -17562,7 +17551,7 @@
       "handler_candidates": [
         "CNetworkService::OnCharMaxCount"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:1071",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:1069",
       "va": "0x14153e050",
       "fields": [
         {
@@ -17592,7 +17581,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_1417343c0"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3889",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3882",
       "va": "0x1417343c0",
       "fields": [],
       "opaque_helpers": [
@@ -17613,7 +17602,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnItemDropNotice"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:8029",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:8021",
       "va": "0x1417343f0",
       "fields": [
         {
@@ -17681,7 +17670,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnRecallScroll"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:8044",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:8036",
       "va": "0x141734530",
       "fields": [
         {
@@ -17759,7 +17748,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_141734930"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3896",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3889",
       "va": "0x141734930",
       "fields": [],
       "opaque_helpers": [],
@@ -17778,7 +17767,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnEnchantScroll"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:8087",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:8079",
       "va": "0x141734950",
       "fields": [
         {
@@ -17843,7 +17832,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnGlobalPortal"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4375",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4368",
       "va": "0x141734b20",
       "fields": [],
       "opaque_helpers": [
@@ -17864,7 +17853,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnQuizEvent"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4385",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4378",
       "va": "0x141734b70",
       "fields": [],
       "opaque_helpers": [
@@ -17885,7 +17874,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnPlaySystemSound"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4395",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4388",
       "va": "0x141734bc0",
       "fields": [],
       "opaque_helpers": [
@@ -17906,7 +17895,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_141734c70"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3850",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3843",
       "va": "0x141734c70",
       "fields": [],
       "opaque_helpers": [
@@ -17927,7 +17916,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnDarkStream"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:8126",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:8118",
       "va": "0x141734ca0",
       "fields": [
         {
@@ -17961,7 +17950,7 @@
       "handler_candidates": [
         "CNetworkService::FUN_14153e0d0"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:1077",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:1075",
       "va": "0x14153e0d0",
       "fields": [],
       "opaque_helpers": [
@@ -17983,7 +17972,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_1417353b0"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3857",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3850",
       "va": "0x1417353b0",
       "fields": [],
       "opaque_helpers": [
@@ -18008,7 +17997,7 @@
         "TabContentsPetRemakeOption::SendChangeAttributesMode7",
         "TabContentsPetRemakeOption::FUN_140b95db0"
       ],
-      "handler_location": "src/ms2/client/ms2/tabcontentspetremakeoption.cpp:501",
+      "handler_location": "src/ms2/client/ms2/tabcontentspetremakeoption.cpp:481",
       "va": "0x140b92740",
       "fields": [],
       "opaque_helpers": [
@@ -18076,7 +18065,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_1417353e0"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3901",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3894",
       "va": "0x1417353e0",
       "fields": [],
       "opaque_helpers": [
@@ -18097,7 +18086,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_141735410"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3908",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3901",
       "va": "0x141735410",
       "fields": [],
       "opaque_helpers": [
@@ -18118,7 +18107,7 @@
       "handler_candidates": [
         "CPetManager::OnResponsePet"
       ],
-      "handler_location": "src/ms2/client/ms2/petmanager.cpp:724",
+      "handler_location": "src/ms2/client/ms2/petmanager.cpp:722",
       "va": "0x140c895e0",
       "fields": [
         {
@@ -18150,7 +18139,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnMastery"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3926",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3919",
       "va": "0x141735440",
       "fields": [
         {
@@ -18251,7 +18240,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_1417132b0"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:2623",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:2615",
       "va": "0x1417132b0",
       "fields": [
         {
@@ -18378,7 +18367,7 @@
       "handler_candidates": [
         "CNetworkService::FUN_14153e150"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:1082",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:1080",
       "va": "0x14153e150",
       "fields": [],
       "opaque_helpers": [
@@ -18399,7 +18388,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnSkillMacro"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4681",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4674",
       "va": "0x141737d60",
       "fields": [],
       "opaque_helpers": [
@@ -18438,7 +18427,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_141737db0"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4704",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4697",
       "va": "0x141737db0",
       "fields": [],
       "opaque_helpers": [
@@ -18499,7 +18488,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnGlobalFactor"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4857",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4850",
       "va": "0x1417380c0",
       "fields": [],
       "opaque_helpers": [
@@ -18521,7 +18510,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnSmartPush"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7341",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7333",
       "va": "0x141738120",
       "fields": [
         {
@@ -18570,7 +18559,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnPlayArcade"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:8214",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:8206",
       "va": "0x141734e00",
       "fields": [
         {
@@ -18676,7 +18665,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_141731af0"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3728",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:3721",
       "va": "0x141731af0",
       "fields": [],
       "opaque_helpers": [
@@ -18697,7 +18686,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnHomeBank"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6553",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6545",
       "va": "0x141738290",
       "fields": [
         {
@@ -18729,7 +18718,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnHomeDoctor"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6572",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6564",
       "va": "0x141738380",
       "fields": [
         {
@@ -18759,7 +18748,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnItemSocketSystem"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4827",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4820",
       "va": "0x14173f550",
       "fields": [
         {
@@ -18851,7 +18840,7 @@
       "handler_candidates": [
         "UIItemSocketScrollDialog::SendItemSocketScroll"
       ],
-      "handler_location": "src/ms2/client/ms2/uiitemsocketscrolldialog.cpp:520",
+      "handler_location": "src/ms2/client/ms2/uiitemsocketscrolldialog.cpp:519",
       "va": "0x140f670e0",
       "fields": [],
       "opaque_helpers": [
@@ -19015,7 +19004,7 @@
       "handler_candidates": [
         "CNetworkService::OnBypassKey"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:893",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:891",
       "va": "0x14153b3b0",
       "fields": [
         {
@@ -19047,7 +19036,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnNpcRide"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4877",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4870",
       "va": "0x141738ad0",
       "fields": [
         {
@@ -19075,7 +19064,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_141738430"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:9151",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:9143",
       "va": "0x141738430",
       "fields": [
         {
@@ -19163,7 +19152,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnLocalCamera"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6586",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6578",
       "va": "0x14173a370",
       "fields": [
         {
@@ -19200,7 +19189,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_141738b40"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:8327",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:8319",
       "va": "0x141738b40",
       "fields": [
         {
@@ -19270,7 +19259,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnPremiumClub"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:8432",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:8424",
       "va": "0x141739f90",
       "fields": [
         {
@@ -19440,7 +19429,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnDungeonMatch"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:5190",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:5183",
       "va": "0x14173e4b0",
       "fields": [
         {
@@ -19484,7 +19473,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnOneTimeEffect"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:8459",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:8451",
       "va": "0x14173a420",
       "fields": [
         {
@@ -19522,7 +19511,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_14173a5b0"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4067",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:4060",
       "va": "0x14173a5b0",
       "fields": [],
       "opaque_helpers": [
@@ -19543,7 +19532,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnTimeScale"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:8471",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:8463",
       "va": "0x14173a5e0",
       "fields": [
         {
@@ -19590,7 +19579,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_14173a720"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:8486",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:8478",
       "va": "0x14173a720",
       "fields": [
         {
@@ -19658,7 +19647,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnItemScript"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6835",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6827",
       "va": "0x14173e510",
       "fields": [
         {
@@ -19743,7 +19732,7 @@
         "CSceneStateGame::OnEventReward",
         "CSceneStateMulti::OnEventReward"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:9031",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:9023",
       "va": "0x141735dd0",
       "fields": [
         {
@@ -19818,7 +19807,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnHomeInvite"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6597",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6589",
       "va": "0x14173a990",
       "fields": [
         {
@@ -19846,7 +19835,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_141736240"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:9289",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:9278",
       "va": "0x141736240",
       "fields": [
         {
@@ -19910,7 +19899,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnStateFishingData"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:8516",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:8508",
       "va": "0x14173b080",
       "fields": [
         {
@@ -19947,7 +19936,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnDungeonReviveCount"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:5080",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:5073",
       "va": "0x14173b1d0",
       "fields": [
         {
@@ -19989,7 +19978,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnChangeBackground"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6681",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6673",
       "va": "0x14173b380",
       "fields": [
         {
@@ -20014,7 +20003,7 @@
       "handler_candidates": [
         "CNetworkService::FUN_14153e180"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:1084",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:1082",
       "va": "0x14153e180",
       "fields": [
         {
@@ -20107,7 +20096,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnBindItem"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:8548",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:8540",
       "va": "0x14173b420",
       "fields": [
         {
@@ -20136,13 +20125,12 @@
       "handler_candidates": [
         "UIItemEnchantTransformDialog::OnSubmitTransform"
       ],
-      "handler_location": "src/ms2/client/ms2/uiitemenchanttransformdialog.cpp:346",
+      "handler_location": "src/ms2/client/ms2/uiitemenchanttransformdialog.cpp:335",
       "va": "0x140c3e820",
       "fields": [],
       "opaque_helpers": [
         "FUN_14025e7b0",
         "FUN_140710590",
-        "FUN_140c02990",
         "FUN_141275260",
         "FUN_1422c1fe0"
       ],
@@ -20161,7 +20149,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_14173b5a0"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:5092",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:5085",
       "va": "0x14173b5a0",
       "fields": [
         {
@@ -20281,7 +20269,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnGmCommand"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:5165",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:5158",
       "va": "0x14173c090",
       "fields": [
         {
@@ -20538,7 +20526,7 @@
       "handler_candidates": [
         "CNetworkService::FUN_14153e280"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:1098",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:1096",
       "va": "0x14153e280",
       "fields": [
         {
@@ -20659,7 +20647,7 @@
       "handler_candidates": [
         "CNetworkService::FUN_14153f6c0"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:1189",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:1187",
       "va": "0x14153f6c0",
       "fields": [
         {
@@ -20704,7 +20692,7 @@
       "handler_candidates": [
         "WorldService::SendSyncWorld"
       ],
-      "handler_location": "src/ms2/client/ms2/worldservice_1.cpp:753",
+      "handler_location": "src/ms2/client/ms2/worldservice_1.cpp:760",
       "va": "0x141bca110",
       "fields": [],
       "opaque_helpers": [
@@ -20726,7 +20714,7 @@
       "handler_candidates": [
         "CNetworkService::FUN_14153a8a0"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:808",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:806",
       "va": "0x14153a8a0",
       "fields": [
         {
@@ -20753,7 +20741,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnBirthdayCard"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6689",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6681",
       "va": "0x14173c7a0",
       "fields": [
         {
@@ -20791,7 +20779,7 @@
       "handler_candidates": [
         "CNetworkService::FUN_14153f8c0"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:1206",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:1204",
       "va": "0x14153f8c0",
       "fields": [
         {
@@ -20965,7 +20953,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnReactor"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6705",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6697",
       "va": "0x14173c870",
       "fields": [
         {
@@ -21047,7 +21035,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_14171bad0"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7061",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:7053",
       "va": "0x14171bad0",
       "fields": [
         {
@@ -21085,7 +21073,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_14173ce30"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6779",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6771",
       "va": "0x14173ce30",
       "fields": [
         {
@@ -21159,7 +21147,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnSpectateMushtopia"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:8725",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:8717",
       "va": "0x14173d180",
       "fields": [
         {
@@ -21192,7 +21180,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnLapenshard"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:8749",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:8741",
       "va": "0x14173d2e0",
       "fields": [
         {
@@ -21236,7 +21224,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnPrestige"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:8821",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:8813",
       "va": "0x14173d4d0",
       "fields": [],
       "opaque_helpers": [
@@ -21300,7 +21288,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_14173dfd0"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:9108",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:9100",
       "va": "0x14173dfd0",
       "fields": [
         {
@@ -21339,7 +21327,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_14173ddf0"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:5178",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:5171",
       "va": "0x14173ddf0",
       "fields": [],
       "opaque_helpers": [],
@@ -21358,7 +21346,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnMinimapPing"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6812",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6804",
       "va": "0x14173de10",
       "fields": [
         {
@@ -21436,7 +21424,7 @@
       "handler_candidates": [
         "CNetworkService::OnDynamicBanWords"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:1219",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:1217",
       "va": "0x14153f9d0",
       "fields": [],
       "opaque_helpers": [
@@ -21457,7 +21445,7 @@
       "handler_candidates": [
         "CNetworkService::OnSystemInfoRequest"
       ],
-      "handler_location": "src/ms2/client/ms2/networkservice.cpp:1221",
+      "handler_location": "src/ms2/client/ms2/networkservice.cpp:1219",
       "va": "0x14153fa20",
       "fields": [],
       "opaque_helpers": [
@@ -21478,7 +21466,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnChatStamp"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:5183",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:5176",
       "va": "0x14173e440",
       "fields": [],
       "opaque_helpers": [
@@ -21702,7 +21690,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnHideAndSeek"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:5216",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:5209",
       "va": "0x14173e5b0",
       "fields": [
         {
@@ -21864,7 +21852,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnMessengerBrowserStamp"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6848",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6840",
       "va": "0x14173f0c0",
       "fields": [
         {
@@ -21936,7 +21924,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnLimitBreak"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6865",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6857",
       "va": "0x14173f1a0",
       "fields": [
         {
@@ -21970,7 +21958,7 @@
       "handler_candidates": [
         "CSceneStateGame::FUN_14173f280"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6890",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:6882",
       "va": "0x14173f280",
       "fields": [
         {
@@ -22253,7 +22241,7 @@
       "handler_candidates": [
         "CSceneStateGame::OnHomeBlock"
       ],
-      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:5438",
+      "handler_location": "src/ms2/client/ms2/scenestategame.cpp:5431",
       "va": "0x14173fc00",
       "fields": [],
       "opaque_helpers": [

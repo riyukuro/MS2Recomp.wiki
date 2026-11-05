@@ -6,7 +6,7 @@
 - KMS2 value: 0xb
 - GMS2 value: 0xb
 - Opcode status: by-model
-- Handler: `CNetworkService::SendTimeSyncRequest` (src/ms2/client/ms2/networkservice.cpp:745; VA 0x14153a250)
+- Handler: `CNetworkService::SendTimeSyncRequest` (src/ms2/client/ms2/networkservice.cpp:743; VA 0x14153a250)
 - Layout status: partial
 - Ordered fields: WriteInt32 sequence
 - Opaque/helper calls: CPtred::InterlockedInc, FUN_140710590
@@ -32,7 +32,7 @@
 - KMS2 value: 0xf
 - GMS2 value: 0xf
 - Opcode status: by-model
-- Handler: `CSceneStateGame::vfunc_1` (src/ms2/client/ms2/scenestategame.cpp:1999; VA 0x14170d9f0)
+- Handler: `CSceneStateGame::vfunc_1` (src/ms2/client/ms2/scenestategame.cpp:1991; VA 0x14170d9f0)
 - Layout status: partial
 - Ordered fields: WriteUInt8 0x12, WriteInt32 nParam
 - Opaque/helper calls: COutPacket::WriteInt32, COutPacket::WriteUInt8, FUN_140710590, FUN_141739450, FUN_141889150
@@ -45,7 +45,7 @@
 - KMS2 value: 0x14
 - GMS2 value: 0x14
 - Opcode status: by-model
-- Handler: `UICharacterListDialog::vfunc_79` (src/ms2/client/ms2/uicharacterlistdialog.cpp:600; VA 0x1418ea860)
+- Handler: `UICharacterListDialog::vfunc_79` (src/ms2/client/ms2/uicharacterlistdialog.cpp:585; VA 0x1418ea860)
 - Layout status: partial
 - Ordered fields: —
 - Opaque/helper calls: FUN_14070fe80, FUN_140710590, FUN_1407a4c60, FUN_140d73aa0, FUN_1412761e0, FUN_14129cce0, FUN_1418e9d20, FUN_1418f2620, FUN_1418f2820, UIDialog::vfunc_79
@@ -58,7 +58,7 @@
 - KMS2 value: 0x15
 - GMS2 value: 0x15
 - Opcode status: confirmed
-- Handler: `UIItemCreateDialog::SendRequestItemCreate` (src/ms2/client/ms2/uiitemcreatedialog.cpp:478; VA 0x1419b5370)
+- Handler: `UIItemCreateDialog::SendRequestItemCreate` (src/ms2/client/ms2/uiitemcreatedialog.cpp:473; VA 0x1419b5370)
 - Layout status: partial
 - Ordered fields: —
 - Opaque/helper calls: FUN_140710590
@@ -71,7 +71,7 @@
 - KMS2 value: 0x17
 - GMS2 value: 0x17
 - Opcode status: confirmed
-- Handler: `CNetworkService::SendRequestItemInventoryMode4` (src/ms2/client/ms2/networkservice.cpp:516; VA 0x141538930)
+- Handler: `CNetworkService::SendRequestItemInventoryMode4` (src/ms2/client/ms2/networkservice.cpp:514; VA 0x141538930)
 - Layout status: partial
 - Ordered fields: WriteUInt8 4, WriteInt64 id, WriteInt32 value
 - Opaque/helper calls: FUN_140710590
@@ -97,7 +97,7 @@
 - KMS2 value: 0x19
 - GMS2 value: 0x19
 - Opcode status: confirmed
-- Handler: `Unk_Inventory::FUN_140a61db0` (src/ms2/client/ms2/inventory.cpp:1202; VA 0x140a61db0)
+- Handler: `Unk_Inventory::FUN_140a61db0` (src/ms2/client/ms2/inventory.cpp:1201; VA 0x140a61db0)
 - Layout status: partial
 - Ordered fields: —
 - Opaque/helper calls: FUN_1401fbc40, FUN_140527840, FUN_140710590, FUN_140a5d680, FUN_140a65e30, FUN_140d73bc0, FUN_1411a5110, WorldService::GetInstance
@@ -123,7 +123,7 @@
 - KMS2 value: 0x1c
 - GMS2 value: 0x1c
 - Opcode status: confirmed
-- Handler: `CDropItem::SendRequestItemPickup` (src/ms2/client/ms2/dropitem.cpp:937; VA 0x141190830)
+- Handler: `CDropItem::SendRequestItemPickup` (src/ms2/client/ms2/dropitem.cpp:936; VA 0x141190830)
 - Layout status: partial
 - Ordered fields: WriteBool , Encode4 nPickerId [branch/loop context]
 - Opaque/helper calls: COutPacket::WriteBool, FUN_140710590, FUN_141191030, FUN_141192840, FUN_14123c580
@@ -136,7 +136,7 @@
 - KMS2 value: 0x1d
 - GMS2 value: 0x1d
 - Opcode status: by-model
-- Handler: `MyPC::FUN_1415310e0` (src/ms2/client/ms2/mypc.cpp:4821; VA 0x1415310e0)
+- Handler: `MyPC::FUN_1415310e0` (src/ms2/client/ms2/mypc.cpp:4797; VA 0x1415310e0)
 - Layout status: partial
 - Ordered fields: WriteUInt8 0, WriteInt32 nObjectId
 - Opaque/helper calls: COutPacket::WriteInt32, COutPacket::WriteUInt8, FUN_1401ca400, FUN_14020b9f0, FUN_140710590, FUN_140a6a830, FUN_1411900d0, FUN_14123c580, FUN_1412751b0, FUN_141533880
@@ -149,7 +149,7 @@
 - KMS2 value: 0x24
 - GMS2 value: 0x24
 - Opcode status: confirmed
-- Handler: `UINpcCreateDialog::vfunc_28` (src/ms2/client/ms2/uinpccreatedialog.cpp:179; VA 0x141a6a870)
+- Handler: `UINpcCreateDialog::vfunc_28` (src/ms2/client/ms2/uinpccreatedialog.cpp:178; VA 0x141a6a870)
 - Layout status: partial
 - Ordered fields: WriteInt32 nNpc, WriteInt32 nCount, WriteBool false, WriteInt32 nNpc, WriteInt32 nCount, WriteBool true, WriteFloat fValue, WriteUInt8 2
 - Opaque/helper calls: FUN_1406fb700, FUN_140710590, FUN_1411c0aa0, FUN_1412104c0, FUN_1412751f0, FUN_141276f80, FUN_1416c2270, FUN_141a6be40, FUN_1422b8f40, UIDialog::vfunc_28, Unk_SocketFormat, WorldService::GetInstance
@@ -162,7 +162,7 @@
 - KMS2 value: 0x36
 - GMS2 value: 0x36
 - Opcode status: by-model
-- Handler: `MyPC::FUN_14152feb0` (src/ms2/client/ms2/mypc.cpp:4176; VA 0x14152feb0)
+- Handler: `MyPC::FUN_14152feb0` (src/ms2/client/ms2/mypc.cpp:4152; VA 0x14152feb0)
 - Layout status: partial
 - Ordered fields: Encode1 1 [branch/loop context], Encode1 0 [branch/loop context]
 - Opaque/helper calls: FUN_1401cd040, FUN_140710590, FUN_1408a07b0, FUN_1408b39c0, FUN_1410b50d0, FUN_1410cd440, FUN_1410cdd80, FUN_141527960, FUN_1416764d0
@@ -175,10 +175,10 @@
 - KMS2 value: 0x37
 - GMS2 value: 0x37
 - Opcode status: confirmed
-- Handler: `UIHomeInsideOptionDialog::FUN_140c280d0` (src/ms2/client/ms2/uihomeinsideoptiondialog.cpp:230; VA 0x140c280d0)
+- Handler: `UIHomeInsideOptionDialog::FUN_140c280d0` (src/ms2/client/ms2/uihomeinsideoptiondialog.cpp:232; VA 0x140c280d0)
 - Layout status: partial
 - Ordered fields: WriteUInt8 0x33, WriteUInt8 nSelected, WriteUInt8 0x34, WriteUInt8 nSelected, WriteUInt8 0x36, WriteUInt8 nSelected
-- Opaque/helper calls: FUN_140710590, FUN_140bb4b10
+- Opaque/helper calls: FUN_140710590, FUN_1422c1fe0
 - Evidence: CGodModeInfo,CSceneStateGame,CUgcManager,CUgcSignCinematicComponent,CUserCommandCli,CubeMapInformationService,FUN_140ee8; edge 0: CUserCommandCli cube building
 - Aliases: —
 
@@ -188,10 +188,10 @@
 - KMS2 value: 0x40
 - GMS2 value: 0x41
 - Opcode status: confirmed
-- Handler: `StateSummon::vfunc_8` (src/ms2/client/ms2/statesummon.cpp:301; VA 0x1417f7b60)
+- Handler: `StateSummon::vfunc_8` (src/ms2/client/ms2/statesummon.cpp:297; VA 0x1417f7b60)
 - Layout status: partial
 - Ordered fields: Encode1 3, Encode1 0, Encode1 0
-- Opaque/helper calls: FUN_1401fea90, FUN_1401febb0, FUN_140527840, FUN_14052d210, FUN_140710590, FUN_1407844b0, FUN_140a5d680, FUN_14124ab20, FUN_14166d240, FUN_1416749c0, FUN_141683290, FUN_1417b84b0, FUN_1417b9460, State::vfunc_8
+- Opaque/helper calls: FUN_1401fea90, FUN_1401febb0, FUN_140527840, FUN_140710590, FUN_1407844b0, FUN_140a5d680, FUN_14124ab20, FUN_14166d240, FUN_1416749c0, FUN_141683290, FUN_1417b84b0, FUN_1417b9460, State::vfunc_8
 - Evidence: MyPC,StateSummon; send KMS 0x40 -> GMS 0x41 RequestRide (shift +1); senders MyPC/StateSummon (ride)
 - Aliases: —
 
@@ -227,7 +227,7 @@
 - KMS2 value: 0x4d
 - GMS2 value: 0x4e
 - Opcode status: confirmed
-- Handler: `StateHomeConvenient::Finish` (src/ms2/client/ms2/statehomeconvenient.cpp:196; VA 0x140ddd950)
+- Handler: `StateHomeConvenient::Finish` (src/ms2/client/ms2/statehomeconvenient.cpp:187; VA 0x140ddd950)
 - Layout status: partial
 - Ordered fields: —
 - Opaque/helper calls: FUN_1401d3200, FUN_140710590, FUN_140856820, FUN_140ac2270, FUN_141661aa0, FUN_1417b84b0, FUN_1417b8560, FUN_1418e1390
@@ -240,10 +240,10 @@
 - KMS2 value: 0x4e
 - GMS2 value: 0x4f
 - Opcode status: confirmed
-- Handler: `CHomeDoctorCinematicComponent::vfunc_2` (src/ms2/client/ms2/cinematiccomponent.cpp:1116; VA 0x141080ff0)
+- Handler: `CHomeDoctorCinematicComponent::vfunc_2` (src/ms2/client/ms2/cinematiccomponent.cpp:1110; VA 0x141080ff0)
 - Layout status: partial
 - Ordered fields: —
-- Opaque/helper calls: CCinematicComponent::vfunc_2, FUN_140710590, FUN_141275260, FUN_141276180, FUN_141661aa0, Unk_AkoCutscene::GetInstance, WorldService::GetInstance
+- Opaque/helper calls: CCinematicComponent::vfunc_2, FUN_140710590, FUN_141275260, FUN_141276180, FUN_141661aa0, FUN_141b20210, WorldService::GetInstance
 - Evidence: CHomeDoctorCinematicComponent; send KMS 0x4e -> GMS 0x4f RequestHomeDoctor (shift +1); senders CHomeDoctorCinematicComponent
 - Aliases: —
 
@@ -253,7 +253,7 @@
 - KMS2 value: 0x51
 - GMS2 value: 0x52
 - Opcode status: by-model
-- Handler: `CSceneStateGame::SendRequestHome` (src/ms2/client/ms2/scenestategame.cpp:7001; VA 0x141740200)
+- Handler: `CSceneStateGame::SendRequestHome` (src/ms2/client/ms2/scenestategame.cpp:6993; VA 0x141740200)
 - Layout status: partial
 - Ordered fields: WriteUInt8 0, WriteUnicodeString strName, WriteUInt8 nType
 - Opaque/helper calls: COutPacket::WriteUInt8, COutPacket::WriteUnicodeString, FUN_140710590
@@ -279,7 +279,7 @@
 - KMS2 value: 0x54
 - GMS2 value: 0x55
 - Opcode status: by-model
-- Handler: `UIWorldMapDialog::FUN_141b5afe0` (src/ms2/client/ms2/uiworldmapdialog.cpp:1517; VA 0x141b5afe0)
+- Handler: `UIWorldMapDialog::FUN_141b5afe0` (src/ms2/client/ms2/uiworldmapdialog.cpp:1510; VA 0x141b5afe0)
 - Layout status: partial
 - Ordered fields: Encode4 nFieldId
 - Opaque/helper calls: CFieldData::FUN_140374410, FUN_140710590, FUN_140d73bc0, FUN_141bd0cc0, FUN_141bd3060
@@ -305,7 +305,7 @@
 - KMS2 value: 0x5c
 - GMS2 value: 0x5d
 - Opcode status: confirmed
-- Handler: `UIAdditionalControlDialog::vfunc_28` (src/ms2/client/ms2/uiadditionalcontroldialog.cpp:136; VA 0x1418b2860)
+- Handler: `UIAdditionalControlDialog::vfunc_28` (src/ms2/client/ms2/uiadditionalcontroldialog.cpp:129; VA 0x1418b2860)
 - Layout status: partial
 - Ordered fields: WriteUInt8 0, WriteUInt8 1
 - Opaque/helper calls: FUN_1401fd400, FUN_140710590, FUN_140aafef0, FUN_1418b2e80, UIDialog::vfunc_28
@@ -344,7 +344,7 @@
 - KMS2 value: 0x6c
 - GMS2 value: 0x6d
 - Opcode status: confirmed
-- Handler: `MyPC::SendRequestMoveFieldMode2` (src/ms2/client/ms2/mypc.cpp:3106; VA 0x141529c80)
+- Handler: `MyPC::SendRequestMoveFieldMode2` (src/ms2/client/ms2/mypc.cpp:3082; VA 0x141529c80)
 - Layout status: partial
 - Ordered fields: Encode1 2, Encode4 nPortalId, Encode4 nA, Encode4 nB, Encode8 nC, WriteUnicodeString strPwd
 - Opaque/helper calls: FUN_140710590, FUN_141529ae0
@@ -357,7 +357,7 @@
 - KMS2 value: 0x78
 - GMS2 value: 0x79
 - Opcode status: confirmed
-- Handler: `TabContentsPetEvolution::OnPetEnchant` (src/ms2/client/ms2/tabcontentspetevolution.cpp:908; VA 0x140acaf50)
+- Handler: `TabContentsPetEvolution::OnPetEnchant` (src/ms2/client/ms2/tabcontentspetevolution.cpp:893; VA 0x140acaf50)
 - Layout status: partial
 - Ordered fields: Encode1 0x11, Encode8 m_uidPet, Encode1 0x12, Encode8 m_uidPet, Encode8 sel.first
 - Opaque/helper calls: FUN_14025e7b0, FUN_1404a1bb0, FUN_140527930, FUN_140528bd0, FUN_140710590, FUN_140a5d680, FUN_140acb6f0, FUN_140d73c60, FUN_140d73d20, FUN_141a01600, FUN_141a01ee0, WorldService::GetInstance
@@ -370,7 +370,7 @@
 - KMS2 value: 0x79
 - GMS2 value: 0x7a
 - Opcode status: confirmed
-- Handler: `CPetInventory::SendRequestPetInventoryMode1` (src/ms2/client/ms2/petmanager.cpp:545; VA 0x140c88590)
+- Handler: `CPetInventory::SendRequestPetInventoryMode1` (src/ms2/client/ms2/petmanager.cpp:543; VA 0x140c88590)
 - Layout status: partial
 - Ordered fields: Encode1 1, Encode8 nUid, Encode2 nSlot, Encode4 nCount
 - Opaque/helper calls: FUN_140535320, FUN_140710590

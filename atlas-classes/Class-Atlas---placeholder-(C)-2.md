@@ -62,7 +62,7 @@ RTTI `stKeyData::CKeyTable` · TD `0x143a8ab98` · 1 RTTI vftables, 1 slots · f
 | +0x0c | `int` | `m_bDirty` | the bindings changed<br>(SendKeysToServer<br>sends them) |
 | +0x10 | `int` | `m_nMode` | (ctor 1) |
 | +0x14 | `int` | `m_nLocked` | nonzero: nothing is<br>sent |
-| +0x18 | `ATL::CRBMap<`<br>`unsigned int, unsigned`<br>`int>` | `m_18` |  |
+| +0x18 | `ATL::CRBMap<unsigned`<br>`int, unsigned int>` | `m_18` |  |
 | +0x48 | `KeyMap` | `m_keys` | key code -> binding |
 | +0x78 | `KeyMap` | `m_keysBackup` | (BackupKeys /<br>RestoreKeysFromBackup) |
 | +0xa8 | `ATL::CRBMultiMap<`<br>`unsigned __int64,`<br>`int, ATL::`<br>`CElementTraits<`<br>`unsigned __int64>,`<br>`KeyTraits>` | `m_actionKeys` | action -> keys |
@@ -968,7 +968,7 @@ RTTI `names` · TD `0x143a611b8` · 1 RTTI vftables, 1 slots · flags: offsets-i
 | - | `CStringW` | `m_str60` |  |
 | - | `CStringW` | `m_str68` |  |
 | +0x70 | `ATL::CAtlArray<Unk_MailAttachPtr>` | `m_attach` | (five slots) |
-| +0x90 | `ATL::CAtlArray<MS2Ptr<CMailAdItem>`<br>`>` | `m_ads` | (five slots) |
+| +0x90 | `ATL::CAtlArray<MS2Ptr<CMailAdItem> >` | `m_ads` | (five slots) |
 | +0xb0 | `Unk_MailTimeRange` | `m_rangeB0` |  |
 | - | `Unk_MailTimeRange` | `m_rangeC0` |  |
 | - | `Unk_MailTimeRange` | `m_rangeD0` |  |
@@ -1453,7 +1453,7 @@ RTTI `CMeratMarketMan` · TD `0x143a76310` · 1 RTTI vftables, 1 slots · flags:
 | +0x1c0 | `int` | `m_n1c0` |  |
 | +0x1c4 | `int` | `m_n1c4` | 7 (days) |
 | +0x1c8 | `void*` | `m_p1c8` | (not set by the ctor) |
-| +0x1d0 | `ATL::CAtlArray<`<br>`MS2Ptr<`<br>`CMeratMarketBasket> >` | `m_basket` |  |
+| +0x1d0 | `ATL::CAtlArray<MS2Ptr<`<br>`CMeratMarketBasket> >` | `m_basket` |  |
 | +0x1f0 | `bool` | `m_b1f0` |  |
 | +0x1f8 | `Unk_MeratProductMap` | `m_1f8` |  |
 | +0x228 | `Unk_MeratProductArray` | `m_228` |  |
@@ -1464,7 +1464,7 @@ RTTI `CMeratMarketMan` · TD `0x143a76310` · 1 RTTI vftables, 1 slots · flags:
 | +0x2a0 | `int` | `m_n2a0` |  |
 | +0x2a4 | `int` | `m_n2a4` |  |
 | +0x2a8 | `int` | `m_n2a8` |  |
-| +0x2b0 | `ATL::CAtlArray<`<br>`MS2Ptr<CPendingBuyBase>`<br>`>` | `m_pending` | purchases waiting for<br>the server |
+| +0x2b0 | `ATL::CAtlArray<MS2Ptr<`<br>`CPendingBuyBase> >` | `m_pending` | purchases waiting for<br>the server |
 | +0x2d0 | `CStringW` | `m_str2d0` |  |
 | +0x2d8 | `bool` | `m_b2d8` |  |
 
@@ -1595,7 +1595,7 @@ COL `0x143270548` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140d70ca0` | `CMesoMarketProductCli::`<br>`~CMesoMarketProductCli` | - |
+| 0 | `0x140d70ca0` | `CMesoMarketProductCli::~CMesoMarketProductCli` | - |
 
 Vftable symbol(s): `??_7CMesoMarketProductCli@@6B@`
 
@@ -1693,7 +1693,7 @@ COL `0x14329e228` · cdOffset 4
 | 0 | `0x1414bf94c` | `CMS2JavascriptHandler::AddRef` | - |
 | 1 | `0x1414bfa00` | `CMS2JavascriptHandler::Release` | - |
 | 2 | `0x1414bf9d0` | `CMS2JavascriptHandler::HasOneRef` | - |
-| 3 | `0x1414bf8a0` | `CMS2JavascriptHandler::`<br>`~CMS2JavascriptHandler` | yes |
+| 3 | `0x1414bf8a0` | `CMS2JavascriptHandler::~CMS2JavascriptHandler` | yes |
 
 Vftable symbol(s): `??_7CMS2JavascriptHandler@@6BCefV8Handler@@@`, `??_7CMS2JavascriptHandler@@6BCefBaseRefCounted@@@`
 
@@ -2445,10 +2445,10 @@ COL `0x1432a5380` · cdOffset 0
 |---:|---|---|---|
 | 0 | `0x1415f5410` | `NMScalarDelete_1415f5410` | - |
 | 1 | `0x141589fc0` | `CNMChangeCategoryAllowTypeFunc::Encode` | - |
-| 2 | `0x141589f00` | `CNMChangeCategoryAllowTypeFunc::`<br>`EncodeFramed` | - |
+| 2 | `0x141589f00` | `CNMChangeCategoryAllowTypeFunc::EncodeFramed` | - |
 | 3 | `0x141589f60` | `CNMChangeCategoryAllowTypeFunc::`<br>`EncodeDispatch` | - |
 | 4 | `0x14158a140` | `CNMChangeCategoryAllowTypeFunc::Decode` | - |
-| 5 | `0x14158a050` | `CNMChangeCategoryAllowTypeFunc::`<br>`DecodeFramed` | - |
+| 5 | `0x14158a050` | `CNMChangeCategoryAllowTypeFunc::DecodeFramed` | - |
 | 6 | `0x14158a0e0` | `CNMChangeCategoryAllowTypeFunc::`<br>`DecodeDispatch` | - |
 | 7 | `0x14156c9d0` | `CNMSerializable::CopyFrom` | - |
 | 8 | `0x1415fa610` | `CNMChangeCategoryAllowTypeFunc::vfunc_8` | - |
@@ -3491,10 +3491,10 @@ COL `0x1432a9010` · cdOffset 0
 | 0 | `0x1415f5a10` | `NMScalarDelete_1415f5a10` | - |
 | 1 | `0x1415aa080` | `CNMCharacterChangeName64Func::Encode` | - |
 | 2 | `0x1415a9fc0` | `CNMCharacterChangeName64Func::EncodeFramed` | - |
-| 3 | `0x1415aa020` | `CNMCharacterChangeName64Func::`<br>`EncodeDispatch` | - |
+| 3 | `0x1415aa020` | `CNMCharacterChangeName64Func::EncodeDispatch` | - |
 | 4 | `0x1415aa200` | `CNMCharacterChangeName64Func::Decode` | - |
 | 5 | `0x1415aa110` | `CNMCharacterChangeName64Func::DecodeFramed` | - |
-| 6 | `0x1415aa1a0` | `CNMCharacterChangeName64Func::`<br>`DecodeDispatch` | - |
+| 6 | `0x1415aa1a0` | `CNMCharacterChangeName64Func::DecodeDispatch` | - |
 | 7 | `0x14156c9d0` | `CNMSerializable::CopyFrom` | - |
 | 8 | `0x1415fa750` | `CNMCharacterChangeName64Func::vfunc_8` | - |
 
@@ -5153,8 +5153,8 @@ COL `0x1432aa988` · cdOffset 0
 | 5 | `0x1415ba6d0` | `FUN_1415ba6d0` | - |
 | 6 | `0x1415ba760` | `FUN_1415ba760` | - |
 | 7 | `0x14156c9d0` | `CNMSerializable::CopyFrom` | - |
-| 8 | `0x1415fa550` | `CNMCRChatRoomMessageReceivedEvent::`<br>`vfunc_8` | - |
-| 9 | `0x1415fb440` | `CNMCRChatRoomMessageReceivedEvent::`<br>`vfunc_9` | - |
+| 8 | `0x1415fa550` | `CNMCRChatRoomMessageReceivedEvent::vfunc_8` | - |
+| 9 | `0x1415fb440` | `CNMCRChatRoomMessageReceivedEvent::vfunc_9` | - |
 | 10 | `0x1415fb2d0` | `CNMCRChatRoomMessageReceivedEvent::`<br>`vfunc_10` | - |
 | 11 | `0x1415fb920` | `CNMCRChatRoomMessageReceivedEvent::`<br>`vfunc_11` | - |
 
@@ -6186,10 +6186,10 @@ COL `0x1432a6260` · cdOffset 0
 | 0 | `0x1415f61d0` | `NMScalarDelete_1415f61d0` | - |
 | 1 | `0x141592770` | `CNMDownloadGuildMarkFileFunc::Encode` | - |
 | 2 | `0x1415926b0` | `CNMDownloadGuildMarkFileFunc::EncodeFramed` | - |
-| 3 | `0x141592710` | `CNMDownloadGuildMarkFileFunc::`<br>`EncodeDispatch` | - |
+| 3 | `0x141592710` | `CNMDownloadGuildMarkFileFunc::EncodeDispatch` | - |
 | 4 | `0x1415928f0` | `CNMDownloadGuildMarkFileFunc::Decode` | - |
 | 5 | `0x141592800` | `CNMDownloadGuildMarkFileFunc::DecodeFramed` | - |
-| 6 | `0x141592890` | `CNMDownloadGuildMarkFileFunc::`<br>`DecodeDispatch` | - |
+| 6 | `0x141592890` | `CNMDownloadGuildMarkFileFunc::DecodeDispatch` | - |
 | 7 | `0x14156c9d0` | `CNMSerializable::CopyFrom` | - |
 | 8 | `0x1415fa8b0` | `CNMDownloadGuildMarkFileFunc::vfunc_8` | yes |
 

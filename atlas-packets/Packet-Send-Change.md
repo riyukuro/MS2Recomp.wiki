@@ -6,7 +6,7 @@
 - KMS2 value: 0x75
 - GMS2 value: 0x76
 - Opcode status: confirmed
-- Handler: `PetRemakeOptionBoard::vfunc_7` (src/ms2/client/ms2/tabcontentspetremakeoption.cpp:501; VA 0x140b92740)
+- Handler: `PetRemakeOptionBoard::vfunc_7` (src/ms2/client/ms2/tabcontentspetremakeoption.cpp:481; VA 0x140b92740)
 - Layout status: partial
 - Ordered fields: Encode1 2, Encode1 3, Encode1 2
 - Opaque/helper calls: FUN_14028dfa0, FUN_140527300, FUN_140617ef0, FUN_140710590, FUN_1407cbb20, FUN_140b96960, FUN_1422bb870, FUN_1422cdfb0

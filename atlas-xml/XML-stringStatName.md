@@ -14,5 +14,5 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `int` | `nId` |  |  | `LoadStatNames`<br>0x14082e5b0 | 165 |
-| `name` | `CStringW` | `strName` |  |  | `LoadStatNames`<br>0x14082e5b0 | 166 |
+| `id` | `int` | `nId` |  |  | `LoadStatNames`<br>0x14082e5b0 | 166 |
+| `name` | `CStringW` | `strName` |  |  | `LoadStatNames`<br>0x14082e5b0 | 167 |

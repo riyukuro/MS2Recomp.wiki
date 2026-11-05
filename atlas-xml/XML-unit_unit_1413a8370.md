@@ -14,15 +14,15 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `slotType` | `unsigned`<br>`int` | `m_nSlotType` |  |  | `vfunc_2`<br>0x1413a89b0 | 238 |
-| `slotName` | `CString` | `m_strSlotName` |  |  | `vfunc_2`<br>0x1413a89b0 | 239 |
-| `itemID` | `unsigned`<br>`int` | `m_nItemID` |  |  | `vfunc_2`<br>0x1413a89b0 | 240 |
-| `itemRangeBeginID` | `unsigned`<br>`int` | `m_nItemRangeBegin` |  |  | `vfunc_2`<br>0x1413a89b0 | 241 |
-| `itemRangeLastID` | `unsigned`<br>`int` | `m_nItemRangeLast` |  |  | `vfunc_2`<br>0x1413a89b0 | 242 |
-| `itemType` | `int` | `m_nItemType` |  |  | `vfunc_2`<br>0x1413a9070 | 326 |
-| `itemId` | `int` | `m_nItemId` |  |  | `vfunc_2`<br>0x1413a93d0 | 390 |
-| `itemType` | `int` | `m_nItemType` |  |  | `vfunc_2`<br>0x1413a93d0 | 391 |
-| `iconType` | `int` | `m_nIconType` |  |  | `vfunc_2`<br>0x1413a93d0 | 392 |
-| `itemType` | `int` | `m_nItemType` |  |  | `vfunc_2`<br>0x1413a96c0 | 441 |
-| `minValue` | `int` | `m_nMin` |  |  | `vfunc_2`<br>0x1413a96c0 | 442 |
-| `maxValue` | `int` | `m_nMax` |  |  | `vfunc_2`<br>0x1413a96c0 | 443 |
+| `slotType` | `unsigned`<br>`int` | `m_nSlotType` |  |  | `vfunc_2`<br>0x1413a89b0 | 239 |
+| `slotName` | `CString` | `m_strSlotName` |  |  | `vfunc_2`<br>0x1413a89b0 | 240 |
+| `itemID` | `unsigned`<br>`int` | `m_nItemID` |  |  | `vfunc_2`<br>0x1413a89b0 | 241 |
+| `itemRangeBeginID` | `unsigned`<br>`int` | `m_nItemRangeBegin` |  |  | `vfunc_2`<br>0x1413a89b0 | 242 |
+| `itemRangeLastID` | `unsigned`<br>`int` | `m_nItemRangeLast` |  |  | `vfunc_2`<br>0x1413a89b0 | 243 |
+| `itemType` | `int` | `m_nItemType` |  |  | `vfunc_2`<br>0x1413a9070 | 327 |
+| `itemId` | `int` | `m_nItemId` |  |  | `vfunc_2`<br>0x1413a93d0 | 391 |
+| `itemType` | `int` | `m_nItemType` |  |  | `vfunc_2`<br>0x1413a93d0 | 392 |
+| `iconType` | `int` | `m_nIconType` |  |  | `vfunc_2`<br>0x1413a93d0 | 393 |
+| `itemType` | `int` | `m_nItemType` |  |  | `vfunc_2`<br>0x1413a96c0 | 442 |
+| `minValue` | `int` | `m_nMin` |  |  | `vfunc_2`<br>0x1413a96c0 | 443 |
+| `maxValue` | `int` | `m_nMax` |  |  | `vfunc_2`<br>0x1413a96c0 | 444 |

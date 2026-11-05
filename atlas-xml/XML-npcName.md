@@ -20,4 +20,4 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `int` | `nId` |  |  | `LoadNpcName` 0x141a6ec20 | 301 |
+| `id` | `int` | `nId` |  |  | `LoadNpcName` 0x141a6ec20 | 300 |

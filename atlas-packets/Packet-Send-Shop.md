@@ -6,7 +6,7 @@
 - KMS2 value: 0x28
 - GMS2 value: 0x28
 - Opcode status: confirmed
-- Handler: `UIShopDialog::SendPurchase` (src/ms2/client/ms2/uishopdialog.cpp:2838; VA 0x141b00060)
+- Handler: `UIShopDialog::SendPurchase` (src/ms2/client/ms2/uishopdialog.cpp:2837; VA 0x141b00060)
 - Layout status: partial
 - Ordered fields: Encode1 4, Encode4 nSerial, Encode4 nQuantity, Encode4 m_nShopId
 - Opaque/helper calls: FUN_140710590, FUN_140db8580, FUN_141276180

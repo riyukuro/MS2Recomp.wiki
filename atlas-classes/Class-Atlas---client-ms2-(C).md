@@ -207,7 +207,7 @@ RTTI `CClientPlatformNexonKorea` · TD `0x143a72fc0` · 2 RTTI vftables, 80 slot
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x18 | `std::vector<CStringA>` | `m_strings` | service ids by vfunc_74<br>index |
+| +0x18 | `std::vector<CStringA>` | `m_strings` | service ids by vfunc_74 index |
 | +0x30 | `int` | `m_30` | set by vfunc_18 |
 | +0x34 | `int` | `m_34` | tick of the last countdown<br>check |
 
@@ -1322,7 +1322,7 @@ COL `0x1432b4110` · cdOffset 0
 
 Vftable symbol(s): `??_7CDamageRecord@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/pcbase.cpp:395`, `src/ms2/client/ms2/scenestategame.cpp:610`
+*Other unit-local views:* `src/ms2/client/ms2/pcbase.cpp:394`, `src/ms2/client/ms2/scenestategame.cpp:606`
 
 ## CDebugConsole
 
@@ -1336,7 +1336,7 @@ flags: offsets-incomplete
 | static | `char` | `ms_szLine[0x400]` | the formatted line |
 | +0x00 | `HANDLE` | `m_hConsole` | INVALID_HANDLE_VALUE<br>while closed |
 | +0x08 | `LARGE_INTEGER` | `m_kFrequency` |  |
-| +0x10 | `std::map<std::`<br>`string, LARGE_INTEGER>` | `m_kTimers` | timer start counts |
+| +0x10 | `std::map<std::string,`<br>`LARGE_INTEGER>` | `m_kTimers` | timer start counts |
 | +0x20 | `int` | `m_bFileLog` |  |
 | +0x28 | `FILE*` | `m_pFile` |  |
 
@@ -1442,7 +1442,7 @@ COL `0x1432b4190` · cdOffset 0
 
 Vftable symbol(s): `??_7CDotDamageRecord@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/pcbase.cpp:416`, `src/ms2/client/ms2/scenestategame.cpp:588`
+*Other unit-local views:* `src/ms2/client/ms2/pcbase.cpp:415`, `src/ms2/client/ms2/scenestategame.cpp:584`
 
 ## CDPSDialog
 
@@ -1657,7 +1657,7 @@ RTTI `CDropItem` · TD `0x143a83130` · 2 RTTI vftables, 63 slots · flags: vtab
 | +0x144 | `float` | `m_fElapsed` | time in the state |
 | +0x148 | `float` | `m_fSpawnTime` |  |
 | +0x150 | `__int64` | `m_n64Meso` | the meso amount of a meso<br>drop |
-| +0x158 | `ATL::CAtlList<`<br>`__int64>` | `m_owners` | the owner uids (ctor<br>0x1407b5060(p, 10), dtor<br>0x1407b5a30) |
+| +0x158 | `ATL::CAtlList<__int64>` | `m_owners` | the owner uids (ctor<br>0x1407b5060(p, 10), dtor<br>0x1407b5a30) |
 | +0x188 | `int` | `m_n188` |  |
 | +0x18c | `int` | `m_nOwnerObjId` |  |
 | +0x190 | `int` | `m_nNpcType` |  |
@@ -1976,7 +1976,7 @@ RTTI `CEffectObject` · TD `0x143a6ad40` · 2 RTTI vftables, 63 slots · flags: 
 |---|---|---|---|---|
 | 0 | own | `~CEffectObject` | `0x140a537a0` | `virtual ~CEffectObject()` |
 | 12 | own | `vfunc_12` | `0x140a53cf0` | `virtual void vfunc_12()` |
-| 21 | own | `vfunc_21` | `0x140a53b70` | `virtual void vfunc_21(efd:`<br>`:Point3 kDir)` |
+| 21 | own | `vfunc_21` | `0x140a53b70` | `virtual void vfunc_21(`<br>`efd::Point3 kDir)` |
 | 53 | own | `vfunc_53` | `0x140a53d30` | `virtual void vfunc_53(`<br>`float f)` |
 
 ### Vftable `0x142dc86f0` · subobject +0x0 · 57 slots
@@ -2602,7 +2602,7 @@ COL `0x14328b808` · cdOffset 0
 
 Vftable symbol(s): `??_7CEquipItem@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/caprotationcontroller.cpp:86`, `src/ms2/client/ms2/clonepc.cpp:121`, `src/ms2/client/ms2/itemcustomizecontroller_1.cpp:64`, `src/ms2/client/ms2/itemcustomizecontroller_1b.cpp:39`, `src/ms2/client/ms2/itemcustomizecontroller_3.cpp:42`, `src/ms2/client/ms2/itemugcmesh.cpp:78`, `src/ms2/client/ms2/makeupcontroller.cpp:48`, `src/ms2/client/ms2/nifmodel.cpp:24`, `src/ms2/client/ms2/petslot.cpp:50`, `src/ms2/client/ms2/uimyinfodialog.cpp:121`, `src/ms2/client/ms2/uitalkcinematic.cpp:854`, `src/ms2/unnamed/unit_14129cfa0_itemremakeoptiondialog.cpp:90`
+*Other unit-local views:* `src/ms2/client/ms2/caprotationcontroller.cpp:87`, `src/ms2/client/ms2/clonepc.cpp:121`, `src/ms2/client/ms2/itemcustomizecontroller_1.cpp:58`, `src/ms2/client/ms2/itemcustomizecontroller_1b.cpp:40`, `src/ms2/client/ms2/itemcustomizecontroller_3.cpp:43`, `src/ms2/client/ms2/itemugcmesh.cpp:79`, `src/ms2/client/ms2/makeupcontroller.cpp:48`, `src/ms2/client/ms2/nifmodel.cpp:24`, `src/ms2/client/ms2/petslot.cpp:50`, `src/ms2/client/ms2/uimyinfodialog.cpp:121`, `src/ms2/client/ms2/uitalkcinematic.cpp:849`, `src/ms2/unnamed/unit_14129cfa0_itemremakeoptiondialog.cpp:90`
 
 ## CEquipment
 
@@ -2693,7 +2693,7 @@ RTTI `CEquipModel` · TD `0x143a84218` · 1 RTTI vftables, 33 slots · 33 recove
 |---|---|---|---|
 | +0x18 | `void*` | `m_unk_18` | ctor arg 2 |
 | +0x20 | `void*` | `m_unk_20` | ctor arg 3 |
-| +0x28 | `MS2Ptr<`<br>`Unk_EquipModelOwner>` | `m_spOwner` |  |
+| +0x28 | `MS2Ptr<CEquipItem>` | `m_spOwner` |  |
 | +0x38 | `CString` | `m_str38` | = "" |
 | +0x40 | `int` | `m_nState` | (CNifModel vfunc_6 sets 1,<br>vfunc_9 returns it) |
 | +0x44 | `float` | `m_fScale44` | = 1.0 |
@@ -3135,7 +3135,7 @@ COL `0x143259fd0` · cdOffset 0
 
 Vftable symbol(s): `??_7CFieldDataCli@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/ridee.cpp:173`, `src/ms2/unnamed/unit_1413a9df0.cpp:69`
+*Other unit-local views:* `src/ms2/client/ms2/ridee.cpp:171`, `src/ms2/unnamed/unit_1413a9df0.cpp:69`
 
 ## cFileOutputStream
 
@@ -4002,7 +4002,7 @@ RTTI `CFunctionCubeService` · TD `0x143a848c0` · 2 RTTI vftables, 17 slots · 
 | +0x30 | `CubeMap` | `m_mapCubes` | cube id -> object |
 | +0x60 | `CubeMap` | `m_mapPending` | "<a>_<b>" -> object<br>created from the table |
 | +0x90 | `TagMap` | `m_mapTags` |  |
-| +0xc0 | `std::map<int, std::`<br>`set<CString> >` | `m_mapStrings` | cube item id -> object ids |
+| +0xc0 | `std::map<int, std::set<`<br>`CString> >` | `m_mapStrings` | cube item id -> object ids |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -4506,7 +4506,7 @@ RTTI `CGameOptionInputDefault` · TD `0x143a84ee8` · 2 RTTI vftables, 16 slots 
 | +0x58 | `int` | `m_nOldKey` | the key the edited slot<br>had |
 | - | `int` | `m_pad_5c` |  |
 | +0x60 | `Timer` | `m_timer` | re-enable delay after a<br>bind |
-| +0x98 | `ATL::CAtlMap<`<br>`unsigned int,`<br>`Unk_SsQuickEntry>` | `m_mapQuickSlots` | quick slot -> binding |
+| +0x98 | `ATL::CAtlMap<unsigned`<br>`int, Unk_SsQuickEntry>` | `m_mapQuickSlots` | quick slot -> binding |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -4869,11 +4869,11 @@ RTTI `CGameRankingCli` · TD `0x143a6d580` · 1 RTTI vftables, 1 slots · flags:
 | +0x08 | `CLockCriticalSection` | `m_lock` |  |
 | - | `int` | `m_38` |  |
 | +0x40 | `ATL::CRBMap<Key,`<br>`MS2Ptr<`<br>`CGameRankingParam> >` | `m_params` | the requests in flight |
-| +0x70 | `MS2Ptr<GameRanking:`<br>`:IResponse>` | `m_pending` | the answer waiting for<br>the dialog |
-| +0x80 | `MS2Ptr<GameRanking:`<br>`:IResponse>` | `m_pendingPersonal` |  |
-| +0x90 | `ATL::CRBMap<Key,`<br>`MS2Ptr<GameRanking:`<br>`:IResponse> >` | `m_responses` |  |
-| +0xc0 | `ATL::CRBMap<Key,`<br>`MS2Ptr<GameRanking:`<br>`:IResponse> >` | `m_personal` | the personal boards |
-| +0xf0 | `MS2Ptr<GameRanking:`<br>`:Page>` | `m_searchPage` |  |
+| +0x70 | `MS2Ptr<GameRanking::`<br>`IResponse>` | `m_pending` | the answer waiting for<br>the dialog |
+| +0x80 | `MS2Ptr<GameRanking::`<br>`IResponse>` | `m_pendingPersonal` |  |
+| +0x90 | `ATL::CRBMap<Key,`<br>`MS2Ptr<GameRanking::`<br>`IResponse> >` | `m_responses` |  |
+| +0xc0 | `ATL::CRBMap<Key,`<br>`MS2Ptr<GameRanking::`<br>`IResponse> >` | `m_personal` | the personal boards |
+| +0xf0 | `MS2Ptr<GameRanking::`<br>`Page>` | `m_searchPage` |  |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -4920,6 +4920,18 @@ flags: assumed-names, offsets-incomplete
 | - | `CStringW` | `m_80` |  |
 | +0x88 | `GameRankingItem::BossKillPartyMember` | `m_members[10]` |  |
 
+## CGameRankingParam::Key
+
+**struct** · size 0xc (pin) · namespace `CGameRankingParam` · vftable unknown · source `src/ms2/client/ms2/uiarcademaindialog.cpp:709` · status full
+
+flags: assumed-names, unit-local-view, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `int` | `m_type` |  |
+| - | `int` | `m_sub` |  |
+| - | `int` | `m_date` |  |
+
 ## CGameRankingWebResult
 
 **class** · size 0x60 (pin) · bases `CPtred` (source) · vftable `0x142ddf4c8` · source `src/ms2/client/ms2/gamerankingcli.h:390` · status full
@@ -4943,7 +4955,7 @@ COL `0x1432614f8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140b452f0` | `CGameRankingWebResult::`<br>`~CGameRankingWebResult` | - |
+| 0 | `0x140b452f0` | `CGameRankingWebResult::~CGameRankingWebResult` | - |
 
 Vftable symbol(s): `??_7CGameRankingWebResult@@6B@`
 
@@ -5025,7 +5037,7 @@ COL `0x14328e3a0` · cdOffset 0
 
 Vftable symbol(s): `??_7CGetExp@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/mypc.cpp:125`
+*Other unit-local views:* `src/ms2/client/ms2/mypc.cpp:126`
 
 ## CGlobalKeyTextCallback
 
@@ -5095,8 +5107,6 @@ COL `0x143293f70` · cdOffset 0
 | 0 | `0x141375100` | `CGodModeInfo::~CGodModeInfo` | yes |
 
 Vftable symbol(s): `??_7CGodModeInfo@@6B@`
-
-*Other unit-local views:* `src/ms2/client/ms2/cubecraft_1.cpp:150`
 
 ## CGroundActionData
 
@@ -5212,7 +5222,7 @@ RTTI `CGroundEffectDataManager` · TD `0x143a886a0` · 1 RTTI vftables, 1 slots 
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x08 | `ATL::CRBMap<CString,`<br>`GroundPtr>` | `m_grounds` | cache by ground name |
+| +0x08 | `ATL::CRBMap<CString, GroundPtr>` | `m_grounds` | cache by ground name |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -5608,7 +5618,7 @@ RTTI `CGuildManager` · TD `0x143a89fd0` · 2 RTTI vftables, 4 slots · flags: v
 | +0x428 | `ATL::CAtlArray<`<br>`MS2Ptr<`<br>`CGuildJoinRequestForChar>`<br>`>` | `m_joinRequestsForChar` |  |
 | +0x448 | `ATL::CAtlArray<`<br>`MS2Ptr<`<br>`CGuildJoinRequestForGuild>`<br>`>` | `m_joinRequestsForGuild` |  |
 | +0x468 | `int` | `m_468` |  |
-| +0x470 | `std::set<std::`<br>`pair<unsigned int,`<br>`unsigned short>>` | `m_470` | (skill id, level) uses<br>awaiting the server<br>ack |
+| +0x470 | `std::set<std::pair<`<br>`unsigned int,`<br>`unsigned short>>` | `m_470` | (skill id, level) uses<br>awaiting the server<br>ack |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -5752,58 +5762,6 @@ COL `0x143286610` · cdOffset 0
 | 20 | `0x141046820` | `ChaosLightEffectLayer::vfunc_20` | yes |
 
 Vftable symbol(s): `??_7ChaosLightEffectLayer@@6B@`
-
-## ChaosLightEffectLayerManager
-
-**class** · size 0x28 (pin) · bases `LayerManager` (source) · vftable `0x142ea3480` · source `src/ms2/client/ms2/chaoslighteffect.h:129` · status partial
-
-RTTI `ChaosLightEffectLayerManager` · TD `0x143a81d50` · 1 RTTI vftables, 19 slots · flags: rtti-vftables
-
-**RTTI bases** (mdisp/pdisp/vdisp from the class descriptor):
-
-| # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
-|---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `LayerManager` | 0 | -1 | 0 | 3 | 64 | yes |
-| 2 | `NiObject` | 0 | -1 | 0 | 2 | 64 | - |
-| 3 | `NiRefObject` | 0 | -1 | 0 | 1 | 64 | - |
-| 4 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| +0x20 | `efd::SmartPointer<NiTexture>` | `m_spTexture` |  |
-
-| Slot | Vtable | Function | Address | Signature |
-|---|---|---|---|---|
-| 0 | own | `~ChaosLightEffectLayerManager` | `0x141047320` | `virtual`<br>`~ChaosLightEffectLayerManager(`<br>`) = default` |
-| 18 | own | `vfunc_18` | `0x1410469f0` | `virtual NiPointer<`<br>`Layer> vfunc_18(`<br>`NiAVObject* pObject)` |
-
-### Vftable `0x142ea3480` · subobject +0x0 · 19 slots
-
-COL `0x143286710` · cdOffset 0
-
-| # | Target | Current name | In source |
-|---:|---|---|---|
-| 0 | `0x1410476d0` | `ChaosLightEffectLayerManager::`<br>`~ChaosLightEffectLayerManager` | yes |
-| 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
-| 2 | `0x141047bb0` | `NiObject::GetRTTI` | - |
-| 3 | `0x141d16f20` | `NiObject::CreateClone` | - |
-| 4 | `0x141d171c0` | `NiObject::LoadBinary` | - |
-| 5 | `0x141d171b0` | `NiObject::LinkObject` | - |
-| 6 | `0x141d17310` | `NiObject::RegisterStreamables` | - |
-| 7 | `0x141d17320` | `NiObject::SaveBinary` | - |
-| 8 | `0x141d17150` | `NiObject::IsEqual` | - |
-| 9 | `0x141d170c0` | `NiObject::GetViewerStrings` | - |
-| 10 | `0x1409801d0` | `NiObject::AddViewerStrings` | - |
-| 11 | `0x141d17250` | `NiObject::ProcessClone` | - |
-| 12 | `0x141d17240` | `NiObject::PostLinkObject` | - |
-| 13 | `0x141d17340` | `NiObject::StreamCanSkip` | - |
-| 14 | `0x141d17090` | `NiObject::GetStreamableRTTIName` | - |
-| 15 | `0x141d17070` | `NiObject::GetBlockAllocationSize` | - |
-| 16 | `0x141d17080` | `NiObject::GetGroup` | - |
-| 17 | `0x141d17330` | `NiObject::SetGroup` | - |
-| 18 | `0x1410469f0` | `ChaosLightEffectLayerManager::vfunc_18` | yes |
-
-Vftable symbol(s): `??_7ChaosLightEffectLayerManager@@6B@`
 
 ---
 [Class Atlas](Class-Atlas) · [Class Atlas - client-ms2](Class-Atlas---client-ms2)

@@ -20,4 +20,4 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `chord` | `CStringA` | `strChord` |  |  | `LoadSampleScore`<br>0x1413077f0 | 4999 |
+| `chord` | `CStringA` | `strChord` |  |  | `LoadSampleScore`<br>0x1413077f0 | 4998 |

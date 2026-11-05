@@ -279,7 +279,7 @@ COL `0x1432409b8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140625730` | `CItemSocketScrollData::`<br>`~CItemSocketScrollData` | yes |
+| 0 | `0x140625730` | `CItemSocketScrollData::~CItemSocketScrollData` | yes |
 | 1 | `0x140624810` | `CItemSocketScrollData::Read` | yes |
 
 Vftable symbol(s): `??_7CItemSocketScrollData@@6B@`
@@ -405,7 +405,7 @@ COL `0x143240cc0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x14062c240` | `EnableSocketUnlockFunction::`<br>`CItemSocketSystemUtil::`<br>`~CItemSocketSystemUtil` | - |
+| 0 | `0x14062c240` | `EnableSocketUnlockFunction::`<br>`CItemSocketSystemUtil::~CItemSocketSystemUtil` | - |
 
 Vftable symbol(s): `??_7EnableSocketUnlockFunction@CItemSocketSystemUtil@@6B@`
 
@@ -516,7 +516,7 @@ COL `0x14323acc8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x14052cf40` | `CItemBinding::CItemTransfer::`<br>`~CItemTransfer` | - |
+| 0 | `0x14052cf40` | `CItemBinding::CItemTransfer::~CItemTransfer` | - |
 
 Vftable symbol(s): `??_7CItemBinding@CItemTransfer@@6B@`
 
@@ -551,7 +551,7 @@ COL `0x143240ff0` · cdOffset 0
 
 Vftable symbol(s): `??_7CItemUgc@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/ugcmanager_4.cpp:339`, `src/ms2/commonfiles/meratmarketbasketinfo.cpp:139`
+*Other unit-local views:* `src/ms2/client/ms2/ugcmanager_4.cpp:338`, `src/ms2/commonfiles/meratmarketbasketinfo.cpp:139`
 
 ## CJobConditionTable
 
@@ -1258,7 +1258,7 @@ COL `0x143242648` · cdOffset 0
 
 Vftable symbol(s): `??_7CMaid@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/uitalkcinematic.cpp:849`
+*Other unit-local views:* `src/ms2/client/ms2/uitalkcinematic.cpp:844`
 
 ## CMaidDescTable
 
@@ -1540,7 +1540,7 @@ COL `0x143243378` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140689fe0` | `CMaidRecipeGroupTable::`<br>`~CMaidRecipeGroupTable` | yes |
+| 0 | `0x140689fe0` | `CMaidRecipeGroupTable::~CMaidRecipeGroupTable` | yes |
 
 ### Vftable `0x142d75e68` · subobject +0x8 · 1 slots
 
@@ -1548,7 +1548,7 @@ COL `0x1432434c8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140689c3c` | `CMaidRecipeGroupTable::`<br>`~CMaidRecipeGroupTable` | yes |
+| 0 | `0x140689c3c` | `CMaidRecipeGroupTable::~CMaidRecipeGroupTable` | yes |
 
 Vftable symbol(s): `??_7CMaidRecipeGroupTable@@6B?$TSingleton@VCMaidRecipeGroupTable@@@@@`, `??_7CMaidRecipeGroupTable@@6B?$CValidData@VCMaidRecipeGroupTable@@@@@`
 
@@ -1700,7 +1700,7 @@ COL `0x143241eb8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140664e10` | `CMasteryInteriorTable::`<br>`~CMasteryInteriorTable` | yes |
+| 0 | `0x140664e10` | `CMasteryInteriorTable::~CMasteryInteriorTable` | yes |
 
 Vftable symbol(s): `??_7CMasteryInteriorTable@@6B@`
 
@@ -2307,8 +2307,6 @@ COL `0x143245048` · cdOffset 0
 
 Vftable symbol(s): `??_7CNpcData@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:574`
-
 *Nested types:* `NodeCollision`
 
 ## CNpcDataTable
@@ -2798,7 +2796,7 @@ RTTI `DTRewardEventContext::CommonUserEvent` · TD `0x143a5ba30` · 1 RTTI vftab
 | +0x32 | `unsigned char` | `m_b32` |  |
 | +0x33 | `unsigned char` | `m_b33` |  |
 | - | `char` | `m_pad_34[4]` |  |
-| +0x38 | `ATL::CAtlArray<MS2Ptr<`<br>`EventStruct::DTReward>`<br>`>` | `m_rewards` | the reward rows |
+| +0x38 | `ATL::CAtlArray<MS2Ptr<`<br>`EventStruct::DTReward> >` | `m_rewards` | the reward rows |
 
 ### Vftable `0x142d444a8` · subobject +0x0 · 1 slots
 
@@ -4057,7 +4055,7 @@ RTTI `CSeasonContentsName` · TD `0x143a63628` · 1 RTTI vftables, 1 slots · fl
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x18 | `ATL::CRBMap<int,`<br>`TPtrValue<Names> >` | `m_data` | contents id -> (season -><br>name) |
+| +0x18 | `ATL::CRBMap<int, TPtrValue<`<br>`Names> >` | `m_data` | contents id -> (season -><br>name) |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -4816,7 +4814,7 @@ COL `0x14324d9b0` · cdOffset 0
 
 Vftable symbol(s): `??_7CTalkScript@@6BCPtred@@@`, `??_7CTalkScript@@6B?$CValidData@VCTalkScript@@@@@`
 
-*Other unit-local views:* `src/ms2/unnamed/unit_14108e1e0_npcactorandvibrate.cpp:260`, `src/ms2/placeholder/ctalkscript.h:39`
+*Other unit-local views:* `src/ms2/unnamed/unit_14108e1e0_npcactorandvibrate.cpp:254`, `src/ms2/placeholder/ctalkscript.h:39`
 
 ## CTitle
 

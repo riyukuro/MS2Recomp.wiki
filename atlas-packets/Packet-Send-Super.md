@@ -6,7 +6,7 @@
 - KMS2 value: 0xa7
 - GMS2 value: 0xa8
 - Opcode status: confirmed
-- Handler: `UISelectSuperWorldChatDialog::FUN_140e8c790` (src/ms2/client/ms2/uisidepopuptalk_2.cpp:138; VA 0x140e8c790)
+- Handler: `UISelectSuperWorldChatDialog::FUN_140e8c790` (src/ms2/client/ms2/uisidepopuptalk_2.cpp:140; VA 0x140e8c790)
 - Layout status: partial
 - Ordered fields: Encode1 0, Encode4 nItemId, Encode1 1
 - Opaque/helper calls: FUN_140710590, FUN_1422cfa30

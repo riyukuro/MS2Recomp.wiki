@@ -3,10 +3,10 @@
  "note": "Heuristic extraction from src/; see report.txt.",
  "stats": {
   "tables": 369,
-  "attribute_rows": 6008,
-  "unique_attribute_sites": 3252,
-  "attributes": 6008,
-  "resolved": 5911,
+  "attribute_rows": 6028,
+  "unique_attribute_sites": 3269,
+  "attributes": 6028,
+  "resolved": 5931,
   "partial": 97,
   "tables_with_file_literal": 262,
   "unit_tables": 107,
@@ -13093,7 +13093,7 @@
      "element": "",
      "reader": "Load",
      "reader_va": "0x14093e610",
-     "line": 1305,
+     "line": 1309,
      "source": "src/ms2/client/ms2/achievemanager.cpp"
     },
     {
@@ -13106,7 +13106,7 @@
      "element": "",
      "reader": "Load",
      "reader_va": "0x14093e610",
-     "line": 1308,
+     "line": 1312,
      "source": "src/ms2/client/ms2/achievemanager.cpp"
     },
     {
@@ -13119,7 +13119,7 @@
      "element": "",
      "reader": "Load",
      "reader_va": "0x14093e610",
-     "line": 1309,
+     "line": 1313,
      "source": "src/ms2/client/ms2/achievemanager.cpp"
     },
     {
@@ -13132,7 +13132,7 @@
      "element": "",
      "reader": "Load",
      "reader_va": "0x14093e610",
-     "line": 1310,
+     "line": 1314,
      "source": "src/ms2/client/ms2/achievemanager.cpp"
     },
     {
@@ -13210,7 +13210,7 @@
      "element": "child",
      "reader": "Load",
      "reader_va": "0x14093e610",
-     "line": 1314,
+     "line": 1318,
      "source": "src/ms2/client/ms2/achievemanager.cpp"
     },
     {
@@ -13223,7 +13223,7 @@
      "element": "child",
      "reader": "Load",
      "reader_va": "0x14093e610",
-     "line": 1316,
+     "line": 1320,
      "source": "src/ms2/client/ms2/achievemanager.cpp"
     },
     {
@@ -13236,7 +13236,7 @@
      "element": "child",
      "reader": "Load",
      "reader_va": "0x14093e610",
-     "line": 1317,
+     "line": 1321,
      "source": "src/ms2/client/ms2/achievemanager.cpp"
     }
    ],
@@ -13629,7 +13629,7 @@
      "element": "ms2 > localTargetCamera",
      "reader": "LoadMapLocalTargetCamera",
      "reader_va": "0x140aec0e0",
-     "line": 1781,
+     "line": 1783,
      "source": "src/ms2/client/ms2/camera.cpp"
     },
     {
@@ -13642,7 +13642,7 @@
      "element": "ms2 > localTargetCamera",
      "reader": "LoadMapLocalTargetCamera",
      "reader_va": "0x140aec0e0",
-     "line": 1800,
+     "line": 1802,
      "source": "src/ms2/client/ms2/camera.cpp"
     },
     {
@@ -13655,7 +13655,7 @@
      "element": "ms2 > localTargetCamera",
      "reader": "LoadMapLocalTargetCamera",
      "reader_va": "0x140aec0e0",
-     "line": 1801,
+     "line": 1803,
      "source": "src/ms2/client/ms2/camera.cpp"
     },
     {
@@ -13668,7 +13668,7 @@
      "element": "ms2 > localTargetCamera",
      "reader": "LoadMapLocalTargetCamera",
      "reader_va": "0x140aec0e0",
-     "line": 1802,
+     "line": 1804,
      "source": "src/ms2/client/ms2/camera.cpp"
     },
     {
@@ -13681,7 +13681,7 @@
      "element": "ms2 > localTargetCamera",
      "reader": "LoadMapLocalTargetCamera",
      "reader_va": "0x140aec0e0",
-     "line": 1803,
+     "line": 1805,
      "source": "src/ms2/client/ms2/camera.cpp"
     }
    ],
@@ -14993,7 +14993,7 @@
      "element": "ms2 > option",
      "reader": "FUN_1412438f0",
      "reader_va": "0x1412438f0",
-     "line": 1957,
+     "line": 1970,
      "source": "src/ms2/client/ms2/gameoption.cpp"
     },
     {
@@ -15006,7 +15006,7 @@
      "element": "ms2 > option",
      "reader": "FUN_1412438f0",
      "reader_va": "0x1412438f0",
-     "line": 1959,
+     "line": 1972,
      "source": "src/ms2/client/ms2/gameoption.cpp"
     },
     {
@@ -15019,7 +15019,7 @@
      "element": "ms2 > option",
      "reader": "FUN_1412438f0",
      "reader_va": "0x1412438f0",
-     "line": 1993,
+     "line": 2006,
      "source": "src/ms2/client/ms2/gameoption.cpp"
     },
     {
@@ -15032,7 +15032,7 @@
      "element": "ms2 > option",
      "reader": "FUN_1412438f0",
      "reader_va": "0x1412438f0",
-     "line": 2011,
+     "line": 2024,
      "source": "src/ms2/client/ms2/gameoption.cpp"
     },
     {
@@ -15045,7 +15045,7 @@
      "element": "ms2 > option",
      "reader": "FUN_1412438f0",
      "reader_va": "0x1412438f0",
-     "line": 2013,
+     "line": 2026,
      "source": "src/ms2/client/ms2/gameoption.cpp"
     },
     {
@@ -15058,7 +15058,7 @@
      "element": "option",
      "reader": "FUN_141243f50",
      "reader_va": "0x141243f50",
-     "line": 2055,
+     "line": 2068,
      "source": "src/ms2/client/ms2/gameoption.cpp"
     }
    ],
@@ -15098,7 +15098,7 @@
      "element": "option",
      "reader": "FUN_141243f50",
      "reader_va": "0x141243f50",
-     "line": 2055,
+     "line": 2068,
      "source": "src/ms2/client/ms2/gameoption.cpp"
     }
    ],
@@ -15133,7 +15133,7 @@
      "element": "option",
      "reader": "FUN_141243f50",
      "reader_va": "0x141243f50",
-     "line": 2055,
+     "line": 2068,
      "source": "src/ms2/client/ms2/gameoption.cpp"
     }
    ],
@@ -15168,7 +15168,7 @@
      "element": "ms2 > option",
      "reader": "FUN_1412438f0",
      "reader_va": "0x1412438f0",
-     "line": 1957,
+     "line": 1970,
      "source": "src/ms2/client/ms2/gameoption.cpp"
     },
     {
@@ -15181,7 +15181,7 @@
      "element": "ms2 > option",
      "reader": "FUN_1412438f0",
      "reader_va": "0x1412438f0",
-     "line": 1959,
+     "line": 1972,
      "source": "src/ms2/client/ms2/gameoption.cpp"
     },
     {
@@ -15194,7 +15194,7 @@
      "element": "ms2 > option",
      "reader": "FUN_1412438f0",
      "reader_va": "0x1412438f0",
-     "line": 1993,
+     "line": 2006,
      "source": "src/ms2/client/ms2/gameoption.cpp"
     },
     {
@@ -15207,7 +15207,7 @@
      "element": "ms2 > option",
      "reader": "FUN_1412438f0",
      "reader_va": "0x1412438f0",
-     "line": 2011,
+     "line": 2024,
      "source": "src/ms2/client/ms2/gameoption.cpp"
     },
     {
@@ -15220,7 +15220,7 @@
      "element": "ms2 > option",
      "reader": "FUN_1412438f0",
      "reader_va": "0x1412438f0",
-     "line": 2013,
+     "line": 2026,
      "source": "src/ms2/client/ms2/gameoption.cpp"
     }
    ],
@@ -15255,7 +15255,7 @@
      "element": "ms2 > option",
      "reader": "FUN_1412438f0",
      "reader_va": "0x1412438f0",
-     "line": 1957,
+     "line": 1970,
      "source": "src/ms2/client/ms2/gameoption.cpp"
     },
     {
@@ -15268,7 +15268,7 @@
      "element": "ms2 > option",
      "reader": "FUN_1412438f0",
      "reader_va": "0x1412438f0",
-     "line": 1959,
+     "line": 1972,
      "source": "src/ms2/client/ms2/gameoption.cpp"
     },
     {
@@ -15281,7 +15281,7 @@
      "element": "ms2 > option",
      "reader": "FUN_1412438f0",
      "reader_va": "0x1412438f0",
-     "line": 1993,
+     "line": 2006,
      "source": "src/ms2/client/ms2/gameoption.cpp"
     },
     {
@@ -15294,7 +15294,7 @@
      "element": "ms2 > option",
      "reader": "FUN_1412438f0",
      "reader_va": "0x1412438f0",
-     "line": 2011,
+     "line": 2024,
      "source": "src/ms2/client/ms2/gameoption.cpp"
     },
     {
@@ -15307,7 +15307,7 @@
      "element": "ms2 > option",
      "reader": "FUN_1412438f0",
      "reader_va": "0x1412438f0",
-     "line": 2013,
+     "line": 2026,
      "source": "src/ms2/client/ms2/gameoption.cpp"
     }
    ],
@@ -15968,7 +15968,7 @@
      "element": "ms2 > key",
      "reader": "LoadKeySettingTable",
      "reader_va": "0x14142fff0",
-     "line": 2163,
+     "line": 2164,
      "source": "src/ms2/client/ms2/keytable.cpp"
     },
     {
@@ -15981,7 +15981,7 @@
      "element": "ms2 > key",
      "reader": "LoadKeySettingTable",
      "reader_va": "0x14142fff0",
-     "line": 2170,
+     "line": 2171,
      "source": "src/ms2/client/ms2/keytable.cpp"
     },
     {
@@ -15994,7 +15994,7 @@
      "element": "ms2 > key",
      "reader": "LoadKeySettingTable",
      "reader_va": "0x14142fff0",
-     "line": 2171,
+     "line": 2172,
      "source": "src/ms2/client/ms2/keytable.cpp"
     },
     {
@@ -16007,7 +16007,7 @@
      "element": "ms2 > key",
      "reader": "LoadKeySettingTable",
      "reader_va": "0x14142fff0",
-     "line": 2172,
+     "line": 2173,
      "source": "src/ms2/client/ms2/keytable.cpp"
     },
     {
@@ -16020,7 +16020,7 @@
      "element": "ms2 > key",
      "reader": "LoadKeySettingTable",
      "reader_va": "0x14142fff0",
-     "line": 2173,
+     "line": 2174,
      "source": "src/ms2/client/ms2/keytable.cpp"
     },
     {
@@ -16033,7 +16033,7 @@
      "element": "ms2 > key",
      "reader": "LoadKeySettingTable",
      "reader_va": "0x14142fff0",
-     "line": 2174,
+     "line": 2175,
      "source": "src/ms2/client/ms2/keytable.cpp"
     },
     {
@@ -16046,7 +16046,7 @@
      "element": "ms2 > key",
      "reader": "LoadKeySettingTable",
      "reader_va": "0x14142fff0",
-     "line": 2175,
+     "line": 2176,
      "source": "src/ms2/client/ms2/keytable.cpp"
     }
    ],
@@ -16081,7 +16081,7 @@
      "element": "",
      "reader": "Load",
      "reader_va": "0x140d44100",
-     "line": 104,
+     "line": 92,
      "source": "src/ms2/client/ms2/loadingimagetable.cpp"
     },
     {
@@ -16094,7 +16094,7 @@
      "element": "",
      "reader": "Load",
      "reader_va": "0x140d44100",
-     "line": 105,
+     "line": 93,
      "source": "src/ms2/client/ms2/loadingimagetable.cpp"
     },
     {
@@ -16107,7 +16107,7 @@
      "element": "",
      "reader": "Load",
      "reader_va": "0x140d44100",
-     "line": 106,
+     "line": 94,
      "source": "src/ms2/client/ms2/loadingimagetable.cpp"
     },
     {
@@ -16120,7 +16120,7 @@
      "element": "",
      "reader": "Load",
      "reader_va": "0x140d44100",
-     "line": 109,
+     "line": 97,
      "source": "src/ms2/client/ms2/loadingimagetable.cpp"
     },
     {
@@ -16146,7 +16146,7 @@
      "element": "ms2 > image",
      "reader": "Load",
      "reader_va": "0x140d44590",
-     "line": 196,
+     "line": 187,
      "source": "src/ms2/client/ms2/loadingimagetable.cpp"
     },
     {
@@ -16159,7 +16159,7 @@
      "element": "ms2 > image",
      "reader": "Load",
      "reader_va": "0x140d44590",
-     "line": 219,
+     "line": 210,
      "source": "src/ms2/client/ms2/loadingimagetable.cpp"
     }
    ],
@@ -16195,7 +16195,7 @@
      "element": "ms2 > type",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 319,
+     "line": 320,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -16208,7 +16208,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 325,
+     "line": 326,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -16221,7 +16221,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 327,
+     "line": 328,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -16234,7 +16234,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 331,
+     "line": 332,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -16247,7 +16247,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 335,
+     "line": 336,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -16260,7 +16260,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 336,
+     "line": 337,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -16273,7 +16273,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 337,
+     "line": 338,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -16286,7 +16286,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 338,
+     "line": 339,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -16299,7 +16299,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 339,
+     "line": 340,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -16312,7 +16312,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 340,
+     "line": 341,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -16325,7 +16325,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 341,
+     "line": 342,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -16338,7 +16338,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 342,
+     "line": 343,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -16351,7 +16351,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 343,
+     "line": 344,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -16364,7 +16364,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 344,
+     "line": 345,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -16377,7 +16377,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 345,
+     "line": 346,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -16390,7 +16390,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 346,
+     "line": 347,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -16403,7 +16403,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 347,
+     "line": 348,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -16416,7 +16416,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 348,
+     "line": 349,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -16429,7 +16429,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 349,
+     "line": 350,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -16442,7 +16442,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 350,
+     "line": 351,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -16455,7 +16455,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 351,
+     "line": 352,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -16468,7 +16468,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 352,
+     "line": 353,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -16481,7 +16481,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 353,
+     "line": 354,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     }
    ],
@@ -16859,7 +16859,7 @@
      "element": "",
      "reader": "LoadStatNames",
      "reader_va": "0x14082e5b0",
-     "line": 165,
+     "line": 166,
      "source": "src/ms2/commonfiles/stat.cpp"
     },
     {
@@ -16872,7 +16872,7 @@
      "element": "",
      "reader": "LoadStatNames",
      "reader_va": "0x14082e5b0",
-     "line": 166,
+     "line": 167,
      "source": "src/ms2/commonfiles/stat.cpp"
     },
     {
@@ -16885,7 +16885,7 @@
      "element": "",
      "reader": "LoadStatDefinitions",
      "reader_va": "0x14082e7b0",
-     "line": 193,
+     "line": 194,
      "source": "src/ms2/commonfiles/stat.cpp"
     },
     {
@@ -16898,7 +16898,7 @@
      "element": "",
      "reader": "LoadStatDefinitions",
      "reader_va": "0x14082e7b0",
-     "line": 194,
+     "line": 195,
      "source": "src/ms2/commonfiles/stat.cpp"
     },
     {
@@ -16911,7 +16911,7 @@
      "element": "",
      "reader": "LoadStatDefinitions",
      "reader_va": "0x14082e7b0",
-     "line": 195,
+     "line": 196,
      "source": "src/ms2/commonfiles/stat.cpp"
     },
     {
@@ -16924,7 +16924,7 @@
      "element": "",
      "reader": "LoadStatDefinitions",
      "reader_va": "0x14082e7b0",
-     "line": 196,
+     "line": 197,
      "source": "src/ms2/commonfiles/stat.cpp"
     },
     {
@@ -16937,7 +16937,7 @@
      "element": "",
      "reader": "LoadStatDefinitions",
      "reader_va": "0x14082e7b0",
-     "line": 197,
+     "line": 198,
      "source": "src/ms2/commonfiles/stat.cpp"
     },
     {
@@ -17080,7 +17080,7 @@
      "element": "DebugLevel",
      "reader": "LoadOptimization",
      "reader_va": "0x14161c490",
-     "line": 408,
+     "line": 409,
      "source": "src/ms2/client/ms2/optimizer.cpp"
     },
     {
@@ -17093,7 +17093,7 @@
      "element": "IndoorInstancing",
      "reader": "LoadOptimization",
      "reader_va": "0x14161c490",
-     "line": 394,
+     "line": 395,
      "source": "src/ms2/client/ms2/optimizer.cpp"
     },
     {
@@ -17106,7 +17106,7 @@
      "element": "MS2KFM",
      "reader": "LoadOptimization",
      "reader_va": "0x14161c490",
-     "line": 400,
+     "line": 401,
      "source": "src/ms2/client/ms2/optimizer.cpp"
     },
     {
@@ -17119,7 +17119,7 @@
      "element": "MeshMergeItem",
      "reader": "LoadOptimization",
      "reader_va": "0x14161c490",
-     "line": 406,
+     "line": 407,
      "source": "src/ms2/client/ms2/optimizer.cpp"
     },
     {
@@ -17132,7 +17132,7 @@
      "element": "MeshMergeSkin",
      "reader": "LoadOptimization",
      "reader_va": "0x14161c490",
-     "line": 404,
+     "line": 405,
      "source": "src/ms2/client/ms2/optimizer.cpp"
     },
     {
@@ -17145,7 +17145,7 @@
      "element": "Piece",
      "reader": "LoadOptimization",
      "reader_va": "0x14161c490",
-     "line": 402,
+     "line": 403,
      "source": "src/ms2/client/ms2/optimizer.cpp"
     },
     {
@@ -17158,7 +17158,7 @@
      "element": "ProgressiveLoading",
      "reader": "LoadOptimization",
      "reader_va": "0x14161c490",
-     "line": 396,
+     "line": 397,
      "source": "src/ms2/client/ms2/optimizer.cpp"
     },
     {
@@ -17171,7 +17171,7 @@
      "element": "RemoveShadowEntity",
      "reader": "LoadOptimization",
      "reader_va": "0x14161c490",
-     "line": 398,
+     "line": 399,
      "source": "src/ms2/client/ms2/optimizer.cpp"
     },
     {
@@ -17340,7 +17340,7 @@
      "element": "exceptItemRender",
      "reader": "LoadOptimization",
      "reader_va": "0x14161c490",
-     "line": 392,
+     "line": 393,
      "source": "src/ms2/client/ms2/optimizer.cpp"
     },
     {
@@ -17457,7 +17457,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141813f10",
      "reader_va": "0x141813f10",
-     "line": 1069,
+     "line": 1064,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -17470,7 +17470,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141813f10",
      "reader_va": "0x141813f10",
-     "line": 1070,
+     "line": 1065,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -17483,7 +17483,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141814310",
      "reader_va": "0x141814310",
-     "line": 1105,
+     "line": 1100,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -17743,7 +17743,7 @@
      "element": "ms2 > type",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 319,
+     "line": 320,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -17756,7 +17756,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 325,
+     "line": 326,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -17769,7 +17769,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 327,
+     "line": 328,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -17782,7 +17782,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 331,
+     "line": 332,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -17795,7 +17795,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 335,
+     "line": 336,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -17808,7 +17808,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 336,
+     "line": 337,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -17821,7 +17821,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 337,
+     "line": 338,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -17834,7 +17834,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 338,
+     "line": 339,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -17847,7 +17847,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 339,
+     "line": 340,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -17860,7 +17860,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 340,
+     "line": 341,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -17873,7 +17873,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 341,
+     "line": 342,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -17886,7 +17886,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 342,
+     "line": 343,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -17899,7 +17899,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 343,
+     "line": 344,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -17912,7 +17912,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 344,
+     "line": 345,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -17925,7 +17925,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 345,
+     "line": 346,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -17938,7 +17938,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 346,
+     "line": 347,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -17951,7 +17951,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 347,
+     "line": 348,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -17964,7 +17964,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 348,
+     "line": 349,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -17977,7 +17977,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 349,
+     "line": 350,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -17990,7 +17990,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 350,
+     "line": 351,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -18003,7 +18003,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 351,
+     "line": 352,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -18016,7 +18016,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 352,
+     "line": 353,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -18029,7 +18029,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 353,
+     "line": 354,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -18055,7 +18055,7 @@
      "element": "multiSceneUpdate",
      "reader": "LoadOptimization",
      "reader_va": "0x14161c490",
-     "line": 388,
+     "line": 389,
      "source": "src/ms2/client/ms2/optimizer.cpp"
     },
     {
@@ -18614,7 +18614,7 @@
      "element": "removeExtraData",
      "reader": "LoadOptimization",
      "reader_va": "0x14161c490",
-     "line": 390,
+     "line": 391,
      "source": "src/ms2/client/ms2/optimizer.cpp"
     },
     {
@@ -18996,7 +18996,7 @@
      "element": "",
      "reader": "LoadStatNames",
      "reader_va": "0x14082e5b0",
-     "line": 165,
+     "line": 166,
      "source": "src/ms2/commonfiles/stat.cpp"
     },
     {
@@ -19009,7 +19009,7 @@
      "element": "",
      "reader": "LoadStatNames",
      "reader_va": "0x14082e5b0",
-     "line": 166,
+     "line": 167,
      "source": "src/ms2/commonfiles/stat.cpp"
     },
     {
@@ -19022,7 +19022,7 @@
      "element": "",
      "reader": "LoadStatDefinitions",
      "reader_va": "0x14082e7b0",
-     "line": 193,
+     "line": 194,
      "source": "src/ms2/commonfiles/stat.cpp"
     },
     {
@@ -19035,7 +19035,7 @@
      "element": "",
      "reader": "LoadStatDefinitions",
      "reader_va": "0x14082e7b0",
-     "line": 194,
+     "line": 195,
      "source": "src/ms2/commonfiles/stat.cpp"
     },
     {
@@ -19048,7 +19048,7 @@
      "element": "",
      "reader": "LoadStatDefinitions",
      "reader_va": "0x14082e7b0",
-     "line": 195,
+     "line": 196,
      "source": "src/ms2/commonfiles/stat.cpp"
     },
     {
@@ -19061,7 +19061,7 @@
      "element": "",
      "reader": "LoadStatDefinitions",
      "reader_va": "0x14082e7b0",
-     "line": 196,
+     "line": 197,
      "source": "src/ms2/commonfiles/stat.cpp"
     },
     {
@@ -19074,7 +19074,7 @@
      "element": "",
      "reader": "LoadStatDefinitions",
      "reader_va": "0x14082e7b0",
-     "line": 197,
+     "line": 198,
      "source": "src/ms2/commonfiles/stat.cpp"
     },
     {
@@ -19217,7 +19217,7 @@
      "element": "DebugLevel",
      "reader": "LoadOptimization",
      "reader_va": "0x14161c490",
-     "line": 408,
+     "line": 409,
      "source": "src/ms2/client/ms2/optimizer.cpp"
     },
     {
@@ -19230,7 +19230,7 @@
      "element": "IndoorInstancing",
      "reader": "LoadOptimization",
      "reader_va": "0x14161c490",
-     "line": 394,
+     "line": 395,
      "source": "src/ms2/client/ms2/optimizer.cpp"
     },
     {
@@ -19243,7 +19243,7 @@
      "element": "MS2KFM",
      "reader": "LoadOptimization",
      "reader_va": "0x14161c490",
-     "line": 400,
+     "line": 401,
      "source": "src/ms2/client/ms2/optimizer.cpp"
     },
     {
@@ -19256,7 +19256,7 @@
      "element": "MeshMergeItem",
      "reader": "LoadOptimization",
      "reader_va": "0x14161c490",
-     "line": 406,
+     "line": 407,
      "source": "src/ms2/client/ms2/optimizer.cpp"
     },
     {
@@ -19269,7 +19269,7 @@
      "element": "MeshMergeSkin",
      "reader": "LoadOptimization",
      "reader_va": "0x14161c490",
-     "line": 404,
+     "line": 405,
      "source": "src/ms2/client/ms2/optimizer.cpp"
     },
     {
@@ -19282,7 +19282,7 @@
      "element": "Piece",
      "reader": "LoadOptimization",
      "reader_va": "0x14161c490",
-     "line": 402,
+     "line": 403,
      "source": "src/ms2/client/ms2/optimizer.cpp"
     },
     {
@@ -19295,7 +19295,7 @@
      "element": "ProgressiveLoading",
      "reader": "LoadOptimization",
      "reader_va": "0x14161c490",
-     "line": 396,
+     "line": 397,
      "source": "src/ms2/client/ms2/optimizer.cpp"
     },
     {
@@ -19308,7 +19308,7 @@
      "element": "RemoveShadowEntity",
      "reader": "LoadOptimization",
      "reader_va": "0x14161c490",
-     "line": 398,
+     "line": 399,
      "source": "src/ms2/client/ms2/optimizer.cpp"
     },
     {
@@ -19477,7 +19477,7 @@
      "element": "exceptItemRender",
      "reader": "LoadOptimization",
      "reader_va": "0x14161c490",
-     "line": 392,
+     "line": 393,
      "source": "src/ms2/client/ms2/optimizer.cpp"
     },
     {
@@ -19594,7 +19594,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141813f10",
      "reader_va": "0x141813f10",
-     "line": 1069,
+     "line": 1064,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -19607,7 +19607,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141813f10",
      "reader_va": "0x141813f10",
-     "line": 1070,
+     "line": 1065,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -19620,7 +19620,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141814310",
      "reader_va": "0x141814310",
-     "line": 1105,
+     "line": 1100,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -19880,7 +19880,7 @@
      "element": "ms2 > type",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 319,
+     "line": 320,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -19893,7 +19893,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 325,
+     "line": 326,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -19906,7 +19906,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 327,
+     "line": 328,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -19919,7 +19919,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 331,
+     "line": 332,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -19932,7 +19932,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 335,
+     "line": 336,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -19945,7 +19945,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 336,
+     "line": 337,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -19958,7 +19958,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 337,
+     "line": 338,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -19971,7 +19971,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 338,
+     "line": 339,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -19984,7 +19984,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 339,
+     "line": 340,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -19997,7 +19997,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 340,
+     "line": 341,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -20010,7 +20010,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 341,
+     "line": 342,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -20023,7 +20023,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 342,
+     "line": 343,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -20036,7 +20036,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 343,
+     "line": 344,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -20049,7 +20049,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 344,
+     "line": 345,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -20062,7 +20062,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 345,
+     "line": 346,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -20075,7 +20075,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 346,
+     "line": 347,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -20088,7 +20088,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 347,
+     "line": 348,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -20101,7 +20101,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 348,
+     "line": 349,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -20114,7 +20114,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 349,
+     "line": 350,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -20127,7 +20127,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 350,
+     "line": 351,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -20140,7 +20140,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 351,
+     "line": 352,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -20153,7 +20153,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 352,
+     "line": 353,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -20166,7 +20166,7 @@
      "element": "ms2 > type > move",
      "reader": "LoadMagicPath",
      "reader_va": "0x14145c4d0",
-     "line": 353,
+     "line": 354,
      "source": "src/ms2/client/ms2/magicdata.cpp"
     },
     {
@@ -20192,7 +20192,7 @@
      "element": "multiSceneUpdate",
      "reader": "LoadOptimization",
      "reader_va": "0x14161c490",
-     "line": 388,
+     "line": 389,
      "source": "src/ms2/client/ms2/optimizer.cpp"
     },
     {
@@ -20751,7 +20751,7 @@
      "element": "removeExtraData",
      "reader": "LoadOptimization",
      "reader_va": "0x14161c490",
-     "line": 390,
+     "line": 391,
      "source": "src/ms2/client/ms2/optimizer.cpp"
     },
     {
@@ -20835,7 +20835,7 @@
      "element": "DebugLevel",
      "reader": "LoadOptimization",
      "reader_va": "0x14161c490",
-     "line": 408,
+     "line": 409,
      "source": "src/ms2/client/ms2/optimizer.cpp"
     },
     {
@@ -20848,7 +20848,7 @@
      "element": "IndoorInstancing",
      "reader": "LoadOptimization",
      "reader_va": "0x14161c490",
-     "line": 394,
+     "line": 395,
      "source": "src/ms2/client/ms2/optimizer.cpp"
     },
     {
@@ -20861,7 +20861,7 @@
      "element": "MS2KFM",
      "reader": "LoadOptimization",
      "reader_va": "0x14161c490",
-     "line": 400,
+     "line": 401,
      "source": "src/ms2/client/ms2/optimizer.cpp"
     },
     {
@@ -20874,7 +20874,7 @@
      "element": "MeshMergeItem",
      "reader": "LoadOptimization",
      "reader_va": "0x14161c490",
-     "line": 406,
+     "line": 407,
      "source": "src/ms2/client/ms2/optimizer.cpp"
     },
     {
@@ -20887,7 +20887,7 @@
      "element": "MeshMergeSkin",
      "reader": "LoadOptimization",
      "reader_va": "0x14161c490",
-     "line": 404,
+     "line": 405,
      "source": "src/ms2/client/ms2/optimizer.cpp"
     },
     {
@@ -20900,7 +20900,7 @@
      "element": "Piece",
      "reader": "LoadOptimization",
      "reader_va": "0x14161c490",
-     "line": 402,
+     "line": 403,
      "source": "src/ms2/client/ms2/optimizer.cpp"
     },
     {
@@ -20913,7 +20913,7 @@
      "element": "ProgressiveLoading",
      "reader": "LoadOptimization",
      "reader_va": "0x14161c490",
-     "line": 396,
+     "line": 397,
      "source": "src/ms2/client/ms2/optimizer.cpp"
     },
     {
@@ -20926,7 +20926,7 @@
      "element": "RemoveShadowEntity",
      "reader": "LoadOptimization",
      "reader_va": "0x14161c490",
-     "line": 398,
+     "line": 399,
      "source": "src/ms2/client/ms2/optimizer.cpp"
     },
     {
@@ -20939,7 +20939,7 @@
      "element": "exceptItemRender",
      "reader": "LoadOptimization",
      "reader_va": "0x14161c490",
-     "line": 392,
+     "line": 393,
      "source": "src/ms2/client/ms2/optimizer.cpp"
     },
     {
@@ -20952,7 +20952,7 @@
      "element": "multiSceneUpdate",
      "reader": "LoadOptimization",
      "reader_va": "0x14161c490",
-     "line": 388,
+     "line": 389,
      "source": "src/ms2/client/ms2/optimizer.cpp"
     },
     {
@@ -20965,7 +20965,7 @@
      "element": "removeExtraData",
      "reader": "LoadOptimization",
      "reader_va": "0x14161c490",
-     "line": 390,
+     "line": 391,
      "source": "src/ms2/client/ms2/optimizer.cpp"
     }
    ],
@@ -21097,7 +21097,7 @@
      "element": "ms2 > chapter",
      "reader": "FUN_1416e7c00",
      "reader_va": "0x1416e7c00",
-     "line": 710,
+     "line": 705,
      "source": "src/ms2/client/ms2/questuidata.cpp"
     },
     {
@@ -21110,7 +21110,7 @@
      "element": "ms2 > quest",
      "reader": "FUN_1416e4590",
      "reader_va": "0x1416e4590",
-     "line": 200,
+     "line": 195,
      "source": "src/ms2/client/ms2/questuidata.cpp"
     }
    ],
@@ -22961,7 +22961,7 @@
      "element": "",
      "reader": "Load",
      "reader_va": "0x14180bd40",
-     "line": 110,
+     "line": 111,
      "source": "src/ms2/client/ms2/storybooktable.cpp"
     },
     {
@@ -22974,7 +22974,7 @@
      "element": "",
      "reader": "Load",
      "reader_va": "0x14180bd40",
-     "line": 111,
+     "line": 112,
      "source": "src/ms2/client/ms2/storybooktable.cpp"
     },
     {
@@ -23052,7 +23052,7 @@
      "element": "page",
      "reader": "Load",
      "reader_va": "0x14180bd40",
-     "line": 124,
+     "line": 125,
      "source": "src/ms2/client/ms2/storybooktable.cpp"
     },
     {
@@ -23065,7 +23065,7 @@
      "element": "page",
      "reader": "Load",
      "reader_va": "0x14180bd40",
-     "line": 125,
+     "line": 126,
      "source": "src/ms2/client/ms2/storybooktable.cpp"
     },
     {
@@ -23078,7 +23078,7 @@
      "element": "page",
      "reader": "Load",
      "reader_va": "0x14180bd40",
-     "line": 126,
+     "line": 127,
      "source": "src/ms2/client/ms2/storybooktable.cpp"
     }
    ],
@@ -23113,7 +23113,7 @@
      "element": "",
      "reader": "FUN_141814cf0",
      "reader_va": "0x141814cf0",
-     "line": 1201,
+     "line": 1196,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23126,7 +23126,7 @@
      "element": "",
      "reader": "FUN_141814cf0",
      "reader_va": "0x141814cf0",
-     "line": 1203,
+     "line": 1198,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23139,7 +23139,7 @@
      "element": "",
      "reader": "FUN_141815650",
      "reader_va": "0x141815650",
-     "line": 1269,
+     "line": 1264,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23217,7 +23217,7 @@
      "element": "ms2 > key",
      "reader": "Load",
      "reader_va": "0x141810f70",
-     "line": 626,
+     "line": 621,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23230,7 +23230,7 @@
      "element": "ms2 > key",
      "reader": "Load",
      "reader_va": "0x141810f70",
-     "line": 627,
+     "line": 622,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23243,7 +23243,7 @@
      "element": "ms2 > key",
      "reader": "Load",
      "reader_va": "0x141810f70",
-     "line": 628,
+     "line": 623,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23256,7 +23256,7 @@
      "element": "ms2 > key",
      "reader": "Load",
      "reader_va": "0x141810f70",
-     "line": 629,
+     "line": 624,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23269,7 +23269,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141813f10",
      "reader_va": "0x141813f10",
-     "line": 1069,
+     "line": 1064,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23282,7 +23282,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141813f10",
      "reader_va": "0x141813f10",
-     "line": 1070,
+     "line": 1065,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23295,7 +23295,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141814310",
      "reader_va": "0x141814310",
-     "line": 1105,
+     "line": 1100,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23308,7 +23308,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141814750",
      "reader_va": "0x141814750",
-     "line": 1139,
+     "line": 1134,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     }
    ],
@@ -23343,7 +23343,7 @@
      "element": "",
      "reader": "FUN_141814cf0",
      "reader_va": "0x141814cf0",
-     "line": 1201,
+     "line": 1196,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23356,7 +23356,7 @@
      "element": "",
      "reader": "FUN_141814cf0",
      "reader_va": "0x141814cf0",
-     "line": 1203,
+     "line": 1198,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23369,7 +23369,7 @@
      "element": "",
      "reader": "FUN_141815650",
      "reader_va": "0x141815650",
-     "line": 1269,
+     "line": 1264,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23447,7 +23447,7 @@
      "element": "ms2 > key",
      "reader": "Load",
      "reader_va": "0x141810f70",
-     "line": 626,
+     "line": 621,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23460,7 +23460,7 @@
      "element": "ms2 > key",
      "reader": "Load",
      "reader_va": "0x141810f70",
-     "line": 627,
+     "line": 622,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23473,7 +23473,7 @@
      "element": "ms2 > key",
      "reader": "Load",
      "reader_va": "0x141810f70",
-     "line": 628,
+     "line": 623,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23486,7 +23486,7 @@
      "element": "ms2 > key",
      "reader": "Load",
      "reader_va": "0x141810f70",
-     "line": 629,
+     "line": 624,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23499,7 +23499,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141813f10",
      "reader_va": "0x141813f10",
-     "line": 1069,
+     "line": 1064,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23512,7 +23512,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141813f10",
      "reader_va": "0x141813f10",
-     "line": 1070,
+     "line": 1065,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23525,7 +23525,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141814310",
      "reader_va": "0x141814310",
-     "line": 1105,
+     "line": 1100,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23538,7 +23538,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141814750",
      "reader_va": "0x141814750",
-     "line": 1139,
+     "line": 1134,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     }
    ],
@@ -23573,7 +23573,7 @@
      "element": "",
      "reader": "FUN_141814cf0",
      "reader_va": "0x141814cf0",
-     "line": 1201,
+     "line": 1196,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23586,7 +23586,7 @@
      "element": "",
      "reader": "FUN_141814cf0",
      "reader_va": "0x141814cf0",
-     "line": 1203,
+     "line": 1198,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23599,7 +23599,7 @@
      "element": "",
      "reader": "FUN_141815650",
      "reader_va": "0x141815650",
-     "line": 1269,
+     "line": 1264,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23677,7 +23677,7 @@
      "element": "ms2 > key",
      "reader": "Load",
      "reader_va": "0x141810f70",
-     "line": 626,
+     "line": 621,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23690,7 +23690,7 @@
      "element": "ms2 > key",
      "reader": "Load",
      "reader_va": "0x141810f70",
-     "line": 627,
+     "line": 622,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23703,7 +23703,7 @@
      "element": "ms2 > key",
      "reader": "Load",
      "reader_va": "0x141810f70",
-     "line": 628,
+     "line": 623,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23716,7 +23716,7 @@
      "element": "ms2 > key",
      "reader": "Load",
      "reader_va": "0x141810f70",
-     "line": 629,
+     "line": 624,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23729,7 +23729,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141813f10",
      "reader_va": "0x141813f10",
-     "line": 1069,
+     "line": 1064,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23742,7 +23742,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141813f10",
      "reader_va": "0x141813f10",
-     "line": 1070,
+     "line": 1065,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23755,7 +23755,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141814310",
      "reader_va": "0x141814310",
-     "line": 1105,
+     "line": 1100,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23768,7 +23768,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141814750",
      "reader_va": "0x141814750",
-     "line": 1139,
+     "line": 1134,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     }
    ],
@@ -23808,7 +23808,7 @@
      "element": "",
      "reader": "FUN_141814cf0",
      "reader_va": "0x141814cf0",
-     "line": 1201,
+     "line": 1196,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23821,7 +23821,7 @@
      "element": "",
      "reader": "FUN_141814cf0",
      "reader_va": "0x141814cf0",
-     "line": 1203,
+     "line": 1198,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23834,7 +23834,7 @@
      "element": "",
      "reader": "FUN_141815650",
      "reader_va": "0x141815650",
-     "line": 1269,
+     "line": 1264,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23912,7 +23912,7 @@
      "element": "ms2 > key",
      "reader": "Load",
      "reader_va": "0x141810f70",
-     "line": 626,
+     "line": 621,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23925,7 +23925,7 @@
      "element": "ms2 > key",
      "reader": "Load",
      "reader_va": "0x141810f70",
-     "line": 627,
+     "line": 622,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23938,7 +23938,7 @@
      "element": "ms2 > key",
      "reader": "Load",
      "reader_va": "0x141810f70",
-     "line": 628,
+     "line": 623,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23951,7 +23951,7 @@
      "element": "ms2 > key",
      "reader": "Load",
      "reader_va": "0x141810f70",
-     "line": 629,
+     "line": 624,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23964,7 +23964,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141813f10",
      "reader_va": "0x141813f10",
-     "line": 1069,
+     "line": 1064,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23977,7 +23977,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141813f10",
      "reader_va": "0x141813f10",
-     "line": 1070,
+     "line": 1065,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -23990,7 +23990,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141814310",
      "reader_va": "0x141814310",
-     "line": 1105,
+     "line": 1100,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -24003,7 +24003,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141814750",
      "reader_va": "0x141814750",
-     "line": 1139,
+     "line": 1134,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     }
    ],
@@ -24038,7 +24038,7 @@
      "element": "",
      "reader": "FUN_141814cf0",
      "reader_va": "0x141814cf0",
-     "line": 1201,
+     "line": 1196,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -24051,7 +24051,7 @@
      "element": "",
      "reader": "FUN_141814cf0",
      "reader_va": "0x141814cf0",
-     "line": 1203,
+     "line": 1198,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -24064,7 +24064,7 @@
      "element": "",
      "reader": "FUN_141815650",
      "reader_va": "0x141815650",
-     "line": 1269,
+     "line": 1264,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -24142,7 +24142,7 @@
      "element": "ms2 > key",
      "reader": "Load",
      "reader_va": "0x141810f70",
-     "line": 626,
+     "line": 621,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -24155,7 +24155,7 @@
      "element": "ms2 > key",
      "reader": "Load",
      "reader_va": "0x141810f70",
-     "line": 627,
+     "line": 622,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -24168,7 +24168,7 @@
      "element": "ms2 > key",
      "reader": "Load",
      "reader_va": "0x141810f70",
-     "line": 628,
+     "line": 623,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -24181,7 +24181,7 @@
      "element": "ms2 > key",
      "reader": "Load",
      "reader_va": "0x141810f70",
-     "line": 629,
+     "line": 624,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -24194,7 +24194,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141813f10",
      "reader_va": "0x141813f10",
-     "line": 1069,
+     "line": 1064,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -24207,7 +24207,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141813f10",
      "reader_va": "0x141813f10",
-     "line": 1070,
+     "line": 1065,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -24220,7 +24220,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141814310",
      "reader_va": "0x141814310",
-     "line": 1105,
+     "line": 1100,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -24233,7 +24233,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141814750",
      "reader_va": "0x141814750",
-     "line": 1139,
+     "line": 1134,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     }
    ],
@@ -24273,7 +24273,7 @@
      "element": "",
      "reader": "FUN_141814cf0",
      "reader_va": "0x141814cf0",
-     "line": 1201,
+     "line": 1196,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -24286,7 +24286,7 @@
      "element": "",
      "reader": "FUN_141814cf0",
      "reader_va": "0x141814cf0",
-     "line": 1203,
+     "line": 1198,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -24299,7 +24299,7 @@
      "element": "",
      "reader": "FUN_141815650",
      "reader_va": "0x141815650",
-     "line": 1269,
+     "line": 1264,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -24377,7 +24377,7 @@
      "element": "ms2 > key",
      "reader": "Load",
      "reader_va": "0x141810f70",
-     "line": 626,
+     "line": 621,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -24390,7 +24390,7 @@
      "element": "ms2 > key",
      "reader": "Load",
      "reader_va": "0x141810f70",
-     "line": 627,
+     "line": 622,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -24403,7 +24403,7 @@
      "element": "ms2 > key",
      "reader": "Load",
      "reader_va": "0x141810f70",
-     "line": 628,
+     "line": 623,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -24416,7 +24416,7 @@
      "element": "ms2 > key",
      "reader": "Load",
      "reader_va": "0x141810f70",
-     "line": 629,
+     "line": 624,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -24429,7 +24429,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141813f10",
      "reader_va": "0x141813f10",
-     "line": 1069,
+     "line": 1064,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -24442,7 +24442,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141813f10",
      "reader_va": "0x141813f10",
-     "line": 1070,
+     "line": 1065,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -24455,7 +24455,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141814310",
      "reader_va": "0x141814310",
-     "line": 1105,
+     "line": 1100,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -24468,7 +24468,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141814750",
      "reader_va": "0x141814750",
-     "line": 1139,
+     "line": 1134,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     }
    ],
@@ -24508,7 +24508,7 @@
      "element": "",
      "reader": "FUN_141814cf0",
      "reader_va": "0x141814cf0",
-     "line": 1201,
+     "line": 1196,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -24521,7 +24521,7 @@
      "element": "",
      "reader": "FUN_141814cf0",
      "reader_va": "0x141814cf0",
-     "line": 1203,
+     "line": 1198,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -24534,7 +24534,7 @@
      "element": "",
      "reader": "FUN_141815650",
      "reader_va": "0x141815650",
-     "line": 1269,
+     "line": 1264,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -24612,7 +24612,7 @@
      "element": "ms2 > key",
      "reader": "Load",
      "reader_va": "0x141810f70",
-     "line": 626,
+     "line": 621,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -24625,7 +24625,7 @@
      "element": "ms2 > key",
      "reader": "Load",
      "reader_va": "0x141810f70",
-     "line": 627,
+     "line": 622,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -24638,7 +24638,7 @@
      "element": "ms2 > key",
      "reader": "Load",
      "reader_va": "0x141810f70",
-     "line": 628,
+     "line": 623,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -24651,7 +24651,7 @@
      "element": "ms2 > key",
      "reader": "Load",
      "reader_va": "0x141810f70",
-     "line": 629,
+     "line": 624,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -24664,7 +24664,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141813f10",
      "reader_va": "0x141813f10",
-     "line": 1069,
+     "line": 1064,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -24677,7 +24677,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141813f10",
      "reader_va": "0x141813f10",
-     "line": 1070,
+     "line": 1065,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -24690,7 +24690,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141814310",
      "reader_va": "0x141814310",
-     "line": 1105,
+     "line": 1100,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -24703,7 +24703,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141814750",
      "reader_va": "0x141814750",
-     "line": 1139,
+     "line": 1134,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     }
    ],
@@ -24751,7 +24751,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 720,
+     "line": 718,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -24764,7 +24764,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 862,
+     "line": 860,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -24777,7 +24777,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 863,
+     "line": 861,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -24790,7 +24790,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 867,
+     "line": 865,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -24803,7 +24803,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 868,
+     "line": 866,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -24816,7 +24816,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 883,
+     "line": 881,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -24829,7 +24829,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 884,
+     "line": 882,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -24842,7 +24842,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 910,
+     "line": 908,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -24855,7 +24855,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 919,
+     "line": 917,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -24868,7 +24868,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 920,
+     "line": 918,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -24881,7 +24881,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 921,
+     "line": 919,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -24894,7 +24894,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 922,
+     "line": 920,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -25839,7 +25839,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 720,
+     "line": 718,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -25852,7 +25852,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 862,
+     "line": 860,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -25865,7 +25865,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 863,
+     "line": 861,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -25878,7 +25878,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 867,
+     "line": 865,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -25891,7 +25891,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 868,
+     "line": 866,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -25904,7 +25904,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 883,
+     "line": 881,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -25917,7 +25917,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 884,
+     "line": 882,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -25930,7 +25930,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 910,
+     "line": 908,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -25943,7 +25943,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 919,
+     "line": 917,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -25956,7 +25956,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 920,
+     "line": 918,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -25969,7 +25969,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 921,
+     "line": 919,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -25982,7 +25982,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 922,
+     "line": 920,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -26922,7 +26922,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 720,
+     "line": 718,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -26935,7 +26935,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 862,
+     "line": 860,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -26948,7 +26948,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 863,
+     "line": 861,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -26961,7 +26961,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 867,
+     "line": 865,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -26974,7 +26974,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 868,
+     "line": 866,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -26987,7 +26987,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 883,
+     "line": 881,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -27000,7 +27000,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 884,
+     "line": 882,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -27013,7 +27013,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 910,
+     "line": 908,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -27026,7 +27026,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 919,
+     "line": 917,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -27039,7 +27039,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 920,
+     "line": 918,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -27052,7 +27052,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 921,
+     "line": 919,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -27065,7 +27065,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 922,
+     "line": 920,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -28005,7 +28005,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 720,
+     "line": 718,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -28018,7 +28018,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 862,
+     "line": 860,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -28031,7 +28031,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 863,
+     "line": 861,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -28044,7 +28044,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 867,
+     "line": 865,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -28057,7 +28057,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 868,
+     "line": 866,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -28070,7 +28070,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 883,
+     "line": 881,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -28083,7 +28083,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 884,
+     "line": 882,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -28096,7 +28096,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 910,
+     "line": 908,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -28109,7 +28109,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 919,
+     "line": 917,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -28122,7 +28122,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 920,
+     "line": 918,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -28135,7 +28135,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 921,
+     "line": 919,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -28148,7 +28148,7 @@
      "element": "",
      "reader": "FUN_1418226b0",
      "reader_va": "0x1418226b0",
-     "line": 922,
+     "line": 920,
      "source": "src/ms2/client/ms2/tableexporter.cpp"
     },
     {
@@ -29171,7 +29171,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141813f10",
      "reader_va": "0x141813f10",
-     "line": 1069,
+     "line": 1064,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -29184,7 +29184,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141813f10",
      "reader_va": "0x141813f10",
-     "line": 1070,
+     "line": 1065,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -29197,7 +29197,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141814310",
      "reader_va": "0x141814310",
-     "line": 1105,
+     "line": 1100,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     }
    ],
@@ -29246,7 +29246,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141813f10",
      "reader_va": "0x141813f10",
-     "line": 1069,
+     "line": 1064,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -29259,7 +29259,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141813f10",
      "reader_va": "0x141813f10",
-     "line": 1070,
+     "line": 1065,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -29272,7 +29272,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141814310",
      "reader_va": "0x141814310",
-     "line": 1105,
+     "line": 1100,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -29347,7 +29347,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141813f10",
      "reader_va": "0x141813f10",
-     "line": 1069,
+     "line": 1064,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -29360,7 +29360,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141813f10",
      "reader_va": "0x141813f10",
-     "line": 1070,
+     "line": 1065,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -29373,7 +29373,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141814310",
      "reader_va": "0x141814310",
-     "line": 1105,
+     "line": 1100,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -29447,7 +29447,7 @@
      "element": "ms2 > camera",
      "reader": "LoadCustomizeCamera",
      "reader_va": "0x1418de2b0",
-     "line": 459,
+     "line": 460,
      "source": "src/ms2/client/ms2/uicameraeditdialog.cpp"
     },
     {
@@ -29460,7 +29460,7 @@
      "element": "ms2 > camera",
      "reader": "LoadCustomizeCamera",
      "reader_va": "0x1418de2b0",
-     "line": 460,
+     "line": 461,
      "source": "src/ms2/client/ms2/uicameraeditdialog.cpp"
     },
     {
@@ -29473,7 +29473,7 @@
      "element": "ms2 > camera",
      "reader": "LoadCustomizeCamera",
      "reader_va": "0x1418de2b0",
-     "line": 461,
+     "line": 462,
      "source": "src/ms2/client/ms2/uicameraeditdialog.cpp"
     },
     {
@@ -29486,7 +29486,7 @@
      "element": "ms2 > camera",
      "reader": "LoadCustomizeCamera",
      "reader_va": "0x1418de2b0",
-     "line": 462,
+     "line": 463,
      "source": "src/ms2/client/ms2/uicameraeditdialog.cpp"
     },
     {
@@ -29499,7 +29499,7 @@
      "element": "ms2 > camera",
      "reader": "LoadCustomizeCamera",
      "reader_va": "0x1418de2b0",
-     "line": 463,
+     "line": 464,
      "source": "src/ms2/client/ms2/uicameraeditdialog.cpp"
     },
     {
@@ -29512,7 +29512,7 @@
      "element": "ms2 > camera",
      "reader": "LoadCustomizeCamera",
      "reader_va": "0x1418de2b0",
-     "line": 464,
+     "line": 465,
      "source": "src/ms2/client/ms2/uicameraeditdialog.cpp"
     }
    ],
@@ -29705,7 +29705,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141813f10",
      "reader_va": "0x141813f10",
-     "line": 1069,
+     "line": 1064,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -29718,7 +29718,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141813f10",
      "reader_va": "0x141813f10",
-     "line": 1070,
+     "line": 1065,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -29731,7 +29731,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141814310",
      "reader_va": "0x141814310",
-     "line": 1105,
+     "line": 1100,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     }
    ],
@@ -29779,7 +29779,7 @@
      "element": "ms2 > dungeonMainTab",
      "reader": "Load",
      "reader_va": "0x140c08b50",
-     "line": 246,
+     "line": 239,
      "source": "src/ms2/client/ms2/uidungeoncategory.cpp"
     }
    ],
@@ -29828,7 +29828,7 @@
      "element": "ms2 > gameRankingCategory",
      "reader": "LoadGameRankingCategory",
      "reader_va": "0x140e2e1d0",
-     "line": 521,
+     "line": 509,
      "source": "src/ms2/client/ms2/uigamerankingdialog.cpp"
     },
     {
@@ -29841,7 +29841,7 @@
      "element": "ms2 > gameRankingCategory",
      "reader": "LoadGameRankingCategory",
      "reader_va": "0x140e2e1d0",
-     "line": 525,
+     "line": 513,
      "source": "src/ms2/client/ms2/uigamerankingdialog.cpp"
     },
     {
@@ -29854,7 +29854,7 @@
      "element": "ms2 > gameRankingCategory",
      "reader": "LoadGameRankingCategory",
      "reader_va": "0x140e2e1d0",
-     "line": 526,
+     "line": 514,
      "source": "src/ms2/client/ms2/uigamerankingdialog.cpp"
     },
     {
@@ -29867,7 +29867,7 @@
      "element": "ms2 > gameRankingCategory",
      "reader": "LoadGameRankingCategory",
      "reader_va": "0x140e2e1d0",
-     "line": 527,
+     "line": 515,
      "source": "src/ms2/client/ms2/uigamerankingdialog.cpp"
     },
     {
@@ -29880,7 +29880,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141813f10",
      "reader_va": "0x141813f10",
-     "line": 1069,
+     "line": 1064,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -29893,7 +29893,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141813f10",
      "reader_va": "0x141813f10",
-     "line": 1070,
+     "line": 1065,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -29906,7 +29906,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141814310",
      "reader_va": "0x141814310",
-     "line": 1105,
+     "line": 1100,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     }
    ],
@@ -29954,7 +29954,7 @@
      "element": "ms2 > key",
      "reader": "FUN_14195b970",
      "reader_va": "0x14195b970",
-     "line": 321,
+     "line": 320,
      "source": "src/ms2/client/ms2/uiguideeventarrow.cpp"
     },
     {
@@ -29967,7 +29967,7 @@
      "element": "ms2 > key",
      "reader": "FUN_14195b970",
      "reader_va": "0x14195b970",
-     "line": 322,
+     "line": 321,
      "source": "src/ms2/client/ms2/uiguideeventarrow.cpp"
     },
     {
@@ -29980,7 +29980,7 @@
      "element": "ms2 > key",
      "reader": "FUN_14195b970",
      "reader_va": "0x14195b970",
-     "line": 323,
+     "line": 322,
      "source": "src/ms2/client/ms2/uiguideeventarrow.cpp"
     }
    ],
@@ -30129,7 +30129,7 @@
      "element": "ms2 > job",
      "reader": "LoadJobPreview",
      "reader_va": "0x1419db630",
-     "line": 223,
+     "line": 221,
      "source": "src/ms2/client/ms2/uijobchangedialog.cpp"
     },
     {
@@ -30142,7 +30142,7 @@
      "element": "ms2 > job",
      "reader": "LoadJobPreview",
      "reader_va": "0x1419db630",
-     "line": 224,
+     "line": 222,
      "source": "src/ms2/client/ms2/uijobchangedialog.cpp"
     },
     {
@@ -30155,7 +30155,7 @@
      "element": "ms2 > job > skill",
      "reader": "LoadJobPreview",
      "reader_va": "0x1419db630",
-     "line": 232,
+     "line": 230,
      "source": "src/ms2/client/ms2/uijobchangedialog.cpp"
     },
     {
@@ -30168,7 +30168,7 @@
      "element": "ms2 > job > skill",
      "reader": "LoadJobPreview",
      "reader_va": "0x1419db630",
-     "line": 233,
+     "line": 231,
      "source": "src/ms2/client/ms2/uijobchangedialog.cpp"
     }
    ],
@@ -30203,7 +30203,7 @@
      "element": "ms2 > job",
      "reader": "LoadJobDescription",
      "reader_va": "0x1419db970",
-     "line": 255,
+     "line": 253,
      "source": "src/ms2/client/ms2/uijobchangedialog.cpp"
     }
    ],
@@ -30251,7 +30251,7 @@
      "element": "ms2 > contents",
      "reader": "FUN_140f85ba0",
      "reader_va": "0x140f85ba0",
-     "line": 430,
+     "line": 424,
      "source": "src/ms2/client/ms2/uilevelupguidedialog.cpp"
     },
     {
@@ -30264,7 +30264,7 @@
      "element": "ms2 > contents",
      "reader": "FUN_140f85ba0",
      "reader_va": "0x140f85ba0",
-     "line": 431,
+     "line": 425,
      "source": "src/ms2/client/ms2/uilevelupguidedialog.cpp"
     },
     {
@@ -30277,7 +30277,7 @@
      "element": "ms2 > contents",
      "reader": "FUN_140f85ba0",
      "reader_va": "0x140f85ba0",
-     "line": 432,
+     "line": 426,
      "source": "src/ms2/client/ms2/uilevelupguidedialog.cpp"
     },
     {
@@ -30290,7 +30290,7 @@
      "element": "ms2 > contents",
      "reader": "FUN_140f85ba0",
      "reader_va": "0x140f85ba0",
-     "line": 433,
+     "line": 427,
      "source": "src/ms2/client/ms2/uilevelupguidedialog.cpp"
     },
     {
@@ -30303,7 +30303,7 @@
      "element": "ms2 > contents",
      "reader": "FUN_140f85ba0",
      "reader_va": "0x140f85ba0",
-     "line": 434,
+     "line": 428,
      "source": "src/ms2/client/ms2/uilevelupguidedialog.cpp"
     },
     {
@@ -30316,7 +30316,7 @@
      "element": "ms2 > contents",
      "reader": "FUN_140f85ba0",
      "reader_va": "0x140f85ba0",
-     "line": 435,
+     "line": 429,
      "source": "src/ms2/client/ms2/uilevelupguidedialog.cpp"
     },
     {
@@ -30329,7 +30329,7 @@
      "element": "ms2 > contents",
      "reader": "FUN_140f85ba0",
      "reader_va": "0x140f85ba0",
-     "line": 436,
+     "line": 430,
      "source": "src/ms2/client/ms2/uilevelupguidedialog.cpp"
     },
     {
@@ -30342,7 +30342,7 @@
      "element": "ms2 > contents",
      "reader": "FUN_140f85ba0",
      "reader_va": "0x140f85ba0",
-     "line": 437,
+     "line": 431,
      "source": "src/ms2/client/ms2/uilevelupguidedialog.cpp"
     }
    ],
@@ -30377,7 +30377,7 @@
      "element": "ms2 > CommandSet",
      "reader": "LoadDebugChatCommand",
      "reader_va": "0x141a0d930",
-     "line": 929,
+     "line": 921,
      "source": "src/ms2/client/ms2/uimessenger.cpp"
     },
     {
@@ -30390,7 +30390,7 @@
      "element": "ms2 > CommandSet",
      "reader": "LoadDebugChatCommand",
      "reader_va": "0x141a0d930",
-     "line": 935,
+     "line": 927,
      "source": "src/ms2/client/ms2/uimessenger.cpp"
     },
     {
@@ -30403,7 +30403,7 @@
      "element": "ms2 > CommandSet",
      "reader": "LoadDebugChatCommand",
      "reader_va": "0x141a0d930",
-     "line": 936,
+     "line": 928,
      "source": "src/ms2/client/ms2/uimessenger.cpp"
     },
     {
@@ -30416,7 +30416,7 @@
      "element": "ms2 > CommandSet",
      "reader": "LoadDebugChatCommand",
      "reader_va": "0x141a0d930",
-     "line": 937,
+     "line": 929,
      "source": "src/ms2/client/ms2/uimessenger.cpp"
     },
     {
@@ -30429,7 +30429,7 @@
      "element": "ms2 > CommandSet",
      "reader": "LoadDebugChatCommand",
      "reader_va": "0x141a0d930",
-     "line": 942,
+     "line": 934,
      "source": "src/ms2/client/ms2/uimessenger.cpp"
     }
    ],
@@ -30996,7 +30996,7 @@
      "element": "ms2 > key",
      "reader": "LoadNpcName",
      "reader_va": "0x141a6ec20",
-     "line": 301,
+     "line": 300,
      "source": "src/ms2/client/ms2/uinpcpreviewdialog.cpp"
     }
    ],
@@ -31523,7 +31523,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141813f10",
      "reader_va": "0x141813f10",
-     "line": 1069,
+     "line": 1064,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -31536,7 +31536,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141813f10",
      "reader_va": "0x141813f10",
-     "line": 1070,
+     "line": 1065,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -31549,7 +31549,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141814310",
      "reader_va": "0x141814310",
-     "line": 1105,
+     "line": 1100,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     }
    ],
@@ -32287,7 +32287,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141813f10",
      "reader_va": "0x141813f10",
-     "line": 1069,
+     "line": 1064,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -32300,7 +32300,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141813f10",
      "reader_va": "0x141813f10",
-     "line": 1070,
+     "line": 1065,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -32313,7 +32313,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141814310",
      "reader_va": "0x141814310",
-     "line": 1105,
+     "line": 1100,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     }
    ],
@@ -32713,7 +32713,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141813f10",
      "reader_va": "0x141813f10",
-     "line": 1069,
+     "line": 1064,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -32726,7 +32726,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141813f10",
      "reader_va": "0x141813f10",
-     "line": 1070,
+     "line": 1065,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -32739,7 +32739,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141814310",
      "reader_va": "0x141814310",
-     "line": 1105,
+     "line": 1100,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -32915,7 +32915,7 @@
      "element": "",
      "reader": "Read",
      "reader_va": "0x1401d8bc0",
-     "line": 289,
+     "line": 280,
      "source": "src/ms2/commonfiles/chapterbooktable.cpp"
     },
     {
@@ -32928,7 +32928,7 @@
      "element": "",
      "reader": "Read",
      "reader_va": "0x1401d8bc0",
-     "line": 290,
+     "line": 281,
      "source": "src/ms2/commonfiles/chapterbooktable.cpp"
     },
     {
@@ -32941,7 +32941,7 @@
      "element": "",
      "reader": "Read",
      "reader_va": "0x1401d8bc0",
-     "line": 291,
+     "line": 282,
      "source": "src/ms2/commonfiles/chapterbooktable.cpp"
     },
     {
@@ -48112,7 +48112,7 @@
      "element": "ms2 > item",
      "reader": "LoadBreakItems",
      "reader_va": "0x14052e010",
-     "line": 2937,
+     "line": 2936,
      "source": "src/ms2/commonfiles/item.cpp"
     }
    ],
@@ -48209,7 +48209,7 @@
      "element": "PCBang",
      "reader": "Load",
      "reader_va": "0x14053b830",
-     "line": 374,
+     "line": 375,
      "source": "src/ms2/commonfiles/itemdata.cpp"
     },
     {
@@ -48222,7 +48222,7 @@
      "element": "basic",
      "reader": "Load",
      "reader_va": "0x14053b830",
-     "line": 334,
+     "line": 335,
      "source": "src/ms2/commonfiles/itemdata.cpp"
     },
     {
@@ -48235,7 +48235,7 @@
      "element": "basic",
      "reader": "Load",
      "reader_va": "0x14053b830",
-     "line": 336,
+     "line": 337,
      "source": "src/ms2/commonfiles/itemdata.cpp"
     },
     {
@@ -48300,7 +48300,7 @@
      "element": "ms2 > $strBeauty",
      "reader": "Load",
      "reader_va": "0x1405394c0",
-     "line": 209,
+     "line": 210,
      "source": "src/ms2/commonfiles/itemdata.cpp"
     },
     {
@@ -48313,7 +48313,7 @@
      "element": "ms2 > $strBeauty > $strItem",
      "reader": "Load",
      "reader_va": "0x1405394c0",
-     "line": 222,
+     "line": 223,
      "source": "src/ms2/commonfiles/itemdata.cpp"
     },
     {
@@ -48339,7 +48339,7 @@
      "element": "option",
      "reader": "Load",
      "reader_va": "0x14053b830",
-     "line": 367,
+     "line": 368,
      "source": "src/ms2/commonfiles/itemdata.cpp"
     },
     {
@@ -48352,7 +48352,7 @@
      "element": "option",
      "reader": "Load",
      "reader_va": "0x14053b830",
-     "line": 368,
+     "line": 369,
      "source": "src/ms2/commonfiles/itemdata.cpp"
     },
     {
@@ -48365,7 +48365,7 @@
      "element": "option",
      "reader": "Load",
      "reader_va": "0x14053b830",
-     "line": 369,
+     "line": 370,
      "source": "src/ms2/commonfiles/itemdata.cpp"
     },
     {
@@ -48378,7 +48378,7 @@
      "element": "option",
      "reader": "Load",
      "reader_va": "0x14053b830",
-     "line": 370,
+     "line": 371,
      "source": "src/ms2/commonfiles/itemdata.cpp"
     },
     {
@@ -48391,7 +48391,7 @@
      "element": "property",
      "reader": "Load",
      "reader_va": "0x14053b830",
-     "line": 342,
+     "line": 343,
      "source": "src/ms2/commonfiles/itemdata.cpp"
     },
     {
@@ -48404,7 +48404,7 @@
      "element": "property",
      "reader": "Load",
      "reader_va": "0x14053b830",
-     "line": 347,
+     "line": 348,
      "source": "src/ms2/commonfiles/itemdata.cpp"
     },
     {
@@ -48417,7 +48417,7 @@
      "element": "property",
      "reader": "Load",
      "reader_va": "0x14053b830",
-     "line": 348,
+     "line": 349,
      "source": "src/ms2/commonfiles/itemdata.cpp"
     },
     {
@@ -48430,7 +48430,7 @@
      "element": "tool",
      "reader": "Load",
      "reader_va": "0x14053b830",
-     "line": 363,
+     "line": 364,
      "source": "src/ms2/commonfiles/itemdata.cpp"
     }
    ],
@@ -49541,7 +49541,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141813f10",
      "reader_va": "0x141813f10",
-     "line": 1069,
+     "line": 1064,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -49554,7 +49554,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141813f10",
      "reader_va": "0x141813f10",
-     "line": 1070,
+     "line": 1065,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -49567,7 +49567,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141814310",
      "reader_va": "0x141814310",
-     "line": 1105,
+     "line": 1100,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -53194,6 +53194,19 @@
      "source": "src/ms2/commonfiles/commonutil.cpp"
     },
     {
+     "attribute": "rotation",
+     "type": "efd::Point3",
+     "field": "m_ptRotation",
+     "default": null,
+     "enum": null,
+     "enum_values": [],
+     "element": "",
+     "reader": "vfunc_1",
+     "reader_va": "0x1405ac760",
+     "line": 177,
+     "source": "src/ms2/commonfiles/itemgempropertytable.cpp"
+    },
+    {
      "attribute": "kf",
      "type": "CString",
      "field": "m_strKf",
@@ -53337,7 +53350,7 @@
      "source": "src/ms2/commonfiles/itemgempropertytable.cpp"
     }
    ],
-   "attribute_count": 12,
+   "attribute_count": 13,
    "partial": 0,
    "loaders": [
     {
@@ -53372,6 +53385,19 @@
      "source": "src/ms2/commonfiles/commonutil.cpp"
     },
     {
+     "attribute": "rotation",
+     "type": "efd::Point3",
+     "field": "m_ptRotation",
+     "default": null,
+     "enum": null,
+     "enum_values": [],
+     "element": "",
+     "reader": "vfunc_1",
+     "reader_va": "0x1405ac760",
+     "line": 177,
+     "source": "src/ms2/commonfiles/itemgempropertytable.cpp"
+    },
+    {
      "attribute": "kf",
      "type": "CString",
      "field": "m_strKf",
@@ -53515,7 +53541,7 @@
      "source": "src/ms2/commonfiles/itemgempropertytable.cpp"
     }
    ],
-   "attribute_count": 12,
+   "attribute_count": 13,
    "partial": 0,
    "loaders": [
     {
@@ -53550,6 +53576,19 @@
      "source": "src/ms2/commonfiles/commonutil.cpp"
     },
     {
+     "attribute": "rotation",
+     "type": "efd::Point3",
+     "field": "m_ptRotation",
+     "default": null,
+     "enum": null,
+     "enum_values": [],
+     "element": "",
+     "reader": "vfunc_1",
+     "reader_va": "0x1405ac760",
+     "line": 177,
+     "source": "src/ms2/commonfiles/itemgempropertytable.cpp"
+    },
+    {
      "attribute": "kf",
      "type": "CString",
      "field": "m_strKf",
@@ -53693,7 +53732,7 @@
      "source": "src/ms2/commonfiles/itemgempropertytable.cpp"
     }
    ],
-   "attribute_count": 12,
+   "attribute_count": 13,
    "partial": 0,
    "loaders": [
     {
@@ -53728,6 +53767,19 @@
      "source": "src/ms2/commonfiles/commonutil.cpp"
     },
     {
+     "attribute": "rotation",
+     "type": "efd::Point3",
+     "field": "m_ptRotation",
+     "default": null,
+     "enum": null,
+     "enum_values": [],
+     "element": "",
+     "reader": "vfunc_1",
+     "reader_va": "0x1405ac760",
+     "line": 177,
+     "source": "src/ms2/commonfiles/itemgempropertytable.cpp"
+    },
+    {
      "attribute": "kf",
      "type": "CString",
      "field": "m_strKf",
@@ -53871,7 +53923,7 @@
      "source": "src/ms2/commonfiles/itemgempropertytable.cpp"
     }
    ],
-   "attribute_count": 12,
+   "attribute_count": 13,
    "partial": 0,
    "loaders": [
     {
@@ -66071,7 +66123,7 @@
      "element": "ms2 > ConfigurableCube",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 384,
+     "line": 383,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66084,7 +66136,7 @@
      "element": "ms2 > ConfigurableCube",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 385,
+     "line": 384,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66097,7 +66149,7 @@
      "element": "ms2 > FunctionCube",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 118,
+     "line": 117,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66110,7 +66162,7 @@
      "element": "ms2 > FunctionCube",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 119,
+     "line": 118,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66123,7 +66175,7 @@
      "element": "ms2 > FunctionCube",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 154,
+     "line": 153,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66136,7 +66188,7 @@
      "element": "ms2 > FunctionCube",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 188,
+     "line": 187,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66149,7 +66201,7 @@
      "element": "ms2 > FunctionCube",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 189,
+     "line": 188,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66162,7 +66214,7 @@
      "element": "ms2 > FunctionCube",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 190,
+     "line": 189,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66175,7 +66227,7 @@
      "element": "ms2 > FunctionCube",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 199,
+     "line": 198,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66188,7 +66240,7 @@
      "element": "ms2 > FunctionCube",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 200,
+     "line": 199,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66201,7 +66253,7 @@
      "element": "ms2 > FunctionCube",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 201,
+     "line": 200,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66214,7 +66266,7 @@
      "element": "ms2 > FunctionCube",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 202,
+     "line": 201,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66227,7 +66279,7 @@
      "element": "ms2 > FunctionCube > firstAdditionalEffect",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 291,
+     "line": 290,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66240,7 +66292,7 @@
      "element": "ms2 > FunctionCube > firstAdditionalEffect",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 292,
+     "line": 291,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66253,7 +66305,7 @@
      "element": "ms2 > FunctionCube > firstAdditionalEffect",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 293,
+     "line": 292,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66266,7 +66318,7 @@
      "element": "ms2 > FunctionCube > firstAdditionalEffect",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 294,
+     "line": 293,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66279,7 +66331,7 @@
      "element": "ms2 > FunctionCube > firstAdditionalEffect",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 295,
+     "line": 294,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66292,7 +66344,7 @@
      "element": "ms2 > FunctionCube > firstPCAnimation",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 271,
+     "line": 270,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66305,7 +66357,7 @@
      "element": "ms2 > FunctionCube > firstPCAnimation",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 283,
+     "line": 282,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66318,7 +66370,7 @@
      "element": "ms2 > FunctionCube > firstPCAnimation",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 284,
+     "line": 283,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66331,7 +66383,7 @@
      "element": "ms2 > FunctionCube > firstPCAnimation",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 285,
+     "line": 284,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66344,7 +66396,7 @@
      "element": "ms2 > FunctionCube > fittingdoll",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 237,
+     "line": 236,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66357,7 +66409,7 @@
      "element": "ms2 > FunctionCube > fittingdoll",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 238,
+     "line": 237,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66370,7 +66422,7 @@
      "element": "ms2 > FunctionCube > fittingdoll",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 240,
+     "line": 239,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66383,7 +66435,7 @@
      "element": "ms2 > FunctionCube > fittingdoll",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 253,
+     "line": 252,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66396,7 +66448,7 @@
      "element": "ms2 > FunctionCube > fittingdoll",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 255,
+     "line": 254,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66409,7 +66461,7 @@
      "element": "ms2 > FunctionCube > fittingdoll",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 257,
+     "line": 256,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66422,7 +66474,7 @@
      "element": "ms2 > FunctionCube > forbidden",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 300,
+     "line": 299,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66435,7 +66487,7 @@
      "element": "ms2 > FunctionCube > forbidden",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 301,
+     "line": 300,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66448,7 +66500,7 @@
      "element": "ms2 > FunctionCube > forbidden",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 302,
+     "line": 301,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66461,7 +66513,7 @@
      "element": "ms2 > FunctionCube > forbidden",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 303,
+     "line": 302,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66474,7 +66526,7 @@
      "element": "ms2 > FunctionCube > forbidden",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 304,
+     "line": 303,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66487,7 +66539,7 @@
      "element": "ms2 > FunctionCube > fusioner",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 231,
+     "line": 230,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66500,7 +66552,7 @@
      "element": "ms2 > FunctionCube > fusioner",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 232,
+     "line": 231,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66513,7 +66565,7 @@
      "element": "ms2 > FunctionCube > noticePopup",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 321,
+     "line": 320,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66526,7 +66578,7 @@
      "element": "ms2 > FunctionCube > nurturing",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 326,
+     "line": 325,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66539,7 +66591,7 @@
      "element": "ms2 > FunctionCube > nurturing",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 336,
+     "line": 335,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66552,7 +66604,7 @@
      "element": "ms2 > FunctionCube > nurturing",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 337,
+     "line": 336,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66565,7 +66617,7 @@
      "element": "ms2 > FunctionCube > nurturing",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 347,
+     "line": 346,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66578,7 +66630,7 @@
      "element": "ms2 > FunctionCube > nurturing",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 357,
+     "line": 356,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66591,7 +66643,7 @@
      "element": "ms2 > FunctionCube > nurturing",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 367,
+     "line": 366,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66604,7 +66656,7 @@
      "element": "ms2 > FunctionCube > openWeb",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 315,
+     "line": 314,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66617,7 +66669,7 @@
      "element": "ms2 > FunctionCube > openWeb",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 316,
+     "line": 315,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66630,7 +66682,7 @@
      "element": "ms2 > FunctionCube > openWeb",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 317,
+     "line": 316,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66643,7 +66695,7 @@
      "element": "ms2 > FunctionCube > pvp",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 309,
+     "line": 308,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66656,7 +66708,7 @@
      "element": "ms2 > FunctionCube > pvp",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 310,
+     "line": 309,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66669,7 +66721,7 @@
      "element": "ms2 > FunctionCube > skillobject",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 263,
+     "line": 262,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66682,7 +66734,7 @@
      "element": "ms2 > FunctionCube > skillobject",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 264,
+     "line": 263,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66695,7 +66747,7 @@
      "element": "ms2 > FunctionCube > skillobject",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 265,
+     "line": 264,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66708,7 +66760,7 @@
      "element": "ms2 > FunctionCube > spawner",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 223,
+     "line": 222,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66721,7 +66773,7 @@
      "element": "ms2 > FunctionCube > spawner",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 224,
+     "line": 223,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66734,7 +66786,7 @@
      "element": "ms2 > FunctionCube > spawner",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 225,
+     "line": 224,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     },
     {
@@ -66747,7 +66799,7 @@
      "element": "ms2 > FunctionCube > spawner",
      "reader": "FUN_140704ec0",
      "reader_va": "0x140704ec0",
-     "line": 226,
+     "line": 225,
      "source": "src/ms2/commonfiles/objectdata.cpp"
     }
    ],
@@ -67258,7 +67310,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x140747fc0",
-     "line": 900,
+     "line": 899,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67271,7 +67323,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x140747fc0",
-     "line": 902,
+     "line": 901,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67284,7 +67336,7 @@
      "element": "",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1279,
+     "line": 1278,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67297,7 +67349,7 @@
      "element": "basic",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1283,
+     "line": 1282,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67310,7 +67362,7 @@
      "element": "basic",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1284,
+     "line": 1283,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67323,7 +67375,7 @@
      "element": "basic",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1285,
+     "line": 1284,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67336,7 +67388,7 @@
      "element": "basic",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1286,
+     "line": 1285,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67349,7 +67401,7 @@
      "element": "basic",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1287,
+     "line": 1286,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67362,7 +67414,7 @@
      "element": "basic",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1290,
+     "line": 1289,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67375,7 +67427,7 @@
      "element": "basic",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1291,
+     "line": 1290,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67388,7 +67440,7 @@
      "element": "basic",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1292,
+     "line": 1291,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67401,7 +67453,7 @@
      "element": "basic",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1293,
+     "line": 1292,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67414,7 +67466,7 @@
      "element": "basic",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1294,
+     "line": 1293,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67427,7 +67479,7 @@
      "element": "basic",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1295,
+     "line": 1294,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67440,7 +67492,7 @@
      "element": "basic",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1298,
+     "line": 1297,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67453,7 +67505,7 @@
      "element": "basic",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1299,
+     "line": 1298,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67466,7 +67518,7 @@
      "element": "basic",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1301,
+     "line": 1300,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67479,7 +67531,7 @@
      "element": "basic",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1309,
+     "line": 1308,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67492,7 +67544,7 @@
      "element": "complete",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1407,
+     "line": 1406,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67505,7 +67557,7 @@
      "element": "completeReward",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1411,
+     "line": 1410,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67518,7 +67570,7 @@
      "element": "completeReward",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1412,
+     "line": 1411,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67531,7 +67583,7 @@
      "element": "completeReward",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1413,
+     "line": 1412,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67544,7 +67596,7 @@
      "element": "completeReward",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1414,
+     "line": 1413,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67557,7 +67609,7 @@
      "element": "completeReward",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1415,
+     "line": 1414,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67570,7 +67622,7 @@
      "element": "completeReward",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1416,
+     "line": 1415,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67583,7 +67635,7 @@
      "element": "completeReward",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1417,
+     "line": 1416,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67596,7 +67648,7 @@
      "element": "completeReward",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1418,
+     "line": 1417,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67609,7 +67661,7 @@
      "element": "completeReward",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1419,
+     "line": 1418,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67622,7 +67674,7 @@
      "element": "completeReward",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1420,
+     "line": 1419,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67635,7 +67687,7 @@
      "element": "completeReward",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1423,
+     "line": 1422,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67648,7 +67700,7 @@
      "element": "completeReward",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1424,
+     "line": 1423,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67661,7 +67713,7 @@
      "element": "completeReward",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1425,
+     "line": 1424,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67674,7 +67726,7 @@
      "element": "condition > navi",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1390,
+     "line": 1389,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67687,7 +67739,7 @@
      "element": "condition > navi",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1391,
+     "line": 1390,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67700,7 +67752,7 @@
      "element": "dispatch",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1475,
+     "line": 1474,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67713,7 +67765,7 @@
      "element": "dispatch",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1476,
+     "line": 1475,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67726,7 +67778,7 @@
      "element": "dispatch",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1477,
+     "line": 1476,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67739,7 +67791,7 @@
      "element": "gotoDungeon",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1493,
+     "line": 1492,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67752,7 +67804,7 @@
      "element": "gotoDungeon",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1494,
+     "line": 1493,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67765,7 +67817,7 @@
      "element": "gotoNpc",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1484,
+     "line": 1483,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67778,7 +67830,7 @@
      "element": "gotoNpc",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1485,
+     "line": 1484,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67791,7 +67843,7 @@
      "element": "gotoNpc",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1486,
+     "line": 1485,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67804,7 +67856,7 @@
      "element": "guide",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1454,
+     "line": 1453,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67817,7 +67869,7 @@
      "element": "guide",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1457,
+     "line": 1456,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67830,7 +67882,7 @@
      "element": "guide",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1458,
+     "line": 1457,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67843,7 +67895,7 @@
      "element": "mentoringMission",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1467,
+     "line": 1466,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67856,7 +67908,7 @@
      "element": "mentoringMission",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1468,
+     "line": 1467,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67869,7 +67921,7 @@
      "element": "mentoringMission",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1469,
+     "line": 1468,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67882,7 +67934,7 @@
      "element": "ms2 > group",
      "reader": "LoadQuestGroupTable",
      "reader_va": "0x140750120",
-     "line": 2561,
+     "line": 2560,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67895,7 +67947,7 @@
      "element": "ms2 > group",
      "reader": "LoadQuestGroupTable",
      "reader_va": "0x140750120",
-     "line": 2562,
+     "line": 2561,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67921,7 +67973,7 @@
      "element": "notify",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1320,
+     "line": 1319,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67934,7 +67986,7 @@
      "element": "notify",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1321,
+     "line": 1320,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67947,7 +67999,7 @@
      "element": "progressMap",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1446,
+     "line": 1445,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67960,7 +68012,7 @@
      "element": "remoteAccept",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1500,
+     "line": 1499,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67973,7 +68025,7 @@
      "element": "remoteComplete",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1506,
+     "line": 1505,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67986,7 +68038,7 @@
      "element": "remoteComplete",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1507,
+     "line": 1506,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -67999,7 +68051,7 @@
      "element": "require",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1326,
+     "line": 1325,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -68012,7 +68064,7 @@
      "element": "require",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1327,
+     "line": 1326,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -68025,7 +68077,7 @@
      "element": "require",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1328,
+     "line": 1327,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -68038,7 +68090,7 @@
      "element": "require",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1329,
+     "line": 1328,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -68051,7 +68103,7 @@
      "element": "require",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1330,
+     "line": 1329,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -68064,7 +68116,7 @@
      "element": "require",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1331,
+     "line": 1330,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -68077,7 +68129,7 @@
      "element": "require",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1332,
+     "line": 1331,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -68090,7 +68142,7 @@
      "element": "require",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1333,
+     "line": 1332,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -68103,7 +68155,7 @@
      "element": "require",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1334,
+     "line": 1333,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -68116,7 +68168,7 @@
      "element": "require",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1336,
+     "line": 1335,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -68134,7 +68186,7 @@
      "element": "require",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1337,
+     "line": 1336,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -68147,7 +68199,7 @@
      "element": "require",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1338,
+     "line": 1337,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -68160,7 +68212,7 @@
      "element": "require",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1339,
+     "line": 1338,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -68173,7 +68225,7 @@
      "element": "require",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1340,
+     "line": 1339,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -68186,7 +68238,7 @@
      "element": "require",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1341,
+     "line": 1340,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -68199,7 +68251,7 @@
      "element": "require",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1342,
+     "line": 1341,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -68212,7 +68264,7 @@
      "element": "require",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1343,
+     "line": 1342,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -68225,7 +68277,7 @@
      "element": "require",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1344,
+     "line": 1343,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -68238,7 +68290,7 @@
      "element": "require",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1345,
+     "line": 1344,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -68251,7 +68303,7 @@
      "element": "require",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1346,
+     "line": 1345,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -68264,7 +68316,7 @@
      "element": "require",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1347,
+     "line": 1346,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -68277,7 +68329,7 @@
      "element": "require",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1348,
+     "line": 1347,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -68290,7 +68342,7 @@
      "element": "require",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1349,
+     "line": 1348,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -68303,7 +68355,7 @@
      "element": "require",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1350,
+     "line": 1349,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -68316,7 +68368,7 @@
      "element": "require",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1351,
+     "line": 1350,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -68329,7 +68381,7 @@
      "element": "require",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1352,
+     "line": 1351,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -68342,7 +68394,7 @@
      "element": "require",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1369,
+     "line": 1368,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -68355,7 +68407,7 @@
      "element": "require",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1370,
+     "line": 1369,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -68368,7 +68420,7 @@
      "element": "require",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1371,
+     "line": 1370,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -68381,7 +68433,7 @@
      "element": "require",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1374,
+     "line": 1373,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -68394,7 +68446,7 @@
      "element": "start",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1404,
+     "line": 1403,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -68407,7 +68459,7 @@
      "element": "summonPortal",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1512,
+     "line": 1511,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -68420,7 +68472,7 @@
      "element": "summonPortal",
      "reader": "Load",
      "reader_va": "0x1407495d0",
-     "line": 1513,
+     "line": 1512,
      "source": "src/ms2/commonfiles/questdata.cpp"
     }
    ],
@@ -68468,7 +68520,7 @@
      "element": "ms2 > group",
      "reader": "LoadQuestGroupTable",
      "reader_va": "0x140750120",
-     "line": 2561,
+     "line": 2560,
      "source": "src/ms2/commonfiles/questdata.cpp"
     },
     {
@@ -68481,7 +68533,7 @@
      "element": "ms2 > group",
      "reader": "LoadQuestGroupTable",
      "reader_va": "0x140750120",
-     "line": 2562,
+     "line": 2561,
      "source": "src/ms2/commonfiles/questdata.cpp"
     }
    ],
@@ -68531,7 +68583,7 @@
      "element": "ms2 > field",
      "reader": "LoadFile",
      "reader_va": "0x140765080",
-     "line": 330,
+     "line": 332,
      "source": "src/ms2/commonfiles/questmasktable.cpp"
     },
     {
@@ -68544,7 +68596,7 @@
      "element": "ms2 > field > key",
      "reader": "LoadFile",
      "reader_va": "0x140765080",
-     "line": 343,
+     "line": 345,
      "source": "src/ms2/commonfiles/questmasktable.cpp"
     },
     {
@@ -68557,7 +68609,7 @@
      "element": "ms2 > field > key",
      "reader": "LoadFile",
      "reader_va": "0x140765080",
-     "line": 348,
+     "line": 350,
      "source": "src/ms2/commonfiles/questmasktable.cpp"
     },
     {
@@ -68570,7 +68622,7 @@
      "element": "ms2 > field > key > mask",
      "reader": "LoadFile",
      "reader_va": "0x140765080",
-     "line": 355,
+     "line": 357,
      "source": "src/ms2/commonfiles/questmasktable.cpp"
     },
     {
@@ -68583,7 +68635,7 @@
      "element": "ms2 > field > key > mask",
      "reader": "LoadFile",
      "reader_va": "0x140765080",
-     "line": 357,
+     "line": 359,
      "source": "src/ms2/commonfiles/questmasktable.cpp"
     }
    ],
@@ -68633,7 +68685,7 @@
      "element": "ms2 > field",
      "reader": "LoadFile",
      "reader_va": "0x140765080",
-     "line": 330,
+     "line": 332,
      "source": "src/ms2/commonfiles/questmasktable.cpp"
     },
     {
@@ -68646,7 +68698,7 @@
      "element": "ms2 > field > key",
      "reader": "LoadFile",
      "reader_va": "0x140765080",
-     "line": 343,
+     "line": 345,
      "source": "src/ms2/commonfiles/questmasktable.cpp"
     },
     {
@@ -68659,7 +68711,7 @@
      "element": "ms2 > field > key",
      "reader": "LoadFile",
      "reader_va": "0x140765080",
-     "line": 348,
+     "line": 350,
      "source": "src/ms2/commonfiles/questmasktable.cpp"
     },
     {
@@ -68672,7 +68724,7 @@
      "element": "ms2 > field > key > mask",
      "reader": "LoadFile",
      "reader_va": "0x140765080",
-     "line": 355,
+     "line": 357,
      "source": "src/ms2/commonfiles/questmasktable.cpp"
     },
     {
@@ -68685,7 +68737,7 @@
      "element": "ms2 > field > key > mask",
      "reader": "LoadFile",
      "reader_va": "0x140765080",
-     "line": 357,
+     "line": 359,
      "source": "src/ms2/commonfiles/questmasktable.cpp"
     }
    ],
@@ -71833,7 +71885,7 @@
      "element": "",
      "reader": "LoadStatNames",
      "reader_va": "0x14082e5b0",
-     "line": 165,
+     "line": 166,
      "source": "src/ms2/commonfiles/stat.cpp"
     },
     {
@@ -71846,7 +71898,7 @@
      "element": "",
      "reader": "LoadStatNames",
      "reader_va": "0x14082e5b0",
-     "line": 166,
+     "line": 167,
      "source": "src/ms2/commonfiles/stat.cpp"
     }
    ],
@@ -71879,7 +71931,7 @@
      "element": "",
      "reader": "LoadStatNames",
      "reader_va": "0x14082e5b0",
-     "line": 165,
+     "line": 166,
      "source": "src/ms2/commonfiles/stat.cpp"
     },
     {
@@ -71892,7 +71944,7 @@
      "element": "",
      "reader": "LoadStatNames",
      "reader_va": "0x14082e5b0",
-     "line": 166,
+     "line": 167,
      "source": "src/ms2/commonfiles/stat.cpp"
     },
     {
@@ -71905,7 +71957,7 @@
      "element": "",
      "reader": "LoadStatDefinitions",
      "reader_va": "0x14082e7b0",
-     "line": 193,
+     "line": 194,
      "source": "src/ms2/commonfiles/stat.cpp"
     },
     {
@@ -71918,7 +71970,7 @@
      "element": "",
      "reader": "LoadStatDefinitions",
      "reader_va": "0x14082e7b0",
-     "line": 194,
+     "line": 195,
      "source": "src/ms2/commonfiles/stat.cpp"
     },
     {
@@ -71931,7 +71983,7 @@
      "element": "",
      "reader": "LoadStatDefinitions",
      "reader_va": "0x14082e7b0",
-     "line": 195,
+     "line": 196,
      "source": "src/ms2/commonfiles/stat.cpp"
     },
     {
@@ -71944,7 +71996,7 @@
      "element": "",
      "reader": "LoadStatDefinitions",
      "reader_va": "0x14082e7b0",
-     "line": 196,
+     "line": 197,
      "source": "src/ms2/commonfiles/stat.cpp"
     },
     {
@@ -71957,7 +72009,7 @@
      "element": "",
      "reader": "LoadStatDefinitions",
      "reader_va": "0x14082e7b0",
-     "line": 197,
+     "line": 198,
      "source": "src/ms2/commonfiles/stat.cpp"
     }
    ],
@@ -71990,7 +72042,7 @@
      "element": "",
      "reader": "LoadUserStats",
      "reader_va": "0x14082eb80",
-     "line": 233,
+     "line": 234,
      "source": "src/ms2/commonfiles/stat.cpp"
     }
    ],
@@ -75978,7 +76030,7 @@
      "element": "ms2 > key",
      "reader": "LoadFieldNameInfo",
      "reader_va": "0x141b96930",
-     "line": 576,
+     "line": 575,
      "source": "src/ms2/guess/worldmapmanager.cpp"
     },
     {
@@ -75991,7 +76043,7 @@
      "element": "ms2 > key",
      "reader": "LoadFieldNameInfo",
      "reader_va": "0x141b96930",
-     "line": 583,
+     "line": 582,
      "source": "src/ms2/guess/worldmapmanager.cpp"
     },
     {
@@ -76004,7 +76056,7 @@
      "element": "ms2 > key",
      "reader": "LoadFieldNameInfo",
      "reader_va": "0x141b96930",
-     "line": 586,
+     "line": 585,
      "source": "src/ms2/guess/worldmapmanager.cpp"
     },
     {
@@ -76017,7 +76069,7 @@
      "element": "ms2 > key",
      "reader": "LoadFieldNameInfo",
      "reader_va": "0x141b96930",
-     "line": 588,
+     "line": 587,
      "source": "src/ms2/guess/worldmapmanager.cpp"
     },
     {
@@ -76030,7 +76082,7 @@
      "element": "ms2 > key",
      "reader": "LoadFieldNameInfo",
      "reader_va": "0x141b96930",
-     "line": 589,
+     "line": 588,
      "source": "src/ms2/guess/worldmapmanager.cpp"
     }
    ],
@@ -76078,7 +76130,7 @@
      "element": "ms2 > xml",
      "reader": "LoadWorldMapNames",
      "reader_va": "0x141b96f10",
-     "line": 641,
+     "line": 640,
      "source": "src/ms2/guess/worldmapmanager.cpp"
     }
    ],
@@ -77769,9 +77821,22 @@
      "reader_va": "0x140a0c3a0",
      "line": 95,
      "source": "src/ms2/client/ms2/beameffectparam.cpp"
+    },
+    {
+     "attribute": "passThroughPoint",
+     "type": "efd::Point3",
+     "field": "m_kPassThroughPoint",
+     "default": null,
+     "enum": null,
+     "enum_values": [],
+     "element": "",
+     "reader": "vfunc_1",
+     "reader_va": "0x140a0c790",
+     "line": 153,
+     "source": "src/ms2/client/ms2/beameffectparam.cpp"
     }
    ],
-   "attribute_count": 3,
+   "attribute_count": 4,
    "partial": 0,
    "loaders": []
   },
@@ -77784,6 +77849,7 @@
    "category": "client",
    "elements": [
     "attachInfo",
+    "transform",
     "update"
    ],
    "attributes": [
@@ -77797,7 +77863,7 @@
      "element": "",
      "reader": "vfunc_1",
      "reader_va": "0x140afe8f0",
-     "line": 52,
+     "line": 54,
      "source": "src/ms2/client/ms2/cameramoveeffectparam.cpp"
     },
     {
@@ -77810,7 +77876,7 @@
      "element": "attachInfo",
      "reader": "vfunc_1",
      "reader_va": "0x140afe8f0",
-     "line": 74,
+     "line": 76,
      "source": "src/ms2/client/ms2/cameramoveeffectparam.cpp"
     },
     {
@@ -77823,7 +77889,33 @@
      "element": "attachInfo",
      "reader": "vfunc_1",
      "reader_va": "0x140afe8f0",
-     "line": 75,
+     "line": 77,
+     "source": "src/ms2/client/ms2/cameramoveeffectparam.cpp"
+    },
+    {
+     "attribute": "translate",
+     "type": "efd::Point3",
+     "field": "m_kTranslate",
+     "default": null,
+     "enum": null,
+     "enum_values": [],
+     "element": "transform",
+     "reader": "vfunc_1",
+     "reader_va": "0x140afe8f0",
+     "line": 60,
+     "source": "src/ms2/client/ms2/cameramoveeffectparam.cpp"
+    },
+    {
+     "attribute": "rotation",
+     "type": "efd::Point3",
+     "field": "m_kRotation",
+     "default": null,
+     "enum": null,
+     "enum_values": [],
+     "element": "transform",
+     "reader": "vfunc_1",
+     "reader_va": "0x140afe8f0",
+     "line": 61,
      "source": "src/ms2/client/ms2/cameramoveeffectparam.cpp"
     },
     {
@@ -77836,7 +77928,7 @@
      "element": "update",
      "reader": "vfunc_1",
      "reader_va": "0x140afe8f0",
-     "line": 80,
+     "line": 82,
      "source": "src/ms2/client/ms2/cameramoveeffectparam.cpp"
     },
     {
@@ -77849,11 +77941,11 @@
      "element": "update",
      "reader": "vfunc_1",
      "reader_va": "0x140afe8f0",
-     "line": 81,
+     "line": 83,
      "source": "src/ms2/client/ms2/cameramoveeffectparam.cpp"
     }
    ],
-   "attribute_count": 5,
+   "attribute_count": 7,
    "partial": 0,
    "loaders": []
   },
@@ -78024,7 +78116,7 @@
      "element": "ms2 > layer",
      "reader": "LoadXml",
      "reader_va": "0x14116fef0",
-     "line": 306,
+     "line": 302,
      "source": "src/ms2/client/ms2/decoeditservice.cpp"
     },
     {
@@ -78037,7 +78129,7 @@
      "element": "ms2 > layer",
      "reader": "LoadXml",
      "reader_va": "0x14116fef0",
-     "line": 307,
+     "line": 303,
      "source": "src/ms2/client/ms2/decoeditservice.cpp"
     }
    ],
@@ -79278,6 +79370,19 @@
      "source": "src/ms2/client/ms2/guideaction.cpp"
     },
     {
+     "attribute": "offset",
+     "type": "efd::Point3",
+     "field": "m_offset",
+     "default": null,
+     "enum": null,
+     "enum_values": [],
+     "element": "",
+     "reader": "vfunc_2",
+     "reader_va": "0x141384560",
+     "line": 805,
+     "source": "src/ms2/client/ms2/guideaction.cpp"
+    },
+    {
      "attribute": "direction",
      "type": "Vector3",
      "field": "m_direction",
@@ -79616,6 +79721,32 @@
      "source": "src/ms2/client/ms2/guideaction.cpp"
     },
     {
+     "attribute": "pos",
+     "type": "efd::Point3",
+     "field": "cube.m_pos",
+     "default": null,
+     "enum": null,
+     "enum_values": [],
+     "element": "cube",
+     "reader": "vfunc_2",
+     "reader_va": "0x1413831b0",
+     "line": 424,
+     "source": "src/ms2/client/ms2/guideaction.cpp"
+    },
+    {
+     "attribute": "rotate",
+     "type": "efd::Point3",
+     "field": "cube.m_rotate",
+     "default": null,
+     "enum": null,
+     "enum_values": [],
+     "element": "cube",
+     "reader": "vfunc_2",
+     "reader_va": "0x1413831b0",
+     "line": 425,
+     "source": "src/ms2/client/ms2/guideaction.cpp"
+    },
+    {
      "attribute": "scale",
      "type": "float",
      "field": "cube.m_scale",
@@ -79655,7 +79786,7 @@
      "source": "src/ms2/client/ms2/guideaction.cpp"
     }
    ],
-   "attribute_count": 38,
+   "attribute_count": 41,
    "partial": 0,
    "loaders": []
   },
@@ -79678,7 +79809,7 @@
      "element": "",
      "reader": "vfunc_2",
      "reader_va": "0x1413a5670",
-     "line": 360,
+     "line": 347,
      "source": "src/ms2/client/ms2/guideentity_9.cpp"
     },
     {
@@ -79691,7 +79822,7 @@
      "element": "",
      "reader": "vfunc_2",
      "reader_va": "0x1413a5670",
-     "line": 361,
+     "line": 348,
      "source": "src/ms2/client/ms2/guideentity_9.cpp"
     },
     {
@@ -79704,7 +79835,7 @@
      "element": "",
      "reader": "Load",
      "reader_va": "0x1413a33c0",
-     "line": 665,
+     "line": 652,
      "source": "src/ms2/client/ms2/guideentity_9.cpp"
     },
     {
@@ -79717,7 +79848,7 @@
      "element": "",
      "reader": "Load",
      "reader_va": "0x1413a33c0",
-     "line": 666,
+     "line": 653,
      "source": "src/ms2/client/ms2/guideentity_9.cpp"
     },
     {
@@ -79730,7 +79861,7 @@
      "element": "",
      "reader": "Load",
      "reader_va": "0x1413a33c0",
-     "line": 667,
+     "line": 654,
      "source": "src/ms2/client/ms2/guideentity_9.cpp"
     },
     {
@@ -79743,7 +79874,7 @@
      "element": "",
      "reader": "Load",
      "reader_va": "0x1413a33c0",
-     "line": 668,
+     "line": 655,
      "source": "src/ms2/client/ms2/guideentity_9.cpp"
     },
     {
@@ -79756,7 +79887,7 @@
      "element": "",
      "reader": "Load",
      "reader_va": "0x1413a33c0",
-     "line": 669,
+     "line": 656,
      "source": "src/ms2/client/ms2/guideentity_9.cpp"
     },
     {
@@ -79769,7 +79900,7 @@
      "element": "",
      "reader": "Load",
      "reader_va": "0x1413a33c0",
-     "line": 671,
+     "line": 658,
      "source": "src/ms2/client/ms2/guideentity_9.cpp"
     }
    ],
@@ -79881,6 +80012,7 @@
     "attachInfo",
     "attenuation",
     "light",
+    "transform",
     "transition",
     "update"
    ],
@@ -79895,7 +80027,7 @@
      "element": "attachInfo",
      "reader": "vfunc_1",
      "reader_va": "0x141449600",
-     "line": 217,
+     "line": 216,
      "source": "src/ms2/client/ms2/lighteffectparam.cpp"
     },
     {
@@ -79908,7 +80040,7 @@
      "element": "attenuation",
      "reader": "vfunc_1",
      "reader_va": "0x141449600",
-     "line": 248,
+     "line": 247,
      "source": "src/ms2/client/ms2/lighteffectparam.cpp"
     },
     {
@@ -79921,7 +80053,7 @@
      "element": "attenuation",
      "reader": "vfunc_1",
      "reader_va": "0x141449600",
-     "line": 249,
+     "line": 248,
      "source": "src/ms2/client/ms2/lighteffectparam.cpp"
     },
     {
@@ -79934,7 +80066,7 @@
      "element": "attenuation",
      "reader": "vfunc_1",
      "reader_va": "0x141449600",
-     "line": 250,
+     "line": 249,
      "source": "src/ms2/client/ms2/lighteffectparam.cpp"
     },
     {
@@ -79947,7 +80079,7 @@
      "element": "light",
      "reader": "vfunc_1",
      "reader_va": "0x141449600",
-     "line": 241,
+     "line": 240,
      "source": "src/ms2/client/ms2/lighteffectparam.cpp"
     },
     {
@@ -79960,7 +80092,7 @@
      "element": "light",
      "reader": "vfunc_1",
      "reader_va": "0x141449600",
-     "line": 242,
+     "line": 241,
      "source": "src/ms2/client/ms2/lighteffectparam.cpp"
     },
     {
@@ -79973,7 +80105,20 @@
      "element": "light",
      "reader": "vfunc_1",
      "reader_va": "0x141449600",
-     "line": 243,
+     "line": 242,
+     "source": "src/ms2/client/ms2/lighteffectparam.cpp"
+    },
+    {
+     "attribute": "translate",
+     "type": "efd::Point3",
+     "field": "m_ptTranslate",
+     "default": null,
+     "enum": null,
+     "enum_values": [],
+     "element": "transform",
+     "reader": "vfunc_1",
+     "reader_va": "0x141449600",
+     "line": 213,
      "source": "src/ms2/client/ms2/lighteffectparam.cpp"
     },
     {
@@ -79986,7 +80131,7 @@
      "element": "transition",
      "reader": "vfunc_1",
      "reader_va": "0x141449600",
-     "line": 262,
+     "line": 261,
      "source": "src/ms2/client/ms2/lighteffectparam.cpp"
     },
     {
@@ -79999,7 +80144,7 @@
      "element": "transition",
      "reader": "vfunc_1",
      "reader_va": "0x141449600",
-     "line": 263,
+     "line": 262,
      "source": "src/ms2/client/ms2/lighteffectparam.cpp"
     },
     {
@@ -80012,7 +80157,7 @@
      "element": "update",
      "reader": "vfunc_1",
      "reader_va": "0x141449600",
-     "line": 223,
+     "line": 222,
      "source": "src/ms2/client/ms2/lighteffectparam.cpp"
     },
     {
@@ -80025,7 +80170,7 @@
      "element": "update",
      "reader": "vfunc_1",
      "reader_va": "0x141449600",
-     "line": 224,
+     "line": 223,
      "source": "src/ms2/client/ms2/lighteffectparam.cpp"
     },
     {
@@ -80038,11 +80183,11 @@
      "element": "update",
      "reader": "vfunc_1",
      "reader_va": "0x141449600",
-     "line": 225,
+     "line": 224,
      "source": "src/ms2/client/ms2/lighteffectparam.cpp"
     }
    ],
-   "attribute_count": 12,
+   "attribute_count": 13,
    "partial": 2,
    "loaders": []
   },
@@ -80065,7 +80210,7 @@
      "element": "",
      "reader": "vfunc_1",
      "reader_va": "0x14144b880",
-     "line": 117,
+     "line": 119,
      "source": "src/ms2/client/ms2/lightningeffectparam.cpp"
     },
     {
@@ -80078,7 +80223,7 @@
      "element": "",
      "reader": "vfunc_1",
      "reader_va": "0x14144b880",
-     "line": 118,
+     "line": 120,
      "source": "src/ms2/client/ms2/lightningeffectparam.cpp"
     },
     {
@@ -80091,7 +80236,7 @@
      "element": "",
      "reader": "vfunc_1",
      "reader_va": "0x14144b880",
-     "line": 119,
+     "line": 121,
      "source": "src/ms2/client/ms2/lightningeffectparam.cpp"
     },
     {
@@ -80104,7 +80249,7 @@
      "element": "",
      "reader": "vfunc_1",
      "reader_va": "0x14144b880",
-     "line": 120,
+     "line": 122,
      "source": "src/ms2/client/ms2/lightningeffectparam.cpp"
     },
     {
@@ -80117,7 +80262,7 @@
      "element": "",
      "reader": "vfunc_1",
      "reader_va": "0x14144b880",
-     "line": 121,
+     "line": 123,
      "source": "src/ms2/client/ms2/lightningeffectparam.cpp"
     },
     {
@@ -80130,7 +80275,7 @@
      "element": "",
      "reader": "vfunc_1",
      "reader_va": "0x14144b880",
-     "line": 122,
+     "line": 124,
      "source": "src/ms2/client/ms2/lightningeffectparam.cpp"
     },
     {
@@ -80143,7 +80288,7 @@
      "element": "",
      "reader": "vfunc_1",
      "reader_va": "0x14144b880",
-     "line": 123,
+     "line": 125,
      "source": "src/ms2/client/ms2/lightningeffectparam.cpp"
     },
     {
@@ -80156,7 +80301,7 @@
      "element": "",
      "reader": "vfunc_1",
      "reader_va": "0x14144b880",
-     "line": 124,
+     "line": 126,
      "source": "src/ms2/client/ms2/lightningeffectparam.cpp"
     }
    ],
@@ -80609,7 +80754,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x140a7c420",
-     "line": 164,
+     "line": 169,
      "source": "src/ms2/client/ms2/npcdatacli.cpp"
     },
     {
@@ -80622,7 +80767,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x140a7c420",
-     "line": 165,
+     "line": 170,
      "source": "src/ms2/client/ms2/npcdatacli.cpp"
     },
     {
@@ -80635,7 +80780,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x140a7c420",
-     "line": 166,
+     "line": 171,
      "source": "src/ms2/client/ms2/npcdatacli.cpp"
     },
     {
@@ -80648,7 +80793,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x140a7c420",
-     "line": 167,
+     "line": 172,
      "source": "src/ms2/client/ms2/npcdatacli.cpp"
     },
     {
@@ -80661,7 +80806,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x140a7c420",
-     "line": 168,
+     "line": 173,
      "source": "src/ms2/client/ms2/npcdatacli.cpp"
     },
     {
@@ -80674,7 +80819,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x140a7c420",
-     "line": 169,
+     "line": 174,
      "source": "src/ms2/client/ms2/npcdatacli.cpp"
     },
     {
@@ -80687,7 +80832,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x140a7c420",
-     "line": 170,
+     "line": 175,
      "source": "src/ms2/client/ms2/npcdatacli.cpp"
     },
     {
@@ -80700,7 +80845,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x140a7c420",
-     "line": 171,
+     "line": 176,
      "source": "src/ms2/client/ms2/npcdatacli.cpp"
     },
     {
@@ -80713,7 +80858,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x140a7c420",
-     "line": 172,
+     "line": 177,
      "source": "src/ms2/client/ms2/npcdatacli.cpp"
     },
     {
@@ -80726,7 +80871,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x140a7c420",
-     "line": 173,
+     "line": 178,
      "source": "src/ms2/client/ms2/npcdatacli.cpp"
     },
     {
@@ -80739,7 +80884,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x140a7c420",
-     "line": 174,
+     "line": 179,
      "source": "src/ms2/client/ms2/npcdatacli.cpp"
     },
     {
@@ -80752,7 +80897,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x140a7c420",
-     "line": 175,
+     "line": 180,
      "source": "src/ms2/client/ms2/npcdatacli.cpp"
     },
     {
@@ -80765,7 +80910,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x140a7c420",
-     "line": 176,
+     "line": 181,
      "source": "src/ms2/client/ms2/npcdatacli.cpp"
     },
     {
@@ -80778,7 +80923,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x140a7c420",
-     "line": 177,
+     "line": 182,
      "source": "src/ms2/client/ms2/npcdatacli.cpp"
     },
     {
@@ -80791,7 +80936,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x140a7c420",
-     "line": 178,
+     "line": 183,
      "source": "src/ms2/client/ms2/npcdatacli.cpp"
     },
     {
@@ -80804,7 +80949,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x140a7c420",
-     "line": 179,
+     "line": 184,
      "source": "src/ms2/client/ms2/npcdatacli.cpp"
     },
     {
@@ -80817,7 +80962,7 @@
      "element": "effectdummy > dummy",
      "reader": "LoadXml",
      "reader_va": "0x140a7c420",
-     "line": 196,
+     "line": 201,
      "source": "src/ms2/client/ms2/npcdatacli.cpp"
     }
    ],
@@ -81029,7 +81174,7 @@
      "element": "",
      "reader": "vfunc_1",
      "reader_va": "0x141701410",
-     "line": 126,
+     "line": 128,
      "source": "src/ms2/client/ms2/ribboneffectparam.cpp"
     },
     {
@@ -81042,7 +81187,7 @@
      "element": "",
      "reader": "vfunc_1",
      "reader_va": "0x141701410",
-     "line": 127,
+     "line": 129,
      "source": "src/ms2/client/ms2/ribboneffectparam.cpp"
     },
     {
@@ -81055,7 +81200,7 @@
      "element": "",
      "reader": "vfunc_1",
      "reader_va": "0x141701410",
-     "line": 128,
+     "line": 130,
      "source": "src/ms2/client/ms2/ribboneffectparam.cpp"
     },
     {
@@ -81068,7 +81213,7 @@
      "element": "",
      "reader": "vfunc_1",
      "reader_va": "0x141701410",
-     "line": 129,
+     "line": 131,
      "source": "src/ms2/client/ms2/ribboneffectparam.cpp"
     }
    ],
@@ -81484,7 +81629,7 @@
      "element": "key",
      "reader": "LoadDescEntries",
      "reader_va": "0x141815a20",
-     "line": 1317,
+     "line": 1312,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -81497,7 +81642,7 @@
      "element": "key",
      "reader": "FUN_141815b30",
      "reader_va": "0x141815b30",
-     "line": 1331,
+     "line": 1326,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -81510,7 +81655,7 @@
      "element": "key",
      "reader": "FUN_141815b30",
      "reader_va": "0x141815b30",
-     "line": 1333,
+     "line": 1328,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     },
     {
@@ -81523,7 +81668,7 @@
      "element": "ms2 > key",
      "reader": "FUN_141814a20",
      "reader_va": "0x141814a20",
-     "line": 1168,
+     "line": 1163,
      "source": "src/ms2/client/ms2/stringtable.cpp"
     }
    ],
@@ -81886,7 +82031,7 @@
      "element": "arcade",
      "reader": "FUN_140ef80f0",
      "reader_va": "0x140ef80f0",
-     "line": 650,
+     "line": 639,
      "source": "src/ms2/client/ms2/uiarcademaindialog.cpp"
     },
     {
@@ -81899,7 +82044,7 @@
      "element": "arcade > info",
      "reader": "FUN_140ef80f0",
      "reader_va": "0x140ef80f0",
-     "line": 658,
+     "line": 647,
      "source": "src/ms2/client/ms2/uiarcademaindialog.cpp"
     },
     {
@@ -81912,7 +82057,7 @@
      "element": "arcade > info",
      "reader": "FUN_140ef80f0",
      "reader_va": "0x140ef80f0",
-     "line": 659,
+     "line": 648,
      "source": "src/ms2/client/ms2/uiarcademaindialog.cpp"
     },
     {
@@ -81925,7 +82070,7 @@
      "element": "arcade > info",
      "reader": "FUN_140ef80f0",
      "reader_va": "0x140ef80f0",
-     "line": 660,
+     "line": 649,
      "source": "src/ms2/client/ms2/uiarcademaindialog.cpp"
     }
    ],
@@ -81952,7 +82097,7 @@
      "element": "",
      "reader": "FUN_141901660",
      "reader_va": "0x141901660",
-     "line": 1730,
+     "line": 1722,
      "source": "src/ms2/client/ms2/uicommon.cpp"
     },
     {
@@ -81965,7 +82110,7 @@
      "element": "",
      "reader": "FUN_141901660",
      "reader_va": "0x141901660",
-     "line": 1731,
+     "line": 1723,
      "source": "src/ms2/client/ms2/uicommon.cpp"
     },
     {
@@ -81978,7 +82123,7 @@
      "element": "",
      "reader": "FUN_141901660",
      "reader_va": "0x141901660",
-     "line": 1732,
+     "line": 1724,
      "source": "src/ms2/client/ms2/uicommon.cpp"
     }
    ],
@@ -82123,7 +82268,7 @@
      "element": "",
      "reader": "vfunc_54",
      "reader_va": "0x140c0b920",
-     "line": 448,
+     "line": 441,
      "source": "src/ms2/client/ms2/uidungeoncategory.cpp"
     }
    ],
@@ -82467,7 +82612,7 @@
      "element": "",
      "reader": "vfunc_54",
      "reader_va": "0x1419eeb80",
-     "line": 458,
+     "line": 445,
      "source": "src/ms2/client/ms2/uimainplayerinfo.cpp"
     },
     {
@@ -82480,7 +82625,7 @@
      "element": "",
      "reader": "vfunc_54",
      "reader_va": "0x1419eeb80",
-     "line": 459,
+     "line": 446,
      "source": "src/ms2/client/ms2/uimainplayerinfo.cpp"
     }
    ],
@@ -82509,7 +82654,7 @@
      "element": "ms2 > harmony",
      "reader": "LoadSampleScore",
      "reader_va": "0x1413077f0",
-     "line": 4999,
+     "line": 4998,
      "source": "src/ms2/client/ms2/uimeratmarketdialog.cpp"
     }
    ],
@@ -82536,7 +82681,7 @@
      "element": "",
      "reader": "vfunc_54",
      "reader_va": "0x141a09af0",
-     "line": 729,
+     "line": 721,
      "source": "src/ms2/client/ms2/uimessenger.cpp"
     },
     {
@@ -82549,7 +82694,7 @@
      "element": "",
      "reader": "vfunc_54",
      "reader_va": "0x141a09af0",
-     "line": 730,
+     "line": 722,
      "source": "src/ms2/client/ms2/uimessenger.cpp"
     },
     {
@@ -82562,7 +82707,7 @@
      "element": "",
      "reader": "vfunc_54",
      "reader_va": "0x141a09af0",
-     "line": 731,
+     "line": 723,
      "source": "src/ms2/client/ms2/uimessenger.cpp"
     },
     {
@@ -82575,7 +82720,7 @@
      "element": "",
      "reader": "vfunc_54",
      "reader_va": "0x141a09af0",
-     "line": 732,
+     "line": 724,
      "source": "src/ms2/client/ms2/uimessenger.cpp"
     },
     {
@@ -82588,7 +82733,7 @@
      "element": "",
      "reader": "vfunc_54",
      "reader_va": "0x141a09af0",
-     "line": 733,
+     "line": 725,
      "source": "src/ms2/client/ms2/uimessenger.cpp"
     },
     {
@@ -82601,7 +82746,7 @@
      "element": "",
      "reader": "vfunc_54",
      "reader_va": "0x141a09af0",
-     "line": 734,
+     "line": 726,
      "source": "src/ms2/client/ms2/uimessenger.cpp"
     },
     {
@@ -82614,7 +82759,7 @@
      "element": "",
      "reader": "vfunc_54",
      "reader_va": "0x141a09af0",
-     "line": 735,
+     "line": 727,
      "source": "src/ms2/client/ms2/uimessenger.cpp"
     }
    ],
@@ -82829,7 +82974,7 @@
      "element": "ms2 > wedding",
      "reader": "ReadTicketMail",
      "reader_va": "0x141b873c0",
-     "line": 1106,
+     "line": 1105,
      "source": "src/ms2/client/ms2/weddingmanager.cpp"
     },
     {
@@ -82842,7 +82987,7 @@
      "element": "ms2 > wedding",
      "reader": "ReadTicketMail",
      "reader_va": "0x141b873c0",
-     "line": 1107,
+     "line": 1106,
      "source": "src/ms2/client/ms2/weddingmanager.cpp"
     },
     {
@@ -82855,7 +83000,7 @@
      "element": "ms2 > wedding",
      "reader": "ReadTicketMail",
      "reader_va": "0x141b873c0",
-     "line": 1108,
+     "line": 1107,
      "source": "src/ms2/client/ms2/weddingmanager.cpp"
     },
     {
@@ -82868,7 +83013,7 @@
      "element": "ms2 > wedding",
      "reader": "ReadTicketMail",
      "reader_va": "0x141b873c0",
-     "line": 1109,
+     "line": 1108,
      "source": "src/ms2/client/ms2/weddingmanager.cpp"
     },
     {
@@ -82881,7 +83026,7 @@
      "element": "ms2 > wedding",
      "reader": "ReadTicketMail",
      "reader_va": "0x141b873c0",
-     "line": 1110,
+     "line": 1109,
      "source": "src/ms2/client/ms2/weddingmanager.cpp"
     },
     {
@@ -82894,7 +83039,7 @@
      "element": "ms2 > wedding",
      "reader": "ReadTicketMail",
      "reader_va": "0x141b873c0",
-     "line": 1111,
+     "line": 1110,
      "source": "src/ms2/client/ms2/weddingmanager.cpp"
     }
    ],
@@ -86730,9 +86875,35 @@
      "reader_va": "0x140314350",
      "line": 43,
      "source": "src/ms2/commonfiles/dungeonmatch.cpp"
+    },
+    {
+     "attribute": "rotation",
+     "type": "efd::Point3",
+     "field": "rotation",
+     "default": null,
+     "enum": null,
+     "enum_values": [],
+     "element": "",
+     "reader": "Load",
+     "reader_va": "0x140314350",
+     "line": 44,
+     "source": "src/ms2/commonfiles/dungeonmatch.cpp"
+    },
+    {
+     "attribute": "translation",
+     "type": "efd::Point3",
+     "field": "translation",
+     "default": null,
+     "enum": null,
+     "enum_values": [],
+     "element": "",
+     "reader": "Load",
+     "reader_va": "0x140314350",
+     "line": 45,
+     "source": "src/ms2/commonfiles/dungeonmatch.cpp"
     }
    ],
-   "attribute_count": 6,
+   "attribute_count": 8,
    "partial": 0,
    "loaders": []
   },
@@ -91815,7 +91986,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1448,
+     "line": 1449,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -91828,7 +91999,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1449,
+     "line": 1450,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -91841,7 +92012,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1450,
+     "line": 1451,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -91854,7 +92025,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1451,
+     "line": 1452,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -91867,7 +92038,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1452,
+     "line": 1453,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -91880,7 +92051,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1453,
+     "line": 1454,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -91893,7 +92064,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1454,
+     "line": 1455,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -91906,7 +92077,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1455,
+     "line": 1456,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -91919,7 +92090,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1456,
+     "line": 1457,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -91932,7 +92103,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1457,
+     "line": 1458,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -91945,7 +92116,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1458,
+     "line": 1459,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -91958,7 +92129,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1460,
+     "line": 1461,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -91971,7 +92142,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1461,
+     "line": 1462,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -91984,7 +92155,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1462,
+     "line": 1463,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -91997,7 +92168,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1463,
+     "line": 1464,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92010,7 +92181,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1464,
+     "line": 1465,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92023,7 +92194,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1465,
+     "line": 1466,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92036,7 +92207,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1466,
+     "line": 1467,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92049,7 +92220,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1467,
+     "line": 1468,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92062,7 +92233,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1468,
+     "line": 1469,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92075,7 +92246,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1469,
+     "line": 1470,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92088,7 +92259,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1470,
+     "line": 1471,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92101,7 +92272,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1471,
+     "line": 1472,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92114,7 +92285,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1491,
+     "line": 1492,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92127,7 +92298,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1492,
+     "line": 1493,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92140,7 +92311,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1493,
+     "line": 1494,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92153,7 +92324,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1495,
+     "line": 1496,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92166,7 +92337,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1496,
+     "line": 1497,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92179,7 +92350,7 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1497,
+     "line": 1498,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92192,7 +92363,59 @@
      "element": "",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1621,
+     "line": 1622,
+     "source": "src/ms2/commonfiles/npcdata.cpp"
+    },
+    {
+     "attribute": "volume",
+     "type": "efd::Point3",
+     "field": "m_vVolume",
+     "default": null,
+     "enum": null,
+     "enum_values": [],
+     "element": "",
+     "reader": "LoadXml",
+     "reader_va": "0x1406cae60",
+     "line": 1623,
+     "source": "src/ms2/commonfiles/npcdata.cpp"
+    },
+    {
+     "attribute": "offset",
+     "type": "efd::Point3",
+     "field": "m_vOffset",
+     "default": null,
+     "enum": null,
+     "enum_values": [],
+     "element": "",
+     "reader": "LoadXml",
+     "reader_va": "0x1406cae60",
+     "line": 1624,
+     "source": "src/ms2/commonfiles/npcdata.cpp"
+    },
+    {
+     "attribute": "volume",
+     "type": "efd::Point3",
+     "field": "m_vVolume",
+     "default": null,
+     "enum": null,
+     "enum_values": [],
+     "element": "",
+     "reader": "LoadXml",
+     "reader_va": "0x1406cae60",
+     "line": 1634,
+     "source": "src/ms2/commonfiles/npcdata.cpp"
+    },
+    {
+     "attribute": "offset",
+     "type": "efd::Point3",
+     "field": "m_vOffset",
+     "default": null,
+     "enum": null,
+     "enum_values": [],
+     "element": "",
+     "reader": "LoadXml",
+     "reader_va": "0x1406cae60",
+     "line": 1635,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92205,7 +92428,7 @@
      "element": "additionalEffect",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1574,
+     "line": 1575,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92218,7 +92441,7 @@
      "element": "additionalEffect",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1576,
+     "line": 1577,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92231,7 +92454,7 @@
      "element": "additionalEffect",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1578,
+     "line": 1579,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92244,7 +92467,7 @@
      "element": "additionalEffect",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1590,
+     "line": 1591,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92257,7 +92480,7 @@
      "element": "additionalEffect",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1592,
+     "line": 1593,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92270,7 +92493,7 @@
      "element": "capsule",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1641,
+     "line": 1642,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92283,7 +92506,7 @@
      "element": "capsule",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1642,
+     "line": 1643,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92296,7 +92519,7 @@
      "element": "capsule",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1643,
+     "line": 1644,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92309,7 +92532,7 @@
      "element": "collision",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1607,
+     "line": 1608,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92322,7 +92545,7 @@
      "element": "collision",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1608,
+     "line": 1609,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92335,7 +92558,7 @@
      "element": "collision",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1609,
+     "line": 1610,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92348,7 +92571,7 @@
      "element": "collision",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1610,
+     "line": 1611,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92361,7 +92584,7 @@
      "element": "collision",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1611,
+     "line": 1612,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92374,7 +92597,7 @@
      "element": "collision",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1612,
+     "line": 1613,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92387,7 +92610,7 @@
      "element": "collision",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1613,
+     "line": 1614,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92400,7 +92623,7 @@
      "element": "corpse",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1711,
+     "line": 1712,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92413,7 +92636,7 @@
      "element": "corpse",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1712,
+     "line": 1713,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92426,7 +92649,7 @@
      "element": "corpse",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1713,
+     "line": 1714,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92439,7 +92662,7 @@
      "element": "corpse",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1714,
+     "line": 1715,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92452,7 +92675,7 @@
      "element": "corpse",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1715,
+     "line": 1716,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92465,7 +92688,7 @@
      "element": "corpse",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1716,
+     "line": 1717,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92478,7 +92701,7 @@
      "element": "corpse",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1717,
+     "line": 1718,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92491,7 +92714,7 @@
      "element": "corpse",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1718,
+     "line": 1719,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92504,7 +92727,7 @@
      "element": "dead",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1653,
+     "line": 1654,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92517,7 +92740,7 @@
      "element": "dead",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1654,
+     "line": 1655,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92530,7 +92753,7 @@
      "element": "dead",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1655,
+     "line": 1656,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92543,7 +92766,7 @@
      "element": "dead",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1656,
+     "line": 1657,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92556,7 +92779,7 @@
      "element": "dead",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1657,
+     "line": 1658,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92569,7 +92792,7 @@
      "element": "dead",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1658,
+     "line": 1659,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92582,7 +92805,7 @@
      "element": "dead",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1659,
+     "line": 1660,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92595,7 +92818,7 @@
      "element": "distance",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1556,
+     "line": 1557,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92608,7 +92831,7 @@
      "element": "distance",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1557,
+     "line": 1558,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92621,7 +92844,7 @@
      "element": "distance",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1558,
+     "line": 1559,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92634,7 +92857,7 @@
      "element": "distance",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1559,
+     "line": 1560,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92647,7 +92870,7 @@
      "element": "distance",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1560,
+     "line": 1561,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92660,7 +92883,7 @@
      "element": "distance",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1561,
+     "line": 1562,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92673,7 +92896,7 @@
      "element": "distance",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1562,
+     "line": 1563,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92686,7 +92909,7 @@
      "element": "dropiteminfo",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1697,
+     "line": 1698,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92699,7 +92922,7 @@
      "element": "dropiteminfo",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1698,
+     "line": 1699,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92712,7 +92935,7 @@
      "element": "dropiteminfo",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1699,
+     "line": 1700,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92725,7 +92948,7 @@
      "element": "dropiteminfo",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1700,
+     "line": 1701,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92738,7 +92961,7 @@
      "element": "dropiteminfo",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1701,
+     "line": 1702,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92751,7 +92974,7 @@
      "element": "dropiteminfo",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1702,
+     "line": 1703,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92764,7 +92987,7 @@
      "element": "dropiteminfo",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1703,
+     "line": 1704,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92777,7 +93000,7 @@
      "element": "dropiteminfo",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1704,
+     "line": 1705,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92790,7 +93013,7 @@
      "element": "dropiteminfo",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1705,
+     "line": 1706,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92803,7 +93026,7 @@
      "element": "interact",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1598,
+     "line": 1599,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92816,7 +93039,7 @@
      "element": "interact",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1599,
+     "line": 1600,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92829,7 +93052,7 @@
      "element": "interact",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1600,
+     "line": 1601,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92842,7 +93065,7 @@
      "element": "interact",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1601,
+     "line": 1602,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92855,7 +93078,7 @@
      "element": "interact",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1602,
+     "line": 1603,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92868,7 +93091,7 @@
      "element": "model",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1519,
+     "line": 1520,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92881,7 +93104,7 @@
      "element": "model",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1520,
+     "line": 1521,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92894,7 +93117,7 @@
      "element": "model",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1521,
+     "line": 1522,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92907,7 +93130,20 @@
      "element": "model",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1522,
+     "line": 1523,
+     "source": "src/ms2/commonfiles/npcdata.cpp"
+    },
+    {
+     "attribute": "offset",
+     "type": "efd::Point3",
+     "field": "m_model.m_vOffset",
+     "default": null,
+     "enum": null,
+     "enum_values": [],
+     "element": "model",
+     "reader": "LoadXml",
+     "reader_va": "0x1406cae60",
+     "line": 1524,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92920,7 +93156,7 @@
      "element": "model",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1524,
+     "line": 1525,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92933,7 +93169,7 @@
      "element": "model",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1525,
+     "line": 1526,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92946,7 +93182,7 @@
      "element": "model",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1526,
+     "line": 1527,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92959,7 +93195,7 @@
      "element": "model",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1527,
+     "line": 1528,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92972,7 +93208,7 @@
      "element": "normal",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1671,
+     "line": 1672,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92985,7 +93221,7 @@
      "element": "normal",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1672,
+     "line": 1673,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -92998,7 +93234,7 @@
      "element": "normal",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1685,
+     "line": 1686,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -93011,7 +93247,7 @@
      "element": "push",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1664,
+     "line": 1665,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -93024,7 +93260,7 @@
      "element": "push",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1665,
+     "line": 1666,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -93037,7 +93273,7 @@
      "element": "push",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1666,
+     "line": 1667,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -93050,7 +93286,7 @@
      "element": "skill",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1567,
+     "line": 1568,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -93063,7 +93299,7 @@
      "element": "skill",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1569,
+     "line": 1570,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -93076,7 +93312,7 @@
      "element": "stat",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1540,
+     "line": 1541,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -93089,7 +93325,7 @@
      "element": "stat",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1541,
+     "line": 1542,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -93102,7 +93338,7 @@
      "element": "stat",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1542,
+     "line": 1543,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -93115,7 +93351,7 @@
      "element": "stat",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1543,
+     "line": 1544,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -93128,7 +93364,7 @@
      "element": "stat",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1547,
+     "line": 1548,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -93141,7 +93377,7 @@
      "element": "stat",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1548,
+     "line": 1549,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -93154,7 +93390,7 @@
      "element": "stat",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1549,
+     "line": 1550,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     },
     {
@@ -93167,11 +93403,11 @@
      "element": "stat",
      "reader": "LoadXml",
      "reader_va": "0x1406cae60",
-     "line": 1550,
+     "line": 1551,
      "source": "src/ms2/commonfiles/npcdata.cpp"
     }
    ],
-   "attribute_count": 106,
+   "attribute_count": 111,
    "partial": 0,
    "loaders": []
   },
@@ -97484,7 +97720,7 @@
      "element": "map",
      "reader": "LoadWorldMapFiles",
      "reader_va": "0x141b95640",
-     "line": 420,
+     "line": 419,
      "source": "src/ms2/guess/worldmapmanager.cpp"
     },
     {
@@ -97497,7 +97733,7 @@
      "element": "map",
      "reader": "LoadWorldMapFiles",
      "reader_va": "0x141b95640",
-     "line": 432,
+     "line": 431,
      "source": "src/ms2/guess/worldmapmanager.cpp"
     },
     {
@@ -97510,7 +97746,7 @@
      "element": "map",
      "reader": "LoadWorldMapFiles",
      "reader_va": "0x141b95640",
-     "line": 437,
+     "line": 436,
      "source": "src/ms2/guess/worldmapmanager.cpp"
     },
     {
@@ -97523,7 +97759,7 @@
      "element": "map",
      "reader": "LoadWorldMapFiles",
      "reader_va": "0x141b95640",
-     "line": 438,
+     "line": 437,
      "source": "src/ms2/guess/worldmapmanager.cpp"
     },
     {
@@ -97536,7 +97772,7 @@
      "element": "map",
      "reader": "LoadWorldMapFiles",
      "reader_va": "0x141b95640",
-     "line": 439,
+     "line": 438,
      "source": "src/ms2/guess/worldmapmanager.cpp"
     },
     {
@@ -97549,7 +97785,7 @@
      "element": "map",
      "reader": "LoadWorldMapFiles",
      "reader_va": "0x141b95640",
-     "line": 440,
+     "line": 439,
      "source": "src/ms2/guess/worldmapmanager.cpp"
     },
     {
@@ -97562,7 +97798,7 @@
      "element": "map",
      "reader": "LoadWorldMapFiles",
      "reader_va": "0x141b95640",
-     "line": 441,
+     "line": 440,
      "source": "src/ms2/guess/worldmapmanager.cpp"
     },
     {
@@ -97575,7 +97811,7 @@
      "element": "map",
      "reader": "LoadWorldMapFiles",
      "reader_va": "0x141b95640",
-     "line": 442,
+     "line": 441,
      "source": "src/ms2/guess/worldmapmanager.cpp"
     },
     {
@@ -97588,7 +97824,7 @@
      "element": "map",
      "reader": "LoadWorldMapFiles",
      "reader_va": "0x141b95640",
-     "line": 443,
+     "line": 442,
      "source": "src/ms2/guess/worldmapmanager.cpp"
     },
     {
@@ -97601,7 +97837,7 @@
      "element": "map",
      "reader": "LoadWorldMapFiles",
      "reader_va": "0x141b95640",
-     "line": 445,
+     "line": 444,
      "source": "src/ms2/guess/worldmapmanager.cpp"
     },
     {
@@ -97614,7 +97850,7 @@
      "element": "map",
      "reader": "LoadWorldMapFiles",
      "reader_va": "0x141b95640",
-     "line": 446,
+     "line": 445,
      "source": "src/ms2/guess/worldmapmanager.cpp"
     },
     {
@@ -97627,7 +97863,7 @@
      "element": "map",
      "reader": "LoadWorldMapFiles",
      "reader_va": "0x141b95640",
-     "line": 447,
+     "line": 446,
      "source": "src/ms2/guess/worldmapmanager.cpp"
     }
    ],
@@ -97656,9 +97892,35 @@
      "reader_va": "0x140266aa0",
      "line": 143,
      "source": "src/ms2/unnamed/unit_140266860_sharedptredrecords.cpp"
+    },
+    {
+     "attribute": "position",
+     "type": "efd::Point3",
+     "field": "unknown18",
+     "default": null,
+     "enum": null,
+     "enum_values": [],
+     "element": "",
+     "reader": "FUN_140266aa0",
+     "reader_va": "0x140266aa0",
+     "line": 144,
+     "source": "src/ms2/unnamed/unit_140266860_sharedptredrecords.cpp"
+    },
+    {
+     "attribute": "rotation",
+     "type": "efd::Point3",
+     "field": "unknown24",
+     "default": null,
+     "enum": null,
+     "enum_values": [],
+     "element": "",
+     "reader": "FUN_140266aa0",
+     "reader_va": "0x140266aa0",
+     "line": 145,
+     "source": "src/ms2/unnamed/unit_140266860_sharedptredrecords.cpp"
     }
    ],
-   "attribute_count": 1,
+   "attribute_count": 3,
    "partial": 0,
    "loaders": []
   },
@@ -98413,7 +98675,7 @@
      "element": "",
      "reader": "FUN_140e01f10",
      "reader_va": "0x140e01f10",
-     "line": 871,
+     "line": 870,
      "source": "src/ms2/unnamed/unit_140dfef30_ugcoxevent.cpp"
     }
    ],
@@ -98572,7 +98834,7 @@
      "element": "",
      "reader": "vfunc_2",
      "reader_va": "0x1413a6670",
-     "line": 98,
+     "line": 99,
      "source": "src/ms2/unnamed/unit_1413a6580.cpp"
     }
    ],
@@ -98641,7 +98903,7 @@
      "element": "",
      "reader": "vfunc_2",
      "reader_va": "0x1413a89b0",
-     "line": 238,
+     "line": 239,
      "source": "src/ms2/unnamed/unit_1413a8370.cpp"
     },
     {
@@ -98654,7 +98916,7 @@
      "element": "",
      "reader": "vfunc_2",
      "reader_va": "0x1413a89b0",
-     "line": 239,
+     "line": 240,
      "source": "src/ms2/unnamed/unit_1413a8370.cpp"
     },
     {
@@ -98667,7 +98929,7 @@
      "element": "",
      "reader": "vfunc_2",
      "reader_va": "0x1413a89b0",
-     "line": 240,
+     "line": 241,
      "source": "src/ms2/unnamed/unit_1413a8370.cpp"
     },
     {
@@ -98680,7 +98942,7 @@
      "element": "",
      "reader": "vfunc_2",
      "reader_va": "0x1413a89b0",
-     "line": 241,
+     "line": 242,
      "source": "src/ms2/unnamed/unit_1413a8370.cpp"
     },
     {
@@ -98693,7 +98955,7 @@
      "element": "",
      "reader": "vfunc_2",
      "reader_va": "0x1413a89b0",
-     "line": 242,
+     "line": 243,
      "source": "src/ms2/unnamed/unit_1413a8370.cpp"
     },
     {
@@ -98706,7 +98968,7 @@
      "element": "",
      "reader": "vfunc_2",
      "reader_va": "0x1413a9070",
-     "line": 326,
+     "line": 327,
      "source": "src/ms2/unnamed/unit_1413a8370.cpp"
     },
     {
@@ -98719,7 +98981,7 @@
      "element": "",
      "reader": "vfunc_2",
      "reader_va": "0x1413a93d0",
-     "line": 390,
+     "line": 391,
      "source": "src/ms2/unnamed/unit_1413a8370.cpp"
     },
     {
@@ -98732,7 +98994,7 @@
      "element": "",
      "reader": "vfunc_2",
      "reader_va": "0x1413a93d0",
-     "line": 391,
+     "line": 392,
      "source": "src/ms2/unnamed/unit_1413a8370.cpp"
     },
     {
@@ -98745,7 +99007,7 @@
      "element": "",
      "reader": "vfunc_2",
      "reader_va": "0x1413a93d0",
-     "line": 392,
+     "line": 393,
      "source": "src/ms2/unnamed/unit_1413a8370.cpp"
     },
     {
@@ -98758,7 +99020,7 @@
      "element": "",
      "reader": "vfunc_2",
      "reader_va": "0x1413a96c0",
-     "line": 441,
+     "line": 442,
      "source": "src/ms2/unnamed/unit_1413a8370.cpp"
     },
     {
@@ -98771,7 +99033,7 @@
      "element": "",
      "reader": "vfunc_2",
      "reader_va": "0x1413a96c0",
-     "line": 442,
+     "line": 443,
      "source": "src/ms2/unnamed/unit_1413a8370.cpp"
     },
     {
@@ -98784,7 +99046,7 @@
      "element": "",
      "reader": "vfunc_2",
      "reader_va": "0x1413a96c0",
-     "line": 443,
+     "line": 444,
      "source": "src/ms2/unnamed/unit_1413a8370.cpp"
     }
    ],

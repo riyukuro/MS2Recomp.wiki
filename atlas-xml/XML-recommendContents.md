@@ -26,11 +26,11 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `int` | `m_id` |  |  | `FUN_140f85ba0`<br>0x140f85ba0 | 430 |
-| `minLevel` | `unsigned`<br>`short` | `m_minLevel` |  |  | `FUN_140f85ba0`<br>0x140f85ba0 | 431 |
-| `maxLevel` | `unsigned`<br>`short` | `m_maxLevel` |  |  | `FUN_140f85ba0`<br>0x140f85ba0 | 432 |
-| `code` | `int` | `m_code` |  |  | `FUN_140f85ba0`<br>0x140f85ba0 | 433 |
-| `sorting` | `int` | `m_sorting` |  |  | `FUN_140f85ba0`<br>0x140f85ba0 | 434 |
-| `type` | `int` | `m_type` |  |  | `FUN_140f85ba0`<br>0x140f85ba0 | 435 |
-| `img` | `CString` | `m_img` |  |  | `FUN_140f85ba0`<br>0x140f85ba0 | 436 |
-| `link` | `CString` | `m_link` |  |  | `FUN_140f85ba0`<br>0x140f85ba0 | 437 |
+| `id` | `int` | `m_id` |  |  | `FUN_140f85ba0`<br>0x140f85ba0 | 424 |
+| `minLevel` | `unsigned`<br>`short` | `m_minLevel` |  |  | `FUN_140f85ba0`<br>0x140f85ba0 | 425 |
+| `maxLevel` | `unsigned`<br>`short` | `m_maxLevel` |  |  | `FUN_140f85ba0`<br>0x140f85ba0 | 426 |
+| `code` | `int` | `m_code` |  |  | `FUN_140f85ba0`<br>0x140f85ba0 | 427 |
+| `sorting` | `int` | `m_sorting` |  |  | `FUN_140f85ba0`<br>0x140f85ba0 | 428 |
+| `type` | `int` | `m_type` |  |  | `FUN_140f85ba0`<br>0x140f85ba0 | 429 |
+| `img` | `CString` | `m_img` |  |  | `FUN_140f85ba0`<br>0x140f85ba0 | 430 |
+| `link` | `CString` | `m_link` |  |  | `FUN_140f85ba0`<br>0x140f85ba0 | 431 |

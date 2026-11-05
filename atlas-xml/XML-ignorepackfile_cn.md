@@ -76,13 +76,13 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 | `buffID` | `unsigned`<br>`int` | `m_nBuffId` |  |  | `Load`<br>0x1406c54d0 | 156 |
 | `buffLv` | `unsigned`<br>`short` | `m_nBuffLv` |  |  | `Load`<br>0x1406c54d0 | 157 |
 | `pushSymbol` | `int` | `m_nPushSymbol` |  |  | `Load`<br>0x1406c54d0 | 158 |
-| `id` | `int` | `nId` |  |  | `LoadStatNames`<br>0x14082e5b0 | 165 |
-| `name` | `CStringW` | `strName` |  |  | `LoadStatNames`<br>0x14082e5b0 | 166 |
-| `id` | `int` | `nId` |  |  | `LoadStatDefinitions`<br>0x14082e7b0 | 193 |
-| `option` | `CStringA` | `strOption` |  |  | `LoadStatDefinitions`<br>0x14082e7b0 | 194 |
-| `valueType` | `int` | `nValueType` |  |  | `LoadStatDefinitions`<br>0x14082e7b0 | 195 |
-| `commonStringID` | `int` | `nCommonId` |  |  | `LoadStatDefinitions`<br>0x14082e7b0 | 196 |
-| `valueStringID` | `int` | `nValueId` |  |  | `LoadStatDefinitions`<br>0x14082e7b0 | 197 |
+| `id` | `int` | `nId` |  |  | `LoadStatNames`<br>0x14082e5b0 | 166 |
+| `name` | `CStringW` | `strName` |  |  | `LoadStatNames`<br>0x14082e5b0 | 167 |
+| `id` | `int` | `nId` |  |  | `LoadStatDefinitions`<br>0x14082e7b0 | 194 |
+| `option` | `CStringA` | `strOption` |  |  | `LoadStatDefinitions`<br>0x14082e7b0 | 195 |
+| `valueType` | `int` | `nValueType` |  |  | `LoadStatDefinitions`<br>0x14082e7b0 | 196 |
+| `commonStringID` | `int` | `nCommonId` |  |  | `LoadStatDefinitions`<br>0x14082e7b0 | 197 |
+| `valueStringID` | `int` | `nValueId` |  |  | `LoadStatDefinitions`<br>0x14082e7b0 | 198 |
 | `id` | `int` | `m_nId` |  |  | `Load`<br>0x1401b6f20 | 137 |
 | `field` | `int` | `m_nField` |  |  | `Load`<br>0x1401b6f20 | 138 |
 | `ad` | `int` | `m_nAd` |  |  | `Load`<br>0x1401b6f20 | 139 |
@@ -98,49 +98,49 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `value` | `?` | `DAT_143ae2b58` |  |  | `LoadOptimization`<br>0x14161c490 | 408 |
+| `value` | `?` | `DAT_143ae2b58` |  |  | `LoadOptimization`<br>0x14161c490 | 409 |
 
 ## Element `IndoorInstancing`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `value` | `?` | `DAT_143ae2b3c` |  |  | `LoadOptimization`<br>0x14161c490 | 394 |
+| `value` | `?` | `DAT_143ae2b3c` |  |  | `LoadOptimization`<br>0x14161c490 | 395 |
 
 ## Element `MS2KFM`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `value` | `?` | `DAT_143ae2b48` |  |  | `LoadOptimization`<br>0x14161c490 | 400 |
+| `value` | `?` | `DAT_143ae2b48` |  |  | `LoadOptimization`<br>0x14161c490 | 401 |
 
 ## Element `MeshMergeItem`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `value` | `?` | `DAT_143ae2b54` |  |  | `LoadOptimization`<br>0x14161c490 | 406 |
+| `value` | `?` | `DAT_143ae2b54` |  |  | `LoadOptimization`<br>0x14161c490 | 407 |
 
 ## Element `MeshMergeSkin`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `value` | `?` | `DAT_143ae2b50` |  |  | `LoadOptimization`<br>0x14161c490 | 404 |
+| `value` | `?` | `DAT_143ae2b50` |  |  | `LoadOptimization`<br>0x14161c490 | 405 |
 
 ## Element `Piece`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `value` | `?` | `DAT_143ae2b4c` |  |  | `LoadOptimization`<br>0x14161c490 | 402 |
+| `value` | `?` | `DAT_143ae2b4c` |  |  | `LoadOptimization`<br>0x14161c490 | 403 |
 
 ## Element `ProgressiveLoading`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `value` | `?` | `DAT_143ae2b40` |  |  | `LoadOptimization`<br>0x14161c490 | 396 |
+| `value` | `?` | `DAT_143ae2b40` |  |  | `LoadOptimization`<br>0x14161c490 | 397 |
 
 ## Element `RemoveShadowEntity`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `value` | `?` | `DAT_143ae2b44` |  |  | `LoadOptimization`<br>0x14161c490 | 398 |
+| `value` | `?` | `DAT_143ae2b44` |  |  | `LoadOptimization`<br>0x14161c490 | 399 |
 
 ## Element `camera`
 
@@ -183,7 +183,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `value` | `?` | `DAT_143ae2b38` |  |  | `LoadOptimization`<br>0x14161c490 | 392 |
+| `value` | `?` | `DAT_143ae2b38` |  |  | `LoadOptimization`<br>0x14161c490 | 393 |
 
 ## Element `indoor`
 
@@ -227,9 +227,9 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `CString` | `strId` |  |  | `FUN_141813f10`<br>0x141813f10 | 1069 |
-| `name` | `CStringW` | `strText` |  |  | `FUN_141813f10`<br>0x141813f10 | 1070 |
-| `id` | `int` | `nId` |  |  | `FUN_141814310`<br>0x141814310 | 1105 |
+| `id` | `CString` | `strId` |  |  | `FUN_141813f10`<br>0x141813f10 | 1064 |
+| `name` | `CStringW` | `strText` |  |  | `FUN_141813f10`<br>0x141813f10 | 1065 |
+| `id` | `int` | `nId` |  |  | `FUN_141814310`<br>0x141814310 | 1100 |
 | `id` | `int` | `nId` |  |  | `LoadSpecialAbilityStringTable`<br>0x14081ccd0 | 190 |
 | `option` | `CStringA` | `strOption` |  |  | `LoadSpecialAbilityStringTable`<br>0x14081ccd0 | 191 |
 | `valueType` | `int` | `nValueType` |  |  | `LoadSpecialAbilityStringTable`<br>0x14081ccd0 | 192 |
@@ -279,34 +279,34 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `int` | `nId` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 319 |
+| `id` | `int` | `nId` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 320 |
 
 ## Element `ms2 > type > move`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `fireNode` | `CString` | `m_strFireNode` | `(empty)` |  | `LoadMagicPath`<br>0x14145c4d0 | 325 |
-| `direction` | `CString` | `strDirection` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 327 |
-| `dirRotZDegree` | `float` | `m_fDirRotZ` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 331 |
-| `lifeTime` | `float` | `m_fLifeTime` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 335 |
-| `delayTime` | `float` | `m_fDelayTime` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 336 |
-| `spawnTime` | `float` | `m_fSpawnTime` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 337 |
-| `ignoreCancelAtSpawnTime` | `int` | `m_nIgnoreCancelAtSpawnTime` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 338 |
-| `vel` | `float` | `m_fVelocity` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 339 |
-| `distance` | `float` | `m_fDistance` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 340 |
-| `nonTargetMoveDistance` | `float` | `m_fNonTargetMoveDistance` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 341 |
-| `destroyTime` | `float` | `m_fDestroyTime` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 342 |
-| `controlRate` | `float` | `m_fControlRate` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 343 |
-| `lookAtType` | `int` | `m_nLookAtType` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 344 |
-| `catmullrom` | `int` | `m_nCatmullRom` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 345 |
-| `rotation` | `int` | `m_nRotation` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 346 |
-| `traceTargetDuration` | `float` | `m_fTraceTargetDuration` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 347 |
-| `explosionByDestroy` | `int` | `m_nExplosionByDestroy` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 348 |
-| `traceTargetOffsetPos` | `int` | `m_nTraceTargetOffsetPos` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 349 |
-| `ignorePhysxTestInitPosition` | `int` | `m_nIgnorePhysxTestInitPosition` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 350 |
-| `piercingAttackInterval` | `unsigned` | `m_nPiercingAttackInterval` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 351 |
-| `piercingAttackMaxTargetCount` | `unsigned`<br>`char` | `m_nPiercingAttackMaxTargetCount` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 352 |
-| `moveEndHoldDuration` | `unsigned` | `m_nMoveEndHoldDuration` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 353 |
+| `fireNode` | `CString` | `m_strFireNode` | `(empty)` |  | `LoadMagicPath`<br>0x14145c4d0 | 326 |
+| `direction` | `CString` | `strDirection` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 328 |
+| `dirRotZDegree` | `float` | `m_fDirRotZ` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 332 |
+| `lifeTime` | `float` | `m_fLifeTime` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 336 |
+| `delayTime` | `float` | `m_fDelayTime` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 337 |
+| `spawnTime` | `float` | `m_fSpawnTime` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 338 |
+| `ignoreCancelAtSpawnTime` | `int` | `m_nIgnoreCancelAtSpawnTime` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 339 |
+| `vel` | `float` | `m_fVelocity` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 340 |
+| `distance` | `float` | `m_fDistance` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 341 |
+| `nonTargetMoveDistance` | `float` | `m_fNonTargetMoveDistance` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 342 |
+| `destroyTime` | `float` | `m_fDestroyTime` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 343 |
+| `controlRate` | `float` | `m_fControlRate` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 344 |
+| `lookAtType` | `int` | `m_nLookAtType` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 345 |
+| `catmullrom` | `int` | `m_nCatmullRom` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 346 |
+| `rotation` | `int` | `m_nRotation` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 347 |
+| `traceTargetDuration` | `float` | `m_fTraceTargetDuration` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 348 |
+| `explosionByDestroy` | `int` | `m_nExplosionByDestroy` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 349 |
+| `traceTargetOffsetPos` | `int` | `m_nTraceTargetOffsetPos` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 350 |
+| `ignorePhysxTestInitPosition` | `int` | `m_nIgnorePhysxTestInitPosition` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 351 |
+| `piercingAttackInterval` | `unsigned` | `m_nPiercingAttackInterval` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 352 |
+| `piercingAttackMaxTargetCount` | `unsigned`<br>`char` | `m_nPiercingAttackMaxTargetCount` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 353 |
+| `moveEndHoldDuration` | `unsigned` | `m_nMoveEndHoldDuration` |  |  | `LoadMagicPath`<br>0x14145c4d0 | 354 |
 
 ## Element `ms2 > v`
 
@@ -318,7 +318,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `value` | `?` | `DAT_143ae2b30` |  |  | `LoadOptimization`<br>0x14161c490 | 388 |
+| `value` | `?` | `DAT_143ae2b30` |  |  | `LoadOptimization`<br>0x14161c490 | 389 |
 
 ## Element `option`
 
@@ -376,7 +376,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `value` | `?` | `DAT_143ae2b34` |  |  | `LoadOptimization`<br>0x14161c490 | 390 |
+| `value` | `?` | `DAT_143ae2b34` |  |  | `LoadOptimization`<br>0x14161c490 | 391 |
 
 ## Element `shader`
 

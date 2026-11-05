@@ -90,8 +90,8 @@ RTTI `AdditionalActionAdditional` · TD `0x143a53c80` · 1 RTTI vftables, 1 slot
 |---|---|---|---|
 | +0x18 | `int` | `m_nRandomCast` | "randomCast" |
 | +0x20 | `ATL::CAtlArray<unsigned`<br>`short>` | `m_arrLevel` | "level" |
-| +0x40 | `ATL::CAtlArray<`<br>`unsigned>` | `m_arrSkillID` | "skillID" |
-| +0x60 | `ATL::CAtlArray<`<br>`unsigned>` | `m_arrLinkSkillID` | "linkSkillID" |
+| +0x40 | `ATL::CAtlArray<unsigned>` | `m_arrSkillID` | "skillID" |
+| +0x60 | `ATL::CAtlArray<unsigned>` | `m_arrLinkSkillID` | "linkSkillID" |
 | +0x80 | `int` | `m_nSkillTarget` |  |
 | +0x84 | `int` | `m_nSkillOwner` | (1 when 0) |
 | +0x88 | `bool` | `m_bActiveByIntervalTick` |  |
@@ -171,7 +171,7 @@ COL `0x1432257c8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140185380` | `AdditionalActionSkill::`<br>`~AdditionalActionSkill` | - |
+| 0 | `0x140185380` | `AdditionalActionSkill::~AdditionalActionSkill` | - |
 
 Vftable symbol(s): `??_7AdditionalActionSkill@@6B@`
 
@@ -283,8 +283,8 @@ RTTI `AdditionalLevelData` · TD `0x143a53ce8` · 1 RTTI vftables, 2 slots · fl
 | +0x2b8 | `InvokeEffectProperty` | `m_invokeEffect` |  |
 | +0x310 | `SpecialEffectProperty` | `m_specialEffect` |  |
 | +0x338 | `SpreadProperty` | `m_spread` |  |
-| +0x3b8 | `std::vector<`<br>`MS2Ptr<`<br>`AdditionalActionAdditional>`<br>`>` | `m_vAdditional` | <Additional> |
-| +0x3d0 | `std::vector<`<br>`MS2Ptr<`<br>`AdditionalActionSkill>`<br>`>` | `m_vSkill` | <Skill> |
+| +0x3b8 | `std::vector<MS2Ptr<`<br>`AdditionalActionAdditional>`<br>`>` | `m_vAdditional` | <Additional> |
+| +0x3d0 | `std::vector<MS2Ptr<`<br>`AdditionalActionSkill>`<br>`>` | `m_vSkill` | <Skill> |
 | +0x3e8 | `int` | `m_nExpValue` | <Exp value> |
 | +0x3ec | `unsigned` | `m_nRideeID` | <Ridee> |
 | +0x3f0 | `unsigned` | `m_nRemoveRechargingSkillID` | <RemoveRechargingCount> |
@@ -297,7 +297,7 @@ RTTI `AdditionalLevelData` · TD `0x143a53ce8` · 1 RTTI vftables, 2 slots · fl
 | +0x488 | `ATL::CAtlArray<`<br>`unsigned>` | `m_arrImmuneEffectCodes` | <ImmuneEffect> |
 | +0x4a8 | `ATL::CAtlArray<`<br>`unsigned>` | `m_arrImmuneBuffCategories` |  |
 | +0x4c8 | `ATL::CAtlArray<`<br>`unsigned>` | `m_arrResetSkillCodes` | <ResetSkillCoolDownTime> |
-| +0x4e8 | `ATL::CAtlMap<`<br>`unsigned, std::`<br>`pair<float, float> >` | `m_mapModifyEffectDuration` | effect -> (factor,<br>value) |
+| +0x4e8 | `ATL::CAtlMap<`<br>`unsigned, std::pair<`<br>`float, float> >` | `m_mapModifyEffectDuration` | effect -> (factor,<br>value) |
 | +0x530 | `ATL::CAtlMap<`<br>`unsigned, float>` | `m_mapModifySkillCooldown` | skill -> value |
 | +0x578 | `bool` | `m_bAllowDeadState` |  |
 | +0x579 | `bool` | `m_bOnlyShadowWorld` |  |
@@ -533,7 +533,7 @@ RTTI `BlueMarbleEventContext` · TD `0x143a5b658` · 1 RTTI vftables, 1 slots ·
 | +0x20 | `CMsTime` | `m_endTime` |  |
 | +0x30 | `unsigned` | `m_consumeItemID` | "consumeItemID" |
 | +0x34 | `int` | `m_consumeItemCount` | "consumeItemCount" |
-| +0x38 | `ATL::CRBMap<int,`<br>`MS2Ptr<ItemEntity> >` | `m_rewards` | by "round" |
+| +0x38 | `ATL::CRBMap<int, MS2Ptr<`<br>`ItemEntity> >` | `m_rewards` | by "round" |
 | +0x68 | `std::vector<MS2Ptr<`<br>`BonusGameBlueMarbleSlot>`<br>`>` | `m_slots` |  |
 
 ### Vftable `0x142d44140` · subobject +0x0 · 1 slots
@@ -620,7 +620,7 @@ COL `0x143232d10` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1403e9850` | `BurningLevelupContext::`<br>`~BurningLevelupContext` | - |
+| 0 | `0x1403e9850` | `BurningLevelupContext::~BurningLevelupContext` | - |
 
 Vftable symbol(s): `??_7BurningLevelupContext@@6B@`
 
@@ -669,7 +669,7 @@ COL `0x143224d78` · cdOffset 0
 
 Vftable symbol(s): `??_7CAchieve@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/uibeautyshopdialog.cpp:251`, `src/ms2/client/ms2/uibeautyshopstyledialog.cpp:199`
+*Other unit-local views:* `src/ms2/client/ms2/uibeautyshopdialog.cpp:250`, `src/ms2/client/ms2/uibeautyshopstyledialog.cpp:199`
 
 ## CAchieveCondition
 
@@ -884,9 +884,9 @@ RTTI `names` · TD `0x143a53e40` · 2 RTTI vftables, 2 slots · flags: vtable-ba
 |---|---|---|---|
 | +0x10 | `std::map<unsigned`<br>`long long, unsigned`<br>`long long>` | `m_map10` | placeholder, never<br>filled (a 16-byte map:<br>_Tidy takes the iterator<br>conversion) |
 | +0x20 | `std::map<unsigned,`<br>`Unk_ALValue>` | `m_map20` | placeholder, never<br>filled |
-| +0x30 | `std::vector<`<br>`unsigned>` | `m_vecLevels` | reward levels in file<br>order |
+| +0x30 | `std::vector<unsigned>` | `m_vecLevels` | reward levels in file<br>order |
 | +0x48 | `std::map<unsigned,`<br>`CAdventureLevelReward>` | `m_mapReward` |  |
-| +0x58 | `std::vector<`<br>`unsigned>` | `m_vecAbilityIds` | sorted by required level |
+| +0x58 | `std::vector<unsigned>` | `m_vecAbilityIds` | sorted by required level |
 | +0x70 | `std::map<unsigned,`<br>`CAdventureLevelAbility>` | `m_mapAbility` |  |
 | +0x80 | `std::map<unsigned,`<br>`CAdventureLevelMission>` | `m_mapMission` |  |
 
@@ -1200,7 +1200,7 @@ COL `0x143245750` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1406f0dc0` | `CBeautyShopDataCommon::`<br>`~CBeautyShopDataCommon` | - |
+| 0 | `0x1406f0dc0` | `CBeautyShopDataCommon::~CBeautyShopDataCommon` | - |
 
 Vftable symbol(s): `??_7CBeautyShopDataCommon@@6B@`
 
@@ -1238,6 +1238,8 @@ COL `0x1432456d0` · cdOffset 0
 
 Vftable symbol(s): `??_7CBeautyShopItem@@6B@`
 
+*Other unit-local views:* `src/ms2/client/ms2/uibeautyshopdialog.cpp:277`
+
 ## CBeautyShopItemGroup
 
 **class** · size 0x78 (pin) · bases `CPtred` (source) · vftable `0x142d7e728` · source `src/ms2/commonfiles/npcshopdata.h:225` · status full
@@ -1258,7 +1260,7 @@ RTTI `CBeautyShopItemGroup` · TD `0x143a61cc8` · 1 RTTI vftables, 1 slots · f
 | +0x20 | `CString` | `m_strName` |  |
 | +0x28 | `unsigned` | `m_nValue` |  |
 | +0x2c | `unsigned` | `m_aWeight[2]` |  |
-| +0x38 | `ATL::CAtlArray<MS2Ptr<CBeautyShopItem>`<br>`>` | `m_aItems[2]` |  |
+| +0x38 | `ATL::CAtlArray<MS2Ptr<CBeautyShopItem> >` | `m_aItems[2]` |  |
 
 ### Vftable `0x142d7e728` · subobject +0x0 · 1 slots
 
@@ -1286,7 +1288,7 @@ RTTI `CBeautyShopItemGroups` · TD `0x143a61cf8` · 1 RTTI vftables, 1 slots · 
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x18 | `std::map<__int64, MS2Ptr<`<br>`CBeautyShopItemGroup> >` | `m_groups` |  |
+| +0x18 | `std::map<__int64, MS2Ptr<CBeautyShopItemGroup>`<br>`>` | `m_groups` |  |
 
 ### Vftable `0x142d7e738` · subobject +0x0 · 1 slots
 
@@ -1294,7 +1296,7 @@ COL `0x143245850` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1406f0e80` | `CBeautyShopItemGroups::`<br>`~CBeautyShopItemGroups` | - |
+| 0 | `0x1406f0e80` | `CBeautyShopItemGroups::~CBeautyShopItemGroups` | - |
 
 Vftable symbol(s): `??_7CBeautyShopItemGroups@@6B@`
 
@@ -1652,7 +1654,7 @@ COL `0x143227340` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1401d5d30` | `CCashInventoryProduct::`<br>`~CCashInventoryProduct` | yes |
+| 0 | `0x1401d5d30` | `CCashInventoryProduct::~CCashInventoryProduct` | yes |
 
 Vftable symbol(s): `??_7CCashInventoryProduct@@6B@`
 
@@ -2152,7 +2154,7 @@ COL `0x143249ae8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x14078f4e0` | `CCinematicEventScript::`<br>`~CCinematicEventScript` | yes |
+| 0 | `0x14078f4e0` | `CCinematicEventScript::~CCinematicEventScript` | yes |
 
 Vftable symbol(s): `??_7CCinematicEventScript@@6B@`
 
@@ -2463,7 +2465,7 @@ COL `0x14322b030` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1402c5a90` | `CContinentRegionTable::`<br>`~CContinentRegionTable` | yes |
+| 0 | `0x1402c5a90` | `CContinentRegionTable::~CContinentRegionTable` | yes |
 
 ### Vftable `0x142d203d8` · subobject +0x8 · 1 slots
 
@@ -2471,7 +2473,7 @@ COL `0x14322b180` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1402c5a00` | `CContinentRegionTable::`<br>`~CContinentRegionTable` | yes |
+| 0 | `0x1402c5a00` | `CContinentRegionTable::~CContinentRegionTable` | yes |
 
 Vftable symbol(s): `??_7CContinentRegionTable@@6B?$TSingleton@VCContinentRegionTable@@@@@`, `??_7CContinentRegionTable@@6B?$CValidData@VCContinentRegionTable@@@@@`
 
@@ -2510,6 +2512,8 @@ COL `0x143226fd8` · cdOffset 0
 | 0 | `0x1401d0260` | `CCrashManager::~CCrashManager` | yes |
 
 Vftable symbol(s): `??_7CCrashManager@@6B@`
+
+*Other unit-local views:* `src/ms2/client/ms2/worldservice_1.cpp:10540`
 
 ## CDBBlackMarketProductInfo
 
@@ -2726,7 +2730,7 @@ RTTI `CDynamicActionData` · TD `0x143a572a0` · 2 RTTI vftables, 2 slots · fla
 | +0x38 | `ATL::CAtlArray<`<br>`CStringW>` | `m_reserved` | the "reserved" entries<br>as "/<entry>" |
 | static | `bool` | `s_bInit` |  |
 | static | `CLockCriticalSection` | `s_lock` |  |
-| static | `ATL::CAtlList<`<br>`MS2Ptr<`<br>`CDynamicActionData> >` | `s_rows` |  |
+| static | `ATL::CAtlList<MS2Ptr<`<br>`CDynamicActionData> >` | `s_rows` |  |
 | static | `SkillSet` | `s_defaultSkills` |  |
 | static | `SkillSet` | `s_allSkills` |  |
 
@@ -2925,7 +2929,7 @@ COL `0x14323c860` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140593130` | `CEnchantTransformData::`<br>`~CEnchantTransformData` | yes |
+| 0 | `0x140593130` | `CEnchantTransformData::~CEnchantTransformData` | yes |
 
 Vftable symbol(s): `??_7CEnchantTransformData@@6B@`
 
@@ -3221,7 +3225,7 @@ RTTI `CFamePickMethod` · TD `0x143a57640` · 1 RTTI vftables, 1 slots · flags:
 | +0x1c | `int` | `m_nRepeatType` | "repeatType" (default<br>2) |
 | +0x20 | `unsigned` | `m_nReloadOnAccept` |  |
 | +0x24 | `unsigned` | `m_nReloadOnComplete` |  |
-| +0x28 | `ATL::CAtlArray<`<br>`int>` | `m_aPickCountByRank` |  |
+| +0x28 | `ATL::CAtlArray<int>` | `m_aPickCountByRank` |  |
 | +0x48 | `ATL::CAtlArray<`<br>`AlliancePtr>` | `m_aAlliances` |  |
 | +0x68 | `std::set<`<br>`Unk_FameAlliance>` | `m_setAlliance` |  |
 
@@ -3291,7 +3295,7 @@ RTTI `CFameTable` · TD `0x143a57578` · 2 RTTI vftables, 2 slots · flags: vtab
 |---|---|---|---|
 | static | `bool` | `s_bInit` |  |
 | +0x10 | `ATL::CRBMap<int,`<br>`GradePtr>` | `m_aGrades[10]` | per alliance (1..9):<br>grade -> row |
-| +0x1f0 | `ATL::CRBMap<`<br>`unsigned, LogPtr>` | `m_mapLog` | id -> row |
+| +0x1f0 | `ATL::CRBMap<unsigned,`<br>`LogPtr>` | `m_mapLog` | id -> row |
 | +0x220 | `ATL::CAtlMap<`<br>`Unk_FameAlliance,`<br>`LimitPtr>` | `m_mapLimit` |  |
 | +0x268 | `ATL::CAtlArray<`<br>`PickPtr>` | `m_aPick` |  |
 | +0x288 | `ATL::CAtlArray<`<br>`Unk_FameAlliance>` | `m_aAllianceId` | the alliances that have<br>grades |
@@ -3552,13 +3556,13 @@ RTTI `name` · TD `0x143a61f00` · 2 RTTI vftables, 2 slots · flags: vtable-bas
 | static | `bool` | `s_bInit` |  |
 | +0x10 | `Unk_FieldIdListMap` | `m_npcFields` | npc id -> field ids |
 | +0x58 | `Unk_FieldIdListMap` | `m_fieldNpcs` | field id -> npc ids |
-| +0xa0 | `ATL::CAtlMap<`<br>`unsigned int,`<br>`Unk_FieldTaxi>` | `m_taxi` |  |
+| +0xa0 | `ATL::CAtlMap<unsigned`<br>`int, Unk_FieldTaxi>` | `m_taxi` |  |
 | +0xe8 | `Unk_FieldIdListMap` | `m_portalTargets` |  |
 | +0x130 | `Unk_FieldIdListMap` | `m_portalTargets2` |  |
 | +0x178 | `Unk_FieldIdListMap` | `m_portalType8` |  |
 | +0x1c0 | `Unk_FieldIdListMap` | `m_indoorPortals` |  |
 | +0x208 | `Unk_FieldIdListMap` | `m_indoorClosure` |  |
-| +0x250 | `ATL::CAtlMap<`<br>`unsigned int, unsigned`<br>`int>` | `m_reverse` |  |
+| +0x250 | `ATL::CAtlMap<unsigned`<br>`int, unsigned int>` | `m_reverse` |  |
 | +0x298 | `ATL::CRBMap<int,`<br>`MS2Ptr<`<br>`CSpawnNpcGuaranteeInfo>`<br>`>` | `m_guarantee` |  |
 | +0x2c8 | `ATL::CAtlMap<int,`<br>`Unk_FieldIdListPtr>` | `m_interact` | interact object id<br>(signed) -> field ids |
 | +0x310 | `Unk_FieldIdListMap` | `m_pet` |  |
@@ -4129,7 +4133,7 @@ flags: offsets-incomplete
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | - | `CLockCriticalSection` | `m_lock` |  |
-| +0x30 | `ATL::CRBMap<unsigned, MS2Ptr<`<br>`RestrictionData> >` | `m_events` |  |
+| +0x30 | `ATL::CRBMap<unsigned, MS2Ptr<RestrictionData>`<br>`>` | `m_events` |  |
 
 *Other unit-local views:* `src/ms2/commonfiles/gameevent.cpp:250`
 
@@ -4375,7 +4379,7 @@ RTTI `CGameRule` · TD `0x143a5c220` · 1 RTTI vftables, 1 slots · flags: offse
 | - | `std::set<unsigned`<br>`__int64>` | `m_cb0` |  |
 | - | `CLockCriticalSection` | `m_cc0` |  |
 | - | `std::set<unsigned`<br>`__int64>` | `m_cf0` |  |
-| +0xd00 | `std::map<std::`<br>`pair<int, int>,`<br>`MS2Ptr<`<br>`QuestAdditionalRewardContext>`<br>`>` | `m_d00` |  |
+| +0xd00 | `std::map<std::pair<`<br>`int, int>, MS2Ptr<`<br>`QuestAdditionalRewardContext>`<br>`>` | `m_d00` |  |
 | - | `bool` | `m_d10` |  |
 | - | `CLockCriticalSection` | `m_d18` |  |
 | +0xd48 | `std::map<unsigned,`<br>`MS2Ptr<`<br>`Unk_ItemTagRewardContext>`<br>`>` | `m_d48` |  |
@@ -4518,7 +4522,7 @@ RTTI `CGemCharEffect` · TD `0x143a5e3d0` · 1 RTTI vftables, 12 slots · flags:
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0x20 | `int` | `m_nDataId` |  |
-| +0x28 | `ATL::CAtlList<unsigned`<br>`int>` | `m_listEffects` | the effects started on<br>the actor |
+| +0x28 | `ATL::CAtlList<unsigned`<br>`int>` | `m_listEffects` | the effects started on the<br>actor |
 | +0x58 | `MS2Ptr<`<br>`CGemCharEffectData>` | `m_spData` |  |
 
 | Slot | Vtable | Function | Address | Signature |
@@ -5932,7 +5936,7 @@ COL `0x143229648` · cdOffset 0
 
 Vftable symbol(s): `??_7CIngredientContainer@@6B@`
 
-*Other unit-local views:* `src/ms2/commonfiles/itembreakmanager.cpp:96`
+*Other unit-local views:* `src/ms2/commonfiles/itembreakmanager.cpp:99`
 
 ## CIngredientInfo
 
@@ -6091,7 +6095,7 @@ Vftable symbol(s): `??_7CItemBreakIngredientTable@@6B@`
 
 ## CItemBreakManager
 
-**class** · size 0x50 (pin) · bases `TSingleton<CItemBreakManager>` (source) · vftable `0x142d585a0` · source `src/ms2/commonfiles/itembreakmanager.h:56` · status partial
+**class** · size 0x50 (pin) · bases `TSingleton<CItemBreakManager>` (source) · vftable `0x142d585a0` · source `src/ms2/commonfiles/itembreakmanager.h:40` · status partial
 
 RTTI `CItemBreakManager` · TD `0x143a5cfd8` · 1 RTTI vftables, 1 slots · flags: offsets-incomplete, rtti-vftables
 
@@ -6229,7 +6233,7 @@ COL `0x14323ac48` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x14052cfc0` | `CItemCustomMusicScore::`<br>`~CItemCustomMusicScore` | yes |
+| 0 | `0x14052cfc0` | `CItemCustomMusicScore::~CItemCustomMusicScore` | yes |
 
 Vftable symbol(s): `??_7CItemCustomMusicScore@@6B@`
 
@@ -6269,7 +6273,7 @@ RTTI `CItemDataTable` · TD `0x143a5d370` · 3 RTTI vftables, 3 slots · flags: 
 | +0x258 | `ATL::CAtlMap<int,`<br>`MS2Ptr<`<br>`ItemDropEffect> >` | `m_mapDropEffect` |  |
 | +0x2a0 | `ATL::CAtlMap<int,`<br>`CString>` | `m_mapEnchant` | by GetEnchantKey |
 | +0x2e8 | `ATL::CAtlMap<int,`<br>`CString>` | `m_mapUnlimitedEnchant` | by weapon |
-| +0x330 | `std::map<unsigned,`<br>`std::vector<`<br>`MS2Ptr<DropNifData>`<br>`> >` | `m_mapDropNif` |  |
+| +0x330 | `std::map<unsigned,`<br>`std::vector<MS2Ptr<`<br>`DropNifData> > >` | `m_mapDropNif` |  |
 | +0x340 | `ATL::CAtlMap<`<br>`ItemTagKey, MS2Ptr<`<br>`ItemTagParam> >` | `m_mapTag` |  |
 | +0x388 | `ATL::CAtlMap<`<br>`unsigned, CString>` | `m_mapUiMaterialSound` |  |
 | +0x3d0 | `ATL::CAtlMap<int,`<br>`Unk_BmPtr<`<br>`CColorPaletteInfo> >` | `m_mapPalette` |  |
@@ -6832,7 +6836,7 @@ COL `0x14323f0f0` · cdOffset 0
 
 Vftable symbol(s): `??_7CItemOption@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:4932`
+*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:4925`
 
 ---
 [Class Atlas](Class-Atlas) · [Class Atlas - commonfiles](Class-Atlas---commonfiles)

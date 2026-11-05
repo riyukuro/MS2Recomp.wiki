@@ -1,6 +1,6 @@
 # Recovered placeholders (src/ms2/placeholder) (T - W)
 
-[Class Atlas](Class-Atlas) · [Class Atlas - placeholder](Class-Atlas---placeholder) · 210 classes.
+[Class Atlas](Class-Atlas) · [Class Atlas - placeholder](Class-Atlas---placeholder) · 203 classes.
 
 The vftable tables are the exe RTTI slot tables, one per subobject offset. `In source` is yes when the target VA is an explicit source slot address or the symbol names a virtual declared by the source class. Source virtual declarations are kept on their own table; inherited slots are not repeated.
 
@@ -140,7 +140,7 @@ RTTI `names` · TD `0x143a6a568` · 1 RTTI vftables, 5 slots · flags: assumed-n
 |---|---|---|---|
 | +0x10 | `NiRenderObject*` | `m_pGeometry` |  |
 | +0x18 | `efd::SmartPointer<NiAlphaProperty>` | `m_spAlpha` |  |
-| +0x20 | `efd::SmartPointer<`<br>`NiVertexColorProperty>` | `m_spVertexColor` |  |
+| +0x20 | `efd::SmartPointer<NiVertexColorProperty>` | `m_spVertexColor` |  |
 | +0x28 | `efd::SmartPointer<NiMaterialProperty>` | `m_spMaterial` |  |
 | +0x30 | `efd::SmartPointer<NiZBufferProperty>` | `m_spZBuffer` |  |
 
@@ -687,7 +687,7 @@ COL `0x1432bf818` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1419284f0` | `UIDialogEventListener::`<br>`~UIDialogEventListener` | yes |
+| 0 | `0x1419284f0` | `UIDialogEventListener::~UIDialogEventListener` | yes |
 | 1 | `0x140e99b00` | `UIDialogEventListener::vfunc_dl_1` | - |
 | 2 | `0x140e99af0` | `UIDialogEventListener::vfunc_dl_2` | - |
 | 3 | `0x140e99b20` | `UIDialogEventListener::vfunc_dl_3` | - |
@@ -756,7 +756,7 @@ COL `0x1432bfdf0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x141930ee0` | `UIEntityEventListener::`<br>`~UIEntityEventListener` | yes |
+| 0 | `0x141930ee0` | `UIEntityEventListener::~UIEntityEventListener` | yes |
 | 1 | `0x141930750` | `UIEntityEventListener::vfunc_1` | yes |
 | 2 | `0x141930770` | `UIEntityEventListener::vfunc_o70_2` | yes |
 | 3 | `0x141930790` | `UIEntityEventListener::vfunc_3` | yes |
@@ -1387,11 +1387,11 @@ RTTI `UISwfEntityManager` · TD `0x143aa0020` · 1 RTTI vftables, 22 slots · fl
 | 4 | own | `vfunc_4` | - | `virtual void vfunc_4(`<br>`)` |
 | 5 | own | `vfunc_5` | - | `virtual bool vfunc_5(`<br>`)` |
 | 6 | own | `vfunc_6` | - | `virtual void vfunc_6(`<br>`)` |
-| 7 | own | `vfunc_7` | - | `virtual void vfunc_7(`<br>`CString strKey,`<br>`Scaleform::GFx::`<br>`Value vRoot)` |
-| 8 | own | `vfunc_8` | - | `virtual void vfunc_8(`<br>`CString strKey,`<br>`Scaleform::GFx::`<br>`Value vRoot)` |
-| 9 | own | `vfunc_9` | - | `virtual void vfunc_9(`<br>`CString strKey,`<br>`Scaleform::GFx::`<br>`Value vRoot, float`<br>`fTime)` |
-| 10 | own | `vfunc_10` | - | `virtual void vfunc_10(`<br>`CString strKey,`<br>`Scaleform::GFx::`<br>`Value vRoot, void* p)` |
-| 11 | own | `vfunc_11` | - | `virtual void vfunc_11(`<br>`CString strKey,`<br>`Scaleform::GFx::`<br>`Value vRoot, float x,`<br>`float y)` |
+| 7 | own | `vfunc_7` | - | `virtual void vfunc_7(`<br>`CString strKey,`<br>`Scaleform::GFx::Value`<br>`vRoot)` |
+| 8 | own | `vfunc_8` | - | `virtual void vfunc_8(`<br>`CString strKey,`<br>`Scaleform::GFx::Value`<br>`vRoot)` |
+| 9 | own | `vfunc_9` | - | `virtual void vfunc_9(`<br>`CString strKey,`<br>`Scaleform::GFx::Value`<br>`vRoot, float fTime)` |
+| 10 | own | `vfunc_10` | - | `virtual void vfunc_10(`<br>`CString strKey,`<br>`Scaleform::GFx::Value`<br>`vRoot, void* p)` |
+| 11 | own | `vfunc_11` | - | `virtual void vfunc_11(`<br>`CString strKey,`<br>`Scaleform::GFx::Value`<br>`vRoot, float x, float y)` |
 | 12 | own | `vfunc_12` | - | `virtual void vfunc_12(`<br>`const CString& a1,`<br>`const CString& a2,`<br>`const CString& a3)` |
 | 13 | own | `vfunc_13` | - | `virtual void vfunc_13(`<br>`const CString& a1,`<br>`float a2, const void*`<br>`a3)` |
 | 14 | own | `vfunc_14` | - | `virtual void vfunc_14(`<br>`void* p, float x, float`<br>`y)` |
@@ -1496,7 +1496,7 @@ RTTI `UIUGCEventDispatcher` · TD `0x143a9db40` · 1 RTTI vftables, 8 slots · f
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x08 | `ATL::CAtlArray<`<br>`UIUGCEventListener*>` | `m_8` | the registered listeners |
+| +0x08 | `ATL::CAtlArray<UIUGCEventListener*>` | `m_8` | the registered listeners |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -1975,7 +1975,7 @@ flags: placeholder-name, size-unknown, offsets-incomplete
 | - | `void*` | `m_unk_00[7]` |  |
 | +0x38 | `Unk_TiXmlString` | `m_value` |  |
 
-*Other unit-local views:* `src/ms2/client/ms2/addresstable.cpp:54`, `src/ms2/client/ms2/cameramoveeffectparam.cpp:27`, `src/ms2/client/ms2/effectdummy.cpp:19`, `src/ms2/client/ms2/fogeffectparam.cpp:35`, `src/ms2/client/ms2/triggercli.h:21`, `src/ms2/commonfiles/adventureleveltablehelper.cpp:150`, `src/ms2/commonfiles/banktable.cpp:35`, `src/ms2/commonfiles/chapterbooktable.cpp:61`, `src/ms2/commonfiles/fielddata.cpp:300`, `src/ms2/commonfiles/loginbgbgmdata.cpp:37`, `src/ms2/commonfiles/masteryinteriortable.cpp:38`, `src/ms2/commonfiles/skillcompactcontroltable.cpp:56`
+*Other unit-local views:* `src/ms2/client/ms2/addresstable.cpp:54`, `src/ms2/client/ms2/cameramoveeffectparam.cpp:29`, `src/ms2/client/ms2/effectdummy.cpp:19`, `src/ms2/client/ms2/fogeffectparam.cpp:35`, `src/ms2/client/ms2/triggercli.h:21`, `src/ms2/commonfiles/adventureleveltablehelper.cpp:150`, `src/ms2/commonfiles/banktable.cpp:35`, `src/ms2/commonfiles/chapterbooktable.cpp:61`, `src/ms2/commonfiles/fielddata.cpp:300`, `src/ms2/commonfiles/loginbgbgmdata.cpp:37`, `src/ms2/commonfiles/masteryinteriortable.cpp:38`, `src/ms2/commonfiles/skillcompactcontroltable.cpp:56`
 
 ## Unk_140659080
 
@@ -2002,7 +2002,7 @@ flags: placeholder-name, size-unknown
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x00 | `efd::SmartPointer<`<br>`Unk_ServiceManager>` | `m_spServiceManager` |  |
+| +0x00 | `efd::SmartPointer<Unk_ServiceManager>` | `m_spServiceManager` |  |
 
 ## Unk_ASVideoPlayer
 
@@ -2024,7 +2024,7 @@ Vftable symbol(s): `??_7Unk_ASVideoPlayer@@6B@`
 
 flags: placeholder-name, size-unknown, no-fields
 
-*Other unit-local views:* `src/ms2/client/ms2/gfxmoviebackground.cpp:287`
+*Other unit-local views:* `src/ms2/client/ms2/gfxmoviebackground.cpp:288`
 
 ## Unk_BgDispHandle
 
@@ -2032,7 +2032,7 @@ flags: placeholder-name, size-unknown, no-fields
 
 flags: placeholder-name, size-unknown, no-fields
 
-*Other unit-local views:* `src/ms2/client/ms2/gfxmoviebackground.cpp:293`
+*Other unit-local views:* `src/ms2/client/ms2/gfxmoviebackground.cpp:294`
 
 ## Unk_BgHal
 
@@ -2123,7 +2123,7 @@ flags: placeholder-name, size-unknown, offsets-incomplete
 |---|---|---|---|
 | - | `Unk_GFxHandleObj*` | `m_p` |  |
 
-*Other unit-local views:* `src/ms2/client/ms2/gfxmoviebackground.cpp:281`
+*Other unit-local views:* `src/ms2/client/ms2/gfxmoviebackground.cpp:282`
 
 ## Unk_Bitset
 
@@ -2172,45 +2172,6 @@ flags: placeholder-name
 
 *Other unit-local views:* `src/ms2/unnamed/unit_1401ba840_blocklistrecordlist.cpp:32`
 
-## Unk_CaAbilityList
-
-**class** · size 0x30 (comment) · vftable unknown · source `src/ms2/placeholder/abilitytable.h:25` · status full
-
-flags: placeholder-name, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `char` | `m_pad[0x30]` |  |
-
-## Unk_CaAbilityRow
-
-**class** · size unknown · bases `CPtred` (source) · vftable unknown · source `src/ms2/placeholder/abilitytable.h:13` · status partial
-
-flags: placeholder-name, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| +0x18 | `int` | `m_nId` |  |
-| +0x1c | `int` | `m_nCategory` |  |
-| +0x20 | `unsigned short` | `m_nRequireLevel` |  |
-| - | `unsigned short` | `m_pad_22` |  |
-| +0x24 | `int` | `m_nSkillId` |  |
-| +0x28 | `unsigned short` | `m_nSkillLevel` |  |
-
-## Unk_CaCategoryRow
-
-**class** · size unknown · bases `CPtred` (source) · vftable unknown · source `src/ms2/placeholder/abilitytable.h:36` · status partial
-
-flags: placeholder-name, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| +0x18 | `int` | `m_nId` |  |
-| - | `int` | `m_pad_1c` |  |
-| +0x20 | `CStringW` | `m_strName` | sent with "buildCategory" |
-| +0x28 | `CStringW` | `m_strTooltip` | shown in the tooltip of the<br>category icon |
-| +0x30 | `Unk_CaAbilityList` | `m_abilities` |  |
-
 ## Unk_CachedEntity
 
 **class** · size 0xf0 (comment) · bases `egf::Entity` (source) · vftable unknown · source `src/ms2/placeholder/propertycache.h:35` · status full
@@ -2223,7 +2184,7 @@ flags: placeholder-name
 | +0xd0 | `efd::map<unsigned,`<br>`Unk_PropertyCacheEntry>` | `m_mapCache` |  |
 | +0xe0 | `efd::map<unsigned, efd::map<efd::`<br>`utf8string, Unk_PropertyCacheEntry> >` | `m_mapKeyedCache` |  |
 
-*Other unit-local views:* `src/ms2/client/ms2/alphaanimation.cpp:165`, `src/ms2/client/ms2/bosstargetcamera.cpp:102`, `src/ms2/client/ms2/cubecraft_3.cpp:115`, `src/ms2/client/ms2/cubemotionmanager.cpp:59`, `src/ms2/client/ms2/entityworldmanager.cpp:161`, `src/ms2/client/ms2/functioncubeobject.cpp:1440`, `src/ms2/client/ms2/lighteffectparam.cpp:113`, `src/ms2/client/ms2/worldservice_1.cpp:10720`
+*Other unit-local views:* `src/ms2/client/ms2/alphaanimation.cpp:165`, `src/ms2/client/ms2/bosstargetcamera.cpp:103`, `src/ms2/client/ms2/cubecraft_3.cpp:110`, `src/ms2/client/ms2/cubemotionmanager.cpp:59`, `src/ms2/client/ms2/entityworldmanager.cpp:161`, `src/ms2/client/ms2/functioncubeobject.cpp:1436`, `src/ms2/client/ms2/lighteffectparam.cpp:113`, `src/ms2/client/ms2/worldservice_1.cpp:10675`
 
 ## Unk_CashShopRef
 
@@ -2235,12 +2196,6 @@ flags: placeholder-name, offsets-incomplete
 |---|---|---|---|
 | - | `void*` | `m_unk0` |  |
 | - | `UICashShopDialog*` | `m_pDialog` |  |
-
-## Unk_CaTable
-
-**class** · size unknown · vftable unknown · source `src/ms2/placeholder/abilitytable.h:47` · status stub
-
-flags: placeholder-name, size-unknown, no-fields
 
 ## Unk_CharEquip
 
@@ -2458,28 +2413,17 @@ flags: placeholder-name, size-unknown, offsets-incomplete
 
 ## Unk_GcCondList
 
-**class** · size 0x20 (pin) · vftable unknown · source `src/ms2/placeholder/cguidecondition.h:475` · status full
+**class** · size 0x20 (pin) · vftable unknown · source `src/ms2/placeholder/cguidecondition.h:461` · status full
 
 flags: placeholder-name, offsets-incomplete
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| - | `CAtlArray<Unk_GcCondRef>` | `m_arr` | dtor 0x1413875d0 releases the<br>conditions |
-
-## Unk_GcCondRef
-
-**class** · size 0x10 (pin) · vftable unknown · source `src/ms2/placeholder/cguidecondition.h:459` · status full
-
-flags: placeholder-name, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `void*` | `m_pRc` |  |
-| - | `CGuideCondition*` | `m_p` |  |
+| - | `CAtlArray<MS2Ptr<`<br>`CGuideCondition> >` | `m_arr` | dtor 0x1413875d0 releases the<br>conditions |
 
 ## Unk_GcOptBool
 
-**struct** · size 0x2 (pin) · vftable unknown · source `src/ms2/placeholder/cguidecondition.h:501` · status full
+**struct** · size 0x2 (pin) · vftable unknown · source `src/ms2/placeholder/cguidecondition.h:487` · status full
 
 flags: placeholder-name, offsets-incomplete
 
@@ -2490,7 +2434,7 @@ flags: placeholder-name, offsets-incomplete
 
 ## Unk_GcOptInt
 
-**struct** · size 0x8 (pin) · vftable unknown · source `src/ms2/placeholder/cguidecondition.h:485` · status full
+**struct** · size 0x8 (pin) · vftable unknown · source `src/ms2/placeholder/cguidecondition.h:471` · status full
 
 flags: placeholder-name, offsets-incomplete
 
@@ -2501,7 +2445,7 @@ flags: placeholder-name, offsets-incomplete
 
 ## Unk_GcOptVec3
 
-**struct** · size 0x10 (pin) · vftable unknown · source `src/ms2/placeholder/cguidecondition.h:492` · status full
+**struct** · size 0x10 (pin) · vftable unknown · source `src/ms2/placeholder/cguidecondition.h:478` · status full
 
 flags: placeholder-name, offsets-incomplete
 
@@ -2535,7 +2479,7 @@ flags: placeholder-name, size-unknown, offsets-incomplete
 
 ## Unk_GeRange
 
-**struct** · size 0x8 (pin) · vftable unknown · source `src/ms2/placeholder/cguidecondition.h:23` · status full
+**struct** · size 0x8 (pin) · vftable unknown · source `src/ms2/placeholder/cguidecondition.h:24` · status full
 
 flags: placeholder-name, offsets-incomplete
 
@@ -2571,7 +2515,7 @@ flags: placeholder-name, size-unknown, no-fields
 | 16 | own | `vfunc_16` | - | `virtual void vfunc_16()` |
 | 17 | own | `vfunc_17` | - | `virtual void vfunc_17(Unk_BgTarget*`<br>`pTarget, bool bFlag)` |
 
-*Other unit-local views:* `src/ms2/client/ms2/gfxmoviebackground.cpp:255`
+*Other unit-local views:* `src/ms2/client/ms2/gfxmoviebackground.cpp:256`
 
 ## Unk_GfxImage
 
@@ -2696,12 +2640,6 @@ flags: placeholder-name, offsets-incomplete
 | 65 | own | `PrepareForReset` | `0x1427422c0` | `virtual void`<br>`PrepareForReset()` |
 | 66 | own | `RestoreAfterReset` | `0x142742360` | `virtual bool`<br>`RestoreAfterReset()` |
 
-## Unk_GFxUIManager
-
-**class** · size unknown · vftable unknown · source `src/ms2/placeholder/gfxrenderhelpers.h:15` · status stub
-
-flags: placeholder-name, size-unknown, no-fields
-
 ## Unk_GFxUIRenderer2D
 
 **class** · size 0x18 (pin) · bases `Scaleform::RefCountBase<Unk_GFxUIRenderer2D, Scaleform::StatRender_Mem>` (source) · vftable unknown · source `src/ms2/placeholder/gfxrenderer2d.h:92` · status full
@@ -2772,7 +2710,7 @@ flags: placeholder-name, size-unknown
 
 ## Unk_GuideCube
 
-**struct** · size 0x10 (pin) · vftable unknown · source `src/ms2/placeholder/cguidecondition.h:292` · status full
+**struct** · size 0x10 (pin) · vftable unknown · source `src/ms2/placeholder/cguidecondition.h:293` · status full
 
 flags: placeholder-name, offsets-incomplete
 
@@ -3148,7 +3086,7 @@ flags: placeholder-name, offsets-incomplete
 
 flags: placeholder-name
 
-*Other unit-local views:* `src/ms2/client/ms2/tabcontentspetcompose.cpp:166`, `src/ms2/client/ms2/tabcontentspetevolution.cpp:140`, `src/ms2/client/ms2/tabcontentspetremakeoption.cpp:163`
+*Other unit-local views:* `src/ms2/client/ms2/tabcontentspetcompose.cpp:151`, `src/ms2/client/ms2/tabcontentspetevolution.cpp:125`, `src/ms2/client/ms2/tabcontentspetremakeoption.cpp:145`
 
 ## Unk_PetIdentity
 
@@ -3191,21 +3129,6 @@ flags: placeholder-name, offsets-incomplete
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | - | `ATL::CAtlMap<unsigned int,Unk_PetOption>` | `map` |  |
-
-## Unk_PetRow
-
-**class** · size unknown · bases `CPtred` (source) · vftable unknown · source `src/ms2/placeholder/cpet.h:13` · status partial
-
-flags: placeholder-name, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| +0x18 | `int` | `m_nF18` | (1: the pet takes part in the summon<br>button state; petmanager.cpp) |
-| - | `char` | `m_pad_1c[0x9c - 0x1c]` |  |
-| +0x9c | `float` | `m_fScaleBonus` | added to the pet's body height<br>(vfunc_89) |
-| +0xa0 | `int` | `m_nSlots` | the pet inventory's slot count<br>(petmanager.cpp) |
-
-*Other unit-local views:* `src/ms2/client/ms2/statesummon.cpp:59`, `src/ms2/client/ms2/tabcontentspetcompose.cpp:111`, `src/ms2/client/ms2/tabcontentspetinfo.cpp:141`, `src/ms2/client/ms2/uiitempetstudydialog.cpp:83`
 
 ## Unk_PodArray
 
@@ -3519,7 +3442,7 @@ flags: placeholder-name, offsets-incomplete
 | - | `void*` | `m_last` |  |
 | - | `void*` | `m_end` |  |
 
-*Other unit-local views:* `src/ms2/unnamed/unit_140267390_remakeoptioncontext.cpp:17`
+*Other unit-local views:* `src/ms2/unnamed/unit_140267390_remakeoptioncontext.cpp:18`
 
 ## Unk_RemakeStat
 
@@ -3533,7 +3456,7 @@ flags: placeholder-name
 | +0x08 | `MS2Ptr<CItem>` | `m_item` |  |
 | +0x18 | `bool` | `m_bFinal` |  |
 
-*Other unit-local views:* `src/ms2/client/ms2/uiitemremakescrolldialog.cpp:90`, `src/ms2/unnamed/unit_14129cfa0_itemremakeoptiondialog.cpp:156`
+*Other unit-local views:* `src/ms2/client/ms2/uiitemremakescrolldialog.cpp:90`, `src/ms2/unnamed/unit_14129cfa0_itemremakeoptiondialog.cpp:152`
 
 ## Unk_ScenePtr
 
@@ -3715,7 +3638,7 @@ RTTI `StateSyncObject` · flags: placeholder-name, offsets-incomplete
 | +0x70 | `CString` | `m_strAnim` | animation name |
 | - | `char` | `m_pad_78[0x40]` |  |
 
-*Other unit-local views:* `src/ms2/client/ms2/state.cpp:144`, `src/ms2/client/ms2/statebannerdata.cpp:31`, `src/ms2/client/ms2/statecashcalldata.cpp:35`, `src/ms2/client/ms2/statecoupleemotion.cpp:56`, `src/ms2/client/ms2/statedatagrabtarget.cpp:24`, `src/ms2/client/ms2/stateemotionidle.cpp:65`, `src/ms2/client/ms2/statefishingdata.cpp:59`, `src/ms2/client/ms2/stateholddata.cpp:36`, `src/ms2/client/ms2/statehomeconvenient.cpp:32`, `src/ms2/client/ms2/stateobserver.cpp:77`, `src/ms2/client/ms2/stateplayinstrumentdata.cpp:44`, `src/ms2/client/ms2/statereact.cpp:32`
+*Other unit-local views:* `src/ms2/client/ms2/state.cpp:144`, `src/ms2/client/ms2/statebannerdata.cpp:31`, `src/ms2/client/ms2/statecashcalldata.cpp:35`, `src/ms2/client/ms2/statecoupleemotion.cpp:56`, `src/ms2/client/ms2/statedatagrabtarget.cpp:24`, `src/ms2/client/ms2/stateemotionidle.cpp:65`, `src/ms2/client/ms2/statefishingdata.cpp:59`, `src/ms2/client/ms2/stateholddata.cpp:36`, `src/ms2/client/ms2/statehomeconvenient.cpp:33`, `src/ms2/client/ms2/stateobserver.cpp:77`, `src/ms2/client/ms2/stateplayinstrumentdata.cpp:44`, `src/ms2/client/ms2/statereact.cpp:32`
 
 ## Unk_SyncWeddingEmotion
 
@@ -3791,8 +3714,6 @@ flags: placeholder-name, offsets-incomplete
 |---|---|---|---|
 | - | `Rep*` | `m_rep` |  |
 
-*Other unit-local views:* `src/ms2/commonfiles/sounddatatable.cpp:44`
-
 *Nested types:* `Rep`
 
 ## Unk_UgcBoxPtr
@@ -3822,7 +3743,7 @@ flags: placeholder-name, offsets-incomplete
 |---|---|---|---|
 | - | `float x, y,` | `z` |  |
 
-*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:7759`, `src/ms2/client/ms2/util.cpp:193`
+*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:7751`, `src/ms2/client/ms2/util.cpp:193`
 
 ## Unk_Vec4
 
@@ -4050,7 +3971,7 @@ flags: offsets-incomplete
 |---|---|---|---|
 | - | `float x, y,` | `z` |  |
 
-*Other unit-local views:* `src/ms2/client/ms2/cubecraft_3.cpp:106`, `src/ms2/unnamed/unit_141682f80.cpp:26`
+*Other unit-local views:* `src/ms2/unnamed/unit_141682f80.cpp:26`
 
 ## WebGuide
 
@@ -4093,7 +4014,7 @@ RTTI `names` · TD `0x143a9e740` · 2 RTTI vftables, 4 slots · flags: vtable-ba
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `DataTableMap<class`<br>`WebGuide, class ATL:`<br>`:CStringT<char,`<br>`class StrTraitMFC_DLL<`<br>`char, class ATL::`<br>`ChTraitsCRT<char>>`<br>`>, class ATL::`<br>`CStringElementTraits<`<br>`class ATL::CStringT<`<br>`char, class`<br>`StrTraitMFC_DLL<`<br>`char, class ATL::`<br>`ChTraitsCRT<char>>`<br>`>>>` | 0 | -1 | 0 | 2 | 64 | yes |
+| 1 | `DataTableMap<class`<br>`WebGuide, class ATL::`<br>`CStringT<char, class`<br>`StrTraitMFC_DLL<`<br>`char, class ATL::`<br>`ChTraitsCRT<char>>`<br>`>, class ATL::`<br>`CStringElementTraits<`<br>`class ATL::CStringT<`<br>`char, class`<br>`StrTraitMFC_DLL<`<br>`char, class ATL::`<br>`ChTraitsCRT<char>>`<br>`>>>` | 0 | -1 | 0 | 2 | 64 | yes |
 | 2 | `DataTableBase<class`<br>`WebGuide>` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `DataTable<class`<br>`WebGuide>` | 0 | -1 | 0 | 0 | 64 | - |
 | 4 | `TSingleton<class`<br>`WebGuideTable>` | 128 | -1 | 0 | 0 | 64 | yes |
@@ -4463,7 +4384,7 @@ RTTI `WeddingPackage` · TD `0x143a67a50` · 1 RTTI vftables, 1 slots · flags: 
 |---|---|---|---|
 | +0x18 | `int` | `m_nId` | "id" |
 | +0x1c | `unsigned int` | `m_nPlanner` | "planner" |
-| +0x20 | `std::map<int, MS2Ptr<WeddingHallData>`<br>`>` | `m_halls` |  |
+| +0x20 | `std::map<int, MS2Ptr<WeddingHallData>>` | `m_halls` |  |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|

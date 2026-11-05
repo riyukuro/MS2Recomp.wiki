@@ -1,8 +1,48 @@
 # Client gameplay (src/ms2/client/ms2) (M - P)
 
-[Class Atlas](Class-Atlas) · [Class Atlas - client-ms2](Class-Atlas---client-ms2) · 134 classes.
+[Class Atlas](Class-Atlas) · [Class Atlas - client-ms2](Class-Atlas---client-ms2) · 135 classes.
 
 The vftable tables are the exe RTTI slot tables, one per subobject offset. `In source` is yes when the target VA is an explicit source slot address or the symbol names a virtual declared by the source class. Source virtual declarations are kept on their own table; inherited slots are not repeated.
+
+## MonochromeEffectParam
+
+**class** · size 0x68 (pin) · bases `CPostEffectParam` (source) · vftable `0x142f198d8` · source `src/ms2/client/ms2/monochromeeffectparam.h:8` · status partial
+
+RTTI `MonochromeEffectParam` · TD `0x143a8b860` · 1 RTTI vftables, 8 slots · flags: rtti-vftables
+
+**RTTI bases** (mdisp/pdisp/vdisp from the class descriptor):
+
+| # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
+|---:|---|---:|---:|---:|---:|---:|---|
+| 1 | `CPostEffectParam` | 0 | -1 | 0 | 2 | 64 | yes |
+| 2 | `CEffectParam` | 0 | -1 | 0 | 1 | 64 | - |
+| 3 | `CPtred` | 0 | -1 | 0 | 0 | 64 | - |
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| +0x60 | `float` | `m_fSaturationMin` | "saturationMin" |
+| +0x64 | `float` | `m_fSaturationMax` | "saturationMax" = 1 |
+
+| Slot | Vtable | Function | Address | Signature |
+|---|---|---|---|---|
+| 1 | own | `vfunc_1` | `0x141487730` | `virtual void vfunc_1(`<br>`Unk_140165cf0* pNode)` |
+
+### Vftable `0x142f198d8` · subobject +0x0 · 8 slots
+
+COL `0x14329c0e8` · cdOffset 0
+
+| # | Target | Current name | In source |
+|---:|---|---|---|
+| 0 | `0x1414879d0` | `MonochromeEffectParam::~MonochromeEffectParam` | - |
+| 1 | `0x141487730` | `MonochromeEffectParam::vfunc_1` | yes |
+| 2 | `0x1411a03d0` | `CEffectParam::vfunc_2` | yes |
+| 3 | `0x14119e920` | `CEffectParam::vfunc_3` | yes |
+| 4 | `0x14119e930` | `CEffectParam::vfunc_4` | yes |
+| 5 | `0x1411a0480` | `CEffectParam::vfunc_5` | yes |
+| 6 | `0x140dbce60` | `CPostEffectParam::vfunc_6` | yes |
+| 7 | `0x140dbcf00` | `CPostEffectParam::vfunc_7` | yes |
+
+Vftable symbol(s): `??_7MonochromeEffectParam@@6B@`
 
 ## MonochromeRenderStep
 
@@ -42,8 +82,8 @@ COL `0x1432af5c8` · cdOffset 0
 | 0 | `0x1416a1ea0` | `MonochromeRenderStep::~MonochromeRenderStep` | yes |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
 | 2 | `0x1416a1f00` | `MonochromeRenderStep::GetRTTI` | yes |
-| 3 | `0x141d44560` | `NiClickRenderStep::`<br>`SetOutputRenderTargetGroup` | - |
-| 4 | `0x141d44380` | `NiClickRenderStep::`<br>`GetOutputRenderTargetGroup` | - |
+| 3 | `0x141d44560` | `NiClickRenderStep::SetOutputRenderTargetGroup` | - |
+| 4 | `0x141d44380` | `NiClickRenderStep::GetOutputRenderTargetGroup` | - |
 | 5 | `0x141d44370` | `NiClickRenderStep::GetNumObjectsDrawn` | - |
 | 6 | `0x141d44360` | `NiClickRenderStep::GetCullTime` | - |
 | 7 | `0x141d443e0` | `NiClickRenderStep::GetRenderTime` | - |
@@ -104,8 +144,8 @@ COL `0x1432af670` · cdOffset 0
 | 0 | `0x1416a2380` | `MotionBlurRenderStep::~MotionBlurRenderStep` | yes |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
 | 2 | `0x1416a23e0` | `MotionBlurRenderStep::GetRTTI` | yes |
-| 3 | `0x141d44560` | `NiClickRenderStep::`<br>`SetOutputRenderTargetGroup` | - |
-| 4 | `0x141d44380` | `NiClickRenderStep::`<br>`GetOutputRenderTargetGroup` | - |
+| 3 | `0x141d44560` | `NiClickRenderStep::SetOutputRenderTargetGroup` | - |
+| 4 | `0x141d44380` | `NiClickRenderStep::GetOutputRenderTargetGroup` | - |
 | 5 | `0x141d44370` | `NiClickRenderStep::GetNumObjectsDrawn` | - |
 | 6 | `0x141d44360` | `NiClickRenderStep::GetCullTime` | - |
 | 7 | `0x141d443e0` | `NiClickRenderStep::GetRenderTime` | - |
@@ -167,7 +207,7 @@ RTTI `name` · TD `0x143a8ba70` · 2 RTTI vftables, 17 slots · flags: vtable-ba
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0x28 | `efd::SmartPointer<`<br>`efd::ServiceManager>` | `m_spServiceManager` |  |
-| +0x30 | `efd::SmartPointer<`<br>`efd::`<br>`FileDestination>` | `m_spFileDest` | "MapleStory2_<pid>.log" |
+| +0x30 | `efd::SmartPointer<`<br>`efd::FileDestination>` | `m_spFileDest` | "MapleStory2_<pid>.log" |
 | +0x38 | `efd::SmartPointer<`<br>`efd::`<br>`DebugOutDestination>` | `m_spDebugOutDest` |  |
 | +0x40 | `efdPhysX::`<br>`PhysXSDKManager*` | `m_pPhysXManager` |  |
 | +0x48 | `MS2PhysXAllocator*` | `m_pPhysXAllocator` |  |
@@ -224,7 +264,7 @@ COL `0x14329c5f0` · cdOffset 0
 
 Vftable symbol(s): `??_7MS2@@6BISystemService@efd@@@`, `??_7MS2@@6B?$TSingleton@VMS2@@@@@`
 
-*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:253`, `src/ms2/unnamed/unit_1414a1c30.cpp:1832`
+*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:255`, `src/ms2/unnamed/unit_1414a1c30.cpp:1826`
 
 ## MS2ActorManager
 
@@ -242,7 +282,7 @@ RTTI `MS2ActorManager` · TD `0x143a76e80` · 3 RTTI vftables, 10 slots · 6 rec
 | 2 | `NiRefObject` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 | 4 | `NiSequenceData::`<br>`ActivationCallback` | 16 | -1 | 0 | 0 | 64 | - |
-| 5 | `NiControllerSequence:`<br>`:TextKeyCallback` | 24 | -1 | 0 | 0 | 64 | - |
+| 5 | `NiControllerSequence::`<br>`TextKeyCallback` | 24 | -1 | 0 | 0 | 64 | - |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -392,7 +432,7 @@ COL `0x14329d778` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1414ac570` | `egmAnimation::AnimationService::`<br>`DeleteThis` | - |
+| 0 | `0x1414ac570` | `egmAnimation::AnimationService::DeleteThis` | - |
 | 1 | `0x1414ac940` | `egmAnimation::AnimationService::`<br>`IncRefCount` | - |
 | 2 | `0x1414ac490` | `egmAnimation::AnimationService::`<br>`DecRefCount` | - |
 | 3 | `0x1414ac8d0` | `egmAnimation::AnimationService::`<br>`GetRefCount` | - |
@@ -460,7 +500,7 @@ RTTI `MS2CameraService` · TD `0x143a8c200` · 3 RTTI vftables, 29 slots · flag
 |---|---|---|---|---|
 | 0 | own | `~MS2CameraService` | `0x1414af3a0` | `virtual`<br>`~MS2CameraService()` |
 | 1 | own | `OnPreInit` | `0x1414af410` | `virtual efd::SyncResult`<br>`OnPreInit(efd::`<br>`IDependencyRegistrar*`<br>`pDependencyRegistrar)` |
-| 2 | own | `OnTick` | `0x1414af4d0` | `virtual efd::`<br>`AsyncResult OnTick()` |
+| 2 | own | `OnTick` | `0x1414af4d0` | `virtual efd::AsyncResult`<br>`OnTick()` |
 | 3 | own | `OnPropertyUpdate` | `0x1414af5e0` | `virtual void`<br>`OnPropertyUpdate(const`<br>`efd::ClassID& callerID,`<br>`egf::Entity* pEntity,`<br>`const egf::PropertyID&`<br>`propertyID, const egf::`<br>`IProperty* pProperty,`<br>`const efd::UInt32 tags)` |
 
 ### Vftable `0x142f1f128` · subobject +0x0 · 17 slots
@@ -494,7 +534,7 @@ COL `0x14329dba8` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x1414afba4` | `MS2CameraService::~MS2CameraService` | yes |
-| 1 | `0x14200e3b0` | `ecr::IRenderServiceDelegate::`<br>`OnSurfaceAdded` | - |
+| 1 | `0x14200e3b0` | `ecr::IRenderServiceDelegate::OnSurfaceAdded` | - |
 | 2 | `0x14200e3e0` | `ecr::IRenderServiceDelegate::`<br>`OnSurfaceRecreated` | - |
 | 3 | `0x14200b790` | `ecr::CameraService::OnSurfaceRemoved` | - |
 | 4 | `0x14200e3d0` | `ecr::IRenderServiceDelegate::`<br>`OnSurfacePreDraw` | - |
@@ -829,7 +869,7 @@ COL `0x14329de68` · cdOffset 0
 | 24 | `0x1414b5430` | `MS2EntityManagerService::`<br>`SendEntityUpdateNotification` | yes |
 | 25 | `0x14215a0f0` | `egf::EntityManager::`<br>`SendEntityExitWorldNotification` | - |
 | 26 | `0x14215a1a0` | `egf::EntityManager::`<br>`SendEntityRemovalNotification` | - |
-| 27 | `0x142158130` | `egf::EntityManager::`<br>`IsEntityPreloadRequested` | - |
+| 27 | `0x142158130` | `egf::EntityManager::IsEntityPreloadRequested` | - |
 
 Vftable symbol(s): `??_7MS2EntityManagerService@@6B@`
 
@@ -843,7 +883,7 @@ RTTI `MS2FlatModelManager` · TD `0x143a76f38` · 1 RTTI vftables, 21 slots · f
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::`<br>`FlatModelManager` | 0 | -1 | 0 | 3 | 64 | yes |
+| 1 | `egf::FlatModelManager` | 0 | -1 | 0 | 3 | 64 | yes |
 | 2 | `efd::ISystemService` | 0 | -1 | 0 | 2 | 64 | - |
 | 3 | `efd::IBase` | 0 | -1 | 0 | 1 | 64 | - |
 | 4 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
@@ -1143,7 +1183,7 @@ RTTI `MS2KFMFactory` · TD `0x143a77190` · 1 RTTI vftables, 13 slots · flags: 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `egmAnimation::`<br>`KFMFactory` | 0 | -1 | 0 | 4 | 64 | yes |
-| 2 | `efd::`<br>`BaseAssetFactory` | 0 | -1 | 0 | 3 | 64 | - |
+| 2 | `efd::BaseAssetFactory` | 0 | -1 | 0 | 3 | 64 | - |
 | 3 | `efd::IAssetFactory` | 0 | -1 | 0 | 2 | 64 | - |
 | 4 | `efd::IBase` | 0 | -1 | 0 | 1 | 64 | - |
 | 5 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
@@ -1240,8 +1280,8 @@ COL `0x14329e250` · cdOffset 0
 | 14 | `0x142029220` | `ecr::LightService::OnShutdown` | - |
 | 15 | `0x1420279d0` | `ecr::LightService::GetDisplayName` | - |
 | 16 | `0x142029670` | `ecr::LightService::RelightScene` | - |
-| 17 | `0x1414c9bc0` | `ecr::LightService::`<br>`SetUsePrecomputedLighting` | - |
-| 18 | `0x1414c93c0` | `ecr::LightService::`<br>`GetUsePrecomputedLighting` | - |
+| 17 | `0x1414c9bc0` | `ecr::LightService::SetUsePrecomputedLighting` | - |
+| 18 | `0x1414c93c0` | `ecr::LightService::GetUsePrecomputedLighting` | - |
 | 19 | `0x142027870` | `ecr::LightService::EntityChanged` | - |
 | 20 | `0x142027090` | `ecr::LightService::CreateLight` | - |
 | 21 | `0x14202aae0` | `ecr::LightService::UpdateLightProperties` | - |
@@ -1409,7 +1449,7 @@ COL `0x143271f28` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140d965c0` | `MS2MeshCullingProcess::`<br>`~MS2MeshCullingProcess` | yes |
+| 0 | `0x140d965c0` | `MS2MeshCullingProcess::~MS2MeshCullingProcess` | yes |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
 | 2 | `0x140d966a0` | `MS2MeshCullingProcess::GetRTTI` | yes |
 | 3 | `0x141d53f30` | `NiCullingProcess::Process` | - |
@@ -1471,7 +1511,7 @@ COL `0x1432720c0` · cdOffset 0
 | 17 | `0x1420aafe0` | `efd::MessageService::SendImmediate` | - |
 | 18 | `0x1420aba90` | `efd::MessageService::SendLocal` | - |
 | 19 | `0x1420abd90` | `efd::MessageService::SendLocalDelayed` | - |
-| 20 | `0x1420a8910` | `efd::MessageService::`<br>`BeginCategoryProduction` | - |
+| 20 | `0x1420a8910` | `efd::MessageService::BeginCategoryProduction` | - |
 | 21 | `0x1420a8ab0` | `efd::MessageService::EndCategoryProduction` | - |
 | 22 | `0x1420ac0c0` | `efd::MessageService::SendRemote` | - |
 | 23 | `0x1420ac230` | `efd::MessageService::SendRemote` | - |
@@ -1486,7 +1526,7 @@ COL `0x1432720c0` · cdOffset 0
 | 32 | `0x1420a8ca0` | `efd::MessageService::GetSendRemote` | - |
 | 33 | `0x1420ac3a0` | `efd::MessageService::SetNetService` | - |
 | 34 | `0x1420ac950` | `efd::MessageService::SubscribeUnsubscribe` | - |
-| 35 | `0x1420aa070` | `efd::MessageService::`<br>`NetSubscribeUnsubscribe` | - |
+| 35 | `0x1420aa070` | `efd::MessageService::NetSubscribeUnsubscribe` | - |
 | 36 | `0x1420aa3e0` | `efd::MessageService::ProcessMessages` | - |
 
 ### Vftable `0x142e33878` · subobject +0x18 · 2 slots
@@ -1741,7 +1781,7 @@ RTTI `MS2PickService` · TD `0x143a8bb78` · 2 RTTI vftables, 28 slots · flags:
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `OnPreInit` | `0x1414ee750` | `virtual efd::SyncResult`<br>`OnPreInit(efd::`<br>`IDependencyRegistrar*`<br>`pDependencyRegistrar)` |
-| 1 | own | `OnInit` | `0x1414ee7b0` | `virtual efd::AsyncResult`<br>`OnInit()` |
+| 1 | own | `OnInit` | `0x1414ee7b0` | `virtual efd::AsyncResult OnInit(`<br>`)` |
 | 3 | own | `vfunc_3` | `0x1414ee810` | `virtual void vfunc_3(int)` |
 
 ### Vftable `0x142f1e398` · subobject +0x0 · 20 slots
@@ -1834,7 +1874,7 @@ RTTI `MS2PNGReader` · TD `0x143a77440` · 1 RTTI vftables, 4 slots · flags: un
 | 0 | own | `~MS2PNGReader` | `0x140d9ad40` | `virtual ~MS2PNGReader()` |
 | 1 | own | `CanReadFile` | `0x140d9adc0` | `virtual bool CanReadFile(`<br>`const char* pcFileExtension)`<br>`const` |
 | 2 | own | `ReadFile` | `0x140d9ae00` | `virtual NiPixelData*`<br>`ReadFile(efd::File& kIst,`<br>`NiPixelData* pkOptDest)` |
-| 3 | own | `ReadHeader` | `0x140d9aec0` | `virtual bool ReadHeader(efd:`<br>`:File& kIst, unsigned int&`<br>`uiWidth, unsigned int&`<br>`uiHeight, NiPixelFormat&`<br>`kFormat, bool& bMipmap,`<br>`unsigned int& uiFaces)` |
+| 3 | own | `ReadHeader` | `0x140d9aec0` | `virtual bool ReadHeader(`<br>`efd::File& kIst, unsigned`<br>`int& uiWidth, unsigned int&`<br>`uiHeight, NiPixelFormat&`<br>`kFormat, bool& bMipmap,`<br>`unsigned int& uiFaces)` |
 
 ### Vftable `0x142e33998` · subobject +0x0 · 4 slots
 
@@ -1888,9 +1928,9 @@ RTTI `MS2PropService` · TD `0x143a8c998` · 2 RTTI vftables, 23 slots · flags:
 |---|---|---|---|---|
 | 0 | own | `~MS2PropService` | - | `virtual ~MS2PropService(`<br>`)` |
 | 1 | own | `OnPreInit` | - | `virtual efd::SyncResult`<br>`OnPreInit(efd::`<br>`IDependencyRegistrar*)` |
-| 2 | own | `OnInit` | - | `virtual efd::`<br>`AsyncResult OnInit()` |
-| 3 | own | `OnPropertyUpdate` | - | `virtual void`<br>`OnPropertyUpdate(const`<br>`efd::ClassID&, egf::`<br>`Entity*, const egf::`<br>`PropertyID&, const egf::`<br>`IProperty*, efd::`<br>`UInt32)` |
-| 4 | own | `AddPhysXPropToPropData` | - | `virtual bool`<br>`AddPhysXPropToPropData(`<br>`egf::Entity*,`<br>`PropData*)` |
+| 2 | own | `OnInit` | - | `virtual efd::AsyncResult`<br>`OnInit()` |
+| 3 | own | `OnPropertyUpdate` | - | `virtual void`<br>`OnPropertyUpdate(const`<br>`efd::ClassID&, egf::`<br>`Entity*, const egf::`<br>`PropertyID&, const egf::`<br>`IProperty*, efd::UInt32)` |
+| 4 | own | `AddPhysXPropToPropData` | - | `virtual bool`<br>`AddPhysXPropToPropData(`<br>`egf::Entity*, PropData*)` |
 | 5 | own | `RemovePropFromScene` | - | `virtual bool`<br>`RemovePropFromScene(`<br>`PropData*)` |
 
 ### Vftable `0x142f22228` · subobject +0x0 · 21 slots
@@ -2053,8 +2093,8 @@ RTTI `MS2RenderService` · TD `0x143a8d060` · 1 RTTI vftables, 25 slots · flag
 | 2 | own | `OnInit` | `0x1414ed3a0` | `virtual efd::`<br>`AsyncResult OnInit()` |
 | 3 | own | `OnTick` | `0x1414ee2b0` | `virtual efd::`<br>`AsyncResult OnTick()` |
 | 4 | own | `OnShutdown` | `0x1414ee3b0` | `virtual efd::`<br>`AsyncResult`<br>`OnShutdown()` |
-| 5 | own | `AddRenderedEntity` | `0x1414eca50` | `virtual void`<br>`AddRenderedEntity(`<br>`egf::Entity*`<br>`pEntity, NiAVObject*`<br>`pAVObject)` |
-| 6 | own | `RemoveRenderedEntity` | `0x1414eca90` | `virtual void`<br>`RemoveRenderedEntity(`<br>`egf::Entity*`<br>`pEntity, NiAVObject*`<br>`pAVObject)` |
+| 5 | own | `AddRenderedEntity` | `0x1414eca50` | `virtual void`<br>`AddRenderedEntity(`<br>`egf::Entity* pEntity,`<br>`NiAVObject* pAVObject)` |
+| 6 | own | `RemoveRenderedEntity` | `0x1414eca90` | `virtual void`<br>`RemoveRenderedEntity(`<br>`egf::Entity* pEntity,`<br>`NiAVObject* pAVObject)` |
 | 7 | own | `CreateRendererSized` | `0x1414ecf80` | `virtual bool`<br>`CreateRendererSized(`<br>`bool bFullscreen, int`<br>`width, int height)` |
 
 ### Vftable `0x142f253c8` · subobject +0x0 · 25 slots
@@ -2187,7 +2227,7 @@ RTTI `MS2SceneGraphService` · TD `0x143a8d1d8` · 3 RTTI vftables, 56 slots · 
 | +0x148 | `bool` | `m_bPauseUpdate` |  |
 | +0x150 | `std::set<`<br>`NiAVObject*, LessAV>` | `m_alwaysUpdated` | scene graphs forced<br>into bucket 1<br>(std::allocator) |
 | +0x160 | `efd::vector<`<br>`SceneGraphData*>` | `m_buckets[kBucketCount]` |  |
-| +0x1f0 | `ATL::CAtlMap<efd:`<br>`:UInt64, int>` | `m_bucketOverrides` | entity id -> bucket |
+| +0x1f0 | `ATL::CAtlMap<efd::`<br>`UInt64, int>` | `m_bucketOverrides` | entity id -> bucket |
 | +0x238 | `efd::UInt32` | `m_uiThreadCount` |  |
 
 | Slot | Vtable | Function | Address | Signature |
@@ -2200,9 +2240,9 @@ RTTI `MS2SceneGraphService` · TD `0x143a8d1d8` · 3 RTTI vftables, 56 slots · 
 | 5 | own | `UpdateDynamicEntities` | `0x1414f12f0` | `virtual void`<br>`UpdateDynamicEntities(`<br>`bool advanceUpdateTime`<br>`= true, bool`<br>`performUpdate = true,`<br>`bool performUpdateOnce`<br>`= true)` |
 | 6 | own | `AddToUpdate` | `0x1414f19b0` | `virtual void`<br>`AddToUpdate(`<br>`SceneGraphData*`<br>`pData)` |
 | 7 | own | `RemoveFromUpdate` | `0x1414f1c10` | `virtual void`<br>`RemoveFromUpdate(`<br>`SceneGraphData*`<br>`pData)` |
-| 8 | own | `OnSceneGraphAdded` | `0x1414f32c0` | `virtual void`<br>`OnSceneGraphAdded(`<br>`egf::Entity*`<br>`pEntity, NiAVObject*`<br>`pSceneGraph)` |
-| 9 | own | `OnSceneGraphRemoved` | `0x1414f3300` | `virtual void`<br>`OnSceneGraphRemoved(`<br>`egf::Entity*`<br>`pEntity, NiAVObject*`<br>`pSceneGraph)` |
-| 10 | own | `RemoveSceneGraph` | `0x1414f3340` | `virtual void`<br>`RemoveSceneGraph(`<br>`egf::Entity*`<br>`pEntity, efd::Bool`<br>`forceRemoval = false)` |
+| 8 | own | `OnSceneGraphAdded` | `0x1414f32c0` | `virtual void`<br>`OnSceneGraphAdded(`<br>`egf::Entity* pEntity,`<br>`NiAVObject*`<br>`pSceneGraph)` |
+| 9 | own | `OnSceneGraphRemoved` | `0x1414f3300` | `virtual void`<br>`OnSceneGraphRemoved(`<br>`egf::Entity* pEntity,`<br>`NiAVObject*`<br>`pSceneGraph)` |
+| 10 | own | `RemoveSceneGraph` | `0x1414f3340` | `virtual void`<br>`RemoveSceneGraph(`<br>`egf::Entity* pEntity,`<br>`efd::Bool forceRemoval`<br>`= false)` |
 | 11 | own | `EntityEnterWorld` | `0x1414f3460` | `virtual void`<br>`EntityEnterWorld(`<br>`SceneGraphData*`<br>`pSceneGraphData)` |
 | 12 | own | `EntityExitWorld` | `0x1414f3580` | `virtual void`<br>`EntityExitWorld(`<br>`SceneGraphData*`<br>`pSceneGraphData)` |
 
@@ -2240,7 +2280,7 @@ COL `0x14329fb80` · cdOffset 0
 | 25 | `0x141ffd890` | `ecr::SceneGraphService::DetachSceneGraph` | - |
 | 26 | `0x141ffa580` | `ecr::SceneGraphService::`<br>`AddEntityWithMeshModel` | - |
 | 27 | `0x1420039e0` | `ecr::SceneGraphService::`<br>`RemoveEntityWithMeshModel` | - |
-| 28 | `0x142004b60` | `ecr::SceneGraphService::`<br>`SubscribeToMessages` | - |
+| 28 | `0x142004b60` | `ecr::SceneGraphService::SubscribeToMessages` | - |
 | 29 | `0x1414f12f0` | `MS2SceneGraphService::UpdateDynamicEntities` | yes |
 | 30 | `0x1414f3460` | `MS2SceneGraphService::EntityEnterWorld` | yes |
 | 31 | `0x1414f3580` | `MS2SceneGraphService::EntityExitWorld` | yes |
@@ -2249,10 +2289,10 @@ COL `0x14329fb80` · cdOffset 0
 | 34 | `0x1414f1c10` | `MS2SceneGraphService::RemoveFromUpdate` | yes |
 | 35 | `0x1414f1290` | `MS2SceneGraphService::OnAssetLoadFailure` | yes |
 | 36 | `0x142002c50` | `ecr::SceneGraphService::`<br>`ProcessSceneGraphCacheReload` | - |
-| 37 | `0x141ffac00` | `ecr::SceneGraphService::`<br>`AttachAllSceneGraphs` | - |
-| 38 | `0x141ffd7e0` | `ecr::SceneGraphService::`<br>`DetachAllSceneGraphs` | - |
+| 37 | `0x141ffac00` | `ecr::SceneGraphService::AttachAllSceneGraphs` | - |
+| 38 | `0x141ffd7e0` | `ecr::SceneGraphService::DetachAllSceneGraphs` | - |
 | 39 | `0x142003330` | `ecr::SceneGraphService::`<br>`RemoveAllAttachmentData` | - |
-| 40 | `0x142003470` | `ecr::SceneGraphService::`<br>`RemoveAttachmentData` | - |
+| 40 | `0x142003470` | `ecr::SceneGraphService::RemoveAttachmentData` | - |
 | 41 | `0x142005de0` | `ecr::SceneGraphService::`<br>`UpdateDirtyProperties` | - |
 | 42 | `0x1420064c0` | `ecr::SceneGraphService::`<br>`UpdateNonVolatileProperties` | - |
 | 43 | `0x1420066b0` | `ecr::SceneGraphService::`<br>`UpdateVolatileProperties` | - |
@@ -2260,9 +2300,9 @@ COL `0x14329fb80` · cdOffset 0
 | 45 | `0x142005940` | `ecr::SceneGraphService::`<br>`UpdateAttachmentPropertyData` | - |
 | 46 | `0x142001790` | `ecr::SceneGraphService::OnSceneGraphAdded` | - |
 | 47 | `0x1414f32c0` | `MS2SceneGraphService::OnSceneGraphAdded` | yes |
-| 48 | `0x142001930` | `ecr::SceneGraphService::`<br>`OnSceneGraphRemoved` | - |
+| 48 | `0x142001930` | `ecr::SceneGraphService::OnSceneGraphRemoved` | - |
 | 49 | `0x1414f3300` | `MS2SceneGraphService::OnSceneGraphRemoved` | yes |
-| 50 | `0x142001ad0` | `ecr::SceneGraphService::`<br>`OnSceneGraphsUpdated` | - |
+| 50 | `0x142001ad0` | `ecr::SceneGraphService::OnSceneGraphsUpdated` | - |
 | 51 | `0x142000db0` | `ecr::SceneGraphService::OnAttachmentMade` | - |
 | 52 | `0x142000cd0` | `ecr::SceneGraphService::OnAttachmentBroken` | - |
 
@@ -2318,7 +2358,7 @@ RTTI `MS2SceneService` · TD `0x143a8d4a0` · 2 RTTI vftables, 30 slots · flags
 | 3 | own | `vfunc_3` | `0x1415041b0` | `virtual void vfunc_3(`<br>`int)` |
 | 4 | own | `Simulate` | `0x141503540` | `virtual void Simulate(`<br>`const efd::Bool forceSim)` |
 | 5 | own | `OnShutdown` | `0x1415035e0` | `virtual efd::AsyncResult`<br>`OnShutdown()` |
-| 6 | own | `AddScene` | `0x141503600` | `virtual efd::Bool`<br>`AddScene(const efd::`<br>`utf8string& sceneName,`<br>`egfPhysX::`<br>`PhysXSceneData*`<br>`pSceneData)` |
+| 6 | own | `AddScene` | `0x141503600` | `virtual efd::Bool`<br>`AddScene(const efd::`<br>`utf8string& sceneName,`<br>`egfPhysX::PhysXSceneData*`<br>`pSceneData)` |
 | 7 | own | `RemoveScene` | `0x141503a70` | `virtual efd::Bool`<br>`RemoveScene(const efd::`<br>`utf8string& sceneName)` |
 
 ### Vftable `0x142f26d80` · subobject +0x0 · 22 slots
@@ -2598,7 +2638,7 @@ RTTI `MS2StandardMaterial` · flags: size-unknown
 
 Vftable symbol(s): `??_7MS2StandardMaterial@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/bgtransparencymgr.cpp:159`, `src/ms2/client/ms2/charactermeshmerger.cpp:671`, `src/ms2/client/ms2/cubemotionmanager.cpp:87`, `src/ms2/client/ms2/uiugccubepalettedialog.cpp:427`, `src/ms2/client/ms2/util.cpp:120`
+*Other unit-local views:* `src/ms2/client/ms2/bgtransparencymgr.cpp:159`, `src/ms2/client/ms2/charactermeshmerger.cpp:671`, `src/ms2/client/ms2/cubemotionmanager.cpp:87`, `src/ms2/client/ms2/uiugccubepalettedialog.cpp:415`, `src/ms2/client/ms2/util.cpp:120`
 
 ## MS2SvrPtr
 
@@ -2831,7 +2871,7 @@ COL `0x1432a0bc8` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x14151e230` | `MS2VisualTrackerManager::`<br>`~MS2VisualTrackerManager` | yes |
-| 1 | `0x14200e3b0` | `ecr::IRenderServiceDelegate::`<br>`OnSurfaceAdded` | - |
+| 1 | `0x14200e3b0` | `ecr::IRenderServiceDelegate::OnSurfaceAdded` | - |
 | 2 | `0x14200e3e0` | `ecr::IRenderServiceDelegate::`<br>`OnSurfaceRecreated` | - |
 | 3 | `0x1422a7d00` | `egmVisualTracker::VisualTrackerService::`<br>`OnSurfaceRemoved` | - |
 | 4 | `0x14200e3d0` | `ecr::IRenderServiceDelegate::`<br>`OnSurfacePreDraw` | - |
@@ -2901,7 +2941,7 @@ flags: size-unknown, offsets-incomplete
 
 ## MyPC
 
-**class** · size 0x1808 (pin) · bases `PC`, `IMessageListener` (source) · vftable `0x142f2a460` · source `src/ms2/client/ms2/mypc.h:105` · status partial
+**class** · size 0x1808 (pin) · bases `PC`, `IMessageListener` (source) · vftable `0x142f2a460` · source `src/ms2/client/ms2/mypc.h:103` · status partial
 
 RTTI `MyPC` · TD `0x143a8da10` · 3 RTTI vftables, 154 slots · flags: offsets-incomplete, rtti-vftables
 
@@ -2921,7 +2961,7 @@ RTTI `MyPC` · TD `0x143a8da10` · 3 RTTI vftables, 154 slots · flags: offsets-
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x12e8 | `Unk_MyPCStateCtl` | `m_kStateCtl` |  |
+| +0x12e8 | `StateLocalController` | `m_kStateCtl` |  |
 | +0x1338 | `Unk_MyPCActionKeys` | `m_kActionKeys` |  |
 | +0x13d8 | `CSkillSystem` | `m_kSkillSystem` |  |
 | +0x15c8 | `CGetExp*` | `m_pGetExp` | (created on the first<br>exp gain) |
@@ -2938,7 +2978,7 @@ RTTI `MyPC` · TD `0x143a8da10` · 3 RTTI vftables, 154 slots · flags: offsets-
 | +0x15f0 | `int` | `m_n15f0` |  |
 | +0x15f8 | `std::set<unsigned>` | `m_set15f8` |  |
 | +0x1608 | `MS2Ptr<`<br>`Unk_PCBaseComp_b18>` | `m_sp1608` |  |
-| +0x1618 | `MS2Ptr<`<br>`Unk_MyPCComp1618>` | `m_sp1618` |  |
+| +0x1618 | `MS2Ptr<`<br>`UserUGCMapInfo>` | `m_sp1618` |  |
 | +0x1628 | `MS2Ptr<`<br>`CHomePrivilege>` | `m_spHomePrivilege` |  |
 | +0x1638 | `PCBase*` | `m_pObserved` | the observed actor |
 | +0x1640 | `int` | `m_n1640` |  |
@@ -3175,7 +3215,7 @@ COL `0x1432a0ff0` · cdOffset 0
 
 Vftable symbol(s): `??_7MyPC@@6B@`, `??_7MyPC@@6BIBase@efd@@@`, `??_7MyPC@@6BCallbackObject@NiActorManager@@@`
 
-*Other unit-local views:* `src/ms2/client/ms2/uiquestnavigation.cpp:39`, `src/ms2/client/ms2/uirevivaldialog.cpp:54`, `src/ms2/placeholder/mypc.h:21`
+*Other unit-local views:* `src/ms2/client/ms2/uiquestnavigation.cpp:39`, `src/ms2/client/ms2/uirevivaldialog.cpp:54`, `src/ms2/placeholder/mypc.h:22`
 
 ## NiDX9Renderer
 
@@ -3300,7 +3340,7 @@ flags: unit-local-view, size-unknown, offsets-incomplete
 
 ## NotifyActiveMyCodiTab
 
-**class** · size 0x28 (pin) · bases `NotifyObject` (source) · vftable `0x142f5fb88` · source `src/ms2/client/ms2/scenestategame.cpp:8597` · status partial
+**class** · size 0x28 (pin) · bases `NotifyObject` (source) · vftable `0x142f5fb88` · source `src/ms2/client/ms2/scenestategame.cpp:8589` · status partial
 
 RTTI `NotifyActiveMyCodiTab` · TD `0x143a94db0` · 1 RTTI vftables, 2 slots · flags: unit-local-view, rtti-vftables
 
@@ -3328,7 +3368,7 @@ COL `0x1432b3288` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x141747810` | `NotifyActiveMyCodiTab::`<br>`~NotifyActiveMyCodiTab` | yes |
+| 0 | `0x141747810` | `NotifyActiveMyCodiTab::~NotifyActiveMyCodiTab` | yes |
 | 1 | `0x140db4cd0` | `NotifyActiveMyCodiTab::GetTypeName` | yes |
 
 Vftable symbol(s): `??_7NotifyActiveMyCodiTab@@6B@`
@@ -3434,7 +3474,7 @@ COL `0x1432730a8` · cdOffset 0
 
 Vftable symbol(s): `??_7NotifyAddNpc@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:3528`
+*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:3521`
 
 ## NotifyAddPortal
 
@@ -3542,7 +3582,7 @@ COL `0x143273018` · cdOffset 0
 
 Vftable symbol(s): `??_7NotifyChangeBuff@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:7583`
+*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:7575`
 
 ## NotifyChangeEnableFeature
 
@@ -3582,7 +3622,7 @@ COL `0x143273498` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140db5970` | `NotifyChangeEquipment::`<br>`~NotifyChangeEquipment` | - |
+| 0 | `0x140db5970` | `NotifyChangeEquipment::~NotifyChangeEquipment` | - |
 | 1 | `0x140db4ea0` | `NotifyChangeEquipment::GetTypeName` | yes |
 
 Vftable symbol(s): `??_7NotifyChangeEquipment@@6B@`
@@ -3696,7 +3736,7 @@ Vftable symbol(s): `??_7NotifyChangeLevel@@6B@`
 
 ## NotifyChangeMyJob
 
-**class** · size 0x20 (pin) · bases `NotifyObject` (source) · vftable `0x142f5fb40` · source `src/ms2/client/ms2/scenestategame.cpp:7444` · status partial
+**class** · size 0x20 (pin) · bases `NotifyObject` (source) · vftable `0x142f5fb40` · source `src/ms2/client/ms2/scenestategame.cpp:7436` · status partial
 
 RTTI `NotifyChangeMyJob` · TD `0x143a94d88` · 1 RTTI vftables, 2 slots · flags: unit-local-view, rtti-vftables
 
@@ -3732,7 +3772,7 @@ Vftable symbol(s): `??_7NotifyChangeMyJob@@6B@`
 
 ## NotifyChangeMyLevel
 
-**class** · size 0x20 (pin) · bases `NotifyObject` (source) · vftable `0x142f5fb58` · source `src/ms2/client/ms2/scenestategame.cpp:9505` · status partial
+**class** · size 0x20 (pin) · bases `NotifyObject` (source) · vftable `0x142f5fb58` · source `src/ms2/client/ms2/scenestategame.cpp:9494` · status partial
 
 RTTI `NotifyChangeMyLevel` · TD `0x143a74530` · 1 RTTI vftables, 2 slots · flags: unit-local-view, rtti-vftables
 
@@ -3902,7 +3942,7 @@ COL `0x143288ae0` · cdOffset 0
 
 Vftable symbol(s): `??_7NotifyChangeUIBuildingCount@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/cubemapinformationservice_3.cpp:2387`, `src/ms2/client/ms2/notifychangebuff.h:198`, `src/ms2/unnamed/unit_141121cf0_cubemapinformationserviceconstructorcomdats.cpp:263`, `src/ms2/unnamed/unit_14134fc90.cpp:87`
+*Other unit-local views:* `src/ms2/client/ms2/cubemapinformationservice_3.cpp:2386`, `src/ms2/client/ms2/notifychangebuff.h:198`, `src/ms2/unnamed/unit_141121cf0_cubemapinformationserviceconstructorcomdats.cpp:262`, `src/ms2/unnamed/unit_14134fc90.cpp:87`
 
 ## NotifyChatEmoticonSelected
 
@@ -3979,7 +4019,7 @@ Vftable symbol(s): `??_7NotifyClearAchieve@@6B@`
 
 ## NotifyCompleteMyPC
 
-**class** · size 0x18 (scan) · bases `NotifyObject` (source) · vftable `0x142f2a478` · source `src/ms2/client/ms2/mypc.h:76` · status partial
+**class** · size 0x18 (scan) · bases `NotifyObject` (source) · vftable `0x142f2a478` · source `src/ms2/client/ms2/mypc.h:74` · status partial
 
 RTTI `NotifyCompleteMyPC` · TD `0x143a8da30` · 1 RTTI vftables, 2 slots · flags: no-fields, rtti-vftables
 
@@ -4072,7 +4112,7 @@ COL `0x143273378` · cdOffset 0
 
 Vftable symbol(s): `??_7NotifyDamagedMyPC@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/mypc.cpp:811`, `src/ms2/client/ms2/uimasterydialog.cpp:217`
+*Other unit-local views:* `src/ms2/client/ms2/mypc.cpp:787`, `src/ms2/client/ms2/uimasterydialog.cpp:215`
 
 ## NotifyDebugState
 
@@ -4167,7 +4207,7 @@ Vftable symbol(s): `??_7NotifyFadeInComplete@@6B@`
 
 ## NotifyKillPlayer
 
-**class** · size 0x28 (pin) · bases `NotifyObject` (source) · vftable `0x142f5fba0` · source `src/ms2/client/ms2/scenestategame.cpp:810` · status partial
+**class** · size 0x28 (pin) · bases `NotifyObject` (source) · vftable `0x142f5fba0` · source `src/ms2/client/ms2/scenestategame.cpp:806` · status partial
 
 RTTI `NotifyKillPlayer` · TD `0x143a94de0` · 1 RTTI vftables, 2 slots · flags: unit-local-view, rtti-vftables
 
@@ -4204,7 +4244,7 @@ Vftable symbol(s): `??_7NotifyKillPlayer@@6B@`
 
 ## NotifyLearnEmotion
 
-**class** · size 0x20 (pin) · bases `NotifyObject` (source) · vftable `0x142f5fb28` · source `src/ms2/client/ms2/scenestategame.cpp:2530` · status partial
+**class** · size 0x20 (pin) · bases `NotifyObject` (source) · vftable `0x142f5fb28` · source `src/ms2/client/ms2/scenestategame.cpp:2522` · status partial
 
 RTTI `NotifyLearnEmotion` · TD `0x143a94d58` · 1 RTTI vftables, 2 slots · flags: unit-local-view, rtti-vftables
 
@@ -4337,7 +4377,7 @@ COL `0x143273138` · cdOffset 0
 
 Vftable symbol(s): `??_7NotifyRemoveNpc@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:800`, `src/ms2/unnamed/unit_140b0f4c0_petactor.cpp:181`
+*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:796`, `src/ms2/unnamed/unit_140b0f4c0_petactor.cpp:177`
 
 ## NotifySurvivalGameFinish
 
@@ -4431,7 +4471,7 @@ Vftable symbol(s): `??_7NotifyUgcDownloadComplete@@6B@`
 
 ## NotifyUseSKill
 
-**class** · size 0x20 (scan) · bases `NotifyObject` (source) · vftable `0x142f2a490` · source `src/ms2/client/ms2/mypc.h:86` · status partial
+**class** · size 0x20 (scan) · bases `NotifyObject` (source) · vftable `0x142f2a490` · source `src/ms2/client/ms2/mypc.h:84` · status partial
 
 RTTI `NotifyUseSKill` · TD `0x143a8da60` · 1 RTTI vftables, 2 slots · flags: rtti-vftables
 
@@ -4515,7 +4555,7 @@ COL `0x14325aec0` · cdOffset 0
 
 Vftable symbol(s): `??_7NpcDataCli@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/magicdata.cpp:804`, `src/ms2/client/ms2/reactor.cpp:173`, `src/ms2/client/ms2/statetalk.cpp:68`, `src/ms2/client/ms2/uiitembillboarddialog.cpp:174`
+*Other unit-local views:* `src/ms2/client/ms2/magicdata.cpp:805`, `src/ms2/client/ms2/reactor.cpp:173`, `src/ms2/client/ms2/statetalk.cpp:63`, `src/ms2/client/ms2/uiitembillboarddialog.cpp:174`
 
 ## NpcDataTableCli
 
@@ -4717,8 +4757,8 @@ COL `0x1432af718` · cdOffset 0
 | 0 | `0x1416a2500` | `OuterBlurRenderStep::~OuterBlurRenderStep` | yes |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
 | 2 | `0x1416a2560` | `OuterBlurRenderStep::GetRTTI` | yes |
-| 3 | `0x141d44560` | `NiClickRenderStep::`<br>`SetOutputRenderTargetGroup` | - |
-| 4 | `0x141d44380` | `NiClickRenderStep::`<br>`GetOutputRenderTargetGroup` | - |
+| 3 | `0x141d44560` | `NiClickRenderStep::SetOutputRenderTargetGroup` | - |
+| 4 | `0x141d44380` | `NiClickRenderStep::GetOutputRenderTargetGroup` | - |
 | 5 | `0x141d44370` | `NiClickRenderStep::GetNumObjectsDrawn` | - |
 | 6 | `0x141d44360` | `NiClickRenderStep::GetCullTime` | - |
 | 7 | `0x141d443e0` | `NiClickRenderStep::GetRenderTime` | - |
@@ -4796,8 +4836,8 @@ COL `0x1432accb8` · cdOffset 0
 | 0 | `0x141626a30` | `OutlineRenderStep::~OutlineRenderStep` | - |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
 | 2 | `0x141626a90` | `OutlineRenderStep::GetRTTI` | yes |
-| 3 | `0x141d44560` | `NiClickRenderStep::`<br>`SetOutputRenderTargetGroup` | - |
-| 4 | `0x141d44380` | `NiClickRenderStep::`<br>`GetOutputRenderTargetGroup` | - |
+| 3 | `0x141d44560` | `NiClickRenderStep::SetOutputRenderTargetGroup` | - |
+| 4 | `0x141d44380` | `NiClickRenderStep::GetOutputRenderTargetGroup` | - |
 | 5 | `0x141d44370` | `NiClickRenderStep::GetNumObjectsDrawn` | - |
 | 6 | `0x141d44360` | `NiClickRenderStep::GetCullTime` | - |
 | 7 | `0x141d443e0` | `NiClickRenderStep::GetRenderTime` | - |
@@ -4857,8 +4897,8 @@ COL `0x1432af7c0` · cdOffset 0
 | 0 | `0x1416a2810` | `OverdrawRenderStep::~OverdrawRenderStep` | - |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
 | 2 | `0x1416a2870` | `OverdrawRenderStep::GetRTTI` | yes |
-| 3 | `0x141d44560` | `NiClickRenderStep::`<br>`SetOutputRenderTargetGroup` | - |
-| 4 | `0x141d44380` | `NiClickRenderStep::`<br>`GetOutputRenderTargetGroup` | - |
+| 3 | `0x141d44560` | `NiClickRenderStep::SetOutputRenderTargetGroup` | - |
+| 4 | `0x141d44380` | `NiClickRenderStep::GetOutputRenderTargetGroup` | - |
 | 5 | `0x141d44370` | `NiClickRenderStep::GetNumObjectsDrawn` | - |
 | 6 | `0x141d44360` | `NiClickRenderStep::GetCullTime` | - |
 | 7 | `0x141d443e0` | `NiClickRenderStep::GetRenderTime` | - |

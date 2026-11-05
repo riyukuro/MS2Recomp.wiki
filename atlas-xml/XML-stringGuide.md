@@ -26,6 +26,6 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `int` | `id` |  |  | `FUN_14195b970`<br>0x14195b970 | 321 |
-| `name` | `CStringW` | `name` |  |  | `FUN_14195b970`<br>0x14195b970 | 322 |
-| `voiceID` | `CString` | `voice` |  |  | `FUN_14195b970`<br>0x14195b970 | 323 |
+| `id` | `int` | `id` |  |  | `FUN_14195b970`<br>0x14195b970 | 320 |
+| `name` | `CStringW` | `name` |  |  | `FUN_14195b970`<br>0x14195b970 | 321 |
+| `voiceID` | `CString` | `voice` |  |  | `FUN_14195b970`<br>0x14195b970 | 322 |

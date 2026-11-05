@@ -19,7 +19,7 @@
 - KMS2 value: 0x84
 - GMS2 value: 0x85
 - Opcode status: confirmed
-- Handler: `UIArcadeMainDialog::FUN_140ef7b00` (src/ms2/client/ms2/uiarcademaindialog.cpp:547; VA 0x140ef7b00)
+- Handler: `UIArcadeMainDialog::FUN_140ef7b00` (src/ms2/client/ms2/uiarcademaindialog.cpp:536; VA 0x140ef7b00)
 - Layout status: partial
 - Ordered fields: Encode1 10, Encode4 nArcadeId
 - Opaque/helper calls: FUN_1407105c0, FUN_140e37aa0, FUN_141275260, WorldService::GetInstance

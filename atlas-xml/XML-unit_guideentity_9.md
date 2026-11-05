@@ -14,11 +14,11 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `value` | `int` | `m_n20` |  |  | `vfunc_2`<br>0x1413a5670 | 360 |
-| `not` | `bool` | `m_b1c` |  |  | `vfunc_2`<br>0x1413a5670 | 361 |
-| `id` | `int` | `m_nId` |  |  | `Load`<br>0x1413a33c0 | 665 |
-| `saveId` | `unsigned` | `m_nSaveId` |  |  | `Load`<br>0x1413a33c0 | 666 |
-| `saveStep` | `unsigned` | `m_nSaveStep` |  |  | `Load`<br>0x1413a33c0 | 667 |
-| `isForce` | `int` | `m_nForce` |  |  | `Load`<br>0x1413a33c0 | 668 |
-| `isNoSave` | `int` | `m_nNoSave` |  |  | `Load`<br>0x1413a33c0 | 669 |
-| `desc` | `CStringW` | `m_strDesc` |  |  | `Load`<br>0x1413a33c0 | 671 |
+| `value` | `int` | `m_n20` |  |  | `vfunc_2`<br>0x1413a5670 | 347 |
+| `not` | `bool` | `m_b1c` |  |  | `vfunc_2`<br>0x1413a5670 | 348 |
+| `id` | `int` | `m_nId` |  |  | `Load`<br>0x1413a33c0 | 652 |
+| `saveId` | `unsigned` | `m_nSaveId` |  |  | `Load`<br>0x1413a33c0 | 653 |
+| `saveStep` | `unsigned` | `m_nSaveStep` |  |  | `Load`<br>0x1413a33c0 | 654 |
+| `isForce` | `int` | `m_nForce` |  |  | `Load`<br>0x1413a33c0 | 655 |
+| `isNoSave` | `int` | `m_nNoSave` |  |  | `Load`<br>0x1413a33c0 | 656 |
+| `desc` | `CStringW` | `m_strDesc` |  |  | `Load`<br>0x1413a33c0 | 658 |

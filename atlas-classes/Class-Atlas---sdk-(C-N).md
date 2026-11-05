@@ -202,7 +202,7 @@ COL `0x1432c70a0` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x141ab8450` | `IRenderServiceDelegate::ecr::~ecr` | - |
-| 1 | `0x14200e3b0` | `ecr::IRenderServiceDelegate::`<br>`OnSurfaceAdded` | - |
+| 1 | `0x14200e3b0` | `ecr::IRenderServiceDelegate::OnSurfaceAdded` | - |
 | 2 | `0x14200e3e0` | `ecr::IRenderServiceDelegate::`<br>`OnSurfaceRecreated` | - |
 | 3 | `0x14200e3f0` | `ecr::IRenderServiceDelegate::`<br>`OnSurfaceRemoved` | - |
 | 4 | `0x14200e3d0` | `ecr::IRenderServiceDelegate::`<br>`OnSurfacePreDraw` | - |
@@ -314,7 +314,7 @@ COL `0x14329f9b8` · cdOffset 0
 | 3 | `0x14112e270` | `efd::IMessage::GetRefCount` | - |
 | 4 | `0x1414fe660` | `ecr::SceneGraphCacheResponse::TypeCast` | - |
 | 5 | `0x1414fe610` | `ecr::SceneGraphCacheResponse::TypeCast` | - |
-| 6 | `0x1414fced0` | `ecr::SceneGraphCacheResponse::`<br>`GetClassDesc` | - |
+| 6 | `0x1414fced0` | `ecr::SceneGraphCacheResponse::GetClassDesc` | - |
 | 7 | `0x1409f2f80` | `efd::IBase::GetClassID` | - |
 | 8 | `0x1414fc780` | `SceneGraphCacheResponse::ecr::~ecr` | - |
 | 9 | `0x1420b7500` | `efd::AssetCacheResponse::Serialize` | - |
@@ -393,7 +393,7 @@ COL `0x1432af9f0` · cdOffset 0
 | 3 | `0x14112e270` | `efd::IMessage::GetRefCount` | - |
 | 4 | `0x1416b27c0` | `ecr::SceneGraphRemovedMessage::TypeCast` | - |
 | 5 | `0x1416b2770` | `ecr::SceneGraphRemovedMessage::TypeCast` | - |
-| 6 | `0x1416b0ad0` | `ecr::SceneGraphRemovedMessage::`<br>`GetClassDesc` | - |
+| 6 | `0x1416b0ad0` | `ecr::SceneGraphRemovedMessage::GetClassDesc` | - |
 | 7 | `0x1409f2f80` | `efd::IBase::GetClassID` | - |
 | 8 | `0x1416b0390` | `SceneGraphRemovedMessage::ecr::~ecr` | - |
 | 9 | `0x14200e410` | `ecr::SceneGraphMessage::Serialize` | - |
@@ -428,7 +428,7 @@ COL `0x143255b78` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x14280ef52` | `Unk_CMISAnchorSvc::DecRefCount` | - |
-| 1 | `0x1409a8630` | `EntitySceneGraphFunctor::SceneGraphService:`<br>`:ecr::~ecr` | - |
+| 1 | `0x1409a8630` | `EntitySceneGraphFunctor::SceneGraphService::`<br>`ecr::~ecr` | - |
 
 ## ecr::SceneGraphService::HandleSceneGraphFunctor
 
@@ -443,7 +443,7 @@ COL `0x143255bf0` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x14280ef52` | `Unk_CMISAnchorSvc::DecRefCount` | - |
-| 1 | `0x1409a8670` | `HandleSceneGraphFunctor::SceneGraphService:`<br>`:ecr::~ecr` | - |
+| 1 | `0x1409a8670` | `HandleSceneGraphFunctor::SceneGraphService::`<br>`ecr::~ecr` | - |
 
 ## ecrInput::InputService
 
@@ -613,7 +613,7 @@ COL `0x1432b8678` · cdOffset 0
 | 2 | `0x1418070e0` | `efd::ExternalMemAllocator::Deallocate` | - |
 | 3 | `0x141807ad0` | `efd::ExternalMemAllocator::Reallocate` | - |
 | 4 | `0x1418081e0` | `efd::ExternalMemAllocator::TrackAllocate` | - |
-| 5 | `0x141808250` | `efd::ExternalMemAllocator::`<br>`TrackDeallocate` | - |
+| 5 | `0x141808250` | `efd::ExternalMemAllocator::TrackDeallocate` | - |
 | 6 | `0x141807ea0` | `efd::ExternalMemAllocator::SetMarker` | - |
 | 7 | `0x141807620` | `efd::ExternalMemAllocator::Initialize` | - |
 | 8 | `0x141808040` | `efd::ExternalMemAllocator::Shutdown` | - |
@@ -852,7 +852,7 @@ COL `0x143272900` · cdOffset 0
 |---:|---|---|---|
 | 0 | `0x140d9ed70` | `LoopedThreadProcedure::efd::~efd` | - |
 | 1 | `0x1420afb80` | `efd::LoopedThreadProcedure::Execute` | - |
-| 2 | `0x1420afc30` | `efd::LoopedThreadProcedure::`<br>`LoopedProcedure` | - |
+| 2 | `0x1420afc30` | `efd::LoopedThreadProcedure::LoopedProcedure` | - |
 
 ## efd::MemObject
 
@@ -2474,7 +2474,7 @@ COL `0x1432b86f8` · cdOffset 0
 | 9 | `0x141807630` | `SmallObjectAllocator::PerThreadInit` | - |
 | 10 | `0x141807650` | `SmallObjectAllocator::PerThreadShutdown` | - |
 | 11 | `0x1418084e0` | `SmallObjectAllocator::VerifyAddress` | - |
-| 12 | `0x141806f90` | `SmallObjectAllocator::`<br>`CreateMemoryLogHandler` | - |
+| 12 | `0x141806f90` | `SmallObjectAllocator::CreateMemoryLogHandler` | - |
 
 ## efd::StepHighPrecisionClock
 
@@ -2497,9 +2497,9 @@ COL `0x1432a0058` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x141506bf0` | `StepHighPrecisionClock::efd::~efd` | - |
-| 1 | `0x1420b7700` | `efd::StepHighPrecisionClock::`<br>`GetCurrentTime` | - |
+| 1 | `0x1420b7700` | `efd::StepHighPrecisionClock::GetCurrentTime` | - |
 | 2 | `0x1420b7720` | `efd::StepHighPrecisionClock::Update` | - |
-| 3 | `0x1420b76f0` | `efd::StepHighPrecisionClock::`<br>`GetClockClassID` | - |
+| 3 | `0x1420b76f0` | `efd::StepHighPrecisionClock::GetClockClassID` | - |
 
 ## efd::ThreadFunctor
 
@@ -2545,9 +2545,9 @@ COL `0x1432ae670` · cdOffset 0
 | 7 | `0x14168f510` | `egf::BuiltinHelper::PropertyData::`<br>`SetByString` | - |
 | 8 | `0x14168f530` | `egf::BuiltinHelper::PropertyData::`<br>`SetByString` | - |
 | 9 | `0x14168f6a0` | `egf::BuiltinHelper::PropertyData::`<br>`SetDefault` | - |
-| 10 | `0x14168f1a0` | `egf::BuiltinHelper::PropertyData::`<br>`GetType` | - |
+| 10 | `0x14168f1a0` | `egf::BuiltinHelper::PropertyData::GetType` | - |
 | 11 | `0x14168eeb0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeyCount` | - |
-| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeys` | - |
+| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::GetKeys` | - |
 | 13 | `0x14168eef0` | `egf::BuiltinHelper::PropertyData::`<br>`GetNextPropertyKey` | - |
 | 14 | `0x14168f1b0` | `egf::BuiltinHelper::PropertyData::`<br>`HasValue` | - |
 | 15 | `0x14168f300` | `egf::BuiltinHelper::PropertyData::`<br>`RemoveValue` | - |
@@ -2565,8 +2565,8 @@ RTTI `egf::BuiltinHelper::PropertyFetch_Native<class CPlaneReflectionSetting, bo
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper:`<br>`:`<br>`PropertyFetch_ReadOnlyNative<`<br>`class`<br>`CPlaneReflectionSetting,`<br>`bool, class`<br>`CPlaneReflectionSetting,`<br>`36>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `egf::BuiltinHelper:`<br>`:PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyFetch_ReadOnlyNative<`<br>`class`<br>`CPlaneReflectionSetting,`<br>`bool, class`<br>`CPlaneReflectionSetting,`<br>`36>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `egf::BuiltinHelper::`<br>`PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f4dc20` · subobject +0x0 · 19 slots
@@ -2587,7 +2587,7 @@ COL `0x1432ae8f8` · cdOffset 0
 | 9 | `0x14168f630` | `PropertyFetch_ReadOnlyNative::SetDefault` | - |
 | 10 | `0x14168f180` | `PropertyFetch_ReadOnlyNative::GetType` | - |
 | 11 | `0x14168eeb0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeyCount` | - |
-| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeys` | - |
+| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::GetKeys` | - |
 | 13 | `0x14168eef0` | `egf::BuiltinHelper::PropertyData::`<br>`GetNextPropertyKey` | - |
 | 14 | `0x14168f1b0` | `egf::BuiltinHelper::PropertyData::`<br>`HasValue` | - |
 | 15 | `0x14168f300` | `egf::BuiltinHelper::PropertyData::`<br>`RemoveValue` | - |
@@ -2605,8 +2605,8 @@ RTTI `egf::BuiltinHelper::PropertyFetch_Native<class CPlaneReflectionSetting, cl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper:`<br>`:`<br>`PropertyFetch_ReadOnlyNative<`<br>`class`<br>`CPlaneReflectionSetting,`<br>`class efd::Point3,`<br>`class`<br>`CPlaneReflectionSetting,`<br>`40>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `egf::BuiltinHelper:`<br>`:PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyFetch_ReadOnlyNative<`<br>`class`<br>`CPlaneReflectionSetting,`<br>`class efd::Point3,`<br>`class`<br>`CPlaneReflectionSetting,`<br>`40>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `egf::BuiltinHelper::`<br>`PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f4dd60` · subobject +0x0 · 19 slots
@@ -2627,7 +2627,7 @@ COL `0x1432aea10` · cdOffset 0
 | 9 | `0x14168f550` | `PropertyFetch_ReadOnlyNative::SetDefault` | - |
 | 10 | `0x14168f140` | `PropertyFetch_ReadOnlyNative::GetType` | - |
 | 11 | `0x14168eeb0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeyCount` | - |
-| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeys` | - |
+| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::GetKeys` | - |
 | 13 | `0x14168eef0` | `egf::BuiltinHelper::PropertyData::`<br>`GetNextPropertyKey` | - |
 | 14 | `0x14168f1b0` | `egf::BuiltinHelper::PropertyData::`<br>`HasValue` | - |
 | 15 | `0x14168f300` | `egf::BuiltinHelper::PropertyData::`<br>`RemoveValue` | - |
@@ -2645,8 +2645,8 @@ RTTI `egf::BuiltinHelper::PropertyFetch_Native<class CPlaneReflectionSetting, cl
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper:`<br>`:`<br>`PropertyFetch_ReadOnlyNative<`<br>`class`<br>`CPlaneReflectionSetting,`<br>`class efd::Point3,`<br>`class`<br>`CPlaneReflectionSetting,`<br>`52>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `egf::BuiltinHelper:`<br>`:PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyFetch_ReadOnlyNative<`<br>`class`<br>`CPlaneReflectionSetting,`<br>`class efd::Point3,`<br>`class`<br>`CPlaneReflectionSetting,`<br>`52>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `egf::BuiltinHelper::`<br>`PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f4dea0` · subobject +0x0 · 19 slots
@@ -2667,7 +2667,7 @@ COL `0x1432aeb28` · cdOffset 0
 | 9 | `0x14168f5c0` | `PropertyFetch_ReadOnlyNative::SetDefault` | - |
 | 10 | `0x14168f160` | `PropertyFetch_ReadOnlyNative::GetType` | - |
 | 11 | `0x14168eeb0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeyCount` | - |
-| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeys` | - |
+| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::GetKeys` | - |
 | 13 | `0x14168eef0` | `egf::BuiltinHelper::PropertyData::`<br>`GetNextPropertyKey` | - |
 | 14 | `0x14168f1b0` | `egf::BuiltinHelper::PropertyData::`<br>`HasValue` | - |
 | 15 | `0x14168f300` | `egf::BuiltinHelper::PropertyData::`<br>`RemoveValue` | - |
@@ -2685,8 +2685,8 @@ RTTI `egf::BuiltinHelper::PropertyFetch_Native<class PostProcessSetting, float, 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper:`<br>`:`<br>`PropertyFetch_ReadOnlyNative<`<br>`class`<br>`PostProcessSetting,`<br>`float, class`<br>`PostProcessSetting,`<br>`36>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `egf::BuiltinHelper:`<br>`:PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyFetch_ReadOnlyNative<`<br>`class`<br>`PostProcessSetting,`<br>`float, class`<br>`PostProcessSetting,`<br>`36>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `egf::BuiltinHelper::`<br>`PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f52640` · subobject +0x0 · 19 slots
@@ -2707,7 +2707,7 @@ COL `0x1432b0418` · cdOffset 0
 | 9 | `0x1416b8b90` | `PropertyFetch_ReadOnlyNative::SetDefault` | - |
 | 10 | `0x1416b7e10` | `PropertyFetch_ReadOnlyNative::GetType` | - |
 | 11 | `0x14168eeb0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeyCount` | - |
-| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeys` | - |
+| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::GetKeys` | - |
 | 13 | `0x14168eef0` | `egf::BuiltinHelper::PropertyData::`<br>`GetNextPropertyKey` | - |
 | 14 | `0x14168f1b0` | `egf::BuiltinHelper::PropertyData::`<br>`HasValue` | - |
 | 15 | `0x14168f300` | `egf::BuiltinHelper::PropertyData::`<br>`RemoveValue` | - |
@@ -2725,8 +2725,8 @@ RTTI `egf::BuiltinHelper::PropertyFetch_Native<class PostProcessSetting, float, 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper:`<br>`:`<br>`PropertyFetch_ReadOnlyNative<`<br>`class`<br>`PostProcessSetting,`<br>`float, class`<br>`PostProcessSetting,`<br>`40>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `egf::BuiltinHelper:`<br>`:PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyFetch_ReadOnlyNative<`<br>`class`<br>`PostProcessSetting,`<br>`float, class`<br>`PostProcessSetting,`<br>`40>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `egf::BuiltinHelper::`<br>`PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f52780` · subobject +0x0 · 19 slots
@@ -2747,7 +2747,7 @@ COL `0x1432b0530` · cdOffset 0
 | 9 | `0x1416b8c00` | `PropertyFetch_ReadOnlyNative::SetDefault` | - |
 | 10 | `0x1416b7e30` | `PropertyFetch_ReadOnlyNative::GetType` | - |
 | 11 | `0x14168eeb0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeyCount` | - |
-| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeys` | - |
+| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::GetKeys` | - |
 | 13 | `0x14168eef0` | `egf::BuiltinHelper::PropertyData::`<br>`GetNextPropertyKey` | - |
 | 14 | `0x14168f1b0` | `egf::BuiltinHelper::PropertyData::`<br>`HasValue` | - |
 | 15 | `0x14168f300` | `egf::BuiltinHelper::PropertyData::`<br>`RemoveValue` | - |
@@ -2765,8 +2765,8 @@ RTTI `egf::BuiltinHelper::PropertyFetch_Native<class PostProcessSetting, float, 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper:`<br>`:`<br>`PropertyFetch_ReadOnlyNative<`<br>`class`<br>`PostProcessSetting,`<br>`float, class`<br>`PostProcessSetting,`<br>`44>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `egf::BuiltinHelper:`<br>`:PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyFetch_ReadOnlyNative<`<br>`class`<br>`PostProcessSetting,`<br>`float, class`<br>`PostProcessSetting,`<br>`44>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `egf::BuiltinHelper::`<br>`PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f528c0` · subobject +0x0 · 19 slots
@@ -2787,7 +2787,7 @@ COL `0x1432b0648` · cdOffset 0
 | 9 | `0x1416b8c70` | `PropertyFetch_ReadOnlyNative::SetDefault` | - |
 | 10 | `0x1416b7e50` | `PropertyFetch_ReadOnlyNative::GetType` | - |
 | 11 | `0x14168eeb0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeyCount` | - |
-| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeys` | - |
+| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::GetKeys` | - |
 | 13 | `0x14168eef0` | `egf::BuiltinHelper::PropertyData::`<br>`GetNextPropertyKey` | - |
 | 14 | `0x14168f1b0` | `egf::BuiltinHelper::PropertyData::`<br>`HasValue` | - |
 | 15 | `0x14168f300` | `egf::BuiltinHelper::PropertyData::`<br>`RemoveValue` | - |
@@ -2805,8 +2805,8 @@ RTTI `egf::BuiltinHelper::PropertyFetch_Native<class PostProcessSetting, float, 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper:`<br>`:`<br>`PropertyFetch_ReadOnlyNative<`<br>`class`<br>`PostProcessSetting,`<br>`float, class`<br>`PostProcessSetting,`<br>`48>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `egf::BuiltinHelper:`<br>`:PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyFetch_ReadOnlyNative<`<br>`class`<br>`PostProcessSetting,`<br>`float, class`<br>`PostProcessSetting,`<br>`48>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `egf::BuiltinHelper::`<br>`PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f52a00` · subobject +0x0 · 19 slots
@@ -2827,7 +2827,7 @@ COL `0x1432b0760` · cdOffset 0
 | 9 | `0x1416b8ce0` | `PropertyFetch_ReadOnlyNative::SetDefault` | - |
 | 10 | `0x1416b7e70` | `PropertyFetch_ReadOnlyNative::GetType` | - |
 | 11 | `0x14168eeb0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeyCount` | - |
-| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeys` | - |
+| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::GetKeys` | - |
 | 13 | `0x14168eef0` | `egf::BuiltinHelper::PropertyData::`<br>`GetNextPropertyKey` | - |
 | 14 | `0x14168f1b0` | `egf::BuiltinHelper::PropertyData::`<br>`HasValue` | - |
 | 15 | `0x14168f300` | `egf::BuiltinHelper::PropertyData::`<br>`RemoveValue` | - |
@@ -2845,8 +2845,8 @@ RTTI `egf::BuiltinHelper::PropertyFetch_Native<class PostProcessSetting, float, 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper:`<br>`:`<br>`PropertyFetch_ReadOnlyNative<`<br>`class`<br>`PostProcessSetting,`<br>`float, class`<br>`PostProcessSetting,`<br>`52>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `egf::BuiltinHelper:`<br>`:PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyFetch_ReadOnlyNative<`<br>`class`<br>`PostProcessSetting,`<br>`float, class`<br>`PostProcessSetting,`<br>`52>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `egf::BuiltinHelper::`<br>`PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f52b40` · subobject +0x0 · 19 slots
@@ -2867,7 +2867,7 @@ COL `0x1432b0878` · cdOffset 0
 | 9 | `0x1416b8d50` | `PropertyFetch_ReadOnlyNative::SetDefault` | - |
 | 10 | `0x1416b7e90` | `PropertyFetch_ReadOnlyNative::GetType` | - |
 | 11 | `0x14168eeb0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeyCount` | - |
-| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeys` | - |
+| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::GetKeys` | - |
 | 13 | `0x14168eef0` | `egf::BuiltinHelper::PropertyData::`<br>`GetNextPropertyKey` | - |
 | 14 | `0x14168f1b0` | `egf::BuiltinHelper::PropertyData::`<br>`HasValue` | - |
 | 15 | `0x14168f300` | `egf::BuiltinHelper::PropertyData::`<br>`RemoveValue` | - |
@@ -2885,8 +2885,8 @@ RTTI `egf::BuiltinHelper::PropertyFetch_Native<class PostProcessSetting, float, 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper:`<br>`:`<br>`PropertyFetch_ReadOnlyNative<`<br>`class`<br>`PostProcessSetting,`<br>`float, class`<br>`PostProcessSetting,`<br>`56>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `egf::BuiltinHelper:`<br>`:PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyFetch_ReadOnlyNative<`<br>`class`<br>`PostProcessSetting,`<br>`float, class`<br>`PostProcessSetting,`<br>`56>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `egf::BuiltinHelper::`<br>`PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f52c80` · subobject +0x0 · 19 slots
@@ -2907,7 +2907,7 @@ COL `0x1432b0990` · cdOffset 0
 | 9 | `0x1416b8dc0` | `PropertyFetch_ReadOnlyNative::SetDefault` | - |
 | 10 | `0x1416b7eb0` | `PropertyFetch_ReadOnlyNative::GetType` | - |
 | 11 | `0x14168eeb0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeyCount` | - |
-| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeys` | - |
+| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::GetKeys` | - |
 | 13 | `0x14168eef0` | `egf::BuiltinHelper::PropertyData::`<br>`GetNextPropertyKey` | - |
 | 14 | `0x14168f1b0` | `egf::BuiltinHelper::PropertyData::`<br>`HasValue` | - |
 | 15 | `0x14168f300` | `egf::BuiltinHelper::PropertyData::`<br>`RemoveValue` | - |
@@ -2925,8 +2925,8 @@ RTTI `egf::BuiltinHelper::PropertyFetch_Native<class PostProcessSetting, float, 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper:`<br>`:`<br>`PropertyFetch_ReadOnlyNative<`<br>`class`<br>`PostProcessSetting,`<br>`float, class`<br>`PostProcessSetting,`<br>`60>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `egf::BuiltinHelper:`<br>`:PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyFetch_ReadOnlyNative<`<br>`class`<br>`PostProcessSetting,`<br>`float, class`<br>`PostProcessSetting,`<br>`60>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `egf::BuiltinHelper::`<br>`PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f52dc0` · subobject +0x0 · 19 slots
@@ -2947,7 +2947,7 @@ COL `0x1432b0aa8` · cdOffset 0
 | 9 | `0x1416b8e30` | `PropertyFetch_ReadOnlyNative::SetDefault` | - |
 | 10 | `0x1416b7ed0` | `PropertyFetch_ReadOnlyNative::GetType` | - |
 | 11 | `0x14168eeb0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeyCount` | - |
-| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeys` | - |
+| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::GetKeys` | - |
 | 13 | `0x14168eef0` | `egf::BuiltinHelper::PropertyData::`<br>`GetNextPropertyKey` | - |
 | 14 | `0x14168f1b0` | `egf::BuiltinHelper::PropertyData::`<br>`HasValue` | - |
 | 15 | `0x14168f300` | `egf::BuiltinHelper::PropertyData::`<br>`RemoveValue` | - |
@@ -2965,8 +2965,8 @@ RTTI `egf::BuiltinHelper::PropertyFetch_Native<class PostProcessSetting, float, 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper:`<br>`:`<br>`PropertyFetch_ReadOnlyNative<`<br>`class`<br>`PostProcessSetting,`<br>`float, class`<br>`PostProcessSetting,`<br>`64>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `egf::BuiltinHelper:`<br>`:PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyFetch_ReadOnlyNative<`<br>`class`<br>`PostProcessSetting,`<br>`float, class`<br>`PostProcessSetting,`<br>`64>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `egf::BuiltinHelper::`<br>`PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f52f00` · subobject +0x0 · 19 slots
@@ -2987,7 +2987,7 @@ COL `0x1432b0bc0` · cdOffset 0
 | 9 | `0x1416b8ea0` | `PropertyFetch_ReadOnlyNative::SetDefault` | - |
 | 10 | `0x1416b7ef0` | `PropertyFetch_ReadOnlyNative::GetType` | - |
 | 11 | `0x14168eeb0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeyCount` | - |
-| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeys` | - |
+| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::GetKeys` | - |
 | 13 | `0x14168eef0` | `egf::BuiltinHelper::PropertyData::`<br>`GetNextPropertyKey` | - |
 | 14 | `0x14168f1b0` | `egf::BuiltinHelper::PropertyData::`<br>`HasValue` | - |
 | 15 | `0x14168f300` | `egf::BuiltinHelper::PropertyData::`<br>`RemoveValue` | - |
@@ -3005,8 +3005,8 @@ RTTI `egf::BuiltinHelper::PropertyFetch_Native<class PostProcessSetting, float, 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper:`<br>`:`<br>`PropertyFetch_ReadOnlyNative<`<br>`class`<br>`PostProcessSetting,`<br>`float, class`<br>`PostProcessSetting,`<br>`68>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `egf::BuiltinHelper:`<br>`:PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyFetch_ReadOnlyNative<`<br>`class`<br>`PostProcessSetting,`<br>`float, class`<br>`PostProcessSetting,`<br>`68>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `egf::BuiltinHelper::`<br>`PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f53040` · subobject +0x0 · 19 slots
@@ -3027,7 +3027,7 @@ COL `0x1432b0cd8` · cdOffset 0
 | 9 | `0x1416b8f10` | `PropertyFetch_ReadOnlyNative::SetDefault` | - |
 | 10 | `0x1416b7f10` | `PropertyFetch_ReadOnlyNative::GetType` | - |
 | 11 | `0x14168eeb0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeyCount` | - |
-| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeys` | - |
+| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::GetKeys` | - |
 | 13 | `0x14168eef0` | `egf::BuiltinHelper::PropertyData::`<br>`GetNextPropertyKey` | - |
 | 14 | `0x14168f1b0` | `egf::BuiltinHelper::PropertyData::`<br>`HasValue` | - |
 | 15 | `0x14168f300` | `egf::BuiltinHelper::PropertyData::`<br>`RemoveValue` | - |
@@ -3045,8 +3045,8 @@ RTTI `egf::BuiltinHelper::PropertyFetch_Native<class PostProcessSetting, float, 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper:`<br>`:`<br>`PropertyFetch_ReadOnlyNative<`<br>`class`<br>`PostProcessSetting,`<br>`float, class`<br>`PostProcessSetting,`<br>`72>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `egf::BuiltinHelper:`<br>`:PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyFetch_ReadOnlyNative<`<br>`class`<br>`PostProcessSetting,`<br>`float, class`<br>`PostProcessSetting,`<br>`72>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `egf::BuiltinHelper::`<br>`PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f53180` · subobject +0x0 · 19 slots
@@ -3067,7 +3067,7 @@ COL `0x1432b0df0` · cdOffset 0
 | 9 | `0x1416b8f80` | `PropertyFetch_ReadOnlyNative::SetDefault` | - |
 | 10 | `0x1416b7f30` | `PropertyFetch_ReadOnlyNative::GetType` | - |
 | 11 | `0x14168eeb0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeyCount` | - |
-| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeys` | - |
+| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::GetKeys` | - |
 | 13 | `0x14168eef0` | `egf::BuiltinHelper::PropertyData::`<br>`GetNextPropertyKey` | - |
 | 14 | `0x14168f1b0` | `egf::BuiltinHelper::PropertyData::`<br>`HasValue` | - |
 | 15 | `0x14168f300` | `egf::BuiltinHelper::PropertyData::`<br>`RemoveValue` | - |
@@ -3085,8 +3085,8 @@ RTTI `egf::BuiltinHelper::PropertyFetch_Native<class PostProcessSetting, float, 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper:`<br>`:`<br>`PropertyFetch_ReadOnlyNative<`<br>`class`<br>`PostProcessSetting,`<br>`float, class`<br>`PostProcessSetting,`<br>`76>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `egf::BuiltinHelper:`<br>`:PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyFetch_ReadOnlyNative<`<br>`class`<br>`PostProcessSetting,`<br>`float, class`<br>`PostProcessSetting,`<br>`76>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `egf::BuiltinHelper::`<br>`PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f532c0` · subobject +0x0 · 19 slots
@@ -3107,7 +3107,7 @@ COL `0x1432b0f08` · cdOffset 0
 | 9 | `0x1416b8ff0` | `PropertyFetch_ReadOnlyNative::SetDefault` | - |
 | 10 | `0x1416b7f50` | `PropertyFetch_ReadOnlyNative::GetType` | - |
 | 11 | `0x14168eeb0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeyCount` | - |
-| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeys` | - |
+| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::GetKeys` | - |
 | 13 | `0x14168eef0` | `egf::BuiltinHelper::PropertyData::`<br>`GetNextPropertyKey` | - |
 | 14 | `0x14168f1b0` | `egf::BuiltinHelper::PropertyData::`<br>`HasValue` | - |
 | 15 | `0x14168f300` | `egf::BuiltinHelper::PropertyData::`<br>`RemoveValue` | - |
@@ -3125,8 +3125,8 @@ RTTI `egf::BuiltinHelper::PropertyFetch_Native<class PostProcessSetting, float, 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper:`<br>`:`<br>`PropertyFetch_ReadOnlyNative<`<br>`class`<br>`PostProcessSetting,`<br>`float, class`<br>`PostProcessSetting,`<br>`80>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `egf::BuiltinHelper:`<br>`:PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyFetch_ReadOnlyNative<`<br>`class`<br>`PostProcessSetting,`<br>`float, class`<br>`PostProcessSetting,`<br>`80>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `egf::BuiltinHelper::`<br>`PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f53400` · subobject +0x0 · 19 slots
@@ -3147,7 +3147,7 @@ COL `0x1432b1020` · cdOffset 0
 | 9 | `0x1416b9060` | `PropertyFetch_ReadOnlyNative::SetDefault` | - |
 | 10 | `0x1416b7f70` | `PropertyFetch_ReadOnlyNative::GetType` | - |
 | 11 | `0x14168eeb0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeyCount` | - |
-| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeys` | - |
+| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::GetKeys` | - |
 | 13 | `0x14168eef0` | `egf::BuiltinHelper::PropertyData::`<br>`GetNextPropertyKey` | - |
 | 14 | `0x14168f1b0` | `egf::BuiltinHelper::PropertyData::`<br>`HasValue` | - |
 | 15 | `0x14168f300` | `egf::BuiltinHelper::PropertyData::`<br>`RemoveValue` | - |
@@ -3165,8 +3165,8 @@ RTTI `egf::BuiltinHelper::PropertyFetch_Native<class PostProcessSetting, float, 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper:`<br>`:`<br>`PropertyFetch_ReadOnlyNative<`<br>`class`<br>`PostProcessSetting,`<br>`float, class`<br>`PostProcessSetting,`<br>`84>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `egf::BuiltinHelper:`<br>`:PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyFetch_ReadOnlyNative<`<br>`class`<br>`PostProcessSetting,`<br>`float, class`<br>`PostProcessSetting,`<br>`84>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `egf::BuiltinHelper::`<br>`PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f53540` · subobject +0x0 · 19 slots
@@ -3187,7 +3187,7 @@ COL `0x1432b1138` · cdOffset 0
 | 9 | `0x1416b90d0` | `PropertyFetch_ReadOnlyNative::SetDefault` | - |
 | 10 | `0x1416b7f90` | `PropertyFetch_ReadOnlyNative::GetType` | - |
 | 11 | `0x14168eeb0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeyCount` | - |
-| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeys` | - |
+| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::GetKeys` | - |
 | 13 | `0x14168eef0` | `egf::BuiltinHelper::PropertyData::`<br>`GetNextPropertyKey` | - |
 | 14 | `0x14168f1b0` | `egf::BuiltinHelper::PropertyData::`<br>`HasValue` | - |
 | 15 | `0x14168f300` | `egf::BuiltinHelper::PropertyData::`<br>`RemoveValue` | - |
@@ -3205,8 +3205,8 @@ RTTI `egf::BuiltinHelper::PropertyFetch_Native<class PostProcessSetting, float, 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper:`<br>`:`<br>`PropertyFetch_ReadOnlyNative<`<br>`class`<br>`PostProcessSetting,`<br>`float, class`<br>`PostProcessSetting,`<br>`88>` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `egf::BuiltinHelper:`<br>`:PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyFetch_ReadOnlyNative<`<br>`class`<br>`PostProcessSetting,`<br>`float, class`<br>`PostProcessSetting,`<br>`88>` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `egf::BuiltinHelper::`<br>`PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f53680` · subobject +0x0 · 19 slots
@@ -3227,7 +3227,7 @@ COL `0x1432b1250` · cdOffset 0
 | 9 | `0x1416b9140` | `PropertyFetch_ReadOnlyNative::SetDefault` | - |
 | 10 | `0x1416b7fb0` | `PropertyFetch_ReadOnlyNative::GetType` | - |
 | 11 | `0x14168eeb0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeyCount` | - |
-| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeys` | - |
+| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::GetKeys` | - |
 | 13 | `0x14168eef0` | `egf::BuiltinHelper::PropertyData::`<br>`GetNextPropertyKey` | - |
 | 14 | `0x14168f1b0` | `egf::BuiltinHelper::PropertyData::`<br>`HasValue` | - |
 | 15 | `0x14168f300` | `egf::BuiltinHelper::PropertyData::`<br>`RemoveValue` | - |
@@ -3245,7 +3245,7 @@ RTTI `egf::BuiltinHelper::PropertyFetch_ReadOnlyNative<class CPlaneReflectionSet
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper:`<br>`:PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f4db80` · subobject +0x0 · 19 slots
@@ -3266,7 +3266,7 @@ COL `0x1432ae9e8` · cdOffset 0
 | 9 | `0x14168f630` | `PropertyFetch_ReadOnlyNative::SetDefault` | - |
 | 10 | `0x14168f180` | `PropertyFetch_ReadOnlyNative::GetType` | - |
 | 11 | `0x14168eeb0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeyCount` | - |
-| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeys` | - |
+| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::GetKeys` | - |
 | 13 | `0x14168eef0` | `egf::BuiltinHelper::PropertyData::`<br>`GetNextPropertyKey` | - |
 | 14 | `0x14168f1b0` | `egf::BuiltinHelper::PropertyData::`<br>`HasValue` | - |
 | 15 | `0x14168f300` | `egf::BuiltinHelper::PropertyData::`<br>`RemoveValue` | - |
@@ -3284,7 +3284,7 @@ RTTI `egf::BuiltinHelper::PropertyFetch_ReadOnlyNative<class CPlaneReflectionSet
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper:`<br>`:PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f4dcc0` · subobject +0x0 · 19 slots
@@ -3305,7 +3305,7 @@ COL `0x1432aeb00` · cdOffset 0
 | 9 | `0x14168f550` | `PropertyFetch_ReadOnlyNative::SetDefault` | - |
 | 10 | `0x14168f140` | `PropertyFetch_ReadOnlyNative::GetType` | - |
 | 11 | `0x14168eeb0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeyCount` | - |
-| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeys` | - |
+| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::GetKeys` | - |
 | 13 | `0x14168eef0` | `egf::BuiltinHelper::PropertyData::`<br>`GetNextPropertyKey` | - |
 | 14 | `0x14168f1b0` | `egf::BuiltinHelper::PropertyData::`<br>`HasValue` | - |
 | 15 | `0x14168f300` | `egf::BuiltinHelper::PropertyData::`<br>`RemoveValue` | - |
@@ -3323,7 +3323,7 @@ RTTI `egf::BuiltinHelper::PropertyFetch_ReadOnlyNative<class CPlaneReflectionSet
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper:`<br>`:PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f4de00` · subobject +0x0 · 19 slots
@@ -3344,7 +3344,7 @@ COL `0x1432aec18` · cdOffset 0
 | 9 | `0x14168f5c0` | `PropertyFetch_ReadOnlyNative::SetDefault` | - |
 | 10 | `0x14168f160` | `PropertyFetch_ReadOnlyNative::GetType` | - |
 | 11 | `0x14168eeb0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeyCount` | - |
-| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeys` | - |
+| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::GetKeys` | - |
 | 13 | `0x14168eef0` | `egf::BuiltinHelper::PropertyData::`<br>`GetNextPropertyKey` | - |
 | 14 | `0x14168f1b0` | `egf::BuiltinHelper::PropertyData::`<br>`HasValue` | - |
 | 15 | `0x14168f300` | `egf::BuiltinHelper::PropertyData::`<br>`RemoveValue` | - |
@@ -3362,7 +3362,7 @@ RTTI `egf::BuiltinHelper::PropertyFetch_ReadOnlyNative<class PostProcessSetting,
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper:`<br>`:PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f525a0` · subobject +0x0 · 19 slots
@@ -3383,7 +3383,7 @@ COL `0x1432b0508` · cdOffset 0
 | 9 | `0x1416b8b90` | `PropertyFetch_ReadOnlyNative::SetDefault` | - |
 | 10 | `0x1416b7e10` | `PropertyFetch_ReadOnlyNative::GetType` | - |
 | 11 | `0x14168eeb0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeyCount` | - |
-| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeys` | - |
+| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::GetKeys` | - |
 | 13 | `0x14168eef0` | `egf::BuiltinHelper::PropertyData::`<br>`GetNextPropertyKey` | - |
 | 14 | `0x14168f1b0` | `egf::BuiltinHelper::PropertyData::`<br>`HasValue` | - |
 | 15 | `0x14168f300` | `egf::BuiltinHelper::PropertyData::`<br>`RemoveValue` | - |
@@ -3401,7 +3401,7 @@ RTTI `egf::BuiltinHelper::PropertyFetch_ReadOnlyNative<class PostProcessSetting,
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper:`<br>`:PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f526e0` · subobject +0x0 · 19 slots
@@ -3422,7 +3422,7 @@ COL `0x1432b0620` · cdOffset 0
 | 9 | `0x1416b8c00` | `PropertyFetch_ReadOnlyNative::SetDefault` | - |
 | 10 | `0x1416b7e30` | `PropertyFetch_ReadOnlyNative::GetType` | - |
 | 11 | `0x14168eeb0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeyCount` | - |
-| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeys` | - |
+| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::GetKeys` | - |
 | 13 | `0x14168eef0` | `egf::BuiltinHelper::PropertyData::`<br>`GetNextPropertyKey` | - |
 | 14 | `0x14168f1b0` | `egf::BuiltinHelper::PropertyData::`<br>`HasValue` | - |
 | 15 | `0x14168f300` | `egf::BuiltinHelper::PropertyData::`<br>`RemoveValue` | - |
@@ -3440,7 +3440,7 @@ RTTI `egf::BuiltinHelper::PropertyFetch_ReadOnlyNative<class PostProcessSetting,
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper:`<br>`:PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f52820` · subobject +0x0 · 19 slots
@@ -3461,7 +3461,7 @@ COL `0x1432b0738` · cdOffset 0
 | 9 | `0x1416b8c70` | `PropertyFetch_ReadOnlyNative::SetDefault` | - |
 | 10 | `0x1416b7e50` | `PropertyFetch_ReadOnlyNative::GetType` | - |
 | 11 | `0x14168eeb0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeyCount` | - |
-| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeys` | - |
+| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::GetKeys` | - |
 | 13 | `0x14168eef0` | `egf::BuiltinHelper::PropertyData::`<br>`GetNextPropertyKey` | - |
 | 14 | `0x14168f1b0` | `egf::BuiltinHelper::PropertyData::`<br>`HasValue` | - |
 | 15 | `0x14168f300` | `egf::BuiltinHelper::PropertyData::`<br>`RemoveValue` | - |
@@ -3479,7 +3479,7 @@ RTTI `egf::BuiltinHelper::PropertyFetch_ReadOnlyNative<class PostProcessSetting,
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper:`<br>`:PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f52960` · subobject +0x0 · 19 slots
@@ -3500,7 +3500,7 @@ COL `0x1432b0850` · cdOffset 0
 | 9 | `0x1416b8ce0` | `PropertyFetch_ReadOnlyNative::SetDefault` | - |
 | 10 | `0x1416b7e70` | `PropertyFetch_ReadOnlyNative::GetType` | - |
 | 11 | `0x14168eeb0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeyCount` | - |
-| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeys` | - |
+| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::GetKeys` | - |
 | 13 | `0x14168eef0` | `egf::BuiltinHelper::PropertyData::`<br>`GetNextPropertyKey` | - |
 | 14 | `0x14168f1b0` | `egf::BuiltinHelper::PropertyData::`<br>`HasValue` | - |
 | 15 | `0x14168f300` | `egf::BuiltinHelper::PropertyData::`<br>`RemoveValue` | - |
@@ -3518,7 +3518,7 @@ RTTI `egf::BuiltinHelper::PropertyFetch_ReadOnlyNative<class PostProcessSetting,
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper:`<br>`:PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f52aa0` · subobject +0x0 · 19 slots
@@ -3539,7 +3539,7 @@ COL `0x1432b0968` · cdOffset 0
 | 9 | `0x1416b8d50` | `PropertyFetch_ReadOnlyNative::SetDefault` | - |
 | 10 | `0x1416b7e90` | `PropertyFetch_ReadOnlyNative::GetType` | - |
 | 11 | `0x14168eeb0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeyCount` | - |
-| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeys` | - |
+| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::GetKeys` | - |
 | 13 | `0x14168eef0` | `egf::BuiltinHelper::PropertyData::`<br>`GetNextPropertyKey` | - |
 | 14 | `0x14168f1b0` | `egf::BuiltinHelper::PropertyData::`<br>`HasValue` | - |
 | 15 | `0x14168f300` | `egf::BuiltinHelper::PropertyData::`<br>`RemoveValue` | - |
@@ -3557,7 +3557,7 @@ RTTI `egf::BuiltinHelper::PropertyFetch_ReadOnlyNative<class PostProcessSetting,
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper:`<br>`:PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f52be0` · subobject +0x0 · 19 slots
@@ -3578,7 +3578,7 @@ COL `0x1432b0a80` · cdOffset 0
 | 9 | `0x1416b8dc0` | `PropertyFetch_ReadOnlyNative::SetDefault` | - |
 | 10 | `0x1416b7eb0` | `PropertyFetch_ReadOnlyNative::GetType` | - |
 | 11 | `0x14168eeb0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeyCount` | - |
-| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeys` | - |
+| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::GetKeys` | - |
 | 13 | `0x14168eef0` | `egf::BuiltinHelper::PropertyData::`<br>`GetNextPropertyKey` | - |
 | 14 | `0x14168f1b0` | `egf::BuiltinHelper::PropertyData::`<br>`HasValue` | - |
 | 15 | `0x14168f300` | `egf::BuiltinHelper::PropertyData::`<br>`RemoveValue` | - |
@@ -3596,7 +3596,7 @@ RTTI `egf::BuiltinHelper::PropertyFetch_ReadOnlyNative<class PostProcessSetting,
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper:`<br>`:PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f52d20` · subobject +0x0 · 19 slots
@@ -3617,7 +3617,7 @@ COL `0x1432b0b98` · cdOffset 0
 | 9 | `0x1416b8e30` | `PropertyFetch_ReadOnlyNative::SetDefault` | - |
 | 10 | `0x1416b7ed0` | `PropertyFetch_ReadOnlyNative::GetType` | - |
 | 11 | `0x14168eeb0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeyCount` | - |
-| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeys` | - |
+| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::GetKeys` | - |
 | 13 | `0x14168eef0` | `egf::BuiltinHelper::PropertyData::`<br>`GetNextPropertyKey` | - |
 | 14 | `0x14168f1b0` | `egf::BuiltinHelper::PropertyData::`<br>`HasValue` | - |
 | 15 | `0x14168f300` | `egf::BuiltinHelper::PropertyData::`<br>`RemoveValue` | - |
@@ -3635,7 +3635,7 @@ RTTI `egf::BuiltinHelper::PropertyFetch_ReadOnlyNative<class PostProcessSetting,
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper:`<br>`:PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f52e60` · subobject +0x0 · 19 slots
@@ -3656,7 +3656,7 @@ COL `0x1432b0cb0` · cdOffset 0
 | 9 | `0x1416b8ea0` | `PropertyFetch_ReadOnlyNative::SetDefault` | - |
 | 10 | `0x1416b7ef0` | `PropertyFetch_ReadOnlyNative::GetType` | - |
 | 11 | `0x14168eeb0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeyCount` | - |
-| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeys` | - |
+| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::GetKeys` | - |
 | 13 | `0x14168eef0` | `egf::BuiltinHelper::PropertyData::`<br>`GetNextPropertyKey` | - |
 | 14 | `0x14168f1b0` | `egf::BuiltinHelper::PropertyData::`<br>`HasValue` | - |
 | 15 | `0x14168f300` | `egf::BuiltinHelper::PropertyData::`<br>`RemoveValue` | - |
@@ -3674,7 +3674,7 @@ RTTI `egf::BuiltinHelper::PropertyFetch_ReadOnlyNative<class PostProcessSetting,
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper:`<br>`:PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f52fa0` · subobject +0x0 · 19 slots
@@ -3695,7 +3695,7 @@ COL `0x1432b0dc8` · cdOffset 0
 | 9 | `0x1416b8f10` | `PropertyFetch_ReadOnlyNative::SetDefault` | - |
 | 10 | `0x1416b7f10` | `PropertyFetch_ReadOnlyNative::GetType` | - |
 | 11 | `0x14168eeb0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeyCount` | - |
-| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeys` | - |
+| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::GetKeys` | - |
 | 13 | `0x14168eef0` | `egf::BuiltinHelper::PropertyData::`<br>`GetNextPropertyKey` | - |
 | 14 | `0x14168f1b0` | `egf::BuiltinHelper::PropertyData::`<br>`HasValue` | - |
 | 15 | `0x14168f300` | `egf::BuiltinHelper::PropertyData::`<br>`RemoveValue` | - |
@@ -3713,7 +3713,7 @@ RTTI `egf::BuiltinHelper::PropertyFetch_ReadOnlyNative<class PostProcessSetting,
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper:`<br>`:PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f530e0` · subobject +0x0 · 19 slots
@@ -3734,7 +3734,7 @@ COL `0x1432b0ee0` · cdOffset 0
 | 9 | `0x1416b8f80` | `PropertyFetch_ReadOnlyNative::SetDefault` | - |
 | 10 | `0x1416b7f30` | `PropertyFetch_ReadOnlyNative::GetType` | - |
 | 11 | `0x14168eeb0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeyCount` | - |
-| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeys` | - |
+| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::GetKeys` | - |
 | 13 | `0x14168eef0` | `egf::BuiltinHelper::PropertyData::`<br>`GetNextPropertyKey` | - |
 | 14 | `0x14168f1b0` | `egf::BuiltinHelper::PropertyData::`<br>`HasValue` | - |
 | 15 | `0x14168f300` | `egf::BuiltinHelper::PropertyData::`<br>`RemoveValue` | - |
@@ -3752,7 +3752,7 @@ RTTI `egf::BuiltinHelper::PropertyFetch_ReadOnlyNative<class PostProcessSetting,
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper:`<br>`:PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f53220` · subobject +0x0 · 19 slots
@@ -3773,7 +3773,7 @@ COL `0x1432b0ff8` · cdOffset 0
 | 9 | `0x1416b8ff0` | `PropertyFetch_ReadOnlyNative::SetDefault` | - |
 | 10 | `0x1416b7f50` | `PropertyFetch_ReadOnlyNative::GetType` | - |
 | 11 | `0x14168eeb0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeyCount` | - |
-| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeys` | - |
+| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::GetKeys` | - |
 | 13 | `0x14168eef0` | `egf::BuiltinHelper::PropertyData::`<br>`GetNextPropertyKey` | - |
 | 14 | `0x14168f1b0` | `egf::BuiltinHelper::PropertyData::`<br>`HasValue` | - |
 | 15 | `0x14168f300` | `egf::BuiltinHelper::PropertyData::`<br>`RemoveValue` | - |
@@ -3791,7 +3791,7 @@ RTTI `egf::BuiltinHelper::PropertyFetch_ReadOnlyNative<class PostProcessSetting,
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper:`<br>`:PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f53360` · subobject +0x0 · 19 slots
@@ -3812,7 +3812,7 @@ COL `0x1432b1110` · cdOffset 0
 | 9 | `0x1416b9060` | `PropertyFetch_ReadOnlyNative::SetDefault` | - |
 | 10 | `0x1416b7f70` | `PropertyFetch_ReadOnlyNative::GetType` | - |
 | 11 | `0x14168eeb0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeyCount` | - |
-| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeys` | - |
+| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::GetKeys` | - |
 | 13 | `0x14168eef0` | `egf::BuiltinHelper::PropertyData::`<br>`GetNextPropertyKey` | - |
 | 14 | `0x14168f1b0` | `egf::BuiltinHelper::PropertyData::`<br>`HasValue` | - |
 | 15 | `0x14168f300` | `egf::BuiltinHelper::PropertyData::`<br>`RemoveValue` | - |
@@ -3830,7 +3830,7 @@ RTTI `egf::BuiltinHelper::PropertyFetch_ReadOnlyNative<class PostProcessSetting,
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper:`<br>`:PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f534a0` · subobject +0x0 · 19 slots
@@ -3851,7 +3851,7 @@ COL `0x1432b1228` · cdOffset 0
 | 9 | `0x1416b90d0` | `PropertyFetch_ReadOnlyNative::SetDefault` | - |
 | 10 | `0x1416b7f90` | `PropertyFetch_ReadOnlyNative::GetType` | - |
 | 11 | `0x14168eeb0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeyCount` | - |
-| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeys` | - |
+| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::GetKeys` | - |
 | 13 | `0x14168eef0` | `egf::BuiltinHelper::PropertyData::`<br>`GetNextPropertyKey` | - |
 | 14 | `0x14168f1b0` | `egf::BuiltinHelper::PropertyData::`<br>`HasValue` | - |
 | 15 | `0x14168f300` | `egf::BuiltinHelper::PropertyData::`<br>`RemoveValue` | - |
@@ -3869,7 +3869,7 @@ RTTI `egf::BuiltinHelper::PropertyFetch_ReadOnlyNative<class PostProcessSetting,
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `egf::BuiltinHelper:`<br>`:PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `egf::BuiltinHelper::`<br>`PropertyData` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f535e0` · subobject +0x0 · 19 slots
@@ -3890,7 +3890,7 @@ COL `0x1432b1340` · cdOffset 0
 | 9 | `0x1416b9140` | `PropertyFetch_ReadOnlyNative::SetDefault` | - |
 | 10 | `0x1416b7fb0` | `PropertyFetch_ReadOnlyNative::GetType` | - |
 | 11 | `0x14168eeb0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeyCount` | - |
-| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::`<br>`GetKeys` | - |
+| 12 | `0x14168eed0` | `egf::BuiltinHelper::PropertyData::GetKeys` | - |
 | 13 | `0x14168eef0` | `egf::BuiltinHelper::PropertyData::`<br>`GetNextPropertyKey` | - |
 | 14 | `0x14168f1b0` | `egf::BuiltinHelper::PropertyData::`<br>`HasValue` | - |
 | 15 | `0x14168f300` | `egf::BuiltinHelper::PropertyData::`<br>`RemoveValue` | - |
@@ -4050,7 +4050,7 @@ COL `0x143299788` · cdOffset 0
 | 6 | `0x14141ce00` | `egmAnimation::ActorAddedMessage::`<br>`GetClassDesc` | - |
 | 7 | `0x1409f2f80` | `efd::IBase::GetClassID` | - |
 | 8 | `0x14141c9e0` | `ActorAddedMessage::egmAnimation::`<br>`~egmAnimation` | - |
-| 9 | `0x142275620` | `egmAnimation::ActorAddedMessage::`<br>`Serialize` | - |
+| 9 | `0x142275620` | `egmAnimation::ActorAddedMessage::Serialize` | - |
 | 10 | `0x14112f770` | `efd::IStreamable::ToStream` | - |
 | 11 | `0x14112dfd0` | `efd::IStreamable::FromStream` | - |
 | 12 | `0x1420b11a0` | `efd::IMessage::GetDescription` | - |
@@ -4244,7 +4244,7 @@ RTTI `Gdiplus::Bitmap` · TD `0x143a75ed8` · 1 RTTI vftables, 2 slots · flags:
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | `Gdiplus::Image` | 0 | -1 | 0 | 1 | 64 | - |
-| 2 | `Gdiplus::`<br>`GdiplusBase` | 8 | -1 | 0 | 0 | 64 | - |
+| 2 | `Gdiplus::GdiplusBase` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e2c108` · subobject +0x0 · 2 slots
 
@@ -4273,7 +4273,7 @@ RTTI `Gdiplus::Image` · TD `0x143a75f00` · 1 RTTI vftables, 2 slots · flags: 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Gdiplus::`<br>`GdiplusBase` | 8 | -1 | 0 | 0 | 64 | - |
+| 1 | `Gdiplus::GdiplusBase` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e2c0f0` · subobject +0x0 · 2 slots
 
@@ -4324,7 +4324,7 @@ COL `0x1432d13c0` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x1422f22c0` | `GFxObjectAdapter::~GFxObjectAdapter` | - |
-| 1 | `0x1422f2430` | `Scaleform::GFx::Value::ObjectInterface:`<br>`:ObjVisitor::IncludeAS3PublicMembers` | - |
+| 1 | `0x1422f2430` | `Scaleform::GFx::Value::ObjectInterface::`<br>`ObjVisitor::IncludeAS3PublicMembers` | - |
 | 2 | `0x1422f13b0` | `GFxObjectAdapter::Visit` | - |
 
 ## GFxRenderer
@@ -4762,8 +4762,8 @@ COL `0x14329ba18` · cdOffset 0
 | 0 | `0x141475420` | `NiDefaultClickRenderStep::`<br>`~NiDefaultClickRenderStep` | - |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
 | 2 | `0x141475d20` | `NiDefaultClickRenderStep::GetRTTI` | - |
-| 3 | `0x141d44560` | `NiClickRenderStep::`<br>`SetOutputRenderTargetGroup` | - |
-| 4 | `0x141d44380` | `NiClickRenderStep::`<br>`GetOutputRenderTargetGroup` | - |
+| 3 | `0x141d44560` | `NiClickRenderStep::SetOutputRenderTargetGroup` | - |
+| 4 | `0x141d44380` | `NiClickRenderStep::GetOutputRenderTargetGroup` | - |
 | 5 | `0x141d44370` | `NiClickRenderStep::GetNumObjectsDrawn` | - |
 | 6 | `0x141d44360` | `NiClickRenderStep::GetCullTime` | - |
 | 7 | `0x141d443e0` | `NiClickRenderStep::GetRenderTime` | - |

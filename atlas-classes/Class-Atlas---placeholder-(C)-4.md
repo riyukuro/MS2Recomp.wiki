@@ -200,10 +200,10 @@ COL `0x1432a8a38` · cdOffset 0
 | 0 | `0x1415f8d50` | `NMScalarDelete_1415f8d50` | - |
 | 1 | `0x1415a7480` | `CNMSetAuthClosedCallbackFunc::Encode` | - |
 | 2 | `0x1415a73c0` | `CNMSetAuthClosedCallbackFunc::EncodeFramed` | - |
-| 3 | `0x1415a7420` | `CNMSetAuthClosedCallbackFunc::`<br>`EncodeDispatch` | - |
+| 3 | `0x1415a7420` | `CNMSetAuthClosedCallbackFunc::EncodeDispatch` | - |
 | 4 | `0x1415a75e0` | `CNMSetAuthClosedCallbackFunc::Decode` | - |
 | 5 | `0x1415a74f0` | `CNMSetAuthClosedCallbackFunc::DecodeFramed` | - |
-| 6 | `0x1415a7580` | `CNMSetAuthClosedCallbackFunc::`<br>`DecodeDispatch` | - |
+| 6 | `0x1415a7580` | `CNMSetAuthClosedCallbackFunc::DecodeDispatch` | - |
 | 7 | `0x14156c9d0` | `CNMSerializable::CopyFrom` | - |
 | 8 | `0x1415fb150` | `CNMSetAuthClosedCallbackFunc::vfunc_8` | - |
 
@@ -1266,7 +1266,7 @@ COL `0x143287878` · cdOffset 0
 
 Vftable symbol(s): `??_7CNpc@@6BIBase@efd@@@`, `??_7CNpc@@6BCallbackObject@NiActorManager@@@`
 
-*Other unit-local views:* `src/ms2/client/ms2/magicdata.cpp:809`, `src/ms2/client/ms2/scenestategame.cpp:3508`, `src/ms2/client/ms2/stateidle.cpp:52`, `src/ms2/unnamed/unit_1400e53e0_clonepcnpcregistrations.cpp:16`
+*Other unit-local views:* `src/ms2/client/ms2/magicdata.cpp:810`, `src/ms2/client/ms2/scenestategame.cpp:3500`, `src/ms2/client/ms2/stateidle.cpp:52`, `src/ms2/unnamed/unit_1400e53e0_clonepcnpcregistrations.cpp:16`
 
 ## CNpcShopBuyPeriod
 
@@ -1368,7 +1368,7 @@ COL `0x1432453c8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1406f1100` | `CNpcShopMeratItemBase::`<br>`~CNpcShopMeratItemBase` | yes |
+| 0 | `0x1406f1100` | `CNpcShopMeratItemBase::~CNpcShopMeratItemBase` | yes |
 | 1 | `0x1406f1980` | `CNpcShopMeratItemBase::vfunc_1` | yes |
 | 2 | `0x1406f1840` | `CNpcShopMeratItemBase::vfunc_2` | yes |
 | 3 | `0x1406f2470` | `CNpcShopMeratItemBase::vfunc_3` | yes |
@@ -1561,7 +1561,7 @@ COL `0x1432ac990` · cdOffset 0
 | 4 | `0x141619ef0` | `CefRequestHandler::OnResourceRedirect` | - |
 | 5 | `0x141619f40` | `CefRequestHandler::OnResourceResponse` | - |
 | 6 | `0x141619750` | `CefRequestHandler::GetResourceResponseFilter` | - |
-| 7 | `0x1416134b0` | `COffscreenWebBrowser::`<br>`OnResourceLoadComplete` | - |
+| 7 | `0x1416134b0` | `COffscreenWebBrowser::OnResourceLoadComplete` | - |
 | 8 | `0x141619350` | `CefRequestHandler::GetAuthCredentials` | - |
 | 9 | `0x141619160` | `CefRequestHandler::CanGetCookies` | - |
 | 10 | `0x1416191b0` | `CefRequestHandler::CanSetCookie` | - |
@@ -1593,7 +1593,7 @@ COL `0x1432ac9e0` · cdOffset 0
 | 0 | `0x1416154e0` | `COffscreenWebBrowser::OnBeforeContextMenu` | - |
 | 1 | `0x14161a0e0` | `CefContextMenuHandler::RunContextMenu` | - |
 | 2 | `0x141615560` | `COffscreenWebBrowser::OnContextMenuCommand` | - |
-| 3 | `0x141619c40` | `CefContextMenuHandler::`<br>`OnContextMenuDismissed` | - |
+| 3 | `0x141619c40` | `CefContextMenuHandler::OnContextMenuDismissed` | - |
 
 ### Vftable `0x142f45118` · subobject +0x170 · 4 slots
 
@@ -2704,7 +2704,7 @@ COL `0x1432625a8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140b86040` | `CoupleEmotionAnimInfo::`<br>`~CoupleEmotionAnimInfo` | - |
+| 0 | `0x140b86040` | `CoupleEmotionAnimInfo::~CoupleEmotionAnimInfo` | - |
 
 Vftable symbol(s): `??_7CoupleEmotionAnimInfo@@6B@`
 
@@ -2856,7 +2856,7 @@ Vftable symbol(s): `??_7CPCEffectDummy@@6B@`
 
 ## CPet
 
-**class** · size 0x10b0 (pin) · bases `CNpc` (source) · vftable `0x142dd98e0` (base subobject) · source `src/ms2/placeholder/cpet.h:22` · status partial
+**class** · size 0x10b0 (pin) · bases `CNpc` (source) · vftable `0x142dd98e0` (base subobject) · source `src/ms2/placeholder/cpet.h:13` · status partial
 
 RTTI `CPet` · TD `0x143a6cd20` · 2 RTTI vftables, 136 slots · flags: vtable-base-only, rtti-vftables
 
@@ -2877,8 +2877,8 @@ RTTI `CPet` · TD `0x143a6cd20` · 2 RTTI vftables, 136 slots · flags: vtable-b
 |---|---|---|---|
 | +0xf40 | `int` | `m_nPetId` |  |
 | +0xf44 | `int` | `m_nF44` | = 1 |
-| +0xf48 | `MS2Ptr<Unk_PetRow>` | `m_spRow` |  |
-| +0xf58 | `CCPetInfoPacket::`<br>`Info` | `m_info` |  |
+| +0xf48 | `MS2Ptr<CPetData>` | `m_spRow` |  |
+| +0xf58 | `CCPetInfoPacket::Info` | `m_info` |  |
 | +0x1030 | `Timer` | `m_timer1030` | (armed 1000 ms) |
 | +0x1068 | `Unk_IntervalTimer` | `m_tm1068` |  |
 | +0x1070 | `int` | `m_nKind` |  |
@@ -3061,7 +3061,7 @@ COL `0x14325ea58` · cdOffset 0
 
 Vftable symbol(s): `??_7CPet@@6BIBase@efd@@@`, `??_7CPet@@6BCallbackObject@NiActorManager@@@`
 
-*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:882`
+*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:878`
 
 ## CPetData
 
@@ -3111,7 +3111,7 @@ COL `0x143246a10` · cdOffset 0
 
 Vftable symbol(s): `??_7CPetData@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/mypc.cpp:319`
+*Other unit-local views:* `src/ms2/client/ms2/mypc.cpp:316`
 
 ## CPetDataTable
 
@@ -3203,7 +3203,7 @@ RTTI `CPetManager` · TD `0x143a73320` · 1 RTTI vftables, 1 slots · flags: ass
 | +0x18 | `CPetInventory` | `m_inv` |  |
 | +0xa0 | `Unk_PetManagerEmpty` | `m_a0` |  |
 | +0xa8 | `CCPetInfoPacket::Info` | `m_info` |  |
-| +0x180 | `std::map<unsigned`<br>`long, long>` | `m_counts` |  |
+| +0x180 | `std::map<unsigned long,`<br>`long>` | `m_counts` |  |
 | +0x190 | `int` | `m_nAuto` | (1) |
 
 | Slot | Vtable | Function | Address | Signature |
@@ -3470,7 +3470,7 @@ COL `0x1432aed50` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1416980c0` | `CPopupProfileImageMan::`<br>`~CPopupProfileImageMan` | yes |
+| 0 | `0x1416980c0` | `CPopupProfileImageMan::~CPopupProfileImageMan` | yes |
 
 Vftable symbol(s): `??_7CPopupProfileImageMan@@6B@`
 
@@ -3675,7 +3675,7 @@ COL `0x143273de8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140dc1930` | `CPvpRankDuelComponent::`<br>`~CPvpRankDuelComponent` | yes |
+| 0 | `0x140dc1930` | `CPvpRankDuelComponent::~CPvpRankDuelComponent` | yes |
 
 Vftable symbol(s): `??_7CPvpRankDuelComponent@@6B@`
 
@@ -3796,7 +3796,7 @@ Vftable symbol(s): `??_7CQuestData@@6B@`
 
 ## CQuestManagerCommon
 
-**class** · size 0x10 (pin) · vftable `0x142f573c0` · source `src/ms2/placeholder/cquestmanagercommon.h:11` · status partial
+**class** · size 0x10 (pin) · vftable `0x142f573c0` · source `src/ms2/placeholder/cquestmanagercommon.h:12` · status partial
 
 RTTI `CQuestManagerCommon` · TD `0x143a94510` · 1 RTTI vftables, 24 slots · flags: offsets-incomplete, rtti-vftables
 
@@ -3809,7 +3809,7 @@ RTTI `CQuestManagerCommon` · TD `0x143a94510` · 1 RTTI vftables, 24 slots · f
 | 0 | own | `vfunc_o10_0` | - | `virtual int vfunc_o10_0(int, int) =`<br>`0` |
 | 1 | own | `vfunc_o10_1` | - | `virtual int vfunc_o10_1(int) = 0` |
 | 2 | own | `vfunc_o10_2` | - | `virtual int vfunc_o10_2(int) = 0` |
-| 3 | own | `vfunc_o10_3` | - | `virtual Unk_PayloadPtr<CQuest>`<br>`vfunc_o10_3(int) = 0` |
+| 3 | own | `vfunc_o10_3` | - | `virtual MS2Ptr<CQuest>`<br>`vfunc_o10_3(int) = 0` |
 | 4 | own | `vfunc_o10_4` | - | `virtual unsigned short vfunc_o10_4(`<br>`) = 0` |
 | 5 | own | `vfunc_o10_5` | - | `virtual int vfunc_o10_5() = 0` |
 | 6 | own | `vfunc_o10_6` | - | `virtual int vfunc_o10_6() = 0` |
@@ -3826,7 +3826,7 @@ RTTI `CQuestManagerCommon` · TD `0x143a94510` · 1 RTTI vftables, 24 slots · f
 | 17 | own | `vfunc_o10_17` | - | `virtual int vfunc_o10_17(int) = 0` |
 | 18 | own | `vfunc_o10_18` | - | `virtual int vfunc_o10_18() = 0` |
 | 19 | own | `vfunc_o10_19` | - | `virtual int vfunc_o10_19() = 0` |
-| 20 | own | `vfunc_o10_20` | - | `virtual int vfunc_o10_20(const ATL:`<br>`:CAtlArray<unsigned>&) = 0` |
+| 20 | own | `vfunc_o10_20` | - | `virtual int vfunc_o10_20(const`<br>`ATL::CAtlArray<unsigned>&) = 0` |
 | 21 | own | `vfunc_o10_21` | - | `virtual int vfunc_o10_21(int, int,`<br>`int)` |
 | 22 | own | `vfunc_o10_22` | - | `virtual __int64 vfunc_o10_22() = 0` |
 | 23 | own | `vfunc_o10_23` | - | `virtual unsigned vfunc_o10_23(`<br>`const Unk_QuestCondition&)` |
@@ -4231,7 +4231,7 @@ COL `0x1432499e8` · cdOffset 0
 
 Vftable symbol(s): `??_7CScriptContent@@6B@`
 
-*Other unit-local views:* `src/ms2/commonfiles/scriptcontent.h:18`, `src/ms2/unnamed/unit_14108e1e0_npcactorandvibrate.cpp:252`
+*Other unit-local views:* `src/ms2/commonfiles/scriptcontent.h:18`, `src/ms2/unnamed/unit_14108e1e0_npcactorandvibrate.cpp:246`
 
 ## CScriptTable
 
@@ -4534,7 +4534,7 @@ COL `0x14324af48` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1407d9d00` | `CShutdownEventDropBox::`<br>`~CShutdownEventDropBox` | - |
+| 0 | `0x1407d9d00` | `CShutdownEventDropBox::~CShutdownEventDropBox` | - |
 
 Vftable symbol(s): `??_7CShutdownEventDropBox@@6B@`
 
@@ -4900,7 +4900,7 @@ RTTI `CSoapClient` · TD `0x143a954e0` · 1 RTTI vftables, 1 slots · flags: ass
 |---|---|---|---|
 | +0x08 | `ATL::CAtlArray<HANDLE>` | `m_handles` | (0x20): dtor 0x140658770 =<br>CAtlArray<void*><br>(logstring.cpp's) |
 | +0x28 | `CLockCriticalSection` | `m_lock` | (0x30) |
-| +0x58 | `ATL::CAtlList<`<br>`UploadPtr>` | `m_queue` | (0x30): block size 10<br>(0x141772580) |
+| +0x58 | `ATL::CAtlList<UploadPtr>` | `m_queue` | (0x30): block size 10<br>(0x141772580) |
 | +0x88 | `CString` | `m_strError` | last "[E] soap" message<br>(0x14176fe30) |
 | +0x90 | `CString` | `m_strPath` | service path, set with the<br>mode (0x14176fcf0) |
 | +0x98 | `int` | `m_nMode` | 1 = plain, 2 = soap<br>(0x14176fcf0) |
@@ -5306,7 +5306,7 @@ RTTI `Cube` · TD `0x143a67198` · 1 RTTI vftables, 1 slots · flags: offsets-in
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | - | `unsigned __int64` | `field18` |  |
-| +0x20 | `efd::SmartPointer<egf:`<br>`:Entity>` | `entity` |  |
+| +0x20 | `efd::SmartPointer<egf::`<br>`Entity>` | `entity` |  |
 | +0x28 | `Unk_PayloadPtr<`<br>`CubeItemInfo>` | `item` |  |
 | +0x38 | `#ifdef`<br>`MS2_CUBE_POSITION_POINT`<br>`Unk_CubePoint` | `position` | Cube::Cube (ugcmapoptions):<br>the exe zeroes it with the<br>Unk_CubePoint ctor |
 | +0x38 | `#else Unk_Int3` | `position` | trivial elsewhere: the<br>by-value position args in<br>other units don't slice |
@@ -5367,7 +5367,7 @@ COL `0x1432505b0` · cdOffset 0
 
 Vftable symbol(s): `??_7CubeItemInfo@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/ugcmanager_4.cpp:203`
+*Other unit-local views:* `src/ms2/client/ms2/ugcmanager_4.cpp:202`
 
 ## CUgcDownloadDown
 

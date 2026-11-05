@@ -19,7 +19,7 @@
 - KMS2 value: 0x3f
 - GMS2 value: 0x40
 - Opcode status: confirmed
-- Handler: `UIItemMergeOptionDialog::RequestPreview` (src/ms2/client/ms2/uiitemmergeoptiondialog.cpp:981; VA 0x1419d21e0)
+- Handler: `UIItemMergeOptionDialog::RequestPreview` (src/ms2/client/ms2/uiitemmergeoptiondialog.cpp:980; VA 0x1419d21e0)
 - Layout status: partial
 - Ordered fields: WriteUInt8 2, WriteInt64 m_nItemUid, WriteInt64 m_nMaterialUid
 - Opaque/helper calls: FUN_140710590
@@ -32,7 +32,7 @@
 - KMS2 value: 0x5a
 - GMS2 value: 0x5b
 - Opcode status: confirmed
-- Handler: `CItemBreakManager::SendItemDismantleMode1` (src/ms2/commonfiles/itembreakmanager.cpp:520; VA 0x140533210)
+- Handler: `CItemBreakManager::SendItemDismantleMode1` (src/ms2/commonfiles/itembreakmanager.cpp:444; VA 0x140533210)
 - Layout status: partial
 - Ordered fields: Encode1 1, Encode4 arg, Encode4 count
 - Opaque/helper calls: FUN_14020ae50, FUN_140710590
@@ -58,7 +58,7 @@
 - KMS2 value: 0x8b
 - GMS2 value: 0x8c
 - Opcode status: confirmed
-- Handler: `UIItemSocketScrollDialog::SendItemSocketScroll` (src/ms2/client/ms2/uiitemsocketscrolldialog.cpp:520; VA 0x140f670e0)
+- Handler: `UIItemSocketScrollDialog::SendItemSocketScroll` (src/ms2/client/ms2/uiitemsocketscrolldialog.cpp:519; VA 0x140f670e0)
 - Layout status: partial
 - Ordered fields: WriteUInt8 1
 - Opaque/helper calls: FUN_14062a040, FUN_140710590
@@ -71,7 +71,7 @@
 - KMS2 value: 0x8c
 - GMS2 value: 0x8d
 - Opcode status: confirmed
-- Handler: `UIItemRePackingScrollDialog::vfunc_28` (src/ms2/client/ms2/uiitemrepackingscrolldialog.cpp:259; VA 0x140f61b60)
+- Handler: `UIItemRePackingScrollDialog::vfunc_28` (src/ms2/client/ms2/uiitemrepackingscrolldialog.cpp:258; VA 0x140f61b60)
 - Layout status: partial
 - Ordered fields: WriteUInt8 1, WriteInt64 m_nOwner, WriteInt64 nTarget
 - Opaque/helper calls: FUN_140527840, FUN_140710590, FUN_140718370, FUN_140a5d680, FUN_140a5f180, FUN_140f62710, UIDialog::vfunc_28
@@ -84,7 +84,7 @@
 - KMS2 value: 0x9a
 - GMS2 value: 0x9b
 - Opcode status: by-model
-- Handler: `UIItemCreateDialog::FUN_1419b54a0` (src/ms2/client/ms2/uiitemcreatedialog.cpp:501; VA 0x1419b54a0)
+- Handler: `UIItemCreateDialog::FUN_1419b54a0` (src/ms2/client/ms2/uiitemcreatedialog.cpp:496; VA 0x1419b54a0)
 - Layout status: partial
 - Ordered fields: —
 - Opaque/helper calls: FUN_14053f870, FUN_140710590
@@ -123,7 +123,7 @@
 - KMS2 value: 0xa0
 - GMS2 value: 0xa1
 - Opcode status: confirmed
-- Handler: `UIItemExtractionScrollDialog::SendItemExtractionScroll` (src/ms2/client/ms2/uiitemextractionscrolldialog.cpp:285; VA 0x140e4a4b0)
+- Handler: `UIItemExtractionScrollDialog::SendItemExtractionScroll` (src/ms2/client/ms2/uiitemextractionscrolldialog.cpp:278; VA 0x140e4a4b0)
 - Layout status: partial
 - Ordered fields: WriteInt64 m_nScrollUid, WriteInt64 m_nTargetUid
 - Opaque/helper calls: FUN_140710590

@@ -6,7 +6,7 @@
 - KMS2 value: 0x3c
 - GMS2 value: 0x3d
 - Opcode status: confirmed
-- Handler: `LiftCubeAction::vfunc_2` (src/ms2/client/ms2/actionkeyobject.cpp:1309; VA 0x140957550)
+- Handler: `LiftCubeAction::vfunc_2` (src/ms2/client/ms2/actionkeyobject.cpp:1298; VA 0x140957550)
 - Layout status: partial
 - Ordered fields: Encode1 1
 - Opaque/helper calls: COutPacket::WriteString, FUN_140710590, FUN_141447d50, FUN_141523c00, FUN_1416764a0, WorldService::GetInstance

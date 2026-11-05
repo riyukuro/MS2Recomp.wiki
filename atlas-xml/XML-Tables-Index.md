@@ -8,7 +8,7 @@ Attribute rows are per reader call, so a schema shared by several variants of on
 
 | Tables | Attributes | Fully typed | Partial | Enums with values |
 |---:|---:|---:|---:|---:|
-369 | 6008 | 5911 | 97 | 27
+369 | 6028 | 5931 | 97 | 27
 
 ## Tables
 
@@ -23,8 +23,8 @@ The source unit and reader addresses of each table are on its page.
 | [unit\_actioncameradata](XML-unit_actioncameradata) | `(path passed in)`<br>`readers: Load` | 1 |
 | [unit\_actioncontainer](XML-unit_actioncontainer) | `(path passed in)`<br>`readers: LoadXml, Create` | 2 |
 | [unit\_afterimageeffectparam](XML-unit_afterimageeffectparam) | `(path passed in)`<br>`readers: vfunc_1` | 6 |
-| [unit\_beameffectparam](XML-unit_beameffectparam) | `(path passed in)`<br>`readers: vfunc_1` | 3 |
-| [unit\_cameramoveeffectparam](XML-unit_cameramoveeffectparam) | `(path passed in)`<br>`readers: vfunc_1` | 5 |
+| [unit\_beameffectparam](XML-unit_beameffectparam) | `(path passed in)`<br>`readers: vfunc_1` | 4 |
+| [unit\_cameramoveeffectparam](XML-unit_cameramoveeffectparam) | `(path passed in)`<br>`readers: vfunc_1` | 7 |
 | [unit\_<br>chaoslighttransitiondata](XML-unit_chaoslighttransitiondata) | `(path passed in)`<br>`readers: vfunc_1` | 10 |
 | [unit\_decoeditservice](XML-unit_decoeditservice) | `(path passed in)`<br>`readers: LoadXml` | 2 |
 | [unit\_effectdummy](XML-unit_effectdummy) | `(path passed in)`<br>`readers: Parse` | 7 |
@@ -35,11 +35,11 @@ The source unit and reader addresses of each table are on its page.
 | [unit\_gameobjecteffectnifctx](XML-unit_gameobjecteffectnifctx) | `(path passed in)`<br>`readers: LoadXml` | 5 |
 | [unit\_gaussianblureffectparam](XML-unit_gaussianblureffectparam) | `(path passed in)`<br>`readers: vfunc_1` | 2 |
 | [unit\_groundeffectdata](XML-unit_groundeffectdata) | `(path passed in)`<br>`readers: Load` | 1 |
-| [unit\_guideaction](XML-unit_guideaction) | `(path passed in)`<br>`readers: vfunc_2,`<br>`ReadValueList` | 38 |
+| [unit\_guideaction](XML-unit_guideaction) | `(path passed in)`<br>`readers: vfunc_2,`<br>`ReadValueList` | 41 |
 | [unit\_guideentity\_9](XML-unit_guideentity_9) | `(path passed in)`<br>`readers: vfunc_2, Load` | 8 |
 | [unit\_instrumentmanager](XML-unit_instrumentmanager) | `(path passed in)`<br>`readers: ?` | 1 (1 partial) |
 | [unit\_interactobject](XML-unit_interactobject) | `(path passed in)`<br>`readers: FUN_141400800` | 4 |
-| [unit\_lighteffectparam](XML-unit_lighteffectparam) | `(path passed in)`<br>`readers: vfunc_1` | 12 (2 partial) |
+| [unit\_lighteffectparam](XML-unit_lighteffectparam) | `(path passed in)`<br>`readers: vfunc_1` | 13 (2 partial) |
 | [unit\_lightningeffectparam](XML-unit_lightningeffectparam) | `(path passed in)`<br>`readers: vfunc_1` | 8 |
 | [unit\_monochromeeffectparam](XML-unit_monochromeeffectparam) | `(path passed in)`<br>`readers: vfunc_1` | 2 |
 | [unit\_nifeffectparam](XML-unit_nifeffectparam) | `(path passed in)`<br>`readers: vfunc_1` | 28 (4 partial) |
@@ -80,7 +80,7 @@ The source unit and reader addresses of each table are on its page.
 | [unit\_characterdecaldata](XML-unit_characterdecaldata) | `(path passed in)`<br>`readers: FUN_1401e4090` | 1 |
 | [unit\_commonstruct\_wa](XML-unit_commonstruct_wa) | `(path passed in)`<br>`readers: vfunc_2` | 3 |
 | [unit\_conditionutil](XML-unit_conditionutil) | `(path passed in)`<br>`readers: Load` | 6 |
-| [unit\_dungeonmatch](XML-unit_dungeonmatch) | `(path passed in)`<br>`readers: Load` | 6 |
+| [unit\_dungeonmatch](XML-unit_dungeonmatch) | `(path passed in)`<br>`readers: Load` | 8 |
 | [unit\_dungeonmissiondata](XML-unit_dungeonmissiondata) | `(path passed in)`<br>`readers: Load, Create` | 19 |
 | [unit\_dungeonrewardcoupon](XML-unit_dungeonrewardcoupon) | `(path passed in)`<br>`readers: Load, ReadValueList` | 5 |
 | [unit\_<br>dungeonroomshutdowncontext](XML-unit_dungeonroomshutdowncontext) | `(path passed in)`<br>`readers: FUN_140343eb0` | 1 |
@@ -94,7 +94,7 @@ The source unit and reader addresses of each table are on its page.
 | [unit\_itemoptiondata\_2](XML-unit_itemoptiondata_2) | `(path passed in)`<br>`readers: FUN_1405d2590,`<br>`Load` | 9 |
 | [unit\_mailtextutil](XML-unit_mailtextutil) | `(path passed in)`<br>`readers: Load` | 4 |
 | [unit\_meratmarketbasketinfo](XML-unit_meratmarketbasketinfo) | `(path passed in)`<br>`readers: LoadXml,`<br>`LoadUgcXml, FUN_1406a4b50` | 15 |
-| [unit\_npcdata](XML-unit_npcdata) | `(path passed in)`<br>`readers: Load, LoadXml` | 106 |
+| [unit\_npcdata](XML-unit_npcdata) | `(path passed in)`<br>`readers: Load, LoadXml` | 111 |
 | [unit\_npcshopdata](XML-unit_npcshopdata) | `(path passed in)`<br>`readers: Read, ?,`<br>`FUN_1406e4fa0` | 12 (4 partial) |
 | [unit\_reactordata](XML-unit_reactordata) | `(path passed in)`<br>`readers: FUN_14076a1e0` | 1 |
 | [unit\_scriptcontent](XML-unit_scriptcontent) | `(path passed in)`<br>`readers: vfunc_2, LoadXml` | 21 |
@@ -112,7 +112,7 @@ The source unit and reader addresses of each table are on its page.
 | [unit\_nigfxlocalizemanager](XML-unit_nigfxlocalizemanager) | `(path passed in)`<br>`readers: ParseStringXml` | 2 |
 | [unit\_uialignwidget](XML-unit_uialignwidget) | `(path passed in)`<br>`readers: FUN_1422e6960` | 4 |
 | [unit\_worldmapmanager](XML-unit_worldmapmanager) | `(path passed in)`<br>`readers: LoadWorldMapFiles` | 12 |
-| [unit\_unit\_140266860\_<br>sharedptredrecords](XML-unit_unit_140266860_sharedptredrecords) | `(path passed in)`<br>`readers: FUN_140266aa0` | 1 |
+| [unit\_unit\_140266860\_<br>sharedptredrecords](XML-unit_unit_140266860_sharedptredrecords) | `(path passed in)`<br>`readers: FUN_140266aa0` | 3 |
 | [unit\_unit\_140269c30\_<br>shopmailpricevalue](XML-unit_unit_140269c30_shopmailpricevalue) | `(path passed in)`<br>`readers: LoadXml` | 2 |
 | [unit\_unit\_14072bdc0\_<br>instrumenttable](XML-unit_unit_14072bdc0_instrumenttable) | `(path passed in)`<br>`readers: ?` | 19 |
 | [unit\_unit\_1408001f0\_<br>skillrangeandtarget](XML-unit_unit_1408001f0_skillrangeandtarget) | `(path passed in)`<br>`readers: Load, LoadElement` | 21 |
@@ -190,10 +190,10 @@ The source unit and reader addresses of each table are on its page.
 | [ItemData](XML-ItemData) | `ItemData.xml`<br>`Load` | 38 |
 | [ItemEnchantTransform](XML-ItemEnchantTransform) | `ItemEnchantTransform.xml`<br>`LoadItemEnchantTransform` | 13 |
 | [ItemExchangeScrollTable](XML-ItemExchangeScrollTable) | `ItemExchangeScrollTable.xml`<br>`Load` | 12 |
-| [ItemGemProperty\_charEffect](XML-ItemGemProperty_charEffect) | `ItemGemProperty_charEffect.xml`<br>`Load` | 12 |
-| [ItemGemProperty\_effect](XML-ItemGemProperty_effect) | `ItemGemProperty_effect.xml`<br>`Load` | 12 |
-| [ItemGemProperty\_swim](XML-ItemGemProperty_swim) | `ItemGemProperty_swim.xml`<br>`Load` | 12 |
-| [ItemGemProperty\_tomb](XML-ItemGemProperty_tomb) | `ItemGemProperty_tomb.xml`<br>`Load` | 12 |
+| [ItemGemProperty\_charEffect](XML-ItemGemProperty_charEffect) | `ItemGemProperty_charEffect.xml`<br>`Load` | 13 |
+| [ItemGemProperty\_effect](XML-ItemGemProperty_effect) | `ItemGemProperty_effect.xml`<br>`Load` | 13 |
+| [ItemGemProperty\_swim](XML-ItemGemProperty_swim) | `ItemGemProperty_swim.xml`<br>`Load` | 13 |
+| [ItemGemProperty\_tomb](XML-ItemGemProperty_tomb) | `ItemGemProperty_tomb.xml`<br>`Load` | 13 |
 | [ItemOptionConstant](XML-ItemOptionConstant) | `ItemOptionConstant.xml`<br>`LoadItemOptionConstant` | 9 |
 | [MaidExp](XML-MaidExp) | `MaidExp.xml`<br>`Load` | 29 |
 | [MaidGradeInfo](XML-MaidGradeInfo) | `MaidGradeInfo.xml`<br>`Load` | 28 |

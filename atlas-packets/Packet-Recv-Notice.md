@@ -6,7 +6,7 @@
 - KMS2 value: 0x71
 - GMS2 value: 0x73
 - Opcode status: by-model
-- Handler: `CSceneStateGame::FUN_141728c20` (src/ms2/client/ms2/scenestategame.cpp:9222; VA 0x141728c20)
+- Handler: `CSceneStateGame::FUN_141728c20` (src/ms2/client/ms2/scenestategame.cpp:9214; VA 0x141728c20)
 - Layout status: partial
 - Ordered fields: ReadInt32  [branch/loop context]
 - Opaque/helper calls: FUN_140714f90, FUN_14083d340, FUN_140a87690, FUN_140d73aa0, FUN_140d86260, FUN_1412751b0, FUN_1412751f0, FUN_1412753b0, FUN_141275400, FUN_141276180, FUN_1417e25a0, Unk_AdditionalLog

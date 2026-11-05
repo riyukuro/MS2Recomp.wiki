@@ -8,7 +8,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 | Source unit | `src/ms2/commonfiles/itemgempropertytable.cpp` |
 | Loader | `Load` (0x1405abe50) in `src/ms2/commonfiles/`<br>`itemgempropertytable.cpp` |
 | Category | common |
-| Attributes | 12 (0 partial) |
+| Attributes | 13 (0 partial) |
 
 ## Element nesting
 
@@ -21,6 +21,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
 | `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710`<br>0x14028f710 | 1048 |
+| `rotation` | `efd::`<br>`Point3` | `m_ptRotation` |  |  | `vfunc_1`<br>0x1405ac760 | 177 |
 | `kf` | `CString` | `m_strKf` |  |  | `vfunc_1`<br>0x1405ac860 | 186 |
 | `idleEffect` | `CString` | `m_strIdleEffect` |  |  | `vfunc_1`<br>0x1405ac860 | 187 |
 | `runEffect` | `CString` | `m_strRunEffect` |  |  | `vfunc_1`<br>0x1405ac860 | 188 |

@@ -1,6 +1,6 @@
 # Shared game data (src/ms2/commonfiles)
 
-[Class Atlas](Class-Atlas) · 1293 classes/structs · 947 with a size · 677 with a vftable · 758 RTTI vftables · 2617 RTTI slots.
+[Class Atlas](Class-Atlas) · 1290 classes/structs · 947 with a size · 677 with a vftable · 758 RTTI vftables · 2617 RTTI slots.
 
 Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but not a recovered source class; **(scan)** size comes from the RTTI dump, not an `MS2_CHECK_SIZE` pin. Class names link to the detail pages.
 
@@ -8,7 +8,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 
 | Class | Size | Base(s) | Data |
 |---|---:|---|---|
-| [_CTaxiPathInfo](Class-Atlas---commonfiles-%280-9-C%29#_ctaxipathinfo) | 0x38 (pin) | CPtred | source |
+| [\_CTaxiPathInfo](Class-Atlas---commonfiles-%280-9-C%29#_ctaxipathinfo) | 0x38 (pin) | CPtred | source |
 | [AdBannerData](Class-Atlas---commonfiles-%280-9-C%29#adbannerdata) | 0x60 (pin) | CPtred | source |
 | [AdditionalActionAdditional](Class-Atlas---commonfiles-%280-9-C%29#additionalactionadditional) | 0x150 (pin) | CPtred | source |
 | [AdditionalActionSkill](Class-Atlas---commonfiles-%280-9-C%29#additionalactionskill) | 0x48 (pin) | CPtred | source |
@@ -593,7 +593,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [ItemBoxEventContext](Class-Atlas---commonfiles-%28G-T%29#itemboxeventcontext) | 0x40 (pin) | CPtred | source |
 | [ItemBreakCommon::BreakItem](Class-Atlas---commonfiles-%28G-T%29#itembreakcommonbreakitem) | 0x28 (pin) | CPtred | source |
 | [ItemBreakCommon::BreakPreview](Class-Atlas---commonfiles-%28G-T%29#itembreakcommonbreakpreview) | 0x20 (pin) | CPtred | source |
-| [ItemBreakCommon::Unk_<br>PreviewAmount](Class-Atlas---commonfiles-%28G-T%29#itembreakcommonunk_previewamount) | - | - | source |
+| [ItemBreakCommon::Unk\_<br>PreviewAmount](Class-Atlas---commonfiles-%28G-T%29#itembreakcommonunk_previewamount) | - | - | source |
 | [ItemColorEx](Class-Atlas---commonfiles-%28G-T%29#itemcolorex) | 0x48 (pin) | CPtred | source |
 | [ItemDropContext](Class-Atlas---commonfiles-%28G-T%29#itemdropcontext) | 0x38 (pin) | - | source |
 | [ItemDropCount](Class-Atlas---commonfiles-%28G-T%29#itemdropcount) | 0x8 (pin) | - | source |
@@ -771,9 +771,9 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [TiXmlText](Class-Atlas---commonfiles-%28T-W%29#tixmltext) | 0x58 (scan) | TiXmlNode | source |
 | [TiXmlUnknown](Class-Atlas---commonfiles-%28T-W%29#tixmlunknown) | 0x50 (scan) | TiXmlNode | source |
 | [TPtr](Class-Atlas---commonfiles-%28T-W%29#tptr) | 0x10 (comment) | - | source |
-| [TreeWatering_EmotionDay](Class-Atlas---commonfiles-%28T-W%29#treewatering_emotionday) | 0x38 (pin) | CPtred | source |
-| [TreeWatering_TreeResource](Class-Atlas---commonfiles-%28T-W%29#treewatering_treeresource) | 0x28 (pin) | CPtred | source |
-| [TreeWatering_TreeStep](Class-Atlas---commonfiles-%28T-W%29#treewatering_treestep) | 0x40 (pin) | CPtred | source |
+| [TreeWatering\_EmotionDay](Class-Atlas---commonfiles-%28T-W%29#treewatering_emotionday) | 0x38 (pin) | CPtred | source |
+| [TreeWatering\_TreeResource](Class-Atlas---commonfiles-%28T-W%29#treewatering_treeresource) | 0x28 (pin) | CPtred | source |
+| [TreeWatering\_TreeStep](Class-Atlas---commonfiles-%28T-W%29#treewatering_treestep) | 0x40 (pin) | CPtred | source |
 | [TreeWateringContext](Class-Atlas---commonfiles-%28T-W%29#treewateringcontext) | 0x120 (pin) | CPtred | source |
 | [TShopPaymentAttr](Class-Atlas---commonfiles-%28T-W%29#tshoppaymentattr) | 0x38 (pin) | CPtred | source |
 | [TSocketGemStoneBind](Class-Atlas---commonfiles-%28T-W%29#tsocketgemstonebind) | 0x28 (pin) | CPtred | source |
@@ -789,514 +789,511 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [UGCMapEnterBlockInfo](Class-Atlas---commonfiles-%28T-W%29#ugcmapenterblockinfo) | 0x28 (pin) | CPtred | source |
 | [UGCMapOptions](Class-Atlas---commonfiles-%28T-W%29#ugcmapoptions) | 0x80 (pin) | CPtred | source |
 | [UGCMapPackageInfo](Class-Atlas---commonfiles-%28T-W%29#ugcmappackageinfo) | 0x38 (pin) | CPtred | source |
-| [Unk_140166410](Class-Atlas---commonfiles-%28T-W%29#unk_140166410) | - | CFeatureManager | source |
-| [Unk_140166430](Class-Atlas---commonfiles-%28T-W%29#unk_140166430) | - | CItemOptionTable | source |
-| [Unk_1401a9d70](Class-Atlas---commonfiles-%28T-W%29#unk_1401a9d70) | - | CStringTable | source |
-| [Unk_140203550](Class-Atlas---commonfiles-%28T-W%29#unk_140203550) | - | - | source |
-| [Unk_140277000](Class-Atlas---commonfiles-%28T-W%29#unk_140277000) | - | - | source |
-| [Unk_140277690](Class-Atlas---commonfiles-%28T-W%29#unk_140277690) | 0x18 (pin) | - | source |
-| [Unk_1402c41d0](Class-Atlas---commonfiles-%28T-W%29#unk_1402c41d0) | - | - | source |
-| [Unk_1402c4220](Class-Atlas---commonfiles-%28T-W%29#unk_1402c4220) | - | - | source |
-| [Unk_1402c4270](Class-Atlas---commonfiles-%28T-W%29#unk_1402c4270) | - | - | source |
-| [Unk_1402c42c0](Class-Atlas---commonfiles-%28T-W%29#unk_1402c42c0) | - | - | source |
-| [Unk_1402c4310](Class-Atlas---commonfiles-%28T-W%29#unk_1402c4310) | - | - | source |
-| [Unk_1402c4360](Class-Atlas---commonfiles-%28T-W%29#unk_1402c4360) | - | - | source |
-| [Unk_1402c43a0](Class-Atlas---commonfiles-%28T-W%29#unk_1402c43a0) | - | - | source |
-| [Unk_1402c43f0](Class-Atlas---commonfiles-%28T-W%29#unk_1402c43f0) | - | - | source |
-| [Unk_1402c4450](Class-Atlas---commonfiles-%28T-W%29#unk_1402c4450) | - | - | source |
-| [Unk_1402c44b0](Class-Atlas---commonfiles-%28T-W%29#unk_1402c44b0) | - | - | source |
-| [Unk_1402c4510](Class-Atlas---commonfiles-%28T-W%29#unk_1402c4510) | - | - | source |
-| [Unk_1402c4570](Class-Atlas---commonfiles-%28T-W%29#unk_1402c4570) | - | - | source |
-| [Unk_1402c45d0](Class-Atlas---commonfiles-%28T-W%29#unk_1402c45d0) | - | - | source |
-| [Unk_1402c4630](Class-Atlas---commonfiles-%28T-W%29#unk_1402c4630) | - | - | source |
-| [Unk_1402c4690](Class-Atlas---commonfiles-%28T-W%29#unk_1402c4690) | - | - | source |
-| [Unk_1402c46f0](Class-Atlas---commonfiles-%28T-W%29#unk_1402c46f0) | - | - | source |
-| [Unk_1403ed190](Class-Atlas---commonfiles-%28T-W%29#unk_1403ed190) | - | CGameEventValueExchangeScrollSale | source |
-| [Unk_1405e74c0](Class-Atlas---commonfiles-%28T-W%29#unk_1405e74c0) | - | CPtred | source |
-| [Unk_1406583d0](Class-Atlas---commonfiles-%28T-W%29#unk_1406583d0) | - | - | source |
-| [Unk_1406aeee0](Class-Atlas---commonfiles-%28T-W%29#unk_1406aeee0) | - | Unk_LaunchOptions | source |
-| [Unk_140801790](Class-Atlas---commonfiles-%28T-W%29#unk_140801790) | 0x80 (pin) | - | source |
-| [Unk_A28](Class-Atlas---commonfiles-%28T-W%29#unk_a28) | - | - | source |
-| [Unk_AbIn](Class-Atlas---commonfiles-%28T-W%29#unk_abin) | - | - | source |
-| [Unk_AbOut](Class-Atlas---commonfiles-%28T-W%29#unk_about) | - | - | source |
-| [Unk_AchieveReward](Class-Atlas---commonfiles-%28T-W%29#unk_achievereward) | 0x60 (pin) | - | source |
-| [Unk_AdbArray](Class-Atlas---commonfiles-%28T-W%29#unk_adbarray) | - | ATL::CAtlArray<Unk_AdbPtr> | source |
-| [Unk_AdbPtr](Class-Atlas---commonfiles-%28T-W%29#unk_adbptr) | 0x10 (pin) | - | source |
-| [Unk_AdditionalFlags](Class-Atlas---commonfiles-%28T-W%29#unk_additionalflags) | - | StanceTable | source |
-| [Unk_AdditionalOwner](Class-Atlas---commonfiles-%28T-W%29#unk_additionalowner) | 0xc (pin) | - | source |
-| [Unk_AdditionalState](Class-Atlas---commonfiles-%28T-W%29#unk_additionalstate) | 0x18 (pin) | - | source |
-| [Unk_AdditionalValue](Class-Atlas---commonfiles-%28T-W%29#unk_additionalvalue) | 0x8 (pin) | - | source |
-| [Unk_ALValue](Class-Atlas---commonfiles-%28T-W%29#unk_alvalue) | 0x30 (comment) | - | source |
-| [Unk_Arr](Class-Atlas---commonfiles-%28T-W%29#unk_arr) | - | - | source |
-| [Unk_Arr24](Class-Atlas---commonfiles-%28T-W%29#unk_arr24) | - | - | source |
-| [Unk_AsOut](Class-Atlas---commonfiles-%28T-W%29#unk_asout) | - | CPtred | source |
-| [Unk_At10](Class-Atlas---commonfiles-%28T-W%29#unk_at10) | - | - | source |
-| [Unk_At8](Class-Atlas---commonfiles-%28T-W%29#unk_at8) | - | - | source |
-| [Unk_AttendGiftDataGroup](Class-Atlas---commonfiles-%28T-W%29#unk_attendgiftdatagroup) | - | - | source |
-| [Unk_AttendPtr](Class-Atlas---commonfiles-%28T-W%29#unk_attendptr) | 0x10 (comment) | - | source |
-| [Unk_BackoutA](Class-Atlas---commonfiles-%28T-W%29#unk_backouta) | - | - | source |
-| [Unk_BackoutB](Class-Atlas---commonfiles-%28T-W%29#unk_backoutb) | - | - | source |
-| [Unk_BackoutC](Class-Atlas---commonfiles-%28T-W%29#unk_backoutc) | - | - | source |
-| [Unk_BackoutD](Class-Atlas---commonfiles-%28T-W%29#unk_backoutd) | - | - | source |
-| [Unk_BackoutE](Class-Atlas---commonfiles-%28T-W%29#unk_backoute) | - | - | source |
-| [Unk_BackUpItem](Class-Atlas---commonfiles-%28T-W%29#unk_backupitem) | - | CPtred | source |
-| [Unk_BanChange](Class-Atlas---commonfiles-%28T-W%29#unk_banchange) | 0x38 (pin) | - | source |
-| [Unk_BanConfig](Class-Atlas---commonfiles-%28T-W%29#unk_banconfig) | - | - | source |
-| [Unk_BanConstTable](Class-Atlas---commonfiles-%28T-W%29#unk_banconsttable) | - | - | source |
-| [Unk_BannerCfg](Class-Atlas---commonfiles-%28T-W%29#unk_bannercfg) | - | - | source |
-| [Unk_BannerSN](Class-Atlas---commonfiles-%28T-W%29#unk_bannersn) | 0x10 (pin) | - | source |
-| [Unk_BannerSN2](Class-Atlas---commonfiles-%28T-W%29#unk_bannersn2) | 0x10 (pin) | - | source |
-| [Unk_BanPtr](Class-Atlas---commonfiles-%28T-W%29#unk_banptr) | - | - | source |
-| [Unk_BanReader](Class-Atlas---commonfiles-%28T-W%29#unk_banreader) | - | - | source |
-| [Unk_BanWriter](Class-Atlas---commonfiles-%28T-W%29#unk_banwriter) | - | - | source |
-| [Unk_BasketNode](Class-Atlas---commonfiles-%28T-W%29#unk_basketnode) | - | CPtred | source |
-| [Unk_BeautyGroupRef](Class-Atlas---commonfiles-%28T-W%29#unk_beautygroupref) | - | - | source |
-| [Unk_BindHost](Class-Atlas---commonfiles-%28T-W%29#unk_bindhost) | - | - | source |
-| [Unk_BindHostPtr](Class-Atlas---commonfiles-%28T-W%29#unk_bindhostptr) | - | - | source |
-| [Unk_BingoNewTag](Class-Atlas---commonfiles-%28T-W%29#unk_bingonewtag) | - | - | source |
-| [Unk_BlockPtr](Class-Atlas---commonfiles-%28T-W%29#unk_blockptr) | - | - | source |
-| [Unk_BlockRecord](Class-Atlas---commonfiles-%28T-W%29#unk_blockrecord) | - | CPtred | source |
-| [Unk_BmBoxPtr](Class-Atlas---commonfiles-%28T-W%29#unk_bmboxptr) | 0x18 (comment) | - | source |
-| [Unk_BmItemData](Class-Atlas---commonfiles-%28T-W%29#unk_bmitemdata) | - | CPtred | source |
-| [Unk_BmNewTag](Class-Atlas---commonfiles-%28T-W%29#unk_bmnewtag) | - | - | source |
-| [Unk_BmPriceMgr](Class-Atlas---commonfiles-%28T-W%29#unk_bmpricemgr) | - | CLua | source |
-| [Unk_BmPtr](Class-Atlas---commonfiles-%28T-W%29#unk_bmptr) | 0x10 (comment) | - | source |
-| [Unk_BreakEnhance](Class-Atlas---commonfiles-%28T-W%29#unk_breakenhance) | - | CItemSocket | source |
-| [Unk_BreakFlags](Class-Atlas---commonfiles-%28T-W%29#unk_breakflags) | - | - | source |
-| [Unk_BreakIngredient](Class-Atlas---commonfiles-%28T-W%29#unk_breakingredient) | - | - | source |
-| [Unk_BreakIngredients](Class-Atlas---commonfiles-%28T-W%29#unk_breakingredients) | - | - | source |
-| [Unk_BreakInput](Class-Atlas---commonfiles-%28T-W%29#unk_breakinput) | - | - | source |
-| [Unk_BreakOutput](Class-Atlas---commonfiles-%28T-W%29#unk_breakoutput) | - | - | source |
-| [Unk_BreakPacket](Class-Atlas---commonfiles-%28T-W%29#unk_breakpacket) | - | - | source |
-| [Unk_BreakPtr](Class-Atlas---commonfiles-%28T-W%29#unk_breakptr) | - | - | source |
-| [Unk_BreakRecipe](Class-Atlas---commonfiles-%28T-W%29#unk_breakrecipe) | - | CLua | source |
-| [Unk_BreakTemplate](Class-Atlas---commonfiles-%28T-W%29#unk_breaktemplate) | - | - | source |
-| [Unk_BstrBlock](Class-Atlas---commonfiles-%28T-W%29#unk_bstrblock) | 0x18 (comment) | - | source |
-| [Unk_BstrHolder](Class-Atlas---commonfiles-%28T-W%29#unk_bstrholder) | - | - | source |
-| [Unk_BstrHolderRef](Class-Atlas---commonfiles-%28T-W%29#unk_bstrholderref) | - | - | source |
-| [Unk_BuddyInputBase](Class-Atlas---commonfiles-%28T-W%29#unk_buddyinputbase) | - | - | source |
-| [Unk_BuddyReadStream](Class-Atlas---commonfiles-%28T-W%29#unk_buddyreadstream) | - | CInputStream | source |
-| [Unk_BuffPtrView](Class-Atlas---commonfiles-%28T-W%29#unk_buffptrview) | - | - | source |
-| [Unk_CacheDataArray](Class-Atlas---commonfiles-%28T-W%29#unk_cachedataarray) | - | - | source |
-| [Unk_CacheListener](Class-Atlas---commonfiles-%28T-W%29#unk_cachelistener) | - | - | source |
-| [Unk_CacheListenerPtr](Class-Atlas---commonfiles-%28T-W%29#unk_cachelistenerptr) | 0x8 (pin) | - | source |
-| [Unk_CashAttendEntry](Class-Atlas---commonfiles-%28T-W%29#unk_cashattendentry) | - | CPtred | source |
-| [Unk_CashEnumTable](Class-Atlas---commonfiles-%28T-W%29#unk_cashenumtable) | - | - | source |
-| [Unk_CashReader](Class-Atlas---commonfiles-%28T-W%29#unk_cashreader) | - | CIOBuffer, CInputStream | source |
-| [Unk_CaSlot](Class-Atlas---commonfiles-%28T-W%29#unk_caslot) | - | - | source |
-| [Unk_CaState](Class-Atlas---commonfiles-%28T-W%29#unk_castate) | - | - | source |
-| [Unk_CaSwitches](Class-Atlas---commonfiles-%28T-W%29#unk_caswitches) | - | CFeatureManager | source |
-| [Unk_ChapterReward](Class-Atlas---commonfiles-%28T-W%29#unk_chapterreward) | 0x40 (pin) | - | source |
-| [Unk_CharBookMarkOwner](Class-Atlas---commonfiles-%28T-W%29#unk_charbookmarkowner) | - | CPtred | source |
-| [Unk_CharUploadSNs](Class-Atlas---commonfiles-%28T-W%29#unk_charuploadsns) | - | - | source |
-| [Unk_CommonBytes4](Class-Atlas---commonfiles-%28T-W%29#unk_commonbytes4) | - | - | source |
-| [Unk_CommonCachedPacket](Class-Atlas---commonfiles-%28T-W%29#unk_commoncachedpacket) | 0x18 (pin) | - | source |
-| [Unk_CommonFourInts](Class-Atlas---commonfiles-%28T-W%29#unk_commonfourints) | 0x10 (pin) | - | source |
-| [Unk_CommonIntPair](Class-Atlas---commonfiles-%28T-W%29#unk_commonintpair) | 0x8 (pin) | - | source |
-| [Unk_CommonLog](Class-Atlas---commonfiles-%28T-W%29#unk_commonlog) | - | CLogString | source |
-| [Unk_CommonOwner](Class-Atlas---commonfiles-%28T-W%29#unk_commonowner) | 0x18 (pin) | - | source |
-| [Unk_CommonPacket](Class-Atlas---commonfiles-%28T-W%29#unk_commonpacket) | 0x38 (pin) | COutPacket | source |
-| [Unk_CommonPrice](Class-Atlas---commonfiles-%28T-W%29#unk_commonprice) | 0x10 (pin) | - | source |
-| [Unk_CommonPriceList](Class-Atlas---commonfiles-%28T-W%29#unk_commonpricelist) | 0x20 (pin) | - | source |
-| [Unk_CommonPriceRecord](Class-Atlas---commonfiles-%28T-W%29#unk_commonpricerecord) | 0x18 (pin) | - | source |
-| [Unk_CommonPriceRecordList](Class-Atlas---commonfiles-%28T-W%29#unk_commonpricerecordlist) | 0x20 (pin) | - | source |
-| [Unk_CommonResendQueue](Class-Atlas---commonfiles-%28T-W%29#unk_commonresendqueue) | 0x68 (pin) | - | source |
-| [Unk_CommonTimedMap](Class-Atlas---commonfiles-%28T-W%29#unk_commontimedmap) | 0x50 (pin) | - | source |
-| [Unk_CommonVec2](Class-Atlas---commonfiles-%28T-W%29#unk_commonvec2) | 0x8 (pin) | - | source |
-| [Unk_CommonVec3](Class-Atlas---commonfiles-%28T-W%29#unk_commonvec3) | - | - | source |
-| [Unk_CommonWireRecord](Class-Atlas---commonfiles-%28T-W%29#unk_commonwirerecord) | 0x20 (pin) | - | source |
-| [Unk_CompareStat](Class-Atlas---commonfiles-%28T-W%29#unk_comparestat) | 0x10 (pin) | - | source |
-| [Unk_CompressedStream](Class-Atlas---commonfiles-%28T-W%29#unk_compressedstream) | 0x88 (pin) | - | source |
-| [Unk_ConstraintPoint](Class-Atlas---commonfiles-%28T-W%29#unk_constraintpoint) | 0xc (pin) | - | source |
-| [Unk_ConstructionKey](Class-Atlas---commonfiles-%28T-W%29#unk_constructionkey) | - | - | source |
-| [Unk_ConstVal](Class-Atlas---commonfiles-%28T-W%29#unk_constval) | 0x58 (comment) | - | source |
-| [Unk_CountedContainer](Class-Atlas---commonfiles-%28T-W%29#unk_countedcontainer) | - | - | source |
-| [Unk_Crc32](Class-Atlas---commonfiles-%28T-W%29#unk_crc32) | 0x10 (pin) | - | source |
-| [Unk_CrsLog](Class-Atlas---commonfiles-%28T-W%29#unk_crslog) | - | CLogString | source |
-| [Unk_CsIngVal](Class-Atlas---commonfiles-%28T-W%29#unk_csingval) | - | - | source |
-| [Unk_CsVecView](Class-Atlas---commonfiles-%28T-W%29#unk_csvecview) | - | - | source |
-| [Unk_CuArrayView](Class-Atlas---commonfiles-%28T-W%29#unk_cuarrayview) | - | - | source |
-| [Unk_CubeBoxPtr](Class-Atlas---commonfiles-%28T-W%29#unk_cubeboxptr) | 0x18 (comment) | - | source |
-| [Unk_CubeNewTag](Class-Atlas---commonfiles-%28T-W%29#unk_cubenewtag) | - | - | source |
-| [Unk_CubePtr](Class-Atlas---commonfiles-%28T-W%29#unk_cubeptr) | 0x10 (comment) | - | source |
-| [Unk_DayItemContext](Class-Atlas---commonfiles-%28T-W%29#unk_dayitemcontext) | 0x88 (pin) | CPtred | source |
-| [Unk_DayTime](Class-Atlas---commonfiles-%28T-W%29#unk_daytime) | 0x4 (pin) | - | source |
-| [Unk_DefenseScore](Class-Atlas---commonfiles-%28T-W%29#unk_defensescore) | - | - | source |
-| [Unk_DropItemData](Class-Atlas---commonfiles-%28T-W%29#unk_dropitemdata) | - | CItemData | source |
-| [Unk_DtA30](Class-Atlas---commonfiles-%28T-W%29#unk_dta30) | - | CPtred | source |
-| [Unk_DtArr20](Class-Atlas---commonfiles-%28T-W%29#unk_dtarr20) | - | CPtred | source |
-| [Unk_DtArr38](Class-Atlas---commonfiles-%28T-W%29#unk_dtarr38) | - | CPtred | source |
-| [Unk_DTCtxArg](Class-Atlas---commonfiles-%28T-W%29#unk_dtctxarg) | - | - | source |
-| [Unk_DTCtxPtr](Class-Atlas---commonfiles-%28T-W%29#unk_dtctxptr) | - | - | source |
-| [Unk_DtSk20](Class-Atlas---commonfiles-%28T-W%29#unk_dtsk20) | - | CPtred | source |
-| [Unk_DtSk28](Class-Atlas---commonfiles-%28T-W%29#unk_dtsk28) | - | CPtred | source |
-| [Unk_DtW30](Class-Atlas---commonfiles-%28T-W%29#unk_dtw30) | - | CPtred | source |
-| [Unk_DungeonTimedValue](Class-Atlas---commonfiles-%28T-W%29#unk_dungeontimedvalue) | - | - | source |
-| [Unk_DynSetRef](Class-Atlas---commonfiles-%28T-W%29#unk_dynsetref) | - | - | source |
-| [Unk_E16](Class-Atlas---commonfiles-%28T-W%29#unk_e16) | 0x10 (comment) | - | source |
-| [Unk_E24](Class-Atlas---commonfiles-%28T-W%29#unk_e24) | - | - | source |
-| [Unk_EnchantHistory](Class-Atlas---commonfiles-%28T-W%29#unk_enchanthistory) | 0x18 (pin) | - | source |
-| [Unk_EnchantItemData](Class-Atlas---commonfiles-%28T-W%29#unk_enchantitemdata) | - | - | source |
-| [Unk_EnchantKeyTraits](Class-Atlas---commonfiles-%28T-W%29#unk_enchantkeytraits) | - | ATL::CElementTraits<int> | source |
-| [Unk_EnchantPtr](Class-Atlas---commonfiles-%28T-W%29#unk_enchantptr) | - | - | source |
-| [Unk_EnchantRates](Class-Atlas---commonfiles-%28T-W%29#unk_enchantrates) | - | CItemEnchantUtil | source |
-| [Unk_EnchantRead](Class-Atlas---commonfiles-%28T-W%29#unk_enchantread) | - | - | source |
-| [Unk_EnchantStatSet](Class-Atlas---commonfiles-%28T-W%29#unk_enchantstatset) | - | CPtred | source |
-| [Unk_EnchantWrite](Class-Atlas---commonfiles-%28T-W%29#unk_enchantwrite) | - | - | source |
-| [Unk_EpicRestartRange](Class-Atlas---commonfiles-%28T-W%29#unk_epicrestartrange) | - | - | source |
-| [Unk_EventBase](Class-Atlas---commonfiles-%28T-W%29#unk_eventbase) | - | - | source |
-| [Unk_EventCore](Class-Atlas---commonfiles-%28T-W%29#unk_eventcore) | 0x50 (pin) | - | source |
-| [Unk_EventCounters](Class-Atlas---commonfiles-%28T-W%29#unk_eventcounters) | - | - | source |
-| [Unk_EventExtra](Class-Atlas---commonfiles-%28T-W%29#unk_eventextra) | 0x10 (pin) | - | source |
-| [Unk_EventHolder](Class-Atlas---commonfiles-%28T-W%29#unk_eventholder) | - | CPtred, Unk_EventPayload | source |
-| [Unk_EventItem](Class-Atlas---commonfiles-%28T-W%29#unk_eventitem) | 0x18 (pin) | - | source |
-| [Unk_EventPayload](Class-Atlas---commonfiles-%28T-W%29#unk_eventpayload) | - | - | source |
-| [Unk_EventPtr](Class-Atlas---commonfiles-%28T-W%29#unk_eventptr) | - | - | source |
-| [Unk_EventReward40](Class-Atlas---commonfiles-%28T-W%29#unk_eventreward40) | - | - | source |
-| [Unk_EventRewardList](Class-Atlas---commonfiles-%28T-W%29#unk_eventrewardlist) | - | - | source |
-| [Unk_EventRewards](Class-Atlas---commonfiles-%28T-W%29#unk_eventrewards) | - | - | source |
-| [Unk_ExchangeItemRef](Class-Atlas---commonfiles-%28T-W%29#unk_exchangeitemref) | 0xc (pin) | - | source |
-| [Unk_ExpBase](Class-Atlas---commonfiles-%28T-W%29#unk_expbase) | 0x28 (pin) | - | source |
-| [Unk_ExpCurve](Class-Atlas---commonfiles-%28T-W%29#unk_expcurve) | 0x20 (pin) | - | source |
-| [Unk_False](Class-Atlas---commonfiles-%28T-W%29#unk_false) | - | - | source |
-| [Unk_FieldNewTag](Class-Atlas---commonfiles-%28T-W%29#unk_fieldnewtag) | - | - | source |
-| [Unk_FieldObjectDropContext](Class-Atlas---commonfiles-%28T-W%29#unk_fieldobjectdropcontext) | 0x80 (pin) | CPtred | source |
-| [Unk_<br>FieldObjectDropListContext](Class-Atlas---commonfiles-%28T-W%29#unk_fieldobjectdroplistcontext) | 0x98 (pin) | CPtred | source |
-| [Unk_FieldPtr](Class-Atlas---commonfiles-%28T-W%29#unk_fieldptr) | 0x10 (comment) | - | source |
-| [Unk_FieldTaxi](Class-Atlas---commonfiles-%28T-W%29#unk_fieldtaxi) | 0x8 (pin) | - | source |
-| [Unk_FieldTimeSpan](Class-Atlas---commonfiles-%28T-W%29#unk_fieldtimespan) | 0x10 (pin) | - | source |
-| [Unk_FileArchive](Class-Atlas---commonfiles-%28T-W%29#unk_filearchive) | 0x128 (pin) | - | source |
-| [Unk_FileArchiveEntry](Class-Atlas---commonfiles-%28T-W%29#unk_filearchiveentry) | 0x28 (pin) | - | source |
-| [Unk_FileArchiveIndex](Class-Atlas---commonfiles-%28T-W%29#unk_filearchiveindex) | 0x30 (pin) | - | source |
-| [Unk_FileFailure](Class-Atlas---commonfiles-%28T-W%29#unk_filefailure) | 0x10 (pin) | - | source |
-| [Unk_FishRange](Class-Atlas---commonfiles-%28T-W%29#unk_fishrange) | 0x8 (pin) | - | source |
-| [Unk_FmtBuf](Class-Atlas---commonfiles-%28T-W%29#unk_fmtbuf) | - | - | source |
-| [Unk_FmtBufBase](Class-Atlas---commonfiles-%28T-W%29#unk_fmtbufbase) | 0x210 (pin) | - | source |
-| [Unk_FmtStringRef](Class-Atlas---commonfiles-%28T-W%29#unk_fmtstringref) | 0x10 (pin) | - | source |
-| [Unk_FmtVal](Class-Atlas---commonfiles-%28T-W%29#unk_fmtval) | - | fmt::internal::Value | source |
-| [Unk_FmtWriter](Class-Atlas---commonfiles-%28T-W%29#unk_fmtwriter) | - | Unk_FmtWriterBase | source |
-| [Unk_FmtWriterBase](Class-Atlas---commonfiles-%28T-W%29#unk_fmtwriterbase) | - | - | source |
-| [Unk_GachaLess](Class-Atlas---commonfiles-%28T-W%29#unk_gachaless) | - | - | source |
-| [Unk_GameEventIntRange](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventintrange) | 0x8 (pin) | - | source |
-| [Unk_GameEventStrPair](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventstrpair) | 0x10 (pin) | - | source |
-| [Unk_GameEventTokenId](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventtokenid) | 0x4 (pin) | - | source |
-| [Unk_GameEventValue258](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvalue258) | 0x38 (pin) | - | source |
-| [Unk_GameEventValue408](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvalue408) | 0x8 (pin) | - | source |
-| [Unk_GameEventValue8](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvalue8) | 0x38 (pin) | - | source |
-| [Unk_GameEventValue88](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvalue88) | 0x38 (pin) | - | source |
-| [Unk_GameEventValueC50](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvaluec50) | 0x48 (pin) | - | source |
-| [Unk_GameEventValueDayItem](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvaluedayitem) | 0x78 (pin) | - | source |
-| [Unk_<br>GameEventValueDungeonGroup](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvaluedungeongroup) | 0x40 (pin) | - | source |
-| [Unk_<br>GameEventValueFieldObjectDrop](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvaluefieldobjectdrop) | 0x78 (pin) | - | source |
-| [Unk_<br>GameEventValueFieldObjectDropList](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvaluefieldobjectdroplist) | 0x78 (pin) | - | source |
-| [Unk_<br>GameEventValueFieldObjectDropList2](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvaluefieldobjectdroplist2) | 0x78 (pin) | Unk_GameEventValueFieldObjectDropList | source |
-| [Unk_GameEventValueIdLists](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvalueidlists) | 0x78 (pin) | - | source |
-| [Unk_GameEventValueIdSet](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvalueidset) | 0x40 (pin) | - | source |
-| [Unk_GameEventValueSum](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvaluesum) | 0x48 (pin) | - | source |
-| [Unk_GameRuleC00Context](Class-Atlas---commonfiles-%28T-W%29#unk_gamerulec00context) | - | CPtred | source |
-| [Unk_GameRuleRateMap](Class-Atlas---commonfiles-%28T-W%29#unk_gameruleratemap) | - | - | source |
-| [Unk_GEBoxPtr](Class-Atlas---commonfiles-%28T-W%29#unk_geboxptr) | - | - | source |
-| [Unk_GEIn](Class-Atlas---commonfiles-%28T-W%29#unk_gein) | - | - | source |
-| [Unk_GEManagerA](Class-Atlas---commonfiles-%28T-W%29#unk_gemanagera) | - | - | source |
-| [Unk_GEManagerB](Class-Atlas---commonfiles-%28T-W%29#unk_gemanagerb) | - | - | source |
-| [Unk_GemItemDataFlags](Class-Atlas---commonfiles-%28T-W%29#unk_gemitemdataflags) | - | - | source |
-| [Unk_GEOut](Class-Atlas---commonfiles-%28T-W%29#unk_geout) | - | - | source |
-| [Unk_GEReader](Class-Atlas---commonfiles-%28T-W%29#unk_gereader) | - | - | source |
-| [Unk_GFRecord](Class-Atlas---commonfiles-%28T-W%29#unk_gfrecord) | 0x18 (pin) | - | source |
-| [Unk_GiftInput](Class-Atlas---commonfiles-%28T-W%29#unk_giftinput) | - | - | source |
-| [Unk_GiftItem](Class-Atlas---commonfiles-%28T-W%29#unk_giftitem) | - | CItemData | source |
-| [Unk_GiftOutput](Class-Atlas---commonfiles-%28T-W%29#unk_giftoutput) | - | - | source |
-| [Unk_GuildArr3](Class-Atlas---commonfiles-%28T-W%29#unk_guildarr3) | - | - | source |
-| [Unk_GuildArray](Class-Atlas---commonfiles-%28T-W%29#unk_guildarray) | 0x20 (pin) | ATL::CAtlArray<unsigned<br>char> | source |
-| [Unk_GuildBlob](Class-Atlas---commonfiles-%28T-W%29#unk_guildblob) | - | - | source |
-| [Unk_GuildCharacter](Class-Atlas---commonfiles-%28T-W%29#unk_guildcharacter) | - | - | source |
-| [Unk_GuildHist](Class-Atlas---commonfiles-%28T-W%29#unk_guildhist) | - | - | source |
-| [Unk_GuildHistText](Class-Atlas---commonfiles-%28T-W%29#unk_guildhisttext) | 0x18 (pin) | - | source |
-| [Unk_GuildMapLock](Class-Atlas---commonfiles-%28T-W%29#unk_guildmaplock) | 0x8 (pin) | - | source |
-| [Unk_GuildMemberData](Class-Atlas---commonfiles-%28T-W%29#unk_guildmemberdata) | 0x90 (pin) | - | source |
-| [Unk_GuildNameLock](Class-Atlas---commonfiles-%28T-W%29#unk_guildnamelock) | 0x8 (pin) | - | source |
-| [Unk_GuildPair](Class-Atlas---commonfiles-%28T-W%29#unk_guildpair) | - | - | source |
-| [Unk_GuildProfile](Class-Atlas---commonfiles-%28T-W%29#unk_guildprofile) | 0xf0 (pin) | - | source |
-| [Unk_GuildRef](Class-Atlas---commonfiles-%28T-W%29#unk_guildref) | 0x10 (pin) | - | source |
-| [Unk_GuildSeason](Class-Atlas---commonfiles-%28T-W%29#unk_guildseason) | 0x50 (pin) | - | source |
-| [Unk_GuildShopOffer](Class-Atlas---commonfiles-%28T-W%29#unk_guildshopoffer) | 0x30 (pin) | CPtred | source |
-| [Unk_GuildStrEntry](Class-Atlas---commonfiles-%28T-W%29#unk_guildstrentry) | 0x18 (pin) | - | source |
-| [Unk_GuildStrRec](Class-Atlas---commonfiles-%28T-W%29#unk_guildstrrec) | 0x18 (pin) | - | source |
-| [Unk_HistList](Class-Atlas---commonfiles-%28T-W%29#unk_histlist) | 0x10 (pin) | - | source |
-| [Unk_HistRef](Class-Atlas---commonfiles-%28T-W%29#unk_histref) | 0x10 (pin) | - | source |
-| [Unk_Holder10](Class-Atlas---commonfiles-%28T-W%29#unk_holder10) | - | - | source |
-| [Unk_Holder10R](Class-Atlas---commonfiles-%28T-W%29#unk_holder10r) | - | - | source |
-| [Unk_IngContRef](Class-Atlas---commonfiles-%28T-W%29#unk_ingcontref) | 0x10 (pin) | - | source |
-| [Unk_IngHolder](Class-Atlas---commonfiles-%28T-W%29#unk_ingholder) | - | - | source |
-| [Unk_IngRef](Class-Atlas---commonfiles-%28T-W%29#unk_ingref) | 0x10 (pin) | - | source |
-| [Unk_IngVec](Class-Atlas---commonfiles-%28T-W%29#unk_ingvec) | 0x18 (pin) | - | source |
-| [Unk_InnerA](Class-Atlas---commonfiles-%28T-W%29#unk_innera) | - | - | source |
-| [Unk_InnerB](Class-Atlas---commonfiles-%28T-W%29#unk_innerb) | - | - | source |
-| [Unk_Int3](Class-Atlas---commonfiles-%28T-W%29#unk_int3) | 0xc (pin) | - | source |
-| [Unk_IntArr](Class-Atlas---commonfiles-%28T-W%29#unk_intarr) | 0x20 (pin) | - | source |
-| [Unk_IntBox](Class-Atlas---commonfiles-%28T-W%29#unk_intbox) | - | - | source |
-| [Unk_IntHolder](Class-Atlas---commonfiles-%28T-W%29#unk_intholder) | - | - | source |
-| [Unk_IntOptionEntry](Class-Atlas---commonfiles-%28T-W%29#unk_intoptionentry) | - | - | source |
-| [Unk_IntTriple](Class-Atlas---commonfiles-%28T-W%29#unk_inttriple) | 0xc (pin) | - | source |
-| [Unk_It](Class-Atlas---commonfiles-%28T-W%29#unk_it) | 0x8 (pin) | - | source |
-| [Unk_ItemAbleTwin](Class-Atlas---commonfiles-%28T-W%29#unk_itemabletwin) | - | - | source |
-| [Unk_ItemOptionPicker](Class-Atlas---commonfiles-%28T-W%29#unk_itemoptionpicker) | - | - | source |
-| [Unk_ItemOptionPreset](Class-Atlas---commonfiles-%28T-W%29#unk_itemoptionpreset) | - | CPtred | source |
-| [Unk_ItemTagRewardContext](Class-Atlas---commonfiles-%28T-W%29#unk_itemtagrewardcontext) | 0x40 (pin) | CPtred | source |
-| [Unk_ItemVec](Class-Atlas---commonfiles-%28T-W%29#unk_itemvec) | 0x18 (pin) | - | source |
-| [Unk_JobNewTag](Class-Atlas---commonfiles-%28T-W%29#unk_jobnewtag) | - | - | source |
-| [Unk_JobPtr](Class-Atlas---commonfiles-%28T-W%29#unk_jobptr) | 0x10 (comment) | - | source |
-| [Unk_LapenAddFodder](Class-Atlas---commonfiles-%28T-W%29#unk_lapenaddfodder) | - | Unk_LapenItem | source |
-| [Unk_LapenEquip](Class-Atlas---commonfiles-%28T-W%29#unk_lapenequip) | - | - | source |
-| [Unk_LapenEquipped](Class-Atlas---commonfiles-%28T-W%29#unk_lapenequipped) | - | - | source |
-| [Unk_LapenIngIter](Class-Atlas---commonfiles-%28T-W%29#unk_lapeningiter) | - | Unk_LapenIngIterBase | source |
-| [Unk_LapenIngIterBase](Class-Atlas---commonfiles-%28T-W%29#unk_lapeningiterbase) | - | - | source |
-| [Unk_LapenItem](Class-Atlas---commonfiles-%28T-W%29#unk_lapenitem) | - | - | source |
-| [Unk_LapenPreview](Class-Atlas---commonfiles-%28T-W%29#unk_lapenpreview) | - | - | source |
-| [Unk_LapenUnequip](Class-Atlas---commonfiles-%28T-W%29#unk_lapenunequip) | - | - | source |
-| [Unk_LapenUpgrade](Class-Atlas---commonfiles-%28T-W%29#unk_lapenupgrade) | - | Unk_LapenItem | source |
-| [Unk_LapenUpgradeResult](Class-Atlas---commonfiles-%28T-W%29#unk_lapenupgraderesult) | - | Unk_LapenItem | source |
-| [Unk_List](Class-Atlas---commonfiles-%28T-W%29#unk_list) | - | - | source |
-| [Unk_ListA](Class-Atlas---commonfiles-%28T-W%29#unk_lista) | - | Unk_List | source |
-| [Unk_ListB](Class-Atlas---commonfiles-%28T-W%29#unk_listb) | - | Unk_List | source |
-| [Unk_ListBox](Class-Atlas---commonfiles-%28T-W%29#unk_listbox) | - | CPtred | source |
-| [Unk_LoginA](Class-Atlas---commonfiles-%28T-W%29#unk_logina) | 0x40 (pin) | - | source |
-| [Unk_LoginB](Class-Atlas---commonfiles-%28T-W%29#unk_loginb) | 0x38 (pin) | - | source |
-| [Unk_LoginC](Class-Atlas---commonfiles-%28T-W%29#unk_loginc) | 0x78 (pin) | - | source |
-| [Unk_LoginD](Class-Atlas---commonfiles-%28T-W%29#unk_logind) | 0x48 (pin) | - | source |
-| [Unk_LoginEnter](Class-Atlas---commonfiles-%28T-W%29#unk_loginenter) | 0x20 (pin) | - | source |
-| [Unk_LoginHello](Class-Atlas---commonfiles-%28T-W%29#unk_loginhello) | 0xc (pin) | - | source |
-| [Unk_LoginMachineId](Class-Atlas---commonfiles-%28T-W%29#unk_loginmachineid) | 0x10 (pin) | - | source |
-| [Unk_LogInPacket](Class-Atlas---commonfiles-%28T-W%29#unk_loginpacket) | - | - | source |
-| [Unk_LoginPing](Class-Atlas---commonfiles-%28T-W%29#unk_loginping) | 0x10 (pin) | - | source |
-| [Unk_LogOutPacket](Class-Atlas---commonfiles-%28T-W%29#unk_logoutpacket) | - | - | source |
-| [Unk_LuaState](Class-Atlas---commonfiles-%28T-W%29#unk_luastate) | - | CLua | source |
-| [Unk_MaidLimitSlot](Class-Atlas---commonfiles-%28T-W%29#unk_maidlimitslot) | - | - | source |
-| [Unk_MaidRule](Class-Atlas---commonfiles-%28T-W%29#unk_maidrule) | - | - | source |
-| [Unk_MailPtr](Class-Atlas---commonfiles-%28T-W%29#unk_mailptr) | - | - | source |
-| [Unk_MentorDetailPacket](Class-Atlas---commonfiles-%28T-W%29#unk_mentordetailpacket) | - | - | source |
-| [Unk_MentorEmptyPacket](Class-Atlas---commonfiles-%28T-W%29#unk_mentoremptypacket) | - | - | source |
-| [Unk_MentorIdPacket](Class-Atlas---commonfiles-%28T-W%29#unk_mentoridpacket) | - | - | source |
-| [Unk_MentorListPacket](Class-Atlas---commonfiles-%28T-W%29#unk_mentorlistpacket) | - | - | source |
-| [Unk_MentorNamePacket](Class-Atlas---commonfiles-%28T-W%29#unk_mentornamepacket) | - | - | source |
-| [Unk_MentorReader](Class-Atlas---commonfiles-%28T-W%29#unk_mentorreader) | - | - | source |
-| [Unk_MentorResultPacket](Class-Atlas---commonfiles-%28T-W%29#unk_mentorresultpacket) | - | - | source |
-| [Unk_MentorTwoIdPacket](Class-Atlas---commonfiles-%28T-W%29#unk_mentortwoidpacket) | - | - | source |
-| [Unk_MentorTwoValuePacket](Class-Atlas---commonfiles-%28T-W%29#unk_mentortwovaluepacket) | - | - | source |
-| [Unk_MentorValuePacket](Class-Atlas---commonfiles-%28T-W%29#unk_mentorvaluepacket) | - | - | source |
-| [Unk_MentorWriter](Class-Atlas---commonfiles-%28T-W%29#unk_mentorwriter) | - | - | source |
-| [Unk_MeratConfig](Class-Atlas---commonfiles-%28T-W%29#unk_meratconfig) | - | - | source |
-| [Unk_MeratDefaultIcon](Class-Atlas---commonfiles-%28T-W%29#unk_meratdefaulticon) | - | - | source |
-| [Unk_MeratHomeLayout](Class-Atlas---commonfiles-%28T-W%29#unk_merathomelayout) | - | - | source |
-| [Unk_MeratItemOwner](Class-Atlas---commonfiles-%28T-W%29#unk_meratitemowner) | - | - | source |
-| [Unk_MeratItemUgc](Class-Atlas---commonfiles-%28T-W%29#unk_meratitemugc) | - | CItemUgc | source |
-| [Unk_MeratJobLimit](Class-Atlas---commonfiles-%28T-W%29#unk_meratjoblimit) | - | - | source |
-| [Unk_MeratLog](Class-Atlas---commonfiles-%28T-W%29#unk_meratlog) | - | CLogString | source |
-| [Unk_MeratMusicScore](Class-Atlas---commonfiles-%28T-W%29#unk_meratmusicscore) | - | CPtred | source |
-| [Unk_MeratPriceTable](Class-Atlas---commonfiles-%28T-W%29#unk_meratpricetable) | - | CLua | source |
-| [Unk_MeratProductKey](Class-Atlas---commonfiles-%28T-W%29#unk_meratproductkey) | 0x10 (pin) | - | source |
-| [Unk_MinBytes](Class-Atlas---commonfiles-%28T-W%29#unk_minbytes) | 0x4 (pin) | - | source |
-| [Unk_MinUtf8](Class-Atlas---commonfiles-%28T-W%29#unk_minutf8) | 0x4 (pin) | - | source |
-| [Unk_MinWide](Class-Atlas---commonfiles-%28T-W%29#unk_minwide) | 0x4 (pin) | - | source |
-| [Unk_MmSaleCtx](Class-Atlas---commonfiles-%28T-W%29#unk_mmsalectx) | - | PreminmMarketSaleEventContext | source |
-| [Unk_MusicNoteBlock](Class-Atlas---commonfiles-%28T-W%29#unk_musicnoteblock) | - | - | source |
-| [Unk_MusicScoreInfo](Class-Atlas---commonfiles-%28T-W%29#unk_musicscoreinfo) | - | - | source |
-| [Unk_MusicSrcView](Class-Atlas---commonfiles-%28T-W%29#unk_musicsrcview) | - | - | source |
-| [Unk_Mv30](Class-Atlas---commonfiles-%28T-W%29#unk_mv30) | - | - | source |
-| [Unk_NametagActor](Class-Atlas---commonfiles-%28T-W%29#unk_nametagactor) | - | - | source |
-| [Unk_NametagChar](Class-Atlas---commonfiles-%28T-W%29#unk_nametagchar) | - | CPtred | source |
-| [Unk_NametagFlags](Class-Atlas---commonfiles-%28T-W%29#unk_nametagflags) | - | - | source |
-| [Unk_NametagScore](Class-Atlas---commonfiles-%28T-W%29#unk_nametagscore) | - | Unk_IntTriple | source |
-| [Unk_NarrowLimit](Class-Atlas---commonfiles-%28T-W%29#unk_narrowlimit) | 0x4 (pin) | - | source |
-| [Unk_NarrowMaximum](Class-Atlas---commonfiles-%28T-W%29#unk_narrowmaximum) | 0x4 (pin) | - | source |
-| [Unk_NpcCapsule](Class-Atlas---commonfiles-%28T-W%29#unk_npccapsule) | 0xc (pin) | - | source |
-| [Unk_NpcCorpse](Class-Atlas---commonfiles-%28T-W%29#unk_npccorpse) | 0x58 (pin) | - | source |
-| [Unk_NpcDead](Class-Atlas---commonfiles-%28T-W%29#unk_npcdead) | 0x58 (pin) | - | source |
-| [Unk_NpcDrop](Class-Atlas---commonfiles-%28T-W%29#unk_npcdrop) | 0x88 (pin) | - | source |
-| [Unk_NpcEffect](Class-Atlas---commonfiles-%28T-W%29#unk_npceffect) | 0x98 (pin) | - | source |
-| [Unk_NpcInteract](Class-Atlas---commonfiles-%28T-W%29#unk_npcinteract) | 0x20 (pin) | - | source |
-| [Unk_NpcLookAt](Class-Atlas---commonfiles-%28T-W%29#unk_npclookat) | 0xc (pin) | - | source |
-| [Unk_NpcModel](Class-Atlas---commonfiles-%28T-W%29#unk_npcmodel) | 0x20 (pin) | - | source |
-| [Unk_NpcNormal](Class-Atlas---commonfiles-%28T-W%29#unk_npcnormal) | 0x28 (pin) | - | source |
-| [Unk_NpcPush](Class-Atlas---commonfiles-%28T-W%29#unk_npcpush) | 0xc (pin) | - | source |
-| [Unk_NpcRecord](Class-Atlas---commonfiles-%28T-W%29#unk_npcrecord) | - | CPtred | source |
-| [Unk_NpcShape](Class-Atlas---commonfiles-%28T-W%29#unk_npcshape) | 0x20 (pin) | - | source |
-| [Unk_NpcShopLog](Class-Atlas---commonfiles-%28T-W%29#unk_npcshoplog) | - | CLogString | source |
-| [Unk_NpcSkill](Class-Atlas---commonfiles-%28T-W%29#unk_npcskill) | 0x48 (pin) | - | source |
-| [Unk_NpcStat](Class-Atlas---commonfiles-%28T-W%29#unk_npcstat) | 0x138 (pin) | - | source |
-| [Unk_OffenseScore](Class-Atlas---commonfiles-%28T-W%29#unk_offensescore) | - | - | source |
-| [Unk_OptionMgr](Class-Atlas---commonfiles-%28T-W%29#unk_optionmgr) | - | CItemOptionTable | source |
-| [Unk_OSData](Class-Atlas---commonfiles-%28T-W%29#unk_osdata) | 0xe0 (pin) | - | source |
-| [Unk_OSInput](Class-Atlas---commonfiles-%28T-W%29#unk_osinput) | - | - | source |
-| [Unk_OSNumber](Class-Atlas---commonfiles-%28T-W%29#unk_osnumber) | - | - | source |
-| [Unk_P8](Class-Atlas---commonfiles-%28T-W%29#unk_p8) | - | - | source |
-| [Unk_PairHolder](Class-Atlas---commonfiles-%28T-W%29#unk_pairholder) | - | - | source |
-| [Unk_PairI64B](Class-Atlas---commonfiles-%28T-W%29#unk_pairi64b) | - | - | source |
-| [Unk_PairMember](Class-Atlas---commonfiles-%28T-W%29#unk_pairmember) | - | - | source |
-| [Unk_PairU32](Class-Atlas---commonfiles-%28T-W%29#unk_pairu32) | - | - | source |
-| [Unk_PayloadReader](Class-Atlas---commonfiles-%28T-W%29#unk_payloadreader) | - | Unk_SPDReader | source |
-| [Unk_PetGroupPtr](Class-Atlas---commonfiles-%28T-W%29#unk_petgroupptr) | 0x10 (comment) | - | source |
-| [Unk_PetLock](Class-Atlas---commonfiles-%28T-W%29#unk_petlock) | 0x8 (pin) | - | source |
-| [Unk_PktIn](Class-Atlas---commonfiles-%28T-W%29#unk_pktin) | - | - | source |
-| [Unk_PktNewTag](Class-Atlas---commonfiles-%28T-W%29#unk_pktnewtag) | - | - | source |
-| [Unk_PktOut](Class-Atlas---commonfiles-%28T-W%29#unk_pktout) | - | - | source |
-| [Unk_PktPtr](Class-Atlas---commonfiles-%28T-W%29#unk_pktptr) | - | - | source |
-| [Unk_PktSerializable](Class-Atlas---commonfiles-%28T-W%29#unk_pktserializable) | - | - | source |
-| [Unk_PktStream](Class-Atlas---commonfiles-%28T-W%29#unk_pktstream) | - | - | source |
-| [Unk_PositionConstraint](Class-Atlas---commonfiles-%28T-W%29#unk_positionconstraint) | 0x18 (pin) | - | source |
-| [Unk_PriceHolder](Class-Atlas---commonfiles-%28T-W%29#unk_priceholder) | - | - | source |
-| [Unk_PriceHousing](Class-Atlas---commonfiles-%28T-W%29#unk_pricehousing) | 0x18 (pin) | - | source |
-| [Unk_PriceSalary](Class-Atlas---commonfiles-%28T-W%29#unk_pricesalary) | 0x8 (pin) | - | source |
-| [Unk_ProdRef](Class-Atlas---commonfiles-%28T-W%29#unk_prodref) | - | - | source |
-| [Unk_ProxyInput](Class-Atlas---commonfiles-%28T-W%29#unk_proxyinput) | - | - | source |
-| [Unk_ProxyPacketPrefix](Class-Atlas---commonfiles-%28T-W%29#unk_proxypacketprefix) | - | - | source |
-| [Unk_ProxyStaticMap](Class-Atlas---commonfiles-%28T-W%29#unk_proxystaticmap) | 0x30 (pin) | - | source |
-| [Unk_ProxyStaticTreeA](Class-Atlas---commonfiles-%28T-W%29#unk_proxystatictreea) | 0x10 (pin) | - | source |
-| [Unk_ProxyStaticTreeB](Class-Atlas---commonfiles-%28T-W%29#unk_proxystatictreeb) | 0x10 (pin) | - | source |
-| [Unk_Q8](Class-Atlas---commonfiles-%28T-W%29#unk_q8) | - | - | source |
-| [Unk_QmChecker](Class-Atlas---commonfiles-%28T-W%29#unk_qmchecker) | - | - | source |
-| [Unk_QmPlayer](Class-Atlas---commonfiles-%28T-W%29#unk_qmplayer) | - | - | source |
-| [Unk_QmPlayerState](Class-Atlas---commonfiles-%28T-W%29#unk_qmplayerstate) | - | - | source |
-| [Unk_QmPortal](Class-Atlas---commonfiles-%28T-W%29#unk_qmportal) | 0x148 (pin) | - | source |
-| [Unk_QmRange](Class-Atlas---commonfiles-%28T-W%29#unk_qmrange) | - | - | source |
-| [Unk_QuadInt](Class-Atlas---commonfiles-%28T-W%29#unk_quadint) | - | - | source |
-| [Unk_QueryObj](Class-Atlas---commonfiles-%28T-W%29#unk_queryobj) | - | - | source |
-| [Unk_QuestCondition](Class-Atlas---commonfiles-%28T-W%29#unk_questcondition) | - | - | source |
-| [Unk_QuestIdIs](Class-Atlas---commonfiles-%28T-W%29#unk_questidis) | - | - | source |
-| [Unk_QuestIdOrder](Class-Atlas---commonfiles-%28T-W%29#unk_questidorder) | - | Unk_BinaryFunction | source |
-| [Unk_QuestIdsPtrView](Class-Atlas---commonfiles-%28T-W%29#unk_questidsptrview) | - | - | source |
-| [Unk_QuestLevelAbove](Class-Atlas---commonfiles-%28T-W%29#unk_questlevelabove) | - | - | source |
-| [Unk_QuestLevelAbove2](Class-Atlas---commonfiles-%28T-W%29#unk_questlevelabove2) | - | - | source |
-| [Unk_QuestLevelFree](Class-Atlas---commonfiles-%28T-W%29#unk_questlevelfree) | - | - | source |
-| [Unk_QuestMaskRange](Class-Atlas---commonfiles-%28T-W%29#unk_questmaskrange) | - | Unk_Z16i | source |
-| [Unk_QuestMaskView](Class-Atlas---commonfiles-%28T-W%29#unk_questmaskview) | 0x40 (pin) | - | source |
-| [Unk_QuestPrevIs](Class-Atlas---commonfiles-%28T-W%29#unk_questprevis) | - | - | source |
-| [Unk_QuestRewardCalc](Class-Atlas---commonfiles-%28T-W%29#unk_questrewardcalc) | 0x18 (pin) | - | source |
-| [Unk_RangeBytes](Class-Atlas---commonfiles-%28T-W%29#unk_rangebytes) | 0x8 (pin) | - | source |
-| [Unk_RangeProperty](Class-Atlas---commonfiles-%28T-W%29#unk_rangeproperty) | 0x78 (pin) | Unk_RangeShape | source |
-| [Unk_RangeShape](Class-Atlas---commonfiles-%28T-W%29#unk_rangeshape) | 0x40 (pin) | - | source |
-| [Unk_RangeUtf8](Class-Atlas---commonfiles-%28T-W%29#unk_rangeutf8) | 0x8 (pin) | - | source |
-| [Unk_Rec48](Class-Atlas---commonfiles-%28T-W%29#unk_rec48) | 0x48 (pin) | - | source |
-| [Unk_RecA](Class-Atlas---commonfiles-%28T-W%29#unk_reca) | - | - | source |
-| [Unk_RecB](Class-Atlas---commonfiles-%28T-W%29#unk_recb) | - | - | source |
-| [Unk_Ref16](Class-Atlas---commonfiles-%28T-W%29#unk_ref16) | - | - | source |
-| [Unk_RefRec](Class-Atlas---commonfiles-%28T-W%29#unk_refrec) | - | - | source |
-| [Unk_RefT](Class-Atlas---commonfiles-%28T-W%29#unk_reft) | - | Unk_Ref16 | source |
-| [Unk_RegionTagHit](Class-Atlas---commonfiles-%28T-W%29#unk_regiontaghit) | - | - | source |
-| [Unk_RewardMap](Class-Atlas---commonfiles-%28T-W%29#unk_rewardmap) | 0x10 (pin) | - | source |
-| [Unk_RewardPair](Class-Atlas---commonfiles-%28T-W%29#unk_rewardpair) | - | - | source |
-| [Unk_Rgb3b](Class-Atlas---commonfiles-%28T-W%29#unk_rgb3b) | 0x3 (comment) | - | source |
-| [Unk_RuAux](Class-Atlas---commonfiles-%28T-W%29#unk_ruaux) | - | CPtred | source |
-| [Unk_RuManager](Class-Atlas---commonfiles-%28T-W%29#unk_rumanager) | - | - | source |
-| [Unk_SaleCtxPtrView](Class-Atlas---commonfiles-%28T-W%29#unk_salectxptrview) | - | - | source |
-| [Unk_SaRow](Class-Atlas---commonfiles-%28T-W%29#unk_sarow) | - | - | source |
-| [Unk_SATypeInfo](Class-Atlas---commonfiles-%28T-W%29#unk_satypeinfo) | 0x20 (comment) | - | source |
-| [Unk_ScriptChoice](Class-Atlas---commonfiles-%28T-W%29#unk_scriptchoice) | 0x18 (pin) | - | source |
-| [Unk_ScriptPtr](Class-Atlas---commonfiles-%28T-W%29#unk_scriptptr) | 0x10 (comment) | - | source |
-| [Unk_ServerClock](Class-Atlas---commonfiles-%28T-W%29#unk_serverclock) | - | - | source |
-| [Unk_ShopLifeRef](Class-Atlas---commonfiles-%28T-W%29#unk_shopliferef) | 0x10 (pin) | - | source |
-| [Unk_ShutdownInput](Class-Atlas---commonfiles-%28T-W%29#unk_shutdowninput) | - | - | source |
-| [Unk_ShutdownOutput](Class-Atlas---commonfiles-%28T-W%29#unk_shutdownoutput) | - | - | source |
-| [Unk_SkillBlock150](Class-Atlas---commonfiles-%28T-W%29#unk_skillblock150) | 0x10 (pin) | - | source |
-| [Unk_SkillBlock160](Class-Atlas---commonfiles-%28T-W%29#unk_skillblock160) | 0x10 (pin) | - | source |
-| [Unk_SkillBlock170](Class-Atlas---commonfiles-%28T-W%29#unk_skillblock170) | 0x8 (pin) | - | source |
-| [Unk_SkillBlockA4](Class-Atlas---commonfiles-%28T-W%29#unk_skillblocka4) | 0xc (pin) | - | source |
-| [Unk_SkillBlockB0](Class-Atlas---commonfiles-%28T-W%29#unk_skillblockb0) | 0xa0 (pin) | - | source |
-| [Unk_SkillFlags](Class-Atlas---commonfiles-%28T-W%29#unk_skillflags) | - | StanceTable | source |
-| [Unk_SkillOverlapCondition](Class-Atlas---commonfiles-%28T-W%29#unk_skilloverlapcondition) | 0x18 (pin) | - | source |
-| [Unk_SkillSensor](Class-Atlas---commonfiles-%28T-W%29#unk_skillsensor) | 0x60 (pin) | Unk_RangeShape | source |
-| [Unk_SkillWeapon](Class-Atlas---commonfiles-%28T-W%29#unk_skillweapon) | 0x8 (pin) | - | source |
-| [Unk_SockItemMsg](Class-Atlas---commonfiles-%28T-W%29#unk_sockitemmsg) | - | - | source |
-| [Unk_SockItemOne](Class-Atlas---commonfiles-%28T-W%29#unk_sockitemone) | - | - | source |
-| [Unk_SockItemPair](Class-Atlas---commonfiles-%28T-W%29#unk_sockitempair) | - | - | source |
-| [Unk_SockMsg](Class-Atlas---commonfiles-%28T-W%29#unk_sockmsg) | - | - | source |
-| [Unk_SockMsgF](Class-Atlas---commonfiles-%28T-W%29#unk_sockmsgf) | - | Unk_SockMsg | source |
-| [Unk_SockMsgGem](Class-Atlas---commonfiles-%28T-W%29#unk_sockmsggem) | - | Unk_SockMsg | source |
-| [Unk_SockMsgI64](Class-Atlas---commonfiles-%28T-W%29#unk_sockmsgi64) | - | Unk_SockMsg | source |
-| [Unk_SockUidCountSlot](Class-Atlas---commonfiles-%28T-W%29#unk_sockuidcountslot) | - | - | source |
-| [Unk_SockUidIntByte](Class-Atlas---commonfiles-%28T-W%29#unk_sockuidintbyte) | - | - | source |
-| [Unk_SockUidList](Class-Atlas---commonfiles-%28T-W%29#unk_sockuidlist) | - | - | source |
-| [Unk_SockUidPair](Class-Atlas---commonfiles-%28T-W%29#unk_sockuidpair) | - | - | source |
-| [Unk_SPD0](Class-Atlas---commonfiles-%28T-W%29#unk_spd0) | 0x20 (pin) | - | source |
-| [Unk_SPDA](Class-Atlas---commonfiles-%28T-W%29#unk_spda) | 0x28 (pin) | - | source |
-| [Unk_SPDB](Class-Atlas---commonfiles-%28T-W%29#unk_spdb) | 0x38 (pin) | - | source |
-| [Unk_SPDByteRange](Class-Atlas---commonfiles-%28T-W%29#unk_spdbyterange) | 0x2 (pin) | - | source |
-| [Unk_SPDC](Class-Atlas---commonfiles-%28T-W%29#unk_spdc) | 0x14 (pin) | - | source |
-| [Unk_SPDE](Class-Atlas---commonfiles-%28T-W%29#unk_spde) | 0x10 (pin) | - | source |
-| [Unk_SPDF](Class-Atlas---commonfiles-%28T-W%29#unk_spdf) | 0x58 (pin) | - | source |
-| [Unk_SPDG](Class-Atlas---commonfiles-%28T-W%29#unk_spdg) | 0x20 (pin) | - | source |
-| [Unk_SPDH](Class-Atlas---commonfiles-%28T-W%29#unk_spdh) | 0x10 (pin) | - | source |
-| [Unk_SPDI](Class-Atlas---commonfiles-%28T-W%29#unk_spdi) | 0x30 (pin) | - | source |
-| [Unk_SPDJ](Class-Atlas---commonfiles-%28T-W%29#unk_spdj) | - | - | source |
-| [Unk_SPDK](Class-Atlas---commonfiles-%28T-W%29#unk_spdk) | 0x10 (pin) | - | source |
-| [Unk_SPDReader](Class-Atlas---commonfiles-%28T-W%29#unk_spdreader) | - | CIOBuffer, CInputStream | source |
-| [Unk_StatOptPtr](Class-Atlas---commonfiles-%28T-W%29#unk_statoptptr) | - | - | source |
-| [Unk_StlTag](Class-Atlas---commonfiles-%28T-W%29#unk_stltag) | - | - | source |
-| [Unk_StopWatchCallback](Class-Atlas---commonfiles-%28T-W%29#unk_stopwatchcallback) | - | - | source |
-| [Unk_Str16](Class-Atlas---commonfiles-%28T-W%29#unk_str16) | - | - | source |
-| [Unk_StreamTest](Class-Atlas---commonfiles-%28T-W%29#unk_streamtest) | - | - | source |
-| [Unk_StreamWrapper](Class-Atlas---commonfiles-%28T-W%29#unk_streamwrapper) | - | - | source |
-| [Unk_StringMgr](Class-Atlas---commonfiles-%28T-W%29#unk_stringmgr) | - | CommonString | source |
-| [Unk_StringOptionEntry](Class-Atlas---commonfiles-%28T-W%29#unk_stringoptionentry) | - | - | source |
-| [Unk_StrVec](Class-Atlas---commonfiles-%28T-W%29#unk_strvec) | 0x18 (pin) | - | source |
-| [Unk_TalkContentPtr](Class-Atlas---commonfiles-%28T-W%29#unk_talkcontentptr) | - | - | source |
-| [Unk_TimeFormat](Class-Atlas---commonfiles-%28T-W%29#unk_timeformat) | 0x10 (pin) | - | source |
-| [Unk_TimeRange](Class-Atlas---commonfiles-%28T-W%29#unk_timerange) | 0x10 (pin) | - | source |
-| [Unk_TIter](Class-Atlas---commonfiles-%28T-W%29#unk_titer) | - | - | source |
-| [Unk_TIterBool](Class-Atlas---commonfiles-%28T-W%29#unk_titerbool) | - | - | source |
-| [Unk_TiXmlAttribute](Class-Atlas---commonfiles-%28T-W%29#unk_tixmlattribute) | 0x40 (pin) | - | source |
-| [Unk_TiXmlAttributeSet](Class-Atlas---commonfiles-%28T-W%29#unk_tixmlattributeset) | - | - | source |
-| [Unk_TNode](Class-Atlas---commonfiles-%28T-W%29#unk_tnode) | - | - | source |
-| [Unk_TOEntity](Class-Atlas---commonfiles-%28T-W%29#unk_toentity) | - | - | source |
-| [Unk_TOField](Class-Atlas---commonfiles-%28T-W%29#unk_tofield) | - | - | source |
-| [Unk_TOList](Class-Atlas---commonfiles-%28T-W%29#unk_tolist) | - | - | source |
-| [Unk_TOPtr](Class-Atlas---commonfiles-%28T-W%29#unk_toptr) | - | - | source |
-| [Unk_TORecord](Class-Atlas---commonfiles-%28T-W%29#unk_torecord) | 0x20 (pin) | - | source |
-| [Unk_TOTraits](Class-Atlas---commonfiles-%28T-W%29#unk_totraits) | - | ATL::CElementTraits<unsigned<br>int> | source |
-| [Unk_TreeLayout](Class-Atlas---commonfiles-%28T-W%29#unk_treelayout) | - | - | source |
-| [Unk_TreeValue](Class-Atlas---commonfiles-%28T-W%29#unk_treevalue) | - | - | source |
-| [Unk_TrigPvpA](Class-Atlas---commonfiles-%28T-W%29#unk_trigpvpa) | 0x40 (pin) | - | source |
-| [Unk_TrigPvpB](Class-Atlas---commonfiles-%28T-W%29#unk_trigpvpb) | 0x48 (pin) | - | source |
-| [Unk_TrophyKey](Class-Atlas---commonfiles-%28T-W%29#unk_trophykey) | 0x8 (pin) | - | source |
-| [Unk_Tup8](Class-Atlas---commonfiles-%28T-W%29#unk_tup8) | - | - | source |
-| [Unk_TVal](Class-Atlas---commonfiles-%28T-W%29#unk_tval) | - | - | source |
-| [Unk_UceAttachment](Class-Atlas---commonfiles-%28T-W%29#unk_uceattachment) | 0x14 (pin) | - | source |
-| [Unk_UceMail](Class-Atlas---commonfiles-%28T-W%29#unk_ucemail) | 0x38 (pin) | - | source |
-| [Unk_UceNotify](Class-Atlas---commonfiles-%28T-W%29#unk_ucenotify) | 0x38 (pin) | - | source |
-| [Unk_UGCFloor](Class-Atlas---commonfiles-%28T-W%29#unk_ugcfloor) | 0x8 (pin) | - | source |
-| [Unk_UGCGroup](Class-Atlas---commonfiles-%28T-W%29#unk_ugcgroup) | 0xc0 (pin) | - | source |
-| [Unk_UgcItemInfoView](Class-Atlas---commonfiles-%28T-W%29#unk_ugciteminfoview) | - | - | source |
-| [Unk_UgcMusicInfo](Class-Atlas---commonfiles-%28T-W%29#unk_ugcmusicinfo) | 0x20 (pin) | - | source |
-| [Unk_UgcNullKey](Class-Atlas---commonfiles-%28T-W%29#unk_ugcnullkey) | 0x8 (comment) | - | source |
-| [Unk_UgcPhysSvc](Class-Atlas---commonfiles-%28T-W%29#unk_ugcphyssvc) | - | - | source |
-| [Unk_UgcRideeMgr](Class-Atlas---commonfiles-%28T-W%29#unk_ugcrideemgr) | - | Unk_SingletonObj | source |
-| [Unk_UIntArr](Class-Atlas---commonfiles-%28T-W%29#unk_uintarr) | 0x20 (pin) | - | source |
-| [Unk_UIPair](Class-Atlas---commonfiles-%28T-W%29#unk_uipair) | - | - | source |
-| [Unk_UserProxy](Class-Atlas---commonfiles-%28T-W%29#unk_userproxy) | 0x350 (pin) | - | source |
-| [Unk_UserProxyBits](Class-Atlas---commonfiles-%28T-W%29#unk_userproxybits) | 0x1 (pin) | - | source |
-| [Unk_UserProxyClubPacket](Class-Atlas---commonfiles-%28T-W%29#unk_userproxyclubpacket) | 0x68 (pin) | - | source |
-| [Unk_UserProxyColor](Class-Atlas---commonfiles-%28T-W%29#unk_userproxycolor) | 0xc (pin) | - | source |
-| [Unk_UserProxyConstLock](Class-Atlas---commonfiles-%28T-W%29#unk_userproxyconstlock) | 0x8 (pin) | - | source |
-| [Unk_UserProxyFlagsPacket](Class-Atlas---commonfiles-%28T-W%29#unk_userproxyflagspacket) | 0x18 (pin) | - | source |
-| [Unk_UserProxyItemData](Class-Atlas---commonfiles-%28T-W%29#unk_userproxyitemdata) | - | CPtred | source |
-| [Unk_UserProxyLabel](Class-Atlas---commonfiles-%28T-W%29#unk_userproxylabel) | 0x20 (pin) | - | source |
-| [Unk_UserProxyPtr](Class-Atlas---commonfiles-%28T-W%29#unk_userproxyptr) | 0x10 (comment) | - | source |
-| [Unk_UserProxyStatsPacket](Class-Atlas---commonfiles-%28T-W%29#unk_userproxystatspacket) | 0x18 (pin) | - | source |
-| [Unk_UserProxySummaryPacket](Class-Atlas---commonfiles-%28T-W%29#unk_userproxysummarypacket) | 0xa8 (pin) | - | source |
-| [Unk_UserProxyTriggerText](Class-Atlas---commonfiles-%28T-W%29#unk_userproxytriggertext) | 0x18 (pin) | - | source |
-| [Unk_V3](Class-Atlas---commonfiles-%28T-W%29#unk_v3) | - | - | source |
-| [Unk_VDtor](Class-Atlas---commonfiles-%28T-W%29#unk_vdtor) | - | - | source |
-| [Unk_Vec3f](Class-Atlas---commonfiles-%28T-W%29#unk_vec3f) | - | - | source |
-| [Unk_VftableEmitTag](Class-Atlas---commonfiles-%28T-W%29#unk_vftableemittag) | - | - | source |
-| [Unk_WcIt](Class-Atlas---commonfiles-%28T-W%29#unk_wcit) | - | - | source |
-| [Unk_WcPtrFn](Class-Atlas---commonfiles-%28T-W%29#unk_wcptrfn) | - | - | source |
-| [Unk_WcPtrPair](Class-Atlas---commonfiles-%28T-W%29#unk_wcptrpair) | - | - | source |
-| [Unk_WcSelf](Class-Atlas---commonfiles-%28T-W%29#unk_wcself) | - | - | source |
-| [Unk_WideMaximum](Class-Atlas---commonfiles-%28T-W%29#unk_widemaximum) | 0x4 (pin) | - | source |
-| [Unk_WideRange](Class-Atlas---commonfiles-%28T-W%29#unk_widerange) | 0x8 (pin) | - | source |
-| [Unk_Z16](Class-Atlas---commonfiles-%28T-W%29#unk_z16) | - | - | source |
-| [Unk_Z16i](Class-Atlas---commonfiles-%28T-W%29#unk_z16i) | - | - | source |
-| [Unk_Z24](Class-Atlas---commonfiles-%28T-W%29#unk_z24) | - | - | source |
+| [Unk\_140166410](Class-Atlas---commonfiles-%28T-W%29#unk_140166410) | - | CFeatureManager | source |
+| [Unk\_140166430](Class-Atlas---commonfiles-%28T-W%29#unk_140166430) | - | CItemOptionTable | source |
+| [Unk\_1401a9d70](Class-Atlas---commonfiles-%28T-W%29#unk_1401a9d70) | - | CStringTable | source |
+| [Unk\_140203550](Class-Atlas---commonfiles-%28T-W%29#unk_140203550) | - | - | source |
+| [Unk\_140277000](Class-Atlas---commonfiles-%28T-W%29#unk_140277000) | - | - | source |
+| [Unk\_140277690](Class-Atlas---commonfiles-%28T-W%29#unk_140277690) | 0x18 (pin) | - | source |
+| [Unk\_1402c41d0](Class-Atlas---commonfiles-%28T-W%29#unk_1402c41d0) | - | - | source |
+| [Unk\_1402c4220](Class-Atlas---commonfiles-%28T-W%29#unk_1402c4220) | - | - | source |
+| [Unk\_1402c4270](Class-Atlas---commonfiles-%28T-W%29#unk_1402c4270) | - | - | source |
+| [Unk\_1402c42c0](Class-Atlas---commonfiles-%28T-W%29#unk_1402c42c0) | - | - | source |
+| [Unk\_1402c4310](Class-Atlas---commonfiles-%28T-W%29#unk_1402c4310) | - | - | source |
+| [Unk\_1402c4360](Class-Atlas---commonfiles-%28T-W%29#unk_1402c4360) | - | - | source |
+| [Unk\_1402c43a0](Class-Atlas---commonfiles-%28T-W%29#unk_1402c43a0) | - | - | source |
+| [Unk\_1402c43f0](Class-Atlas---commonfiles-%28T-W%29#unk_1402c43f0) | - | - | source |
+| [Unk\_1402c4450](Class-Atlas---commonfiles-%28T-W%29#unk_1402c4450) | - | - | source |
+| [Unk\_1402c44b0](Class-Atlas---commonfiles-%28T-W%29#unk_1402c44b0) | - | - | source |
+| [Unk\_1402c4510](Class-Atlas---commonfiles-%28T-W%29#unk_1402c4510) | - | - | source |
+| [Unk\_1402c4570](Class-Atlas---commonfiles-%28T-W%29#unk_1402c4570) | - | - | source |
+| [Unk\_1402c45d0](Class-Atlas---commonfiles-%28T-W%29#unk_1402c45d0) | - | - | source |
+| [Unk\_1402c4630](Class-Atlas---commonfiles-%28T-W%29#unk_1402c4630) | - | - | source |
+| [Unk\_1402c4690](Class-Atlas---commonfiles-%28T-W%29#unk_1402c4690) | - | - | source |
+| [Unk\_1402c46f0](Class-Atlas---commonfiles-%28T-W%29#unk_1402c46f0) | - | - | source |
+| [Unk\_1403ed190](Class-Atlas---commonfiles-%28T-W%29#unk_1403ed190) | - | CGameEventValueExchangeScrollSale | source |
+| [Unk\_1405e74c0](Class-Atlas---commonfiles-%28T-W%29#unk_1405e74c0) | - | CPtred | source |
+| [Unk\_1406583d0](Class-Atlas---commonfiles-%28T-W%29#unk_1406583d0) | - | - | source |
+| [Unk\_1406aeee0](Class-Atlas---commonfiles-%28T-W%29#unk_1406aeee0) | - | Unk_LaunchOptions | source |
+| [Unk\_140801790](Class-Atlas---commonfiles-%28T-W%29#unk_140801790) | 0x80 (pin) | - | source |
+| [Unk\_A28](Class-Atlas---commonfiles-%28T-W%29#unk_a28) | - | - | source |
+| [Unk\_AbIn](Class-Atlas---commonfiles-%28T-W%29#unk_abin) | - | - | source |
+| [Unk\_AbOut](Class-Atlas---commonfiles-%28T-W%29#unk_about) | - | - | source |
+| [Unk\_AchieveReward](Class-Atlas---commonfiles-%28T-W%29#unk_achievereward) | 0x60 (pin) | - | source |
+| [Unk\_AdbArray](Class-Atlas---commonfiles-%28T-W%29#unk_adbarray) | - | ATL::CAtlArray<Unk_AdbPtr> | source |
+| [Unk\_AdbPtr](Class-Atlas---commonfiles-%28T-W%29#unk_adbptr) | 0x10 (pin) | - | source |
+| [Unk\_AdditionalFlags](Class-Atlas---commonfiles-%28T-W%29#unk_additionalflags) | - | StanceTable | source |
+| [Unk\_AdditionalOwner](Class-Atlas---commonfiles-%28T-W%29#unk_additionalowner) | 0xc (pin) | - | source |
+| [Unk\_AdditionalState](Class-Atlas---commonfiles-%28T-W%29#unk_additionalstate) | 0x18 (pin) | - | source |
+| [Unk\_AdditionalValue](Class-Atlas---commonfiles-%28T-W%29#unk_additionalvalue) | 0x8 (pin) | - | source |
+| [Unk\_ALValue](Class-Atlas---commonfiles-%28T-W%29#unk_alvalue) | 0x30 (comment) | - | source |
+| [Unk\_Arr](Class-Atlas---commonfiles-%28T-W%29#unk_arr) | - | - | source |
+| [Unk\_Arr24](Class-Atlas---commonfiles-%28T-W%29#unk_arr24) | - | - | source |
+| [Unk\_AsOut](Class-Atlas---commonfiles-%28T-W%29#unk_asout) | - | CPtred | source |
+| [Unk\_At10](Class-Atlas---commonfiles-%28T-W%29#unk_at10) | - | - | source |
+| [Unk\_At8](Class-Atlas---commonfiles-%28T-W%29#unk_at8) | - | - | source |
+| [Unk\_AttendGiftDataGroup](Class-Atlas---commonfiles-%28T-W%29#unk_attendgiftdatagroup) | - | - | source |
+| [Unk\_AttendPtr](Class-Atlas---commonfiles-%28T-W%29#unk_attendptr) | 0x10 (comment) | - | source |
+| [Unk\_BackoutA](Class-Atlas---commonfiles-%28T-W%29#unk_backouta) | - | - | source |
+| [Unk\_BackoutB](Class-Atlas---commonfiles-%28T-W%29#unk_backoutb) | - | - | source |
+| [Unk\_BackoutC](Class-Atlas---commonfiles-%28T-W%29#unk_backoutc) | - | - | source |
+| [Unk\_BackoutD](Class-Atlas---commonfiles-%28T-W%29#unk_backoutd) | - | - | source |
+| [Unk\_BackoutE](Class-Atlas---commonfiles-%28T-W%29#unk_backoute) | - | - | source |
+| [Unk\_BackUpItem](Class-Atlas---commonfiles-%28T-W%29#unk_backupitem) | - | CPtred | source |
+| [Unk\_BanChange](Class-Atlas---commonfiles-%28T-W%29#unk_banchange) | 0x38 (pin) | - | source |
+| [Unk\_BanConfig](Class-Atlas---commonfiles-%28T-W%29#unk_banconfig) | - | - | source |
+| [Unk\_BanConstTable](Class-Atlas---commonfiles-%28T-W%29#unk_banconsttable) | - | - | source |
+| [Unk\_BannerCfg](Class-Atlas---commonfiles-%28T-W%29#unk_bannercfg) | - | - | source |
+| [Unk\_BannerSN](Class-Atlas---commonfiles-%28T-W%29#unk_bannersn) | 0x10 (pin) | - | source |
+| [Unk\_BannerSN2](Class-Atlas---commonfiles-%28T-W%29#unk_bannersn2) | 0x10 (pin) | - | source |
+| [Unk\_BanPtr](Class-Atlas---commonfiles-%28T-W%29#unk_banptr) | - | - | source |
+| [Unk\_BanReader](Class-Atlas---commonfiles-%28T-W%29#unk_banreader) | - | - | source |
+| [Unk\_BanWriter](Class-Atlas---commonfiles-%28T-W%29#unk_banwriter) | - | - | source |
+| [Unk\_BasketNode](Class-Atlas---commonfiles-%28T-W%29#unk_basketnode) | - | CPtred | source |
+| [Unk\_BeautyGroupRef](Class-Atlas---commonfiles-%28T-W%29#unk_beautygroupref) | - | - | source |
+| [Unk\_BindHost](Class-Atlas---commonfiles-%28T-W%29#unk_bindhost) | - | - | source |
+| [Unk\_BindHostPtr](Class-Atlas---commonfiles-%28T-W%29#unk_bindhostptr) | - | - | source |
+| [Unk\_BingoNewTag](Class-Atlas---commonfiles-%28T-W%29#unk_bingonewtag) | - | - | source |
+| [Unk\_BlockPtr](Class-Atlas---commonfiles-%28T-W%29#unk_blockptr) | - | - | source |
+| [Unk\_BlockRecord](Class-Atlas---commonfiles-%28T-W%29#unk_blockrecord) | - | CPtred | source |
+| [Unk\_BmBoxPtr](Class-Atlas---commonfiles-%28T-W%29#unk_bmboxptr) | 0x18 (comment) | - | source |
+| [Unk\_BmItemData](Class-Atlas---commonfiles-%28T-W%29#unk_bmitemdata) | - | CPtred | source |
+| [Unk\_BmNewTag](Class-Atlas---commonfiles-%28T-W%29#unk_bmnewtag) | - | - | source |
+| [Unk\_BmPriceMgr](Class-Atlas---commonfiles-%28T-W%29#unk_bmpricemgr) | - | CLua | source |
+| [Unk\_BmPtr](Class-Atlas---commonfiles-%28T-W%29#unk_bmptr) | 0x10 (comment) | - | source |
+| [Unk\_BreakEnhance](Class-Atlas---commonfiles-%28T-W%29#unk_breakenhance) | - | CItemSocket | source |
+| [Unk\_BreakFlags](Class-Atlas---commonfiles-%28T-W%29#unk_breakflags) | - | - | source |
+| [Unk\_BreakIngredient](Class-Atlas---commonfiles-%28T-W%29#unk_breakingredient) | - | - | source |
+| [Unk\_BreakIngredients](Class-Atlas---commonfiles-%28T-W%29#unk_breakingredients) | - | - | source |
+| [Unk\_BreakInput](Class-Atlas---commonfiles-%28T-W%29#unk_breakinput) | - | - | source |
+| [Unk\_BreakOutput](Class-Atlas---commonfiles-%28T-W%29#unk_breakoutput) | - | - | source |
+| [Unk\_BreakPacket](Class-Atlas---commonfiles-%28T-W%29#unk_breakpacket) | - | - | source |
+| [Unk\_BreakRecipe](Class-Atlas---commonfiles-%28T-W%29#unk_breakrecipe) | - | CLua | source |
+| [Unk\_BreakTemplate](Class-Atlas---commonfiles-%28T-W%29#unk_breaktemplate) | - | - | source |
+| [Unk\_BstrBlock](Class-Atlas---commonfiles-%28T-W%29#unk_bstrblock) | 0x18 (comment) | - | source |
+| [Unk\_BstrHolder](Class-Atlas---commonfiles-%28T-W%29#unk_bstrholder) | - | - | source |
+| [Unk\_BstrHolderRef](Class-Atlas---commonfiles-%28T-W%29#unk_bstrholderref) | - | - | source |
+| [Unk\_BuddyInputBase](Class-Atlas---commonfiles-%28T-W%29#unk_buddyinputbase) | - | - | source |
+| [Unk\_BuddyReadStream](Class-Atlas---commonfiles-%28T-W%29#unk_buddyreadstream) | - | CInputStream | source |
+| [Unk\_BuffPtrView](Class-Atlas---commonfiles-%28T-W%29#unk_buffptrview) | - | - | source |
+| [Unk\_CacheDataArray](Class-Atlas---commonfiles-%28T-W%29#unk_cachedataarray) | - | - | source |
+| [Unk\_CacheListener](Class-Atlas---commonfiles-%28T-W%29#unk_cachelistener) | - | - | source |
+| [Unk\_CacheListenerPtr](Class-Atlas---commonfiles-%28T-W%29#unk_cachelistenerptr) | 0x8 (pin) | - | source |
+| [Unk\_CashAttendEntry](Class-Atlas---commonfiles-%28T-W%29#unk_cashattendentry) | - | CPtred | source |
+| [Unk\_CashEnumTable](Class-Atlas---commonfiles-%28T-W%29#unk_cashenumtable) | - | - | source |
+| [Unk\_CashReader](Class-Atlas---commonfiles-%28T-W%29#unk_cashreader) | - | CIOBuffer, CInputStream | source |
+| [Unk\_CaSlot](Class-Atlas---commonfiles-%28T-W%29#unk_caslot) | - | - | source |
+| [Unk\_CaState](Class-Atlas---commonfiles-%28T-W%29#unk_castate) | - | - | source |
+| [Unk\_CaSwitches](Class-Atlas---commonfiles-%28T-W%29#unk_caswitches) | - | CFeatureManager | source |
+| [Unk\_ChapterReward](Class-Atlas---commonfiles-%28T-W%29#unk_chapterreward) | 0x40 (pin) | - | source |
+| [Unk\_CharBookMarkOwner](Class-Atlas---commonfiles-%28T-W%29#unk_charbookmarkowner) | - | CPtred | source |
+| [Unk\_CharUploadSNs](Class-Atlas---commonfiles-%28T-W%29#unk_charuploadsns) | - | - | source |
+| [Unk\_CommonBytes4](Class-Atlas---commonfiles-%28T-W%29#unk_commonbytes4) | - | - | source |
+| [Unk\_CommonCachedPacket](Class-Atlas---commonfiles-%28T-W%29#unk_commoncachedpacket) | 0x18 (pin) | - | source |
+| [Unk\_CommonFourInts](Class-Atlas---commonfiles-%28T-W%29#unk_commonfourints) | 0x10 (pin) | - | source |
+| [Unk\_CommonIntPair](Class-Atlas---commonfiles-%28T-W%29#unk_commonintpair) | 0x8 (pin) | - | source |
+| [Unk\_CommonLog](Class-Atlas---commonfiles-%28T-W%29#unk_commonlog) | - | CLogString | source |
+| [Unk\_CommonOwner](Class-Atlas---commonfiles-%28T-W%29#unk_commonowner) | 0x18 (pin) | - | source |
+| [Unk\_CommonPacket](Class-Atlas---commonfiles-%28T-W%29#unk_commonpacket) | 0x38 (pin) | COutPacket | source |
+| [Unk\_CommonPrice](Class-Atlas---commonfiles-%28T-W%29#unk_commonprice) | 0x10 (pin) | - | source |
+| [Unk\_CommonPriceList](Class-Atlas---commonfiles-%28T-W%29#unk_commonpricelist) | 0x20 (pin) | - | source |
+| [Unk\_CommonPriceRecord](Class-Atlas---commonfiles-%28T-W%29#unk_commonpricerecord) | 0x18 (pin) | - | source |
+| [Unk\_CommonPriceRecordList](Class-Atlas---commonfiles-%28T-W%29#unk_commonpricerecordlist) | 0x20 (pin) | - | source |
+| [Unk\_CommonResendQueue](Class-Atlas---commonfiles-%28T-W%29#unk_commonresendqueue) | 0x68 (pin) | - | source |
+| [Unk\_CommonTimedMap](Class-Atlas---commonfiles-%28T-W%29#unk_commontimedmap) | 0x50 (pin) | - | source |
+| [Unk\_CommonVec2](Class-Atlas---commonfiles-%28T-W%29#unk_commonvec2) | 0x8 (pin) | - | source |
+| [Unk\_CommonVec3](Class-Atlas---commonfiles-%28T-W%29#unk_commonvec3) | - | - | source |
+| [Unk\_CommonWireRecord](Class-Atlas---commonfiles-%28T-W%29#unk_commonwirerecord) | 0x20 (pin) | - | source |
+| [Unk\_CompareStat](Class-Atlas---commonfiles-%28T-W%29#unk_comparestat) | 0x10 (pin) | - | source |
+| [Unk\_CompressedStream](Class-Atlas---commonfiles-%28T-W%29#unk_compressedstream) | 0x88 (pin) | - | source |
+| [Unk\_ConstraintPoint](Class-Atlas---commonfiles-%28T-W%29#unk_constraintpoint) | 0xc (pin) | - | source |
+| [Unk\_ConstructionKey](Class-Atlas---commonfiles-%28T-W%29#unk_constructionkey) | - | - | source |
+| [Unk\_ConstVal](Class-Atlas---commonfiles-%28T-W%29#unk_constval) | 0x58 (comment) | - | source |
+| [Unk\_CountedContainer](Class-Atlas---commonfiles-%28T-W%29#unk_countedcontainer) | - | - | source |
+| [Unk\_Crc32](Class-Atlas---commonfiles-%28T-W%29#unk_crc32) | 0x10 (pin) | - | source |
+| [Unk\_CrsLog](Class-Atlas---commonfiles-%28T-W%29#unk_crslog) | - | CLogString | source |
+| [Unk\_CsIngVal](Class-Atlas---commonfiles-%28T-W%29#unk_csingval) | - | - | source |
+| [Unk\_CsVecView](Class-Atlas---commonfiles-%28T-W%29#unk_csvecview) | - | - | source |
+| [Unk\_CuArrayView](Class-Atlas---commonfiles-%28T-W%29#unk_cuarrayview) | - | - | source |
+| [Unk\_CubeBoxPtr](Class-Atlas---commonfiles-%28T-W%29#unk_cubeboxptr) | 0x18 (comment) | - | source |
+| [Unk\_CubeNewTag](Class-Atlas---commonfiles-%28T-W%29#unk_cubenewtag) | - | - | source |
+| [Unk\_CubePtr](Class-Atlas---commonfiles-%28T-W%29#unk_cubeptr) | 0x10 (comment) | - | source |
+| [Unk\_DayItemContext](Class-Atlas---commonfiles-%28T-W%29#unk_dayitemcontext) | 0x88 (pin) | CPtred | source |
+| [Unk\_DayTime](Class-Atlas---commonfiles-%28T-W%29#unk_daytime) | 0x4 (pin) | - | source |
+| [Unk\_DefenseScore](Class-Atlas---commonfiles-%28T-W%29#unk_defensescore) | - | - | source |
+| [Unk\_DropItemData](Class-Atlas---commonfiles-%28T-W%29#unk_dropitemdata) | - | CItemData | source |
+| [Unk\_DtA30](Class-Atlas---commonfiles-%28T-W%29#unk_dta30) | - | CPtred | source |
+| [Unk\_DtArr20](Class-Atlas---commonfiles-%28T-W%29#unk_dtarr20) | - | CPtred | source |
+| [Unk\_DtArr38](Class-Atlas---commonfiles-%28T-W%29#unk_dtarr38) | - | CPtred | source |
+| [Unk\_DTCtxArg](Class-Atlas---commonfiles-%28T-W%29#unk_dtctxarg) | - | - | source |
+| [Unk\_DTCtxPtr](Class-Atlas---commonfiles-%28T-W%29#unk_dtctxptr) | - | - | source |
+| [Unk\_DtSk20](Class-Atlas---commonfiles-%28T-W%29#unk_dtsk20) | - | CPtred | source |
+| [Unk\_DtSk28](Class-Atlas---commonfiles-%28T-W%29#unk_dtsk28) | - | CPtred | source |
+| [Unk\_DtW30](Class-Atlas---commonfiles-%28T-W%29#unk_dtw30) | - | CPtred | source |
+| [Unk\_DungeonTimedValue](Class-Atlas---commonfiles-%28T-W%29#unk_dungeontimedvalue) | - | - | source |
+| [Unk\_DynSetRef](Class-Atlas---commonfiles-%28T-W%29#unk_dynsetref) | - | - | source |
+| [Unk\_E16](Class-Atlas---commonfiles-%28T-W%29#unk_e16) | 0x10 (comment) | - | source |
+| [Unk\_E24](Class-Atlas---commonfiles-%28T-W%29#unk_e24) | - | - | source |
+| [Unk\_EnchantHistory](Class-Atlas---commonfiles-%28T-W%29#unk_enchanthistory) | 0x18 (pin) | - | source |
+| [Unk\_EnchantItemData](Class-Atlas---commonfiles-%28T-W%29#unk_enchantitemdata) | - | - | source |
+| [Unk\_EnchantKeyTraits](Class-Atlas---commonfiles-%28T-W%29#unk_enchantkeytraits) | - | ATL::CElementTraits<int> | source |
+| [Unk\_EnchantPtr](Class-Atlas---commonfiles-%28T-W%29#unk_enchantptr) | - | - | source |
+| [Unk\_EnchantRates](Class-Atlas---commonfiles-%28T-W%29#unk_enchantrates) | - | CItemEnchantUtil | source |
+| [Unk\_EnchantRead](Class-Atlas---commonfiles-%28T-W%29#unk_enchantread) | - | - | source |
+| [Unk\_EnchantStatSet](Class-Atlas---commonfiles-%28T-W%29#unk_enchantstatset) | - | CPtred | source |
+| [Unk\_EnchantWrite](Class-Atlas---commonfiles-%28T-W%29#unk_enchantwrite) | - | - | source |
+| [Unk\_EpicRestartRange](Class-Atlas---commonfiles-%28T-W%29#unk_epicrestartrange) | - | - | source |
+| [Unk\_EventBase](Class-Atlas---commonfiles-%28T-W%29#unk_eventbase) | - | - | source |
+| [Unk\_EventCore](Class-Atlas---commonfiles-%28T-W%29#unk_eventcore) | 0x50 (pin) | - | source |
+| [Unk\_EventCounters](Class-Atlas---commonfiles-%28T-W%29#unk_eventcounters) | - | - | source |
+| [Unk\_EventExtra](Class-Atlas---commonfiles-%28T-W%29#unk_eventextra) | 0x10 (pin) | - | source |
+| [Unk\_EventHolder](Class-Atlas---commonfiles-%28T-W%29#unk_eventholder) | - | CPtred, Unk_EventPayload | source |
+| [Unk\_EventItem](Class-Atlas---commonfiles-%28T-W%29#unk_eventitem) | 0x18 (pin) | - | source |
+| [Unk\_EventPayload](Class-Atlas---commonfiles-%28T-W%29#unk_eventpayload) | - | - | source |
+| [Unk\_EventPtr](Class-Atlas---commonfiles-%28T-W%29#unk_eventptr) | - | - | source |
+| [Unk\_EventReward40](Class-Atlas---commonfiles-%28T-W%29#unk_eventreward40) | - | - | source |
+| [Unk\_EventRewardList](Class-Atlas---commonfiles-%28T-W%29#unk_eventrewardlist) | - | - | source |
+| [Unk\_EventRewards](Class-Atlas---commonfiles-%28T-W%29#unk_eventrewards) | - | - | source |
+| [Unk\_ExchangeItemRef](Class-Atlas---commonfiles-%28T-W%29#unk_exchangeitemref) | 0xc (pin) | - | source |
+| [Unk\_ExpBase](Class-Atlas---commonfiles-%28T-W%29#unk_expbase) | 0x28 (pin) | - | source |
+| [Unk\_ExpCurve](Class-Atlas---commonfiles-%28T-W%29#unk_expcurve) | 0x20 (pin) | - | source |
+| [Unk\_False](Class-Atlas---commonfiles-%28T-W%29#unk_false) | - | - | source |
+| [Unk\_FieldNewTag](Class-Atlas---commonfiles-%28T-W%29#unk_fieldnewtag) | - | - | source |
+| [Unk\_<br>FieldObjectDropContext](Class-Atlas---commonfiles-%28T-W%29#unk_fieldobjectdropcontext) | 0x80 (pin) | CPtred | source |
+| [Unk\_<br>FieldObjectDropListContext](Class-Atlas---commonfiles-%28T-W%29#unk_fieldobjectdroplistcontext) | 0x98 (pin) | CPtred | source |
+| [Unk\_FieldPtr](Class-Atlas---commonfiles-%28T-W%29#unk_fieldptr) | 0x10 (comment) | - | source |
+| [Unk\_FieldTaxi](Class-Atlas---commonfiles-%28T-W%29#unk_fieldtaxi) | 0x8 (pin) | - | source |
+| [Unk\_FieldTimeSpan](Class-Atlas---commonfiles-%28T-W%29#unk_fieldtimespan) | 0x10 (pin) | - | source |
+| [Unk\_FileArchive](Class-Atlas---commonfiles-%28T-W%29#unk_filearchive) | 0x128 (pin) | - | source |
+| [Unk\_FileArchiveEntry](Class-Atlas---commonfiles-%28T-W%29#unk_filearchiveentry) | 0x28 (pin) | - | source |
+| [Unk\_FileArchiveIndex](Class-Atlas---commonfiles-%28T-W%29#unk_filearchiveindex) | 0x30 (pin) | - | source |
+| [Unk\_FileFailure](Class-Atlas---commonfiles-%28T-W%29#unk_filefailure) | 0x10 (pin) | - | source |
+| [Unk\_FishRange](Class-Atlas---commonfiles-%28T-W%29#unk_fishrange) | 0x8 (pin) | - | source |
+| [Unk\_FmtBuf](Class-Atlas---commonfiles-%28T-W%29#unk_fmtbuf) | - | - | source |
+| [Unk\_FmtBufBase](Class-Atlas---commonfiles-%28T-W%29#unk_fmtbufbase) | 0x210 (pin) | - | source |
+| [Unk\_FmtStringRef](Class-Atlas---commonfiles-%28T-W%29#unk_fmtstringref) | 0x10 (pin) | - | source |
+| [Unk\_FmtVal](Class-Atlas---commonfiles-%28T-W%29#unk_fmtval) | - | fmt::internal::Value | source |
+| [Unk\_FmtWriter](Class-Atlas---commonfiles-%28T-W%29#unk_fmtwriter) | - | fmt::internal::FormatterBase | source |
+| [Unk\_GachaLess](Class-Atlas---commonfiles-%28T-W%29#unk_gachaless) | - | - | source |
+| [Unk\_GameEventIntRange](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventintrange) | 0x8 (pin) | - | source |
+| [Unk\_GameEventStrPair](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventstrpair) | 0x10 (pin) | - | source |
+| [Unk\_GameEventTokenId](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventtokenid) | 0x4 (pin) | - | source |
+| [Unk\_GameEventValue258](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvalue258) | 0x38 (pin) | - | source |
+| [Unk\_GameEventValue408](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvalue408) | 0x8 (pin) | - | source |
+| [Unk\_GameEventValue8](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvalue8) | 0x38 (pin) | - | source |
+| [Unk\_GameEventValue88](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvalue88) | 0x38 (pin) | - | source |
+| [Unk\_GameEventValueC50](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvaluec50) | 0x48 (pin) | - | source |
+| [Unk\_GameEventValueDayItem](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvaluedayitem) | 0x78 (pin) | - | source |
+| [Unk\_<br>GameEventValueDungeonGroup](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvaluedungeongroup) | 0x40 (pin) | - | source |
+| [Unk\_<br>GameEventValueFieldObjectDrop](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvaluefieldobjectdrop) | 0x78 (pin) | - | source |
+| [Unk\_<br>GameEventValueFieldObjectDropList](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvaluefieldobjectdroplist) | 0x78 (pin) | - | source |
+| [Unk\_<br>GameEventValueFieldObjectDropList2](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvaluefieldobjectdroplist2) | 0x78 (pin) | Unk_GameEventValueFieldObjectDropList | source |
+| [Unk\_GameEventValueIdLists](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvalueidlists) | 0x78 (pin) | - | source |
+| [Unk\_GameEventValueIdSet](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvalueidset) | 0x40 (pin) | - | source |
+| [Unk\_GameEventValueSum](Class-Atlas---commonfiles-%28T-W%29#unk_gameeventvaluesum) | 0x48 (pin) | - | source |
+| [Unk\_GameRuleC00Context](Class-Atlas---commonfiles-%28T-W%29#unk_gamerulec00context) | - | CPtred | source |
+| [Unk\_GameRuleRateMap](Class-Atlas---commonfiles-%28T-W%29#unk_gameruleratemap) | - | - | source |
+| [Unk\_GEBoxPtr](Class-Atlas---commonfiles-%28T-W%29#unk_geboxptr) | - | - | source |
+| [Unk\_GEIn](Class-Atlas---commonfiles-%28T-W%29#unk_gein) | - | - | source |
+| [Unk\_GEManagerA](Class-Atlas---commonfiles-%28T-W%29#unk_gemanagera) | - | - | source |
+| [Unk\_GEManagerB](Class-Atlas---commonfiles-%28T-W%29#unk_gemanagerb) | - | - | source |
+| [Unk\_GemItemDataFlags](Class-Atlas---commonfiles-%28T-W%29#unk_gemitemdataflags) | - | - | source |
+| [Unk\_GEOut](Class-Atlas---commonfiles-%28T-W%29#unk_geout) | - | - | source |
+| [Unk\_GEReader](Class-Atlas---commonfiles-%28T-W%29#unk_gereader) | - | - | source |
+| [Unk\_GFRecord](Class-Atlas---commonfiles-%28T-W%29#unk_gfrecord) | 0x18 (pin) | - | source |
+| [Unk\_GiftInput](Class-Atlas---commonfiles-%28T-W%29#unk_giftinput) | - | - | source |
+| [Unk\_GiftItem](Class-Atlas---commonfiles-%28T-W%29#unk_giftitem) | - | CItemData | source |
+| [Unk\_GiftOutput](Class-Atlas---commonfiles-%28T-W%29#unk_giftoutput) | - | - | source |
+| [Unk\_GuildArr3](Class-Atlas---commonfiles-%28T-W%29#unk_guildarr3) | - | - | source |
+| [Unk\_GuildArray](Class-Atlas---commonfiles-%28T-W%29#unk_guildarray) | 0x20 (pin) | ATL::CAtlArray<unsigned<br>char> | source |
+| [Unk\_GuildBlob](Class-Atlas---commonfiles-%28T-W%29#unk_guildblob) | - | - | source |
+| [Unk\_GuildCharacter](Class-Atlas---commonfiles-%28T-W%29#unk_guildcharacter) | - | - | source |
+| [Unk\_GuildHist](Class-Atlas---commonfiles-%28T-W%29#unk_guildhist) | - | - | source |
+| [Unk\_GuildHistText](Class-Atlas---commonfiles-%28T-W%29#unk_guildhisttext) | 0x18 (pin) | - | source |
+| [Unk\_GuildMapLock](Class-Atlas---commonfiles-%28T-W%29#unk_guildmaplock) | 0x8 (pin) | - | source |
+| [Unk\_GuildMemberData](Class-Atlas---commonfiles-%28T-W%29#unk_guildmemberdata) | 0x90 (pin) | - | source |
+| [Unk\_GuildNameLock](Class-Atlas---commonfiles-%28T-W%29#unk_guildnamelock) | 0x8 (pin) | - | source |
+| [Unk\_GuildPair](Class-Atlas---commonfiles-%28T-W%29#unk_guildpair) | - | - | source |
+| [Unk\_GuildProfile](Class-Atlas---commonfiles-%28T-W%29#unk_guildprofile) | 0xf0 (pin) | - | source |
+| [Unk\_GuildRef](Class-Atlas---commonfiles-%28T-W%29#unk_guildref) | 0x10 (pin) | - | source |
+| [Unk\_GuildSeason](Class-Atlas---commonfiles-%28T-W%29#unk_guildseason) | 0x50 (pin) | - | source |
+| [Unk\_GuildShopOffer](Class-Atlas---commonfiles-%28T-W%29#unk_guildshopoffer) | 0x30 (pin) | CPtred | source |
+| [Unk\_GuildStrEntry](Class-Atlas---commonfiles-%28T-W%29#unk_guildstrentry) | 0x18 (pin) | - | source |
+| [Unk\_GuildStrRec](Class-Atlas---commonfiles-%28T-W%29#unk_guildstrrec) | 0x18 (pin) | - | source |
+| [Unk\_HistList](Class-Atlas---commonfiles-%28T-W%29#unk_histlist) | 0x10 (pin) | - | source |
+| [Unk\_HistRef](Class-Atlas---commonfiles-%28T-W%29#unk_histref) | 0x10 (pin) | - | source |
+| [Unk\_Holder10](Class-Atlas---commonfiles-%28T-W%29#unk_holder10) | - | - | source |
+| [Unk\_Holder10R](Class-Atlas---commonfiles-%28T-W%29#unk_holder10r) | - | - | source |
+| [Unk\_IngContRef](Class-Atlas---commonfiles-%28T-W%29#unk_ingcontref) | 0x10 (pin) | - | source |
+| [Unk\_IngHolder](Class-Atlas---commonfiles-%28T-W%29#unk_ingholder) | - | - | source |
+| [Unk\_IngRef](Class-Atlas---commonfiles-%28T-W%29#unk_ingref) | 0x10 (pin) | - | source |
+| [Unk\_IngVec](Class-Atlas---commonfiles-%28T-W%29#unk_ingvec) | 0x18 (pin) | - | source |
+| [Unk\_InnerA](Class-Atlas---commonfiles-%28T-W%29#unk_innera) | - | - | source |
+| [Unk\_InnerB](Class-Atlas---commonfiles-%28T-W%29#unk_innerb) | - | - | source |
+| [Unk\_Int3](Class-Atlas---commonfiles-%28T-W%29#unk_int3) | 0xc (pin) | - | source |
+| [Unk\_IntArr](Class-Atlas---commonfiles-%28T-W%29#unk_intarr) | 0x20 (pin) | - | source |
+| [Unk\_IntBox](Class-Atlas---commonfiles-%28T-W%29#unk_intbox) | - | - | source |
+| [Unk\_IntHolder](Class-Atlas---commonfiles-%28T-W%29#unk_intholder) | - | - | source |
+| [Unk\_IntOptionEntry](Class-Atlas---commonfiles-%28T-W%29#unk_intoptionentry) | - | - | source |
+| [Unk\_IntTriple](Class-Atlas---commonfiles-%28T-W%29#unk_inttriple) | 0xc (pin) | - | source |
+| [Unk\_It](Class-Atlas---commonfiles-%28T-W%29#unk_it) | 0x8 (pin) | - | source |
+| [Unk\_ItemAbleTwin](Class-Atlas---commonfiles-%28T-W%29#unk_itemabletwin) | - | - | source |
+| [Unk\_ItemOptionPicker](Class-Atlas---commonfiles-%28T-W%29#unk_itemoptionpicker) | - | - | source |
+| [Unk\_ItemOptionPreset](Class-Atlas---commonfiles-%28T-W%29#unk_itemoptionpreset) | - | CPtred | source |
+| [Unk\_ItemTagRewardContext](Class-Atlas---commonfiles-%28T-W%29#unk_itemtagrewardcontext) | 0x40 (pin) | CPtred | source |
+| [Unk\_ItemVec](Class-Atlas---commonfiles-%28T-W%29#unk_itemvec) | 0x18 (pin) | - | source |
+| [Unk\_JobNewTag](Class-Atlas---commonfiles-%28T-W%29#unk_jobnewtag) | - | - | source |
+| [Unk\_JobPtr](Class-Atlas---commonfiles-%28T-W%29#unk_jobptr) | 0x10 (comment) | - | source |
+| [Unk\_LapenAddFodder](Class-Atlas---commonfiles-%28T-W%29#unk_lapenaddfodder) | - | Unk_LapenItem | source |
+| [Unk\_LapenEquip](Class-Atlas---commonfiles-%28T-W%29#unk_lapenequip) | - | - | source |
+| [Unk\_LapenEquipped](Class-Atlas---commonfiles-%28T-W%29#unk_lapenequipped) | - | - | source |
+| [Unk\_LapenIngIter](Class-Atlas---commonfiles-%28T-W%29#unk_lapeningiter) | - | Unk_LapenIngIterBase | source |
+| [Unk\_LapenIngIterBase](Class-Atlas---commonfiles-%28T-W%29#unk_lapeningiterbase) | - | - | source |
+| [Unk\_LapenItem](Class-Atlas---commonfiles-%28T-W%29#unk_lapenitem) | - | - | source |
+| [Unk\_LapenPreview](Class-Atlas---commonfiles-%28T-W%29#unk_lapenpreview) | - | - | source |
+| [Unk\_LapenUnequip](Class-Atlas---commonfiles-%28T-W%29#unk_lapenunequip) | - | - | source |
+| [Unk\_LapenUpgrade](Class-Atlas---commonfiles-%28T-W%29#unk_lapenupgrade) | - | Unk_LapenItem | source |
+| [Unk\_LapenUpgradeResult](Class-Atlas---commonfiles-%28T-W%29#unk_lapenupgraderesult) | - | Unk_LapenItem | source |
+| [Unk\_List](Class-Atlas---commonfiles-%28T-W%29#unk_list) | - | - | source |
+| [Unk\_ListA](Class-Atlas---commonfiles-%28T-W%29#unk_lista) | - | Unk_List | source |
+| [Unk\_ListB](Class-Atlas---commonfiles-%28T-W%29#unk_listb) | - | Unk_List | source |
+| [Unk\_ListBox](Class-Atlas---commonfiles-%28T-W%29#unk_listbox) | - | CPtred | source |
+| [Unk\_LoginA](Class-Atlas---commonfiles-%28T-W%29#unk_logina) | 0x40 (pin) | - | source |
+| [Unk\_LoginB](Class-Atlas---commonfiles-%28T-W%29#unk_loginb) | 0x38 (pin) | - | source |
+| [Unk\_LoginC](Class-Atlas---commonfiles-%28T-W%29#unk_loginc) | 0x78 (pin) | - | source |
+| [Unk\_LoginD](Class-Atlas---commonfiles-%28T-W%29#unk_logind) | 0x48 (pin) | - | source |
+| [Unk\_LoginEnter](Class-Atlas---commonfiles-%28T-W%29#unk_loginenter) | 0x20 (pin) | - | source |
+| [Unk\_LoginHello](Class-Atlas---commonfiles-%28T-W%29#unk_loginhello) | 0xc (pin) | - | source |
+| [Unk\_LoginMachineId](Class-Atlas---commonfiles-%28T-W%29#unk_loginmachineid) | 0x10 (pin) | - | source |
+| [Unk\_LogInPacket](Class-Atlas---commonfiles-%28T-W%29#unk_loginpacket) | - | - | source |
+| [Unk\_LoginPing](Class-Atlas---commonfiles-%28T-W%29#unk_loginping) | 0x10 (pin) | - | source |
+| [Unk\_LogOutPacket](Class-Atlas---commonfiles-%28T-W%29#unk_logoutpacket) | - | - | source |
+| [Unk\_LuaState](Class-Atlas---commonfiles-%28T-W%29#unk_luastate) | - | CLua | source |
+| [Unk\_MaidLimitSlot](Class-Atlas---commonfiles-%28T-W%29#unk_maidlimitslot) | - | - | source |
+| [Unk\_MaidRule](Class-Atlas---commonfiles-%28T-W%29#unk_maidrule) | - | - | source |
+| [Unk\_MailPtr](Class-Atlas---commonfiles-%28T-W%29#unk_mailptr) | - | - | source |
+| [Unk\_MentorDetailPacket](Class-Atlas---commonfiles-%28T-W%29#unk_mentordetailpacket) | - | - | source |
+| [Unk\_MentorEmptyPacket](Class-Atlas---commonfiles-%28T-W%29#unk_mentoremptypacket) | - | - | source |
+| [Unk\_MentorIdPacket](Class-Atlas---commonfiles-%28T-W%29#unk_mentoridpacket) | - | - | source |
+| [Unk\_MentorListPacket](Class-Atlas---commonfiles-%28T-W%29#unk_mentorlistpacket) | - | - | source |
+| [Unk\_MentorNamePacket](Class-Atlas---commonfiles-%28T-W%29#unk_mentornamepacket) | - | - | source |
+| [Unk\_MentorReader](Class-Atlas---commonfiles-%28T-W%29#unk_mentorreader) | - | - | source |
+| [Unk\_MentorResultPacket](Class-Atlas---commonfiles-%28T-W%29#unk_mentorresultpacket) | - | - | source |
+| [Unk\_MentorTwoIdPacket](Class-Atlas---commonfiles-%28T-W%29#unk_mentortwoidpacket) | - | - | source |
+| [Unk\_MentorTwoValuePacket](Class-Atlas---commonfiles-%28T-W%29#unk_mentortwovaluepacket) | - | - | source |
+| [Unk\_MentorValuePacket](Class-Atlas---commonfiles-%28T-W%29#unk_mentorvaluepacket) | - | - | source |
+| [Unk\_MentorWriter](Class-Atlas---commonfiles-%28T-W%29#unk_mentorwriter) | - | - | source |
+| [Unk\_MeratConfig](Class-Atlas---commonfiles-%28T-W%29#unk_meratconfig) | - | - | source |
+| [Unk\_MeratDefaultIcon](Class-Atlas---commonfiles-%28T-W%29#unk_meratdefaulticon) | - | - | source |
+| [Unk\_MeratHomeLayout](Class-Atlas---commonfiles-%28T-W%29#unk_merathomelayout) | - | - | source |
+| [Unk\_MeratItemOwner](Class-Atlas---commonfiles-%28T-W%29#unk_meratitemowner) | - | - | source |
+| [Unk\_MeratItemUgc](Class-Atlas---commonfiles-%28T-W%29#unk_meratitemugc) | - | CItemUgc | source |
+| [Unk\_MeratJobLimit](Class-Atlas---commonfiles-%28T-W%29#unk_meratjoblimit) | - | - | source |
+| [Unk\_MeratLog](Class-Atlas---commonfiles-%28T-W%29#unk_meratlog) | - | CLogString | source |
+| [Unk\_MeratMusicScore](Class-Atlas---commonfiles-%28T-W%29#unk_meratmusicscore) | - | CPtred | source |
+| [Unk\_MeratPriceTable](Class-Atlas---commonfiles-%28T-W%29#unk_meratpricetable) | - | CLua | source |
+| [Unk\_MeratProductKey](Class-Atlas---commonfiles-%28T-W%29#unk_meratproductkey) | 0x10 (pin) | - | source |
+| [Unk\_MinBytes](Class-Atlas---commonfiles-%28T-W%29#unk_minbytes) | 0x4 (pin) | - | source |
+| [Unk\_MinUtf8](Class-Atlas---commonfiles-%28T-W%29#unk_minutf8) | 0x4 (pin) | - | source |
+| [Unk\_MinWide](Class-Atlas---commonfiles-%28T-W%29#unk_minwide) | 0x4 (pin) | - | source |
+| [Unk\_MmSaleCtx](Class-Atlas---commonfiles-%28T-W%29#unk_mmsalectx) | - | PreminmMarketSaleEventContext | source |
+| [Unk\_MusicNoteBlock](Class-Atlas---commonfiles-%28T-W%29#unk_musicnoteblock) | - | - | source |
+| [Unk\_MusicScoreInfo](Class-Atlas---commonfiles-%28T-W%29#unk_musicscoreinfo) | - | - | source |
+| [Unk\_MusicSrcView](Class-Atlas---commonfiles-%28T-W%29#unk_musicsrcview) | - | - | source |
+| [Unk\_Mv30](Class-Atlas---commonfiles-%28T-W%29#unk_mv30) | - | - | source |
+| [Unk\_NametagActor](Class-Atlas---commonfiles-%28T-W%29#unk_nametagactor) | - | - | source |
+| [Unk\_NametagChar](Class-Atlas---commonfiles-%28T-W%29#unk_nametagchar) | - | CPtred | source |
+| [Unk\_NametagFlags](Class-Atlas---commonfiles-%28T-W%29#unk_nametagflags) | - | - | source |
+| [Unk\_NametagScore](Class-Atlas---commonfiles-%28T-W%29#unk_nametagscore) | - | Unk_IntTriple | source |
+| [Unk\_NarrowLimit](Class-Atlas---commonfiles-%28T-W%29#unk_narrowlimit) | 0x4 (pin) | - | source |
+| [Unk\_NarrowMaximum](Class-Atlas---commonfiles-%28T-W%29#unk_narrowmaximum) | 0x4 (pin) | - | source |
+| [Unk\_NpcCapsule](Class-Atlas---commonfiles-%28T-W%29#unk_npccapsule) | 0xc (pin) | - | source |
+| [Unk\_NpcCorpse](Class-Atlas---commonfiles-%28T-W%29#unk_npccorpse) | 0x58 (pin) | - | source |
+| [Unk\_NpcDead](Class-Atlas---commonfiles-%28T-W%29#unk_npcdead) | 0x58 (pin) | - | source |
+| [Unk\_NpcDrop](Class-Atlas---commonfiles-%28T-W%29#unk_npcdrop) | 0x88 (pin) | - | source |
+| [Unk\_NpcEffect](Class-Atlas---commonfiles-%28T-W%29#unk_npceffect) | 0x98 (pin) | - | source |
+| [Unk\_NpcInteract](Class-Atlas---commonfiles-%28T-W%29#unk_npcinteract) | 0x20 (pin) | - | source |
+| [Unk\_NpcLookAt](Class-Atlas---commonfiles-%28T-W%29#unk_npclookat) | 0xc (pin) | - | source |
+| [Unk\_NpcModel](Class-Atlas---commonfiles-%28T-W%29#unk_npcmodel) | 0x20 (pin) | - | source |
+| [Unk\_NpcNormal](Class-Atlas---commonfiles-%28T-W%29#unk_npcnormal) | 0x28 (pin) | - | source |
+| [Unk\_NpcPush](Class-Atlas---commonfiles-%28T-W%29#unk_npcpush) | 0xc (pin) | - | source |
+| [Unk\_NpcRecord](Class-Atlas---commonfiles-%28T-W%29#unk_npcrecord) | - | CPtred | source |
+| [Unk\_NpcShape](Class-Atlas---commonfiles-%28T-W%29#unk_npcshape) | 0x20 (pin) | - | source |
+| [Unk\_NpcShopLog](Class-Atlas---commonfiles-%28T-W%29#unk_npcshoplog) | - | CLogString | source |
+| [Unk\_NpcSkill](Class-Atlas---commonfiles-%28T-W%29#unk_npcskill) | 0x48 (pin) | - | source |
+| [Unk\_NpcStat](Class-Atlas---commonfiles-%28T-W%29#unk_npcstat) | 0x138 (pin) | - | source |
+| [Unk\_OffenseScore](Class-Atlas---commonfiles-%28T-W%29#unk_offensescore) | - | - | source |
+| [Unk\_OptionMgr](Class-Atlas---commonfiles-%28T-W%29#unk_optionmgr) | - | CItemOptionTable | source |
+| [Unk\_OSData](Class-Atlas---commonfiles-%28T-W%29#unk_osdata) | 0xe0 (pin) | - | source |
+| [Unk\_OSInput](Class-Atlas---commonfiles-%28T-W%29#unk_osinput) | - | - | source |
+| [Unk\_OSNumber](Class-Atlas---commonfiles-%28T-W%29#unk_osnumber) | - | - | source |
+| [Unk\_P8](Class-Atlas---commonfiles-%28T-W%29#unk_p8) | - | - | source |
+| [Unk\_PairHolder](Class-Atlas---commonfiles-%28T-W%29#unk_pairholder) | - | - | source |
+| [Unk\_PairI64B](Class-Atlas---commonfiles-%28T-W%29#unk_pairi64b) | - | - | source |
+| [Unk\_PairMember](Class-Atlas---commonfiles-%28T-W%29#unk_pairmember) | - | - | source |
+| [Unk\_PairU32](Class-Atlas---commonfiles-%28T-W%29#unk_pairu32) | - | - | source |
+| [Unk\_PayloadReader](Class-Atlas---commonfiles-%28T-W%29#unk_payloadreader) | - | Unk_SPDReader | source |
+| [Unk\_PetGroupPtr](Class-Atlas---commonfiles-%28T-W%29#unk_petgroupptr) | 0x10 (comment) | - | source |
+| [Unk\_PetLock](Class-Atlas---commonfiles-%28T-W%29#unk_petlock) | 0x8 (pin) | - | source |
+| [Unk\_PetRowTable](Class-Atlas---commonfiles-%28T-W%29#unk_petrowtable) | - | Unk_SingletonObj | source |
+| [Unk\_PktIn](Class-Atlas---commonfiles-%28T-W%29#unk_pktin) | - | - | source |
+| [Unk\_PktNewTag](Class-Atlas---commonfiles-%28T-W%29#unk_pktnewtag) | - | - | source |
+| [Unk\_PktOut](Class-Atlas---commonfiles-%28T-W%29#unk_pktout) | - | - | source |
+| [Unk\_PktPtr](Class-Atlas---commonfiles-%28T-W%29#unk_pktptr) | - | - | source |
+| [Unk\_PktSerializable](Class-Atlas---commonfiles-%28T-W%29#unk_pktserializable) | - | - | source |
+| [Unk\_PktStream](Class-Atlas---commonfiles-%28T-W%29#unk_pktstream) | - | - | source |
+| [Unk\_PositionConstraint](Class-Atlas---commonfiles-%28T-W%29#unk_positionconstraint) | 0x18 (pin) | - | source |
+| [Unk\_PriceHolder](Class-Atlas---commonfiles-%28T-W%29#unk_priceholder) | - | - | source |
+| [Unk\_PriceHousing](Class-Atlas---commonfiles-%28T-W%29#unk_pricehousing) | 0x18 (pin) | - | source |
+| [Unk\_PriceSalary](Class-Atlas---commonfiles-%28T-W%29#unk_pricesalary) | 0x8 (pin) | - | source |
+| [Unk\_ProdRef](Class-Atlas---commonfiles-%28T-W%29#unk_prodref) | - | - | source |
+| [Unk\_ProxyInput](Class-Atlas---commonfiles-%28T-W%29#unk_proxyinput) | - | - | source |
+| [Unk\_ProxyPacketPrefix](Class-Atlas---commonfiles-%28T-W%29#unk_proxypacketprefix) | - | - | source |
+| [Unk\_ProxyStaticMap](Class-Atlas---commonfiles-%28T-W%29#unk_proxystaticmap) | 0x30 (pin) | - | source |
+| [Unk\_ProxyStaticTreeA](Class-Atlas---commonfiles-%28T-W%29#unk_proxystatictreea) | 0x10 (pin) | - | source |
+| [Unk\_ProxyStaticTreeB](Class-Atlas---commonfiles-%28T-W%29#unk_proxystatictreeb) | 0x10 (pin) | - | source |
+| [Unk\_Q8](Class-Atlas---commonfiles-%28T-W%29#unk_q8) | - | - | source |
+| [Unk\_QmChecker](Class-Atlas---commonfiles-%28T-W%29#unk_qmchecker) | - | - | source |
+| [Unk\_QmPlayer](Class-Atlas---commonfiles-%28T-W%29#unk_qmplayer) | - | - | source |
+| [Unk\_QmPlayerState](Class-Atlas---commonfiles-%28T-W%29#unk_qmplayerstate) | - | - | source |
+| [Unk\_QmPortal](Class-Atlas---commonfiles-%28T-W%29#unk_qmportal) | 0x148 (pin) | - | source |
+| [Unk\_QmRange](Class-Atlas---commonfiles-%28T-W%29#unk_qmrange) | - | - | source |
+| [Unk\_QuadInt](Class-Atlas---commonfiles-%28T-W%29#unk_quadint) | - | - | source |
+| [Unk\_QueryObj](Class-Atlas---commonfiles-%28T-W%29#unk_queryobj) | - | - | source |
+| [Unk\_QuestCondition](Class-Atlas---commonfiles-%28T-W%29#unk_questcondition) | - | - | source |
+| [Unk\_QuestIdIs](Class-Atlas---commonfiles-%28T-W%29#unk_questidis) | - | - | source |
+| [Unk\_QuestIdOrder](Class-Atlas---commonfiles-%28T-W%29#unk_questidorder) | - | Unk_BinaryFunction | source |
+| [Unk\_QuestIdsPtrView](Class-Atlas---commonfiles-%28T-W%29#unk_questidsptrview) | - | - | source |
+| [Unk\_QuestLevelAbove](Class-Atlas---commonfiles-%28T-W%29#unk_questlevelabove) | - | - | source |
+| [Unk\_QuestLevelAbove2](Class-Atlas---commonfiles-%28T-W%29#unk_questlevelabove2) | - | - | source |
+| [Unk\_QuestLevelFree](Class-Atlas---commonfiles-%28T-W%29#unk_questlevelfree) | - | - | source |
+| [Unk\_QuestMaskRange](Class-Atlas---commonfiles-%28T-W%29#unk_questmaskrange) | - | Unk_Z16i | source |
+| [Unk\_QuestMaskView](Class-Atlas---commonfiles-%28T-W%29#unk_questmaskview) | 0x40 (pin) | - | source |
+| [Unk\_QuestPrevIs](Class-Atlas---commonfiles-%28T-W%29#unk_questprevis) | - | - | source |
+| [Unk\_QuestRewardCalc](Class-Atlas---commonfiles-%28T-W%29#unk_questrewardcalc) | 0x18 (pin) | - | source |
+| [Unk\_RangeBytes](Class-Atlas---commonfiles-%28T-W%29#unk_rangebytes) | 0x8 (pin) | - | source |
+| [Unk\_RangeProperty](Class-Atlas---commonfiles-%28T-W%29#unk_rangeproperty) | 0x78 (pin) | Unk_RangeShape | source |
+| [Unk\_RangeShape](Class-Atlas---commonfiles-%28T-W%29#unk_rangeshape) | 0x40 (pin) | - | source |
+| [Unk\_RangeUtf8](Class-Atlas---commonfiles-%28T-W%29#unk_rangeutf8) | 0x8 (pin) | - | source |
+| [Unk\_Rec48](Class-Atlas---commonfiles-%28T-W%29#unk_rec48) | 0x48 (pin) | - | source |
+| [Unk\_RecA](Class-Atlas---commonfiles-%28T-W%29#unk_reca) | - | - | source |
+| [Unk\_RecB](Class-Atlas---commonfiles-%28T-W%29#unk_recb) | - | - | source |
+| [Unk\_Ref16](Class-Atlas---commonfiles-%28T-W%29#unk_ref16) | - | - | source |
+| [Unk\_RefRec](Class-Atlas---commonfiles-%28T-W%29#unk_refrec) | - | - | source |
+| [Unk\_RefT](Class-Atlas---commonfiles-%28T-W%29#unk_reft) | - | Unk_Ref16 | source |
+| [Unk\_RegionTagHit](Class-Atlas---commonfiles-%28T-W%29#unk_regiontaghit) | - | - | source |
+| [Unk\_RewardMap](Class-Atlas---commonfiles-%28T-W%29#unk_rewardmap) | 0x10 (pin) | - | source |
+| [Unk\_RewardPair](Class-Atlas---commonfiles-%28T-W%29#unk_rewardpair) | - | - | source |
+| [Unk\_Rgb3b](Class-Atlas---commonfiles-%28T-W%29#unk_rgb3b) | 0x3 (comment) | - | source |
+| [Unk\_RuAux](Class-Atlas---commonfiles-%28T-W%29#unk_ruaux) | - | CPtred | source |
+| [Unk\_RuManager](Class-Atlas---commonfiles-%28T-W%29#unk_rumanager) | - | - | source |
+| [Unk\_SaleCtxPtrView](Class-Atlas---commonfiles-%28T-W%29#unk_salectxptrview) | - | - | source |
+| [Unk\_SATypeInfo](Class-Atlas---commonfiles-%28T-W%29#unk_satypeinfo) | 0x20 (comment) | - | source |
+| [Unk\_ScriptChoice](Class-Atlas---commonfiles-%28T-W%29#unk_scriptchoice) | 0x18 (pin) | - | source |
+| [Unk\_ScriptPtr](Class-Atlas---commonfiles-%28T-W%29#unk_scriptptr) | 0x10 (comment) | - | source |
+| [Unk\_ServerClock](Class-Atlas---commonfiles-%28T-W%29#unk_serverclock) | - | - | source |
+| [Unk\_ShopLifeRef](Class-Atlas---commonfiles-%28T-W%29#unk_shopliferef) | 0x10 (pin) | - | source |
+| [Unk\_ShutdownInput](Class-Atlas---commonfiles-%28T-W%29#unk_shutdowninput) | - | - | source |
+| [Unk\_ShutdownOutput](Class-Atlas---commonfiles-%28T-W%29#unk_shutdownoutput) | - | - | source |
+| [Unk\_SkillBlock150](Class-Atlas---commonfiles-%28T-W%29#unk_skillblock150) | 0x10 (pin) | - | source |
+| [Unk\_SkillBlock160](Class-Atlas---commonfiles-%28T-W%29#unk_skillblock160) | 0x10 (pin) | - | source |
+| [Unk\_SkillBlock170](Class-Atlas---commonfiles-%28T-W%29#unk_skillblock170) | 0x8 (pin) | - | source |
+| [Unk\_SkillBlockA4](Class-Atlas---commonfiles-%28T-W%29#unk_skillblocka4) | 0xc (pin) | - | source |
+| [Unk\_SkillBlockB0](Class-Atlas---commonfiles-%28T-W%29#unk_skillblockb0) | 0xa0 (pin) | - | source |
+| [Unk\_SkillFlags](Class-Atlas---commonfiles-%28T-W%29#unk_skillflags) | - | StanceTable | source |
+| [Unk\_SkillOverlapCondition](Class-Atlas---commonfiles-%28T-W%29#unk_skilloverlapcondition) | 0x18 (pin) | - | source |
+| [Unk\_SkillSensor](Class-Atlas---commonfiles-%28T-W%29#unk_skillsensor) | 0x60 (pin) | Unk_RangeShape | source |
+| [Unk\_SkillWeapon](Class-Atlas---commonfiles-%28T-W%29#unk_skillweapon) | 0x8 (pin) | - | source |
+| [Unk\_SockItemMsg](Class-Atlas---commonfiles-%28T-W%29#unk_sockitemmsg) | - | - | source |
+| [Unk\_SockItemOne](Class-Atlas---commonfiles-%28T-W%29#unk_sockitemone) | - | - | source |
+| [Unk\_SockItemPair](Class-Atlas---commonfiles-%28T-W%29#unk_sockitempair) | - | - | source |
+| [Unk\_SockMsg](Class-Atlas---commonfiles-%28T-W%29#unk_sockmsg) | - | - | source |
+| [Unk\_SockMsgF](Class-Atlas---commonfiles-%28T-W%29#unk_sockmsgf) | - | Unk_SockMsg | source |
+| [Unk\_SockMsgGem](Class-Atlas---commonfiles-%28T-W%29#unk_sockmsggem) | - | Unk_SockMsg | source |
+| [Unk\_SockMsgI64](Class-Atlas---commonfiles-%28T-W%29#unk_sockmsgi64) | - | Unk_SockMsg | source |
+| [Unk\_SockUidCountSlot](Class-Atlas---commonfiles-%28T-W%29#unk_sockuidcountslot) | - | - | source |
+| [Unk\_SockUidIntByte](Class-Atlas---commonfiles-%28T-W%29#unk_sockuidintbyte) | - | - | source |
+| [Unk\_SockUidList](Class-Atlas---commonfiles-%28T-W%29#unk_sockuidlist) | - | - | source |
+| [Unk\_SockUidPair](Class-Atlas---commonfiles-%28T-W%29#unk_sockuidpair) | - | - | source |
+| [Unk\_SPD0](Class-Atlas---commonfiles-%28T-W%29#unk_spd0) | 0x20 (pin) | - | source |
+| [Unk\_SPDA](Class-Atlas---commonfiles-%28T-W%29#unk_spda) | 0x28 (pin) | - | source |
+| [Unk\_SPDB](Class-Atlas---commonfiles-%28T-W%29#unk_spdb) | 0x38 (pin) | - | source |
+| [Unk\_SPDByteRange](Class-Atlas---commonfiles-%28T-W%29#unk_spdbyterange) | 0x2 (pin) | - | source |
+| [Unk\_SPDC](Class-Atlas---commonfiles-%28T-W%29#unk_spdc) | 0x14 (pin) | - | source |
+| [Unk\_SPDE](Class-Atlas---commonfiles-%28T-W%29#unk_spde) | 0x10 (pin) | - | source |
+| [Unk\_SPDF](Class-Atlas---commonfiles-%28T-W%29#unk_spdf) | 0x58 (pin) | - | source |
+| [Unk\_SPDG](Class-Atlas---commonfiles-%28T-W%29#unk_spdg) | 0x20 (pin) | - | source |
+| [Unk\_SPDH](Class-Atlas---commonfiles-%28T-W%29#unk_spdh) | 0x10 (pin) | - | source |
+| [Unk\_SPDI](Class-Atlas---commonfiles-%28T-W%29#unk_spdi) | 0x30 (pin) | - | source |
+| [Unk\_SPDJ](Class-Atlas---commonfiles-%28T-W%29#unk_spdj) | - | - | source |
+| [Unk\_SPDK](Class-Atlas---commonfiles-%28T-W%29#unk_spdk) | 0x10 (pin) | - | source |
+| [Unk\_SPDReader](Class-Atlas---commonfiles-%28T-W%29#unk_spdreader) | - | CIOBuffer, CInputStream | source |
+| [Unk\_StatOptPtr](Class-Atlas---commonfiles-%28T-W%29#unk_statoptptr) | - | - | source |
+| [Unk\_StlTag](Class-Atlas---commonfiles-%28T-W%29#unk_stltag) | - | - | source |
+| [Unk\_StopWatchCallback](Class-Atlas---commonfiles-%28T-W%29#unk_stopwatchcallback) | - | - | source |
+| [Unk\_Str16](Class-Atlas---commonfiles-%28T-W%29#unk_str16) | - | - | source |
+| [Unk\_StreamTest](Class-Atlas---commonfiles-%28T-W%29#unk_streamtest) | - | - | source |
+| [Unk\_StreamWrapper](Class-Atlas---commonfiles-%28T-W%29#unk_streamwrapper) | - | - | source |
+| [Unk\_StringMgr](Class-Atlas---commonfiles-%28T-W%29#unk_stringmgr) | - | CommonString | source |
+| [Unk\_StringOptionEntry](Class-Atlas---commonfiles-%28T-W%29#unk_stringoptionentry) | - | - | source |
+| [Unk\_StrVec](Class-Atlas---commonfiles-%28T-W%29#unk_strvec) | 0x18 (pin) | - | source |
+| [Unk\_TalkContentPtr](Class-Atlas---commonfiles-%28T-W%29#unk_talkcontentptr) | - | - | source |
+| [Unk\_TimeFormat](Class-Atlas---commonfiles-%28T-W%29#unk_timeformat) | 0x10 (pin) | - | source |
+| [Unk\_TimeRange](Class-Atlas---commonfiles-%28T-W%29#unk_timerange) | 0x10 (pin) | - | source |
+| [Unk\_TIter](Class-Atlas---commonfiles-%28T-W%29#unk_titer) | - | - | source |
+| [Unk\_TIterBool](Class-Atlas---commonfiles-%28T-W%29#unk_titerbool) | - | - | source |
+| [Unk\_TiXmlAttribute](Class-Atlas---commonfiles-%28T-W%29#unk_tixmlattribute) | 0x40 (pin) | - | source |
+| [Unk\_TiXmlAttributeSet](Class-Atlas---commonfiles-%28T-W%29#unk_tixmlattributeset) | - | - | source |
+| [Unk\_TNode](Class-Atlas---commonfiles-%28T-W%29#unk_tnode) | - | - | source |
+| [Unk\_TOEntity](Class-Atlas---commonfiles-%28T-W%29#unk_toentity) | - | - | source |
+| [Unk\_TOField](Class-Atlas---commonfiles-%28T-W%29#unk_tofield) | - | - | source |
+| [Unk\_TOList](Class-Atlas---commonfiles-%28T-W%29#unk_tolist) | - | - | source |
+| [Unk\_TOPtr](Class-Atlas---commonfiles-%28T-W%29#unk_toptr) | - | - | source |
+| [Unk\_TORecord](Class-Atlas---commonfiles-%28T-W%29#unk_torecord) | 0x20 (pin) | - | source |
+| [Unk\_TOTraits](Class-Atlas---commonfiles-%28T-W%29#unk_totraits) | - | ATL::CElementTraits<unsigned<br>int> | source |
+| [Unk\_TreeLayout](Class-Atlas---commonfiles-%28T-W%29#unk_treelayout) | - | - | source |
+| [Unk\_TreeValue](Class-Atlas---commonfiles-%28T-W%29#unk_treevalue) | - | - | source |
+| [Unk\_TrigPvpA](Class-Atlas---commonfiles-%28T-W%29#unk_trigpvpa) | 0x40 (pin) | - | source |
+| [Unk\_TrigPvpB](Class-Atlas---commonfiles-%28T-W%29#unk_trigpvpb) | 0x48 (pin) | - | source |
+| [Unk\_TrophyKey](Class-Atlas---commonfiles-%28T-W%29#unk_trophykey) | 0x8 (pin) | - | source |
+| [Unk\_Tup8](Class-Atlas---commonfiles-%28T-W%29#unk_tup8) | - | - | source |
+| [Unk\_TVal](Class-Atlas---commonfiles-%28T-W%29#unk_tval) | - | - | source |
+| [Unk\_UceAttachment](Class-Atlas---commonfiles-%28T-W%29#unk_uceattachment) | 0x14 (pin) | - | source |
+| [Unk\_UceMail](Class-Atlas---commonfiles-%28T-W%29#unk_ucemail) | 0x38 (pin) | - | source |
+| [Unk\_UceNotify](Class-Atlas---commonfiles-%28T-W%29#unk_ucenotify) | 0x38 (pin) | - | source |
+| [Unk\_UGCFloor](Class-Atlas---commonfiles-%28T-W%29#unk_ugcfloor) | 0x8 (pin) | - | source |
+| [Unk\_UGCGroup](Class-Atlas---commonfiles-%28T-W%29#unk_ugcgroup) | 0xc0 (pin) | - | source |
+| [Unk\_UgcItemInfoView](Class-Atlas---commonfiles-%28T-W%29#unk_ugciteminfoview) | - | - | source |
+| [Unk\_UgcMusicInfo](Class-Atlas---commonfiles-%28T-W%29#unk_ugcmusicinfo) | 0x20 (pin) | - | source |
+| [Unk\_UgcNullKey](Class-Atlas---commonfiles-%28T-W%29#unk_ugcnullkey) | 0x8 (comment) | - | source |
+| [Unk\_UgcRideeMgr](Class-Atlas---commonfiles-%28T-W%29#unk_ugcrideemgr) | - | Unk_SingletonObj | source |
+| [Unk\_UIntArr](Class-Atlas---commonfiles-%28T-W%29#unk_uintarr) | 0x20 (pin) | - | source |
+| [Unk\_UIPair](Class-Atlas---commonfiles-%28T-W%29#unk_uipair) | - | - | source |
+| [Unk\_UserProxy](Class-Atlas---commonfiles-%28T-W%29#unk_userproxy) | 0x350 (pin) | - | source |
+| [Unk\_UserProxyBits](Class-Atlas---commonfiles-%28T-W%29#unk_userproxybits) | 0x1 (pin) | - | source |
+| [Unk\_UserProxyClubPacket](Class-Atlas---commonfiles-%28T-W%29#unk_userproxyclubpacket) | 0x68 (pin) | - | source |
+| [Unk\_UserProxyColor](Class-Atlas---commonfiles-%28T-W%29#unk_userproxycolor) | 0xc (pin) | - | source |
+| [Unk\_UserProxyConstLock](Class-Atlas---commonfiles-%28T-W%29#unk_userproxyconstlock) | 0x8 (pin) | - | source |
+| [Unk\_UserProxyFlagsPacket](Class-Atlas---commonfiles-%28T-W%29#unk_userproxyflagspacket) | 0x18 (pin) | - | source |
+| [Unk\_UserProxyItemData](Class-Atlas---commonfiles-%28T-W%29#unk_userproxyitemdata) | - | CPtred | source |
+| [Unk\_UserProxyLabel](Class-Atlas---commonfiles-%28T-W%29#unk_userproxylabel) | 0x20 (pin) | - | source |
+| [Unk\_UserProxyPtr](Class-Atlas---commonfiles-%28T-W%29#unk_userproxyptr) | 0x10 (comment) | - | source |
+| [Unk\_UserProxyStatsPacket](Class-Atlas---commonfiles-%28T-W%29#unk_userproxystatspacket) | 0x18 (pin) | - | source |
+| [Unk\_<br>UserProxySummaryPacket](Class-Atlas---commonfiles-%28T-W%29#unk_userproxysummarypacket) | 0xa8 (pin) | - | source |
+| [Unk\_UserProxyTriggerText](Class-Atlas---commonfiles-%28T-W%29#unk_userproxytriggertext) | 0x18 (pin) | - | source |
+| [Unk\_V3](Class-Atlas---commonfiles-%28T-W%29#unk_v3) | - | - | source |
+| [Unk\_VDtor](Class-Atlas---commonfiles-%28T-W%29#unk_vdtor) | - | - | source |
+| [Unk\_Vec3f](Class-Atlas---commonfiles-%28T-W%29#unk_vec3f) | - | - | source |
+| [Unk\_VftableEmitTag](Class-Atlas---commonfiles-%28T-W%29#unk_vftableemittag) | - | - | source |
+| [Unk\_WcIt](Class-Atlas---commonfiles-%28T-W%29#unk_wcit) | - | - | source |
+| [Unk\_WcPtrFn](Class-Atlas---commonfiles-%28T-W%29#unk_wcptrfn) | - | - | source |
+| [Unk\_WcPtrPair](Class-Atlas---commonfiles-%28T-W%29#unk_wcptrpair) | - | - | source |
+| [Unk\_WcSelf](Class-Atlas---commonfiles-%28T-W%29#unk_wcself) | - | - | source |
+| [Unk\_WideMaximum](Class-Atlas---commonfiles-%28T-W%29#unk_widemaximum) | 0x4 (pin) | - | source |
+| [Unk\_WideRange](Class-Atlas---commonfiles-%28T-W%29#unk_widerange) | 0x8 (pin) | - | source |
+| [Unk\_Z16](Class-Atlas---commonfiles-%28T-W%29#unk_z16) | - | - | source |
+| [Unk\_Z16i](Class-Atlas---commonfiles-%28T-W%29#unk_z16i) | - | - | source |
+| [Unk\_Z24](Class-Atlas---commonfiles-%28T-W%29#unk_z24) | - | - | source |
 | [UnlimitedEnchantOption](Class-Atlas---commonfiles-%28T-W%29#unlimitedenchantoption) | 0x38 (pin) | CPtred | source |
 | [UnlimitedEnchantTable](Class-Atlas---commonfiles-%28T-W%29#unlimitedenchanttable) | 0x68 (pin) | TSingleton<UnlimitedEnchantTable>,<br>CValidData<UnlimitedEnchantTable> | source |
 | [UserEventContext](Class-Atlas---commonfiles-%28T-W%29#usereventcontext) | - | - | source |
@@ -1310,7 +1307,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [Class Atlas - commonfiles (C)](Class-Atlas---commonfiles-%28C%29) | C - C | 187 |
 | [Class Atlas - commonfiles (D-G)](Class-Atlas---commonfiles-%28D-G%29) | D - G | 152 |
 | [Class Atlas - commonfiles (G-T)](Class-Atlas---commonfiles-%28G-T%29) | G - T | 222 |
-| [Class Atlas - commonfiles (T-W)](Class-Atlas---commonfiles-%28T-W%29) | T - W | 536 |
+| [Class Atlas - commonfiles (T-W)](Class-Atlas---commonfiles-%28T-W%29) | T - W | 533 |
 
 ---
 [Class Atlas](Class-Atlas)

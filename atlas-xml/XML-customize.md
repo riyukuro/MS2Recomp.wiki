@@ -20,9 +20,9 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `fov` | `float` | `m_fFov` |  |  | `LoadCustomizeCamera`<br>0x1418de2b0 | 459 |
-| `distance` | `float` | `m_fDistance` |  |  | `LoadCustomizeCamera`<br>0x1418de2b0 | 460 |
-| `zoomIn` | `float` | `m_fZoomIn` |  |  | `LoadCustomizeCamera`<br>0x1418de2b0 | 461 |
-| `zoomOut` | `float` | `m_fZoomOut` |  |  | `LoadCustomizeCamera`<br>0x1418de2b0 | 462 |
-| `direction` | `NiPoint3` | `m_vDirection` |  |  | `LoadCustomizeCamera`<br>0x1418de2b0 | 463 |
-| `rotation` | `NiPoint3` | `m_vRotation` |  |  | `LoadCustomizeCamera`<br>0x1418de2b0 | 464 |
+| `fov` | `float` | `m_fFov` |  |  | `LoadCustomizeCamera`<br>0x1418de2b0 | 460 |
+| `distance` | `float` | `m_fDistance` |  |  | `LoadCustomizeCamera`<br>0x1418de2b0 | 461 |
+| `zoomIn` | `float` | `m_fZoomIn` |  |  | `LoadCustomizeCamera`<br>0x1418de2b0 | 462 |
+| `zoomOut` | `float` | `m_fZoomOut` |  |  | `LoadCustomizeCamera`<br>0x1418de2b0 | 463 |
+| `direction` | `NiPoint3` | `m_vDirection` |  |  | `LoadCustomizeCamera`<br>0x1418de2b0 | 464 |
+| `rotation` | `NiPoint3` | `m_vRotation` |  |  | `LoadCustomizeCamera`<br>0x1418de2b0 | 465 |

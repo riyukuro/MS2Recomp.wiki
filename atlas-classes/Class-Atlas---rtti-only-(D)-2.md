@@ -31,7 +31,7 @@ RTTI `Delegate<void __cdecl(class ItemScrollSlot &, class DragSlot *)>::Delegate
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemScrollSlot &,`<br>`class DragSlot *)>:`<br>`:DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemScrollSlot &,`<br>`class DragSlot *)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e4ccb0` · subobject +0x0 · 4 slots
 
@@ -54,7 +54,7 @@ RTTI `Delegate<void __cdecl(class ItemScrollSlot &, class DragSlot *)>::Delegate
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemScrollSlot &,`<br>`class DragSlot *)>:`<br>`:DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemScrollSlot &,`<br>`class DragSlot *)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e4e230` · subobject +0x0 · 4 slots
 
@@ -77,7 +77,7 @@ RTTI `Delegate<void __cdecl(class ItemScrollSlot &, class DragSlot *)>::Delegate
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemScrollSlot &,`<br>`class DragSlot *)>:`<br>`:DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemScrollSlot &,`<br>`class DragSlot *)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e4eb50` · subobject +0x0 · 4 slots
 
@@ -100,7 +100,7 @@ RTTI `Delegate<void __cdecl(class ItemScrollSlot &, class DragSlot *)>::Delegate
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemScrollSlot &,`<br>`class DragSlot *)>:`<br>`:DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemScrollSlot &,`<br>`class DragSlot *)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e7fed8` · subobject +0x0 · 4 slots
 
@@ -123,7 +123,7 @@ RTTI `Delegate<void __cdecl(class ItemScrollSlot &, class DragSlot *)>::Delegate
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemScrollSlot &,`<br>`class DragSlot *)>:`<br>`:DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemScrollSlot &,`<br>`class DragSlot *)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e80d58` · subobject +0x0 · 4 slots
 
@@ -146,7 +146,7 @@ RTTI `Delegate<void __cdecl(class ItemScrollSlot &, class DragSlot *)>::Delegate
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemScrollSlot &,`<br>`class DragSlot *)>:`<br>`:DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemScrollSlot &,`<br>`class DragSlot *)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e82030` · subobject +0x0 · 4 slots
 
@@ -169,7 +169,7 @@ RTTI `Delegate<void __cdecl(class ItemScrollSlot &, class DragSlot *)>::Delegate
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemScrollSlot &,`<br>`class DragSlot *)>:`<br>`:DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemScrollSlot &,`<br>`class DragSlot *)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e8c110` · subobject +0x0 · 4 slots
 
@@ -4165,7 +4165,7 @@ RTTI `DelegateLib::DelegateMember2<class CQuestConditionCheckerUserFind, class A
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `DelegateLib::`<br>`Delegate2<class ATL:`<br>`:CStringT<char,`<br>`class StrTraitMFC_DLL<`<br>`char, class ATL::`<br>`ChTraitsCRT<char>>`<br>`> const &, struct`<br>`ConditionUserFindContext`<br>`*, bool>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `DelegateLib::`<br>`Delegate2<class`<br>`ATL::CStringT<char,`<br>`class StrTraitMFC_DLL<`<br>`char, class ATL::`<br>`ChTraitsCRT<char>>`<br>`> const &, struct`<br>`ConditionUserFindContext`<br>`*, bool>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `DelegateLib::`<br>`DelegateBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142d19840` · subobject +0x0 · 5 slots
@@ -4456,7 +4456,7 @@ COL `0x14325f0a0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140b20350` | `DungeonMissionKillNpc::`<br>`~DungeonMissionKillNpc` | - |
+| 0 | `0x140b20350` | `DungeonMissionKillNpc::~DungeonMissionKillNpc` | - |
 | 1 | `0x140b1ea00` | `DungeonMissionKillNpc::GetTypeName` | - |
 | 2 | `0x140b1e520` | `DungeonMissionEvent::vfunc_2` | yes |
 | 3 | `0x140b1df60` | `DungeonMissionCli::vfunc_3` | yes |
@@ -4510,7 +4510,7 @@ COL `0x14325f728` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140b20450` | `DungeonMissionTrigger::`<br>`~DungeonMissionTrigger` | - |
+| 0 | `0x140b20450` | `DungeonMissionTrigger::~DungeonMissionTrigger` | - |
 | 1 | `0x140b1f190` | `DungeonMissionTrigger::GetTypeName` | - |
 | 2 | `0x140b1e520` | `DungeonMissionEvent::vfunc_2` | yes |
 | 3 | `0x140b1df60` | `DungeonMissionCli::vfunc_3` | yes |
@@ -4565,7 +4565,7 @@ COL `0x14325f560` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x140b204d0` | `DungeonMissionUseInteractObject::`<br>`~DungeonMissionUseInteractObject` | - |
-| 1 | `0x140b1ef80` | `DungeonMissionUseInteractObject::`<br>`GetTypeName` | - |
+| 1 | `0x140b1ef80` | `DungeonMissionUseInteractObject::GetTypeName` | - |
 | 2 | `0x140b1e520` | `DungeonMissionEvent::vfunc_2` | yes |
 | 3 | `0x140b1df60` | `DungeonMissionCli::vfunc_3` | yes |
 | 4 | `0x140b1e560` | `DungeonMissionEvent::vfunc_4` | yes |

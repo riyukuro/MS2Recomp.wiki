@@ -8,7 +8,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 | Source unit | `src/ms2/client/ms2/guideaction.cpp` |
 | Loader | no single loader; readers: `vfunc_2` (0x141382ea0), `vfunc_2`<br>(0x141383000), `vfunc_2` (0x1413831b0), `vfunc_2` (0x141383910),<br>`vfunc_2` (0x141383cb0) |
 | Category | client |
-| Attributes | 38 (0 partial) |
+| Attributes | 41 (0 partial) |
 
 ## Element nesting
 
@@ -38,6 +38,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 | `entityId` | `int` | `m_entityId` |  |  | `vfunc_2`<br>0x141384130 | 705 |
 | `textId` | `unsigned` | `m_textId` |  |  | `vfunc_2`<br>0x141384130 | 706 |
 | `isNotClose` | `int` | `m_isNotClose` |  |  | `vfunc_2`<br>0x141384130 | 707 |
+| `offset` | `efd::Point3` | `m_offset` |  |  | `vfunc_2`<br>0x141384560 | 805 |
 | `direction` | `Vector3` | `m_direction` |  |  | `vfunc_2`<br>0x141384560 | 806 |
 | `align` | `int` | `m_align` |  |  | `vfunc_2`<br>0x141384560 | 807 |
 | `dialogID` | `unsigned` | `m_dialogID` |  |  | `vfunc_2`<br>0x141384a70 | 900 |
@@ -67,6 +68,8 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
+| `pos` | `efd::Point3` | `cube.m_pos` |  |  | `vfunc_2`<br>0x1413831b0 | 424 |
+| `rotate` | `efd::Point3` | `cube.m_rotate` |  |  | `vfunc_2`<br>0x1413831b0 | 425 |
 | `scale` | `float` | `cube.m_scale` |  |  | `vfunc_2`<br>0x1413831b0 | 426 |
 
 ## Element `text`

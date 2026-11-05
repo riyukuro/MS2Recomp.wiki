@@ -878,7 +878,7 @@ COL `0x143234420` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1403eb210` | `GameEventTimeRunEvent::`<br>`~GameEventTimeRunEvent` | - |
+| 0 | `0x1403eb210` | `GameEventTimeRunEvent::~GameEventTimeRunEvent` | - |
 | 1 | `0x1403c5210` | `GameEventTimeRunEvent::GetTypeName` | yes |
 | 2 | `0x1403c52f0` | `GameEventTimeRunEvent::vfunc_2` | yes |
 | 3 | `0x1403c5550` | `GameEventTimeRunEvent::vfunc_3` | yes |
@@ -1016,7 +1016,7 @@ COL `0x143235ce0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1403eb2d0` | `GameEventTreeWatering::`<br>`~GameEventTreeWatering` | - |
+| 0 | `0x1403eb2d0` | `GameEventTreeWatering::~GameEventTreeWatering` | - |
 | 1 | `0x1403d0450` | `GameEventTreeWatering::GetTypeName` | yes |
 | 2 | `0x1403d0550` | `GameEventTreeWatering::vfunc_2` | yes |
 | 3 | `0x1403d07a0` | `GameEventTreeWatering::vfunc_3` | yes |
@@ -1252,7 +1252,7 @@ COL `0x143234268` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1403eb410` | `GameEventUpdateString::`<br>`~GameEventUpdateString` | - |
+| 0 | `0x1403eb410` | `GameEventUpdateString::~GameEventUpdateString` | - |
 | 1 | `0x1403c4470` | `GameEventUpdateString::GetTypeName` | yes |
 | 2 | `0x1403c4540` | `GameEventUpdateString::vfunc_2` | yes |
 | 3 | `0x1403c45a0` | `GameEventUpdateString::vfunc_3` | yes |
@@ -1413,7 +1413,7 @@ COL `0x143234b70` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1403eb490` | `GameEventWorldmapIcon::`<br>`~GameEventWorldmapIcon` | - |
+| 0 | `0x1403eb490` | `GameEventWorldmapIcon::~GameEventWorldmapIcon` | - |
 | 1 | `0x1403c8200` | `GameEventWorldmapIcon::GetTypeName` | yes |
 | 2 | `0x1403c82c0` | `GameEventWorldmapIcon::vfunc_2` | yes |
 | 3 | `0x1403c8320` | `GameEventWorldmapIcon::vfunc_3` | yes |
@@ -1751,7 +1751,7 @@ Vftable symbol(s): `??_7ItemBoxEventContext@@6B@`
 
 ## ItemBreakCommon::BreakItem
 
-**class** · size 0x28 (pin) · bases `CPtred` (source) · namespace `ItemBreakCommon` · vftable `0x142d58570` · source `src/ms2/commonfiles/itembreakmanager.h:29` · status partial
+**class** · size 0x28 (pin) · bases `CPtred` (source) · namespace `ItemBreakCommon` · vftable `0x142d58570` · source `src/ms2/commonfiles/itembreakmanager.h:13` · status partial
 
 RTTI `BreakItem` · TD `0x143a5cf70` · 1 RTTI vftables, 1 slots · flags: offsets-incomplete, rtti-vftables
 
@@ -1776,13 +1776,13 @@ COL `0x14323aec0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1405350b0` | `BreakItem::ItemBreakCommon::`<br>`~ItemBreakCommon` | - |
+| 0 | `0x1405350b0` | `BreakItem::ItemBreakCommon::~ItemBreakCommon` | - |
 
 Vftable symbol(s): `??_7BreakItem@ItemBreakCommon@@6B@`
 
 ## ItemBreakCommon::BreakPreview
 
-**class** · size 0x20 (pin) · bases `CPtred` (source) · namespace `ItemBreakCommon` · vftable `0x142d58580` · source `src/ms2/commonfiles/itembreakmanager.h:36` · status partial
+**class** · size 0x20 (pin) · bases `CPtred` (source) · namespace `ItemBreakCommon` · vftable `0x142d58580` · source `src/ms2/commonfiles/itembreakmanager.h:20` · status partial
 
 RTTI `BreakPreview` · TD `0x143a5cfa0` · 1 RTTI vftables, 1 slots · flags: no-fields, rtti-vftables
 
@@ -1808,7 +1808,7 @@ Vftable symbol(s): `??_7BreakPreview@ItemBreakCommon@@6B@`
 
 ## ItemBreakCommon::Unk_PreviewAmount
 
-**struct** · size unknown · namespace `ItemBreakCommon` · vftable unknown · source `src/ms2/commonfiles/itembreakmanager.h:35` · status stub
+**struct** · size unknown · namespace `ItemBreakCommon` · vftable unknown · source `src/ms2/commonfiles/itembreakmanager.h:19` · status stub
 
 flags: placeholder-name, size-unknown
 
@@ -2163,7 +2163,7 @@ RTTI `ItemDropIndividualBox` · TD `0x143a56948` · 1 RTTI vftables, 1 slots · 
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x18 | `std::vector<MS2Ptr<`<br>`ItemDropIndividualGroup>>` | `m_groups` |  |
+| +0x18 | `std::vector<MS2Ptr<ItemDropIndividualGroup>`<br>`>` | `m_groups` |  |
 | +0x30 | `unsigned` | `m_dropBoxID` |  |
 | +0x34 | `unsigned` | `m_probVer` |  |
 
@@ -2173,7 +2173,7 @@ COL `0x14322bf78` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140302860` | `ItemDropIndividualBox::`<br>`~ItemDropIndividualBox` | - |
+| 0 | `0x140302860` | `ItemDropIndividualBox::~ItemDropIndividualBox` | - |
 
 Vftable symbol(s): `??_7ItemDropIndividualBox@@6B@`
 
@@ -2194,7 +2194,7 @@ RTTI `ItemDropIndividualGroup` · TD `0x143a568a8` · 1 RTTI vftables, 1 slots �
 | +0x18 | `unsigned` | `m_dropGroupID` |  |
 | +0x20 | `ItemDropPicker<int>` | `m_dropCount` | dropCount/dropCountProbability |
 | +0x38 | `ItemDropPicker<`<br>`ItemDropDataIndividual*>` | `m_dataPicker` |  |
-| +0x50 | `std::vector<`<br>`MS2Ptr<`<br>`ItemDropDataIndividual>`<br>`>` | `m_items` |  |
+| +0x50 | `std::vector<MS2Ptr<`<br>`ItemDropDataIndividual>`<br>`>` | `m_items` |  |
 | +0x68 | `unsigned` | `m_dropGroupMinLevel` |  |
 | +0x6c | `unsigned` | `m_smartDropRate` |  |
 | +0x70 | `bool` | `m_isApplySmartGenderDrop` |  |
@@ -2335,9 +2335,9 @@ RTTI `ItemDropTable` · TD `0x143a56770` · 2 RTTI vftables, 2 slots · flags: v
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | static | `bool` | `s_bInit` |  |
-| +0x10 | `std::unordered_map<unsigned,`<br>`MS2Ptr<ItemDropGlobalGroup>>` | `m_globalGroups` |  |
-| +0x50 | `std::unordered_map<unsigned,`<br>`MS2Ptr<ItemDropGlobalBoxGroup>>` | `m_globalBoxes` |  |
-| +0x90 | `std::unordered_map<unsigned,`<br>`MS2Ptr<ItemDropIndividualBox>>` | `m_individualBoxes` |  |
+| +0x10 | `std::unordered_map<unsigned, MS2Ptr<`<br>`ItemDropGlobalGroup>>` | `m_globalGroups` |  |
+| +0x50 | `std::unordered_map<unsigned, MS2Ptr<`<br>`ItemDropGlobalBoxGroup>>` | `m_globalBoxes` |  |
+| +0x90 | `std::unordered_map<unsigned, MS2Ptr<`<br>`ItemDropIndividualBox>>` | `m_individualBoxes` |  |
 | +0xd0 | `CLockCriticalSection` | `m_lock` |  |
 | - | `std::map<unsigned long, bool>` | `m_unk_100` |  |
 
@@ -2758,7 +2758,7 @@ COL `0x14323f170` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1405eb1a0` | `ItemOptionValueRandom::`<br>`~ItemOptionValueRandom` | - |
+| 0 | `0x1405eb1a0` | `ItemOptionValueRandom::~ItemOptionValueRandom` | - |
 
 Vftable symbol(s): `??_7ItemOptionValueRandom@@6B@`
 
@@ -2957,7 +2957,7 @@ RTTI `JobSkillData` · TD `0x143a60458` · 1 RTTI vftables, 1 slots · flags: rt
 | +0x2c | `int` | `m_jobLevel` |  |
 | +0x30 | `std::vector<`<br>`unsigned>` | `m_subSkillIDs` |  |
 | +0x48 | `bool` | `m_isLearn` | learnt from the start |
-| +0x50 | `std::vector<`<br>`unsigned short>` | `m_requireLevel` | per skill level |
+| +0x50 | `std::vector<unsigned`<br>`short>` | `m_requireLevel` | per skill level |
 | +0x68 | `ATL::CAtlArray<`<br>`unsigned>` | `m_requireSkillIDs` |  |
 | +0x88 | `ATL::CAtlArray<`<br>`unsigned short>` | `m_requireSkillLevels` |  |
 | +0xa8 | `unsigned` | `m_requireQuestID` |  |
@@ -3023,7 +3023,7 @@ COL `0x1432413b8` · cdOffset 0
 
 Vftable symbol(s): `??_7JobSystem@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/mypc.cpp:590`
+*Other unit-local views:* `src/ms2/client/ms2/mypc.cpp:577`
 
 ## JobTable
 
@@ -3580,7 +3580,7 @@ COL `0x143250830` · cdOffset 0
 
 Vftable symbol(s): `??_7NoticeCubeInfo@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:8178`
+*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:8170`
 
 ## NpcEventDropEventContext
 
@@ -3685,7 +3685,7 @@ COL `0x1432507b0` · cdOffset 0
 
 Vftable symbol(s): `??_7ObjectWeaponInfo@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/cubemapinformationservice_3.cpp:4030`, `src/ms2/client/ms2/scenestategame.cpp:9801`
+*Other unit-local views:* `src/ms2/client/ms2/cubemapinformationservice_3.cpp:4017`, `src/ms2/client/ms2/scenestategame.cpp:9790`
 
 ## OntimeEventContext
 
@@ -3969,7 +3969,7 @@ RTTI `name` · TD `0x143a62770` · 2 RTTI vftables, 2 slots · flags: vtable-bas
 | static | `bool` | `s_bInit` |  |
 | +0x10 | `CLockCriticalSection` | `m_lock` |  |
 | +0x40 | `std::map<unsigned,`<br>`MS2Ptr<CQuestData> >` | `m_quests` | by quest id |
-| +0x50 | `ATL::CAtlMap<int,`<br>`IdsPtr>` | `m_chapter` | chapter -> quest ids |
+| +0x50 | `ATL::CAtlMap<int, IdsPtr>` | `m_chapter` | chapter -> quest ids |
 | +0x98 | `ATL::CAtlMap<int,`<br>`unsigned>` | `m_98` | chapter -> value |
 | +0xe0 | `ATL::CAtlMap<int,`<br>`unsigned>` | `m_e0` | chapter -> value |
 | +0x128 | `ATL::CAtlArray<unsigned>` | `m_128` | auto-start quests |
@@ -3982,10 +3982,10 @@ RTTI `name` · TD `0x143a62770` · 2 RTTI vftables, 2 slots · flags: vtable-bas
 | +0x318 | `ATL::CAtlMap<`<br>`Unk_FameAlliance, IdsPtr>` | `m_318` | alliance -> quest ids |
 | +0x360 | `std::vector<unsigned>` | `m_360` |  |
 | +0x378 | `std::vector<MS2Ptr<`<br>`CQuestData> >` | `m_378` | sorted by level |
-| +0x390 | `ATL::CAtlMap<int,`<br>`IdsPtr>` | `m_390` | group id -> quest ids |
-| +0x3d8 | `ATL::CAtlMap<int,`<br>`Unk_SocketPtr<CQuestData:`<br>`:GroupPickData> >` | `m_3d8` | group id -> pick data |
+| +0x390 | `ATL::CAtlMap<int, IdsPtr>` | `m_390` | group id -> quest ids |
+| +0x3d8 | `ATL::CAtlMap<int,`<br>`Unk_SocketPtr<`<br>`CQuestData::GroupPickData>`<br>`>` | `m_3d8` | group id -> pick data |
 | +0x420 | `std::map<int, unsigned>` | `m_420` |  |
-| +0x430 | `std::map<unsigned, std:`<br>`:vector<unsigned> >` | `m_430` | npc id -> quest ids |
+| +0x430 | `std::map<unsigned, std::`<br>`vector<unsigned> >` | `m_430` | npc id -> quest ids |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -4434,7 +4434,7 @@ RTTI `RewardContentsTable` · TD `0x143a62cb8` · 1 RTTI vftables, 1 slots · fl
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x08 | `std::map<unsigned,`<br>`std::vector<__int64>`<br>`>` | `m_mesoTables` | meso table id -> meso by<br>level |
+| +0x08 | `std::map<unsigned,`<br>`std::vector<__int64> >` | `m_mesoTables` | meso table id -> meso by<br>level |
 | +0x18 | `std::map<unsigned,`<br>`MS2Ptr<`<br>`RewardContentsItemTable>`<br>`>` | `m_itemTables` |  |
 | +0x28 | `std::map<unsigned,`<br>`MS2Ptr<RewardContents>`<br>`>` | `m_rewards` |  |
 
@@ -4525,7 +4525,7 @@ COL `0x143248698` · cdOffset 0
 
 Vftable symbol(s): `??_7RideOffAction@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/stateemotionidle.cpp:91`
+*Other unit-local views:* `src/ms2/client/ms2/stateemotionidle.cpp:85`
 
 ## RideOffActionAdditionalEffect
 
@@ -4658,7 +4658,7 @@ COL `0x1432489c0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1407813c0` | `RideOffActionCashCall::`<br>`~RideOffActionCashCall` | - |
+| 0 | `0x1407813c0` | `RideOffActionCashCall::~RideOffActionCashCall` | - |
 | 1 | `0x14077f8d0` | `RideOffActionCashCall::vfunc_1` | - |
 | 2 | `0x14077f950` | `RideOffActionCashCall::vfunc_2` | - |
 
@@ -4874,7 +4874,7 @@ COL `0x143249020` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1407815c0` | `RideOffActionHomemade::`<br>`~RideOffActionHomemade` | - |
+| 0 | `0x1407815c0` | `RideOffActionHomemade::~RideOffActionHomemade` | - |
 | 1 | `0x1407804c0` | `RideOffActionHomemade::vfunc_1` | - |
 | 2 | `0x140780560` | `RideOffActionHomemade::vfunc_2` | - |
 
@@ -4904,7 +4904,7 @@ COL `0x1432488b0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140781600` | `RideOffActionInteract::`<br>`~RideOffActionInteract` | - |
+| 0 | `0x140781600` | `RideOffActionInteract::~RideOffActionInteract` | - |
 | 1 | `0x14077f620` | `RideOffActionInteract::vfunc_1` | - |
 | 2 | `0x14077f690` | `RideOffActionInteract::vfunc_2` | - |
 
@@ -5018,13 +5018,13 @@ COL `0x143248f98` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140781700` | `RideOffActionRidingUI::`<br>`~RideOffActionRidingUI` | - |
+| 0 | `0x140781700` | `RideOffActionRidingUI::~RideOffActionRidingUI` | - |
 | 1 | `0x14077e520` | `RideOffAction::vfunc_1` | yes |
 | 2 | `0x14077e570` | `RideOffAction::vfunc_2` | yes |
 
 Vftable symbol(s): `??_7RideOffActionRidingUI@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/uimainplayerinfo.cpp:231`
+*Other unit-local views:* `src/ms2/client/ms2/uimainplayerinfo.cpp:233`
 
 ## RideOffActionSummonPetOn
 
@@ -5115,7 +5115,7 @@ COL `0x143248a48` · cdOffset 0
 
 Vftable symbol(s): `??_7RideOffActionTakeLR@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/stateemotionidle.cpp:98`
+*Other unit-local views:* `src/ms2/client/ms2/stateemotionidle.cpp:92`
 
 ## RideOffActionTaxi
 
@@ -5257,7 +5257,7 @@ COL `0x1432487a0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140781900` | `RideOffActionUseSkill::`<br>`~RideOffActionUseSkill` | - |
+| 0 | `0x140781900` | `RideOffActionUseSkill::~RideOffActionUseSkill` | - |
 | 1 | `0x14077f2f0` | `RideOffActionUseSkill::vfunc_1` | - |
 | 2 | `0x14077f360` | `RideOffActionUseSkill::vfunc_2` | - |
 
@@ -5478,7 +5478,7 @@ COL `0x143236828` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1403eb790` | `SAHotTimeEventContext::`<br>`~SAHotTimeEventContext` | - |
+| 0 | `0x1403eb790` | `SAHotTimeEventContext::~SAHotTimeEventContext` | - |
 
 Vftable symbol(s): `??_7SAHotTimeEventContext@@6B@`
 
@@ -5646,7 +5646,7 @@ COL `0x14324bd40` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140802470` | `SkillActionAdditional::`<br>`~SkillActionAdditional` | - |
+| 0 | `0x140802470` | `SkillActionAdditional::~SkillActionAdditional` | - |
 
 Vftable symbol(s): `??_7SkillActionAdditional@@6B@`
 
@@ -5753,8 +5753,8 @@ RTTI `SkillAttackData` · TD `0x143a64520` · 1 RTTI vftables, 1 slots · flags:
 | +0x88 | `Unk_RangeProperty` | `m_range` |  |
 | +0x100 | `SkillArrow` | `m_arrow` |  |
 | +0x168 | `SkillDamage` | `m_damage` |  |
-| +0x218 | `std::vector<`<br>`MS2Ptr<`<br>`SkillActionAdditional>`<br>`>` | `m_vAdditional` |  |
-| +0x230 | `std::vector<`<br>`MS2Ptr<`<br>`SkillActionSkill> >` | `m_vSkill` |  |
+| +0x218 | `std::vector<MS2Ptr<`<br>`SkillActionAdditional>`<br>`>` | `m_vAdditional` |  |
+| +0x230 | `std::vector<MS2Ptr<`<br>`SkillActionSkill> >` | `m_vSkill` |  |
 | +0x248 | `SkillPause` | `m_pause` |  |
 | +0x258 | `std::vector<`<br>`unsigned>` | `m_vSplashActiveSkillID` |  |
 | +0x270 | `SkillChain` | `m_chain` |  |
@@ -5937,7 +5937,7 @@ COL `0x14324b540` · cdOffset 0
 
 Vftable symbol(s): `??_7SkillData@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/asitemslot.cpp:573`, `src/ms2/client/ms2/scenestategame.cpp:1010`
+*Other unit-local views:* `src/ms2/client/ms2/asitemslot.cpp:573`, `src/ms2/client/ms2/scenestategame.cpp:1006`
 
 ## SkillDataTable
 
@@ -5949,7 +5949,7 @@ RTTI `SkillDataTable` · TD `0x143a645d0` · 1 RTTI vftables, 1 slots · flags: 
 |---|---|---|---|
 | +0x08 | `CLockCriticalSection` | `m_cs` |  |
 | +0x38 | `std::unordered_map<unsigned,`<br>`MS2Ptr<SkillData> >` | `m_skills` |  |
-| +0x78 | `std::unordered_map<unsigned, std:`<br>`:set<unsigned> >` | `m_groups` |  |
+| +0x78 | `std::unordered_map<unsigned, std::`<br>`set<unsigned> >` | `m_groups` |  |
 | +0xb8 | `std::unordered_map<int, MS2Ptr<`<br>`SkillGlideData> >` | `m_glides` |  |
 | +0xf8 | `std::vector<MS2Ptr<CCacheData> >` | `m_skillCaches` |  |
 | +0x110 | `std::vector<MS2Ptr<CCacheData> >` | `m_additionalCaches` |  |
@@ -6122,7 +6122,7 @@ RTTI `SkillMotionData` · TD `0x143a655a8` · 1 RTTI vftables, 1 slots · flags:
 | +0xec | `int` | `m_nFaceTarget` |  |
 | +0xf0 | `int` | `m_nStartNoneBlendDelay` |  |
 | +0xf4 | `float` | `m_fAniSkipTime` |  |
-| +0xf8 | `std::vector<`<br>`MS2Ptr<`<br>`SkillAttackData> >` | `m_vAttack` |  |
+| +0xf8 | `std::vector<MS2Ptr<`<br>`SkillAttackData> >` | `m_vAttack` |  |
 
 ### Vftable `0x142d944b8` · subobject +0x0 · 1 slots
 
@@ -6325,7 +6325,7 @@ RTTI `StanceData` · TD `0x143a65bf8` · 1 RTTI vftables, 1 slots · flags: rtti
 | +0x1c | `unsigned` | `m_nHitCountAdditionalID` | "hitCountAdditinoalID"<br>(sic) |
 | +0x20 | `std::set<unsigned>` | `m_damageSkillIDs` | "damageSkillIDs" |
 | +0x30 | `std::set<unsigned>` | `m_finishStanceSkillIDs` | "finishStanceSkillIDs" |
-| +0x40 | `std::vector<`<br>`MS2Ptr<`<br>`StanceLevelData> >` | `m_levels` | the <level> children |
+| +0x40 | `std::vector<MS2Ptr<`<br>`StanceLevelData> >` | `m_levels` | the <level> children |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -6802,7 +6802,7 @@ flags: size-unknown, offsets-incomplete
 
 ## TiXmlDeclaration
 
-**class** · size 0x68 (pin) · bases `TiXmlNode` (source) · vftable `0x142d95cd8` · source `src/ms2/commonfiles/sounddatatable.cpp:81` · status partial
+**class** · size 0x68 (pin) · bases `TiXmlNode` (source) · vftable `0x142d95cd8` · source `src/ms2/commonfiles/sounddatatable.cpp:82` · status partial
 
 RTTI `TiXmlDeclaration` · TD `0x143a65980` · 1 RTTI vftables, 18 slots · flags: unit-local-view, offsets-incomplete, rtti-vftables
 
@@ -6815,7 +6815,7 @@ RTTI `TiXmlDeclaration` · TD `0x143a65980` · 1 RTTI vftables, 18 slots · flag
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| - | `Unk_TiXmlString m_version, m_encoding,` | `m_standalone` |  |
+| - | `TiXmlString m_version, m_encoding,` | `m_standalone` |  |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -6851,7 +6851,7 @@ COL `0x14324c758` · cdOffset 0
 
 Vftable symbol(s): `??_7TiXmlDeclaration@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/keytable.cpp:199`, `src/ms2/client/ms2/ms2.cpp:751`, `src/ms2/client/ms2/tableexporter.cpp:98`, `src/ms2/client/ms2/uilearningquestdialog.cpp:50`, `src/ms2/client/ms2/uimaidrecipelistdialog.cpp:1265`, `src/ms2/client/ms2/uiminimapeditdialog.cpp:61`, `src/ms2/client/ms2/uiwritemusicdialog.cpp:294`, `src/ms2/client/ms2/usercommandcli.cpp:389`, `src/ms2/commonfiles/tinyxml.h:1263`
+*Other unit-local views:* `src/ms2/client/ms2/keytable.cpp:200`, `src/ms2/client/ms2/ms2.cpp:751`, `src/ms2/client/ms2/tableexporter.cpp:98`, `src/ms2/client/ms2/uilearningquestdialog.cpp:50`, `src/ms2/client/ms2/uimaidrecipelistdialog.cpp:1265`, `src/ms2/client/ms2/uiminimapeditdialog.cpp:61`, `src/ms2/client/ms2/uiwritemusicdialog.cpp:286`, `src/ms2/client/ms2/usercommandcli.cpp:389`, `src/ms2/commonfiles/tinyxml.h:1263`
 
 ## TiXmlElement
 
@@ -6903,7 +6903,7 @@ COL `0x14324e130` · cdOffset 0
 
 Vftable symbol(s): `??_7TiXmlElement@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/cubemapinformationservice_3.cpp:5342`, `src/ms2/client/ms2/decoeditservice.cpp:115`, `src/ms2/client/ms2/freecameramode.cpp:44`, `src/ms2/client/ms2/gameoption.cpp:1571`, `src/ms2/client/ms2/gameoptionstruct.cpp:3692`, `src/ms2/client/ms2/interactobject.cpp:1140`, `src/ms2/client/ms2/keytable.cpp:186`, `src/ms2/client/ms2/ms2.cpp:742`, `src/ms2/client/ms2/tableexporter.cpp:91`, `src/ms2/client/ms2/triggeractioncli.cpp:113`, `src/ms2/client/ms2/uiarcademaindialog.cpp:183`, `src/ms2/client/ms2/uidialog.cpp:168`
+*Other unit-local views:* `src/ms2/client/ms2/cubemapinformationservice_3.cpp:5325`, `src/ms2/client/ms2/decoeditservice.cpp:114`, `src/ms2/client/ms2/freecameramode.cpp:47`, `src/ms2/client/ms2/gameoption.cpp:1584`, `src/ms2/client/ms2/gameoptionstruct.cpp:3693`, `src/ms2/client/ms2/interactobject.cpp:1140`, `src/ms2/client/ms2/keytable.cpp:187`, `src/ms2/client/ms2/ms2.cpp:742`, `src/ms2/client/ms2/tableexporter.cpp:91`, `src/ms2/client/ms2/triggeractioncli.cpp:114`, `src/ms2/client/ms2/uiarcademaindialog.cpp:172`, `src/ms2/client/ms2/uidialog.cpp:168`
 
 ## TiXmlHandle
 

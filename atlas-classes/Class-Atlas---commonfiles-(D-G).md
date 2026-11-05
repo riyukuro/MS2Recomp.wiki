@@ -205,7 +205,7 @@ COL `0x143237248` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140411c40` | `DungeonBonusRewardCtx::`<br>`~DungeonBonusRewardCtx` | - |
+| 0 | `0x140411c40` | `DungeonBonusRewardCtx::~DungeonBonusRewardCtx` | - |
 
 Vftable symbol(s): `??_7DungeonBonusRewardCtx@@6B@`
 
@@ -370,7 +370,7 @@ COL `0x14322c4b0` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x140317380` | `DungeonMissionDataDamageBySkill::`<br>`~DungeonMissionDataDamageBySkill` | - |
-| 1 | `0x140315370` | `DungeonMissionDataDamageBySkill::`<br>`GetTypeName` | yes |
+| 1 | `0x140315370` | `DungeonMissionDataDamageBySkill::GetTypeName` | yes |
 | 2 | `0x1403153c0` | `DungeonMissionDataDamageBySkill::Load` | yes |
 | 3 | `0x140314bf0` | `DungeonMissionData::vfunc_3` | yes |
 
@@ -794,7 +794,7 @@ COL `0x14322cb98` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1403362e0` | `DungeonRankRewardBase::`<br>`~DungeonRankRewardBase` | - |
+| 0 | `0x1403362e0` | `DungeonRankRewardBase::~DungeonRankRewardBase` | - |
 
 Vftable symbol(s): `??_7DungeonRankRewardBase@@6B@`
 
@@ -1051,7 +1051,7 @@ RTTI `DungeonRoomTable` · TD `0x143a57058` · 2 RTTI vftables, 2 slots · flags
 | +0xc8 | `DungeonRoomSet` | `m_allRooms` |  |
 | +0xd8 | `CMsTime` | `m_startDate` | ReverseRaidConfig |
 | +0xe8 | `int` | `m_periodDays` |  |
-| +0xf0 | `std::vector<`<br>`unsigned>` | `m_reverseRaidRooms` |  |
+| +0xf0 | `std::vector<unsigned>` | `m_reverseRaidRooms` |  |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -1203,7 +1203,7 @@ COL `0x14322cd18` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140336460` | `DungeonSeasonItemGift::`<br>`~DungeonSeasonItemGift` | - |
+| 0 | `0x140336460` | `DungeonSeasonItemGift::~DungeonSeasonItemGift` | - |
 | 1 | `0x14026ad60` | `ItemEntity::vfunc_1` | yes |
 | 2 | `0x14026ae40` | `ItemEntity::vfunc_2` | yes |
 | 3 | `0x1405b3930` | `ItemGift::ValidateItem` | yes |
@@ -1429,7 +1429,7 @@ Vftable symbol(s): `??_7EventShopNpcContext@@6B@`
 
 ## EventStruct::DTReward
 
-**class** · size 0x48 (pin) · bases `CPtred` (source) · namespace `EventStruct` · vftable `0x142da3808` · source `src/ms2/commonfiles/usereventcontext.h:10` · status full
+**class** · size 0x48 (pin) · bases `CPtred` (source) · namespace `EventStruct` · vftable `0x142da3808` · source `src/ms2/commonfiles/usereventcontext.h:11` · status full
 
 RTTI `DTReward` · TD `0x143a67550` · 1 RTTI vftables, 1 slots · flags: assumed-names, no-fields, rtti-vftables
 
@@ -1823,7 +1823,7 @@ COL `0x14322e7a8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140381f20` | `FieldPropertyHideMyPC::`<br>`~FieldPropertyHideMyPC` | - |
+| 0 | `0x140381f20` | `FieldPropertyHideMyPC::~FieldPropertyHideMyPC` | - |
 | 1 | `0x140380be0` | `FieldPropertyHideMyPC::vfunc_1` | yes |
 | 2 | `0x140380c10` | `FieldPropertyHideMyPC::vfunc_2` | yes |
 | 3 | `0x140380c40` | `FieldPropertyHideMyPC::vfunc_3` | yes |
@@ -1857,7 +1857,7 @@ COL `0x14322e830` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140381f60` | `FieldPropertyLockMyPC::`<br>`~FieldPropertyLockMyPC` | - |
+| 0 | `0x140381f60` | `FieldPropertyLockMyPC::~FieldPropertyLockMyPC` | - |
 | 1 | `0x140380ca0` | `FieldPropertyLockMyPC::vfunc_1` | yes |
 | 2 | `0x140380cd0` | `FieldPropertyLockMyPC::vfunc_2` | yes |
 | 3 | `0x140380d00` | `FieldPropertyLockMyPC::vfunc_3` | yes |
@@ -2599,7 +2599,7 @@ COL `0x1432334d8` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x1403e9c10` | `GameEventBlackMarketFeeDiscount::`<br>`~GameEventBlackMarketFeeDiscount` | - |
-| 1 | `0x1403be690` | `GameEventBlackMarketFeeDiscount::`<br>`GetTypeName` | yes |
+| 1 | `0x1403be690` | `GameEventBlackMarketFeeDiscount::GetTypeName` | yes |
 | 2 | `0x1403be750` | `GameEventBlackMarketFeeDiscount::vfunc_2` | yes |
 | 3 | `0x1403be780` | `GameEventBlackMarketFeeDiscount::vfunc_3` | yes |
 | 4 | `0x1403be7f0` | `GameEventBlackMarketFeeDiscount::vfunc_4` | yes |
@@ -2817,7 +2817,7 @@ RTTI `GameEventChatFiltering` · TD `0x143a5ac70` · 1 RTTI vftables, 10 slots �
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| - | `ATL::CAtlArray<CStringW>` | `m_d0` | the comma separated banned<br>words of m_68 |
+| - | `ATL::CAtlArray<CStringW>` | `m_d0` | the comma separated banned words<br>of m_68 |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -2914,7 +2914,7 @@ RTTI `GameEventConstructShowItem` · TD `0x143a5a960` · 1 RTTI vftables, 10 slo
 | - | `CStringW` | `m_d8` | m_70: the box name (else<br>m_d0 names it) |
 | - | `unsigned` | `m_e0` | m_78 (a short on the wire) |
 | - | `int` | `m_pad_e4` |  |
-| - | `ATL::CAtlArray<`<br>`unsigned>` | `m_e8` | item ids (m_80) |
+| - | `ATL::CAtlArray<unsigned>` | `m_e8` | item ids (m_80) |
 | - | `unsigned` | `m_108` | the box (OnStart) |
 | - | `int` | `m_pad_10c` |  |
 
@@ -3726,7 +3726,7 @@ COL `0x143235500` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x1403ea150` | `GameEventFindDungeonHelperBonus::`<br>`~GameEventFindDungeonHelperBonus` | - |
-| 1 | `0x1403cbf30` | `GameEventFindDungeonHelperBonus::`<br>`GetTypeName` | yes |
+| 1 | `0x1403cbf30` | `GameEventFindDungeonHelperBonus::GetTypeName` | yes |
 | 2 | `0x1403cbff0` | `GameEventFindDungeonHelperBonus::vfunc_2` | yes |
 | 3 | `0x1403cc0a0` | `GameEventFindDungeonHelperBonus::vfunc_3` | yes |
 | 4 | `0x1403cc0e0` | `GameEventFindDungeonHelperBonus::vfunc_4` | yes |
@@ -4175,7 +4175,7 @@ COL `0x143234810` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x1403ea3d0` | `GameEventGuildPersonalSkillSale::`<br>`~GameEventGuildPersonalSkillSale` | - |
-| 1 | `0x1403c7150` | `GameEventGuildPersonalSkillSale::`<br>`GetTypeName` | yes |
+| 1 | `0x1403c7150` | `GameEventGuildPersonalSkillSale::GetTypeName` | yes |
 | 2 | `0x1403c7210` | `GameEventGuildPersonalSkillSale::vfunc_2` | yes |
 | 3 | `0x1403c72b0` | `GameEventGuildPersonalSkillSale::vfunc_3` | yes |
 | 4 | `0x1403c7300` | `GameEventGuildPersonalSkillSale::vfunc_4` | yes |
@@ -4960,7 +4960,7 @@ COL `0x143233de0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1403ea790` | `GameEventNpcEventDrop::`<br>`~GameEventNpcEventDrop` | - |
+| 0 | `0x1403ea790` | `GameEventNpcEventDrop::~GameEventNpcEventDrop` | - |
 | 1 | `0x1403c1e60` | `GameEventNpcEventDrop::GetTypeName` | yes |
 | 2 | `0x1403c1f30` | `GameEventNpcEventDrop::vfunc_2` | yes |
 | 3 | `0x1402e2190` | `GameEvent::vfunc_3` | yes |
@@ -5275,7 +5275,7 @@ COL `0x143235110` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1403ea910` | `GameEventPetBattleExp::`<br>`~GameEventPetBattleExp` | - |
+| 0 | `0x1403ea910` | `GameEventPetBattleExp::~GameEventPetBattleExp` | - |
 | 1 | `0x1403ca260` | `GameEventPetBattleExp::GetTypeName` | yes |
 | 2 | `0x1403ca320` | `GameEventPetBattleExp::vfunc_2` | yes |
 | 3 | `0x1403ca350` | `GameEventPetBattleExp::vfunc_3` | yes |
@@ -5774,7 +5774,7 @@ RTTI `GameEventSAHotTime` · TD `0x143a59eb8` · 1 RTTI vftables, 10 slots · fl
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | - | `std::map<int, int>` | `m_d0` | SA stat id -> value |
-| - | `CStringW` | `m_e0` | the m_80 notice with "\n"<br>unescaped |
+| - | `CStringW` | `m_e0` | the m_80 notice with "\n" unescaped |
 | - | `int` | `m_e8` | 1 for the PC bang variant |
 | - | `int` | `m_pad_ec` |  |
 
@@ -5934,7 +5934,7 @@ COL `0x143233838` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x1403eac50` | `GameEventSaleAutoPlayInstrument::`<br>`~GameEventSaleAutoPlayInstrument` | - |
-| 1 | `0x1403bfae0` | `GameEventSaleAutoPlayInstrument::`<br>`GetTypeName` | yes |
+| 1 | `0x1403bfae0` | `GameEventSaleAutoPlayInstrument::GetTypeName` | yes |
 | 2 | `0x1403bfba0` | `GameEventSaleAutoPlayInstrument::vfunc_2` | yes |
 | 3 | `0x1403bfbf0` | `GameEventSaleAutoPlayInstrument::vfunc_3` | yes |
 | 4 | `0x1403bfc60` | `GameEventSaleAutoPlayInstrument::vfunc_4` | yes |

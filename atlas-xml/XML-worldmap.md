@@ -26,4 +26,4 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `name` | `CString` | `strName` |  |  | `LoadWorldMapNames`<br>0x141b96f10 | 641 |
+| `name` | `CString` | `strName` |  |  | `LoadWorldMapNames`<br>0x141b96f10 | 640 |

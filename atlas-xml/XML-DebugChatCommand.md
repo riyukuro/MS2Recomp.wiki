@@ -20,8 +20,8 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `cmd` | `CStringW` | `strCmd` |  |  | `LoadDebugChatCommand`<br>0x141a0d930 | 929 |
-| `desc` | `CStringW` | `m_strDesc` |  |  | `LoadDebugChatCommand`<br>0x141a0d930 | 935 |
-| `arg` | `CStringW` | `m_strArg` |  |  | `LoadDebugChatCommand`<br>0x141a0d930 | 936 |
-| `ex` | `CStringW` | `m_strEx` |  |  | `LoadDebugChatCommand`<br>0x141a0d930 | 937 |
-| `searchTag` | `CStringW` | `strTags` |  |  | `LoadDebugChatCommand`<br>0x141a0d930 | 942 |
+| `cmd` | `CStringW` | `strCmd` |  |  | `LoadDebugChatCommand`<br>0x141a0d930 | 921 |
+| `desc` | `CStringW` | `m_strDesc` |  |  | `LoadDebugChatCommand`<br>0x141a0d930 | 927 |
+| `arg` | `CStringW` | `m_strArg` |  |  | `LoadDebugChatCommand`<br>0x141a0d930 | 928 |
+| `ex` | `CStringW` | `m_strEx` |  |  | `LoadDebugChatCommand`<br>0x141a0d930 | 929 |
+| `searchTag` | `CStringW` | `strTags` |  |  | `LoadDebugChatCommand`<br>0x141a0d930 | 934 |

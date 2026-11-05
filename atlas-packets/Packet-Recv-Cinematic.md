@@ -6,7 +6,7 @@
 - KMS2 value: 0x66
 - GMS2 value: 0x68
 - Opcode status: confirmed
-- Handler: `CSceneStateGame::OnCinematic` (src/ms2/client/ms2/scenestategame.cpp:3873; VA 0x141723260)
+- Handler: `CSceneStateGame::OnCinematic` (src/ms2/client/ms2/scenestategame.cpp:3866; VA 0x141723260)
 - Layout status: partial
 - Ordered fields: —
 - Opaque/helper calls: FUN_14136f290

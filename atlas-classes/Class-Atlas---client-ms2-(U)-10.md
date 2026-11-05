@@ -47,7 +47,7 @@ RTTI `UITradeDialogEx` · TD `0x143a8a510` · 4 RTTI vftables, 122 slots · flag
 | 1 | own | `GetTypeName` | `0x141b271d0` | `virtual CString`<br>`GetTypeName()` |
 | 20 | own | `OnLoadInit` | `0x141b27a60` | `virtual void`<br>`OnLoadInit()` |
 | 22 | own | `OnLoadComplete` | `0x141b274f0` | `virtual void`<br>`OnLoadComplete(`<br>`)` |
-| 28 | own | `vfunc_28` | `0x141b27aa0` | `virtual int`<br>`vfunc_28(const`<br>`char* szMethod,`<br>`const Scaleform:`<br>`:GFx::Value*`<br>`pArgs, unsigned`<br>`int nArgs)` |
+| 28 | own | `vfunc_28` | `0x141b27aa0` | `virtual int`<br>`vfunc_28(const`<br>`char* szMethod,`<br>`const Scaleform::`<br>`GFx::Value*`<br>`pArgs, unsigned`<br>`int nArgs)` |
 | 65 | own | `vfunc_65` | `0x141b27220` | `virtual int`<br>`vfunc_65()` |
 | 66 | own | `vfunc_66` | `0x141b273b0` | `virtual void`<br>`vfunc_66()` |
 | 67 | own | `vfunc_67` | `0x141b27250` | `virtual void`<br>`vfunc_67()` |
@@ -346,7 +346,7 @@ COL `0x1432c9c38` · cdOffset 0
 |---:|---|---|---|
 | 0 | `0x141925a00` | `UIDialog::OnMessage` | yes |
 
-*Other unit-local views:* `src/ms2/client/ms2/functioncubeobject.cpp:307`, `src/ms2/client/ms2/uiservice.cpp:2101`
+*Other unit-local views:* `src/ms2/client/ms2/functioncubeobject.cpp:303`, `src/ms2/client/ms2/uiservice.cpp:2101`
 
 *Nested types:* `Message`
 
@@ -634,7 +634,7 @@ RTTI `UITypingGameDialog` · TD `0x143a7ca78` · 2 RTTI vftables, 86 slots · fl
 |---|---|---|---|
 | +0x178 | `int` | `m_nCount` | 4; the sequence length |
 | +0x17c | `int` | `m_nLimitMs` | 10000; the time limit |
-| +0x180 | `std::vector<std::`<br>`pair<int, int> >` | `m_keys` | digit -> its two keys (10<br>entries) |
+| +0x180 | `std::vector<std::pair<`<br>`int, int> >` | `m_keys` | digit -> its two keys (10<br>entries) |
 | +0x198 | `unsigned` | `m_nKeyCount` | m_keys.size() |
 | +0x1a0 | `std::vector<unsigned>` | `m_answer` | the drawn sequence |
 | +0x1b8 | `unsigned` | `m_nIndex` | the next key to enter |
@@ -647,7 +647,7 @@ RTTI `UITypingGameDialog` · TD `0x143a7ca78` · 2 RTTI vftables, 86 slots · fl
 | 1 | own | `GetTypeName` | `0x140ee5730` | `virtual CString`<br>`GetTypeName()` |
 | 13 | own | `vfunc_13` | `0x140ee5780` | `virtual int vfunc_13(`<br>`)` |
 | 22 | own | `OnLoadComplete` | `0x140ee58b0` | `virtual void`<br>`OnLoadComplete()` |
-| 28 | own | `vfunc_28` | `0x140ee5960` | `virtual int vfunc_28(`<br>`const char* szMethod,`<br>`const Scaleform::GFx:`<br>`:Value* pArgs, unsigned`<br>`int nArgs)` |
+| 28 | own | `vfunc_28` | `0x140ee5960` | `virtual int vfunc_28(`<br>`const char* szMethod,`<br>`const Scaleform::GFx::`<br>`Value* pArgs, unsigned`<br>`int nArgs)` |
 | 65 | own | `vfunc_65` | `0x140ee57f0` | `virtual int vfunc_65(`<br>`)` |
 | 67 | own | `vfunc_67` | `0x140ee5880` | `virtual void vfunc_67(`<br>`)` |
 | 72 | own | `vfunc_72` | `0x140ee5900` | `virtual void vfunc_72(`<br>`)` |
@@ -753,7 +753,7 @@ COL `0x14327d808` · cdOffset 0
 |---:|---|---|---|
 | 0 | `0x141925a00` | `UIDialog::OnMessage` | yes |
 
-*Other unit-local views:* `src/ms2/client/ms2/triggerservice.cpp:138`, `src/ms2/client/ms2/uiservice.cpp:2309`
+*Other unit-local views:* `src/ms2/client/ms2/triggerservice.cpp:142`, `src/ms2/client/ms2/uiservice.cpp:2309`
 
 ## UIUGCBannerDialog
 
@@ -796,8 +796,8 @@ RTTI `UIUGCBannerDialog` · TD `0x143a97dd0` · 4 RTTI vftables, 125 slots · fl
 | 20 | own | `OnLoadInit` | `0x141b346a0` | `virtual void`<br>`OnLoadInit()` |
 | 22 | own | `OnLoadComplete` | `0x141b34850` | `virtual void`<br>`OnLoadComplete(`<br>`)` |
 | 26 | own | `vfunc_26` | `0x141b348d0` | `virtual void`<br>`vfunc_26()` |
-| 28 | own | `vfunc_28` | `0x141b34b60` | `virtual int`<br>`vfunc_28(const`<br>`char* szMethod,`<br>`const Scaleform:`<br>`:GFx::Value*`<br>`pArgs, unsigned`<br>`int nArgs)` |
-| 49 | own | `vfunc_49` | `0x141b35070` | `virtual void`<br>`vfunc_49(`<br>`Scaleform::GFx:`<br>`:Value* pRetVal,`<br>`ASData* pArgs)` |
+| 28 | own | `vfunc_28` | `0x141b34b60` | `virtual int`<br>`vfunc_28(const`<br>`char* szMethod,`<br>`const Scaleform::`<br>`GFx::Value*`<br>`pArgs, unsigned`<br>`int nArgs)` |
+| 49 | own | `vfunc_49` | `0x141b35070` | `virtual void`<br>`vfunc_49(`<br>`Scaleform::GFx::`<br>`Value* pRetVal,`<br>`ASData* pArgs)` |
 | 65 | own | `vfunc_65` | `0x141b34370` | `virtual int`<br>`vfunc_65()` |
 | 67 | own | `vfunc_67` | `0x141b34410` | `virtual void`<br>`vfunc_67()` |
 | 72 | own | `vfunc_72` | `0x141b34520` | `virtual void`<br>`vfunc_72()` |
@@ -956,7 +956,7 @@ COL `0x1432ca168` · cdOffset 0
 | 6 | `0x140bc0af0` | `UIUGCEventListener::vfunc_ugc_6` | - |
 | 7 | `0x140bc0b00` | `UIUGCEventListener::vfunc_ugc_7` | - |
 
-*Other unit-local views:* `src/ms2/client/ms2/ugcmanager_4.cpp:170`, `src/ms2/client/ms2/uiservice.cpp:2105`
+*Other unit-local views:* `src/ms2/client/ms2/ugcmanager_4.cpp:169`, `src/ms2/client/ms2/uiservice.cpp:2105`
 
 ## UIUGCCameraDialog
 
@@ -992,7 +992,7 @@ RTTI `UIUGCCameraDialog` · TD `0x143a9db18` · 2 RTTI vftables, 85 slots · fla
 | 0 | own | `~UIUGCCameraDialog` | `0x141b380c0` | `virtual`<br>`~UIUGCCameraDialog(`<br>`)` |
 | 1 | own | `GetTypeName` | `0x141b38130` | `virtual CString`<br>`GetTypeName()` |
 | 20 | own | `OnLoadInit` | `0x141b38320` | `virtual void`<br>`OnLoadInit()` |
-| 28 | own | `vfunc_28` | `0x141b384b0` | `virtual int`<br>`vfunc_28(const`<br>`char* szMethod,`<br>`const Scaleform:`<br>`:GFx::Value*`<br>`pArgs, unsigned`<br>`int nArgs)` |
+| 28 | own | `vfunc_28` | `0x141b384b0` | `virtual int`<br>`vfunc_28(const`<br>`char* szMethod,`<br>`const Scaleform::`<br>`GFx::Value*`<br>`pArgs, unsigned`<br>`int nArgs)` |
 | 65 | own | `vfunc_65` | `0x141b38180` | `virtual int`<br>`vfunc_65()` |
 | 67 | own | `vfunc_67` | `0x141b381b0` | `virtual void`<br>`vfunc_67()` |
 | 72 | own | `vfunc_72` | `0x141b381d0` | `virtual void`<br>`vfunc_72()` |
@@ -1366,7 +1366,7 @@ COL `0x1432832f8` · cdOffset 0
 |---:|---|---|---|
 | 0 | `0x141925a00` | `UIDialog::OnMessage` | yes |
 
-*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:8172`, `src/ms2/client/ms2/uiservice.cpp:2273`
+*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:8164`, `src/ms2/client/ms2/uiservice.cpp:2273`
 
 ## UIUGCCubeNoticePopup
 
@@ -1669,7 +1669,7 @@ COL `0x14327dac0` · cdOffset 0
 
 ## UIUGCExtraCNDialog
 
-**class** · size 0x180 (pin) · bases `UIDialog` (source) · vftable `0x142e8d628` · source `src/ms2/client/ms2/uiugcextracndialog.h:15` · status partial
+**class** · size 0x180 (pin) · bases `UIDialog` (source) · vftable `0x142e8d628` · source `src/ms2/client/ms2/uiugcextracndialog.h:14` · status partial
 
 RTTI `UIUGCExtraCNDialog` · TD `0x143a7ff20` · 2 RTTI vftables, 85 slots · flags: rtti-vftables
 
@@ -1694,7 +1694,7 @@ RTTI `UIUGCExtraCNDialog` · TD `0x143a7ff20` · 2 RTTI vftables, 85 slots · fl
 | 0 | own | `~UIUGCExtraCNDialog` | `0x140facba0` | `virtual`<br>`~UIUGCExtraCNDialog()` |
 | 1 | own | `GetTypeName` | `0x140facc10` | `virtual CString`<br>`GetTypeName()` |
 | 22 | own | `OnLoadComplete` | `0x140facbe0` | `virtual void`<br>`OnLoadComplete()` |
-| 28 | own | `vfunc_28` | `0x140faccb0` | `virtual int vfunc_28(`<br>`const char* szMethod,`<br>`const Scaleform::GFx:`<br>`:Value* pArgs, unsigned`<br>`int nArgs)` |
+| 28 | own | `vfunc_28` | `0x140faccb0` | `virtual int vfunc_28(`<br>`const char* szMethod,`<br>`const Scaleform::GFx::`<br>`Value* pArgs, unsigned`<br>`int nArgs)` |
 | 52 | own | `vfunc_52` | `0x140facc60` | `virtual int vfunc_52(`<br>`)` |
 | 67 | own | `vfunc_67` | `0x140facc80` | `virtual void vfunc_67(`<br>`)` |
 
@@ -1971,7 +1971,7 @@ COL `0x143283168` · cdOffset 0
 | 33 | `0x140be53b0` | `UIItemEventListener::vfunc_33` | - |
 | 34 | `0x140fadf60` | `UIUGCHousingPointDialog::vfunc_34` | yes |
 
-*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:9839`, `src/ms2/client/ms2/uiservice.cpp:2240`, `src/ms2/client/ms2/uiugccubepalettedialog.cpp:243`
+*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:9828`, `src/ms2/client/ms2/uiservice.cpp:2240`, `src/ms2/client/ms2/uiugccubepalettedialog.cpp:244`
 
 ## UIUGCImageUploadDialog
 
@@ -2005,8 +2005,8 @@ RTTI `UIUGCImageUploadDialog` · TD `0x143a71a20` · 4 RTTI vftables, 125 slots 
 | 4 | own | `vfunc_ugc_4` | `0x141b3a630` | `virtual void`<br>`vfunc_ugc_4(int`<br>`nDialog)` |
 | 20 | own | `OnLoadInit` | `0x141b39c50` | `virtual void`<br>`OnLoadInit()` |
 | 22 | own | `OnLoadComplete` | `0x141b39c70` | `virtual void`<br>`OnLoadComplete(`<br>`)` |
-| 28 | own | `vfunc_28` | `0x141b3a020` | `virtual int`<br>`vfunc_28(const`<br>`char* szMethod,`<br>`const Scaleform:`<br>`:GFx::Value*`<br>`pArgs, unsigned`<br>`int nArgs)` |
-| 49 | own | `vfunc_49` | `0x141b3a3d0` | `virtual void`<br>`vfunc_49(`<br>`Scaleform::GFx:`<br>`:Value* pRetVal,`<br>`ASData* pArgs)` |
+| 28 | own | `vfunc_28` | `0x141b3a020` | `virtual int`<br>`vfunc_28(const`<br>`char* szMethod,`<br>`const Scaleform::`<br>`GFx::Value*`<br>`pArgs, unsigned`<br>`int nArgs)` |
+| 49 | own | `vfunc_49` | `0x141b3a3d0` | `virtual void`<br>`vfunc_49(`<br>`Scaleform::GFx::`<br>`Value* pRetVal,`<br>`ASData* pArgs)` |
 | 65 | own | `vfunc_65` | `0x141b39aa0` | `virtual int`<br>`vfunc_65()` |
 | 67 | own | `vfunc_67` | `0x141b39b40` | `virtual void`<br>`vfunc_67()` |
 | 72 | own | `vfunc_72` | `0x141b39c10` | `virtual void`<br>`vfunc_72()` |
@@ -2166,7 +2166,7 @@ COL `0x1432ca480` · cdOffset 0
 | 6 | `0x140bc0af0` | `UIUGCEventListener::vfunc_ugc_6` | - |
 | 7 | `0x140bc0b00` | `UIUGCEventListener::vfunc_ugc_7` | - |
 
-*Other unit-local views:* `src/ms2/client/ms2/ugcmanager_4.cpp:158`, `src/ms2/client/ms2/uiitemblueprintcreatedialog.cpp:132`, `src/ms2/client/ms2/uiservice.cpp:2092`
+*Other unit-local views:* `src/ms2/client/ms2/ugcmanager_4.cpp:157`, `src/ms2/client/ms2/uiitemblueprintcreatedialog.cpp:132`, `src/ms2/client/ms2/uiservice.cpp:2092`
 
 ## UIUGCItemEditDialog
 
@@ -2405,7 +2405,7 @@ COL `0x1432ca638` · cdOffset 0
 | 3 | `0x1409f7ed0` | `IAvatarObjectEventListener::vfunc_3` | - |
 | 4 | `0x1409f7ec0` | `IAvatarObjectEventListener::vfunc_4` | - |
 
-*Other unit-local views:* `src/ms2/client/ms2/invenslot.cpp:231`, `src/ms2/client/ms2/ugcmanager_4.cpp:163`, `src/ms2/client/ms2/uiservice.cpp:2099`, `src/ms2/client/ms2/uiugccubepalettedialog.cpp:249`
+*Other unit-local views:* `src/ms2/client/ms2/invenslot.cpp:230`, `src/ms2/client/ms2/ugcmanager_4.cpp:162`, `src/ms2/client/ms2/uiservice.cpp:2099`, `src/ms2/client/ms2/uiugccubepalettedialog.cpp:250`
 
 ## UIUGCModelHouseDialog
 
@@ -2571,7 +2571,7 @@ RTTI `UIUGCPortalDialog` · TD `0x143a7ffb0` · 2 RTTI vftables, 85 slots · fla
 | 0 | own | `~UIUGCPortalDialog` | `0x140fb0210` | `virtual`<br>`~UIUGCPortalDialog()` |
 | 1 | own | `GetTypeName` | `0x140fb05e0` | `virtual CString`<br>`GetTypeName()` |
 | 22 | own | `OnLoadComplete` | `0x140fb0630` | `virtual void`<br>`OnLoadComplete()` |
-| 28 | own | `vfunc_28` | `0x140fb07d0` | `virtual int vfunc_28(`<br>`const char* szMethod,`<br>`const Scaleform::GFx:`<br>`:Value* pArgs, unsigned`<br>`int nArgs)` |
+| 28 | own | `vfunc_28` | `0x140fb07d0` | `virtual int vfunc_28(`<br>`const char* szMethod,`<br>`const Scaleform::GFx::`<br>`Value* pArgs, unsigned`<br>`int nArgs)` |
 
 ### Vftable `0x142e8ee78` · subobject +0x0 · 84 slots
 
@@ -2672,7 +2672,7 @@ COL `0x1432833c0` · cdOffset 0
 |---:|---|---|---|
 | 0 | `0x141925a00` | `UIDialog::OnMessage` | yes |
 
-*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:8171`, `src/ms2/client/ms2/uiservice.cpp:2233`
+*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:8163`, `src/ms2/client/ms2/uiservice.cpp:2233`
 
 ## UIUGCPVPControlDialog
 
@@ -2807,7 +2807,7 @@ COL `0x143283548` · cdOffset 0
 |---:|---|---|---|
 | 0 | `0x141925a00` | `UIDialog::OnMessage` | yes |
 
-*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:8173`, `src/ms2/client/ms2/uiservice.cpp:2286`
+*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:8165`, `src/ms2/client/ms2/uiservice.cpp:2286`
 
 ## UIUnlimitedEnchantDialog
 
@@ -2942,7 +2942,7 @@ COL `0x143283610` · cdOffset 0
 |---:|---|---|---|
 | 0 | `0x141925a00` | `UIDialog::OnMessage` | yes |
 
-*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:974`, `src/ms2/client/ms2/uiservice.cpp:2322`
+*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:970`, `src/ms2/client/ms2/uiservice.cpp:2322`
 
 ## UIUpperHpBar
 
@@ -3095,7 +3095,7 @@ TD `0x143a84ff8` · 3 RTTI vftables, 85 slots · flags: rtti-vftables
 | +0x118 | `MS2Ptr<Unk_HudButton>` | `m_gamePadOn` | "m_gamePadOn" |
 | +0x128 | `MS2Ptr<Unk_HudButton>` | `m_gamePadOff` | "m_gamePadOff" |
 | +0x138 | `MS2Ptr<Unk_HudButton>` | `m_search` | "m_searchButton" |
-| +0x148 | `MS2Ptr<Unk_HudInput>` | `m_searchInput` | "m_searchInput" |
+| +0x148 | `MS2Ptr<ASTextInput>` | `m_searchInput` | "m_searchInput" |
 | +0x158 | `MS2Ptr<ASMovieClip>` | `m_searchDungeon` | "m_searchDungeon" |
 | +0x168 | `MS2Ptr<ASMovieClip>` | `m_eventText` | "m_eventText" (notice<br>ticker clip) |
 | +0x178 | `MS2Ptr<ASTextField>` | `m_noticeText` | its "textField" |
@@ -3251,8 +3251,8 @@ RTTI `UIVIPDialog` · TD `0x143a80068` · 2 RTTI vftables, 85 slots · flags: rt
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x178 | `ATL::CAtlArray<`<br>`CString>` | `m_bindIds` | (only constructed and<br>destroyed here) |
-| +0x198 | `ATL::CAtlList<`<br>`unsigned>` | `m_claimedIds` | benefit ids already<br>claimed |
+| +0x178 | `ATL::CAtlArray<CString>` | `m_bindIds` | (only constructed and<br>destroyed here) |
+| +0x198 | `ATL::CAtlList<unsigned>` | `m_claimedIds` | benefit ids already<br>claimed |
 | +0x1c8 | `__int64` | `m_nVipEnd` | the VIP end time of the<br>last listing |
 | +0x1d0 | `int` | `m_nVip` | the VIP flag of the last<br>listing |
 
@@ -3367,7 +3367,7 @@ COL `0x1432836d8` · cdOffset 0
 |---:|---|---|---|
 | 0 | `0x141925a00` | `UIDialog::OnMessage` | yes |
 
-*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:1088`, `src/ms2/client/ms2/uiservice.cpp:2226`
+*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:1080`, `src/ms2/client/ms2/uiservice.cpp:2226`
 
 ## UIVIPGoodsShopDialog
 
@@ -3390,7 +3390,7 @@ RTTI `UIVIPGoodsShopDialog` · TD `0x143a80330` · 2 RTTI vftables, 85 slots · 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0x178 | `ATL::CAtlArray<`<br>`CString>` | `m_bindIds` | the bind ids of the listed<br>bonus items |
-| +0x198 | `ATL::CAtlMap<`<br>`unsigned, unsigned>` | `m_mapBought` | goods id -> bought count<br>in the limit period |
+| +0x198 | `ATL::CAtlMap<unsigned,`<br>`unsigned>` | `m_mapBought` | goods id -> bought count<br>in the limit period |
 | +0x1e0 | `Unk_IntervalTimer` | `m_timer` | poll of the bought goods |
 | +0x1e8 | `unsigned` | `m_nGoodsCount` | the listed goods |
 | +0x1ec | `int` | `m_bReady` | the bought goods arrived |
@@ -3511,7 +3511,7 @@ COL `0x1432837a0` · cdOffset 0
 
 ## UIVisitorsBookDialog
 
-**class** · size 0x198 (pin) · bases `UIWebBrowserBase` (source) · vftable `0x142ef53e0` · source `src/ms2/client/ms2/uiupperhuddialog.h:172` · status partial
+**class** · size 0x198 (pin) · bases `UIWebBrowserBase` (source) · vftable `0x142ef53e0` · source `src/ms2/client/ms2/uiupperhuddialog.h:171` · status partial
 
 TD `0x143a882e0` · 3 RTTI vftables, 97 slots · flags: no-fields, rtti-vftables
 
@@ -3658,7 +3658,7 @@ COL `0x143293aa8` · cdOffset 0
 
 ## UIVisualEffectDialog
 
-**class** · size 0x178 (pin) · bases `UIDialog` (source) · vftable `0x142ef5de8` · source `src/ms2/client/ms2/uiupperhuddialog.h:185` · status partial
+**class** · size 0x178 (pin) · bases `UIDialog` (source) · vftable `0x142ef5de8` · source `src/ms2/client/ms2/uiupperhuddialog.h:184` · status partial
 
 TD `0x143a88310` · 2 RTTI vftables, 85 slots · flags: no-fields, rtti-vftables
 
@@ -3918,11 +3918,11 @@ COL `0x1432839f0` · cdOffset 0
 |---:|---|---|---|
 | 0 | `0x141925a00` | `UIDialog::OnMessage` | yes |
 
-*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:5207`, `src/ms2/client/ms2/uiservice.cpp:2316`
+*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:5200`, `src/ms2/client/ms2/uiservice.cpp:2316`
 
 ## UIWeaponDummyDialog
 
-**class** · size 0x190 (pin) · bases `UIDialog` (source) · vftable `0x142ef6308` · source `src/ms2/client/ms2/uiupperhuddialog.h:214` · status partial
+**class** · size 0x190 (pin) · bases `UIDialog` (source) · vftable `0x142ef6308` · source `src/ms2/client/ms2/uiupperhuddialog.h:213` · status partial
 
 TD `0x143a88340` · 2 RTTI vftables, 85 slots · flags: rtti-vftables
 
@@ -4223,11 +4223,11 @@ COL `0x1432caa28` · cdOffset 0
 | 3 | `0x140e99b20` | `UIDialogEventListener::vfunc_dl_3` | - |
 | 4 | `0x140e99b10` | `UIDialogEventListener::vfunc_dl_4` | - |
 
-*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:382`, `src/ms2/client/ms2/uiitemgachaboxdialog.cpp:74`, `src/ms2/client/ms2/uiservice.cpp:2100`
+*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:386`, `src/ms2/client/ms2/uiitemgachaboxdialog.cpp:74`, `src/ms2/client/ms2/uiservice.cpp:2100`
 
 ## UIWebBrowserBase
 
-**class** · size 0x198 (pin) · bases `UIDialog`, `UIDialogEventListener` (source) · vftable `0x142ef6770` · source `src/ms2/client/ms2/uiupperhuddialog.h:132` · status partial
+**class** · size 0x198 (pin) · bases `UIDialog`, `UIDialogEventListener` (source) · vftable `0x142ef6770` · source `src/ms2/client/ms2/uiupperhuddialog.h:131` · status partial
 
 TD `0x143a7bf68` · 3 RTTI vftables, 97 slots · flags: rtti-vftables
 
@@ -4534,7 +4534,7 @@ COL `0x143283c10` · cdOffset 0
 | 3 | `0x140e99b20` | `UIDialogEventListener::vfunc_dl_3` | - |
 | 4 | `0x140e99b10` | `UIDialogEventListener::vfunc_dl_4` | - |
 
-*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:384`, `src/ms2/client/ms2/uicommunitypopup.cpp:31`, `src/ms2/client/ms2/uiservice.cpp:2257`
+*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:388`, `src/ms2/client/ms2/uicommunitypopup.cpp:31`, `src/ms2/client/ms2/uiservice.cpp:2257`
 
 ## UIWeddingAffinityDialog
 
@@ -4955,7 +4955,7 @@ RTTI `UIWeddingGuestDialog` · TD `0x143a80718` · 2 RTTI vftables, 85 slots · 
 |---|---|---|---|
 | +0x178 | `PagePtr` | `m_spPage` | the shown page |
 | +0x188 | `std::map<CString, PagePtr>` | `m_pages` | by key |
-| +0x198 | `std::map<CStringW,`<br>`GuestPtr>` | `m_guests` | the picked guests by name |
+| +0x198 | `std::map<CStringW, GuestPtr>` | `m_guests` | the picked guests by name |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -5091,7 +5091,7 @@ TD `0x143a80680` · 1 RTTI vftables, 8 slots · flags: rtti-vftables
 | 1 | own | `vfunc_1` | `0x140fd6c70` | `virtual bool vfunc_1(`<br>`)` |
 | 2 | own | `vfunc_2` | `0x140fd6dd0` | `virtual void vfunc_2(`<br>`)` |
 | 3 | own | `vfunc_3` | `0x140fd6e00` | `virtual void vfunc_3(`<br>`)` |
-| 4 | own | `vfunc_4` | - | `virtual bool vfunc_4(`<br>`const char* szMethod,`<br>`const Scaleform::GFx:`<br>`:Value* pArgs, unsigned`<br>`int nArgs)` |
+| 4 | own | `vfunc_4` | - | `virtual bool vfunc_4(`<br>`const char* szMethod,`<br>`const Scaleform::GFx::`<br>`Value* pArgs, unsigned`<br>`int nArgs)` |
 | 5 | own | `vfunc_5` | `0x140fd6e30` | `virtual void vfunc_5(`<br>`)` |
 | 6 | own | `vfunc_6` | - | `virtual CString`<br>`vfunc_6() = 0` |
 | 7 | own | `vfunc_7` | - | `virtual CStringW`<br>`vfunc_7() = 0` |

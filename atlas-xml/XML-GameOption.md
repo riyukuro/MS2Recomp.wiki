@@ -21,14 +21,14 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `level` | `int` | `nLevel` |  |  | `FUN_1412438f0`<br>0x1412438f0 | 1957 |
-| `bandWidth` | `int` | `nBandWidth` |  |  | `FUN_1412438f0`<br>0x1412438f0 | 1959 |
-| `value` | `int` | `nValue` |  |  | `FUN_1412438f0`<br>0x1412438f0 | 1993 |
-| `level` | `int` | `nLevel` |  |  | `FUN_1412438f0`<br>0x1412438f0 | 2011 |
-| `value` | `int` | `nLevelValue` |  |  | `FUN_1412438f0`<br>0x1412438f0 | 2013 |
+| `level` | `int` | `nLevel` |  |  | `FUN_1412438f0`<br>0x1412438f0 | 1970 |
+| `bandWidth` | `int` | `nBandWidth` |  |  | `FUN_1412438f0`<br>0x1412438f0 | 1972 |
+| `value` | `int` | `nValue` |  |  | `FUN_1412438f0`<br>0x1412438f0 | 2006 |
+| `level` | `int` | `nLevel` |  |  | `FUN_1412438f0`<br>0x1412438f0 | 2024 |
+| `value` | `int` | `nLevelValue` |  |  | `FUN_1412438f0`<br>0x1412438f0 | 2026 |
 
 ## Element `option`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `version` | `int` | `nVersion` |  |  | `FUN_141243f50`<br>0x141243f50 | 2055 |
+| `version` | `int` | `nVersion` |  |  | `FUN_141243f50`<br>0x141243f50 | 2068 |

@@ -6,7 +6,7 @@
 - KMS2 value: 0xba
 - GMS2 value: 0xbc
 - Opcode status: confirmed
-- Handler: `WeddingManager::OnProposeAnswer` (src/ms2/client/ms2/weddingmanager.cpp:736; VA 0x141b89bd0)
+- Handler: `WeddingManager::OnProposeAnswer` (src/ms2/client/ms2/weddingmanager.cpp:735; VA 0x141b89bd0)
 - Layout status: partial
 - Ordered fields: Encode1 4, Encode2 answer, Encode8 id
 - Opaque/helper calls: FUN_140710590, FUN_140718370

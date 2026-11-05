@@ -6,7 +6,7 @@
 - KMS2 value: 0x1a
 - GMS2 value: 0x1a
 - Opcode status: by-model
-- Handler: `CSceneStateGame::OnRoomDungeon` (src/ms2/client/ms2/scenestategame.cpp:4537; VA 0x141737360)
+- Handler: `CSceneStateGame::OnRoomDungeon` (src/ms2/client/ms2/scenestategame.cpp:4530; VA 0x141737360)
 - Layout status: partial
 - Ordered fields: —
 - Opaque/helper calls: FUN_140931510
@@ -32,7 +32,7 @@
 - KMS2 value: 0xff
 - GMS2 value: 0x101
 - Opcode status: by-model
-- Handler: `CNetworkService::FUN_14153e180` (src/ms2/client/ms2/networkservice.cpp:1084; VA 0x14153e180)
+- Handler: `CNetworkService::FUN_14153e180` (src/ms2/client/ms2/networkservice.cpp:1082; VA 0x14153e180)
 - Layout status: partial
 - Ordered fields: ReadUInt8 , ReadInt32  [branch/loop context], ReadUInt8 , ReadBool 
 - Opaque/helper calls: FUN_140931510

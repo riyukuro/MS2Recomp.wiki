@@ -1,6 +1,6 @@
 # Client gameplay (src/ms2/client/ms2)
 
-[Class Atlas](Class-Atlas) · 4664 classes/structs · 1884 with a size · 1472 with a vftable · 2175 RTTI vftables · 49897 RTTI slots.
+[Class Atlas](Class-Atlas) · 4492 classes/structs · 1869 with a size · 1472 with a vftable · 2175 RTTI vftables · 49897 RTTI slots.
 
 Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but not a recovered source class; **(scan)** size comes from the RTTI dump, not an `MS2_CHECK_SIZE` pin. Class names link to the detail pages.
 
@@ -210,6 +210,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CGameOptionStatus](Class-Atlas---client-ms2-%28C%29#cgameoptionstatus) | 0x50 (pin) | CBaseOption | source |
 | [CGameRankingCli](Class-Atlas---client-ms2-%28C%29#cgamerankingcli) | 0x100 (pin) | TSingleton<CGameRankingCli> | source |
 | [CGameRankingData](Class-Atlas---client-ms2-%28C%29#cgamerankingdata) | 0x308 (pin) | - | source |
+| [CGameRankingParam::Key](Class-Atlas---client-ms2-%28C%29#cgamerankingparamkey) | 0xc (pin) | - | source |
 | [CGameRankingWebResult](Class-Atlas---client-ms2-%28C%29#cgamerankingwebresult) | 0x60 (pin) | CPtred | source |
 | [CGameSocket](Class-Atlas---client-ms2-%28C%29#cgamesocket) | 0x1b0 (pin) | ISocketCallBack | source |
 | [CGetExp](Class-Atlas---client-ms2-%28C%29#cgetexp) | 0x50 (pin) | CPtred | source |
@@ -228,7 +229,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CGuildManager](Class-Atlas---client-ms2-%28C%29#cguildmanager) | 0x480 (pin) | TSingleton<CGuildManager>,<br>CGuildInfo | source |
 | [ChaosLightEffect](Class-Atlas---client-ms2-%28C%29#chaoslighteffect) | 0x150 (pin) | TransitionEffect | source |
 | [ChaosLightEffectLayer](Class-Atlas---client-ms2-%28C%29#chaoslighteffectlayer) | 0xd8 (pin) | Layer | source |
-| [ChaosLightEffectLayerManager](Class-Atlas---client-ms2-%28C%29#chaoslighteffectlayermanager) | 0x28 (pin) | LayerManager | source |
+| [ChaosLightEffectLayerManager](Class-Atlas---client-ms2-%28C%29-2#chaoslighteffectlayermanager) | 0x28 (pin) | LayerManager | source |
 | [ChaosLightEffectParam](Class-Atlas---client-ms2-%28C%29-2#chaoslighteffectparam) | 0xa0 (pin) | TransitionEffectParam | source |
 | [ChaosLightTransitionData](Class-Atlas---client-ms2-%28C%29-2#chaoslighttransitiondata) | 0x38 (pin) | TransitionData | source |
 | [ChaosPixelRef](Class-Atlas---client-ms2-%28C%29-2#chaospixelref) | - | - | source |
@@ -341,7 +342,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CommonEffectDummy](Class-Atlas---client-ms2-%28C%29-2#commoneffectdummy) | 0x20 (pin) | TSingleton<CommonEffectDummy>,<br>CValidData<CommonEffectDummy> | source |
 | [COrbMovement](Class-Atlas---client-ms2-%28C%29-2#corbmovement) | 0x60 (pin) | INodeMovement | source |
 | [CostumeManager](Class-Atlas---client-ms2-%28C%29-2#costumemanager) | 0x58 (pin) | CPtred | source |
-| [CPaneltyResolveCinematicComponent](Class-Atlas---client-ms2-%28C%29-2#cpaneltyresolvecinematiccomponent) | 0x38 (scan) | CCinematicComponent | source |
+| [CPaneltyResolveCinematicComponent](Class-Atlas---client-ms2-%28C%29-3#cpaneltyresolvecinematiccomponent) | 0x38 (scan) | CCinematicComponent | source |
 | [CPartyManager](Class-Atlas---client-ms2-%28C%29-3#cpartymanager) | 0x160 (pin) | TSingleton<CPartyManager> | source |
 | [CPendingBuyBase](Class-Atlas---client-ms2-%28C%29-3#cpendingbuybase) | 0x38 (pin) | CPtred | source |
 | [CPersonalInfoAgreement](Class-Atlas---client-ms2-%28C%29-3#cpersonalinfoagreement) | 0xc (pin) | - | source |
@@ -460,7 +461,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [CSwooshEffectParam](Class-Atlas---client-ms2-%28C%29-3#cswoosheffectparam) | 0x78 (pin) | CEffectParam | source |
 | [CTailEffectObject](Class-Atlas---client-ms2-%28C%29-3#ctaileffectobject) | 0x50 (pin) | CPtred | source |
 | [CTailEffectObjectFromAdditional](Class-Atlas---client-ms2-%28C%29-3#ctaileffectobjectfromadditional) | 0x58 (pin) | CTailEffectObject | source |
-| [CTakeBoatCinematicComponent](Class-Atlas---client-ms2-%28C%29-3#ctakeboatcinematiccomponent) | 0x38 (scan) | CCinematicComponent | source |
+| [CTakeBoatCinematicComponent](Class-Atlas---client-ms2-%28C-G%29#ctakeboatcinematiccomponent) | 0x38 (scan) | CCinematicComponent | source |
 | [CTarget2DCameraMode](Class-Atlas---client-ms2-%28C-G%29#ctarget2dcameramode) | 0xe0 (pin) | CCameraMode | source |
 | [CTargetCameraMode](Class-Atlas---client-ms2-%28C-G%29#ctargetcameramode) | 0x108 (pin) | CCameraMode | source |
 | [CTargetLookCenterCameraMode](Class-Atlas---client-ms2-%28C-G%29#ctargetlookcentercameramode) | 0x140 (pin) | CTargetCameraMode | source |
@@ -542,6 +543,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [EffectDummyGroup](Class-Atlas---client-ms2-%28C-G%29#effectdummygroup) | 0x30 (pin) | CPtred | source |
 | [EffectNode](Class-Atlas---client-ms2-%28C-G%29#effectnode) | 0x190 (pin) | LightUnaffectedNode | source |
 | [EffectSkipMgr](Class-Atlas---client-ms2-%28C-G%29#effectskipmgr) | 0x290 (pin) | TSingleton<EffectSkipMgr>,<br>CValidData<EffectSkipMgr> | source |
+| [egfPhysX::EntityActorData](Class-Atlas---client-ms2-%28C-G%29#egfphysxentityactordata) | - | - | source |
 | [ELSAccess](Class-Atlas---client-ms2-%28C-G%29#elsaccess) | - | egf::EntityLoaderService | source |
 | [EnchantScrollSlot](Class-Atlas---client-ms2-%28C-G%29#enchantscrollslot) | 0xa8 (pin) | MS2DragSlot | source |
 | [EngineLog](Class-Atlas---client-ms2-%28C-G%29#enginelog) | 0x8 (pin) | TSingleton<EngineLog> | source |
@@ -564,7 +566,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [FittingDollData](Class-Atlas---client-ms2-%28C-G%29#fittingdolldata) | 0x70 (pin) | CPtred | source |
 | [FittingDollSlot](Class-Atlas---client-ms2-%28C-G%29#fittingdollslot) | 0xa8 (pin) | MS2DragSlot | source |
 | [FittingDollSlotBag](Class-Atlas---client-ms2-%28C-G%29#fittingdollslotbag) | 0xe0 (pin) | DragSlotBag | source |
-| [fmt::Unk_MpArgType](Class-Atlas---client-ms2-%28C-G%29#fmtunk_mpargtype) | - | - | source |
+| [fmt::Unk\_MpArgType](Class-Atlas---client-ms2-%28C-G%29#fmtunk_mpargtype) | - | - | source |
 | [FunctionCubeAction](Class-Atlas---client-ms2-%28C-G%29#functioncubeaction) | 0x30 (pin) | ActionKeyObject | source |
 | [FunctionCubeData](Class-Atlas---client-ms2-%28C-G%29#functioncubedata) | 0x138 (pin) | CPtred | source |
 | [FusionSlotBag](Class-Atlas---client-ms2-%28C-G%29#fusionslotbag) | 0xb0 (pin) | DragSlotBag | source |
@@ -572,8 +574,8 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [GameEventBurningLevelupCli](Class-Atlas---client-ms2-%28C-G%29#gameeventburninglevelupcli) | 0xe0 (scan) | GameEventBurningLevelup | source |
 | [GameEventCashAttendCli](Class-Atlas---client-ms2-%28C-G%29#gameeventcashattendcli) | 0xf0 (scan) | GameEventCashAttend | source |
 | [GameEventCoupleDanceCli](Class-Atlas---client-ms2-%28C-G%29#gameeventcoupledancecli) | 0xe0 (scan) | GameEventCoupleDance | source |
-| [GameEventCustomTriggerStringCli](Class-Atlas---client-ms2-%28C-G%29#gameeventcustomtriggerstringcli) | 0x100 (scan) | GameEventCustomTriggerString | source |
-| [GameEventDTRewardCli](Class-Atlas---client-ms2-%28C-G%29#gameeventdtrewardcli) | 0xf0 (scan) | GameEventDTReward | source |
+| [GameEventCustomTriggerStringCli](Class-Atlas---client-ms2-%28G-M%29#gameeventcustomtriggerstringcli) | 0x100 (scan) | GameEventCustomTriggerString | source |
+| [GameEventDTRewardCli](Class-Atlas---client-ms2-%28G-M%29#gameeventdtrewardcli) | 0xf0 (scan) | GameEventDTReward | source |
 | [GameEventDungeonExtraRewardCli](Class-Atlas---client-ms2-%28G-M%29#gameeventdungeonextrarewardcli) | 0x118 (scan) | GameEventDungeonExtraReward | source |
 | [GameEventEventFieldPopupCli](Class-Atlas---client-ms2-%28G-M%29#gameeventeventfieldpopupcli) | 0xd8 (scan) | GameEventEventFieldPopup | source |
 | [GameEventGameMenuPopupCli](Class-Atlas---client-ms2-%28G-M%29#gameeventgamemenupopupcli) | 0xe0 (scan) | GameEventGameMenuPopup | source |
@@ -713,7 +715,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [MMLParser](Class-Atlas---client-ms2-%28G-M%29#mmlparser) | 0x40 (pin) | - | source |
 | [MMLToken](Class-Atlas---client-ms2-%28G-M%29#mmltoken) | 0x30 (pin) | CPtred | source |
 | [MonochromeEffect](Class-Atlas---client-ms2-%28G-M%29#monochromeeffect) | 0x58 (pin) | CScreenEffectBase | source |
-| [MonochromeEffectParam](Class-Atlas---client-ms2-%28G-M%29#monochromeeffectparam) | 0x68 (pin) | CPostEffectParam | source |
+| [MonochromeEffectParam](Class-Atlas---client-ms2-%28M-P%29#monochromeeffectparam) | 0x68 (pin) | CPostEffectParam | source |
 | [MonochromeRenderStep](Class-Atlas---client-ms2-%28M-P%29#monochromerenderstep) | 0xa0 (scan) | PostProcessEffect | source |
 | [MotionBlurRenderStep](Class-Atlas---client-ms2-%28M-P%29#motionblurrenderstep) | 0xa0 (scan) | PostProcessEffect | source |
 | [MRTShaderPickerMaterial](Class-Atlas---client-ms2-%28M-P%29#mrtshaderpickermaterial) | - | MS2StandardMaterial | source |
@@ -1062,7 +1064,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [TDebugCommand](Class-Atlas---client-ms2-%28T-U%29#tdebugcommand) | 0x38 (pin) | CPtred | source |
 | [TencentUserReport::UITencentUserReportDialog](Class-Atlas---client-ms2-%28T-U%29#tencentuserreportuitencentuserreportdialog) | 0x270 (pin) | UIDialog | source |
 | [TencentUserReport::UITencentUserReportPage](Class-Atlas---client-ms2-%28T-U%29#tencentuserreportuitencentuserreportpage) | 0x148 (pin) | CPtred | source |
-| [TencentUserReport::Unk_<br>ReportData](Class-Atlas---client-ms2-%28T-U%29#tencentuserreportunk_reportdata) | 0xe8 (pin) | - | source |
+| [TencentUserReport::Unk\_<br>ReportData](Class-Atlas---client-ms2-%28T-U%29#tencentuserreportunk_reportdata) | 0xe8 (pin) | - | source |
 | [TerrainExportScheduler](Class-Atlas---client-ms2-%28T-U%29#terrainexportscheduler) | 0x30 (pin) | IWorldServiceCallback | source |
 | [TexCoordWriteMaterial](Class-Atlas---client-ms2-%28T-U%29#texcoordwritematerial) | - | MS2StandardMaterial | source |
 | [TExpInterpolator](Class-Atlas---client-ms2-%28T-U%29#texpinterpolator) | - | TInterpolator<T> | source |
@@ -1564,947 +1566,948 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [UIWorldChampionRewardDialog](Class-Atlas---client-ms2-%28U%29-11#uiworldchampionrewarddialog) | 0x260 (pin) | UIDialog | source |
 | [UIWorldMapDialog](Class-Atlas---client-ms2-%28U%29-11#uiworldmapdialog) | 0x280 (pin) | UIDialog | source |
 | [UIWriteMusicDialog](Class-Atlas---client-ms2-%28U%29-11#uiwritemusicdialog) | 0x270 (pin) | UIDialog | source |
-| [Unk_140166420](Class-Atlas---client-ms2-%28U%29-11#unk_140166420) | - | CFileSystem | source |
-| [Unk_1401b4ec0](Class-Atlas---client-ms2-%28U%29-11#unk_1401b4ec0) | 0x8 (pin) | - | source |
-| [Unk_1401cd100](Class-Atlas---client-ms2-%28U%29-11#unk_1401cd100) | - | - | source |
-| [Unk_1401d3200](Class-Atlas---client-ms2-%28U%29-12#unk_1401d3200) | 0xc7c8 (pin) | - | source |
-| [Unk_1402056b0](Class-Atlas---client-ms2-%28U%29-12#unk_1402056b0) | - | - | source |
-| [Unk_14025a620](Class-Atlas---client-ms2-%28U%29-12#unk_14025a620) | - | - | source |
-| [Unk_14025e7b0](Class-Atlas---client-ms2-%28U%29-12#unk_14025e7b0) | - | - | source |
-| [Unk_14025e7c0](Class-Atlas---client-ms2-%28U%29-12#unk_14025e7c0) | - | CInputKeyHandler | source |
-| [Unk_1402a9d70](Class-Atlas---client-ms2-%28U%29-12#unk_1402a9d70) | 0x50 (pin) | - | source |
-| [Unk_1403ed2d0](Class-Atlas---client-ms2-%28U%29-12#unk_1403ed2d0) | - | WorldService | source |
-| [Unk_140694210](Class-Atlas---client-ms2-%28U%29-12#unk_140694210) | 0x10 (pin) | - | source |
-| [Unk_14070f480](Class-Atlas---client-ms2-%28U%29-12#unk_14070f480) | - | - | source |
-| [Unk_1407a5330](Class-Atlas---client-ms2-%28U%29-12#unk_1407a5330) | - | - | source |
-| [Unk_1407a5820](Class-Atlas---client-ms2-%28U%29-12#unk_1407a5820) | - | - | source |
-| [Unk_1407a7d20](Class-Atlas---client-ms2-%28U%29-12#unk_1407a7d20) | - | - | source |
-| [Unk_1407a8050](Class-Atlas---client-ms2-%28U%29-12#unk_1407a8050) | - | - | source |
-| [Unk_1407a8820](Class-Atlas---client-ms2-%28U%29-12#unk_1407a8820) | - | - | source |
-| [Unk_1407a9690](Class-Atlas---client-ms2-%28U%29-12#unk_1407a9690) | - | - | source |
-| [Unk_140a44830](Class-Atlas---client-ms2-%28U%29-12#unk_140a44830) | - | - | source |
-| [Unk_140a87690](Class-Atlas---client-ms2-%28U%29-12#unk_140a87690) | - | CServerStringGroup | source |
-| [Unk_140aae2b0Arg](Class-Atlas---client-ms2-%28U%29-12#unk_140aae2b0arg) | - | - | source |
-| [Unk_140aae2b0Obj](Class-Atlas---client-ms2-%28U%29-12#unk_140aae2b0obj) | - | - | source |
-| [Unk_140acd6e0](Class-Atlas---client-ms2-%28U%29-12#unk_140acd6e0) | 0x88 (pin) | ASButton | source |
-| [Unk_140bfc2e0](Class-Atlas---client-ms2-%28U%29-12#unk_140bfc2e0) | - | ASDisplayObject | source |
-| [Unk_140ce3510](Class-Atlas---client-ms2-%28U%29-12#unk_140ce3510) | - | GameEventAttendGiftCli | source |
-| [Unk_140d86260](Class-Atlas---client-ms2-%28U%29-12#unk_140d86260) | - | - | source |
-| [Unk_14102fe10](Class-Atlas---client-ms2-%28U%29-12#unk_14102fe10) | - | - | source |
-| [Unk_14140ea40](Class-Atlas---client-ms2-%28U%29-12#unk_14140ea40) | - | - | source |
-| [Unk_1414a5880](Class-Atlas---client-ms2-%28U%29-12#unk_1414a5880) | - | - | source |
-| [Unk_1414b4620](Class-Atlas---client-ms2-%28U%29-12#unk_1414b4620) | - | - | source |
-| [Unk_1414d4110](Class-Atlas---client-ms2-%28U%29-12#unk_1414d4110) | - | - | source |
-| [Unk_14166ccb0](Class-Atlas---client-ms2-%28U%29-12#unk_14166ccb0) | - | StateMicroGameRps | source |
-| [Unk_1419e04b0](Class-Atlas---client-ms2-%28U%29-12#unk_1419e04b0) | - | UILoadingProgress | source |
-| [Unk_141bd0cc0](Class-Atlas---client-ms2-%28U%29-12#unk_141bd0cc0) | - | - | source |
-| [Unk_AasConstInt](Class-Atlas---client-ms2-%28U%29-12#unk_aasconstint) | - | - | source |
-| [Unk_AasConsts](Class-Atlas---client-ms2-%28U%29-12#unk_aasconsts) | - | - | source |
-| [Unk_AasImagePtr](Class-Atlas---client-ms2-%28U%29-12#unk_aasimageptr) | 0x10 (pin) | - | source |
-| [Unk_AasSourcePtr](Class-Atlas---client-ms2-%28U%29-12#unk_aassourceptr) | - | - | source |
-| [Unk_AcAnimSvc](Class-Atlas---client-ms2-%28U%29-12#unk_acanimsvc) | - | Unk_AnimSvc | source |
-| [Unk_AcCount](Class-Atlas---client-ms2-%28U%29-12#unk_account) | - | - | source |
-| [Unk_AcEffectReq](Class-Atlas---client-ms2-%28U%29-12#unk_aceffectreq) | - | - | source |
-| [Unk_AcHero](Class-Atlas---client-ms2-%28U%29-12#unk_achero) | - | ASUIComponent | source |
-| [Unk_AchieveTab](Class-Atlas---client-ms2-%28U%29-12#unk_achievetab) | 0xc (pin) | - | source |
-| [Unk_AcKey](Class-Atlas---client-ms2-%28U%29-12#unk_ackey) | 0x10 (comment) | - | source |
-| [Unk_AclDuelBar](Class-Atlas---client-ms2-%28U%29-12#unk_aclduelbar) | - | UINpcDuelHPBarDialog | source |
-| [Unk_AclEffect](Class-Atlas---client-ms2-%28U%29-12#unk_acleffect) | - | CEffectService | source |
-| [Unk_AclMainInfo](Class-Atlas---client-ms2-%28U%29-12#unk_aclmaininfo) | - | UIMainPlayerInfo | source |
-| [Unk_AclSkillTable](Class-Atlas---client-ms2-%28U%29-12#unk_aclskilltable) | - | SkillDataTable | source |
-| [Unk_AclUpperBar](Class-Atlas---client-ms2-%28U%29-12#unk_aclupperbar) | - | UIUpperHpBar | source |
-| [Unk_AcObjView](Class-Atlas---client-ms2-%28U%29-12#unk_acobjview) | - | ASObj | source |
-| [Unk_AcPlatform](Class-Atlas---client-ms2-%28U%29-12#unk_acplatform) | - | - | source |
-| [Unk_AcQuestMgr](Class-Atlas---client-ms2-%28U%29-12#unk_acquestmgr) | - | - | source |
-| [Unk_AcRow](Class-Atlas---client-ms2-%28U%29-12#unk_acrow) | - | ASObj | source |
-| [Unk_AcStanceInfo](Class-Atlas---client-ms2-%28U%29-12#unk_acstanceinfo) | - | Unk_StanceInfo | source |
-| [Unk_ActionFiles](Class-Atlas---client-ms2-%28U%29-12#unk_actionfiles) | - | CFileSystem | source |
-| [Unk_ActionKeyManager](Class-Atlas---client-ms2-%28U%29-12#unk_actionkeymanager) | 0xa0 (pin) | - | source |
-| [Unk_ActorAccess](Class-Atlas---client-ms2-%28U%29-12#unk_actoraccess) | - | MS2ActorManager | source |
-| [Unk_ActorManagerVt](Class-Atlas---client-ms2-%28U%29-12#unk_actormanagervt) | - | - | source |
-| [Unk_ActorSlots](Class-Atlas---client-ms2-%28U%29-12#unk_actorslots) | - | - | source |
-| [Unk_AdditionalEffect](Class-Atlas---client-ms2-%28U%29-12#unk_additionaleffect) | - | CPtred | source |
-| [Unk_AddressPtr](Class-Atlas---client-ms2-%28U%29-12#unk_addressptr) | 0x10 (pin) | - | source |
-| [Unk_ADLMemoryInfo](Class-Atlas---client-ms2-%28U%29-12#unk_adlmemoryinfo) | - | - | source |
-| [Unk_ADLPMActivity](Class-Atlas---client-ms2-%28U%29-12#unk_adlpmactivity) | - | - | source |
-| [Unk_AdvCfgExp](Class-Atlas---client-ms2-%28U%29-12#unk_advcfgexp) | - | - | source |
-| [Unk_AE6540](Class-Atlas---client-ms2-%28U%29-12#unk_ae6540) | - | - | source |
-| [Unk_AeFeatureState](Class-Atlas---client-ms2-%28U%29-12#unk_aefeaturestate) | - | - | source |
-| [Unk_AeFieldInfo](Class-Atlas---client-ms2-%28U%29-12#unk_aefieldinfo) | - | CPtred | source |
-| [Unk_AeFogState](Class-Atlas---client-ms2-%28U%29-12#unk_aefogstate) | - | - | source |
-| [Unk_AeGameOption](Class-Atlas---client-ms2-%28U%29-12#unk_aegameoption) | - | - | source |
-| [Unk_AeGraphicOption](Class-Atlas---client-ms2-%28U%29-12#unk_aegraphicoption) | - | - | source |
-| [Unk_AeServiceCell](Class-Atlas---client-ms2-%28U%29-12#unk_aeservicecell) | - | - | source |
-| [Unk_AfterImageActor](Class-Atlas---client-ms2-%28U%29-12#unk_afterimageactor) | - | - | source |
-| [Unk_AfterImageRef](Class-Atlas---client-ms2-%28U%29-12#unk_afterimageref) | - | - | source |
-| [Unk_AfterImageTarget](Class-Atlas---client-ms2-%28U%29-12#unk_afterimagetarget) | - | - | source |
-| [Unk_AkoFittingDoll](Class-Atlas---client-ms2-%28U%29-12#unk_akofittingdoll) | - | FittingDollPC | source |
-| [Unk_AkoGuide](Class-Atlas---client-ms2-%28U%29-12#unk_akoguide) | - | CGuideManager | source |
-| [Unk_AkoLiftTarget](Class-Atlas---client-ms2-%28U%29-12#unk_akolifttarget) | - | CPtred | source |
-| [Unk_AkoMyPC](Class-Atlas---client-ms2-%28U%29-12#unk_akomypc) | - | MyPC | source |
-| [Unk_AkoPlayerView](Class-Atlas---client-ms2-%28U%29-12#unk_akoplayerview) | - | MyPC | source |
-| [Unk_AkoReqItemList](Class-Atlas---client-ms2-%28U%29-12#unk_akoreqitemlist) | - | - | source |
-| [Unk_AkoTarget](Class-Atlas---client-ms2-%28U%29-12#unk_akotarget) | 0x10 (pin) | - | source |
-| [Unk_AkoWorldView](Class-Atlas---client-ms2-%28U%29-12#unk_akoworldview) | - | WorldService | source |
-| [Unk_ALAbility](Class-Atlas---client-ms2-%28U%29-12#unk_alability) | - | - | source |
-| [Unk_ALAbilityMgr](Class-Atlas---client-ms2-%28U%29-12#unk_alabilitymgr) | - | AdditionalCliList | source |
-| [Unk_ALClaimLevel](Class-Atlas---client-ms2-%28U%29-12#unk_alclaimlevel) | - | - | source |
-| [Unk_ALClaimMission](Class-Atlas---client-ms2-%28U%29-12#unk_alclaimmission) | - | - | source |
-| [Unk_ALConfig](Class-Atlas---client-ms2-%28U%29-12#unk_alconfig) | - | - | source |
-| [Unk_ALConstU16](Class-Atlas---client-ms2-%28U%29-12#unk_alconstu16) | - | - | source |
-| [Unk_ALConstU32](Class-Atlas---client-ms2-%28U%29-12#unk_alconstu32) | - | - | source |
-| [Unk_ALIdentity](Class-Atlas---client-ms2-%28U%29-12#unk_alidentity) | - | - | source |
-| [Unk_ALMission](Class-Atlas---client-ms2-%28U%29-12#unk_almission) | - | - | source |
-| [Unk_ALMissionState](Class-Atlas---client-ms2-%28U%29-12#unk_almissionstate) | - | - | source |
-| [Unk_AlphaKey](Class-Atlas---client-ms2-%28U%29-12#unk_alphakey) | 0x8 (pin) | - | source |
-| [Unk_AlphaService](Class-Atlas---client-ms2-%28U%29-12#unk_alphaservice) | - | efd::ISystemService | source |
-| [Unk_ALPlayer](Class-Atlas---client-ms2-%28U%29-12#unk_alplayer) | - | - | source |
-| [Unk_AmFileSystem](Class-Atlas---client-ms2-%28U%29-12#unk_amfilesystem) | - | CFileSystem | source |
-| [Unk_AmSkillRow](Class-Atlas---client-ms2-%28U%29-12#unk_amskillrow) | - | - | source |
-| [Unk_AnimActor](Class-Atlas---client-ms2-%28U%29-12#unk_animactor) | - | GameObject | source |
-| [Unk_AnimSvc](Class-Atlas---client-ms2-%28U%29-13#unk_animsvc) | - | egmAnimation::AnimationService | source |
-| [Unk_AnimTable](Class-Atlas---client-ms2-%28U%29-13#unk_animtable) | 0x50 (pin) | - | source |
-| [Unk_AntiHackRecord](Class-Atlas---client-ms2-%28U%29-13#unk_antihackrecord) | - | - | source |
-| [Unk_AptPlayer](Class-Atlas---client-ms2-%28U%29-13#unk_aptplayer) | - | MyPC | source |
-| [Unk_AptScript](Class-Atlas---client-ms2-%28U%29-13#unk_aptscript) | - | AScript | source |
-| [Unk_ArcConfigRoot](Class-Atlas---client-ms2-%28U%29-13#unk_arcconfigroot) | - | - | source |
-| [Unk_ArcFlight](Class-Atlas---client-ms2-%28U%29-13#unk_arcflight) | 0x38 (pin) | - | source |
-| [Unk_ArcRankClip](Class-Atlas---client-ms2-%28U%29-13#unk_arcrankclip) | - | ASMovieClip | source |
-| [Unk_ArcRankDataView](Class-Atlas---client-ms2-%28U%29-13#unk_arcrankdataview) | - | - | source |
-| [Unk_ArcSolution](Class-Atlas---client-ms2-%28U%29-13#unk_arcsolution) | - | - | source |
-| [Unk_ArgVec](Class-Atlas---client-ms2-%28U%29-13#unk_argvec) | - | - | source |
-| [Unk_Arr16](Class-Atlas---client-ms2-%28U%29-13#unk_arr16) | - | - | source |
-| [Unk_AsBuff](Class-Atlas---client-ms2-%28U%29-13#unk_asbuff) | - | CPtred | source |
-| [Unk_AsBuffInfo](Class-Atlas---client-ms2-%28U%29-13#unk_asbuffinfo) | - | AdditionalLevelData | source |
-| [Unk_ASChildFinder](Class-Atlas---client-ms2-%28U%29-13#unk_aschildfinder) | - | ASDisplayObjectContainer | source |
-| [Unk_ASComponentSlots](Class-Atlas---client-ms2-%28U%29-13#unk_ascomponentslots) | - | ASUIComponent | source |
-| [Unk_ASDialogSlots](Class-Atlas---client-ms2-%28U%29-13#unk_asdialogslots) | - | - | source |
-| [Unk_AssetEvent](Class-Atlas---client-ms2-%28U%29-13#unk_assetevent) | 0x50 (pin) | - | source |
-| [Unk_AtConst](Class-Atlas---client-ms2-%28U%29-13#unk_atconst) | - | - | source |
-| [Unk_AtConstants](Class-Atlas---client-ms2-%28U%29-13#unk_atconstants) | - | - | source |
-| [Unk_AtlasResult](Class-Atlas---client-ms2-%28U%29-13#unk_atlasresult) | 0x18 (pin) | - | source |
-| [Unk_AttachDummy](Class-Atlas---client-ms2-%28U%29-13#unk_attachdummy) | 0x188 (pin) | - | source |
-| [Unk_AttendAvatarMgr](Class-Atlas---client-ms2-%28U%29-13#unk_attendavatarmgr) | - | WorldService | source |
-| [Unk_AttendCursor](Class-Atlas---client-ms2-%28U%29-13#unk_attendcursor) | - | ItemPreviewMgr | source |
-| [Unk_AttendItem](Class-Atlas---client-ms2-%28U%29-13#unk_attenditem) | - | - | source |
-| [Unk_AttendReward](Class-Atlas---client-ms2-%28U%29-13#unk_attendreward) | - | CPtred | source |
-| [Unk_AttendTable](Class-Atlas---client-ms2-%28U%29-13#unk_attendtable) | - | - | source |
-| [Unk_AttendUIMgr](Class-Atlas---client-ms2-%28U%29-13#unk_attenduimgr) | - | - | source |
-| [Unk_AttendValue](Class-Atlas---client-ms2-%28U%29-13#unk_attendvalue) | - | - | source |
-| [Unk_AuCfgValue](Class-Atlas---client-ms2-%28U%29-13#unk_aucfgvalue) | 0x58 (comment) | - | source |
-| [Unk_AuConfig](Class-Atlas---client-ms2-%28U%29-13#unk_auconfig) | 0x4608 (pin) | - | source |
-| [Unk_AudioCam](Class-Atlas---client-ms2-%28U%29-13#unk_audiocam) | - | - | source |
-| [Unk_AuEntity](Class-Atlas---client-ms2-%28U%29-13#unk_auentity) | - | UIDialog | source |
-| [Unk_AuPlayer](Class-Atlas---client-ms2-%28U%29-13#unk_auplayer) | - | - | source |
-| [Unk_AvAnimRec](Class-Atlas---client-ms2-%28U%29-13#unk_avanimrec) | - | - | source |
-| [Unk_AvAnimTarget](Class-Atlas---client-ms2-%28U%29-13#unk_avanimtarget) | - | - | source |
-| [Unk_AvBox](Class-Atlas---client-ms2-%28U%29-13#unk_avbox) | 0x10 (comment) | - | source |
-| [Unk_AvEffectRequest](Class-Atlas---client-ms2-%28U%29-13#unk_aveffectrequest) | 0x70 (pin) | - | source |
-| [Unk_AvGlobals](Class-Atlas---client-ms2-%28U%29-13#unk_avglobals) | - | - | source |
-| [Unk_AvPackageMapView](Class-Atlas---client-ms2-%28U%29-13#unk_avpackagemapview) | - | std::map<Unk_AvPackageKey,<br>MS2Ptr<CAvatarPackageEquip><br>> | source |
-| [Unk_AvPtrArray](Class-Atlas---client-ms2-%28U%29-13#unk_avptrarray) | - | - | source |
-| [Unk_AvSeqCtl](Class-Atlas---client-ms2-%28U%29-13#unk_avseqctl) | - | - | source |
-| [Unk_AvTextCfg](Class-Atlas---client-ms2-%28U%29-13#unk_avtextcfg) | 0x60 (pin) | - | source |
-| [Unk_AvWorld](Class-Atlas---client-ms2-%28U%29-13#unk_avworld) | - | WorldService | source |
-| [Unk_BannerActor](Class-Atlas---client-ms2-%28U%29-13#unk_banneractor) | - | PCBase | source |
-| [Unk_BannerASObj](Class-Atlas---client-ms2-%28U%29-13#unk_bannerasobj) | - | ASObj | source |
-| [Unk_BannerCfgFloat](Class-Atlas---client-ms2-%28U%29-13#unk_bannercfgfloat) | - | - | source |
-| [Unk_BannerClip](Class-Atlas---client-ms2-%28U%29-13#unk_bannerclip) | - | ASGameEntity | source |
-| [Unk_BannerDay](Class-Atlas---client-ms2-%28U%29-13#unk_bannerday) | - | - | source |
-| [Unk_BattleActor](Class-Atlas---client-ms2-%28U%29-13#unk_battleactor) | - | - | source |
-| [Unk_BattleDamage](Class-Atlas---client-ms2-%28U%29-13#unk_battledamage) | - | - | source |
-| [Unk_BattlePtr](Class-Atlas---client-ms2-%28U%29-13#unk_battleptr) | - | - | source |
-| [Unk_BattleState](Class-Atlas---client-ms2-%28U%29-13#unk_battlestate) | 0x14 (pin) | - | source |
-| [Unk_BbButton](Class-Atlas---client-ms2-%28U%29-13#unk_bbbutton) | - | ASDisplayObject | source |
-| [Unk_BcGoPlace](Class-Atlas---client-ms2-%28U%29-13#unk_bcgoplace) | - | - | source |
-| [Unk_BcRotSetter](Class-Atlas---client-ms2-%28U%29-13#unk_bcrotsetter) | - | - | source |
-| [Unk_BdActor](Class-Atlas---client-ms2-%28U%29-13#unk_bdactor) | - | - | source |
-| [Unk_BdList](Class-Atlas---client-ms2-%28U%29-13#unk_bdlist) | - | ASDisplayObject | source |
-| [Unk_BdProxyRef](Class-Atlas---client-ms2-%28U%29-13#unk_bdproxyref) | 0x10 (pin) | - | source |
-| [Unk_BdScript](Class-Atlas---client-ms2-%28U%29-13#unk_bdscript) | - | AScript | source |
-| [Unk_BdStream](Class-Atlas---client-ms2-%28U%29-13#unk_bdstream) | - | - | source |
-| [Unk_BdWorld](Class-Atlas---client-ms2-%28U%29-13#unk_bdworld) | - | WorldService | source |
-| [Unk_Be790B](Class-Atlas---client-ms2-%28U%29-13#unk_be790b) | - | std::map<int,<br>std::map<int, long> > | source |
-| [Unk_BeamTarget](Class-Atlas---client-ms2-%28U%29-13#unk_beamtarget) | - | - | source |
-| [Unk_BgComPtr](Class-Atlas---client-ms2-%28U%29-13#unk_bgcomptr) | - | - | source |
-| [Unk_BgOverlay](Class-Atlas---client-ms2-%28U%29-13#unk_bgoverlay) | - | - | source |
-| [Unk_BgOwner](Class-Atlas---client-ms2-%28U%29-13#unk_bgowner) | - | - | source |
-| [Unk_BgServiceCell](Class-Atlas---client-ms2-%28U%29-13#unk_bgservicecell) | - | - | source |
-| [Unk_BgTarget](Class-Atlas---client-ms2-%28U%29-13#unk_bgtarget) | - | - | source |
-| [Unk_BGTNodeIt](Class-Atlas---client-ms2-%28U%29-13#unk_bgtnodeit) | - | - | source |
-| [Unk_BGTRegion](Class-Atlas---client-ms2-%28U%29-13#unk_bgtregion) | 0x20 (pin) | - | source |
-| [Unk_BgWorldMgr](Class-Atlas---client-ms2-%28U%29-13#unk_bgworldmgr) | - | WorldService | source |
-| [Unk_BillOwner](Class-Atlas---client-ms2-%28U%29-13#unk_billowner) | 0x20 (pin) | - | source |
-| [Unk_BingoClip](Class-Atlas---client-ms2-%28U%29-13#unk_bingoclip) | - | ASMovieClip | source |
-| [Unk_BingoPanel](Class-Atlas---client-ms2-%28U%29-13#unk_bingopanel) | 0x60 (pin) | - | source |
-| [Unk_BingoSlot](Class-Atlas---client-ms2-%28U%29-13#unk_bingoslot) | - | ASItemSlot | source |
-| [Unk_BingoSlots](Class-Atlas---client-ms2-%28U%29-13#unk_bingoslots) | 0x10 (pin) | - | source |
-| [Unk_BingoStep](Class-Atlas---client-ms2-%28U%29-13#unk_bingostep) | 0x20 (pin) | - | source |
-| [Unk_BingoText](Class-Atlas---client-ms2-%28U%29-13#unk_bingotext) | - | ASTextField | source |
-| [Unk_BirthdayActor](Class-Atlas---client-ms2-%28U%29-13#unk_birthdayactor) | - | PC | source |
-| [Unk_BitRef](Class-Atlas---client-ms2-%28U%29-13#unk_bitref) | - | - | source |
-| [Unk_BlendState](Class-Atlas---client-ms2-%28U%29-13#unk_blendstate) | - | - | source |
-| [Unk_BlGlobals](Class-Atlas---client-ms2-%28U%29-13#unk_blglobals) | - | - | source |
-| [Unk_BlindTargetNotify](Class-Atlas---client-ms2-%28U%29-13#unk_blindtargetnotify) | - | NotifyBlindTarget | source |
-| [Unk_BlockStream](Class-Atlas---client-ms2-%28U%29-13#unk_blockstream) | - | - | source |
-| [Unk_BmConstants](Class-Atlas---client-ms2-%28U%29-13#unk_bmconstants) | - | - | source |
-| [Unk_BmNiPoint3](Class-Atlas---client-ms2-%28U%29-13#unk_bmnipoint3) | - | Vector3 | source |
-| [Unk_BoAnimService](Class-Atlas---client-ms2-%28U%29-13#unk_boanimservice) | - | Unk_AnimSvc | source |
-| [Unk_BoBoxSlots](Class-Atlas---client-ms2-%28U%29-13#unk_boboxslots) | - | - | source |
-| [Unk_BootyMovie](Class-Atlas---client-ms2-%28U%29-13#unk_bootymovie) | - | ASDialog | source |
-| [Unk_BossObject](Class-Atlas---client-ms2-%28U%29-13#unk_bossobject) | - | - | source |
-| [Unk_BpAScript](Class-Atlas---client-ms2-%28U%29-13#unk_bpascript) | - | AScript | source |
-| [Unk_BpIdentity](Class-Atlas---client-ms2-%28U%29-13#unk_bpidentity) | - | - | source |
-| [Unk_BpImage](Class-Atlas---client-ms2-%28U%29-13#unk_bpimage) | - | CUploadFile | source |
-| [Unk_BpImageDialog](Class-Atlas---client-ms2-%28U%29-13#unk_bpimagedialog) | - | UIDialog | source |
-| [Unk_BpImageResult](Class-Atlas---client-ms2-%28U%29-13#unk_bpimageresult) | - | - | source |
-| [Unk_BpPtr](Class-Atlas---client-ms2-%28U%29-13#unk_bpptr) | - | - | source |
-| [Unk_BpSavedQuery](Class-Atlas---client-ms2-%28U%29-13#unk_bpsavedquery) | 0x10 (pin) | - | source |
-| [Unk_BpSettings](Class-Atlas---client-ms2-%28U%29-13#unk_bpsettings) | - | - | source |
-| [Unk_BpUploadManager](Class-Atlas---client-ms2-%28U%29-13#unk_bpuploadmanager) | - | CUgcManager | source |
-| [Unk_BpViewerBase](Class-Atlas---client-ms2-%28U%29-13#unk_bpviewerbase) | - | - | source |
-| [Unk_BrAction](Class-Atlas---client-ms2-%28U%29-13#unk_braction) | - | CPtred | source |
-| [Unk_BreakSelected](Class-Atlas---client-ms2-%28U%29-13#unk_breakselected) | - | CPetManager | source |
-| [Unk_BridgeEvent](Class-Atlas---client-ms2-%28U%29-13#unk_bridgeevent) | 0x30 (pin) | - | source |
-| [Unk_BrmAS](Class-Atlas---client-ms2-%28U%29-13#unk_brmas) | - | AScript | source |
-| [Unk_BrushHandle](Class-Atlas---client-ms2-%28U%29-13#unk_brushhandle) | - | - | source |
-| [Unk_BrushKeyTraits](Class-Atlas---client-ms2-%28U%29-13#unk_brushkeytraits) | - | ATL::CElementTraits<int> | source |
-| [Unk_BrushParent](Class-Atlas---client-ms2-%28U%29-13#unk_brushparent) | - | - | source |
-| [Unk_BSCamera](Class-Atlas---client-ms2-%28U%29-13#unk_bscamera) | - | CPtred | source |
-| [Unk_BSCheckBox](Class-Atlas---client-ms2-%28U%29-13#unk_bscheckbox) | - | ASDisplayObject | source |
-| [Unk_BSColorList](Class-Atlas---client-ms2-%28U%29-13#unk_bscolorlist) | - | CPtred | source |
-| [Unk_BSColorRow](Class-Atlas---client-ms2-%28U%29-13#unk_bscolorrow) | - | CPtred | source |
-| [Unk_BSConstants](Class-Atlas---client-ms2-%28U%29-13#unk_bsconstants) | - | - | source |
-| [Unk_BSConstI64](Class-Atlas---client-ms2-%28U%29-13#unk_bsconsti64) | - | - | source |
-| [Unk_BSConstInt](Class-Atlas---client-ms2-%28U%29-13#unk_bsconstint) | - | - | source |
-| [Unk_BSConstUInt](Class-Atlas---client-ms2-%28U%29-13#unk_bsconstuint) | - | - | source |
-| [Unk_BSDevField](Class-Atlas---client-ms2-%28U%29-13#unk_bsdevfield) | - | - | source |
-| [Unk_BSEffectPaths](Class-Atlas---client-ms2-%28U%29-13#unk_bseffectpaths) | - | - | source |
-| [Unk_BSEffectRequest](Class-Atlas---client-ms2-%28U%29-13#unk_bseffectrequest) | 0x78 (pin) | - | source |
-| [Unk_BSEquipSet](Class-Atlas---client-ms2-%28U%29-13#unk_bsequipset) | - | CEquipment | source |
-| [Unk_BSFee](Class-Atlas---client-ms2-%28U%29-13#unk_bsfee) | 0x38 (pin) | CPtred | source |
-| [Unk_BSField](Class-Atlas---client-ms2-%28U%29-13#unk_bsfield) | - | - | source |
-| [Unk_BSItemData](Class-Atlas---client-ms2-%28U%29-13#unk_bsitemdata) | - | CItemData | source |
-| [Unk_BSPlatform](Class-Atlas---client-ms2-%28U%29-13#unk_bsplatform) | - | - | source |
-| [Unk_BSPlayer](Class-Atlas---client-ms2-%28U%29-13#unk_bsplayer) | - | PCBase | source |
-| [Unk_BSPlayerCap](Class-Atlas---client-ms2-%28U%29-13#unk_bsplayercap) | - | PCGemEquip | source |
-| [Unk_BSPriceRow](Class-Atlas---client-ms2-%28U%29-13#unk_bspricerow) | 0x68 (pin) | CPtred | source |
-| [Unk_BSRootScript](Class-Atlas---client-ms2-%28U%29-13#unk_bsrootscript) | - | AScript | source |
-| [Unk_BSStyleEntity](Class-Atlas---client-ms2-%28U%29-13#unk_bsstyleentity) | - | ASGameEntity | source |
-| [Unk_BuddyGuard](Class-Atlas---client-ms2-%28U%29-13#unk_buddyguard) | - | - | source |
-| [Unk_BuddyHandle](Class-Atlas---client-ms2-%28U%29-13#unk_buddyhandle) | 0x8 (pin) | - | source |
-| [Unk_BuddyHandleBase](Class-Atlas---client-ms2-%28U%29-13#unk_buddyhandlebase) | - | - | source |
-| [Unk_BuddyInput](Class-Atlas---client-ms2-%28U%29-13#unk_buddyinput) | - | - | source |
-| [Unk_BuddyNotifications](Class-Atlas---client-ms2-%28U%29-13#unk_buddynotifications) | - | - | source |
-| [Unk_BuddyOptions](Class-Atlas---client-ms2-%28U%29-13#unk_buddyoptions) | - | - | source |
-| [Unk_BuddyPtr](Class-Atlas---client-ms2-%28U%29-13#unk_buddyptr) | - | - | source |
-| [Unk_BuddyRequest](Class-Atlas---client-ms2-%28U%29-13#unk_buddyrequest) | - | - | source |
-| [Unk_BuddyResponse](Class-Atlas---client-ms2-%28U%29-13#unk_buddyresponse) | - | - | source |
-| [Unk_BuddySettings](Class-Atlas---client-ms2-%28U%29-13#unk_buddysettings) | - | - | source |
-| [Unk_BuddyStream](Class-Atlas---client-ms2-%28U%29-13#unk_buddystream) | - | - | source |
-| [Unk_BuildBtnEntity](Class-Atlas---client-ms2-%28U%29-13#unk_buildbtnentity) | - | ASGameEntity | source |
-| [Unk_BuildKeyTable](Class-Atlas---client-ms2-%28U%29-13#unk_buildkeytable) | - | CKeyTable | source |
-| [Unk_C2Config](Class-Atlas---client-ms2-%28U%29-13#unk_c2config) | - | - | source |
-| [Unk_C2ConstB](Class-Atlas---client-ms2-%28U%29-13#unk_c2constb) | 0x58 (comment) | - | source |
-| [Unk_C2Consts](Class-Atlas---client-ms2-%28U%29-13#unk_c2consts) | - | - | source |
-| [Unk_C2GuideSlots](Class-Atlas---client-ms2-%28U%29-13#unk_c2guideslots) | - | - | source |
-| [Unk_C2Lift](Class-Atlas---client-ms2-%28U%29-13#unk_c2lift) | - | - | source |
-| [Unk_C2NodeOwner](Class-Atlas---client-ms2-%28U%29-13#unk_c2nodeowner) | - | - | source |
-| [Unk_C2Reason](Class-Atlas---client-ms2-%28U%29-13#unk_c2reason) | 0x18 (comment) | - | source |
-| [Unk_C2UiMgr](Class-Atlas---client-ms2-%28U%29-13#unk_c2uimgr) | - | - | source |
-| [Unk_C2World](Class-Atlas---client-ms2-%28U%29-13#unk_c2world) | - | WorldService | source |
-| [Unk_C9B8B0](Class-Atlas---client-ms2-%28U%29-13#unk_c9b8b0) | - | - | source |
-| [Unk_CachePtrView](Class-Atlas---client-ms2-%28U%29-13#unk_cacheptrview) | - | - | source |
-| [Unk_CaConfig](Class-Atlas---client-ms2-%28U%29-13#unk_caconfig) | - | - | source |
-| [Unk_CadCheck](Class-Atlas---client-ms2-%28U%29-13#unk_cadcheck) | - | ASMovieClip | source |
-| [Unk_CadDay](Class-Atlas---client-ms2-%28U%29-13#unk_cadday) | - | CPtred | source |
-| [Unk_CadGiftClip](Class-Atlas---client-ms2-%28U%29-13#unk_cadgiftclip) | 0x88 (comment) | ASUIComponent | source |
-| [Unk_CadNode](Class-Atlas---client-ms2-%28U%29-13#unk_cadnode) | 0x80 (comment) | ASDisplayObjectContainer | source |
-| [Unk_CadReader](Class-Atlas---client-ms2-%28U%29-13#unk_cadreader) | - | - | source |
-| [Unk_CadScript](Class-Atlas---client-ms2-%28U%29-13#unk_cadscript) | - | AScript | source |
-| [Unk_CaIntSlot](Class-Atlas---client-ms2-%28U%29-13#unk_caintslot) | - | - | source |
-| [Unk_CameraActor](Class-Atlas---client-ms2-%28U%29-13#unk_cameraactor) | - | PCBase | source |
-| [Unk_CameraConsts](Class-Atlas---client-ms2-%28U%29-13#unk_cameraconsts) | - | - | source |
-| [Unk_CameraConstValue](Class-Atlas---client-ms2-%28U%29-13#unk_cameraconstvalue) | 0x58 (comment) | - | source |
-| [Unk_CameraEffectState](Class-Atlas---client-ms2-%28U%29-13#unk_cameraeffectstate) | 0x68 (pin) | - | source |
-| [Unk_CameraFlyBy](Class-Atlas---client-ms2-%28U%29-13#unk_cameraflyby) | 0x80 (pin) | - | source |
-| [Unk_CameraHousing](Class-Atlas---client-ms2-%28U%29-13#unk_camerahousing) | - | CubeMapInformationService | source |
-| [Unk_CameraListEntry](Class-Atlas---client-ms2-%28U%29-13#unk_cameralistentry) | - | - | source |
-| [Unk_CameraListEntryPtr](Class-Atlas---client-ms2-%28U%29-14#unk_cameralistentryptr) | - | - | source |
-| [Unk_CameraManager](Class-Atlas---client-ms2-%28U%29-14#unk_cameramanager) | - | - | source |
-| [Unk_CameraManagerData](Class-Atlas---client-ms2-%28U%29-14#unk_cameramanagerdata) | - | Unk_CameraManager | source |
-| [Unk_CameraManagerView](Class-Atlas---client-ms2-%28U%29-14#unk_cameramanagerview) | - | - | source |
-| [Unk_CameraOption](Class-Atlas---client-ms2-%28U%29-14#unk_cameraoption) | - | - | source |
-| [Unk_CameraOwner](Class-Atlas---client-ms2-%28U%29-14#unk_cameraowner) | - | - | source |
-| [Unk_CameraPathRow](Class-Atlas---client-ms2-%28U%29-14#unk_camerapathrow) | 0x10 (pin) | - | source |
-| [Unk_CameraPose](Class-Atlas---client-ms2-%28U%29-14#unk_camerapose) | 0x18 (pin) | - | source |
-| [Unk_CameraPreset](Class-Atlas---client-ms2-%28U%29-14#unk_camerapreset) | - | - | source |
-| [Unk_CameraPropertyBag](Class-Atlas---client-ms2-%28U%29-14#unk_camerapropertybag) | - | - | source |
-| [Unk_CameraSetting](Class-Atlas---client-ms2-%28U%29-14#unk_camerasetting) | 0x28 (pin) | - | source |
-| [Unk_CameraSetup](Class-Atlas---client-ms2-%28U%29-14#unk_camerasetup) | 0x70 (pin) | - | source |
-| [Unk_CameraState](Class-Atlas---client-ms2-%28U%29-14#unk_camerastate) | 0x10 (pin) | - | source |
-| [Unk_CameraTargetEntity](Class-Atlas---client-ms2-%28U%29-14#unk_cameratargetentity) | - | - | source |
-| [Unk_CamMoveBits](Class-Atlas---client-ms2-%28U%29-14#unk_cammovebits) | 0x1 (pin) | - | source |
-| [Unk_CamNiPoint3](Class-Atlas---client-ms2-%28U%29-14#unk_camnipoint3) | - | - | source |
-| [Unk_CamPoint3](Class-Atlas---client-ms2-%28U%29-14#unk_campoint3) | - | - | source |
-| [Unk_CapCamera](Class-Atlas---client-ms2-%28U%29-14#unk_capcamera) | - | CameraMgr | source |
-| [Unk_CapCursor](Class-Atlas---client-ms2-%28U%29-14#unk_capcursor) | - | CWindowService | source |
-| [Unk_CapEntityKey](Class-Atlas---client-ms2-%28U%29-14#unk_capentitykey) | - | - | source |
-| [Unk_CapItem](Class-Atlas---client-ms2-%28U%29-14#unk_capitem) | - | CItemData | source |
-| [Unk_CapListener](Class-Atlas---client-ms2-%28U%29-14#unk_caplistener) | - | Unk_ItemCustomizeListener | source |
-| [Unk_CapMatrix](Class-Atlas---client-ms2-%28U%29-14#unk_capmatrix) | - | Unk_EfdMatrix3 | source |
-| [Unk_CapModelData](Class-Atlas---client-ms2-%28U%29-14#unk_capmodeldata) | 0x8c (pin) | - | source |
-| [Unk_CapPartInfo](Class-Atlas---client-ms2-%28U%29-14#unk_cappartinfo) | 0x88 (pin) | - | source |
-| [Unk_CapPlayer](Class-Atlas---client-ms2-%28U%29-14#unk_capplayer) | - | - | source |
-| [Unk_CaQuestHolder](Class-Atlas---client-ms2-%28U%29-14#unk_caquestholder) | - | - | source |
-| [Unk_CaQuestRow](Class-Atlas---client-ms2-%28U%29-14#unk_caquestrow) | - | - | source |
-| [Unk_CashBannerRecord](Class-Atlas---client-ms2-%28U%29-14#unk_cashbannerrecord) | - | CPtred | source |
-| [Unk_CashButton](Class-Atlas---client-ms2-%28U%29-14#unk_cashbutton) | - | ASMovieClip | source |
-| [Unk_CashChildFinder](Class-Atlas---client-ms2-%28U%29-14#unk_cashchildfinder) | - | ASDisplayObjectContainer | source |
-| [Unk_CashConstInt](Class-Atlas---client-ms2-%28U%29-14#unk_cashconstint) | - | - | source |
-| [Unk_CashConsts](Class-Atlas---client-ms2-%28U%29-14#unk_cashconsts) | - | - | source |
-| [Unk_CashFnArgs](Class-Atlas---client-ms2-%28U%29-14#unk_cashfnargs) | - | Unk_CommandArgs | source |
-| [Unk_CashLimitRowA](Class-Atlas---client-ms2-%28U%29-14#unk_cashlimitrowa) | - | CPtred | source |
-| [Unk_CashLimitRowB](Class-Atlas---client-ms2-%28U%29-14#unk_cashlimitrowb) | - | CPtred | source |
-| [Unk_CashList](Class-Atlas---client-ms2-%28U%29-14#unk_cashlist) | - | AScript | source |
-| [Unk_CashMsgBox](Class-Atlas---client-ms2-%28U%29-14#unk_cashmsgbox) | - | CMsgBoxData | source |
-| [Unk_CashWorld](Class-Atlas---client-ms2-%28U%29-14#unk_cashworld) | - | WorldService | source |
-| [Unk_CastInfo](Class-Atlas---client-ms2-%28U%29-14#unk_castinfo) | 0x38 (pin) | - | source |
-| [Unk_CastingListener](Class-Atlas---client-ms2-%28U%29-14#unk_castinglistener) | - | - | source |
-| [Unk_CastingParam](Class-Atlas---client-ms2-%28U%29-14#unk_castingparam) | 0x38 (pin) | - | source |
-| [Unk_CbActorMgr](Class-Atlas---client-ms2-%28U%29-14#unk_cbactormgr) | - | NiActorManager | source |
-| [Unk_CbCfg](Class-Atlas---client-ms2-%28U%29-14#unk_cbcfg) | - | - | source |
-| [Unk_CbCfg2](Class-Atlas---client-ms2-%28U%29-14#unk_cbcfg2) | - | - | source |
-| [Unk_CbCfgFloat](Class-Atlas---client-ms2-%28U%29-14#unk_cbcfgfloat) | - | - | source |
-| [Unk_CbCfgInt](Class-Atlas---client-ms2-%28U%29-14#unk_cbcfgint) | - | - | source |
-| [Unk_CbCtl](Class-Atlas---client-ms2-%28U%29-14#unk_cbctl) | - | - | source |
-| [Unk_CbEntity](Class-Atlas---client-ms2-%28U%29-14#unk_cbentity) | - | ASGameEntity | source |
-| [Unk_CbFlags](Class-Atlas---client-ms2-%28U%29-14#unk_cbflags) | - | - | source |
-| [Unk_CbIcons](Class-Atlas---client-ms2-%28U%29-14#unk_cbicons) | - | CommonResource | source |
-| [Unk_CbUIMgr](Class-Atlas---client-ms2-%28U%29-14#unk_cbuimgr) | - | CUIService | source |
-| [Unk_CcActorPos](Class-Atlas---client-ms2-%28U%29-14#unk_ccactorpos) | - | - | source |
-| [Unk_CcByteReader](Class-Atlas---client-ms2-%28U%29-14#unk_ccbytereader) | - | - | source |
-| [Unk_CcConstValue](Class-Atlas---client-ms2-%28U%29-14#unk_ccconstvalue) | - | Unk_SSGConstValue | source |
-| [Unk_CcPlayer](Class-Atlas---client-ms2-%28U%29-14#unk_ccplayer) | - | PC | source |
-| [Unk_CcProxy](Class-Atlas---client-ms2-%28U%29-14#unk_ccproxy) | - | - | source |
-| [Unk_CcRecordStream](Class-Atlas---client-ms2-%28U%29-14#unk_ccrecordstream) | - | - | source |
-| [Unk_CcRot](Class-Atlas---client-ms2-%28U%29-14#unk_ccrot) | - | - | source |
-| [Unk_CcScript](Class-Atlas---client-ms2-%28U%29-14#unk_ccscript) | - | AScript | source |
-| [Unk_CcSPDE](Class-Atlas---client-ms2-%28U%29-14#unk_ccspde) | - | - | source |
-| [Unk_CcStateMgr](Class-Atlas---client-ms2-%28U%29-14#unk_ccstatemgr) | - | - | source |
-| [Unk_CcStrings](Class-Atlas---client-ms2-%28U%29-14#unk_ccstrings) | - | - | source |
-| [Unk_CcSvcCell](Class-Atlas---client-ms2-%28U%29-14#unk_ccsvccell) | - | - | source |
-| [Unk_CcSvcIf](Class-Atlas---client-ms2-%28U%29-14#unk_ccsvcif) | - | - | source |
-| [Unk_CcWorld](Class-Atlas---client-ms2-%28U%29-14#unk_ccworld) | - | WorldService | source |
-| [Unk_CcXform](Class-Atlas---client-ms2-%28U%29-14#unk_ccxform) | 0x34 (pin) | - | source |
-| [Unk_CdInput](Class-Atlas---client-ms2-%28U%29-14#unk_cdinput) | 0x10 (comment) | ASDisplayObject | source |
-| [Unk_CdModeRef](Class-Atlas---client-ms2-%28U%29-14#unk_cdmoderef) | - | - | source |
-| [Unk_CdView](Class-Atlas---client-ms2-%28U%29-14#unk_cdview) | - | - | source |
-| [Unk_CeConsts](Class-Atlas---client-ms2-%28U%29-14#unk_ceconsts) | - | - | source |
-| [Unk_CeConstSlot](Class-Atlas---client-ms2-%28U%29-14#unk_ceconstslot) | - | - | source |
-| [Unk_Cfg](Class-Atlas---client-ms2-%28U%29-14#unk_cfg) | - | - | source |
-| [Unk_ChaosAS](Class-Atlas---client-ms2-%28U%29-14#unk_chaosas) | - | AScript | source |
-| [Unk_ChaosOpt](Class-Atlas---client-ms2-%28U%29-14#unk_chaosopt) | - | - | source |
-| [Unk_ChaosSettings](Class-Atlas---client-ms2-%28U%29-14#unk_chaossettings) | - | - | source |
-| [Unk_CharListEntry](Class-Atlas---client-ms2-%28U%29-14#unk_charlistentry) | - | CPtred | source |
-| [Unk_ChatPictureSink](Class-Atlas---client-ms2-%28U%29-14#unk_chatpicturesink) | - | - | source |
-| [Unk_ChatPlayer](Class-Atlas---client-ms2-%28U%29-14#unk_chatplayer) | - | - | source |
-| [Unk_ChatPtr](Class-Atlas---client-ms2-%28U%29-14#unk_chatptr) | 0x10 (comment) | - | source |
-| [Unk_ChatSettings](Class-Atlas---client-ms2-%28U%29-14#unk_chatsettings) | - | - | source |
-| [Unk_ChatUI](Class-Atlas---client-ms2-%28U%29-14#unk_chatui) | - | - | source |
-| [Unk_CigEquipSet](Class-Atlas---client-ms2-%28U%29-14#unk_cigequipset) | - | Unk_PCEquipSet | source |
-| [Unk_CinFramework](Class-Atlas---client-ms2-%28U%29-14#unk_cinframework) | - | - | source |
-| [Unk_CinIcon](Class-Atlas---client-ms2-%28U%29-14#unk_cinicon) | 0x10 (pin) | - | source |
-| [Unk_CinIconArray](Class-Atlas---client-ms2-%28U%29-14#unk_ciniconarray) | 0x20 (pin) | - | source |
-| [Unk_CinNameFilter](Class-Atlas---client-ms2-%28U%29-14#unk_cinnamefilter) | - | CReservedWordTable | source |
-| [Unk_CinNpc](Class-Atlas---client-ms2-%28U%29-14#unk_cinnpc) | - | PCBase | source |
-| [Unk_CinNpcData](Class-Atlas---client-ms2-%28U%29-14#unk_cinnpcdata) | - | CNpcData | source |
-| [Unk_CinNpcId](Class-Atlas---client-ms2-%28U%29-14#unk_cinnpcid) | - | - | source |
-| [Unk_CinQuestGlobal](Class-Atlas---client-ms2-%28U%29-14#unk_cinquestglobal) | - | - | source |
-| [Unk_CinReward](Class-Atlas---client-ms2-%28U%29-14#unk_cinreward) | - | UITalkManager::CTalkRewardData | source |
-| [Unk_CInStream](Class-Atlas---client-ms2-%28U%29-14#unk_cinstream) | - | - | source |
-| [Unk_CinSvc](Class-Atlas---client-ms2-%28U%29-14#unk_cinsvc) | - | Unk_Service6100017 | source |
-| [Unk_CinTalk](Class-Atlas---client-ms2-%28U%29-14#unk_cintalk) | - | - | source |
-| [Unk_CjAS](Class-Atlas---client-ms2-%28U%29-14#unk_cjas) | - | - | source |
-| [Unk_CjPC](Class-Atlas---client-ms2-%28U%29-14#unk_cjpc) | - | PC | source |
-| [Unk_ClApplyRec](Class-Atlas---client-ms2-%28U%29-14#unk_clapplyrec) | - | - | source |
-| [Unk_ClBox](Class-Atlas---client-ms2-%28U%29-14#unk_clbox) | - | CMsgBoxData | source |
-| [Unk_ClBurnEvent](Class-Atlas---client-ms2-%28U%29-14#unk_clburnevent) | - | CPtred | source |
-| [Unk_ClButton](Class-Atlas---client-ms2-%28U%29-14#unk_clbutton) | - | ASButton | source |
-| [Unk_ClCountEvent](Class-Atlas---client-ms2-%28U%29-14#unk_clcountevent) | - | Unk_GameEventValue408 | source |
-| [Unk_ClEquipSlotEntry](Class-Atlas---client-ms2-%28U%29-14#unk_clequipslotentry) | 0xc (comment) | - | source |
-| [Unk_CliAttendOps](Class-Atlas---client-ms2-%28U%29-14#unk_cliattendops) | - | UIAttendGiftDialog | source |
-| [Unk_ClIdSet](Class-Atlas---client-ms2-%28U%29-14#unk_clidset) | - | ATL::CAtlArray<unsigned<br>__int64> | source |
-| [Unk_ClientConfig](Class-Atlas---client-ms2-%28U%29-14#unk_clientconfig) | - | - | source |
-| [Unk_CliPkt](Class-Atlas---client-ms2-%28U%29-14#unk_clipkt) | - | - | source |
-| [Unk_CliPktBody](Class-Atlas---client-ms2-%28U%29-14#unk_clipktbody) | - | - | source |
-| [Unk_CliPlayer](Class-Atlas---client-ms2-%28U%29-14#unk_cliplayer) | - | PCBase | source |
-| [Unk_CliStateObj](Class-Atlas---client-ms2-%28U%29-14#unk_clistateobj) | - | StateBanner | source |
-| [Unk_ClItem](Class-Atlas---client-ms2-%28U%29-14#unk_clitem) | 0xc (pin) | - | source |
-| [Unk_ClKeyRec](Class-Atlas---client-ms2-%28U%29-14#unk_clkeyrec) | - | - | source |
-| [Unk_ClMovie](Class-Atlas---client-ms2-%28U%29-14#unk_clmovie) | - | AScript | source |
-| [Unk_ClNet](Class-Atlas---client-ms2-%28U%29-14#unk_clnet) | - | - | source |
-| [Unk_CloneItemRec](Class-Atlas---client-ms2-%28U%29-14#unk_cloneitemrec) | - | - | source |
-| [Unk_ClonePart](Class-Atlas---client-ms2-%28U%29-14#unk_clonepart) | - | CPtred | source |
-| [Unk_CloneTimer](Class-Atlas---client-ms2-%28U%29-14#unk_clonetimer) | 0x8 (comment) | - | source |
-| [Unk_ClOptions](Class-Atlas---client-ms2-%28U%29-14#unk_cloptions) | - | - | source |
-| [Unk_ClosingActor](Class-Atlas---client-ms2-%28U%29-14#unk_closingactor) | - | - | source |
-| [Unk_ClosingAvatar](Class-Atlas---client-ms2-%28U%29-14#unk_closingavatar) | - | CPtred | source |
-| [Unk_ClosingButton](Class-Atlas---client-ms2-%28U%29-14#unk_closingbutton) | - | ASMovieClip | source |
-| [Unk_ClosingCamera](Class-Atlas---client-ms2-%28U%29-14#unk_closingcamera) | - | - | source |
-| [Unk_ClosingClip](Class-Atlas---client-ms2-%28U%29-14#unk_closingclip) | - | ASUIComponent | source |
-| [Unk_ClosingEntry](Class-Atlas---client-ms2-%28U%29-14#unk_closingentry) | 0x38 (pin) | - | source |
-| [Unk_ClosingPlayer](Class-Atlas---client-ms2-%28U%29-14#unk_closingplayer) | - | - | source |
-| [Unk_ClosingSelf](Class-Atlas---client-ms2-%28U%29-14#unk_closingself) | - | PCBase | source |
-| [Unk_ClosingThing](Class-Atlas---client-ms2-%28U%29-14#unk_closingthing) | - | PCGemEquip | source |
-| [Unk_ClosingWorld](Class-Atlas---client-ms2-%28U%29-14#unk_closingworld) | - | WorldService | source |
-| [Unk_ClPaths](Class-Atlas---client-ms2-%28U%29-14#unk_clpaths) | - | - | source |
-| [Unk_ClPlayer](Class-Atlas---client-ms2-%28U%29-14#unk_clplayer) | - | - | source |
-| [Unk_ClPopupInfo](Class-Atlas---client-ms2-%28U%29-14#unk_clpopupinfo) | - | - | source |
-| [Unk_ClRenameRec](Class-Atlas---client-ms2-%28U%29-14#unk_clrenamerec) | - | - | source |
-| [Unk_ClReqCancel](Class-Atlas---client-ms2-%28U%29-14#unk_clreqcancel) | - | - | source |
-| [Unk_ClReqDelete](Class-Atlas---client-ms2-%28U%29-14#unk_clreqdelete) | - | - | source |
-| [Unk_ClReqRename](Class-Atlas---client-ms2-%28U%29-14#unk_clreqrename) | - | - | source |
-| [Unk_ClReqSelect](Class-Atlas---client-ms2-%28U%29-14#unk_clreqselect) | - | - | source |
-| [Unk_ClRewardEntry](Class-Atlas---client-ms2-%28U%29-14#unk_clrewardentry) | - | - | source |
-| [Unk_ClRewardList](Class-Atlas---client-ms2-%28U%29-14#unk_clrewardlist) | - | - | source |
-| [Unk_ClRewardList2](Class-Atlas---client-ms2-%28U%29-14#unk_clrewardlist2) | - | - | source |
-| [Unk_ClRewardRef](Class-Atlas---client-ms2-%28U%29-14#unk_clrewardref) | - | - | source |
-| [Unk_ClSaveRec](Class-Atlas---client-ms2-%28U%29-14#unk_clsaverec) | - | - | source |
-| [Unk_ClSettingU16](Class-Atlas---client-ms2-%28U%29-14#unk_clsettingu16) | - | - | source |
-| [Unk_ClSettingU32](Class-Atlas---client-ms2-%28U%29-14#unk_clsettingu32) | - | - | source |
-| [Unk_ClTabIndexRec](Class-Atlas---client-ms2-%28U%29-14#unk_cltabindexrec) | - | - | source |
-| [Unk_ClubBuffData](Class-Atlas---client-ms2-%28U%29-14#unk_clubbuffdata) | - | CPtred | source |
-| [Unk_ClubConstInt](Class-Atlas---client-ms2-%28U%29-14#unk_clubconstint) | - | - | source |
-| [Unk_ClubConsts](Class-Atlas---client-ms2-%28U%29-14#unk_clubconsts) | - | - | source |
-| [Unk_ClubLimit](Class-Atlas---client-ms2-%28U%29-14#unk_clublimit) | - | - | source |
-| [Unk_ClubManager](Class-Atlas---client-ms2-%28U%29-14#unk_clubmanager) | - | CClubClientManager | source |
-| [Unk_ClubSkillAttr](Class-Atlas---client-ms2-%28U%29-14#unk_clubskillattr) | - | CPtred | source |
-| [Unk_ClubState](Class-Atlas---client-ms2-%28U%29-14#unk_clubstate) | - | - | source |
-| [Unk_ClUgc](Class-Atlas---client-ms2-%28U%29-14#unk_clugc) | - | CUgcManager | source |
-| [Unk_ClUserInfo](Class-Atlas---client-ms2-%28U%29-14#unk_cluserinfo) | - | - | source |
-| [Unk_CmBounce](Class-Atlas---client-ms2-%28U%29-14#unk_cmbounce) | 0x78 (pin) | - | source |
-| [Unk_CmFade](Class-Atlas---client-ms2-%28U%29-14#unk_cmfade) | 0x68 (pin) | - | source |
-| [Unk_CMISActorEntry](Class-Atlas---client-ms2-%28U%29-14#unk_cmisactorentry) | - | - | source |
-| [Unk_CMISArr16](Class-Atlas---client-ms2-%28U%29-14#unk_cmisarr16) | - | - | source |
-| [Unk_CMISAutoCube](Class-Atlas---client-ms2-%28U%29-14#unk_cmisautocube) | 0x50 (pin) | - | source |
-| [Unk_CMISBlock](Class-Atlas---client-ms2-%28U%29-14#unk_cmisblock) | - | - | source |
-| [Unk_CMISBucket](Class-Atlas---client-ms2-%28U%29-14#unk_cmisbucket) | - | - | source |
-| [Unk_CMISBucketIter](Class-Atlas---client-ms2-%28U%29-14#unk_cmisbucketiter) | - | - | source |
-| [Unk_CMISBucketPair](Class-Atlas---client-ms2-%28U%29-14#unk_cmisbucketpair) | - | - | source |
-| [Unk_CMISByDistance](Class-Atlas---client-ms2-%28U%29-14#unk_cmisbydistance) | - | - | source |
-| [Unk_CMISCell](Class-Atlas---client-ms2-%28U%29-14#unk_cmiscell) | 0x38 (pin) | - | source |
-| [Unk_CMISCell56](Class-Atlas---client-ms2-%28U%29-14#unk_cmiscell56) | 0x38 (pin) | - | source |
-| [Unk_CMISColEntry](Class-Atlas---client-ms2-%28U%29-14#unk_cmiscolentry) | - | - | source |
-| [Unk_CMISConsts](Class-Atlas---client-ms2-%28U%29-14#unk_cmisconsts) | - | - | source |
-| [Unk_CMISCountIter](Class-Atlas---client-ms2-%28U%29-14#unk_cmiscountiter) | - | - | source |
-| [Unk_CMISCountMap](Class-Atlas---client-ms2-%28U%29-14#unk_cmiscountmap) | - | - | source |
-| [Unk_CMISCubeById](Class-Atlas---client-ms2-%28U%29-14#unk_cmiscubebyid) | - | - | source |
-| [Unk_CMISCubeByKey](Class-Atlas---client-ms2-%28U%29-14#unk_cmiscubebykey) | - | - | source |
-| [Unk_CMISCubeList](Class-Atlas---client-ms2-%28U%29-14#unk_cmiscubelist) | - | - | source |
-| [Unk_CMISCubeNode](Class-Atlas---client-ms2-%28U%29-14#unk_cmiscubenode) | - | - | source |
-| [Unk_CMISCubeOwner](Class-Atlas---client-ms2-%28U%29-14#unk_cmiscubeowner) | - | - | source |
-| [Unk_CMISCubePtrSet](Class-Atlas---client-ms2-%28U%29-14#unk_cmiscubeptrset) | - | - | source |
-| [Unk_CMISCubeTimer](Class-Atlas---client-ms2-%28U%29-14#unk_cmiscubetimer) | 0x48 (pin) | - | source |
-| [Unk_CMISDesignInfo](Class-Atlas---client-ms2-%28U%29-14#unk_cmisdesigninfo) | - | - | source |
-| [Unk_CMISDesignPtr](Class-Atlas---client-ms2-%28U%29-14#unk_cmisdesignptr) | - | - | source |
-| [Unk_CMISDoll](Class-Atlas---client-ms2-%28U%29-14#unk_cmisdoll) | - | - | source |
-| [Unk_CMISEffReq](Class-Atlas---client-ms2-%28U%29-14#unk_cmiseffreq) | 0x78 (pin) | - | source |
-| [Unk_CMISElem52](Class-Atlas---client-ms2-%28U%29-14#unk_cmiselem52) | 0x34 (pin) | efd::MemObject | source |
-| [Unk_CMISEntId](Class-Atlas---client-ms2-%28U%29-14#unk_cmisentid) | - | - | source |
-| [Unk_CMISEntityRef](Class-Atlas---client-ms2-%28U%29-14#unk_cmisentityref) | - | - | source |
-| [Unk_CMISEntSet](Class-Atlas---client-ms2-%28U%29-14#unk_cmisentset) | - | - | source |
-| [Unk_CMISEntSetIter](Class-Atlas---client-ms2-%28U%29-14#unk_cmisentsetiter) | - | - | source |
-| [Unk_CMISFlags3](Class-Atlas---client-ms2-%28U%29-14#unk_cmisflags3) | - | - | source |
-| [Unk_CMISGameObj](Class-Atlas---client-ms2-%28U%29-14#unk_cmisgameobj) | - | - | source |
-| [Unk_CMISHandle16](Class-Atlas---client-ms2-%28U%29-14#unk_cmishandle16) | 0x10 (comment) | - | source |
-| [Unk_CMISHandle388](Class-Atlas---client-ms2-%28U%29-14#unk_cmishandle388) | - | - | source |
-| [Unk_CMISHandle3a8](Class-Atlas---client-ms2-%28U%29-14#unk_cmishandle3a8) | - | - | source |
-| [Unk_CMISHouseInfo](Class-Atlas---client-ms2-%28U%29-14#unk_cmishouseinfo) | - | CPtred | source |
-| [Unk_CMISHouseMark](Class-Atlas---client-ms2-%28U%29-14#unk_cmishousemark) | - | - | source |
-| [Unk_CMISHouseNode](Class-Atlas---client-ms2-%28U%29-14#unk_cmishousenode) | - | - | source |
-| [Unk_CMISHousePtr](Class-Atlas---client-ms2-%28U%29-14#unk_cmishouseptr) | 0x10 (pin) | - | source |
-| [Unk_CMISHouseRec](Class-Atlas---client-ms2-%28U%29-14#unk_cmishouserec) | - | - | source |
-| [Unk_CMISHouseRef](Class-Atlas---client-ms2-%28U%29-14#unk_cmishouseref) | 0x10 (pin) | - | source |
-| [Unk_CMISIdPtr](Class-Atlas---client-ms2-%28U%29-14#unk_cmisidptr) | 0x18 (comment) | - | source |
-| [Unk_CMISInsRes](Class-Atlas---client-ms2-%28U%29-14#unk_cmisinsres) | - | - | source |
-| [Unk_CMISIntIntTable](Class-Atlas---client-ms2-%28U%29-14#unk_cmisintinttable) | - | - | source |
-| [Unk_CMISIntList](Class-Atlas---client-ms2-%28U%29-14#unk_cmisintlist) | - | - | source |
-| [Unk_CMISIntPair](Class-Atlas---client-ms2-%28U%29-14#unk_cmisintpair) | - | - | source |
-| [Unk_CMISIntVec](Class-Atlas---client-ms2-%28U%29-14#unk_cmisintvec) | - | - | source |
-| [Unk_CMISInvEntry](Class-Atlas---client-ms2-%28U%29-14#unk_cmisinventry) | - | - | source |
-| [Unk_CMISInvKey](Class-Atlas---client-ms2-%28U%29-14#unk_cmisinvkey) | - | - | source |
-| [Unk_CMISInvPtr](Class-Atlas---client-ms2-%28U%29-14#unk_cmisinvptr) | - | - | source |
-| [Unk_CMISItemData](Class-Atlas---client-ms2-%28U%29-14#unk_cmisitemdata) | - | - | source |
-| [Unk_CMISItemRef](Class-Atlas---client-ms2-%28U%29-14#unk_cmisitemref) | - | - | source |
-| [Unk_CMISIter](Class-Atlas---client-ms2-%28U%29-14#unk_cmisiter) | - | - | source |
-| [Unk_CMISKeySet](Class-Atlas---client-ms2-%28U%29-14#unk_cmiskeyset) | - | - | source |
-| [Unk_CMISLimitF](Class-Atlas---client-ms2-%28U%29-14#unk_cmislimitf) | - | - | source |
-| [Unk_CMISLimits](Class-Atlas---client-ms2-%28U%29-14#unk_cmislimits) | - | - | source |
-| [Unk_CMISListEnd](Class-Atlas---client-ms2-%28U%29-14#unk_cmislistend) | - | - | source |
-| [Unk_CMISListIter](Class-Atlas---client-ms2-%28U%29-14#unk_cmislistiter) | - | - | source |
-| [Unk_CMISMagicCube](Class-Atlas---client-ms2-%28U%29-14#unk_cmismagiccube) | - | CFunctionCubeService | source |
-| [Unk_CMISMarkEntry](Class-Atlas---client-ms2-%28U%29-14#unk_cmismarkentry) | - | - | source |
-| [Unk_CMISMarkList](Class-Atlas---client-ms2-%28U%29-14#unk_cmismarklist) | - | - | source |
-| [Unk_CMISMarkRec](Class-Atlas---client-ms2-%28U%29-14#unk_cmismarkrec) | 0x50 (pin) | - | source |
-| [Unk_CMISNearIter](Class-Atlas---client-ms2-%28U%29-14#unk_cmisneariter) | - | - | source |
-| [Unk_CMISNearMap](Class-Atlas---client-ms2-%28U%29-14#unk_cmisnearmap) | - | - | source |
-| [Unk_CMISObj498](Class-Atlas---client-ms2-%28U%29-14#unk_cmisobj498) | - | - | source |
-| [Unk_CMISObjHandle](Class-Atlas---client-ms2-%28U%29-14#unk_cmisobjhandle) | - | - | source |
-| [Unk_CMISObjInfo](Class-Atlas---client-ms2-%28U%29-14#unk_cmisobjinfo) | - | - | source |
-| [Unk_CMISObjRec](Class-Atlas---client-ms2-%28U%29-14#unk_cmisobjrec) | - | - | source |
-| [Unk_CMISObjRec30](Class-Atlas---client-ms2-%28U%29-14#unk_cmisobjrec30) | - | - | source |
-| [Unk_CMISOuterPair](Class-Atlas---client-ms2-%28U%29-14#unk_cmisouterpair) | - | - | source |
-| [Unk_CMISPair](Class-Atlas---client-ms2-%28U%29-14#unk_cmispair) | - | - | source |
-| [Unk_CMISPairRes](Class-Atlas---client-ms2-%28U%29-14#unk_cmispairres) | - | - | source |
-| [Unk_CMISParty](Class-Atlas---client-ms2-%28U%29-14#unk_cmisparty) | - | - | source |
-| [Unk_CMISPartyPtr](Class-Atlas---client-ms2-%28U%29-14#unk_cmispartyptr) | - | - | source |
-| [Unk_CMISPartyRef](Class-Atlas---client-ms2-%28U%29-14#unk_cmispartyref) | 0x10 (pin) | - | source |
-| [Unk_CMISPawn](Class-Atlas---client-ms2-%28U%29-14#unk_cmispawn) | - | - | source |
-| [Unk_CMISPcObj](Class-Atlas---client-ms2-%28U%29-14#unk_cmispcobj) | - | - | source |
-| [Unk_CMISPhysScene](Class-Atlas---client-ms2-%28U%29-14#unk_cmisphysscene) | - | - | source |
-| [Unk_CMISPieceInfo](Class-Atlas---client-ms2-%28U%29-14#unk_cmispieceinfo) | - | - | source |
-| [Unk_CMISPieceIter](Class-Atlas---client-ms2-%28U%29-14#unk_cmispieceiter) | - | - | source |
-| [Unk_CMISPieceMap](Class-Atlas---client-ms2-%28U%29-14#unk_cmispiecemap) | - | - | source |
-| [Unk_CMISPiecePair](Class-Atlas---client-ms2-%28U%29-14#unk_cmispiecepair) | - | - | source |
-| [Unk_CMISPieceRef](Class-Atlas---client-ms2-%28U%29-14#unk_cmispieceref) | - | - | source |
-| [Unk_CMISPolyNode](Class-Atlas---client-ms2-%28U%29-14#unk_cmispolynode) | - | - | source |
-| [Unk_CMISPolyObj](Class-Atlas---client-ms2-%28U%29-14#unk_cmispolyobj) | - | - | source |
-| [Unk_CMISPropPtr](Class-Atlas---client-ms2-%28U%29-14#unk_cmispropptr) | 0x8 (pin) | - | source |
-| [Unk_CMISPt2](Class-Atlas---client-ms2-%28U%29-14#unk_cmispt2) | - | - | source |
-| [Unk_CMISPt3](Class-Atlas---client-ms2-%28U%29-14#unk_cmispt3) | - | - | source |
-| [Unk_CMISQueue](Class-Atlas---client-ms2-%28U%29-14#unk_cmisqueue) | - | efd::MemObject,<br>Unk_CMISMapUIntInt | source |
-| [Unk_CMISRayHit](Class-Atlas---client-ms2-%28U%29-14#unk_cmisrayhit) | - | - | source |
-| [Unk_CMISRec](Class-Atlas---client-ms2-%28U%29-14#unk_cmisrec) | - | - | source |
-| [Unk_CMISRecRef](Class-Atlas---client-ms2-%28U%29-14#unk_cmisrecref) | - | - | source |
-| [Unk_CMISRefElem](Class-Atlas---client-ms2-%28U%29-14#unk_cmisrefelem) | - | - | source |
-| [Unk_CMISRules](Class-Atlas---client-ms2-%28U%29-14#unk_cmisrules) | - | - | source |
-| [Unk_CMISSaleState](Class-Atlas---client-ms2-%28U%29-14#unk_cmissalestate) | - | - | source |
-| [Unk_CMISSetEffNode](Class-Atlas---client-ms2-%28U%29-14#unk_cmisseteffnode) | - | - | source |
-| [Unk_CMISSetInfo](Class-Atlas---client-ms2-%28U%29-14#unk_cmissetinfo) | - | - | source |
-| [Unk_CMISSetRef](Class-Atlas---client-ms2-%28U%29-14#unk_cmissetref) | - | - | source |
-| [Unk_CMISSink](Class-Atlas---client-ms2-%28U%29-14#unk_cmissink) | - | - | source |
-| [Unk_CMISSlot](Class-Atlas---client-ms2-%28U%29-14#unk_cmisslot) | 0x10 (pin) | - | source |
-| [Unk_CMISSvcPtr](Class-Atlas---client-ms2-%28U%29-14#unk_cmissvcptr) | - | - | source |
-| [Unk_CMISSystem](Class-Atlas---client-ms2-%28U%29-14#unk_cmissystem) | - | - | source |
-| [Unk_CMISTree](Class-Atlas---client-ms2-%28U%29-14#unk_cmistree) | 0x10 (comment) | - | source |
-| [Unk_CMISUidRecord](Class-Atlas---client-ms2-%28U%29-14#unk_cmisuidrecord) | - | CPtred | source |
-| [Unk_CMISVDel0](Class-Atlas---client-ms2-%28U%29-14#unk_cmisvdel0) | - | - | source |
-| [Unk_CMISVDel8](Class-Atlas---client-ms2-%28U%29-14#unk_cmisvdel8) | - | - | source |
-| [Unk_CMISWorld](Class-Atlas---client-ms2-%28U%29-14#unk_cmisworld) | - | WorldService | source |
-| [Unk_CMISWorldMgr](Class-Atlas---client-ms2-%28U%29-14#unk_cmisworldmgr) | - | EntityWorldManager | source |
-| [Unk_CMISXformVec](Class-Atlas---client-ms2-%28U%29-14#unk_cmisxformvec) | - | - | source |
-| [Unk_CMISXmlNode](Class-Atlas---client-ms2-%28U%29-14#unk_cmisxmlnode) | - | - | source |
-| [Unk_CmRotate](Class-Atlas---client-ms2-%28U%29-14#unk_cmrotate) | 0x40 (pin) | - | source |
-| [Unk_CmScale](Class-Atlas---client-ms2-%28U%29-14#unk_cmscale) | 0x40 (pin) | - | source |
-| [Unk_Colc](Class-Atlas---client-ms2-%28U%29-14#unk_colc) | - | NiColor | source |
-| [Unk_ColCfg](Class-Atlas---client-ms2-%28U%29-14#unk_colcfg) | - | - | source |
-| [Unk_ColInfo](Class-Atlas---client-ms2-%28U%29-14#unk_colinfo) | - | - | source |
-| [Unk_Color3](Class-Atlas---client-ms2-%28U%29-14#unk_color3) | - | - | source |
-| [Unk_ColorItem](Class-Atlas---client-ms2-%28U%29-14#unk_coloritem) | 0x18 (pin) | - | source |
-| [Unk_CommandActor](Class-Atlas---client-ms2-%28U%29-14#unk_commandactor) | - | - | source |
-| [Unk_CommandItemData](Class-Atlas---client-ms2-%28U%29-14#unk_commanditemdata) | - | - | source |
-| [Unk_CommandToggle](Class-Atlas---client-ms2-%28U%29-14#unk_commandtoggle) | - | - | source |
-| [Unk_CommandUIRef](Class-Atlas---client-ms2-%28U%29-14#unk_commanduiref) | 0x10 (pin) | - | source |
-| [Unk_CommunityStateA](Class-Atlas---client-ms2-%28U%29-14#unk_communitystatea) | 0x3 (pin) | - | source |
-| [Unk_CommunityStateB](Class-Atlas---client-ms2-%28U%29-14#unk_communitystateb) | 0xc (pin) | - | source |
-| [Unk_ComObj](Class-Atlas---client-ms2-%28U%29-14#unk_comobj) | - | IUnknown | source |
-| [Unk_ComposeItemView](Class-Atlas---client-ms2-%28U%29-14#unk_composeitemview) | - | CPtred | source |
-| [Unk_ConfigFloat](Class-Atlas---client-ms2-%28U%29-14#unk_configfloat) | 0x58 (pin) | - | source |
-| [Unk_ConfigPaths](Class-Atlas---client-ms2-%28U%29-14#unk_configpaths) | - | - | source |
-| [Unk_ConfigPoint](Class-Atlas---client-ms2-%28U%29-14#unk_configpoint) | - | - | source |
-| [Unk_ControlTarget](Class-Atlas---client-ms2-%28U%29-14#unk_controltarget) | - | CSkillMagicControlGuide | source |
-| [Unk_CostumeRow](Class-Atlas---client-ms2-%28U%29-14#unk_costumerow) | - | CPtred | source |
-| [Unk_CostumeTable](Class-Atlas---client-ms2-%28U%29-14#unk_costumetable) | - | - | source |
-| [Unk_CoupleEvent](Class-Atlas---client-ms2-%28U%29-14#unk_coupleevent) | 0x10 (pin) | - | source |
-| [Unk_CoupleEventData](Class-Atlas---client-ms2-%28U%29-14#unk_coupleeventdata) | - | - | source |
-| [Unk_CoupleInput](Class-Atlas---client-ms2-%28U%29-14#unk_coupleinput) | - | ASTextInput | source |
-| [Unk_CoupleInputState](Class-Atlas---client-ms2-%28U%29-14#unk_coupleinputstate) | - | CInputKeyHandler | source |
-| [Unk_CRAS](Class-Atlas---client-ms2-%28U%29-14#unk_cras) | - | AScript | source |
-| [Unk_CreateParams](Class-Atlas---client-ms2-%28U%29-14#unk_createparams) | - | - | source |
-| [Unk_CRRawItem](Class-Atlas---client-ms2-%28U%29-14#unk_crrawitem) | - | - | source |
-| [Unk_CscEffects](Class-Atlas---client-ms2-%28U%29-14#unk_csceffects) | - | CEffectService | source |
-| [Unk_CscRemoveNotice](Class-Atlas---client-ms2-%28U%29-14#unk_cscremovenotice) | - | - | source |
-| [Unk_CscTextKeys](Class-Atlas---client-ms2-%28U%29-14#unk_csctextkeys) | - | CServerStringGroup | source |
-| [Unk_CsLoader](Class-Atlas---client-ms2-%28U%29-14#unk_csloader) | - | CFileSystem | source |
-| [Unk_CsoState](Class-Atlas---client-ms2-%28U%29-14#unk_csostate) | - | - | source |
-| [Unk_CtbMat33](Class-Atlas---client-ms2-%28U%29-14#unk_ctbmat33) | 0x24 (pin) | - | source |
-| [Unk_CtbMat34](Class-Atlas---client-ms2-%28U%29-14#unk_ctbmat34) | 0x30 (pin) | - | source |
-| [Unk_CtButton](Class-Atlas---client-ms2-%28U%29-14#unk_ctbutton) | - | ASMovieClip | source |
-| [Unk_CtbVec3](Class-Atlas---client-ms2-%28U%29-14#unk_ctbvec3) | 0xc (pin) | - | source |
-| [Unk_CtiColor](Class-Atlas---client-ms2-%28U%29-14#unk_cticolor) | 0x10 (pin) | - | source |
-| [Unk_CtiPixel](Class-Atlas---client-ms2-%28U%29-14#unk_ctipixel) | - | - | source |
-| [Unk_CtiTexture](Class-Atlas---client-ms2-%28U%29-14#unk_ctitexture) | - | - | source |
-| [Unk_CtlKeys](Class-Atlas---client-ms2-%28U%29-14#unk_ctlkeys) | - | CInputKeyHandler | source |
-| [Unk_CtlNpc](Class-Atlas---client-ms2-%28U%29-14#unk_ctlnpc) | - | CNpc | source |
-| [Unk_CtlSkill](Class-Atlas---client-ms2-%28U%29-14#unk_ctlskill) | 0x8 (pin) | - | source |
-| [Unk_CubeCtl](Class-Atlas---client-ms2-%28U%29-14#unk_cubectl) | - | ASMovieClip | source |
-| [Unk_CubeDisplayLookup](Class-Atlas---client-ms2-%28U%29-14#unk_cubedisplaylookup) | - | - | source |
-| [Unk_CubeFocus](Class-Atlas---client-ms2-%28U%29-14#unk_cubefocus) | 0xc (pin) | - | source |
-| [Unk_CubeGridSvc](Class-Atlas---client-ms2-%28U%29-14#unk_cubegridsvc) | - | CubeMapInformationService | source |
-| [Unk_CubeHeightIndex](Class-Atlas---client-ms2-%28U%29-14#unk_cubeheightindex) | 0x10 (pin) | - | source |
-| [Unk_CubeHolder](Class-Atlas---client-ms2-%28U%29-14#unk_cubeholder) | - | Unk_PCCubeCraft | source |
-| [Unk_CubeInfo](Class-Atlas---client-ms2-%28U%29-14#unk_cubeinfo) | - | CPtred | source |
-| [Unk_CubeKind](Class-Atlas---client-ms2-%28U%29-14#unk_cubekind) | - | - | source |
-| [Unk_CubeMgr](Class-Atlas---client-ms2-%28U%29-14#unk_cubemgr) | - | - | source |
-| [Unk_CubePlayer](Class-Atlas---client-ms2-%28U%29-14#unk_cubeplayer) | - | - | source |
-| [Unk_CubeSelection](Class-Atlas---client-ms2-%28U%29-14#unk_cubeselection) | - | Unk_PCCubeCraft | source |
-| [Unk_CubeSpRef](Class-Atlas---client-ms2-%28U%29-14#unk_cubespref) | - | - | source |
-| [Unk_CubeStock](Class-Atlas---client-ms2-%28U%29-14#unk_cubestock) | - | - | source |
-| [Unk_CubeTimer](Class-Atlas---client-ms2-%28U%29-14#unk_cubetimer) | 0x40 (pin) | - | source |
-| [Unk_CubeUiData](Class-Atlas---client-ms2-%28U%29-14#unk_cubeuidata) | - | - | source |
-| [Unk_CubeUsage](Class-Atlas---client-ms2-%28U%29-14#unk_cubeusage) | 0x90 (pin) | - | source |
-| [Unk_CubeWorld](Class-Atlas---client-ms2-%28U%29-14#unk_cubeworld) | - | WorldService | source |
-| [Unk_Cursor](Class-Atlas---client-ms2-%28U%29-14#unk_cursor) | - | Unk_McApp | source |
-| [Unk_CustomizeColorTable](Class-Atlas---client-ms2-%28U%29-14#unk_customizecolortable) | - | CItemDataTable | source |
-| [Unk_CustomizeMesh](Class-Atlas---client-ms2-%28U%29-14#unk_customizemesh) | - | CPtred | source |
-| [Unk_CustomizePart](Class-Atlas---client-ms2-%28U%29-14#unk_customizepart) | - | Unk_CustomizeMesh | source |
-| [Unk_CustomizeRange](Class-Atlas---client-ms2-%28U%29-14#unk_customizerange) | 0x28 (pin) | - | source |
-| [Unk_DaInputState](Class-Atlas---client-ms2-%28U%29-14#unk_dainputstate) | - | CInputKeyHandler | source |
-| [Unk_DamageTest](Class-Atlas---client-ms2-%28U%29-14#unk_damagetest) | - | - | source |
-| [Unk_DaSlot](Class-Atlas---client-ms2-%28U%29-14#unk_daslot) | 0xc (pin) | - | source |
-| [Unk_DbgApp](Class-Atlas---client-ms2-%28U%29-14#unk_dbgapp) | - | CWindowService | source |
-| [Unk_DbgConfig](Class-Atlas---client-ms2-%28U%29-14#unk_dbgconfig) | - | - | source |
-| [Unk_DbgMarker](Class-Atlas---client-ms2-%28U%29-14#unk_dbgmarker) | 0x70 (comment) | - | source |
-| [Unk_DbgNpc](Class-Atlas---client-ms2-%28U%29-14#unk_dbgnpc) | - | CNpc | source |
-| [Unk_DcApp](Class-Atlas---client-ms2-%28U%29-14#unk_dcapp) | - | - | source |
-| [Unk_DcHost](Class-Atlas---client-ms2-%28U%29-14#unk_dchost) | - | - | source |
-| [Unk_DcParty](Class-Atlas---client-ms2-%28U%29-14#unk_dcparty) | - | CPartyManager | source |
-| [Unk_DcPlayer](Class-Atlas---client-ms2-%28U%29-14#unk_dcplayer) | - | - | source |
-| [Unk_DcRecord](Class-Atlas---client-ms2-%28U%29-14#unk_dcrecord) | - | CPtred | source |
-| [Unk_DcRoom](Class-Atlas---client-ms2-%28U%29-14#unk_dcroom) | - | CPtred | source |
-| [Unk_DcService](Class-Atlas---client-ms2-%28U%29-14#unk_dcservice) | - | - | source |
-| [Unk_DeadConsts](Class-Atlas---client-ms2-%28U%29-14#unk_deadconsts) | - | - | source |
-| [Unk_DeadConstVal](Class-Atlas---client-ms2-%28U%29-14#unk_deadconstval) | - | - | source |
-| [Unk_DeadField](Class-Atlas---client-ms2-%28U%29-14#unk_deadfield) | - | CFieldData | source |
-| [Unk_DeadNpc](Class-Atlas---client-ms2-%28U%29-14#unk_deadnpc) | - | CNpc | source |
-| [Unk_DeadNpcData](Class-Atlas---client-ms2-%28U%29-14#unk_deadnpcdata) | - | - | source |
-| [Unk_DeadTexts](Class-Atlas---client-ms2-%28U%29-14#unk_deadtexts) | - | - | source |
-| [Unk_DeBrush](Class-Atlas---client-ms2-%28U%29-14#unk_debrush) | - | - | source |
-| [Unk_DebugGuideArg](Class-Atlas---client-ms2-%28U%29-14#unk_debugguidearg) | 0x10 (pin) | - | source |
-| [Unk_DebugGuideCommand](Class-Atlas---client-ms2-%28U%29-14#unk_debugguidecommand) | 0x28 (pin) | - | source |
-| [Unk_DebugGuideCtl](Class-Atlas---client-ms2-%28U%29-14#unk_debugguidectl) | - | AScript | source |
-| [Unk_DebugGuideGroup](Class-Atlas---client-ms2-%28U%29-14#unk_debugguidegroup) | 0x28 (pin) | - | source |
-| [Unk_DecoAnimHandle](Class-Atlas---client-ms2-%28U%29-14#unk_decoanimhandle) | - | - | source |
-| [Unk_DecoAnimRec](Class-Atlas---client-ms2-%28U%29-14#unk_decoanimrec) | - | - | source |
-| [Unk_DecoAnimSvc](Class-Atlas---client-ms2-%28U%29-14#unk_decoanimsvc) | - | Unk_AnimSvc | source |
-| [Unk_DecoCamera](Class-Atlas---client-ms2-%28U%29-14#unk_decocamera) | - | CameraMgr | source |
-| [Unk_DecoCursor](Class-Atlas---client-ms2-%28U%29-14#unk_decocursor) | - | CWindowService | source |
-| [Unk_DecoModelCache](Class-Atlas---client-ms2-%28U%29-14#unk_decomodelcache) | - | - | source |
-| [Unk_DecoPoint3](Class-Atlas---client-ms2-%28U%29-14#unk_decopoint3) | 0xc (pin) | - | source |
-| [Unk_DecoSceneSvc](Class-Atlas---client-ms2-%28U%29-14#unk_decoscenesvc) | - | - | source |
-| [Unk_DeScript](Class-Atlas---client-ms2-%28U%29-14#unk_descript) | - | AScript | source |
-| [Unk_DevObj](Class-Atlas---client-ms2-%28U%29-14#unk_devobj) | - | efd::IBase | source |
-| [Unk_DictCtl](Class-Atlas---client-ms2-%28U%29-14#unk_dictctl) | - | AScript | source |
-| [Unk_DictInput](Class-Atlas---client-ms2-%28U%29-14#unk_dictinput) | - | ASDisplayObject | source |
-| [Unk_DictInputState](Class-Atlas---client-ms2-%28U%29-14#unk_dictinputstate) | - | CInputKeyHandler | source |
-| [Unk_DictPlatform](Class-Atlas---client-ms2-%28U%29-14#unk_dictplatform) | - | - | source |
-| [Unk_DiLoader](Class-Atlas---client-ms2-%28U%29-14#unk_diloader) | - | CFileSystem | source |
-| [Unk_DkKey](Class-Atlas---client-ms2-%28U%29-14#unk_dkkey) | - | - | source |
-| [Unk_DkPoint](Class-Atlas---client-ms2-%28U%29-14#unk_dkpoint) | - | Unk_Int3 | source |
-| [Unk_DmActor](Class-Atlas---client-ms2-%28U%29-14#unk_dmactor) | - | - | source |
-| [Unk_DmgCfgInfo](Class-Atlas---client-ms2-%28U%29-14#unk_dmgcfginfo) | - | - | source |
-| [Unk_DmgEntity](Class-Atlas---client-ms2-%28U%29-14#unk_dmgentity) | - | ASGameEntity | source |
-| [Unk_DmgGlobals](Class-Atlas---client-ms2-%28U%29-14#unk_dmgglobals) | - | - | source |
-| [Unk_DmgPlayer](Class-Atlas---client-ms2-%28U%29-14#unk_dmgplayer) | - | PCBase | source |
-| [Unk_DmgScript](Class-Atlas---client-ms2-%28U%29-14#unk_dmgscript) | - | AScript | source |
-| [Unk_<br>DmgSwfEntityManagerSlots](Class-Atlas---client-ms2-%28U%29-14#unk_dmgswfentitymanagerslots) | - | - | source |
-| [Unk_DmGuideBar](Class-Atlas---client-ms2-%28U%29-14#unk_dmguidebar) | - | AScript | source |
-| [Unk_DOFW](Class-Atlas---client-ms2-%28U%29-14#unk_dofw) | - | - | source |
-| [Unk_DpCheck](Class-Atlas---client-ms2-%28U%29-14#unk_dpcheck) | - | Unk_DpControl | source |
-| [Unk_DpControl](Class-Atlas---client-ms2-%28U%29-14#unk_dpcontrol) | - | AScript | source |
-| [Unk_DpRange](Class-Atlas---client-ms2-%28U%29-14#unk_dprange) | 0x8 (pin) | - | source |
-| [Unk_DpsKeys](Class-Atlas---client-ms2-%28U%29-14#unk_dpskeys) | - | CInputKeyHandler | source |
-| [Unk_DpsPC](Class-Atlas---client-ms2-%28U%29-14#unk_dpspc) | - | PC | source |
-| [Unk_DpsSummon](Class-Atlas---client-ms2-%28U%29-14#unk_dpssummon) | - | CNpc | source |
-| [Unk_DpsWorld](Class-Atlas---client-ms2-%28U%29-14#unk_dpsworld) | - | WorldService | source |
-| [Unk_DropEntry](Class-Atlas---client-ms2-%28U%29-14#unk_dropentry) | - | Unk_DropRef | source |
-| [Unk_DropGuideMgr](Class-Atlas---client-ms2-%28U%29-14#unk_dropguidemgr) | - | CGuideManager | source |
-| [Unk_DropHandle](Class-Atlas---client-ms2-%28U%29-14#unk_drophandle) | - | - | source |
-| [Unk_DropKeyTraits](Class-Atlas---client-ms2-%28U%29-14#unk_dropkeytraits) | - | ATL::CElementTraits<int> | source |
-| [Unk_DropList](Class-Atlas---client-ms2-%28U%29-14#unk_droplist) | - | - | source |
-| [Unk_DropRef](Class-Atlas---client-ms2-%28U%29-14#unk_dropref) | - | - | source |
-| [Unk_DropScript](Class-Atlas---client-ms2-%28U%29-14#unk_dropscript) | - | CPtred | source |
-| [Unk_DropShadow](Class-Atlas---client-ms2-%28U%29-14#unk_dropshadow) | - | - | source |
-| [Unk_DsActor](Class-Atlas---client-ms2-%28U%29-14#unk_dsactor) | - | - | source |
-| [Unk_DsButton](Class-Atlas---client-ms2-%28U%29-14#unk_dsbutton) | - | ASDisplayObject | source |
-| [Unk_DsHelperDialog](Class-Atlas---client-ms2-%28U%29-14#unk_dshelperdialog) | - | UIDungeonRoomDialog | source |
-| [Unk_DsLabel](Class-Atlas---client-ms2-%28U%29-14#unk_dslabel) | - | ASDisplayObject | source |
-| [Unk_DsNode](Class-Atlas---client-ms2-%28U%29-14#unk_dsnode) | - | ASDisplayObjectContainer | source |
-| [Unk_DsRoom](Class-Atlas---client-ms2-%28U%29-14#unk_dsroom) | - | CPtred | source |
-| [Unk_DsStream](Class-Atlas---client-ms2-%28U%29-14#unk_dsstream) | - | - | source |
-| [Unk_DtClip](Class-Atlas---client-ms2-%28U%29-14#unk_dtclip) | - | ASMovieClip | source |
-| [Unk_DTEntry](Class-Atlas---client-ms2-%28U%29-14#unk_dtentry) | - | GameEventAttendGiftCli | source |
-| [Unk_DTInput](Class-Atlas---client-ms2-%28U%29-14#unk_dtinput) | - | - | source |
-| [Unk_DTInputPrefix](Class-Atlas---client-ms2-%28U%29-14#unk_dtinputprefix) | - | - | source |
-| [Unk_DTMovie](Class-Atlas---client-ms2-%28U%29-14#unk_dtmovie) | - | ASMovieClip | source |
-| [Unk_DTNoticePrefix](Class-Atlas---client-ms2-%28U%29-14#unk_dtnoticeprefix) | - | - | source |
-| [Unk_DtNpc](Class-Atlas---client-ms2-%28U%29-14#unk_dtnpc) | - | CNpc | source |
-| [Unk_DTPlayer](Class-Atlas---client-ms2-%28U%29-14#unk_dtplayer) | - | - | source |
-| [Unk_DTPtr](Class-Atlas---client-ms2-%28U%29-14#unk_dtptr) | - | - | source |
-| [Unk_DTSound](Class-Atlas---client-ms2-%28U%29-14#unk_dtsound) | - | UIAlignWidgetManager | source |
-| [Unk_DungeonEvent](Class-Atlas---client-ms2-%28U%29-14#unk_dungeonevent) | - | CPtred | source |
-| [Unk_DungeonPopupStream](Class-Atlas---client-ms2-%28U%29-14#unk_dungeonpopupstream) | - | - | source |
-| [Unk_DvCell](Class-Atlas---client-ms2-%28U%29-14#unk_dvcell) | - | - | source |
-| [Unk_DxButton](Class-Atlas---client-ms2-%28U%29-14#unk_dxbutton) | - | ASButton | source |
-| [Unk_DxHost](Class-Atlas---client-ms2-%28U%29-14#unk_dxhost) | - | - | source |
-| [Unk_EdChat](Class-Atlas---client-ms2-%28U%29-14#unk_edchat) | - | Unk_MdNames | source |
-| [Unk_EdIter](Class-Atlas---client-ms2-%28U%29-14#unk_editer) | - | - | source |
-| [Unk_EdListVal](Class-Atlas---client-ms2-%28U%29-14#unk_edlistval) | - | - | source |
-| [Unk_EdMapPair](Class-Atlas---client-ms2-%28U%29-14#unk_edmappair) | - | - | source |
-| [Unk_EdNode](Class-Atlas---client-ms2-%28U%29-14#unk_ednode) | - | - | source |
-| [Unk_EdOff18](Class-Atlas---client-ms2-%28U%29-14#unk_edoff18) | - | - | source |
-| [Unk_EdOff28](Class-Atlas---client-ms2-%28U%29-14#unk_edoff28) | - | - | source |
-| [Unk_EdPairHolder](Class-Atlas---client-ms2-%28U%29-14#unk_edpairholder) | - | - | source |
-| [Unk_EdRef](Class-Atlas---client-ms2-%28U%29-14#unk_edref) | - | - | source |
-| [Unk_EdTreeIter](Class-Atlas---client-ms2-%28U%29-14#unk_edtreeiter) | - | - | source |
-| [Unk_EdTreeNode](Class-Atlas---client-ms2-%28U%29-14#unk_edtreenode) | - | - | source |
-| [Unk_EffDesc](Class-Atlas---client-ms2-%28U%29-14#unk_effdesc) | - | - | source |
-| [Unk_EffDescHolder](Class-Atlas---client-ms2-%28U%29-14#unk_effdescholder) | - | - | source |
-| [Unk_EffectMgr](Class-Atlas---client-ms2-%28U%29-14#unk_effectmgr) | - | - | source |
-| [Unk_EffectNode](Class-Atlas---client-ms2-%28U%29-14#unk_effectnode) | 0x190 (pin) | NiNode | source |
-| [Unk_EffectNodeView](Class-Atlas---client-ms2-%28U%29-14#unk_effectnodeview) | - | - | source |
-| [Unk_EffectTarget](Class-Atlas---client-ms2-%28U%29-14#unk_effecttarget) | 0x70 (pin) | - | source |
-| [Unk_EiEntity](Class-Atlas---client-ms2-%28U%29-14#unk_eientity) | - | ASGameEntity | source |
-| [Unk_ELSBlockInfo](Class-Atlas---client-ms2-%28U%29-14#unk_elsblockinfo) | - | - | source |
-| [Unk_ELSIt](Class-Atlas---client-ms2-%28U%29-14#unk_elsit) | - | - | source |
-| [Unk_ELSKey](Class-Atlas---client-ms2-%28U%29-14#unk_elskey) | - | - | source |
-| [Unk_ELSNode](Class-Atlas---client-ms2-%28U%29-14#unk_elsnode) | - | - | source |
-| [Unk_ELSTree](Class-Atlas---client-ms2-%28U%29-14#unk_elstree) | - | - | source |
-| [Unk_EmAnimAccess](Class-Atlas---client-ms2-%28U%29-14#unk_emanimaccess) | - | egmAnimation::AnimationService | source |
-| [Unk_EmEntity](Class-Atlas---client-ms2-%28U%29-14#unk_ementity) | - | Unk_EmSlots56 | source |
-| [Unk_EmoCfg](Class-Atlas---client-ms2-%28U%29-14#unk_emocfg) | - | - | source |
-| [Unk_EmoCfgFloat](Class-Atlas---client-ms2-%28U%29-14#unk_emocfgfloat) | - | - | source |
-| [Unk_EmoClip](Class-Atlas---client-ms2-%28U%29-14#unk_emoclip) | - | ASGameEntity | source |
-| [Unk_EmoClipSlots](Class-Atlas---client-ms2-%28U%29-14#unk_emoclipslots) | - | - | source |
-| [Unk_EmoItemData](Class-Atlas---client-ms2-%28U%29-14#unk_emoitemdata) | - | CItemData | source |
-| [Unk_EmoPlayer](Class-Atlas---client-ms2-%28U%29-14#unk_emoplayer) | - | CNpc | source |
-| [Unk_EmoRow](Class-Atlas---client-ms2-%28U%29-14#unk_emorow) | - | CPtred | source |
-| [Unk_Emotion](Class-Atlas---client-ms2-%28U%29-14#unk_emotion) | 0x40 (pin) | CPtred | source |
-| [Unk_EmQuery](Class-Atlas---client-ms2-%28U%29-14#unk_emquery) | - | - | source |
-| [Unk_EmSlots16](Class-Atlas---client-ms2-%28U%29-14#unk_emslots16) | - | Unk_EmSlots8 | source |
-| [Unk_EmSlots24](Class-Atlas---client-ms2-%28U%29-14#unk_emslots24) | - | Unk_EmSlots16 | source |
-| [Unk_EmSlots32](Class-Atlas---client-ms2-%28U%29-14#unk_emslots32) | - | Unk_EmSlots24 | source |
-| [Unk_EmSlots40](Class-Atlas---client-ms2-%28U%29-14#unk_emslots40) | - | Unk_EmSlots32 | source |
-| [Unk_EmSlots48](Class-Atlas---client-ms2-%28U%29-14#unk_emslots48) | - | Unk_EmSlots40 | source |
-| [Unk_EmSlots56](Class-Atlas---client-ms2-%28U%29-14#unk_emslots56) | - | Unk_EmSlots48 | source |
-| [Unk_EmSlots8](Class-Atlas---client-ms2-%28U%29-14#unk_emslots8) | - | - | source |
-| [Unk_EnableFeatureNotify](Class-Atlas---client-ms2-%28U%29-14#unk_enablefeaturenotify) | - | NotifyChangeEnableFeature | source |
-| [Unk_EnButton](Class-Atlas---client-ms2-%28U%29-14#unk_enbutton) | - | ASButton | source |
-| [Unk_EnCfgInt](Class-Atlas---client-ms2-%28U%29-14#unk_encfgint) | - | - | source |
-| [Unk_EnInvDialog](Class-Atlas---client-ms2-%28U%29-14#unk_eninvdialog) | - | UITalkCinematic | source |
-| [Unk_EnPC](Class-Atlas---client-ms2-%28U%29-14#unk_enpc) | - | MyPC | source |
-| [Unk_EnScript](Class-Atlas---client-ms2-%28U%29-14#unk_enscript) | - | AScript | source |
-| [Unk_EnScroll](Class-Atlas---client-ms2-%28U%29-14#unk_enscroll) | - | CPtred | source |
-| [Unk_EnScrollRef](Class-Atlas---client-ms2-%28U%29-14#unk_enscrollref) | - | - | source |
-| [Unk_EnSlot](Class-Atlas---client-ms2-%28U%29-14#unk_enslot) | - | - | source |
-| [Unk_EnSlotArgs](Class-Atlas---client-ms2-%28U%29-14#unk_enslotargs) | - | - | source |
-| [Unk_EntityAccess](Class-Atlas---client-ms2-%28U%29-14#unk_entityaccess) | - | egf::Entity | source |
-| [Unk_EntityAppFramework](Class-Atlas---client-ms2-%28U%29-14#unk_entityappframework) | - | - | source |
-| [Unk_EntityDirtyAccess](Class-Atlas---client-ms2-%28U%29-14#unk_entitydirtyaccess) | - | egf::Entity | source |
-| [Unk_EntityPoints](Class-Atlas---client-ms2-%28U%29-14#unk_entitypoints) | - | - | source |
-| [Unk_EntityWorldRecord](Class-Atlas---client-ms2-%28U%29-14#unk_entityworldrecord) | 0x78 (pin) | - | source |
-| [Unk_EntryArray](Class-Atlas---client-ms2-%28U%29-14#unk_entryarray) | - | - | source |
-| [Unk_EobSlot](Class-Atlas---client-ms2-%28U%29-14#unk_eobslot) | - | ASUIComponent | source |
-| [Unk_EpCfgData](Class-Atlas---client-ms2-%28U%29-14#unk_epcfgdata) | - | - | source |
-| [Unk_EpEntity](Class-Atlas---client-ms2-%28U%29-14#unk_epentity) | - | ASGameEntity | source |
-| [Unk_EqApp](Class-Atlas---client-ms2-%28U%29-14#unk_eqapp) | - | - | source |
-| [Unk_EqAssetSvc](Class-Atlas---client-ms2-%28U%29-14#unk_eqassetsvc) | - | - | source |
-| [Unk_EqEquipSet](Class-Atlas---client-ms2-%28U%29-14#unk_eqequipset) | - | CEquipment | source |
-| [Unk_EqNotice](Class-Atlas---client-ms2-%28U%29-14#unk_eqnotice) | - | NoticeMessage | source |
-| [Unk_EqPC](Class-Atlas---client-ms2-%28U%29-14#unk_eqpc) | - | PC | source |
-| [Unk_EqPetRow](Class-Atlas---client-ms2-%28U%29-14#unk_eqpetrow) | - | Unk_PetRow | source |
-| [Unk_EqSceneDump](Class-Atlas---client-ms2-%28U%29-14#unk_eqscenedump) | - | - | source |
-| [Unk_EqSvcHolder](Class-Atlas---client-ms2-%28U%29-14#unk_eqsvcholder) | - | - | source |
-| [Unk_EquipItemData](Class-Atlas---client-ms2-%28U%29-14#unk_equipitemdata) | - | CItemData | source |
-| [Unk_EquipModelCalls](Class-Atlas---client-ms2-%28U%29-14#unk_equipmodelcalls) | - | CEquipModel | source |
-| [Unk_EquipModelOwner](Class-Atlas---client-ms2-%28U%29-14#unk_equipmodelowner) | - | CEquipItem | source |
-| [Unk_EquipOutfit](Class-Atlas---client-ms2-%28U%29-14#unk_equipoutfit) | - | CPtred | source |
-| [Unk_EquipReq](Class-Atlas---client-ms2-%28U%29-14#unk_equipreq) | - | - | source |
-| [Unk_EquipSkinRecord](Class-Atlas---client-ms2-%28U%29-14#unk_equipskinrecord) | - | Unk_UserProxyItemData | source |
-| [Unk_EquipTpl](Class-Atlas---client-ms2-%28U%29-14#unk_equiptpl) | - | - | source |
-| [Unk_EsAppService](Class-Atlas---client-ms2-%28U%29-14#unk_esappservice) | - | - | source |
-| [Unk_EsButton](Class-Atlas---client-ms2-%28U%29-14#unk_esbutton) | - | ASButton | source |
-| [Unk_EsCamera](Class-Atlas---client-ms2-%28U%29-14#unk_escamera) | - | CameraMgr | source |
-| [Unk_EsConfig](Class-Atlas---client-ms2-%28U%29-14#unk_esconfig) | - | - | source |
-| [Unk_EsEffectGroup](Class-Atlas---client-ms2-%28U%29-14#unk_eseffectgroup) | 0x38 (pin) | - | source |
-| [Unk_EsFadeObject](Class-Atlas---client-ms2-%28U%29-14#unk_esfadeobject) | - | - | source |
-| [Unk_EsOptionData](Class-Atlas---client-ms2-%28U%29-14#unk_esoptiondata) | - | - | source |
-| [Unk_EsParams](Class-Atlas---client-ms2-%28U%29-14#unk_esparams) | - | - | source |
-| [Unk_EsPlayer](Class-Atlas---client-ms2-%28U%29-14#unk_esplayer) | - | PC | source |
-| [Unk_EsSceneService](Class-Atlas---client-ms2-%28U%29-14#unk_essceneservice) | - | - | source |
-| [Unk_EsTracked](Class-Atlas---client-ms2-%28U%29-14#unk_estracked) | - | NiRefObject | source |
-| [Unk_EsWorld](Class-Atlas---client-ms2-%28U%29-14#unk_esworld) | - | - | source |
-| [Unk_EventLoadInfo](Class-Atlas---client-ms2-%28U%29-14#unk_eventloadinfo) | 0x20 (pin) | - | source |
-| [Unk_EventSink](Class-Atlas---client-ms2-%28U%29-14#unk_eventsink) | - | CBigDataLogSystem | source |
-| [Unk_EventVoice](Class-Atlas---client-ms2-%28U%29-14#unk_eventvoice) | 0x20 (pin) | - | source |
-| [Unk_EvtListenerView](Class-Atlas---client-ms2-%28U%29-14#unk_evtlistenerview) | - | - | source |
-| [Unk_EwActorSlots](Class-Atlas---client-ms2-%28U%29-14#unk_ewactorslots) | - | - | source |
-| [Unk_EwRoot](Class-Atlas---client-ms2-%28U%29-14#unk_ewroot) | - | AScript | source |
-| [Unk_EwSelf](Class-Atlas---client-ms2-%28U%29-14#unk_ewself) | - | PC | source |
-| [Unk_ExpActor](Class-Atlas---client-ms2-%28U%29-14#unk_expactor) | - | - | source |
-| [Unk_ExpCfgData](Class-Atlas---client-ms2-%28U%29-14#unk_expcfgdata) | - | - | source |
-| [Unk_ExpEntity](Class-Atlas---client-ms2-%28U%29-14#unk_expentity) | - | ASGameEntity | source |
-| [Unk_ExpGlobals](Class-Atlas---client-ms2-%28U%29-14#unk_expglobals) | - | - | source |
-| [Unk_ExProxyData](Class-Atlas---client-ms2-%28U%29-14#unk_exproxydata) | - | Unk_UserProxyItemData | source |
-| [Unk_ExpTarget](Class-Atlas---client-ms2-%28U%29-14#unk_exptarget) | 0x70 (pin) | - | source |
-| [Unk_ExpUiScale](Class-Atlas---client-ms2-%28U%29-14#unk_expuiscale) | - | GFxManager | source |
-| [Unk_ExtractionRow](Class-Atlas---client-ms2-%28U%29-14#unk_extractionrow) | - | CPtred | source |
-| [Unk_FactoryItem](Class-Atlas---client-ms2-%28U%29-14#unk_factoryitem) | - | CItemData | source |
-| [Unk_FactoryPlayer](Class-Atlas---client-ms2-%28U%29-14#unk_factoryplayer) | - | PC | source |
-| [Unk_FallAnimSvc](Class-Atlas---client-ms2-%28U%29-14#unk_fallanimsvc) | - | - | source |
-| [Unk_FallConsts](Class-Atlas---client-ms2-%28U%29-14#unk_fallconsts) | - | - | source |
-| [Unk_FallDmgSlots](Class-Atlas---client-ms2-%28U%29-15#unk_falldmgslots) | - | - | source |
-| [Unk_FallPointSlots](Class-Atlas---client-ms2-%28U%29-15#unk_fallpointslots) | - | - | source |
-| [Unk_FallRow](Class-Atlas---client-ms2-%28U%29-15#unk_fallrow) | - | SkillData | source |
-| [Unk_FbCtl](Class-Atlas---client-ms2-%28U%29-15#unk_fbctl) | - | ASCoreList | source |
-| [Unk_FbItemArray](Class-Atlas---client-ms2-%28U%29-15#unk_fbitemarray) | - | - | source |
-| [Unk_FcActor](Class-Atlas---client-ms2-%28U%29-15#unk_fcactor) | - | PCBase | source |
-| [Unk_FcAnimRow](Class-Atlas---client-ms2-%28U%29-15#unk_fcanimrow) | - | - | source |
-| [Unk_FcAnimSvc](Class-Atlas---client-ms2-%28U%29-15#unk_fcanimsvc) | - | - | source |
-| [Unk_FcArea](Class-Atlas---client-ms2-%28U%29-15#unk_fcarea) | - | CPtred | source |
-| [Unk_FcBoxView](Class-Atlas---client-ms2-%28U%29-15#unk_fcboxview) | - | - | source |
-| [Unk_FcCellFloat](Class-Atlas---client-ms2-%28U%29-15#unk_fccellfloat) | - | - | source |
-| [Unk_FcCellInt](Class-Atlas---client-ms2-%28U%29-15#unk_fccellint) | - | - | source |
-| [Unk_FcCellStr](Class-Atlas---client-ms2-%28U%29-15#unk_fccellstr) | - | - | source |
-| [Unk_FcConstF](Class-Atlas---client-ms2-%28U%29-15#unk_fcconstf) | - | - | source |
-| [Unk_FcConstTable](Class-Atlas---client-ms2-%28U%29-15#unk_fcconsttable) | - | - | source |
-| [Unk_FcEquipData](Class-Atlas---client-ms2-%28U%29-15#unk_fcequipdata) | - | - | source |
-| [Unk_FcEquipSet](Class-Atlas---client-ms2-%28U%29-15#unk_fcequipset) | - | CEquipment | source |
-| [Unk_FcFxMgr](Class-Atlas---client-ms2-%28U%29-15#unk_fcfxmgr) | 0x78 (comment) | - | source |
-| [Unk_FcHmInfo](Class-Atlas---client-ms2-%28U%29-15#unk_fchminfo) | - | - | source |
-| [Unk_FcItemRow](Class-Atlas---client-ms2-%28U%29-15#unk_fcitemrow) | - | CPtred | source |
-| [Unk_FcItemSvc](Class-Atlas---client-ms2-%28U%29-15#unk_fcitemsvc) | - | Unk_FcRefObj | source |
-| [Unk_FcItemSvcPtr](Class-Atlas---client-ms2-%28U%29-15#unk_fcitemsvcptr) | - | - | source |
-| [Unk_FcItemText](Class-Atlas---client-ms2-%28U%29-15#unk_fcitemtext) | - | CPtred | source |
-| [Unk_FcMasteryRow](Class-Atlas---client-ms2-%28U%29-15#unk_fcmasteryrow) | - | - | source |
-| [Unk_FcMsg](Class-Atlas---client-ms2-%28U%29-15#unk_fcmsg) | - | - | source |
-| [Unk_FcNotice](Class-Atlas---client-ms2-%28U%29-15#unk_fcnotice) | 0x8 (pin) | - | source |
-| [Unk_FcPoint3](Class-Atlas---client-ms2-%28U%29-15#unk_fcpoint3) | 0xc (pin) | - | source |
-| [Unk_FcRefObj](Class-Atlas---client-ms2-%28U%29-15#unk_fcrefobj) | - | - | source |
-| [Unk_FcRow](Class-Atlas---client-ms2-%28U%29-15#unk_fcrow) | - | - | source |
-| [Unk_FcSkillText](Class-Atlas---client-ms2-%28U%29-15#unk_fcskilltext) | 0x18 (pin) | - | source |
-| [Unk_FcSoundReq](Class-Atlas---client-ms2-%28U%29-15#unk_fcsoundreq) | 0x18 (comment) | - | source |
-| [Unk_FcSoundReqL](Class-Atlas---client-ms2-%28U%29-15#unk_fcsoundreql) | 0x70 (comment) | - | source |
-| [Unk_FcSp16](Class-Atlas---client-ms2-%28U%29-15#unk_fcsp16) | 0x18 (comment) | - | source |
-| [Unk_FcSp24](Class-Atlas---client-ms2-%28U%29-15#unk_fcsp24) | - | - | source |
-| [Unk_FcStateMsg](Class-Atlas---client-ms2-%28U%29-15#unk_fcstatemsg) | - | CPtred | source |
-| [Unk_FcStateSrc](Class-Atlas---client-ms2-%28U%29-15#unk_fcstatesrc) | - | - | source |
-| [Unk_FcTag](Class-Atlas---client-ms2-%28U%29-15#unk_fctag) | - | CPtred | source |
-| [Unk_FcUseInfo](Class-Atlas---client-ms2-%28U%29-15#unk_fcuseinfo) | 0x10 (pin) | - | source |
-| [Unk_FcVec3](Class-Atlas---client-ms2-%28U%29-15#unk_fcvec3) | - | - | source |
-| [Unk_FdCube](Class-Atlas---client-ms2-%28U%29-15#unk_fdcube) | - | - | source |
-| [Unk_FdCubeSvc](Class-Atlas---client-ms2-%28U%29-15#unk_fdcubesvc) | - | CubeMapInformationService | source |
-| [Unk_FdInventory](Class-Atlas---client-ms2-%28U%29-15#unk_fdinventory) | - | UIDialog | source |
-| [Unk_FdPlot](Class-Atlas---client-ms2-%28U%29-15#unk_fdplot) | - | - | source |
-| [Unk_FdTexConfig](Class-Atlas---client-ms2-%28U%29-15#unk_fdtexconfig) | - | - | source |
-| [Unk_FieldMgr](Class-Atlas---client-ms2-%28U%29-15#unk_fieldmgr) | - | - | source |
-| [Unk_FileSearchEntry](Class-Atlas---client-ms2-%28U%29-15#unk_filesearchentry) | 0x10 (pin) | - | source |
-| [Unk_FileSys](Class-Atlas---client-ms2-%28U%29-15#unk_filesys) | - | CFileSystem | source |
-| [Unk_FillTargetCtx](Class-Atlas---client-ms2-%28U%29-15#unk_filltargetctx) | 0x88 (pin) | CPtred | source |
-| [Unk_FishCatch](Class-Atlas---client-ms2-%28U%29-15#unk_fishcatch) | - | - | source |
-| [Unk_FishLine](Class-Atlas---client-ms2-%28U%29-15#unk_fishline) | 0xa8 (pin) | - | source |
-| [Unk_FishLineBody](Class-Atlas---client-ms2-%28U%29-15#unk_fishlinebody) | 0xa8 (pin) | - | source |
-| [Unk_FishPacket](Class-Atlas---client-ms2-%28U%29-15#unk_fishpacket) | - | CPtred | source |
-| [Unk_FloatOwner](Class-Atlas---client-ms2-%28U%29-15#unk_floatowner) | - | - | source |
-| [Unk_FlyByCameraData](Class-Atlas---client-ms2-%28U%29-15#unk_flybycameradata) | 0x80 (pin) | - | source |
-| [Unk_FmBase](Class-Atlas---client-ms2-%28U%29-15#unk_fmbase) | - | - | source |
-| [Unk_FmCastingBar](Class-Atlas---client-ms2-%28U%29-15#unk_fmcastingbar) | - | UICastingBar | source |
-| [Unk_FmHead](Class-Atlas---client-ms2-%28U%29-15#unk_fmhead) | - | - | source |
-| [Unk_FmNames](Class-Atlas---client-ms2-%28U%29-15#unk_fmnames) | - | - | source |
-| [Unk_FmNode](Class-Atlas---client-ms2-%28U%29-15#unk_fmnode) | - | - | source |
-| [Unk_FmPC](Class-Atlas---client-ms2-%28U%29-15#unk_fmpc) | - | MyPC | source |
-| [Unk_FmServiceManager](Class-Atlas---client-ms2-%28U%29-15#unk_fmservicemanager) | - | - | source |
-| [Unk_FmWorld](Class-Atlas---client-ms2-%28U%29-15#unk_fmworld) | - | WorldService | source |
-| [Unk_FOVInterpolator](Class-Atlas---client-ms2-%28U%29-15#unk_fovinterpolator) | - | NiFOVInterpolator | source |
-| [Unk_FpScript](Class-Atlas---client-ms2-%28U%29-15#unk_fpscript) | - | AScript | source |
-| [Unk_FreeCamInput](Class-Atlas---client-ms2-%28U%29-15#unk_freecaminput) | - | CInputKeyHandler | source |
-| [Unk_FreeCamOption](Class-Atlas---client-ms2-%28U%29-15#unk_freecamoption) | - | - | source |
-| [Unk_FreeCamOptionPtr](Class-Atlas---client-ms2-%28U%29-15#unk_freecamoptionptr) | - | - | source |
-| [Unk_FsCell](Class-Atlas---client-ms2-%28U%29-15#unk_fscell) | 0xc (pin) | - | source |
-| [Unk_FsEffectMgr](Class-Atlas---client-ms2-%28U%29-15#unk_fseffectmgr) | - | CEffectService | source |
-| [Unk_FsFishMgr](Class-Atlas---client-ms2-%28U%29-15#unk_fsfishmgr) | - | CFishingManager | source |
-| [Unk_FsOwnerSlots](Class-Atlas---client-ms2-%28U%29-15#unk_fsownerslots) | - | - | source |
-| [Unk_FsPC](Class-Atlas---client-ms2-%28U%29-15#unk_fspc) | - | PCBase | source |
-| [Unk_FsSpeed](Class-Atlas---client-ms2-%28U%29-15#unk_fsspeed) | - | - | source |
-| [Unk_FtEntity](Class-Atlas---client-ms2-%28U%29-15#unk_ftentity) | - | ASGameEntity | source |
-| [Unk_FtSeasonEntry](Class-Atlas---client-ms2-%28U%29-15#unk_ftseasonentry) | - | - | source |
-| [Unk_g1_EffectReq](Class-Atlas---client-ms2-%28U%29-15#unk_g1_effectreq) | - | - | source |
-| [Unk_g1_Iter16](Class-Atlas---client-ms2-%28U%29-15#unk_g1_iter16) | - | - | source |
-| [Unk_g1_KeyBinding](Class-Atlas---client-ms2-%28U%29-15#unk_g1_keybinding) | - | - | source |
-| [Unk_g1_List48](Class-Atlas---client-ms2-%28U%29-15#unk_g1_list48) | 0x30 (pin) | - | source |
-| [Unk_g2_Pair16](Class-Atlas---client-ms2-%28U%29-15#unk_g2_pair16) | 0x10 (pin) | - | source |
-| [Unk_g2_Row](Class-Atlas---client-ms2-%28U%29-15#unk_g2_row) | - | - | source |
-| [Unk_g3_Ref16](Class-Atlas---client-ms2-%28U%29-15#unk_g3_ref16) | 0x10 (pin) | - | source |
-| [Unk_GachaClient](Class-Atlas---client-ms2-%28U%29-15#unk_gachaclient) | - | - | source |
-| [Unk_GachaClip](Class-Atlas---client-ms2-%28U%29-15#unk_gachaclip) | - | ASMovieClip | source |
-| [Unk_GachaData](Class-Atlas---client-ms2-%28U%29-15#unk_gachadata) | - | CItemData | source |
-| [Unk_GachaItem](Class-Atlas---client-ms2-%28U%29-15#unk_gachaitem) | - | CItem | source |
-| [Unk_GachaSelf](Class-Atlas---client-ms2-%28U%29-15#unk_gachaself) | - | PC | source |
-| [Unk_GachaText](Class-Atlas---client-ms2-%28U%29-15#unk_gachatext) | 0x88 (pin) | ASLabel | source |
-| [Unk_GalleryAS](Class-Atlas---client-ms2-%28U%29-15#unk_galleryas) | 0x40 (pin) | - | source |
-| [Unk_GalleryInput](Class-Atlas---client-ms2-%28U%29-15#unk_galleryinput) | - | - | source |
-| [Unk_GalleryPacket](Class-Atlas---client-ms2-%28U%29-15#unk_gallerypacket) | - | - | source |
-| [Unk_GalleryPtr](Class-Atlas---client-ms2-%28U%29-15#unk_galleryptr) | - | - | source |
-| [Unk_GalleryQuest](Class-Atlas---client-ms2-%28U%29-15#unk_galleryquest) | - | - | source |
-| [Unk_GalleryQuestGlobal](Class-Atlas---client-ms2-%28U%29-15#unk_galleryquestglobal) | - | - | source |
-| [Unk_GalleryQuestView](Class-Atlas---client-ms2-%28U%29-15#unk_galleryquestview) | - | - | source |
-| [Unk_GameClock](Class-Atlas---client-ms2-%28U%29-15#unk_gameclock) | - | CMainSystem | source |
-| [Unk_GameContext](Class-Atlas---client-ms2-%28U%29-15#unk_gamecontext) | - | - | source |
-| [Unk_GameCore](Class-Atlas---client-ms2-%28U%29-15#unk_gamecore) | - | - | source |
-| [Unk_GameOptionA](Class-Atlas---client-ms2-%28U%29-15#unk_gameoptiona) | - | CGameOption | source |
-| [Unk_GaSidePopupView](Class-Atlas---client-ms2-%28U%29-15#unk_gasidepopupview) | - | CPtred | source |
-| [Unk_GbItems](Class-Atlas---client-ms2-%28U%29-15#unk_gbitems) | - | - | source |
-| [Unk_GbReward](Class-Atlas---client-ms2-%28U%29-15#unk_gbreward) | - | - | source |
-| [Unk_GdConfig](Class-Atlas---client-ms2-%28U%29-15#unk_gdconfig) | - | - | source |
-| [Unk_GdDungeonDialog](Class-Atlas---client-ms2-%28U%29-15#unk_gddungeondialog) | - | UIDungeonRoomDialog | source |
-| [Unk_GdMemberPtr](Class-Atlas---client-ms2-%28U%29-15#unk_gdmemberptr) | - | - | source |
-| [Unk_GdScript](Class-Atlas---client-ms2-%28U%29-15#unk_gdscript) | - | AScript | source |
-| [Unk_GdWorld](Class-Atlas---client-ms2-%28U%29-15#unk_gdworld) | - | WorldService | source |
-| [Unk_GeIter](Class-Atlas---client-ms2-%28U%29-15#unk_geiter) | - | - | source |
-| [Unk_GemNode](Class-Atlas---client-ms2-%28U%29-15#unk_gemnode) | - | ASDisplayObjectContainer | source |
-| [Unk_GemText](Class-Atlas---client-ms2-%28U%29-15#unk_gemtext) | - | ASTextField | source |
-| [Unk_GeNode](Class-Atlas---client-ms2-%28U%29-15#unk_genode) | - | - | source |
-| [Unk_GESub](Class-Atlas---client-ms2-%28U%29-15#unk_gesub) | - | Unk_GameEventValue408 | source |
-| [Unk_GeTreeHead](Class-Atlas---client-ms2-%28U%29-15#unk_getreehead) | - | - | source |
-| [Unk_GfxImageSizeView](Class-Atlas---client-ms2-%28U%29-15#unk_gfximagesizeview) | - | - | source |
-| [Unk_GlCell](Class-Atlas---client-ms2-%28U%29-15#unk_glcell) | - | - | source |
-| [Unk_GlideHit](Class-Atlas---client-ms2-%28U%29-15#unk_glidehit) | - | GameObjectControllerHitReport | source |
-| [Unk_GlOwnerSlots](Class-Atlas---client-ms2-%28U%29-15#unk_glownerslots) | - | - | source |
-| [Unk_GlueNode](Class-Atlas---client-ms2-%28U%29-15#unk_gluenode) | - | - | source |
-| [Unk_GluePair](Class-Atlas---client-ms2-%28U%29-15#unk_gluepair) | - | - | source |
-| [Unk_GlueVec](Class-Atlas---client-ms2-%28U%29-15#unk_gluevec) | - | - | source |
-| [Unk_GmAction](Class-Atlas---client-ms2-%28U%29-15#unk_gmaction) | - | TFunctor<void, EmptyParam> | source |
-| [Unk_GmActor](Class-Atlas---client-ms2-%28U%29-15#unk_gmactor) | - | PC | source |
-| [Unk_GmApp](Class-Atlas---client-ms2-%28U%29-15#unk_gmapp) | - | - | source |
-| [Unk_GmBreakFlags](Class-Atlas---client-ms2-%28U%29-15#unk_gmbreakflags) | - | - | source |
-| [Unk_GmClip](Class-Atlas---client-ms2-%28U%29-15#unk_gmclip) | - | ASMovieClip | source |
-| [Unk_GmConstInt](Class-Atlas---client-ms2-%28U%29-15#unk_gmconstint) | - | - | source |
-| [Unk_GmConstLevel](Class-Atlas---client-ms2-%28U%29-15#unk_gmconstlevel) | - | - | source |
-| [Unk_GmField](Class-Atlas---client-ms2-%28U%29-15#unk_gmfield) | - | - | source |
-| [Unk_GmFileSystem](Class-Atlas---client-ms2-%28U%29-15#unk_gmfilesystem) | - | CFileSystem | source |
-| [Unk_GmGalleryEvent](Class-Atlas---client-ms2-%28U%29-15#unk_gmgalleryevent) | - | CPtred | source |
-| [Unk_GmGlobals](Class-Atlas---client-ms2-%28U%29-15#unk_gmglobals) | - | - | source |
-| [Unk_GmItem](Class-Atlas---client-ms2-%28U%29-15#unk_gmitem) | - | ASMovieClip | source |
-| [Unk_GmKeys](Class-Atlas---client-ms2-%28U%29-15#unk_gmkeys) | - | CInputKeyHandler | source |
-| [Unk_GmMenuEntry](Class-Atlas---client-ms2-%28U%29-15#unk_gmmenuentry) | - | - | source |
-| [Unk_GmMenuRange](Class-Atlas---client-ms2-%28U%29-15#unk_gmmenurange) | - | - | source |
-| [Unk_GmMenuTable](Class-Atlas---client-ms2-%28U%29-15#unk_gmmenutable) | - | CGameMenuTable | source |
-| [Unk_GmNet](Class-Atlas---client-ms2-%28U%29-15#unk_gmnet) | - | - | source |
-| [Unk_GmNodeRef](Class-Atlas---client-ms2-%28U%29-15#unk_gmnoderef) | - | - | source |
-| [Unk_GmNotify](Class-Atlas---client-ms2-%28U%29-15#unk_gmnotify) | - | NotifyObject | source |
-| [Unk_GmPane](Class-Atlas---client-ms2-%28U%29-15#unk_gmpane) | - | UISwfEntity | source |
-| [Unk_GmPlayerFlags](Class-Atlas---client-ms2-%28U%29-15#unk_gmplayerflags) | - | - | source |
-| [Unk_GmPoint](Class-Atlas---client-ms2-%28U%29-15#unk_gmpoint) | - | - | source |
-| [Unk_GmQuest](Class-Atlas---client-ms2-%28U%29-15#unk_gmquest) | - | CPtred, Unk_GmQuestIface | source |
-| [Unk_GmQuestHolder](Class-Atlas---client-ms2-%28U%29-15#unk_gmquestholder) | - | - | source |
-| [Unk_GmQuestIface](Class-Atlas---client-ms2-%28U%29-15#unk_gmquestiface) | - | - | source |
-| [Unk_GmSlot](Class-Atlas---client-ms2-%28U%29-15#unk_gmslot) | - | CPtred | source |
-| [Unk_GmStartButton](Class-Atlas---client-ms2-%28U%29-15#unk_gmstartbutton) | - | ASButton | source |
-| [Unk_GmTable](Class-Atlas---client-ms2-%28U%29-15#unk_gmtable) | - | - | source |
-| [Unk_GmTarget](Class-Atlas---client-ms2-%28U%29-15#unk_gmtarget) | - | - | source |
-| [Unk_GmTargetRef](Class-Atlas---client-ms2-%28U%29-15#unk_gmtargetref) | - | - | source |
-| [Unk_GmTimeRunEvent](Class-Atlas---client-ms2-%28U%29-15#unk_gmtimerunevent) | - | CPtred | source |
+| [Unk\_140166420](Class-Atlas---client-ms2-%28U%29-11#unk_140166420) | - | CFileSystem | source |
+| [Unk\_1401b4ec0](Class-Atlas---client-ms2-%28U%29-11#unk_1401b4ec0) | 0x8 (pin) | - | source |
+| [Unk\_1401cd100](Class-Atlas---client-ms2-%28U%29-11#unk_1401cd100) | - | - | source |
+| [Unk\_1401d3200](Class-Atlas---client-ms2-%28U%29-12#unk_1401d3200) | 0xc7c8 (pin) | - | source |
+| [Unk\_1402056b0](Class-Atlas---client-ms2-%28U%29-12#unk_1402056b0) | - | - | source |
+| [Unk\_14025a620](Class-Atlas---client-ms2-%28U%29-12#unk_14025a620) | - | - | source |
+| [Unk\_14025e7b0](Class-Atlas---client-ms2-%28U%29-12#unk_14025e7b0) | - | - | source |
+| [Unk\_14025e7c0](Class-Atlas---client-ms2-%28U%29-12#unk_14025e7c0) | - | CInputKeyHandler | source |
+| [Unk\_1403ed2d0](Class-Atlas---client-ms2-%28U%29-12#unk_1403ed2d0) | - | WorldService | source |
+| [Unk\_140694210](Class-Atlas---client-ms2-%28U%29-12#unk_140694210) | 0x10 (pin) | - | source |
+| [Unk\_14070f480](Class-Atlas---client-ms2-%28U%29-12#unk_14070f480) | - | - | source |
+| [Unk\_1407a5330](Class-Atlas---client-ms2-%28U%29-12#unk_1407a5330) | - | - | source |
+| [Unk\_1407a5820](Class-Atlas---client-ms2-%28U%29-12#unk_1407a5820) | - | - | source |
+| [Unk\_1407a7d20](Class-Atlas---client-ms2-%28U%29-12#unk_1407a7d20) | - | - | source |
+| [Unk\_1407a8050](Class-Atlas---client-ms2-%28U%29-12#unk_1407a8050) | - | - | source |
+| [Unk\_1407a8820](Class-Atlas---client-ms2-%28U%29-12#unk_1407a8820) | - | - | source |
+| [Unk\_1407a9690](Class-Atlas---client-ms2-%28U%29-12#unk_1407a9690) | - | - | source |
+| [Unk\_140a44830](Class-Atlas---client-ms2-%28U%29-12#unk_140a44830) | - | - | source |
+| [Unk\_140aae2b0Arg](Class-Atlas---client-ms2-%28U%29-12#unk_140aae2b0arg) | - | - | source |
+| [Unk\_140aae2b0Obj](Class-Atlas---client-ms2-%28U%29-12#unk_140aae2b0obj) | - | - | source |
+| [Unk\_140acd6e0](Class-Atlas---client-ms2-%28U%29-12#unk_140acd6e0) | 0x88 (pin) | ASButton | source |
+| [Unk\_140bfc2e0](Class-Atlas---client-ms2-%28U%29-12#unk_140bfc2e0) | - | ASDisplayObject | source |
+| [Unk\_140ce3510](Class-Atlas---client-ms2-%28U%29-12#unk_140ce3510) | - | GameEventAttendGiftCli | source |
+| [Unk\_140d86260](Class-Atlas---client-ms2-%28U%29-12#unk_140d86260) | - | - | source |
+| [Unk\_14102fe10](Class-Atlas---client-ms2-%28U%29-12#unk_14102fe10) | - | - | source |
+| [Unk\_14140ea40](Class-Atlas---client-ms2-%28U%29-12#unk_14140ea40) | - | - | source |
+| [Unk\_1414a5880](Class-Atlas---client-ms2-%28U%29-12#unk_1414a5880) | - | - | source |
+| [Unk\_1414b4620](Class-Atlas---client-ms2-%28U%29-12#unk_1414b4620) | - | - | source |
+| [Unk\_1414d4110](Class-Atlas---client-ms2-%28U%29-12#unk_1414d4110) | - | - | source |
+| [Unk\_14166ccb0](Class-Atlas---client-ms2-%28U%29-12#unk_14166ccb0) | - | StateMicroGameRps | source |
+| [Unk\_1419e04b0](Class-Atlas---client-ms2-%28U%29-12#unk_1419e04b0) | - | UILoadingProgress | source |
+| [Unk\_141bd0cc0](Class-Atlas---client-ms2-%28U%29-12#unk_141bd0cc0) | - | - | source |
+| [Unk\_AasConstInt](Class-Atlas---client-ms2-%28U%29-12#unk_aasconstint) | - | - | source |
+| [Unk\_AasConsts](Class-Atlas---client-ms2-%28U%29-12#unk_aasconsts) | - | - | source |
+| [Unk\_AasImagePtr](Class-Atlas---client-ms2-%28U%29-12#unk_aasimageptr) | 0x10 (pin) | - | source |
+| [Unk\_AcAnimSvc](Class-Atlas---client-ms2-%28U%29-12#unk_acanimsvc) | - | Unk_AnimSvc | source |
+| [Unk\_AcCount](Class-Atlas---client-ms2-%28U%29-12#unk_account) | - | - | source |
+| [Unk\_AcEffectReq](Class-Atlas---client-ms2-%28U%29-12#unk_aceffectreq) | - | - | source |
+| [Unk\_AcHero](Class-Atlas---client-ms2-%28U%29-12#unk_achero) | - | ASUIComponent | source |
+| [Unk\_AchieveTab](Class-Atlas---client-ms2-%28U%29-12#unk_achievetab) | 0xc (pin) | - | source |
+| [Unk\_AclDuelBar](Class-Atlas---client-ms2-%28U%29-12#unk_aclduelbar) | - | UINpcDuelHPBarDialog | source |
+| [Unk\_AclMainInfo](Class-Atlas---client-ms2-%28U%29-12#unk_aclmaininfo) | - | UIMainPlayerInfo | source |
+| [Unk\_AclSkillTable](Class-Atlas---client-ms2-%28U%29-12#unk_aclskilltable) | - | SkillDataTable | source |
+| [Unk\_AclUpperBar](Class-Atlas---client-ms2-%28U%29-12#unk_aclupperbar) | - | UIUpperHpBar | source |
+| [Unk\_AcObjView](Class-Atlas---client-ms2-%28U%29-12#unk_acobjview) | - | ASObj | source |
+| [Unk\_AcPlatform](Class-Atlas---client-ms2-%28U%29-12#unk_acplatform) | - | - | source |
+| [Unk\_AcQuestMgr](Class-Atlas---client-ms2-%28U%29-12#unk_acquestmgr) | - | - | source |
+| [Unk\_AcRow](Class-Atlas---client-ms2-%28U%29-12#unk_acrow) | - | ASObj | source |
+| [Unk\_AcStanceInfo](Class-Atlas---client-ms2-%28U%29-12#unk_acstanceinfo) | - | Unk_StanceInfo | source |
+| [Unk\_ActionFiles](Class-Atlas---client-ms2-%28U%29-12#unk_actionfiles) | - | CFileSystem | source |
+| [Unk\_ActionKeyManager](Class-Atlas---client-ms2-%28U%29-12#unk_actionkeymanager) | 0xa0 (pin) | - | source |
+| [Unk\_ActorAccess](Class-Atlas---client-ms2-%28U%29-12#unk_actoraccess) | - | MS2ActorManager | source |
+| [Unk\_ActorManagerVt](Class-Atlas---client-ms2-%28U%29-12#unk_actormanagervt) | - | - | source |
+| [Unk\_ActorSlots](Class-Atlas---client-ms2-%28U%29-12#unk_actorslots) | - | - | source |
+| [Unk\_AdditionalEffect](Class-Atlas---client-ms2-%28U%29-12#unk_additionaleffect) | - | CPtred | source |
+| [Unk\_AddressPtr](Class-Atlas---client-ms2-%28U%29-12#unk_addressptr) | 0x10 (pin) | - | source |
+| [Unk\_ADLMemoryInfo](Class-Atlas---client-ms2-%28U%29-12#unk_adlmemoryinfo) | - | - | source |
+| [Unk\_ADLPMActivity](Class-Atlas---client-ms2-%28U%29-12#unk_adlpmactivity) | - | - | source |
+| [Unk\_AdvCfgExp](Class-Atlas---client-ms2-%28U%29-12#unk_advcfgexp) | - | - | source |
+| [Unk\_AE6540](Class-Atlas---client-ms2-%28U%29-12#unk_ae6540) | - | - | source |
+| [Unk\_AeFeatureState](Class-Atlas---client-ms2-%28U%29-12#unk_aefeaturestate) | - | - | source |
+| [Unk\_AeFieldInfo](Class-Atlas---client-ms2-%28U%29-12#unk_aefieldinfo) | - | CPtred | source |
+| [Unk\_AeFogState](Class-Atlas---client-ms2-%28U%29-12#unk_aefogstate) | - | - | source |
+| [Unk\_AeGameOption](Class-Atlas---client-ms2-%28U%29-12#unk_aegameoption) | - | - | source |
+| [Unk\_AeGraphicOption](Class-Atlas---client-ms2-%28U%29-12#unk_aegraphicoption) | - | - | source |
+| [Unk\_AeServiceCell](Class-Atlas---client-ms2-%28U%29-12#unk_aeservicecell) | - | - | source |
+| [Unk\_AfterImageActor](Class-Atlas---client-ms2-%28U%29-12#unk_afterimageactor) | - | - | source |
+| [Unk\_AfterImageRef](Class-Atlas---client-ms2-%28U%29-12#unk_afterimageref) | - | - | source |
+| [Unk\_AfterImageTarget](Class-Atlas---client-ms2-%28U%29-12#unk_afterimagetarget) | - | - | source |
+| [Unk\_AkoFittingDoll](Class-Atlas---client-ms2-%28U%29-12#unk_akofittingdoll) | - | FittingDollPC | source |
+| [Unk\_AkoGuide](Class-Atlas---client-ms2-%28U%29-12#unk_akoguide) | - | CGuideManager | source |
+| [Unk\_AkoLiftTarget](Class-Atlas---client-ms2-%28U%29-12#unk_akolifttarget) | - | CPtred | source |
+| [Unk\_AkoMyPC](Class-Atlas---client-ms2-%28U%29-12#unk_akomypc) | - | MyPC | source |
+| [Unk\_AkoPlayerView](Class-Atlas---client-ms2-%28U%29-12#unk_akoplayerview) | - | MyPC | source |
+| [Unk\_AkoReqItemList](Class-Atlas---client-ms2-%28U%29-12#unk_akoreqitemlist) | - | - | source |
+| [Unk\_AkoTarget](Class-Atlas---client-ms2-%28U%29-12#unk_akotarget) | 0x10 (pin) | - | source |
+| [Unk\_AkoWorldView](Class-Atlas---client-ms2-%28U%29-12#unk_akoworldview) | - | WorldService | source |
+| [Unk\_ALAbility](Class-Atlas---client-ms2-%28U%29-12#unk_alability) | - | - | source |
+| [Unk\_ALAbilityMgr](Class-Atlas---client-ms2-%28U%29-12#unk_alabilitymgr) | - | AdditionalCliList | source |
+| [Unk\_ALClaimLevel](Class-Atlas---client-ms2-%28U%29-12#unk_alclaimlevel) | - | - | source |
+| [Unk\_ALClaimMission](Class-Atlas---client-ms2-%28U%29-12#unk_alclaimmission) | - | - | source |
+| [Unk\_ALConfig](Class-Atlas---client-ms2-%28U%29-12#unk_alconfig) | - | - | source |
+| [Unk\_ALConstU16](Class-Atlas---client-ms2-%28U%29-12#unk_alconstu16) | - | - | source |
+| [Unk\_ALConstU32](Class-Atlas---client-ms2-%28U%29-12#unk_alconstu32) | - | - | source |
+| [Unk\_ALIdentity](Class-Atlas---client-ms2-%28U%29-12#unk_alidentity) | - | - | source |
+| [Unk\_ALMission](Class-Atlas---client-ms2-%28U%29-12#unk_almission) | - | - | source |
+| [Unk\_ALMissionState](Class-Atlas---client-ms2-%28U%29-12#unk_almissionstate) | - | - | source |
+| [Unk\_AlphaKey](Class-Atlas---client-ms2-%28U%29-12#unk_alphakey) | 0x8 (pin) | - | source |
+| [Unk\_AlphaService](Class-Atlas---client-ms2-%28U%29-12#unk_alphaservice) | - | efd::ISystemService | source |
+| [Unk\_ALPlayer](Class-Atlas---client-ms2-%28U%29-12#unk_alplayer) | - | - | source |
+| [Unk\_AmFileSystem](Class-Atlas---client-ms2-%28U%29-12#unk_amfilesystem) | - | CFileSystem | source |
+| [Unk\_AmSkillRow](Class-Atlas---client-ms2-%28U%29-12#unk_amskillrow) | - | - | source |
+| [Unk\_AnimActor](Class-Atlas---client-ms2-%28U%29-12#unk_animactor) | - | GameObject | source |
+| [Unk\_AnimSvc](Class-Atlas---client-ms2-%28U%29-12#unk_animsvc) | - | egmAnimation::AnimationService | source |
+| [Unk\_AnimTable](Class-Atlas---client-ms2-%28U%29-12#unk_animtable) | 0x50 (pin) | - | source |
+| [Unk\_AntiHackRecord](Class-Atlas---client-ms2-%28U%29-12#unk_antihackrecord) | - | - | source |
+| [Unk\_AptPlayer](Class-Atlas---client-ms2-%28U%29-12#unk_aptplayer) | - | MyPC | source |
+| [Unk\_AptScript](Class-Atlas---client-ms2-%28U%29-12#unk_aptscript) | - | AScript | source |
+| [Unk\_ArcConfigRoot](Class-Atlas---client-ms2-%28U%29-12#unk_arcconfigroot) | - | - | source |
+| [Unk\_ArcFlight](Class-Atlas---client-ms2-%28U%29-12#unk_arcflight) | 0x38 (pin) | - | source |
+| [Unk\_ArcRankDataView](Class-Atlas---client-ms2-%28U%29-13#unk_arcrankdataview) | - | - | source |
+| [Unk\_ArcSolution](Class-Atlas---client-ms2-%28U%29-13#unk_arcsolution) | - | - | source |
+| [Unk\_ArgVec](Class-Atlas---client-ms2-%28U%29-13#unk_argvec) | - | - | source |
+| [Unk\_Arr16](Class-Atlas---client-ms2-%28U%29-13#unk_arr16) | - | - | source |
+| [Unk\_ASChildFinder](Class-Atlas---client-ms2-%28U%29-13#unk_aschildfinder) | - | ASDisplayObjectContainer | source |
+| [Unk\_ASComponentSlots](Class-Atlas---client-ms2-%28U%29-13#unk_ascomponentslots) | - | ASUIComponent | source |
+| [Unk\_ASDialogSlots](Class-Atlas---client-ms2-%28U%29-13#unk_asdialogslots) | - | - | source |
+| [Unk\_AssetEvent](Class-Atlas---client-ms2-%28U%29-13#unk_assetevent) | 0x50 (pin) | - | source |
+| [Unk\_AtConst](Class-Atlas---client-ms2-%28U%29-13#unk_atconst) | - | - | source |
+| [Unk\_AtConstants](Class-Atlas---client-ms2-%28U%29-13#unk_atconstants) | - | - | source |
+| [Unk\_AtlasResult](Class-Atlas---client-ms2-%28U%29-13#unk_atlasresult) | 0x18 (pin) | - | source |
+| [Unk\_AttachDummy](Class-Atlas---client-ms2-%28U%29-13#unk_attachdummy) | 0x188 (pin) | - | source |
+| [Unk\_AttendAvatarMgr](Class-Atlas---client-ms2-%28U%29-13#unk_attendavatarmgr) | - | WorldService | source |
+| [Unk\_AttendCursor](Class-Atlas---client-ms2-%28U%29-13#unk_attendcursor) | - | ItemPreviewMgr | source |
+| [Unk\_AttendTable](Class-Atlas---client-ms2-%28U%29-13#unk_attendtable) | - | - | source |
+| [Unk\_AttendUIMgr](Class-Atlas---client-ms2-%28U%29-13#unk_attenduimgr) | - | - | source |
+| [Unk\_AttendValue](Class-Atlas---client-ms2-%28U%29-13#unk_attendvalue) | - | - | source |
+| [Unk\_AuCfgValue](Class-Atlas---client-ms2-%28U%29-13#unk_aucfgvalue) | 0x58 (comment) | - | source |
+| [Unk\_AuConfig](Class-Atlas---client-ms2-%28U%29-13#unk_auconfig) | 0x4608 (pin) | - | source |
+| [Unk\_AudioCam](Class-Atlas---client-ms2-%28U%29-13#unk_audiocam) | - | - | source |
+| [Unk\_AuEntity](Class-Atlas---client-ms2-%28U%29-13#unk_auentity) | - | UIDialog | source |
+| [Unk\_AuPlayer](Class-Atlas---client-ms2-%28U%29-13#unk_auplayer) | - | - | source |
+| [Unk\_AvAnimRec](Class-Atlas---client-ms2-%28U%29-13#unk_avanimrec) | - | - | source |
+| [Unk\_AvAnimTarget](Class-Atlas---client-ms2-%28U%29-13#unk_avanimtarget) | - | - | source |
+| [Unk\_AvBox](Class-Atlas---client-ms2-%28U%29-13#unk_avbox) | 0x10 (comment) | - | source |
+| [Unk\_AvEffectRequest](Class-Atlas---client-ms2-%28U%29-13#unk_aveffectrequest) | 0x70 (pin) | - | source |
+| [Unk\_AvGlobals](Class-Atlas---client-ms2-%28U%29-13#unk_avglobals) | - | - | source |
+| [Unk\_AvPackageMapView](Class-Atlas---client-ms2-%28U%29-13#unk_avpackagemapview) | - | std::map<Unk_AvPackageKey,<br>MS2Ptr<CAvatarPackageEquip><br>> | source |
+| [Unk\_AvPtrArray](Class-Atlas---client-ms2-%28U%29-13#unk_avptrarray) | - | - | source |
+| [Unk\_AvSeqCtl](Class-Atlas---client-ms2-%28U%29-13#unk_avseqctl) | - | - | source |
+| [Unk\_AvTextCfg](Class-Atlas---client-ms2-%28U%29-13#unk_avtextcfg) | 0x60 (pin) | - | source |
+| [Unk\_AvWorld](Class-Atlas---client-ms2-%28U%29-13#unk_avworld) | - | WorldService | source |
+| [Unk\_BannerActor](Class-Atlas---client-ms2-%28U%29-13#unk_banneractor) | - | PCBase | source |
+| [Unk\_BannerASObj](Class-Atlas---client-ms2-%28U%29-13#unk_bannerasobj) | - | ASObj | source |
+| [Unk\_BannerCfgFloat](Class-Atlas---client-ms2-%28U%29-13#unk_bannercfgfloat) | - | - | source |
+| [Unk\_BannerClip](Class-Atlas---client-ms2-%28U%29-13#unk_bannerclip) | - | ASGameEntity | source |
+| [Unk\_BannerDay](Class-Atlas---client-ms2-%28U%29-13#unk_bannerday) | - | - | source |
+| [Unk\_BattleActor](Class-Atlas---client-ms2-%28U%29-13#unk_battleactor) | - | - | source |
+| [Unk\_BattleDamage](Class-Atlas---client-ms2-%28U%29-13#unk_battledamage) | - | - | source |
+| [Unk\_BattlePtr](Class-Atlas---client-ms2-%28U%29-13#unk_battleptr) | - | - | source |
+| [Unk\_BattleState](Class-Atlas---client-ms2-%28U%29-13#unk_battlestate) | 0x14 (pin) | - | source |
+| [Unk\_BcGoPlace](Class-Atlas---client-ms2-%28U%29-13#unk_bcgoplace) | - | - | source |
+| [Unk\_BcRotSetter](Class-Atlas---client-ms2-%28U%29-13#unk_bcrotsetter) | - | - | source |
+| [Unk\_BdActor](Class-Atlas---client-ms2-%28U%29-13#unk_bdactor) | - | - | source |
+| [Unk\_BdProxyRef](Class-Atlas---client-ms2-%28U%29-13#unk_bdproxyref) | 0x10 (pin) | - | source |
+| [Unk\_BdScript](Class-Atlas---client-ms2-%28U%29-13#unk_bdscript) | - | AScript | source |
+| [Unk\_BdStream](Class-Atlas---client-ms2-%28U%29-13#unk_bdstream) | - | - | source |
+| [Unk\_BdWorld](Class-Atlas---client-ms2-%28U%29-13#unk_bdworld) | - | WorldService | source |
+| [Unk\_Be790B](Class-Atlas---client-ms2-%28U%29-13#unk_be790b) | - | std::map<int,<br>std::map<int, long> > | source |
+| [Unk\_BeamTarget](Class-Atlas---client-ms2-%28U%29-13#unk_beamtarget) | - | - | source |
+| [Unk\_BgComPtr](Class-Atlas---client-ms2-%28U%29-13#unk_bgcomptr) | - | - | source |
+| [Unk\_BgOverlay](Class-Atlas---client-ms2-%28U%29-13#unk_bgoverlay) | - | - | source |
+| [Unk\_BgOwner](Class-Atlas---client-ms2-%28U%29-13#unk_bgowner) | - | - | source |
+| [Unk\_BgServiceCell](Class-Atlas---client-ms2-%28U%29-13#unk_bgservicecell) | - | - | source |
+| [Unk\_BgTarget](Class-Atlas---client-ms2-%28U%29-13#unk_bgtarget) | - | - | source |
+| [Unk\_BGTNodeIt](Class-Atlas---client-ms2-%28U%29-13#unk_bgtnodeit) | - | - | source |
+| [Unk\_BGTRegion](Class-Atlas---client-ms2-%28U%29-13#unk_bgtregion) | 0x20 (pin) | - | source |
+| [Unk\_BillOwner](Class-Atlas---client-ms2-%28U%29-13#unk_billowner) | 0x20 (pin) | - | source |
+| [Unk\_BingoClip](Class-Atlas---client-ms2-%28U%29-13#unk_bingoclip) | - | ASMovieClip | source |
+| [Unk\_BingoPanel](Class-Atlas---client-ms2-%28U%29-13#unk_bingopanel) | 0x60 (pin) | - | source |
+| [Unk\_BingoSlot](Class-Atlas---client-ms2-%28U%29-13#unk_bingoslot) | - | ASItemSlot | source |
+| [Unk\_BingoSlots](Class-Atlas---client-ms2-%28U%29-13#unk_bingoslots) | 0x10 (pin) | - | source |
+| [Unk\_BingoStep](Class-Atlas---client-ms2-%28U%29-13#unk_bingostep) | 0x20 (pin) | - | source |
+| [Unk\_BingoText](Class-Atlas---client-ms2-%28U%29-13#unk_bingotext) | - | ASTextField | source |
+| [Unk\_BirthdayActor](Class-Atlas---client-ms2-%28U%29-13#unk_birthdayactor) | - | PC | source |
+| [Unk\_BitRef](Class-Atlas---client-ms2-%28U%29-13#unk_bitref) | - | - | source |
+| [Unk\_BlendState](Class-Atlas---client-ms2-%28U%29-13#unk_blendstate) | - | - | source |
+| [Unk\_BlGlobals](Class-Atlas---client-ms2-%28U%29-13#unk_blglobals) | - | - | source |
+| [Unk\_BlindTargetNotify](Class-Atlas---client-ms2-%28U%29-13#unk_blindtargetnotify) | - | NotifyBlindTarget | source |
+| [Unk\_BlockStream](Class-Atlas---client-ms2-%28U%29-13#unk_blockstream) | - | - | source |
+| [Unk\_BmConstants](Class-Atlas---client-ms2-%28U%29-13#unk_bmconstants) | - | - | source |
+| [Unk\_BmNiPoint3](Class-Atlas---client-ms2-%28U%29-13#unk_bmnipoint3) | - | Vector3 | source |
+| [Unk\_BoAnimService](Class-Atlas---client-ms2-%28U%29-13#unk_boanimservice) | - | Unk_AnimSvc | source |
+| [Unk\_BoBoxSlots](Class-Atlas---client-ms2-%28U%29-13#unk_boboxslots) | - | - | source |
+| [Unk\_BossObject](Class-Atlas---client-ms2-%28U%29-13#unk_bossobject) | - | - | source |
+| [Unk\_BpAScript](Class-Atlas---client-ms2-%28U%29-13#unk_bpascript) | - | AScript | source |
+| [Unk\_BpIdentity](Class-Atlas---client-ms2-%28U%29-13#unk_bpidentity) | - | - | source |
+| [Unk\_BpImage](Class-Atlas---client-ms2-%28U%29-13#unk_bpimage) | - | CUploadFile | source |
+| [Unk\_BpImageDialog](Class-Atlas---client-ms2-%28U%29-13#unk_bpimagedialog) | - | UIDialog | source |
+| [Unk\_BpImageResult](Class-Atlas---client-ms2-%28U%29-13#unk_bpimageresult) | - | - | source |
+| [Unk\_BpPtr](Class-Atlas---client-ms2-%28U%29-13#unk_bpptr) | - | - | source |
+| [Unk\_BpSavedQuery](Class-Atlas---client-ms2-%28U%29-13#unk_bpsavedquery) | 0x10 (pin) | - | source |
+| [Unk\_BpSettings](Class-Atlas---client-ms2-%28U%29-13#unk_bpsettings) | - | - | source |
+| [Unk\_BpUploadManager](Class-Atlas---client-ms2-%28U%29-13#unk_bpuploadmanager) | - | CUgcManager | source |
+| [Unk\_BpViewerBase](Class-Atlas---client-ms2-%28U%29-13#unk_bpviewerbase) | - | - | source |
+| [Unk\_BrAction](Class-Atlas---client-ms2-%28U%29-13#unk_braction) | - | CPtred | source |
+| [Unk\_BreakSelected](Class-Atlas---client-ms2-%28U%29-13#unk_breakselected) | - | CPetManager | source |
+| [Unk\_BridgeEvent](Class-Atlas---client-ms2-%28U%29-13#unk_bridgeevent) | 0x30 (pin) | - | source |
+| [Unk\_BrmAS](Class-Atlas---client-ms2-%28U%29-13#unk_brmas) | - | AScript | source |
+| [Unk\_BrushHandle](Class-Atlas---client-ms2-%28U%29-13#unk_brushhandle) | - | - | source |
+| [Unk\_BrushKeyTraits](Class-Atlas---client-ms2-%28U%29-13#unk_brushkeytraits) | - | ATL::CElementTraits<int> | source |
+| [Unk\_BrushParent](Class-Atlas---client-ms2-%28U%29-13#unk_brushparent) | - | - | source |
+| [Unk\_BSCamera](Class-Atlas---client-ms2-%28U%29-13#unk_bscamera) | - | CPtred | source |
+| [Unk\_BSCheckBox](Class-Atlas---client-ms2-%28U%29-13#unk_bscheckbox) | - | ASDisplayObject | source |
+| [Unk\_BSColorList](Class-Atlas---client-ms2-%28U%29-13#unk_bscolorlist) | - | CPtred | source |
+| [Unk\_BSColorRow](Class-Atlas---client-ms2-%28U%29-13#unk_bscolorrow) | - | CPtred | source |
+| [Unk\_BSConstants](Class-Atlas---client-ms2-%28U%29-13#unk_bsconstants) | - | - | source |
+| [Unk\_BSConstI64](Class-Atlas---client-ms2-%28U%29-13#unk_bsconsti64) | - | - | source |
+| [Unk\_BSConstInt](Class-Atlas---client-ms2-%28U%29-13#unk_bsconstint) | - | - | source |
+| [Unk\_BSConstUInt](Class-Atlas---client-ms2-%28U%29-13#unk_bsconstuint) | - | - | source |
+| [Unk\_BSDevField](Class-Atlas---client-ms2-%28U%29-13#unk_bsdevfield) | - | - | source |
+| [Unk\_BSEffectPaths](Class-Atlas---client-ms2-%28U%29-13#unk_bseffectpaths) | - | - | source |
+| [Unk\_BSEffectRequest](Class-Atlas---client-ms2-%28U%29-13#unk_bseffectrequest) | 0x78 (pin) | - | source |
+| [Unk\_BSEquipSet](Class-Atlas---client-ms2-%28U%29-13#unk_bsequipset) | - | CEquipment | source |
+| [Unk\_BSFee](Class-Atlas---client-ms2-%28U%29-13#unk_bsfee) | 0x38 (pin) | CPtred | source |
+| [Unk\_BSField](Class-Atlas---client-ms2-%28U%29-13#unk_bsfield) | - | - | source |
+| [Unk\_BSItemData](Class-Atlas---client-ms2-%28U%29-13#unk_bsitemdata) | - | CItemData | source |
+| [Unk\_BSPlatform](Class-Atlas---client-ms2-%28U%29-13#unk_bsplatform) | - | - | source |
+| [Unk\_BSPlayer](Class-Atlas---client-ms2-%28U%29-13#unk_bsplayer) | - | PCBase | source |
+| [Unk\_BSPlayerCap](Class-Atlas---client-ms2-%28U%29-13#unk_bsplayercap) | - | PCGemEquip | source |
+| [Unk\_BSPriceRow](Class-Atlas---client-ms2-%28U%29-13#unk_bspricerow) | 0x68 (pin) | CPtred | source |
+| [Unk\_BSRootScript](Class-Atlas---client-ms2-%28U%29-13#unk_bsrootscript) | - | AScript | source |
+| [Unk\_BSStyleEntity](Class-Atlas---client-ms2-%28U%29-13#unk_bsstyleentity) | - | ASGameEntity | source |
+| [Unk\_BuddyGuard](Class-Atlas---client-ms2-%28U%29-13#unk_buddyguard) | - | - | source |
+| [Unk\_BuddyHandle](Class-Atlas---client-ms2-%28U%29-13#unk_buddyhandle) | 0x8 (pin) | - | source |
+| [Unk\_BuddyHandleBase](Class-Atlas---client-ms2-%28U%29-13#unk_buddyhandlebase) | - | - | source |
+| [Unk\_BuddyInput](Class-Atlas---client-ms2-%28U%29-13#unk_buddyinput) | - | - | source |
+| [Unk\_BuddyNotifications](Class-Atlas---client-ms2-%28U%29-13#unk_buddynotifications) | - | - | source |
+| [Unk\_BuddyOptions](Class-Atlas---client-ms2-%28U%29-13#unk_buddyoptions) | - | - | source |
+| [Unk\_BuddyPtr](Class-Atlas---client-ms2-%28U%29-13#unk_buddyptr) | - | - | source |
+| [Unk\_BuddyRequest](Class-Atlas---client-ms2-%28U%29-13#unk_buddyrequest) | - | - | source |
+| [Unk\_BuddyResponse](Class-Atlas---client-ms2-%28U%29-13#unk_buddyresponse) | - | - | source |
+| [Unk\_BuddySettings](Class-Atlas---client-ms2-%28U%29-13#unk_buddysettings) | - | - | source |
+| [Unk\_BuddyStream](Class-Atlas---client-ms2-%28U%29-13#unk_buddystream) | - | - | source |
+| [Unk\_BuildBtnEntity](Class-Atlas---client-ms2-%28U%29-13#unk_buildbtnentity) | - | ASGameEntity | source |
+| [Unk\_BuildKeyTable](Class-Atlas---client-ms2-%28U%29-13#unk_buildkeytable) | - | CKeyTable | source |
+| [Unk\_C2Config](Class-Atlas---client-ms2-%28U%29-13#unk_c2config) | - | - | source |
+| [Unk\_C2ConstB](Class-Atlas---client-ms2-%28U%29-13#unk_c2constb) | 0x58 (comment) | - | source |
+| [Unk\_C2Consts](Class-Atlas---client-ms2-%28U%29-13#unk_c2consts) | - | - | source |
+| [Unk\_C2GuideSlots](Class-Atlas---client-ms2-%28U%29-13#unk_c2guideslots) | - | - | source |
+| [Unk\_C2Lift](Class-Atlas---client-ms2-%28U%29-13#unk_c2lift) | - | - | source |
+| [Unk\_C2NodeOwner](Class-Atlas---client-ms2-%28U%29-13#unk_c2nodeowner) | - | - | source |
+| [Unk\_C2Reason](Class-Atlas---client-ms2-%28U%29-13#unk_c2reason) | 0x18 (comment) | - | source |
+| [Unk\_C2UiMgr](Class-Atlas---client-ms2-%28U%29-13#unk_c2uimgr) | - | - | source |
+| [Unk\_C2World](Class-Atlas---client-ms2-%28U%29-13#unk_c2world) | - | WorldService | source |
+| [Unk\_CachePtrView](Class-Atlas---client-ms2-%28U%29-13#unk_cacheptrview) | - | - | source |
+| [Unk\_CaConfig](Class-Atlas---client-ms2-%28U%29-13#unk_caconfig) | - | - | source |
+| [Unk\_CadCheck](Class-Atlas---client-ms2-%28U%29-13#unk_cadcheck) | - | ASMovieClip | source |
+| [Unk\_CadDay](Class-Atlas---client-ms2-%28U%29-13#unk_cadday) | - | CPtred | source |
+| [Unk\_CadGiftClip](Class-Atlas---client-ms2-%28U%29-13#unk_cadgiftclip) | 0x88 (comment) | ASUIComponent | source |
+| [Unk\_CadNode](Class-Atlas---client-ms2-%28U%29-13#unk_cadnode) | 0x80 (comment) | ASDisplayObjectContainer | source |
+| [Unk\_CadReader](Class-Atlas---client-ms2-%28U%29-13#unk_cadreader) | - | - | source |
+| [Unk\_CadScript](Class-Atlas---client-ms2-%28U%29-13#unk_cadscript) | - | AScript | source |
+| [Unk\_CaIntSlot](Class-Atlas---client-ms2-%28U%29-13#unk_caintslot) | - | - | source |
+| [Unk\_CameraActor](Class-Atlas---client-ms2-%28U%29-13#unk_cameraactor) | - | PCBase | source |
+| [Unk\_CameraConsts](Class-Atlas---client-ms2-%28U%29-13#unk_cameraconsts) | - | - | source |
+| [Unk\_CameraConstValue](Class-Atlas---client-ms2-%28U%29-13#unk_cameraconstvalue) | 0x58 (comment) | - | source |
+| [Unk\_CameraEffectState](Class-Atlas---client-ms2-%28U%29-13#unk_cameraeffectstate) | 0x68 (pin) | - | source |
+| [Unk\_CameraFlyBy](Class-Atlas---client-ms2-%28U%29-13#unk_cameraflyby) | 0x80 (pin) | - | source |
+| [Unk\_CameraHousing](Class-Atlas---client-ms2-%28U%29-13#unk_camerahousing) | - | CubeMapInformationService | source |
+| [Unk\_CameraListEntry](Class-Atlas---client-ms2-%28U%29-13#unk_cameralistentry) | - | - | source |
+| [Unk\_CameraListEntryPtr](Class-Atlas---client-ms2-%28U%29-13#unk_cameralistentryptr) | - | - | source |
+| [Unk\_CameraManagerData](Class-Atlas---client-ms2-%28U%29-13#unk_cameramanagerdata) | - | - | source |
+| [Unk\_CameraManagerView](Class-Atlas---client-ms2-%28U%29-13#unk_cameramanagerview) | - | - | source |
+| [Unk\_CameraOption](Class-Atlas---client-ms2-%28U%29-13#unk_cameraoption) | - | - | source |
+| [Unk\_CameraOwner](Class-Atlas---client-ms2-%28U%29-13#unk_cameraowner) | - | - | source |
+| [Unk\_CameraPathRow](Class-Atlas---client-ms2-%28U%29-13#unk_camerapathrow) | 0x10 (pin) | - | source |
+| [Unk\_CameraPose](Class-Atlas---client-ms2-%28U%29-13#unk_camerapose) | 0x18 (pin) | - | source |
+| [Unk\_CameraPreset](Class-Atlas---client-ms2-%28U%29-13#unk_camerapreset) | - | - | source |
+| [Unk\_CameraPropertyBag](Class-Atlas---client-ms2-%28U%29-13#unk_camerapropertybag) | - | - | source |
+| [Unk\_CameraSetting](Class-Atlas---client-ms2-%28U%29-13#unk_camerasetting) | 0x28 (pin) | - | source |
+| [Unk\_CameraSetup](Class-Atlas---client-ms2-%28U%29-13#unk_camerasetup) | 0x70 (pin) | - | source |
+| [Unk\_CameraState](Class-Atlas---client-ms2-%28U%29-13#unk_camerastate) | 0x10 (pin) | - | source |
+| [Unk\_CameraTargetEntity](Class-Atlas---client-ms2-%28U%29-14#unk_cameratargetentity) | - | - | source |
+| [Unk\_CamMoveBits](Class-Atlas---client-ms2-%28U%29-14#unk_cammovebits) | 0x1 (pin) | - | source |
+| [Unk\_CamNiPoint3](Class-Atlas---client-ms2-%28U%29-14#unk_camnipoint3) | - | - | source |
+| [Unk\_CamPoint3](Class-Atlas---client-ms2-%28U%29-14#unk_campoint3) | - | - | source |
+| [Unk\_CapCamera](Class-Atlas---client-ms2-%28U%29-14#unk_capcamera) | - | CameraMgr | source |
+| [Unk\_CapCursor](Class-Atlas---client-ms2-%28U%29-14#unk_capcursor) | - | CWindowService | source |
+| [Unk\_CapItem](Class-Atlas---client-ms2-%28U%29-14#unk_capitem) | - | CItemData | source |
+| [Unk\_CapListener](Class-Atlas---client-ms2-%28U%29-14#unk_caplistener) | - | Unk_ItemCustomizeListener | source |
+| [Unk\_CapMatrix](Class-Atlas---client-ms2-%28U%29-14#unk_capmatrix) | - | Unk_EfdMatrix3 | source |
+| [Unk\_CapModelData](Class-Atlas---client-ms2-%28U%29-14#unk_capmodeldata) | 0x8c (pin) | - | source |
+| [Unk\_CapPartInfo](Class-Atlas---client-ms2-%28U%29-14#unk_cappartinfo) | 0x88 (pin) | - | source |
+| [Unk\_CapPlayer](Class-Atlas---client-ms2-%28U%29-14#unk_capplayer) | - | - | source |
+| [Unk\_CaQuestHolder](Class-Atlas---client-ms2-%28U%29-14#unk_caquestholder) | - | - | source |
+| [Unk\_CaQuestRow](Class-Atlas---client-ms2-%28U%29-14#unk_caquestrow) | - | - | source |
+| [Unk\_CashBannerRecord](Class-Atlas---client-ms2-%28U%29-14#unk_cashbannerrecord) | - | CPtred | source |
+| [Unk\_CashButton](Class-Atlas---client-ms2-%28U%29-14#unk_cashbutton) | - | ASMovieClip | source |
+| [Unk\_CashChildFinder](Class-Atlas---client-ms2-%28U%29-14#unk_cashchildfinder) | - | ASDisplayObjectContainer | source |
+| [Unk\_CashConstInt](Class-Atlas---client-ms2-%28U%29-14#unk_cashconstint) | - | - | source |
+| [Unk\_CashConsts](Class-Atlas---client-ms2-%28U%29-14#unk_cashconsts) | - | - | source |
+| [Unk\_CashFnArgs](Class-Atlas---client-ms2-%28U%29-14#unk_cashfnargs) | - | Unk_CommandArgs | source |
+| [Unk\_CashLimitRowA](Class-Atlas---client-ms2-%28U%29-14#unk_cashlimitrowa) | - | CPtred | source |
+| [Unk\_CashLimitRowB](Class-Atlas---client-ms2-%28U%29-14#unk_cashlimitrowb) | - | CPtred | source |
+| [Unk\_CashMsgBox](Class-Atlas---client-ms2-%28U%29-14#unk_cashmsgbox) | - | CMsgBoxData | source |
+| [Unk\_CashWorld](Class-Atlas---client-ms2-%28U%29-14#unk_cashworld) | - | WorldService | source |
+| [Unk\_CastInfo](Class-Atlas---client-ms2-%28U%29-14#unk_castinfo) | 0x38 (pin) | - | source |
+| [Unk\_CastingListener](Class-Atlas---client-ms2-%28U%29-14#unk_castinglistener) | - | - | source |
+| [Unk\_CastingParam](Class-Atlas---client-ms2-%28U%29-14#unk_castingparam) | 0x38 (pin) | - | source |
+| [Unk\_CbActorMgr](Class-Atlas---client-ms2-%28U%29-14#unk_cbactormgr) | - | NiActorManager | source |
+| [Unk\_CbCfg](Class-Atlas---client-ms2-%28U%29-14#unk_cbcfg) | - | - | source |
+| [Unk\_CbCfg2](Class-Atlas---client-ms2-%28U%29-14#unk_cbcfg2) | - | - | source |
+| [Unk\_CbCfgFloat](Class-Atlas---client-ms2-%28U%29-14#unk_cbcfgfloat) | - | - | source |
+| [Unk\_CbCfgInt](Class-Atlas---client-ms2-%28U%29-14#unk_cbcfgint) | - | - | source |
+| [Unk\_CbCtl](Class-Atlas---client-ms2-%28U%29-14#unk_cbctl) | - | - | source |
+| [Unk\_CbEntity](Class-Atlas---client-ms2-%28U%29-14#unk_cbentity) | - | ASGameEntity | source |
+| [Unk\_CbFlags](Class-Atlas---client-ms2-%28U%29-14#unk_cbflags) | - | - | source |
+| [Unk\_CbIcons](Class-Atlas---client-ms2-%28U%29-14#unk_cbicons) | - | CommonResource | source |
+| [Unk\_CbUIMgr](Class-Atlas---client-ms2-%28U%29-14#unk_cbuimgr) | - | CUIService | source |
+| [Unk\_CcActorPos](Class-Atlas---client-ms2-%28U%29-14#unk_ccactorpos) | - | - | source |
+| [Unk\_CcByteReader](Class-Atlas---client-ms2-%28U%29-14#unk_ccbytereader) | - | - | source |
+| [Unk\_CcConstValue](Class-Atlas---client-ms2-%28U%29-14#unk_ccconstvalue) | - | Unk_SSGConstValue | source |
+| [Unk\_CcPlayer](Class-Atlas---client-ms2-%28U%29-14#unk_ccplayer) | - | PC | source |
+| [Unk\_CcProxy](Class-Atlas---client-ms2-%28U%29-14#unk_ccproxy) | - | - | source |
+| [Unk\_CcRecordStream](Class-Atlas---client-ms2-%28U%29-14#unk_ccrecordstream) | - | - | source |
+| [Unk\_CcRot](Class-Atlas---client-ms2-%28U%29-14#unk_ccrot) | - | - | source |
+| [Unk\_CcScript](Class-Atlas---client-ms2-%28U%29-14#unk_ccscript) | - | AScript | source |
+| [Unk\_CcSPDE](Class-Atlas---client-ms2-%28U%29-14#unk_ccspde) | - | - | source |
+| [Unk\_CcStateMgr](Class-Atlas---client-ms2-%28U%29-14#unk_ccstatemgr) | - | - | source |
+| [Unk\_CcStrings](Class-Atlas---client-ms2-%28U%29-14#unk_ccstrings) | - | - | source |
+| [Unk\_CcSvcCell](Class-Atlas---client-ms2-%28U%29-14#unk_ccsvccell) | - | - | source |
+| [Unk\_CcSvcIf](Class-Atlas---client-ms2-%28U%29-14#unk_ccsvcif) | - | - | source |
+| [Unk\_CcWorld](Class-Atlas---client-ms2-%28U%29-14#unk_ccworld) | - | WorldService | source |
+| [Unk\_CcXform](Class-Atlas---client-ms2-%28U%29-14#unk_ccxform) | 0x34 (pin) | - | source |
+| [Unk\_CdInput](Class-Atlas---client-ms2-%28U%29-14#unk_cdinput) | 0x10 (comment) | ASDisplayObject | source |
+| [Unk\_CdModeRef](Class-Atlas---client-ms2-%28U%29-14#unk_cdmoderef) | - | - | source |
+| [Unk\_CdView](Class-Atlas---client-ms2-%28U%29-14#unk_cdview) | - | - | source |
+| [Unk\_CeConsts](Class-Atlas---client-ms2-%28U%29-14#unk_ceconsts) | - | - | source |
+| [Unk\_CeConstSlot](Class-Atlas---client-ms2-%28U%29-14#unk_ceconstslot) | - | - | source |
+| [Unk\_Cfg](Class-Atlas---client-ms2-%28U%29-14#unk_cfg) | - | - | source |
+| [Unk\_ChaosAS](Class-Atlas---client-ms2-%28U%29-14#unk_chaosas) | - | AScript | source |
+| [Unk\_ChaosOpt](Class-Atlas---client-ms2-%28U%29-14#unk_chaosopt) | - | - | source |
+| [Unk\_ChaosSettings](Class-Atlas---client-ms2-%28U%29-14#unk_chaossettings) | - | - | source |
+| [Unk\_CharListEntry](Class-Atlas---client-ms2-%28U%29-14#unk_charlistentry) | - | CPtred | source |
+| [Unk\_ChatPictureSink](Class-Atlas---client-ms2-%28U%29-14#unk_chatpicturesink) | - | - | source |
+| [Unk\_ChatPlayer](Class-Atlas---client-ms2-%28U%29-14#unk_chatplayer) | - | - | source |
+| [Unk\_ChatPtr](Class-Atlas---client-ms2-%28U%29-14#unk_chatptr) | 0x10 (comment) | - | source |
+| [Unk\_ChatSettings](Class-Atlas---client-ms2-%28U%29-14#unk_chatsettings) | - | - | source |
+| [Unk\_ChatUI](Class-Atlas---client-ms2-%28U%29-14#unk_chatui) | - | - | source |
+| [Unk\_CigEquipSet](Class-Atlas---client-ms2-%28U%29-14#unk_cigequipset) | - | Unk_PCEquipSet | source |
+| [Unk\_CinFramework](Class-Atlas---client-ms2-%28U%29-14#unk_cinframework) | - | - | source |
+| [Unk\_CinIcon](Class-Atlas---client-ms2-%28U%29-14#unk_cinicon) | 0x10 (pin) | - | source |
+| [Unk\_CinIconArray](Class-Atlas---client-ms2-%28U%29-14#unk_ciniconarray) | 0x20 (pin) | - | source |
+| [Unk\_CinNameFilter](Class-Atlas---client-ms2-%28U%29-14#unk_cinnamefilter) | - | CReservedWordTable | source |
+| [Unk\_CinNpc](Class-Atlas---client-ms2-%28U%29-14#unk_cinnpc) | - | PCBase | source |
+| [Unk\_CinNpcId](Class-Atlas---client-ms2-%28U%29-14#unk_cinnpcid) | - | - | source |
+| [Unk\_CinQuestGlobal](Class-Atlas---client-ms2-%28U%29-14#unk_cinquestglobal) | - | - | source |
+| [Unk\_CinReward](Class-Atlas---client-ms2-%28U%29-14#unk_cinreward) | - | UITalkManager::CTalkRewardData | source |
+| [Unk\_CInStream](Class-Atlas---client-ms2-%28U%29-14#unk_cinstream) | - | - | source |
+| [Unk\_CinSvc](Class-Atlas---client-ms2-%28U%29-14#unk_cinsvc) | - | Unk_Service6100017 | source |
+| [Unk\_CinTalk](Class-Atlas---client-ms2-%28U%29-14#unk_cintalk) | - | - | source |
+| [Unk\_CjAS](Class-Atlas---client-ms2-%28U%29-14#unk_cjas) | - | - | source |
+| [Unk\_CjPC](Class-Atlas---client-ms2-%28U%29-14#unk_cjpc) | - | PC | source |
+| [Unk\_ClApplyRec](Class-Atlas---client-ms2-%28U%29-14#unk_clapplyrec) | - | - | source |
+| [Unk\_ClBox](Class-Atlas---client-ms2-%28U%29-14#unk_clbox) | - | CMsgBoxData | source |
+| [Unk\_ClButton](Class-Atlas---client-ms2-%28U%29-14#unk_clbutton) | - | ASButton | source |
+| [Unk\_ClCountEvent](Class-Atlas---client-ms2-%28U%29-14#unk_clcountevent) | - | Unk_GameEventValue408 | source |
+| [Unk\_ClEquipSlotEntry](Class-Atlas---client-ms2-%28U%29-14#unk_clequipslotentry) | 0xc (comment) | - | source |
+| [Unk\_CliAttendOps](Class-Atlas---client-ms2-%28U%29-14#unk_cliattendops) | - | UIAttendGiftDialog | source |
+| [Unk\_ClIdSet](Class-Atlas---client-ms2-%28U%29-14#unk_clidset) | - | ATL::CAtlArray<unsigned<br>__int64> | source |
+| [Unk\_ClientConfig](Class-Atlas---client-ms2-%28U%29-14#unk_clientconfig) | - | - | source |
+| [Unk\_CliPkt](Class-Atlas---client-ms2-%28U%29-14#unk_clipkt) | - | - | source |
+| [Unk\_CliPktBody](Class-Atlas---client-ms2-%28U%29-14#unk_clipktbody) | - | - | source |
+| [Unk\_CliPlayer](Class-Atlas---client-ms2-%28U%29-14#unk_cliplayer) | - | PCBase | source |
+| [Unk\_CliStateObj](Class-Atlas---client-ms2-%28U%29-14#unk_clistateobj) | - | StateBanner | source |
+| [Unk\_ClItem](Class-Atlas---client-ms2-%28U%29-14#unk_clitem) | 0xc (pin) | - | source |
+| [Unk\_ClKeyRec](Class-Atlas---client-ms2-%28U%29-14#unk_clkeyrec) | - | - | source |
+| [Unk\_ClMovie](Class-Atlas---client-ms2-%28U%29-14#unk_clmovie) | - | AScript | source |
+| [Unk\_ClNet](Class-Atlas---client-ms2-%28U%29-14#unk_clnet) | - | - | source |
+| [Unk\_CloneItemRec](Class-Atlas---client-ms2-%28U%29-14#unk_cloneitemrec) | - | - | source |
+| [Unk\_ClonePart](Class-Atlas---client-ms2-%28U%29-14#unk_clonepart) | - | CPtred | source |
+| [Unk\_CloneTimer](Class-Atlas---client-ms2-%28U%29-14#unk_clonetimer) | 0x8 (comment) | - | source |
+| [Unk\_ClOptions](Class-Atlas---client-ms2-%28U%29-14#unk_cloptions) | - | - | source |
+| [Unk\_ClosingActor](Class-Atlas---client-ms2-%28U%29-14#unk_closingactor) | - | - | source |
+| [Unk\_ClosingAvatar](Class-Atlas---client-ms2-%28U%29-14#unk_closingavatar) | - | CPtred | source |
+| [Unk\_ClosingCamera](Class-Atlas---client-ms2-%28U%29-14#unk_closingcamera) | - | - | source |
+| [Unk\_ClosingClip](Class-Atlas---client-ms2-%28U%29-14#unk_closingclip) | - | ASUIComponent | source |
+| [Unk\_ClosingEntry](Class-Atlas---client-ms2-%28U%29-14#unk_closingentry) | 0x38 (pin) | - | source |
+| [Unk\_ClosingPlayer](Class-Atlas---client-ms2-%28U%29-14#unk_closingplayer) | - | - | source |
+| [Unk\_ClosingSelf](Class-Atlas---client-ms2-%28U%29-14#unk_closingself) | - | PCBase | source |
+| [Unk\_ClosingThing](Class-Atlas---client-ms2-%28U%29-14#unk_closingthing) | - | PCGemEquip | source |
+| [Unk\_ClosingWorld](Class-Atlas---client-ms2-%28U%29-14#unk_closingworld) | - | WorldService | source |
+| [Unk\_ClPaths](Class-Atlas---client-ms2-%28U%29-14#unk_clpaths) | - | - | source |
+| [Unk\_ClPlayer](Class-Atlas---client-ms2-%28U%29-14#unk_clplayer) | - | - | source |
+| [Unk\_ClPopupInfo](Class-Atlas---client-ms2-%28U%29-14#unk_clpopupinfo) | - | - | source |
+| [Unk\_ClRenameRec](Class-Atlas---client-ms2-%28U%29-14#unk_clrenamerec) | - | - | source |
+| [Unk\_ClReqCancel](Class-Atlas---client-ms2-%28U%29-14#unk_clreqcancel) | - | - | source |
+| [Unk\_ClReqDelete](Class-Atlas---client-ms2-%28U%29-14#unk_clreqdelete) | - | - | source |
+| [Unk\_ClReqRename](Class-Atlas---client-ms2-%28U%29-14#unk_clreqrename) | - | - | source |
+| [Unk\_ClReqSelect](Class-Atlas---client-ms2-%28U%29-14#unk_clreqselect) | - | - | source |
+| [Unk\_ClRewardEntry](Class-Atlas---client-ms2-%28U%29-14#unk_clrewardentry) | - | - | source |
+| [Unk\_ClRewardRef](Class-Atlas---client-ms2-%28U%29-14#unk_clrewardref) | - | - | source |
+| [Unk\_ClSaveRec](Class-Atlas---client-ms2-%28U%29-14#unk_clsaverec) | - | - | source |
+| [Unk\_ClSettingU16](Class-Atlas---client-ms2-%28U%29-14#unk_clsettingu16) | - | - | source |
+| [Unk\_ClSettingU32](Class-Atlas---client-ms2-%28U%29-14#unk_clsettingu32) | - | - | source |
+| [Unk\_ClTabIndexRec](Class-Atlas---client-ms2-%28U%29-14#unk_cltabindexrec) | - | - | source |
+| [Unk\_ClubBuffData](Class-Atlas---client-ms2-%28U%29-14#unk_clubbuffdata) | - | CPtred | source |
+| [Unk\_ClubConstInt](Class-Atlas---client-ms2-%28U%29-14#unk_clubconstint) | - | - | source |
+| [Unk\_ClubConsts](Class-Atlas---client-ms2-%28U%29-14#unk_clubconsts) | - | - | source |
+| [Unk\_ClubLimit](Class-Atlas---client-ms2-%28U%29-14#unk_clublimit) | - | - | source |
+| [Unk\_ClubManager](Class-Atlas---client-ms2-%28U%29-14#unk_clubmanager) | - | CClubClientManager | source |
+| [Unk\_ClubState](Class-Atlas---client-ms2-%28U%29-14#unk_clubstate) | - | - | source |
+| [Unk\_ClUgc](Class-Atlas---client-ms2-%28U%29-14#unk_clugc) | - | CUgcManager | source |
+| [Unk\_ClUserInfo](Class-Atlas---client-ms2-%28U%29-14#unk_cluserinfo) | - | - | source |
+| [Unk\_CmBounce](Class-Atlas---client-ms2-%28U%29-14#unk_cmbounce) | 0x78 (pin) | - | source |
+| [Unk\_CmFade](Class-Atlas---client-ms2-%28U%29-14#unk_cmfade) | 0x68 (pin) | - | source |
+| [Unk\_CMISActorEntry](Class-Atlas---client-ms2-%28U%29-14#unk_cmisactorentry) | - | - | source |
+| [Unk\_CMISArr16](Class-Atlas---client-ms2-%28U%29-14#unk_cmisarr16) | - | - | source |
+| [Unk\_CMISAutoCube](Class-Atlas---client-ms2-%28U%29-14#unk_cmisautocube) | 0x50 (pin) | - | source |
+| [Unk\_CMISBucket](Class-Atlas---client-ms2-%28U%29-14#unk_cmisbucket) | - | - | source |
+| [Unk\_CMISBucketIter](Class-Atlas---client-ms2-%28U%29-14#unk_cmisbucketiter) | - | - | source |
+| [Unk\_CMISBucketPair](Class-Atlas---client-ms2-%28U%29-14#unk_cmisbucketpair) | - | - | source |
+| [Unk\_CMISByDistance](Class-Atlas---client-ms2-%28U%29-14#unk_cmisbydistance) | - | - | source |
+| [Unk\_CMISCell](Class-Atlas---client-ms2-%28U%29-14#unk_cmiscell) | 0x38 (pin) | - | source |
+| [Unk\_CMISCell56](Class-Atlas---client-ms2-%28U%29-14#unk_cmiscell56) | 0x38 (pin) | - | source |
+| [Unk\_CMISColEntry](Class-Atlas---client-ms2-%28U%29-14#unk_cmiscolentry) | - | - | source |
+| [Unk\_CMISConsts](Class-Atlas---client-ms2-%28U%29-14#unk_cmisconsts) | - | - | source |
+| [Unk\_CMISCountIter](Class-Atlas---client-ms2-%28U%29-14#unk_cmiscountiter) | - | - | source |
+| [Unk\_CMISCountMap](Class-Atlas---client-ms2-%28U%29-14#unk_cmiscountmap) | - | - | source |
+| [Unk\_CMISCubeById](Class-Atlas---client-ms2-%28U%29-14#unk_cmiscubebyid) | - | - | source |
+| [Unk\_CMISCubeByKey](Class-Atlas---client-ms2-%28U%29-14#unk_cmiscubebykey) | - | - | source |
+| [Unk\_CMISCubeList](Class-Atlas---client-ms2-%28U%29-14#unk_cmiscubelist) | - | - | source |
+| [Unk\_CMISCubeNode](Class-Atlas---client-ms2-%28U%29-14#unk_cmiscubenode) | - | - | source |
+| [Unk\_CMISCubeOwner](Class-Atlas---client-ms2-%28U%29-14#unk_cmiscubeowner) | - | - | source |
+| [Unk\_CMISCubePtrSet](Class-Atlas---client-ms2-%28U%29-14#unk_cmiscubeptrset) | - | - | source |
+| [Unk\_CMISCubeTimer](Class-Atlas---client-ms2-%28U%29-14#unk_cmiscubetimer) | 0x48 (pin) | - | source |
+| [Unk\_CMISDesignInfo](Class-Atlas---client-ms2-%28U%29-14#unk_cmisdesigninfo) | - | - | source |
+| [Unk\_CMISDesignPtr](Class-Atlas---client-ms2-%28U%29-14#unk_cmisdesignptr) | - | - | source |
+| [Unk\_CMISDoll](Class-Atlas---client-ms2-%28U%29-14#unk_cmisdoll) | - | - | source |
+| [Unk\_CMISEffReq](Class-Atlas---client-ms2-%28U%29-14#unk_cmiseffreq) | 0x78 (pin) | - | source |
+| [Unk\_CMISElem52](Class-Atlas---client-ms2-%28U%29-14#unk_cmiselem52) | 0x34 (pin) | efd::MemObject | source |
+| [Unk\_CMISEntId](Class-Atlas---client-ms2-%28U%29-14#unk_cmisentid) | - | - | source |
+| [Unk\_CMISEntityRef](Class-Atlas---client-ms2-%28U%29-14#unk_cmisentityref) | - | - | source |
+| [Unk\_CMISEntSet](Class-Atlas---client-ms2-%28U%29-14#unk_cmisentset) | - | - | source |
+| [Unk\_CMISEntSetIter](Class-Atlas---client-ms2-%28U%29-14#unk_cmisentsetiter) | - | - | source |
+| [Unk\_CMISFlags3](Class-Atlas---client-ms2-%28U%29-14#unk_cmisflags3) | - | - | source |
+| [Unk\_CMISGameObj](Class-Atlas---client-ms2-%28U%29-14#unk_cmisgameobj) | - | - | source |
+| [Unk\_CMISHandle16](Class-Atlas---client-ms2-%28U%29-14#unk_cmishandle16) | 0x10 (comment) | - | source |
+| [Unk\_CMISHandle388](Class-Atlas---client-ms2-%28U%29-14#unk_cmishandle388) | - | - | source |
+| [Unk\_CMISHandle3a8](Class-Atlas---client-ms2-%28U%29-14#unk_cmishandle3a8) | - | - | source |
+| [Unk\_CMISHouseInfo](Class-Atlas---client-ms2-%28U%29-14#unk_cmishouseinfo) | - | CPtred | source |
+| [Unk\_CMISHouseMark](Class-Atlas---client-ms2-%28U%29-14#unk_cmishousemark) | - | - | source |
+| [Unk\_CMISHouseNode](Class-Atlas---client-ms2-%28U%29-14#unk_cmishousenode) | - | - | source |
+| [Unk\_CMISHousePtr](Class-Atlas---client-ms2-%28U%29-14#unk_cmishouseptr) | 0x10 (pin) | - | source |
+| [Unk\_CMISHouseRec](Class-Atlas---client-ms2-%28U%29-14#unk_cmishouserec) | - | - | source |
+| [Unk\_CMISHouseRef](Class-Atlas---client-ms2-%28U%29-14#unk_cmishouseref) | 0x10 (pin) | - | source |
+| [Unk\_CMISIdPtr](Class-Atlas---client-ms2-%28U%29-14#unk_cmisidptr) | 0x18 (comment) | - | source |
+| [Unk\_CMISInsRes](Class-Atlas---client-ms2-%28U%29-14#unk_cmisinsres) | - | - | source |
+| [Unk\_CMISIntIntTable](Class-Atlas---client-ms2-%28U%29-14#unk_cmisintinttable) | - | - | source |
+| [Unk\_CMISIntList](Class-Atlas---client-ms2-%28U%29-14#unk_cmisintlist) | - | - | source |
+| [Unk\_CMISIntPair](Class-Atlas---client-ms2-%28U%29-14#unk_cmisintpair) | - | - | source |
+| [Unk\_CMISIntVec](Class-Atlas---client-ms2-%28U%29-14#unk_cmisintvec) | - | - | source |
+| [Unk\_CMISInvEntry](Class-Atlas---client-ms2-%28U%29-14#unk_cmisinventry) | - | - | source |
+| [Unk\_CMISInvKey](Class-Atlas---client-ms2-%28U%29-14#unk_cmisinvkey) | - | - | source |
+| [Unk\_CMISInvPtr](Class-Atlas---client-ms2-%28U%29-14#unk_cmisinvptr) | - | - | source |
+| [Unk\_CMISItemData](Class-Atlas---client-ms2-%28U%29-14#unk_cmisitemdata) | - | - | source |
+| [Unk\_CMISItemRef](Class-Atlas---client-ms2-%28U%29-14#unk_cmisitemref) | - | - | source |
+| [Unk\_CMISIter](Class-Atlas---client-ms2-%28U%29-14#unk_cmisiter) | - | - | source |
+| [Unk\_CMISKeySet](Class-Atlas---client-ms2-%28U%29-14#unk_cmiskeyset) | - | - | source |
+| [Unk\_CMISLimitF](Class-Atlas---client-ms2-%28U%29-14#unk_cmislimitf) | - | - | source |
+| [Unk\_CMISLimits](Class-Atlas---client-ms2-%28U%29-14#unk_cmislimits) | - | - | source |
+| [Unk\_CMISListEnd](Class-Atlas---client-ms2-%28U%29-14#unk_cmislistend) | - | - | source |
+| [Unk\_CMISListIter](Class-Atlas---client-ms2-%28U%29-14#unk_cmislistiter) | - | - | source |
+| [Unk\_CMISMagicCube](Class-Atlas---client-ms2-%28U%29-14#unk_cmismagiccube) | - | CFunctionCubeService | source |
+| [Unk\_CMISMarkEntry](Class-Atlas---client-ms2-%28U%29-14#unk_cmismarkentry) | - | - | source |
+| [Unk\_CMISMarkList](Class-Atlas---client-ms2-%28U%29-14#unk_cmismarklist) | - | - | source |
+| [Unk\_CMISMarkRec](Class-Atlas---client-ms2-%28U%29-14#unk_cmismarkrec) | 0x50 (pin) | - | source |
+| [Unk\_CMISNearIter](Class-Atlas---client-ms2-%28U%29-14#unk_cmisneariter) | - | - | source |
+| [Unk\_CMISNearMap](Class-Atlas---client-ms2-%28U%29-14#unk_cmisnearmap) | - | - | source |
+| [Unk\_CMISObj498](Class-Atlas---client-ms2-%28U%29-14#unk_cmisobj498) | - | - | source |
+| [Unk\_CMISObjHandle](Class-Atlas---client-ms2-%28U%29-14#unk_cmisobjhandle) | - | - | source |
+| [Unk\_CMISObjInfo](Class-Atlas---client-ms2-%28U%29-14#unk_cmisobjinfo) | - | - | source |
+| [Unk\_CMISObjRec](Class-Atlas---client-ms2-%28U%29-14#unk_cmisobjrec) | - | - | source |
+| [Unk\_CMISObjRec30](Class-Atlas---client-ms2-%28U%29-14#unk_cmisobjrec30) | - | - | source |
+| [Unk\_CMISOuterPair](Class-Atlas---client-ms2-%28U%29-14#unk_cmisouterpair) | - | - | source |
+| [Unk\_CMISPair](Class-Atlas---client-ms2-%28U%29-14#unk_cmispair) | - | - | source |
+| [Unk\_CMISPairRes](Class-Atlas---client-ms2-%28U%29-14#unk_cmispairres) | - | - | source |
+| [Unk\_CMISParty](Class-Atlas---client-ms2-%28U%29-14#unk_cmisparty) | - | - | source |
+| [Unk\_CMISPartyPtr](Class-Atlas---client-ms2-%28U%29-14#unk_cmispartyptr) | - | - | source |
+| [Unk\_CMISPawn](Class-Atlas---client-ms2-%28U%29-14#unk_cmispawn) | - | - | source |
+| [Unk\_CMISPcObj](Class-Atlas---client-ms2-%28U%29-14#unk_cmispcobj) | - | - | source |
+| [Unk\_CMISPhysScene](Class-Atlas---client-ms2-%28U%29-14#unk_cmisphysscene) | - | - | source |
+| [Unk\_CMISPieceInfo](Class-Atlas---client-ms2-%28U%29-14#unk_cmispieceinfo) | - | - | source |
+| [Unk\_CMISPieceIter](Class-Atlas---client-ms2-%28U%29-14#unk_cmispieceiter) | - | - | source |
+| [Unk\_CMISPieceMap](Class-Atlas---client-ms2-%28U%29-14#unk_cmispiecemap) | - | - | source |
+| [Unk\_CMISPiecePair](Class-Atlas---client-ms2-%28U%29-14#unk_cmispiecepair) | - | - | source |
+| [Unk\_CMISPieceRef](Class-Atlas---client-ms2-%28U%29-14#unk_cmispieceref) | - | - | source |
+| [Unk\_CMISPolyNode](Class-Atlas---client-ms2-%28U%29-14#unk_cmispolynode) | - | - | source |
+| [Unk\_CMISPolyObj](Class-Atlas---client-ms2-%28U%29-14#unk_cmispolyobj) | - | - | source |
+| [Unk\_CMISPt2](Class-Atlas---client-ms2-%28U%29-14#unk_cmispt2) | - | - | source |
+| [Unk\_CMISPt3](Class-Atlas---client-ms2-%28U%29-14#unk_cmispt3) | - | - | source |
+| [Unk\_CMISQueue](Class-Atlas---client-ms2-%28U%29-14#unk_cmisqueue) | - | efd::MemObject,<br>Unk_CMISMapUIntInt | source |
+| [Unk\_CMISRayHit](Class-Atlas---client-ms2-%28U%29-14#unk_cmisrayhit) | - | - | source |
+| [Unk\_CMISRec](Class-Atlas---client-ms2-%28U%29-14#unk_cmisrec) | - | - | source |
+| [Unk\_CMISRecRef](Class-Atlas---client-ms2-%28U%29-14#unk_cmisrecref) | - | - | source |
+| [Unk\_CMISRefElem](Class-Atlas---client-ms2-%28U%29-14#unk_cmisrefelem) | - | - | source |
+| [Unk\_CMISRules](Class-Atlas---client-ms2-%28U%29-14#unk_cmisrules) | - | - | source |
+| [Unk\_CMISSetEffNode](Class-Atlas---client-ms2-%28U%29-14#unk_cmisseteffnode) | - | - | source |
+| [Unk\_CMISSetInfo](Class-Atlas---client-ms2-%28U%29-14#unk_cmissetinfo) | - | - | source |
+| [Unk\_CMISSetRef](Class-Atlas---client-ms2-%28U%29-14#unk_cmissetref) | - | - | source |
+| [Unk\_CMISSink](Class-Atlas---client-ms2-%28U%29-14#unk_cmissink) | - | - | source |
+| [Unk\_CMISSystem](Class-Atlas---client-ms2-%28U%29-14#unk_cmissystem) | - | - | source |
+| [Unk\_CMISTree](Class-Atlas---client-ms2-%28U%29-14#unk_cmistree) | 0x10 (comment) | - | source |
+| [Unk\_CMISUidRecord](Class-Atlas---client-ms2-%28U%29-14#unk_cmisuidrecord) | - | CPtred | source |
+| [Unk\_CMISVDel0](Class-Atlas---client-ms2-%28U%29-14#unk_cmisvdel0) | - | - | source |
+| [Unk\_CMISVDel8](Class-Atlas---client-ms2-%28U%29-14#unk_cmisvdel8) | - | - | source |
+| [Unk\_CMISWorld](Class-Atlas---client-ms2-%28U%29-14#unk_cmisworld) | - | WorldService | source |
+| [Unk\_CMISWorldMgr](Class-Atlas---client-ms2-%28U%29-14#unk_cmisworldmgr) | - | EntityWorldManager | source |
+| [Unk\_CMISXformVec](Class-Atlas---client-ms2-%28U%29-14#unk_cmisxformvec) | - | - | source |
+| [Unk\_CMISXmlNode](Class-Atlas---client-ms2-%28U%29-14#unk_cmisxmlnode) | - | - | source |
+| [Unk\_CmRotate](Class-Atlas---client-ms2-%28U%29-14#unk_cmrotate) | 0x40 (pin) | - | source |
+| [Unk\_CmScale](Class-Atlas---client-ms2-%28U%29-14#unk_cmscale) | 0x40 (pin) | - | source |
+| [Unk\_Colc](Class-Atlas---client-ms2-%28U%29-14#unk_colc) | - | NiColor | source |
+| [Unk\_ColCfg](Class-Atlas---client-ms2-%28U%29-14#unk_colcfg) | - | - | source |
+| [Unk\_ColInfo](Class-Atlas---client-ms2-%28U%29-14#unk_colinfo) | - | - | source |
+| [Unk\_Color3](Class-Atlas---client-ms2-%28U%29-14#unk_color3) | - | - | source |
+| [Unk\_ColorItem](Class-Atlas---client-ms2-%28U%29-14#unk_coloritem) | 0x18 (pin) | - | source |
+| [Unk\_CommandActor](Class-Atlas---client-ms2-%28U%29-14#unk_commandactor) | - | - | source |
+| [Unk\_CommandItemData](Class-Atlas---client-ms2-%28U%29-14#unk_commanditemdata) | - | - | source |
+| [Unk\_CommandToggle](Class-Atlas---client-ms2-%28U%29-14#unk_commandtoggle) | - | - | source |
+| [Unk\_CommandUIRef](Class-Atlas---client-ms2-%28U%29-14#unk_commanduiref) | 0x10 (pin) | - | source |
+| [Unk\_CommunityStateA](Class-Atlas---client-ms2-%28U%29-14#unk_communitystatea) | 0x3 (pin) | - | source |
+| [Unk\_CommunityStateB](Class-Atlas---client-ms2-%28U%29-14#unk_communitystateb) | 0xc (pin) | - | source |
+| [Unk\_ComObj](Class-Atlas---client-ms2-%28U%29-14#unk_comobj) | - | IUnknown | source |
+| [Unk\_ComposeItemView](Class-Atlas---client-ms2-%28U%29-14#unk_composeitemview) | - | CPtred | source |
+| [Unk\_ConfigFloat](Class-Atlas---client-ms2-%28U%29-14#unk_configfloat) | 0x58 (pin) | - | source |
+| [Unk\_ConfigPaths](Class-Atlas---client-ms2-%28U%29-14#unk_configpaths) | - | - | source |
+| [Unk\_ConfigPoint](Class-Atlas---client-ms2-%28U%29-14#unk_configpoint) | - | - | source |
+| [Unk\_CostumeRow](Class-Atlas---client-ms2-%28U%29-14#unk_costumerow) | - | CPtred | source |
+| [Unk\_CostumeTable](Class-Atlas---client-ms2-%28U%29-14#unk_costumetable) | - | - | source |
+| [Unk\_CoupleEvent](Class-Atlas---client-ms2-%28U%29-14#unk_coupleevent) | 0x10 (pin) | - | source |
+| [Unk\_CoupleEventData](Class-Atlas---client-ms2-%28U%29-14#unk_coupleeventdata) | - | - | source |
+| [Unk\_CoupleInput](Class-Atlas---client-ms2-%28U%29-14#unk_coupleinput) | - | ASTextInput | source |
+| [Unk\_CoupleInputState](Class-Atlas---client-ms2-%28U%29-14#unk_coupleinputstate) | - | CInputKeyHandler | source |
+| [Unk\_CRAS](Class-Atlas---client-ms2-%28U%29-14#unk_cras) | - | AScript | source |
+| [Unk\_CreateParams](Class-Atlas---client-ms2-%28U%29-14#unk_createparams) | - | - | source |
+| [Unk\_CRRawItem](Class-Atlas---client-ms2-%28U%29-14#unk_crrawitem) | - | - | source |
+| [Unk\_CscEffects](Class-Atlas---client-ms2-%28U%29-14#unk_csceffects) | - | CEffectService | source |
+| [Unk\_CscRemoveNotice](Class-Atlas---client-ms2-%28U%29-14#unk_cscremovenotice) | - | - | source |
+| [Unk\_CscTextKeys](Class-Atlas---client-ms2-%28U%29-14#unk_csctextkeys) | - | CServerStringGroup | source |
+| [Unk\_CsLoader](Class-Atlas---client-ms2-%28U%29-14#unk_csloader) | - | CFileSystem | source |
+| [Unk\_CsoState](Class-Atlas---client-ms2-%28U%29-14#unk_csostate) | - | - | source |
+| [Unk\_CtbMat33](Class-Atlas---client-ms2-%28U%29-14#unk_ctbmat33) | 0x24 (pin) | - | source |
+| [Unk\_CtbMat34](Class-Atlas---client-ms2-%28U%29-14#unk_ctbmat34) | 0x30 (pin) | - | source |
+| [Unk\_CtButton](Class-Atlas---client-ms2-%28U%29-14#unk_ctbutton) | - | ASMovieClip | source |
+| [Unk\_CtbVec3](Class-Atlas---client-ms2-%28U%29-14#unk_ctbvec3) | 0xc (pin) | - | source |
+| [Unk\_CtiColor](Class-Atlas---client-ms2-%28U%29-14#unk_cticolor) | 0x10 (pin) | - | source |
+| [Unk\_CtiPixel](Class-Atlas---client-ms2-%28U%29-14#unk_ctipixel) | - | - | source |
+| [Unk\_CtiTexture](Class-Atlas---client-ms2-%28U%29-14#unk_ctitexture) | - | - | source |
+| [Unk\_CtlKeys](Class-Atlas---client-ms2-%28U%29-14#unk_ctlkeys) | - | CInputKeyHandler | source |
+| [Unk\_CtlNpc](Class-Atlas---client-ms2-%28U%29-14#unk_ctlnpc) | - | CNpc | source |
+| [Unk\_CtlSkill](Class-Atlas---client-ms2-%28U%29-14#unk_ctlskill) | 0x8 (pin) | - | source |
+| [Unk\_CubeCtl](Class-Atlas---client-ms2-%28U%29-14#unk_cubectl) | - | ASMovieClip | source |
+| [Unk\_CubeDisplayLookup](Class-Atlas---client-ms2-%28U%29-14#unk_cubedisplaylookup) | - | - | source |
+| [Unk\_CubeFocus](Class-Atlas---client-ms2-%28U%29-14#unk_cubefocus) | 0xc (pin) | - | source |
+| [Unk\_CubeGridSvc](Class-Atlas---client-ms2-%28U%29-14#unk_cubegridsvc) | - | CubeMapInformationService | source |
+| [Unk\_CubeHeightIndex](Class-Atlas---client-ms2-%28U%29-14#unk_cubeheightindex) | 0x10 (pin) | - | source |
+| [Unk\_CubeHolder](Class-Atlas---client-ms2-%28U%29-14#unk_cubeholder) | - | Unk_PCCubeCraft | source |
+| [Unk\_CubeKind](Class-Atlas---client-ms2-%28U%29-14#unk_cubekind) | - | - | source |
+| [Unk\_CubeMgr](Class-Atlas---client-ms2-%28U%29-14#unk_cubemgr) | - | - | source |
+| [Unk\_CubePlayer](Class-Atlas---client-ms2-%28U%29-14#unk_cubeplayer) | - | - | source |
+| [Unk\_CubeSelection](Class-Atlas---client-ms2-%28U%29-14#unk_cubeselection) | - | Unk_PCCubeCraft | source |
+| [Unk\_CubeSpRef](Class-Atlas---client-ms2-%28U%29-14#unk_cubespref) | - | - | source |
+| [Unk\_CubeStock](Class-Atlas---client-ms2-%28U%29-14#unk_cubestock) | - | - | source |
+| [Unk\_CubeTimer](Class-Atlas---client-ms2-%28U%29-14#unk_cubetimer) | 0x40 (pin) | - | source |
+| [Unk\_CubeUiData](Class-Atlas---client-ms2-%28U%29-14#unk_cubeuidata) | - | - | source |
+| [Unk\_CubeUsage](Class-Atlas---client-ms2-%28U%29-14#unk_cubeusage) | 0x90 (pin) | - | source |
+| [Unk\_CubeWorld](Class-Atlas---client-ms2-%28U%29-14#unk_cubeworld) | - | WorldService | source |
+| [Unk\_Cursor](Class-Atlas---client-ms2-%28U%29-14#unk_cursor) | - | Unk_McApp | source |
+| [Unk\_CustomizeColorTable](Class-Atlas---client-ms2-%28U%29-14#unk_customizecolortable) | - | CItemDataTable | source |
+| [Unk\_CustomizeRange](Class-Atlas---client-ms2-%28U%29-14#unk_customizerange) | 0x28 (pin) | - | source |
+| [Unk\_DaInputState](Class-Atlas---client-ms2-%28U%29-14#unk_dainputstate) | - | CInputKeyHandler | source |
+| [Unk\_DamageTest](Class-Atlas---client-ms2-%28U%29-14#unk_damagetest) | - | - | source |
+| [Unk\_DaSlot](Class-Atlas---client-ms2-%28U%29-14#unk_daslot) | 0xc (pin) | - | source |
+| [Unk\_DbgApp](Class-Atlas---client-ms2-%28U%29-14#unk_dbgapp) | - | CWindowService | source |
+| [Unk\_DbgConfig](Class-Atlas---client-ms2-%28U%29-14#unk_dbgconfig) | - | - | source |
+| [Unk\_DbgMarker](Class-Atlas---client-ms2-%28U%29-14#unk_dbgmarker) | 0x70 (comment) | - | source |
+| [Unk\_DbgNpc](Class-Atlas---client-ms2-%28U%29-14#unk_dbgnpc) | - | CNpc | source |
+| [Unk\_DcApp](Class-Atlas---client-ms2-%28U%29-14#unk_dcapp) | - | - | source |
+| [Unk\_DcHost](Class-Atlas---client-ms2-%28U%29-14#unk_dchost) | - | - | source |
+| [Unk\_DcParty](Class-Atlas---client-ms2-%28U%29-14#unk_dcparty) | - | CPartyManager | source |
+| [Unk\_DcPlayer](Class-Atlas---client-ms2-%28U%29-14#unk_dcplayer) | - | - | source |
+| [Unk\_DcRoom](Class-Atlas---client-ms2-%28U%29-14#unk_dcroom) | - | CPtred | source |
+| [Unk\_DcService](Class-Atlas---client-ms2-%28U%29-14#unk_dcservice) | - | - | source |
+| [Unk\_DeadConsts](Class-Atlas---client-ms2-%28U%29-14#unk_deadconsts) | - | - | source |
+| [Unk\_DeadConstVal](Class-Atlas---client-ms2-%28U%29-14#unk_deadconstval) | - | - | source |
+| [Unk\_DeadField](Class-Atlas---client-ms2-%28U%29-14#unk_deadfield) | - | CFieldData | source |
+| [Unk\_DeadNpc](Class-Atlas---client-ms2-%28U%29-14#unk_deadnpc) | - | CNpc | source |
+| [Unk\_DeadNpcData](Class-Atlas---client-ms2-%28U%29-14#unk_deadnpcdata) | - | - | source |
+| [Unk\_DeadTexts](Class-Atlas---client-ms2-%28U%29-14#unk_deadtexts) | - | - | source |
+| [Unk\_DeBrush](Class-Atlas---client-ms2-%28U%29-14#unk_debrush) | - | - | source |
+| [Unk\_DebugGuideArg](Class-Atlas---client-ms2-%28U%29-14#unk_debugguidearg) | 0x10 (pin) | - | source |
+| [Unk\_DebugGuideCommand](Class-Atlas---client-ms2-%28U%29-14#unk_debugguidecommand) | 0x28 (pin) | - | source |
+| [Unk\_DebugGuideCtl](Class-Atlas---client-ms2-%28U%29-14#unk_debugguidectl) | - | AScript | source |
+| [Unk\_DebugGuideGroup](Class-Atlas---client-ms2-%28U%29-14#unk_debugguidegroup) | 0x28 (pin) | - | source |
+| [Unk\_DecoAnimHandle](Class-Atlas---client-ms2-%28U%29-14#unk_decoanimhandle) | - | - | source |
+| [Unk\_DecoAnimRec](Class-Atlas---client-ms2-%28U%29-14#unk_decoanimrec) | - | - | source |
+| [Unk\_DecoAnimSvc](Class-Atlas---client-ms2-%28U%29-14#unk_decoanimsvc) | - | Unk_AnimSvc | source |
+| [Unk\_DecoCamera](Class-Atlas---client-ms2-%28U%29-14#unk_decocamera) | - | CameraMgr | source |
+| [Unk\_DecoCursor](Class-Atlas---client-ms2-%28U%29-14#unk_decocursor) | - | CWindowService | source |
+| [Unk\_DecoModelCache](Class-Atlas---client-ms2-%28U%29-14#unk_decomodelcache) | - | - | source |
+| [Unk\_DecoPoint3](Class-Atlas---client-ms2-%28U%29-14#unk_decopoint3) | 0xc (pin) | - | source |
+| [Unk\_DecoSceneSvc](Class-Atlas---client-ms2-%28U%29-14#unk_decoscenesvc) | - | - | source |
+| [Unk\_DeScript](Class-Atlas---client-ms2-%28U%29-14#unk_descript) | - | AScript | source |
+| [Unk\_DevObj](Class-Atlas---client-ms2-%28U%29-14#unk_devobj) | - | efd::IBase | source |
+| [Unk\_DictCtl](Class-Atlas---client-ms2-%28U%29-14#unk_dictctl) | - | AScript | source |
+| [Unk\_DictInputState](Class-Atlas---client-ms2-%28U%29-14#unk_dictinputstate) | - | CInputKeyHandler | source |
+| [Unk\_DictPlatform](Class-Atlas---client-ms2-%28U%29-14#unk_dictplatform) | - | - | source |
+| [Unk\_DiLoader](Class-Atlas---client-ms2-%28U%29-14#unk_diloader) | - | CFileSystem | source |
+| [Unk\_DkKey](Class-Atlas---client-ms2-%28U%29-14#unk_dkkey) | - | - | source |
+| [Unk\_DkPoint](Class-Atlas---client-ms2-%28U%29-14#unk_dkpoint) | - | Unk_Int3 | source |
+| [Unk\_DmActor](Class-Atlas---client-ms2-%28U%29-14#unk_dmactor) | - | - | source |
+| [Unk\_DmgCfgInfo](Class-Atlas---client-ms2-%28U%29-14#unk_dmgcfginfo) | - | - | source |
+| [Unk\_DmgEntity](Class-Atlas---client-ms2-%28U%29-14#unk_dmgentity) | - | ASGameEntity | source |
+| [Unk\_DmgGlobals](Class-Atlas---client-ms2-%28U%29-14#unk_dmgglobals) | - | - | source |
+| [Unk\_DmgPlayer](Class-Atlas---client-ms2-%28U%29-14#unk_dmgplayer) | - | PCBase | source |
+| [Unk\_DmgScript](Class-Atlas---client-ms2-%28U%29-14#unk_dmgscript) | - | AScript | source |
+| [Unk\_<br>DmgSwfEntityManagerSlots](Class-Atlas---client-ms2-%28U%29-14#unk_dmgswfentitymanagerslots) | - | - | source |
+| [Unk\_DOFW](Class-Atlas---client-ms2-%28U%29-14#unk_dofw) | - | - | source |
+| [Unk\_DpRange](Class-Atlas---client-ms2-%28U%29-14#unk_dprange) | 0x8 (pin) | - | source |
+| [Unk\_DpsKeys](Class-Atlas---client-ms2-%28U%29-14#unk_dpskeys) | - | CInputKeyHandler | source |
+| [Unk\_DpsPC](Class-Atlas---client-ms2-%28U%29-14#unk_dpspc) | - | PC | source |
+| [Unk\_DpsSummon](Class-Atlas---client-ms2-%28U%29-14#unk_dpssummon) | - | CNpc | source |
+| [Unk\_DpsWorld](Class-Atlas---client-ms2-%28U%29-14#unk_dpsworld) | - | WorldService | source |
+| [Unk\_DropEntry](Class-Atlas---client-ms2-%28U%29-14#unk_dropentry) | - | Unk_DropRef | source |
+| [Unk\_DropGuideMgr](Class-Atlas---client-ms2-%28U%29-14#unk_dropguidemgr) | - | CGuideManager | source |
+| [Unk\_DropHandle](Class-Atlas---client-ms2-%28U%29-14#unk_drophandle) | - | - | source |
+| [Unk\_DropKeyTraits](Class-Atlas---client-ms2-%28U%29-14#unk_dropkeytraits) | - | ATL::CElementTraits<int> | source |
+| [Unk\_DropList](Class-Atlas---client-ms2-%28U%29-14#unk_droplist) | - | - | source |
+| [Unk\_DropRef](Class-Atlas---client-ms2-%28U%29-14#unk_dropref) | - | - | source |
+| [Unk\_DropScript](Class-Atlas---client-ms2-%28U%29-14#unk_dropscript) | - | CPtred | source |
+| [Unk\_DropShadow](Class-Atlas---client-ms2-%28U%29-14#unk_dropshadow) | - | - | source |
+| [Unk\_DsActor](Class-Atlas---client-ms2-%28U%29-14#unk_dsactor) | - | - | source |
+| [Unk\_DsButton](Class-Atlas---client-ms2-%28U%29-14#unk_dsbutton) | - | ASDisplayObject | source |
+| [Unk\_DsHelperDialog](Class-Atlas---client-ms2-%28U%29-14#unk_dshelperdialog) | - | UIDungeonRoomDialog | source |
+| [Unk\_DsLabel](Class-Atlas---client-ms2-%28U%29-14#unk_dslabel) | - | ASDisplayObject | source |
+| [Unk\_DsNode](Class-Atlas---client-ms2-%28U%29-14#unk_dsnode) | - | ASDisplayObjectContainer | source |
+| [Unk\_DsRoom](Class-Atlas---client-ms2-%28U%29-14#unk_dsroom) | - | CPtred | source |
+| [Unk\_DsStream](Class-Atlas---client-ms2-%28U%29-14#unk_dsstream) | - | - | source |
+| [Unk\_DtClip](Class-Atlas---client-ms2-%28U%29-14#unk_dtclip) | - | ASMovieClip | source |
+| [Unk\_DTEntry](Class-Atlas---client-ms2-%28U%29-14#unk_dtentry) | - | GameEventAttendGiftCli | source |
+| [Unk\_DTInput](Class-Atlas---client-ms2-%28U%29-14#unk_dtinput) | - | - | source |
+| [Unk\_DTInputPrefix](Class-Atlas---client-ms2-%28U%29-14#unk_dtinputprefix) | - | - | source |
+| [Unk\_DTMovie](Class-Atlas---client-ms2-%28U%29-14#unk_dtmovie) | - | ASMovieClip | source |
+| [Unk\_DTNoticePrefix](Class-Atlas---client-ms2-%28U%29-14#unk_dtnoticeprefix) | - | - | source |
+| [Unk\_DtNpc](Class-Atlas---client-ms2-%28U%29-14#unk_dtnpc) | - | CNpc | source |
+| [Unk\_DTPlayer](Class-Atlas---client-ms2-%28U%29-14#unk_dtplayer) | - | - | source |
+| [Unk\_DTPtr](Class-Atlas---client-ms2-%28U%29-14#unk_dtptr) | - | - | source |
+| [Unk\_DTSound](Class-Atlas---client-ms2-%28U%29-14#unk_dtsound) | - | UIAlignWidgetManager | source |
+| [Unk\_DungeonPopupStream](Class-Atlas---client-ms2-%28U%29-14#unk_dungeonpopupstream) | - | - | source |
+| [Unk\_DvCell](Class-Atlas---client-ms2-%28U%29-14#unk_dvcell) | - | - | source |
+| [Unk\_DxHost](Class-Atlas---client-ms2-%28U%29-14#unk_dxhost) | - | - | source |
+| [Unk\_EdChat](Class-Atlas---client-ms2-%28U%29-14#unk_edchat) | - | Unk_MdNames | source |
+| [Unk\_EdIter](Class-Atlas---client-ms2-%28U%29-14#unk_editer) | - | - | source |
+| [Unk\_EdListVal](Class-Atlas---client-ms2-%28U%29-14#unk_edlistval) | - | - | source |
+| [Unk\_EdMapPair](Class-Atlas---client-ms2-%28U%29-14#unk_edmappair) | - | - | source |
+| [Unk\_EdNode](Class-Atlas---client-ms2-%28U%29-14#unk_ednode) | - | - | source |
+| [Unk\_EdOff18](Class-Atlas---client-ms2-%28U%29-14#unk_edoff18) | - | - | source |
+| [Unk\_EdOff28](Class-Atlas---client-ms2-%28U%29-14#unk_edoff28) | - | - | source |
+| [Unk\_EdPairHolder](Class-Atlas---client-ms2-%28U%29-14#unk_edpairholder) | - | - | source |
+| [Unk\_EdRef](Class-Atlas---client-ms2-%28U%29-14#unk_edref) | - | - | source |
+| [Unk\_EdTreeIter](Class-Atlas---client-ms2-%28U%29-14#unk_edtreeiter) | - | - | source |
+| [Unk\_EdTreeNode](Class-Atlas---client-ms2-%28U%29-14#unk_edtreenode) | - | - | source |
+| [Unk\_EffDesc](Class-Atlas---client-ms2-%28U%29-14#unk_effdesc) | - | - | source |
+| [Unk\_EffectMgr](Class-Atlas---client-ms2-%28U%29-14#unk_effectmgr) | - | - | source |
+| [Unk\_EffectNode](Class-Atlas---client-ms2-%28U%29-14#unk_effectnode) | 0x190 (pin) | NiNode | source |
+| [Unk\_EffectNodeView](Class-Atlas---client-ms2-%28U%29-14#unk_effectnodeview) | - | - | source |
+| [Unk\_EffectTarget](Class-Atlas---client-ms2-%28U%29-14#unk_effecttarget) | 0x70 (pin) | - | source |
+| [Unk\_EiEntity](Class-Atlas---client-ms2-%28U%29-14#unk_eientity) | - | ASGameEntity | source |
+| [Unk\_ELSBlockInfo](Class-Atlas---client-ms2-%28U%29-14#unk_elsblockinfo) | - | - | source |
+| [Unk\_ELSIt](Class-Atlas---client-ms2-%28U%29-14#unk_elsit) | - | - | source |
+| [Unk\_ELSKey](Class-Atlas---client-ms2-%28U%29-14#unk_elskey) | - | - | source |
+| [Unk\_ELSNode](Class-Atlas---client-ms2-%28U%29-14#unk_elsnode) | - | - | source |
+| [Unk\_ELSTree](Class-Atlas---client-ms2-%28U%29-14#unk_elstree) | - | - | source |
+| [Unk\_EmAnimAccess](Class-Atlas---client-ms2-%28U%29-14#unk_emanimaccess) | - | egmAnimation::AnimationService | source |
+| [Unk\_EmEntity](Class-Atlas---client-ms2-%28U%29-14#unk_ementity) | - | Unk_EmSlots56 | source |
+| [Unk\_EmoCfg](Class-Atlas---client-ms2-%28U%29-14#unk_emocfg) | - | - | source |
+| [Unk\_EmoCfgFloat](Class-Atlas---client-ms2-%28U%29-14#unk_emocfgfloat) | - | - | source |
+| [Unk\_EmoClip](Class-Atlas---client-ms2-%28U%29-14#unk_emoclip) | - | ASGameEntity | source |
+| [Unk\_EmoClipSlots](Class-Atlas---client-ms2-%28U%29-14#unk_emoclipslots) | - | - | source |
+| [Unk\_EmoItemData](Class-Atlas---client-ms2-%28U%29-14#unk_emoitemdata) | - | CItemData | source |
+| [Unk\_EmoPlayer](Class-Atlas---client-ms2-%28U%29-14#unk_emoplayer) | - | CNpc | source |
+| [Unk\_Emotion](Class-Atlas---client-ms2-%28U%29-14#unk_emotion) | 0x40 (pin) | CPtred | source |
+| [Unk\_EmQuery](Class-Atlas---client-ms2-%28U%29-14#unk_emquery) | - | - | source |
+| [Unk\_EmSlots16](Class-Atlas---client-ms2-%28U%29-14#unk_emslots16) | - | Unk_EmSlots8 | source |
+| [Unk\_EmSlots24](Class-Atlas---client-ms2-%28U%29-14#unk_emslots24) | - | Unk_EmSlots16 | source |
+| [Unk\_EmSlots32](Class-Atlas---client-ms2-%28U%29-14#unk_emslots32) | - | Unk_EmSlots24 | source |
+| [Unk\_EmSlots40](Class-Atlas---client-ms2-%28U%29-14#unk_emslots40) | - | Unk_EmSlots32 | source |
+| [Unk\_EmSlots48](Class-Atlas---client-ms2-%28U%29-14#unk_emslots48) | - | Unk_EmSlots40 | source |
+| [Unk\_EmSlots56](Class-Atlas---client-ms2-%28U%29-14#unk_emslots56) | - | Unk_EmSlots48 | source |
+| [Unk\_EmSlots8](Class-Atlas---client-ms2-%28U%29-14#unk_emslots8) | - | - | source |
+| [Unk\_EnableFeatureNotify](Class-Atlas---client-ms2-%28U%29-14#unk_enablefeaturenotify) | - | NotifyChangeEnableFeature | source |
+| [Unk\_EnCfgInt](Class-Atlas---client-ms2-%28U%29-14#unk_encfgint) | - | - | source |
+| [Unk\_EnInvDialog](Class-Atlas---client-ms2-%28U%29-14#unk_eninvdialog) | - | UITalkCinematic | source |
+| [Unk\_EnPC](Class-Atlas---client-ms2-%28U%29-14#unk_enpc) | - | MyPC | source |
+| [Unk\_EnScript](Class-Atlas---client-ms2-%28U%29-14#unk_enscript) | - | AScript | source |
+| [Unk\_EnScroll](Class-Atlas---client-ms2-%28U%29-14#unk_enscroll) | - | CPtred | source |
+| [Unk\_EnSlot](Class-Atlas---client-ms2-%28U%29-14#unk_enslot) | - | - | source |
+| [Unk\_EnSlotArgs](Class-Atlas---client-ms2-%28U%29-14#unk_enslotargs) | - | - | source |
+| [Unk\_EntityAccess](Class-Atlas---client-ms2-%28U%29-14#unk_entityaccess) | - | egf::Entity | source |
+| [Unk\_EntityAppFramework](Class-Atlas---client-ms2-%28U%29-14#unk_entityappframework) | - | - | source |
+| [Unk\_EntityDirtyAccess](Class-Atlas---client-ms2-%28U%29-14#unk_entitydirtyaccess) | - | egf::Entity | source |
+| [Unk\_EntityPoints](Class-Atlas---client-ms2-%28U%29-14#unk_entitypoints) | - | - | source |
+| [Unk\_EntityWorldRecord](Class-Atlas---client-ms2-%28U%29-14#unk_entityworldrecord) | 0x78 (pin) | - | source |
+| [Unk\_EntryArray](Class-Atlas---client-ms2-%28U%29-14#unk_entryarray) | - | - | source |
+| [Unk\_EobSlot](Class-Atlas---client-ms2-%28U%29-14#unk_eobslot) | - | ASUIComponent | source |
+| [Unk\_EpCfgData](Class-Atlas---client-ms2-%28U%29-14#unk_epcfgdata) | - | - | source |
+| [Unk\_EpEntity](Class-Atlas---client-ms2-%28U%29-14#unk_epentity) | - | ASGameEntity | source |
+| [Unk\_EqApp](Class-Atlas---client-ms2-%28U%29-14#unk_eqapp) | - | - | source |
+| [Unk\_EqAssetSvc](Class-Atlas---client-ms2-%28U%29-14#unk_eqassetsvc) | - | - | source |
+| [Unk\_EqEquipSet](Class-Atlas---client-ms2-%28U%29-14#unk_eqequipset) | - | CEquipment | source |
+| [Unk\_EqNotice](Class-Atlas---client-ms2-%28U%29-14#unk_eqnotice) | - | NoticeMessage | source |
+| [Unk\_EqPC](Class-Atlas---client-ms2-%28U%29-14#unk_eqpc) | - | PC | source |
+| [Unk\_EqSceneDump](Class-Atlas---client-ms2-%28U%29-14#unk_eqscenedump) | - | - | source |
+| [Unk\_EqSvcHolder](Class-Atlas---client-ms2-%28U%29-14#unk_eqsvcholder) | - | - | source |
+| [Unk\_EquipItemData](Class-Atlas---client-ms2-%28U%29-14#unk_equipitemdata) | - | CItemData | source |
+| [Unk\_EquipModelCalls](Class-Atlas---client-ms2-%28U%29-14#unk_equipmodelcalls) | - | CEquipModel | source |
+| [Unk\_EquipOutfit](Class-Atlas---client-ms2-%28U%29-14#unk_equipoutfit) | - | CPtred | source |
+| [Unk\_EquipReq](Class-Atlas---client-ms2-%28U%29-14#unk_equipreq) | - | - | source |
+| [Unk\_EquipSkinRecord](Class-Atlas---client-ms2-%28U%29-14#unk_equipskinrecord) | - | Unk_UserProxyItemData | source |
+| [Unk\_EquipTpl](Class-Atlas---client-ms2-%28U%29-14#unk_equiptpl) | - | - | source |
+| [Unk\_EsCamera](Class-Atlas---client-ms2-%28U%29-14#unk_escamera) | - | CameraMgr | source |
+| [Unk\_EsConfig](Class-Atlas---client-ms2-%28U%29-14#unk_esconfig) | - | - | source |
+| [Unk\_EsEffectGroup](Class-Atlas---client-ms2-%28U%29-14#unk_eseffectgroup) | 0x38 (pin) | - | source |
+| [Unk\_EsFadeObject](Class-Atlas---client-ms2-%28U%29-14#unk_esfadeobject) | - | - | source |
+| [Unk\_EsOptionData](Class-Atlas---client-ms2-%28U%29-14#unk_esoptiondata) | - | - | source |
+| [Unk\_EsParams](Class-Atlas---client-ms2-%28U%29-14#unk_esparams) | - | - | source |
+| [Unk\_EsPlayer](Class-Atlas---client-ms2-%28U%29-14#unk_esplayer) | - | PC | source |
+| [Unk\_EsSceneService](Class-Atlas---client-ms2-%28U%29-14#unk_essceneservice) | - | - | source |
+| [Unk\_EsTracked](Class-Atlas---client-ms2-%28U%29-14#unk_estracked) | - | NiRefObject | source |
+| [Unk\_EsWorld](Class-Atlas---client-ms2-%28U%29-14#unk_esworld) | - | - | source |
+| [Unk\_EventLoadInfo](Class-Atlas---client-ms2-%28U%29-14#unk_eventloadinfo) | 0x20 (pin) | - | source |
+| [Unk\_EventSink](Class-Atlas---client-ms2-%28U%29-14#unk_eventsink) | - | CBigDataLogSystem | source |
+| [Unk\_EventVoice](Class-Atlas---client-ms2-%28U%29-14#unk_eventvoice) | 0x20 (pin) | - | source |
+| [Unk\_EvtListenerView](Class-Atlas---client-ms2-%28U%29-14#unk_evtlistenerview) | - | - | source |
+| [Unk\_EwActorSlots](Class-Atlas---client-ms2-%28U%29-14#unk_ewactorslots) | - | - | source |
+| [Unk\_EwRoot](Class-Atlas---client-ms2-%28U%29-14#unk_ewroot) | - | AScript | source |
+| [Unk\_EwSelf](Class-Atlas---client-ms2-%28U%29-14#unk_ewself) | - | PC | source |
+| [Unk\_ExpActor](Class-Atlas---client-ms2-%28U%29-14#unk_expactor) | - | - | source |
+| [Unk\_ExpCfgData](Class-Atlas---client-ms2-%28U%29-14#unk_expcfgdata) | - | - | source |
+| [Unk\_ExpEntity](Class-Atlas---client-ms2-%28U%29-14#unk_expentity) | - | ASGameEntity | source |
+| [Unk\_ExpGlobals](Class-Atlas---client-ms2-%28U%29-14#unk_expglobals) | - | - | source |
+| [Unk\_ExProxyData](Class-Atlas---client-ms2-%28U%29-14#unk_exproxydata) | - | Unk_UserProxyItemData | source |
+| [Unk\_ExpTarget](Class-Atlas---client-ms2-%28U%29-14#unk_exptarget) | 0x70 (pin) | - | source |
+| [Unk\_ExpUiScale](Class-Atlas---client-ms2-%28U%29-14#unk_expuiscale) | - | GFxManager | source |
+| [Unk\_FactoryItem](Class-Atlas---client-ms2-%28U%29-14#unk_factoryitem) | - | CItemData | source |
+| [Unk\_FactoryPlayer](Class-Atlas---client-ms2-%28U%29-14#unk_factoryplayer) | - | PC | source |
+| [Unk\_FallAnimSvc](Class-Atlas---client-ms2-%28U%29-14#unk_fallanimsvc) | - | - | source |
+| [Unk\_FallConsts](Class-Atlas---client-ms2-%28U%29-14#unk_fallconsts) | - | - | source |
+| [Unk\_FallDmgSlots](Class-Atlas---client-ms2-%28U%29-14#unk_falldmgslots) | - | - | source |
+| [Unk\_FallPointSlots](Class-Atlas---client-ms2-%28U%29-14#unk_fallpointslots) | - | - | source |
+| [Unk\_FbCtl](Class-Atlas---client-ms2-%28U%29-14#unk_fbctl) | - | ASCoreList | source |
+| [Unk\_FbItemArray](Class-Atlas---client-ms2-%28U%29-14#unk_fbitemarray) | - | - | source |
+| [Unk\_FcActor](Class-Atlas---client-ms2-%28U%29-14#unk_fcactor) | - | PCBase | source |
+| [Unk\_FcAnimRow](Class-Atlas---client-ms2-%28U%29-14#unk_fcanimrow) | - | - | source |
+| [Unk\_FcAnimSvc](Class-Atlas---client-ms2-%28U%29-14#unk_fcanimsvc) | - | - | source |
+| [Unk\_FcArea](Class-Atlas---client-ms2-%28U%29-14#unk_fcarea) | - | CPtred | source |
+| [Unk\_FcBoxView](Class-Atlas---client-ms2-%28U%29-14#unk_fcboxview) | - | - | source |
+| [Unk\_FcCellFloat](Class-Atlas---client-ms2-%28U%29-14#unk_fccellfloat) | - | - | source |
+| [Unk\_FcCellInt](Class-Atlas---client-ms2-%28U%29-14#unk_fccellint) | - | - | source |
+| [Unk\_FcCellStr](Class-Atlas---client-ms2-%28U%29-14#unk_fccellstr) | - | - | source |
+| [Unk\_FcConstF](Class-Atlas---client-ms2-%28U%29-14#unk_fcconstf) | - | - | source |
+| [Unk\_FcConstTable](Class-Atlas---client-ms2-%28U%29-14#unk_fcconsttable) | - | - | source |
+| [Unk\_FcEquipData](Class-Atlas---client-ms2-%28U%29-14#unk_fcequipdata) | - | - | source |
+| [Unk\_FcEquipSet](Class-Atlas---client-ms2-%28U%29-14#unk_fcequipset) | - | CEquipment | source |
+| [Unk\_FcHmInfo](Class-Atlas---client-ms2-%28U%29-14#unk_fchminfo) | - | - | source |
+| [Unk\_FcItemRow](Class-Atlas---client-ms2-%28U%29-14#unk_fcitemrow) | - | CPtred | source |
+| [Unk\_FcItemSvc](Class-Atlas---client-ms2-%28U%29-14#unk_fcitemsvc) | - | Unk_FcRefObj | source |
+| [Unk\_FcItemSvcPtr](Class-Atlas---client-ms2-%28U%29-14#unk_fcitemsvcptr) | - | - | source |
+| [Unk\_FcItemText](Class-Atlas---client-ms2-%28U%29-14#unk_fcitemtext) | - | CPtred | source |
+| [Unk\_FcMasteryRow](Class-Atlas---client-ms2-%28U%29-14#unk_fcmasteryrow) | - | - | source |
+| [Unk\_FcMsg](Class-Atlas---client-ms2-%28U%29-14#unk_fcmsg) | - | - | source |
+| [Unk\_FcNotice](Class-Atlas---client-ms2-%28U%29-14#unk_fcnotice) | 0x8 (pin) | - | source |
+| [Unk\_FcPoint3](Class-Atlas---client-ms2-%28U%29-14#unk_fcpoint3) | 0xc (pin) | - | source |
+| [Unk\_FcRefObj](Class-Atlas---client-ms2-%28U%29-14#unk_fcrefobj) | - | - | source |
+| [Unk\_FcRow](Class-Atlas---client-ms2-%28U%29-14#unk_fcrow) | - | - | source |
+| [Unk\_FcSkillText](Class-Atlas---client-ms2-%28U%29-14#unk_fcskilltext) | 0x18 (pin) | - | source |
+| [Unk\_FcSoundReq](Class-Atlas---client-ms2-%28U%29-14#unk_fcsoundreq) | 0x18 (comment) | - | source |
+| [Unk\_FcSoundReqL](Class-Atlas---client-ms2-%28U%29-14#unk_fcsoundreql) | 0x70 (comment) | - | source |
+| [Unk\_FcSp16](Class-Atlas---client-ms2-%28U%29-14#unk_fcsp16) | 0x18 (comment) | - | source |
+| [Unk\_FcSp24](Class-Atlas---client-ms2-%28U%29-14#unk_fcsp24) | - | - | source |
+| [Unk\_FcStateMsg](Class-Atlas---client-ms2-%28U%29-14#unk_fcstatemsg) | - | CPtred | source |
+| [Unk\_FcStateSrc](Class-Atlas---client-ms2-%28U%29-14#unk_fcstatesrc) | - | - | source |
+| [Unk\_FcTag](Class-Atlas---client-ms2-%28U%29-14#unk_fctag) | - | CPtred | source |
+| [Unk\_FcUseInfo](Class-Atlas---client-ms2-%28U%29-14#unk_fcuseinfo) | 0x10 (pin) | - | source |
+| [Unk\_FcVec3](Class-Atlas---client-ms2-%28U%29-14#unk_fcvec3) | - | - | source |
+| [Unk\_FdCube](Class-Atlas---client-ms2-%28U%29-14#unk_fdcube) | - | - | source |
+| [Unk\_FdCubeSvc](Class-Atlas---client-ms2-%28U%29-14#unk_fdcubesvc) | - | CubeMapInformationService | source |
+| [Unk\_FdInventory](Class-Atlas---client-ms2-%28U%29-14#unk_fdinventory) | - | UIDialog | source |
+| [Unk\_FdPlot](Class-Atlas---client-ms2-%28U%29-14#unk_fdplot) | - | - | source |
+| [Unk\_FdTexConfig](Class-Atlas---client-ms2-%28U%29-14#unk_fdtexconfig) | - | - | source |
+| [Unk\_FieldMgr](Class-Atlas---client-ms2-%28U%29-14#unk_fieldmgr) | - | - | source |
+| [Unk\_FileSearchEntry](Class-Atlas---client-ms2-%28U%29-14#unk_filesearchentry) | 0x10 (pin) | - | source |
+| [Unk\_FileSys](Class-Atlas---client-ms2-%28U%29-14#unk_filesys) | - | CFileSystem | source |
+| [Unk\_FillTargetCtx](Class-Atlas---client-ms2-%28U%29-14#unk_filltargetctx) | 0x88 (pin) | CPtred | source |
+| [Unk\_FishCatch](Class-Atlas---client-ms2-%28U%29-15#unk_fishcatch) | - | - | source |
+| [Unk\_FishLine](Class-Atlas---client-ms2-%28U%29-15#unk_fishline) | 0xa8 (pin) | - | source |
+| [Unk\_FishLineBody](Class-Atlas---client-ms2-%28U%29-15#unk_fishlinebody) | 0xa8 (pin) | - | source |
+| [Unk\_FloatOwner](Class-Atlas---client-ms2-%28U%29-15#unk_floatowner) | - | - | source |
+| [Unk\_FlyByCameraData](Class-Atlas---client-ms2-%28U%29-15#unk_flybycameradata) | 0x80 (pin) | - | source |
+| [Unk\_FmBase](Class-Atlas---client-ms2-%28U%29-15#unk_fmbase) | - | - | source |
+| [Unk\_FmCastingBar](Class-Atlas---client-ms2-%28U%29-15#unk_fmcastingbar) | - | UICastingBar | source |
+| [Unk\_FmHead](Class-Atlas---client-ms2-%28U%29-15#unk_fmhead) | - | - | source |
+| [Unk\_FmNames](Class-Atlas---client-ms2-%28U%29-15#unk_fmnames) | - | - | source |
+| [Unk\_FmNode](Class-Atlas---client-ms2-%28U%29-15#unk_fmnode) | - | - | source |
+| [Unk\_FmPC](Class-Atlas---client-ms2-%28U%29-15#unk_fmpc) | - | MyPC | source |
+| [Unk\_FmServiceManager](Class-Atlas---client-ms2-%28U%29-15#unk_fmservicemanager) | - | - | source |
+| [Unk\_FmWorld](Class-Atlas---client-ms2-%28U%29-15#unk_fmworld) | - | WorldService | source |
+| [Unk\_FOVInterpolator](Class-Atlas---client-ms2-%28U%29-15#unk_fovinterpolator) | - | NiFOVInterpolator | source |
+| [Unk\_FpScript](Class-Atlas---client-ms2-%28U%29-15#unk_fpscript) | - | AScript | source |
+| [Unk\_FreeCamInput](Class-Atlas---client-ms2-%28U%29-15#unk_freecaminput) | - | CInputKeyHandler | source |
+| [Unk\_FreeCamOption](Class-Atlas---client-ms2-%28U%29-15#unk_freecamoption) | - | - | source |
+| [Unk\_FreeCamOptionPtr](Class-Atlas---client-ms2-%28U%29-15#unk_freecamoptionptr) | - | - | source |
+| [Unk\_FsCell](Class-Atlas---client-ms2-%28U%29-15#unk_fscell) | 0xc (pin) | - | source |
+| [Unk\_FsFishMgr](Class-Atlas---client-ms2-%28U%29-15#unk_fsfishmgr) | - | CFishingManager | source |
+| [Unk\_FsOwnerSlots](Class-Atlas---client-ms2-%28U%29-15#unk_fsownerslots) | - | - | source |
+| [Unk\_FsPC](Class-Atlas---client-ms2-%28U%29-15#unk_fspc) | - | PCBase | source |
+| [Unk\_FsSpeed](Class-Atlas---client-ms2-%28U%29-15#unk_fsspeed) | - | - | source |
+| [Unk\_FtEntity](Class-Atlas---client-ms2-%28U%29-15#unk_ftentity) | - | ASGameEntity | source |
+| [Unk\_FtSeasonEntry](Class-Atlas---client-ms2-%28U%29-15#unk_ftseasonentry) | - | - | source |
+| [Unk\_g1\_EffectReq](Class-Atlas---client-ms2-%28U%29-15#unk_g1_effectreq) | - | - | source |
+| [Unk\_g1\_Iter16](Class-Atlas---client-ms2-%28U%29-15#unk_g1_iter16) | - | - | source |
+| [Unk\_g1\_KeyBinding](Class-Atlas---client-ms2-%28U%29-15#unk_g1_keybinding) | - | - | source |
+| [Unk\_g1\_List48](Class-Atlas---client-ms2-%28U%29-15#unk_g1_list48) | 0x30 (pin) | - | source |
+| [Unk\_g2\_Pair16](Class-Atlas---client-ms2-%28U%29-15#unk_g2_pair16) | 0x10 (pin) | - | source |
+| [Unk\_g2\_Row](Class-Atlas---client-ms2-%28U%29-15#unk_g2_row) | - | - | source |
+| [Unk\_g3\_Ref16](Class-Atlas---client-ms2-%28U%29-15#unk_g3_ref16) | 0x10 (pin) | - | source |
+| [Unk\_GachaClient](Class-Atlas---client-ms2-%28U%29-15#unk_gachaclient) | - | - | source |
+| [Unk\_GachaClip](Class-Atlas---client-ms2-%28U%29-15#unk_gachaclip) | - | ASMovieClip | source |
+| [Unk\_GachaData](Class-Atlas---client-ms2-%28U%29-15#unk_gachadata) | - | CItemData | source |
+| [Unk\_GachaItem](Class-Atlas---client-ms2-%28U%29-15#unk_gachaitem) | - | CItem | source |
+| [Unk\_GachaSelf](Class-Atlas---client-ms2-%28U%29-15#unk_gachaself) | - | PC | source |
+| [Unk\_GachaText](Class-Atlas---client-ms2-%28U%29-15#unk_gachatext) | 0x88 (pin) | ASLabel | source |
+| [Unk\_GalleryAS](Class-Atlas---client-ms2-%28U%29-15#unk_galleryas) | 0x40 (pin) | - | source |
+| [Unk\_GalleryInput](Class-Atlas---client-ms2-%28U%29-15#unk_galleryinput) | - | - | source |
+| [Unk\_GalleryPacket](Class-Atlas---client-ms2-%28U%29-15#unk_gallerypacket) | - | - | source |
+| [Unk\_GalleryPtr](Class-Atlas---client-ms2-%28U%29-15#unk_galleryptr) | - | - | source |
+| [Unk\_GalleryQuest](Class-Atlas---client-ms2-%28U%29-15#unk_galleryquest) | - | - | source |
+| [Unk\_GalleryQuestGlobal](Class-Atlas---client-ms2-%28U%29-15#unk_galleryquestglobal) | - | - | source |
+| [Unk\_GalleryQuestView](Class-Atlas---client-ms2-%28U%29-15#unk_galleryquestview) | - | - | source |
+| [Unk\_GameClock](Class-Atlas---client-ms2-%28U%29-15#unk_gameclock) | - | CMainSystem | source |
+| [Unk\_GameContext](Class-Atlas---client-ms2-%28U%29-15#unk_gamecontext) | - | - | source |
+| [Unk\_GameCore](Class-Atlas---client-ms2-%28U%29-15#unk_gamecore) | - | - | source |
+| [Unk\_GaSidePopupView](Class-Atlas---client-ms2-%28U%29-15#unk_gasidepopupview) | - | CPtred | source |
+| [Unk\_GbItems](Class-Atlas---client-ms2-%28U%29-15#unk_gbitems) | - | - | source |
+| [Unk\_GbReward](Class-Atlas---client-ms2-%28U%29-15#unk_gbreward) | - | - | source |
+| [Unk\_GdConfig](Class-Atlas---client-ms2-%28U%29-15#unk_gdconfig) | - | - | source |
+| [Unk\_GdDungeonDialog](Class-Atlas---client-ms2-%28U%29-15#unk_gddungeondialog) | - | UIDungeonRoomDialog | source |
+| [Unk\_GdMemberPtr](Class-Atlas---client-ms2-%28U%29-15#unk_gdmemberptr) | - | - | source |
+| [Unk\_GdScript](Class-Atlas---client-ms2-%28U%29-15#unk_gdscript) | - | AScript | source |
+| [Unk\_GdWorld](Class-Atlas---client-ms2-%28U%29-15#unk_gdworld) | - | WorldService | source |
+| [Unk\_GeIter](Class-Atlas---client-ms2-%28U%29-15#unk_geiter) | - | - | source |
+| [Unk\_GeNode](Class-Atlas---client-ms2-%28U%29-15#unk_genode) | - | - | source |
+| [Unk\_GESub](Class-Atlas---client-ms2-%28U%29-15#unk_gesub) | - | Unk_GameEventValue408 | source |
+| [Unk\_GeTreeHead](Class-Atlas---client-ms2-%28U%29-15#unk_getreehead) | - | - | source |
+| [Unk\_GfxImageSizeView](Class-Atlas---client-ms2-%28U%29-15#unk_gfximagesizeview) | - | - | source |
+| [Unk\_GlideHit](Class-Atlas---client-ms2-%28U%29-15#unk_glidehit) | - | GameObjectControllerHitReport | source |
+| [Unk\_GlOwnerSlots](Class-Atlas---client-ms2-%28U%29-15#unk_glownerslots) | - | - | source |
+| [Unk\_GlueNode](Class-Atlas---client-ms2-%28U%29-15#unk_gluenode) | - | - | source |
+| [Unk\_GluePair](Class-Atlas---client-ms2-%28U%29-15#unk_gluepair) | - | - | source |
+| [Unk\_GlueVec](Class-Atlas---client-ms2-%28U%29-15#unk_gluevec) | - | - | source |
+| [Unk\_GmAction](Class-Atlas---client-ms2-%28U%29-15#unk_gmaction) | - | TFunctor<void, EmptyParam> | source |
+| [Unk\_GmActor](Class-Atlas---client-ms2-%28U%29-15#unk_gmactor) | - | PC | source |
+| [Unk\_GmApp](Class-Atlas---client-ms2-%28U%29-15#unk_gmapp) | - | - | source |
+| [Unk\_GmBreakFlags](Class-Atlas---client-ms2-%28U%29-15#unk_gmbreakflags) | - | - | source |
+| [Unk\_GmClip](Class-Atlas---client-ms2-%28U%29-15#unk_gmclip) | - | ASMovieClip | source |
+| [Unk\_GmConstInt](Class-Atlas---client-ms2-%28U%29-15#unk_gmconstint) | - | - | source |
+| [Unk\_GmConstLevel](Class-Atlas---client-ms2-%28U%29-15#unk_gmconstlevel) | - | - | source |
+| [Unk\_GmField](Class-Atlas---client-ms2-%28U%29-15#unk_gmfield) | - | - | source |
+| [Unk\_GmFileSystem](Class-Atlas---client-ms2-%28U%29-15#unk_gmfilesystem) | - | CFileSystem | source |
+| [Unk\_GmGalleryEvent](Class-Atlas---client-ms2-%28U%29-15#unk_gmgalleryevent) | - | CPtred | source |
+| [Unk\_GmGlobals](Class-Atlas---client-ms2-%28U%29-15#unk_gmglobals) | - | - | source |
+| [Unk\_GmItem](Class-Atlas---client-ms2-%28U%29-15#unk_gmitem) | - | ASMovieClip | source |
+| [Unk\_GmKeys](Class-Atlas---client-ms2-%28U%29-15#unk_gmkeys) | - | CInputKeyHandler | source |
+| [Unk\_GmMenuEntry](Class-Atlas---client-ms2-%28U%29-15#unk_gmmenuentry) | - | - | source |
+| [Unk\_GmMenuRange](Class-Atlas---client-ms2-%28U%29-15#unk_gmmenurange) | - | - | source |
+| [Unk\_GmMenuTable](Class-Atlas---client-ms2-%28U%29-15#unk_gmmenutable) | - | CGameMenuTable | source |
+| [Unk\_GmNet](Class-Atlas---client-ms2-%28U%29-15#unk_gmnet) | - | - | source |
+| [Unk\_GmNodeRef](Class-Atlas---client-ms2-%28U%29-15#unk_gmnoderef) | - | - | source |
+| [Unk\_GmNotify](Class-Atlas---client-ms2-%28U%29-15#unk_gmnotify) | - | NotifyObject | source |
+| [Unk\_GmPane](Class-Atlas---client-ms2-%28U%29-15#unk_gmpane) | - | UISwfEntity | source |
+| [Unk\_GmPlayerFlags](Class-Atlas---client-ms2-%28U%29-15#unk_gmplayerflags) | - | - | source |
+| [Unk\_GmPoint](Class-Atlas---client-ms2-%28U%29-15#unk_gmpoint) | - | - | source |
+| [Unk\_GmQuest](Class-Atlas---client-ms2-%28U%29-15#unk_gmquest) | - | CPtred, Unk_GmQuestIface | source |
+| [Unk\_GmQuestHolder](Class-Atlas---client-ms2-%28U%29-15#unk_gmquestholder) | - | - | source |
+| [Unk\_GmQuestIface](Class-Atlas---client-ms2-%28U%29-15#unk_gmquestiface) | - | - | source |
+| [Unk\_GmSlot](Class-Atlas---client-ms2-%28U%29-15#unk_gmslot) | - | CPtred | source |
+| [Unk\_GmTable](Class-Atlas---client-ms2-%28U%29-15#unk_gmtable) | - | - | source |
+| [Unk\_GmTarget](Class-Atlas---client-ms2-%28U%29-15#unk_gmtarget) | - | - | source |
+| [Unk\_GmTargetRef](Class-Atlas---client-ms2-%28U%29-15#unk_gmtargetref) | - | - | source |
+| [Unk\_GmTimeRunEvent](Class-Atlas---client-ms2-%28U%29-15#unk_gmtimerunevent) | - | CPtred | source |
+| [Unk\_GoAnchor](Class-Atlas---client-ms2-%28U%29-15#unk_goanchor) | - | - | source |
+| [Unk\_GoAnchorPtr](Class-Atlas---client-ms2-%28U%29-15#unk_goanchorptr) | - | - | source |
+| [Unk\_GoAttachment](Class-Atlas---client-ms2-%28U%29-15#unk_goattachment) | 0x10 (comment) | - | source |
+| [Unk\_GoAutoCfg](Class-Atlas---client-ms2-%28U%29-15#unk_goautocfg) | - | - | source |
+| [Unk\_GoCamEvent](Class-Atlas---client-ms2-%28U%29-15#unk_gocamevent) | - | - | source |
+| [Unk\_GoCamMode](Class-Atlas---client-ms2-%28U%29-15#unk_gocammode) | - | CPVPCameraMode | source |
+| [Unk\_GoCfgValue](Class-Atlas---client-ms2-%28U%29-15#unk_gocfgvalue) | - | - | source |
+| [Unk\_GoConfig](Class-Atlas---client-ms2-%28U%29-15#unk_goconfig) | - | - | source |
+| [Unk\_GoDeviceInfo](Class-Atlas---client-ms2-%28U%29-15#unk_godeviceinfo) | - | - | source |
+| [Unk\_GoDialog](Class-Atlas---client-ms2-%28U%29-15#unk_godialog) | - | - | source |
+| [Unk\_GoEntity](Class-Atlas---client-ms2-%28U%29-15#unk_goentity) | - | UIDialog | source |
+| [Unk\_GoField](Class-Atlas---client-ms2-%28U%29-15#unk_gofield) | - | CPtred | source |
+| [Unk\_GoGfxDevice](Class-Atlas---client-ms2-%28U%29-15#unk_gogfxdevice) | - | - | source |
+| [Unk\_GoGpuMgr](Class-Atlas---client-ms2-%28U%29-15#unk_gogpumgr) | - | - | source |
+| [Unk\_GoGraphics](Class-Atlas---client-ms2-%28U%29-15#unk_gographics) | - | - | source |
+| [Unk\_GoModeArray](Class-Atlas---client-ms2-%28U%29-15#unk_gomodearray) | - | - | source |
+| [Unk\_GoModelKey](Class-Atlas---client-ms2-%28U%29-15#unk_gomodelkey) | 0x10 (comment) | - | source |
+| [Unk\_GoModeSource](Class-Atlas---client-ms2-%28U%29-15#unk_gomodesource) | - | - | source |
+| [Unk\_GoMovieMgr](Class-Atlas---client-ms2-%28U%29-15#unk_gomoviemgr) | - | - | source |
+| [Unk\_GoOpt](Class-Atlas---client-ms2-%28U%29-15#unk_goopt) | 0x10 (pin) | - | source |
+| [Unk\_GoPacket](Class-Atlas---client-ms2-%28U%29-15#unk_gopacket) | - | - | source |
+| [Unk\_GoPicker](Class-Atlas---client-ms2-%28U%29-15#unk_gopicker) | - | - | source |
+| [Unk\_GoRawMode](Class-Atlas---client-ms2-%28U%29-15#unk_gorawmode) | - | - | source |
+| [Unk\_GoResMode](Class-Atlas---client-ms2-%28U%29-15#unk_goresmode) | - | - | source |
+| [Unk\_GoTipPaths](Class-Atlas---client-ms2-%28U%29-15#unk_gotippaths) | - | - | source |
+| [Unk\_GoWorld](Class-Atlas---client-ms2-%28U%29-15#unk_goworld) | - | WorldService | source |
+| [Unk\_GpAS](Class-Atlas---client-ms2-%28U%29-15#unk_gpas) | - | AScript | source |
+| [Unk\_GpButton](Class-Atlas---client-ms2-%28U%29-15#unk_gpbutton) | - | AScript | source |
+| [Unk\_GpClip](Class-Atlas---client-ms2-%28U%29-15#unk_gpclip) | - | ASMovieClip | source |
+| [Unk\_GpCondObj](Class-Atlas---client-ms2-%28U%29-15#unk_gpcondobj) | - | - | source |
+| [Unk\_GpCondRef](Class-Atlas---client-ms2-%28U%29-15#unk_gpcondref) | 0x8 (pin) | - | source |
+| [Unk\_GpDb](Class-Atlas---client-ms2-%28U%29-15#unk_gpdb) | - | CGameMenuTable | source |
+| [Unk\_GpDialog](Class-Atlas---client-ms2-%28U%29-15#unk_gpdialog) | - | - | source |
+| [Unk\_GpInputView](Class-Atlas---client-ms2-%28U%29-15#unk_gpinputview) | - | - | source |
+| [Unk\_GpNode](Class-Atlas---client-ms2-%28U%29-15#unk_gpnode) | 0x50 (pin) | CPtred | source |
+| [Unk\_GpParams](Class-Atlas---client-ms2-%28U%29-15#unk_gpparams) | - | - | source |
+| [Unk\_GpSettings](Class-Atlas---client-ms2-%28U%29-15#unk_gpsettings) | - | - | source |
+| [Unk\_GpState](Class-Atlas---client-ms2-%28U%29-15#unk_gpstate) | 0x10 (pin) | - | source |
+| [Unk\_GraphicsOptions](Class-Atlas---client-ms2-%28U%29-15#unk_graphicsoptions) | - | - | source |
+| [Unk\_GraphicState](Class-Atlas---client-ms2-%28U%29-15#unk_graphicstate) | 0x30 (pin) | - | source |
+| [Unk\_GraphicState2](Class-Atlas---client-ms2-%28U%29-15#unk_graphicstate2) | 0x14 (pin) | - | source |
+| [Unk\_GrConfig](Class-Atlas---client-ms2-%28U%29-15#unk_grconfig) | - | - | source |
+| [Unk\_GrGuildManager](Class-Atlas---client-ms2-%28U%29-15#unk_grguildmanager) | - | - | source |
+| [Unk\_GrmControl](Class-Atlas---client-ms2-%28U%29-15#unk_grmcontrol) | - | ASUIComponent | source |
+| [Unk\_GrmKeys](Class-Atlas---client-ms2-%28U%29-15#unk_grmkeys) | - | CInputKeyHandler | source |
+| [Unk\_GroundFiles](Class-Atlas---client-ms2-%28U%29-15#unk_groundfiles) | - | CFileSystem | source |
+| [Unk\_GroundOwner](Class-Atlas---client-ms2-%28U%29-15#unk_groundowner) | - | PCBase | source |
+| [Unk\_GsApp](Class-Atlas---client-ms2-%28U%29-15#unk_gsapp) | - | - | source |
+| [Unk\_GsAutoLoot](Class-Atlas---client-ms2-%28U%29-15#unk_gsautoloot) | - | - | source |
+| [Unk\_GsCamArg](Class-Atlas---client-ms2-%28U%29-15#unk_gscamarg) | 0x28 (pin) | - | source |
+| [Unk\_GsCheck](Class-Atlas---client-ms2-%28U%29-15#unk_gscheck) | - | ASButton | source |
+| [Unk\_GsCineMgr](Class-Atlas---client-ms2-%28U%29-15#unk_gscinemgr) | - | - | source |
+| [Unk\_GsCommunityB](Class-Atlas---client-ms2-%28U%29-15#unk_gscommunityb) | - | - | source |
+| [Unk\_GsConnect](Class-Atlas---client-ms2-%28U%29-15#unk_gsconnect) | - | - | source |
+| [Unk\_GsDbgLog](Class-Atlas---client-ms2-%28U%29-15#unk_gsdbglog) | - | CDebugConsole | source |
+| [Unk\_GsDialog](Class-Atlas---client-ms2-%28U%29-15#unk_gsdialog) | - | - | source |
+| [Unk\_GsDlg3](Class-Atlas---client-ms2-%28U%29-15#unk_gsdlg3) | - | UIClosetDialog | source |
+| [Unk\_GsDlgA](Class-Atlas---client-ms2-%28U%29-15#unk_gsdlga) | - | UIDialog | source |
+| [Unk\_GsEntity](Class-Atlas---client-ms2-%28U%29-15#unk_gsentity) | - | UIDialog | source |
+| [Unk\_GsEquip](Class-Atlas---client-ms2-%28U%29-15#unk_gsequip) | - | PCGemEquip | source |
 
 ---
 [Class Atlas](Class-Atlas) · [Class Atlas - client-ms2](Class-Atlas---client-ms2)

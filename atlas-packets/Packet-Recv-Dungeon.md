@@ -19,7 +19,7 @@
 - KMS2 value: 0xef
 - GMS2 value: 0xf1
 - Opcode status: by-model
-- Handler: `CSceneStateGame::OnDungeonMatch` (src/ms2/client/ms2/scenestategame.cpp:5190; VA 0x14173e4b0)
+- Handler: `CSceneStateGame::OnDungeonMatch` (src/ms2/client/ms2/scenestategame.cpp:5183; VA 0x14173e4b0)
 - Layout status: partial
 - Ordered fields: ReadUInt8 
 - Opaque/helper calls: FUN_140e146f0
@@ -45,7 +45,7 @@
 - KMS2 value: 0xfb
 - GMS2 value: 0xfd
 - Opcode status: by-model
-- Handler: `CSceneStateGame::OnDungeonReviveCount` (src/ms2/client/ms2/scenestategame.cpp:5080; VA 0x14173b1d0)
+- Handler: `CSceneStateGame::OnDungeonReviveCount` (src/ms2/client/ms2/scenestategame.cpp:5073; VA 0x14173b1d0)
 - Layout status: full
 - Ordered fields: ReadInt32 
 - Opaque/helper calls: —

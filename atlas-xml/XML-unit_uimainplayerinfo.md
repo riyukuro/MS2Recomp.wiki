@@ -14,5 +14,5 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `skillMinimize` | `int` | `m_bSkillMinimize` |  |  | `vfunc_54`<br>0x1419eeb80 | 458 |
-| `commonMinimize` | `int` | `m_bCommonMinimize` |  |  | `vfunc_54`<br>0x1419eeb80 | 459 |
+| `skillMinimize` | `int` | `m_bSkillMinimize` |  |  | `vfunc_54`<br>0x1419eeb80 | 445 |
+| `commonMinimize` | `int` | `m_bCommonMinimize` |  |  | `vfunc_54`<br>0x1419eeb80 | 446 |

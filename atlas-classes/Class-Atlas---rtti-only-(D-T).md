@@ -320,7 +320,7 @@ RTTI `FunctorHandler<class TFunctor<class ATL::CStringT<char, class StrTraitMFC_
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImpl<class`<br>`ATL::CStringT<`<br>`char, class`<br>`StrTraitMFC_DLL<`<br>`char, class ATL::`<br>`ChTraitsCRT<char>>`<br>`>, class ParamList<`<br>`class ATL::CStringT<`<br>`char, class`<br>`StrTraitMFC_DLL<`<br>`char, class ATL::`<br>`ChTraitsCRT<char>>`<br>`>, class ParamList<`<br>`bool, class`<br>`EmptyParam>>>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `FunctorImpl<class`<br>`ATL::CStringT<char,`<br>`class StrTraitMFC_DLL<`<br>`char, class ATL::`<br>`ChTraitsCRT<char>>`<br>`>, class ParamList<`<br>`class ATL::CStringT<`<br>`char, class`<br>`StrTraitMFC_DLL<`<br>`char, class ATL::`<br>`ChTraitsCRT<char>>`<br>`>, class ParamList<`<br>`bool, class`<br>`EmptyParam>>>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `FunctorImplBase<`<br>`class ATL::CStringT<`<br>`char, class`<br>`StrTraitMFC_DLL<`<br>`char, class ATL::`<br>`ChTraitsCRT<char>>`<br>`>>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f46890` · subobject +0x0 · 3 slots
@@ -343,7 +343,7 @@ RTTI `FunctorHandler<class TFunctor<class Scaleform::Render::Image *, class Para
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `FunctorImpl<class`<br>`Scaleform::Render:`<br>`:Image *, class`<br>`ParamList<class`<br>`GFxImageLoader::`<br>`Protocol const &,`<br>`class ParamList<`<br>`class Scaleform::`<br>`Render::`<br>`TextureManager *,`<br>`class EmptyParam>>>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `FunctorImpl<class`<br>`Scaleform::Render::`<br>`Image *, class`<br>`ParamList<class`<br>`GFxImageLoader::`<br>`Protocol const &,`<br>`class ParamList<`<br>`class Scaleform::`<br>`Render::`<br>`TextureManager *,`<br>`class EmptyParam>>>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `FunctorImplBase<`<br>`class Scaleform::`<br>`Render::Image *>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f1e6c0` · subobject +0x0 · 3 slots
@@ -862,8 +862,8 @@ COL `0x1432385a8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x14041e730` | `GameEventShutdownItemSocketTargetGemStone:`<br>`:~GameEventShutdownItemSocketTargetGemStone` | - |
-| 1 | `0x14041e1a0` | `GameEventShutdownItemSocketTargetGemStone:`<br>`:GetTypeName` | - |
+| 0 | `0x14041e730` | `GameEventShutdownItemSocketTargetGemStone::`<br>`~GameEventShutdownItemSocketTargetGemStone` | - |
+| 1 | `0x14041e1a0` | `GameEventShutdownItemSocketTargetGemStone::`<br>`GetTypeName` | - |
 | 2 | `0x14041d540` | `GameEventShutdown::vfunc_2` | yes |
 | 3 | `0x1402e2190` | `GameEvent::vfunc_3` | yes |
 | 4 | `0x1402e21d0` | `GameEvent::vfunc_4` | yes |
@@ -1022,7 +1022,7 @@ COL `0x143238050` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x14041e8b0` | `GameEventShutdownShop::`<br>`~GameEventShutdownShop` | - |
+| 0 | `0x14041e8b0` | `GameEventShutdownShop::~GameEventShutdownShop` | - |
 | 1 | `0x14041d870` | `GameEventShutdownShop::GetTypeName` | - |
 | 2 | `0x14041d540` | `GameEventShutdown::vfunc_2` | yes |
 | 3 | `0x1402e2190` | `GameEvent::vfunc_3` | yes |
@@ -1106,7 +1106,7 @@ COL `0x143261250` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140b44ef0` | `BossDamageAmount::GameRanking::`<br>`~GameRanking` | - |
+| 0 | `0x140b44ef0` | `BossDamageAmount::GameRanking::~GameRanking` | - |
 | 1 | `0x140b3bdd0` | `GameRanking::BossDamageAmount::Read` | - |
 | 2 | `0x140b4b690` | `GameRanking::IResponse::IsPercent` | - |
 | 3 | `0x140b49040` | `GameRanking::IResponse::GetRank` | - |
@@ -1268,7 +1268,7 @@ COL `0x143261360` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140b45230` | `BossRumbleRecord::GameRanking::`<br>`~GameRanking` | - |
+| 0 | `0x140b45230` | `BossRumbleRecord::GameRanking::~GameRanking` | - |
 | 1 | `0x140b3c8d0` | `GameRanking::BossRumbleRecord::Read` | - |
 | 2 | `0x140b4b690` | `GameRanking::IResponse::IsPercent` | - |
 | 3 | `0x140b49040` | `GameRanking::IResponse::GetRank` | - |
@@ -1634,7 +1634,7 @@ COL `0x143271dc8` · cdOffset 0
 | 5 | `0x140d94730` | `MS2KFMFactory::ResponseData::TypeCast` | - |
 | 6 | `0x140d94300` | `MS2KFMFactory::ResponseData::GetClassDesc` | - |
 | 7 | `0x1409f2f80` | `efd::IBase::GetClassID` | - |
-| 8 | `0x140d94160` | `ResponseData::MS2KFMFactory::`<br>`~MS2KFMFactory` | - |
+| 8 | `0x140d94160` | `ResponseData::MS2KFMFactory::~MS2KFMFactory` | - |
 | 9 | `0x140d900c0` | `MS2KFMFactory::ResponseData::LoadKFMTool` | - |
 
 ## MS2Renderer
@@ -1694,10 +1694,10 @@ COL `0x1432723e8` · cdOffset 0
 | 32 | `0x1427cf760` | `NiDX9Renderer::GetDefaultDepthStencilBuffer` | - |
 | 33 | `0x1427cf740` | `NiDX9Renderer::GetDefaultBackBuffer` | - |
 | 34 | `0x1427ce710` | `NiDX9Renderer::FindClosestPixelFormat` | - |
-| 35 | `0x1427ce560` | `NiDX9Renderer::`<br>`FindClosestDepthStencilFormat` | - |
+| 35 | `0x1427ce560` | `NiDX9Renderer::FindClosestDepthStencilFormat` | - |
 | 36 | `0x141d27100` | `NiRenderer::FindClosestDepthStencilFormat` | - |
 | 37 | `0x1427cfaa0` | `NiDX9Renderer::`<br>`GetMaxBuffersPerRenderTargetGroup` | - |
-| 38 | `0x1427cfa80` | `NiDX9Renderer::`<br>`GetIndependentBufferBitDepths` | - |
+| 38 | `0x1427cfa80` | `NiDX9Renderer::GetIndependentBufferBitDepths` | - |
 | 39 | `0x1427d6660` | `NiDX9Renderer::`<br>`UseLegacyPipelineAsDefaultMaterial` | - |
 | 40 | `0x141d265b0` | `NiRenderer::ApplyDefaultMaterial` | - |
 | 41 | `0x1427d2d00` | `NiDX9Renderer::PrecacheTexture` | - |
@@ -1724,7 +1724,7 @@ COL `0x1432723e8` · cdOffset 0
 | 62 | `0x140d9da70` | `MS2Renderer::SetErrorShader` | - |
 | 63 | `0x1427d30d0` | `NiDX9Renderer::PushProfileMarker` | - |
 | 64 | `0x1427d2b60` | `NiDX9Renderer::PopProfileMarker` | - |
-| 65 | `0x1427cc8f0` | `NiDX9Renderer::`<br>`CreateWindowRenderTargetGroup` | - |
+| 65 | `0x1427cc8f0` | `NiDX9Renderer::CreateWindowRenderTargetGroup` | - |
 | 66 | `0x1427d4740` | `NiDX9Renderer::`<br>`RecreateWindowRenderTargetGroup` | - |
 | 67 | `0x1427d4c20` | `NiDX9Renderer::`<br>`ReleaseWindowRenderTargetGroup` | - |
 | 68 | `0x1427d0280` | `NiDX9Renderer::GetWindowRenderTargetGroup` | - |
@@ -2520,7 +2520,7 @@ COL `0x143236a28` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1403eb8d0` | `Stamp::StampEventContext::`<br>`~StampEventContext` | - |
+| 0 | `0x1403eb8d0` | `Stamp::StampEventContext::~StampEventContext` | - |
 
 ## StringXmlProc<enum IndividualArenaStringId>
 
@@ -2589,7 +2589,7 @@ COL `0x14326bdd0` · cdOffset 0
 |---:|---|---|---|
 | 0 | `0x140cbe9a0` | `EquipSlot::TabContentsPetInfo::`<br>`~TabContentsPetInfo` | - |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
-| 2 | `0x140cbeda0` | `TabContentsPetInfo::EquipSlot::`<br>`GetClassDesc` | - |
+| 2 | `0x140cbeda0` | `TabContentsPetInfo::EquipSlot::GetClassDesc` | - |
 | 3 | `0x140cbf250` | `TabContentsPetInfo::EquipSlot::TypeCast` | - |
 | 4 | `0x140cbf2a0` | `TabContentsPetInfo::EquipSlot::TypeCast` | - |
 | 5 | `0x1422cc4c0` | `DragSlot::vfunc_5` | - |
@@ -2646,8 +2646,8 @@ COL `0x14326bea0` · cdOffset 0
 | 0 | `0x140cbea00` | `EquipSlotBag::TabContentsPetInfo::`<br>`~TabContentsPetInfo` | - |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
 | 2 | `0x140cbedb0` | `TabContentsPetInfo::EquipSlotBag::`<br>`GetClassDesc` | - |
-| 3 | `0x140cbf2f0` | `TabContentsPetInfo::EquipSlotBag::`<br>`TypeCast` | - |
-| 4 | `0x140cbf340` | `TabContentsPetInfo::EquipSlotBag::`<br>`TypeCast` | - |
+| 3 | `0x140cbf2f0` | `TabContentsPetInfo::EquipSlotBag::TypeCast` | - |
+| 4 | `0x140cbf340` | `TabContentsPetInfo::EquipSlotBag::TypeCast` | - |
 | 5 | `0x1422c8d60` | `NotifyContext::BindData::vfunc_5` | - |
 | 6 | `0x1422c8d70` | `NotifyContext::BindData::vfunc_6` | - |
 | 7 | `0x1422c8d90` | `NotifyContext::BindData::vfunc_7` | - |
@@ -2658,8 +2658,8 @@ COL `0x14326bea0` · cdOffset 0
 | 12 | `0x1422cce30` | `DragSlotBag::vfunc_12` | - |
 | 13 | `0x1422ccf10` | `DragSlotBag::vfunc_13` | - |
 | 14 | `0x1422ccf60` | `DragSlotBag::vfunc_14` | - |
-| 15 | `0x140cbcd20` | `TabContentsPetInfo::EquipSlotBag::`<br>`vfunc_15` | - |
-| 16 | `0x140cbcde0` | `TabContentsPetInfo::EquipSlotBag::`<br>`vfunc_16` | - |
+| 15 | `0x140cbcd20` | `TabContentsPetInfo::EquipSlotBag::vfunc_15` | - |
+| 16 | `0x140cbcde0` | `TabContentsPetInfo::EquipSlotBag::vfunc_16` | - |
 
 ## TCircleList<class efd::SmartPointer<class NiAVObject>>
 

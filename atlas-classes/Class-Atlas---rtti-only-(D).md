@@ -2722,7 +2722,7 @@ RTTI `Delegate<class ATL::CStringT<char, class StrTraitMFC_DLL<char, class ATL::
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<class ATL:`<br>`:CStringT<char,`<br>`class StrTraitMFC_DLL<`<br>`char, class ATL::`<br>`ChTraitsCRT<char>>`<br>`> __cdecl(class ATL:`<br>`:CStringT<char,`<br>`class StrTraitMFC_DLL<`<br>`char, class ATL::`<br>`ChTraitsCRT<char>>`<br>`> const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<class ATL::`<br>`CStringT<char, class`<br>`StrTraitMFC_DLL<`<br>`char, class ATL::`<br>`ChTraitsCRT<char>>`<br>`> __cdecl(class`<br>`ATL::CStringT<char,`<br>`class StrTraitMFC_DLL<`<br>`char, class ATL::`<br>`ChTraitsCRT<char>>`<br>`> const &)>::`<br>`DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f8dda0` · subobject +0x0 · 4 slots
 
@@ -4594,7 +4594,7 @@ RTTI `Delegate<void __cdecl(class ItemScrollSlot &)>::DelegateImpl<struct std::p
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemScrollSlot &)>:`<br>`:DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemScrollSlot &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e4cc88` · subobject +0x0 · 4 slots
 
@@ -4617,7 +4617,7 @@ RTTI `Delegate<void __cdecl(class ItemScrollSlot &)>::DelegateImpl<struct std::p
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemScrollSlot &)>:`<br>`:DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemScrollSlot &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e4e208` · subobject +0x0 · 4 slots
 
@@ -4640,7 +4640,7 @@ RTTI `Delegate<void __cdecl(class ItemScrollSlot &)>::DelegateImpl<struct std::p
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemScrollSlot &)>:`<br>`:DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemScrollSlot &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e4eb28` · subobject +0x0 · 4 slots
 
@@ -4663,7 +4663,7 @@ RTTI `Delegate<void __cdecl(class ItemScrollSlot &)>::DelegateImpl<struct std::p
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemScrollSlot &)>:`<br>`:DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemScrollSlot &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e7feb0` · subobject +0x0 · 4 slots
 
@@ -4686,7 +4686,7 @@ RTTI `Delegate<void __cdecl(class ItemScrollSlot &)>::DelegateImpl<struct std::p
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemScrollSlot &)>:`<br>`:DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemScrollSlot &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e80d30` · subobject +0x0 · 4 slots
 
@@ -4709,7 +4709,7 @@ RTTI `Delegate<void __cdecl(class ItemScrollSlot &)>::DelegateImpl<struct std::p
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemScrollSlot &)>:`<br>`:DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemScrollSlot &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e82008` · subobject +0x0 · 4 slots
 
@@ -4732,7 +4732,7 @@ RTTI `Delegate<void __cdecl(class ItemScrollSlot &)>::DelegateImpl<struct std::p
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemScrollSlot &)>:`<br>`:DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `Delegate<void`<br>`__cdecl(class`<br>`ItemScrollSlot &)>`<br>`::DelegateImplBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e8c0e8` · subobject +0x0 · 4 slots
 

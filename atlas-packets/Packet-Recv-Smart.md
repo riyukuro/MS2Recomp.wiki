@@ -19,7 +19,7 @@
 - KMS2 value: 0xd7
 - GMS2 value: 0xd9
 - Opcode status: by-model
-- Handler: `CSceneStateGame::OnSmartPush` (src/ms2/client/ms2/scenestategame.cpp:7341; VA 0x141738120)
+- Handler: `CSceneStateGame::OnSmartPush` (src/ms2/client/ms2/scenestategame.cpp:7333; VA 0x141738120)
 - Layout status: partial
 - Ordered fields: ReadBool , ReadInt32  [branch/loop context], ReadInt32 , ReadBool  [branch/loop context], ReadInt32  [branch/loop context]
 - Opaque/helper calls: FUN_140cea070, FUN_141275260, FUN_141add1f0

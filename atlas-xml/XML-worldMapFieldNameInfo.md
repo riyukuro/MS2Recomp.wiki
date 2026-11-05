@@ -26,8 +26,8 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `mapCode` | `unsigned` | `nId` |  |  | `LoadFieldNameInfo`<br>0x141b96930 | 576 |
-| `align` | `CString` | `strAlign` |  |  | `LoadFieldNameInfo`<br>0x141b96930 | 583 |
-| `tagMovie` | `CString` | `strMovie` |  |  | `LoadFieldNameInfo`<br>0x141b96930 | 586 |
-| `alignOffsetX` | `int` | `m_68` |  |  | `LoadFieldNameInfo`<br>0x141b96930 | 588 |
-| `alignOffsetY` | `int` | `m_6c` |  |  | `LoadFieldNameInfo`<br>0x141b96930 | 589 |
+| `mapCode` | `unsigned` | `nId` |  |  | `LoadFieldNameInfo`<br>0x141b96930 | 575 |
+| `align` | `CString` | `strAlign` |  |  | `LoadFieldNameInfo`<br>0x141b96930 | 582 |
+| `tagMovie` | `CString` | `strMovie` |  |  | `LoadFieldNameInfo`<br>0x141b96930 | 585 |
+| `alignOffsetX` | `int` | `m_68` |  |  | `LoadFieldNameInfo`<br>0x141b96930 | 587 |
+| `alignOffsetY` | `int` | `m_6c` |  |  | `LoadFieldNameInfo`<br>0x141b96930 | 588 |

@@ -17,7 +17,7 @@ flags: unit-local-view, size-unknown, offsets-incomplete
 
 ## AdPushEntityBase
 
-**class** · size 0x28 (pin) · bases `CPtred` (source) · vftable `0x142e4b0b8` · source `src/ms2/unnamed/unit_140e3efd0.h:28` · status full
+**class** · size 0x28 (pin) · bases `CPtred` (source) · vftable `0x142e4b0b8` · source `src/ms2/unnamed/unit_140e3efd0.h:29` · status full
 
 RTTI `AdPushEntityBase` · TD `0x143a7a028` · 1 RTTI vftables, 12 slots · flags: rtti-vftables
 
@@ -56,7 +56,7 @@ Vftable symbol(s): `??_7AdPushEntityBase@@6B@`
 
 ## AdPushEntityLimitedBundle
 
-**class** · size 0xa0 (pin) · bases `AdPushEntityBase` (source) · vftable `0x142e4b120` · source `src/ms2/unnamed/unit_140e3efd0.h:85` · status partial
+**class** · size 0xa0 (pin) · bases `AdPushEntityBase` (source) · vftable `0x142e4b120` · source `src/ms2/unnamed/unit_140e3efd0.h:80` · status partial
 
 RTTI `AdPushEntityLimitedBundle` · TD `0x143a7a050` · 1 RTTI vftables, 12 slots · flags: rtti-vftables
 
@@ -93,7 +93,7 @@ RTTI `AdPushEntityLimitedBundle` · TD `0x143a7a050` · 1 RTTI vftables, 12 slot
 | 5 | own | `vfunc_5` | - | `virtual void vfunc_5(Unk_AdXmlNode*`<br>`pNode)` |
 | 6 | own | `vfunc_6` | - | `virtual CStringA vfunc_6()` |
 | 7 | own | `vfunc_7` | - | `virtual bool vfunc_7()` |
-| 8 | own | `vfunc_8` | - | `virtual void vfunc_8(Scaleform::GFx:`<br>`:Value* pValue, ASData* pData)` |
+| 8 | own | `vfunc_8` | - | `virtual void vfunc_8(Scaleform::GFx::`<br>`Value* pValue, ASData* pData)` |
 | 9 | own | `vfunc_9` | - | `virtual void vfunc_9()` |
 | 10 | own | `vfunc_10` | - | `virtual bool vfunc_10()` |
 | 11 | own | `vfunc_11` | - | `virtual bool vfunc_11()` |
@@ -253,11 +253,11 @@ COL `0x143268508` · cdOffset 0
 
 Vftable symbol(s): `??_7ForceFillIngredient@CCItemRemakeOptionPacket@@6B@`, `??_7ForceFillIngredient@CCItemSocketSystemPacket@@6B@`, `??_7ForceFillIngredient@CCItemExchangeScrollPacket@@6B@`
 
-*Other unit-local views:* `src/ms2/commonfiles/itemsocketsystemutil.cpp:846`, `src/ms2/unnamed/unit_140f6c680_itemsocketsystempagesbase.cpp:311`, `src/ms2/unnamed/unit_140f7d060_itemsocketsystempagesocketunlock.cpp:180`
+*Other unit-local views:* `src/ms2/commonfiles/itemsocketsystemutil.cpp:846`, `src/ms2/unnamed/unit_140f6c680_itemsocketsystempagesbase.cpp:310`, `src/ms2/unnamed/unit_140f7d060_itemsocketsystempagesocketunlock.cpp:179`
 
 ## CCItemSocketSystemPacket::GemStoneInEquip
 
-**class** · size unknown · namespace `CCItemSocketSystemPacket` · vftable `0x142e84cf0` · source `src/ms2/unnamed/unit_140f6c680_itemsocketsystempagesbase.cpp:340` · status partial
+**class** · size unknown · namespace `CCItemSocketSystemPacket` · vftable `0x142e84cf0` · source `src/ms2/unnamed/unit_140f6c680_itemsocketsystempagesbase.cpp:339` · status partial
 
 RTTI `GemStoneInEquip` · TD `0x143a7f2b0` · 1 RTTI vftables, 1 slots · flags: unit-local-view, size-unknown, rtti-vftables
 
@@ -276,15 +276,15 @@ COL `0x143281850` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140f7bd70` | `CCItemSocketSystemPacket::GemStoneInEquip:`<br>`:vfunc_0` | yes |
+| 0 | `0x140f7bd70` | `CCItemSocketSystemPacket::GemStoneInEquip::`<br>`vfunc_0` | yes |
 
 Vftable symbol(s): `??_7GemStoneInEquip@CCItemSocketSystemPacket@@6B@`
 
-*Other unit-local views:* `src/ms2/unnamed/unit_140f7d060_itemsocketsystempagesocketunlock.cpp:160`
+*Other unit-local views:* `src/ms2/unnamed/unit_140f7d060_itemsocketsystempagesocketunlock.cpp:159`
 
 ## CCItemSocketSystemPacket::GemStoneUpgrade
 
-**class** · size unknown · bases `GemStoneInEquip` (source) · namespace `CCItemSocketSystemPacket` · vftable `0x142e84d00` · source `src/ms2/unnamed/unit_140f6c680_itemsocketsystempagesbase.cpp:347` · status partial
+**class** · size unknown · bases `GemStoneInEquip` (source) · namespace `CCItemSocketSystemPacket` · vftable `0x142e84d00` · source `src/ms2/unnamed/unit_140f6c680_itemsocketsystempagesbase.cpp:346` · status partial
 
 RTTI `GemStoneUpgrade` · TD `0x143a7f358` · 1 RTTI vftables, 1 slots · flags: unit-local-view, size-unknown, rtti-vftables
 
@@ -292,7 +292,7 @@ RTTI `GemStoneUpgrade` · TD `0x143a7f358` · 1 RTTI vftables, 1 slots · flags:
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CCItemSocketSystemPacket:`<br>`:GemStoneInEquip` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `CCItemSocketSystemPacket::`<br>`GemStoneInEquip` | 0 | -1 | 0 | 0 | 64 | - |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
@@ -304,13 +304,13 @@ COL `0x143281878` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140f7bd70` | `CCItemSocketSystemPacket::GemStoneInEquip:`<br>`:vfunc_0` | yes |
+| 0 | `0x140f7bd70` | `CCItemSocketSystemPacket::GemStoneInEquip::`<br>`vfunc_0` | yes |
 
 Vftable symbol(s): `??_7GemStoneUpgrade@CCItemSocketSystemPacket@@6B@`
 
 ## CCItemSocketSystemPacket::GemStoneUpgradeResult
 
-**class** · size unknown · bases `GemStoneInEquip` (source) · namespace `CCItemSocketSystemPacket` · vftable `0x142e84d10` · source `src/ms2/unnamed/unit_140f6c680_itemsocketsystempagesbase.cpp:352` · status partial
+**class** · size unknown · bases `GemStoneInEquip` (source) · namespace `CCItemSocketSystemPacket` · vftable `0x142e84d10` · source `src/ms2/unnamed/unit_140f6c680_itemsocketsystempagesbase.cpp:351` · status partial
 
 RTTI `GemStoneUpgradeResult` · TD `0x143a7f3a0` · 1 RTTI vftables, 1 slots · flags: unit-local-view, size-unknown, rtti-vftables
 
@@ -318,7 +318,7 @@ RTTI `GemStoneUpgradeResult` · TD `0x143a7f3a0` · 1 RTTI vftables, 1 slots · 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CCItemSocketSystemPacket:`<br>`:GemStoneInEquip` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `CCItemSocketSystemPacket::`<br>`GemStoneInEquip` | 0 | -1 | 0 | 0 | 64 | - |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
@@ -333,13 +333,13 @@ COL `0x1432818f8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140f7bd70` | `CCItemSocketSystemPacket::GemStoneInEquip:`<br>`:vfunc_0` | yes |
+| 0 | `0x140f7bd70` | `CCItemSocketSystemPacket::GemStoneInEquip::`<br>`vfunc_0` | yes |
 
 Vftable symbol(s): `??_7GemStoneUpgradeResult@CCItemSocketSystemPacket@@6B@`
 
 ## CCItemSocketSystemPacket::SelectItem
 
-**class** · size 0x20 (scan) · bases `GemStoneInEquip` (source) · namespace `CCItemSocketSystemPacket` · vftable `0x142e84d20` · source `src/ms2/unnamed/unit_140f6c680_itemsocketsystempagesbase.cpp:360` · status partial
+**class** · size 0x20 (scan) · bases `GemStoneInEquip` (source) · namespace `CCItemSocketSystemPacket` · vftable `0x142e84d20` · source `src/ms2/unnamed/unit_140f6c680_itemsocketsystempagesbase.cpp:359` · status partial
 
 RTTI `SelectItem` · TD `0x143a7f3e8` · 1 RTTI vftables, 2 slots · flags: unit-local-view, rtti-vftables
 
@@ -347,7 +347,7 @@ RTTI `SelectItem` · TD `0x143a7f3e8` · 1 RTTI vftables, 2 slots · flags: unit
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CCItemSocketSystemPacket:`<br>`:GemStoneInEquip` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `CCItemSocketSystemPacket::`<br>`GemStoneInEquip` | 0 | -1 | 0 | 0 | 64 | - |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
@@ -359,16 +359,16 @@ COL `0x143281978` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140f7bd70` | `CCItemSocketSystemPacket::GemStoneInEquip:`<br>`:vfunc_0` | yes |
+| 0 | `0x140f7bd70` | `CCItemSocketSystemPacket::GemStoneInEquip::`<br>`vfunc_0` | yes |
 | 1 | `0x140f7b850` | `SelectItem::CCItemSocketSystemPacket::`<br>`~CCItemSocketSystemPacket` | - |
 
 Vftable symbol(s): `??_7SelectItem@CCItemSocketSystemPacket@@6B@`
 
-*Other unit-local views:* `src/ms2/unnamed/unit_140f7d060_itemsocketsystempagesocketunlock.cpp:167`
+*Other unit-local views:* `src/ms2/unnamed/unit_140f7d060_itemsocketsystempagesocketunlock.cpp:166`
 
 ## CCItemSocketSystemPacket::SelectItemResult
 
-**class** · size 0x28 (scan) · bases `GemStoneInEquip` (source) · namespace `CCItemSocketSystemPacket` · vftable `0x142e84d38` · source `src/ms2/unnamed/unit_140f6c680_itemsocketsystempagesbase.cpp:366` · status partial
+**class** · size 0x28 (scan) · bases `GemStoneInEquip` (source) · namespace `CCItemSocketSystemPacket` · vftable `0x142e84d38` · source `src/ms2/unnamed/unit_140f6c680_itemsocketsystempagesbase.cpp:365` · status partial
 
 RTTI `SelectItemResult` · TD `0x143a7f270` · 1 RTTI vftables, 2 slots · flags: unit-local-view, rtti-vftables
 
@@ -376,7 +376,7 @@ RTTI `SelectItemResult` · TD `0x143a7f270` · 1 RTTI vftables, 2 slots · flags
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CCItemSocketSystemPacket:`<br>`:GemStoneInEquip` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `CCItemSocketSystemPacket::`<br>`GemStoneInEquip` | 0 | -1 | 0 | 0 | 64 | - |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
@@ -389,12 +389,12 @@ COL `0x143281648` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140f7bd70` | `CCItemSocketSystemPacket::GemStoneInEquip:`<br>`:vfunc_0` | yes |
-| 1 | `0x140f7b890` | `SelectItemResult::CCItemSocketSystemPacket:`<br>`:~CCItemSocketSystemPacket` | - |
+| 0 | `0x140f7bd70` | `CCItemSocketSystemPacket::GemStoneInEquip::`<br>`vfunc_0` | yes |
+| 1 | `0x140f7b890` | `SelectItemResult::CCItemSocketSystemPacket::`<br>`~CCItemSocketSystemPacket` | - |
 
 Vftable symbol(s): `??_7SelectItemResult@CCItemSocketSystemPacket@@6B@`
 
-*Other unit-local views:* `src/ms2/unnamed/unit_140f7d060_itemsocketsystempagesocketunlock.cpp:173`
+*Other unit-local views:* `src/ms2/unnamed/unit_140f7d060_itemsocketsystempagesocketunlock.cpp:172`
 
 ## cef_string_t
 
@@ -518,7 +518,7 @@ COL `0x1432b2fc8` · cdOffset 0
 
 Vftable symbol(s): `??_7CEnchantOption@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:6074`, `src/ms2/client/ms2/uiitemenchantdialog.cpp:265`
+*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:6066`, `src/ms2/client/ms2/uiitemenchantdialog.cpp:247`
 
 ## CFieldBannerData
 
@@ -805,7 +805,7 @@ COL `0x14325bae0` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x140a96980` | `ChromaEffectLoading::ChromaSDK::~ChromaSDK` | - |
-| 1 | `0x140a96710` | `ChromaSDK::ChromaEffectLoading::`<br>`GetInterval` | yes |
+| 1 | `0x140a96710` | `ChromaSDK::ChromaEffectLoading::GetInterval` | yes |
 | 2 | `0x140a93e00` | `ChromaSDK::ChromaEffectBase::OnEnter` | yes |
 | 3 | `0x140a93e20` | `ChromaSDK::ChromaEffectBase::Clear` | yes |
 | 4 | `0x140a96360` | `ChromaSDK::ChromaEffectLoading::Create` | yes |
@@ -889,7 +889,7 @@ COL `0x14325bbe0` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x140a985a0` | `ChromaEffectPlaying::ChromaSDK::~ChromaSDK` | - |
-| 1 | `0x140a985e0` | `ChromaSDK::ChromaEffectPlaying::`<br>`GetInterval` | yes |
+| 1 | `0x140a985e0` | `ChromaSDK::ChromaEffectPlaying::GetInterval` | yes |
 | 2 | `0x140a93e00` | `ChromaSDK::ChromaEffectBase::OnEnter` | yes |
 | 3 | `0x140a93e20` | `ChromaSDK::ChromaEffectBase::Clear` | yes |
 | 4 | `0x140a97300` | `ChromaSDK::ChromaEffectPlaying::Create` | yes |
@@ -933,7 +933,7 @@ COL `0x14325bc60` · cdOffset 0
 | 1 | `0x140a94360` | `ChromaSDK::ChromaEffectBase::GetInterval` | yes |
 | 2 | `0x140a9a540` | `ChromaSDK::ChromaEffectResurrection::`<br>`OnEnter` | yes |
 | 3 | `0x140a93e20` | `ChromaSDK::ChromaEffectBase::Clear` | yes |
-| 4 | `0x140a9a580` | `ChromaSDK::ChromaEffectResurrection::`<br>`Create` | yes |
+| 4 | `0x140a9a580` | `ChromaSDK::ChromaEffectResurrection::Create` | yes |
 | 5 | `0x140a9a800` | `ChromaSDK::ChromaEffectResurrection::Play` | yes |
 
 Vftable symbol(s): `??_7ChromaEffectResurrection@ChromaSDK@@6B@`
@@ -1009,7 +1009,7 @@ COL `0x14325bd60` · cdOffset 0
 | 2 | `0x140a9ae50` | `ChromaSDK::ChromaEffectSurviveWinner::`<br>`OnEnter` | yes |
 | 3 | `0x140a93e20` | `ChromaSDK::ChromaEffectBase::Clear` | yes |
 | 4 | `0x140a9ae90` | `ChromaSDK::ChromaEffectSurviveWinner::`<br>`Create` | yes |
-| 5 | `0x140a9af40` | `ChromaSDK::ChromaEffectSurviveWinner::`<br>`Play` | yes |
+| 5 | `0x140a9af40` | `ChromaSDK::ChromaEffectSurviveWinner::Play` | yes |
 
 Vftable symbol(s): `??_7ChromaEffectSurviveWinner@ChromaSDK@@6B@`
 
@@ -1038,7 +1038,7 @@ COL `0x14325bde0` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x140a9b3d0` | `ChromaEffectTalking::ChromaSDK::~ChromaSDK` | - |
-| 1 | `0x140a9b410` | `ChromaSDK::ChromaEffectTalking::`<br>`GetInterval` | yes |
+| 1 | `0x140a9b410` | `ChromaSDK::ChromaEffectTalking::GetInterval` | yes |
 | 2 | `0x140a93e00` | `ChromaSDK::ChromaEffectBase::OnEnter` | yes |
 | 3 | `0x140a93e20` | `ChromaSDK::ChromaEffectBase::Clear` | yes |
 | 4 | `0x140a9b100` | `ChromaSDK::ChromaEffectTalking::Create` | yes |
@@ -1089,16 +1089,16 @@ COL `0x14325c000` · cdOffset 0
 | 6 | `0x140aaa900` | `ChromaSDK::ChromaManagerDummy::OnKeyName` | - |
 | 7 | `0x140aaa910` | `ChromaSDK::ChromaManagerDummy::OnKeySkill` | - |
 | 8 | `0x140aaaa30` | `ChromaSDK::ChromaManagerDummy::ResetKeys` | - |
-| 9 | `0x140aaab00` | `ChromaSDK::ChromaManagerDummy::`<br>`RefreshKeys` | - |
+| 9 | `0x140aaab00` | `ChromaSDK::ChromaManagerDummy::RefreshKeys` | - |
 | 10 | `0x140aaa920` | `ChromaSDK::ChromaManagerDummy::SetState` | - |
 | 11 | `0x140aaaab0` | `ChromaSDK::ChromaManagerDummy::GetState` | - |
 | 12 | `0x140aaaae0` | `ChromaSDK::ChromaManagerDummy::Pause` | - |
 | 13 | `0x140aaab30` | `ChromaSDK::ChromaManagerDummy::Resume` | - |
-| 14 | `0x140aaaaf0` | `ChromaSDK::ChromaManagerDummy::`<br>`SetColorMode` | - |
+| 14 | `0x140aaaaf0` | `ChromaSDK::ChromaManagerDummy::SetColorMode` | - |
 | 15 | `0x140aaaad0` | `ChromaSDK::ChromaManagerDummy::GetColor` | - |
-| 16 | `0x140aaaa50` | `ChromaSDK::ChromaManagerDummy::`<br>`SetCooldown` | - |
+| 16 | `0x140aaaa50` | `ChromaSDK::ChromaManagerDummy::SetCooldown` | - |
 | 17 | `0x140aaaa40` | `ChromaSDK::ChromaManagerDummy::`<br>`ResetCooldown` | - |
-| 18 | `0x140aaa950` | `ChromaSDK::ChromaManagerDummy::`<br>`CreateEffect` | - |
+| 18 | `0x140aaa950` | `ChromaSDK::ChromaManagerDummy::CreateEffect` | - |
 | 19 | `0x140aaa930` | `ChromaSDK::ChromaManagerDummy::`<br>`CreateChromaLinkEffect` | - |
 | 20 | `0x140aaa970` | `ChromaSDK::ChromaManagerDummy::`<br>`CreateHeadsetEffect` | - |
 | 21 | `0x140aaa990` | `ChromaSDK::ChromaManagerDummy::`<br>`CreateKeyboardEffect` | - |
@@ -1106,9 +1106,9 @@ COL `0x14325c000` · cdOffset 0
 | 23 | `0x140aaa9d0` | `ChromaSDK::ChromaManagerDummy::`<br>`CreateMouseEffect` | - |
 | 24 | `0x140aaa9f0` | `ChromaSDK::ChromaManagerDummy::`<br>`CreateMousepadEffect` | - |
 | 25 | `0x140aaaa20` | `ChromaSDK::ChromaManagerDummy::SetEffect` | - |
-| 26 | `0x140aaaa10` | `ChromaSDK::ChromaManagerDummy::`<br>`DeleteEffect` | - |
+| 26 | `0x140aaaa10` | `ChromaSDK::ChromaManagerDummy::DeleteEffect` | - |
 | 27 | `0x140aaab20` | `ChromaSDK::ChromaManagerDummy::PlayEffect` | - |
-| 28 | `0x140aaaa70` | `ChromaSDK::ChromaManagerDummy::`<br>`RemoveEffect` | - |
+| 28 | `0x140aaaa70` | `ChromaSDK::ChromaManagerDummy::RemoveEffect` | - |
 
 Vftable symbol(s): `??_7ChromaManagerDummy@ChromaSDK@@6B@`
 
@@ -1248,11 +1248,11 @@ COL `0x14325bfb0` · cdOffset 0
 | 11 | `0x140aa6d20` | `ChromaSDK::ChromaManagerImpl::GetState` | - |
 | 12 | `0x140a9bde0` | `ChromaSDK::ChromaManagerImpl::Pause` | yes |
 | 13 | `0x140a9be00` | `ChromaSDK::ChromaManagerImpl::Resume` | yes |
-| 14 | `0x140a9c260` | `ChromaSDK::ChromaManagerImpl::`<br>`SetColorMode` | yes |
+| 14 | `0x140a9c260` | `ChromaSDK::ChromaManagerImpl::SetColorMode` | yes |
 | 15 | `0x140a9c380` | `ChromaSDK::ChromaManagerImpl::GetColor` | yes |
 | 16 | `0x140a9bd20` | `ChromaSDK::ChromaManagerImpl::SetCooldown` | yes |
-| 17 | `0x140a9bd90` | `ChromaSDK::ChromaManagerImpl::`<br>`ResetCooldown` | yes |
-| 18 | `0x140a9c430` | `ChromaSDK::ChromaManagerImpl::`<br>`CreateEffect` | yes |
+| 17 | `0x140a9bd90` | `ChromaSDK::ChromaManagerImpl::ResetCooldown` | yes |
+| 18 | `0x140a9c430` | `ChromaSDK::ChromaManagerImpl::CreateEffect` | yes |
 | 19 | `0x140a9c4a0` | `ChromaSDK::ChromaManagerImpl::`<br>`CreateChromaLinkEffect` | yes |
 | 20 | `0x140a9c4f0` | `ChromaSDK::ChromaManagerImpl::`<br>`CreateHeadsetEffect` | yes |
 | 21 | `0x140a9c540` | `ChromaSDK::ChromaManagerImpl::`<br>`CreateKeyboardEffect` | yes |
@@ -1260,9 +1260,9 @@ COL `0x14325bfb0` · cdOffset 0
 | 23 | `0x140a9c5e0` | `ChromaSDK::ChromaManagerImpl::`<br>`CreateMouseEffect` | yes |
 | 24 | `0x140a9c630` | `ChromaSDK::ChromaManagerImpl::`<br>`CreateMousepadEffect` | yes |
 | 25 | `0x140a9c680` | `ChromaSDK::ChromaManagerImpl::SetEffect` | yes |
-| 26 | `0x140a9c6e0` | `ChromaSDK::ChromaManagerImpl::`<br>`DeleteEffect` | yes |
+| 26 | `0x140a9c6e0` | `ChromaSDK::ChromaManagerImpl::DeleteEffect` | yes |
 | 27 | `0x140a9e9e0` | `ChromaSDK::ChromaManagerImpl::PlayEffect` | yes |
-| 28 | `0x140a9ea40` | `ChromaSDK::ChromaManagerImpl::`<br>`RemoveEffect` | yes |
+| 28 | `0x140a9ea40` | `ChromaSDK::ChromaManagerImpl::RemoveEffect` | yes |
 
 Vftable symbol(s): `??_7ChromaManagerImpl@ChromaSDK@@6BUIStatusEventListener@@@`, `??_7ChromaManagerImpl@ChromaSDK@@6BIChromaManager@1@@`
 
@@ -1648,11 +1648,11 @@ COL `0x1432ac0b8` · cdOffset 0
 
 Vftable symbol(s): `??_7CObjectShadow@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/dropitem.cpp:63`, `src/ms2/client/ms2/gameobject.cpp:157`, `src/ms2/client/ms2/mypc.cpp:433`, `src/ms2/client/ms2/pc.cpp:429`, `src/ms2/client/ms2/pcbase.cpp:319`, `src/ms2/client/ms2/ridee.cpp:260`, `src/ms2/unnamed/unit_14108e1e0_npcactorandvibrate.cpp:153`
+*Other unit-local views:* `src/ms2/client/ms2/dropitem.cpp:63`, `src/ms2/client/ms2/gameobject.cpp:153`, `src/ms2/client/ms2/mypc.cpp:420`, `src/ms2/client/ms2/pc.cpp:433`, `src/ms2/client/ms2/pcbase.cpp:318`, `src/ms2/client/ms2/ridee.cpp:251`, `src/ms2/unnamed/unit_14108e1e0_npcactorandvibrate.cpp:153`
 
 ## CoupleEffectSystem
 
-**class** · size 0xa0 (pin) · bases `CPtred` (source) · vftable `0x142dd93e8` · source `src/ms2/unnamed/unit_140b0e5f0.h:24` · status partial
+**class** · size 0xa0 (pin) · bases `CPtred` (source) · vftable `0x142dd93e8` · source `src/ms2/unnamed/unit_140b0e5f0.h:23` · status partial
 
 RTTI `name` · TD `0x143a6ccf0` · 1 RTTI vftables, 1 slots · flags: offsets-incomplete, rtti-vftables
 
@@ -1794,7 +1794,7 @@ flags: unit-local-view, offsets-incomplete
 
 ## CppAbstractGroupParams
 
-**struct** · size unknown · vftable unknown · source `src/ms2/unnamed/lib_cryptopp_code.cpp:268` · status partial
+**struct** · size unknown · vftable unknown · source `src/ms2/unnamed/lib_cryptopp_code.cpp:274` · status partial
 
 flags: unit-local-view, size-unknown
 
@@ -1813,7 +1813,7 @@ flags: unit-local-view, size-unknown
 
 ## CppAssignHelper
 
-**struct** · size unknown · vftable unknown · source `src/ms2/unnamed/lib_cryptopp_code.cpp:180` · status partial
+**struct** · size unknown · vftable unknown · source `src/ms2/unnamed/lib_cryptopp_code.cpp:191` · status partial
 
 flags: unit-local-view, size-unknown, offsets-incomplete
 
@@ -1825,7 +1825,7 @@ flags: unit-local-view, size-unknown, offsets-incomplete
 
 ## CppCryptoException
 
-**struct** · size unknown · bases `CppStdException` (source) · vftable unknown · source `src/ms2/unnamed/lib_cryptopp_code.cpp:130` · status partial
+**struct** · size unknown · bases `CppStdException` (source) · vftable unknown · source `src/ms2/unnamed/lib_cryptopp_code.cpp:141` · status partial
 
 flags: unit-local-view, size-unknown, offsets-incomplete
 
@@ -1836,13 +1836,13 @@ flags: unit-local-view, size-unknown, offsets-incomplete
 
 ## CppCryptoExceptionA
 
-**struct** · size unknown · bases `CppCryptoException` (source) · vftable unknown · source `src/ms2/unnamed/lib_cryptopp_code.cpp:153` · status partial
+**struct** · size unknown · bases `CppCryptoException` (source) · vftable unknown · source `src/ms2/unnamed/lib_cryptopp_code.cpp:164` · status partial
 
 flags: unit-local-view, size-unknown
 
 ## CppCryptoExceptionB
 
-**struct** · size unknown · bases `CppCryptoException` (source) · vftable unknown · source `src/ms2/unnamed/lib_cryptopp_code.cpp:157` · status partial
+**struct** · size unknown · bases `CppCryptoException` (source) · vftable unknown · source `src/ms2/unnamed/lib_cryptopp_code.cpp:168` · status partial
 
 flags: unit-local-view, size-unknown
 
@@ -1858,7 +1858,7 @@ flags: unit-local-view, size-unknown, offsets-incomplete
 
 ## CppDLPrivateKey
 
-**struct** · size unknown · bases `CppKeyObj`, `CppKeyGroupPart` (source) · vftable unknown · source `src/ms2/unnamed/lib_cryptopp_code.cpp:288` · status partial
+**struct** · size unknown · bases `CppKeyObj`, `CppKeyGroupPart` (source) · vftable unknown · source `src/ms2/unnamed/lib_cryptopp_code.cpp:294` · status partial
 
 flags: unit-local-view, size-unknown
 
@@ -1880,7 +1880,7 @@ flags: unit-local-view, size-unknown, offsets-incomplete
 
 ## CppInteger
 
-**struct** · size unknown · vftable unknown · source `src/ms2/unnamed/lib_cryptopp_code.cpp:246` · status partial
+**struct** · size unknown · vftable unknown · source `src/ms2/unnamed/lib_cryptopp_code.cpp:255` · status partial
 
 flags: unit-local-view, size-unknown, offsets-incomplete
 
@@ -1904,7 +1904,7 @@ flags: unit-local-view, size-unknown, offsets-incomplete
 
 ## CppKeyGroupPart
 
-**struct** · size unknown · vftable unknown · source `src/ms2/unnamed/lib_cryptopp_code.cpp:282` · status partial
+**struct** · size unknown · vftable unknown · source `src/ms2/unnamed/lib_cryptopp_code.cpp:288` · status partial
 
 flags: unit-local-view, size-unknown, offsets-incomplete
 
@@ -1916,7 +1916,7 @@ flags: unit-local-view, size-unknown, offsets-incomplete
 
 ## CppKeyObj
 
-**struct** · size unknown · vftable unknown · source `src/ms2/unnamed/lib_cryptopp_code.cpp:274` · status partial
+**struct** · size unknown · vftable unknown · source `src/ms2/unnamed/lib_cryptopp_code.cpp:280` · status partial
 
 flags: unit-local-view, size-unknown, offsets-incomplete
 
@@ -1933,7 +1933,7 @@ flags: unit-local-view, size-unknown, offsets-incomplete
 
 ## CppNameValuePairs
 
-**struct** · size unknown · vftable unknown · source `src/ms2/unnamed/lib_cryptopp_code.cpp:175` · status partial
+**struct** · size unknown · vftable unknown · source `src/ms2/unnamed/lib_cryptopp_code.cpp:186` · status partial
 
 flags: unit-local-view, size-unknown
 
@@ -1987,7 +1987,7 @@ flags: unit-local-view, size-unknown, offsets-incomplete
 
 ## CppStdException
 
-**struct** · size unknown · vftable unknown · source `src/ms2/unnamed/lib_cryptopp_code.cpp:122` · status partial
+**struct** · size unknown · vftable unknown · source `src/ms2/unnamed/lib_cryptopp_code.cpp:133` · status partial
 
 flags: unit-local-view, size-unknown, offsets-incomplete
 
@@ -2150,7 +2150,7 @@ Vftable symbol(s): `??_7CPVPCameraMode@@6B@`
 
 ## CResultObj
 
-**struct** · size unknown · vftable unknown · source `src/ms2/unnamed/unit_1414a1c30.cpp:416` · status partial
+**struct** · size unknown · vftable unknown · source `src/ms2/unnamed/unit_1414a1c30.cpp:410` · status partial
 
 flags: unit-local-view, size-unknown, offsets-incomplete
 
@@ -2170,7 +2170,7 @@ TD `0x143aa1d00` · flags: unit-local-view, size-unknown, no-fields
 
 ## CryptoPP::PolynomialMod2
 
-**struct** · size unknown · namespace `CryptoPP` · vftable unknown · source `src/ms2/unnamed/lib_cryptopp_code.cpp:378` · status partial
+**struct** · size unknown · namespace `CryptoPP` · vftable unknown · source `src/ms2/unnamed/lib_cryptopp_code.cpp:384` · status partial
 
 flags: unit-local-view, size-unknown, offsets-incomplete
 
@@ -2182,7 +2182,7 @@ flags: unit-local-view, size-unknown, offsets-incomplete
 
 ## CryptoPPOutputProxyCx13
 
-**struct** · size unknown · vftable unknown · source `src/ms2/unnamed/lib_cryptopp_filters_cx13.cpp:30` · status partial
+**struct** · size unknown · vftable unknown · source `src/ms2/unnamed/lib_cryptopp_filters_cx13.cpp:34` · status partial
 
 flags: unit-local-view, size-unknown, offsets-incomplete
 
@@ -2311,7 +2311,7 @@ Vftable symbol(s): `??_7CStreamCryptor_v1@@6B@`
 
 ## Cx13GetValueTemp
 
-**struct** · size unknown · vftable unknown · source `src/ms2/unnamed/lib_cryptopp_fipstest_cx13.cpp:21` · status partial
+**struct** · size unknown · vftable unknown · source `src/ms2/unnamed/lib_cryptopp_fipstest_cx13.cpp:36` · status partial
 
 flags: unit-local-view, size-unknown, offsets-incomplete
 
@@ -2804,7 +2804,7 @@ flags: unit-local-view, size-unknown, offsets-incomplete
 
 ## LapenshardEquipSlotPanel
 
-**class** · size 0x38 (pin) · bases `LapenshardSystemTabPanelBase` (source) · vftable `0x142e0b800` · source `src/ms2/unnamed/unit_140c5d230.h:93` · status partial
+**class** · size 0x38 (pin) · bases `LapenshardSystemTabPanelBase` (source) · vftable `0x142e0b800` · source `src/ms2/unnamed/unit_140c5d230.h:94` · status partial
 
 RTTI `LapenshardEquipSlotPanel` · TD `0x143a726a0` · 1 RTTI vftables, 9 slots · flags: rtti-vftables
 
@@ -2848,7 +2848,7 @@ Vftable symbol(s): `??_7LapenshardEquipSlotPanel@@6B@`
 
 ## LapenshardIngredientItemSlotBagPanel
 
-**class** · size 0x58 (pin) · bases `LapenshardSystemTabPanelBase` (source) · vftable `0x142e0d318` · source `src/ms2/unnamed/unit_140c5d230.h:178` · status partial
+**class** · size 0x58 (pin) · bases `LapenshardSystemTabPanelBase` (source) · vftable `0x142e0d318` · source `src/ms2/unnamed/unit_140c5d230.h:179` · status partial
 
 RTTI `LapenshardIngredientItemSlotBagPanel` · TD `0x143a72a20` · 1 RTTI vftables, 9 slots · flags: rtti-vftables
 
@@ -2894,7 +2894,7 @@ Vftable symbol(s): `??_7LapenshardIngredientItemSlotBagPanel@@6B@`
 
 ## LapenshardItemSlotBagPanel
 
-**class** · size 0x38 (pin) · bases `LapenshardSystemTabPanelBase` (source) · vftable `0x142e0b7b0` · source `src/ms2/unnamed/unit_140c5d230.h:77` · status partial
+**class** · size 0x38 (pin) · bases `LapenshardSystemTabPanelBase` (source) · vftable `0x142e0b7b0` · source `src/ms2/unnamed/unit_140c5d230.h:78` · status partial
 
 RTTI `LapenshardItemSlotBagPanel` · TD `0x143a72668` · 1 RTTI vftables, 9 slots · flags: rtti-vftables
 
@@ -2938,7 +2938,7 @@ Vftable symbol(s): `??_7LapenshardItemSlotBagPanel@@6B@`
 
 ## LapenshardSourceItemSlotBagPanel
 
-**class** · size 0x58 (pin) · bases `LapenshardSystemTabPanelBase` (source) · vftable `0x142e0d2c8` · source `src/ms2/unnamed/unit_140c5d230.h:158` · status partial
+**class** · size 0x58 (pin) · bases `LapenshardSystemTabPanelBase` (source) · vftable `0x142e0d2c8` · source `src/ms2/unnamed/unit_140c5d230.h:159` · status partial
 
 RTTI `LapenshardSourceItemSlotBagPanel` · TD `0x143a729e8` · 1 RTTI vftables, 9 slots · flags: rtti-vftables
 
@@ -2984,7 +2984,7 @@ Vftable symbol(s): `??_7LapenshardSourceItemSlotBagPanel@@6B@`
 
 ## LapenshardSystemTabContents
 
-**class** · size 0x18 (pin) · bases `CPtred` (source) · vftable `0x142e0b6f8` · source `src/ms2/unnamed/unit_140c5d230.h:113` · status full
+**class** · size 0x18 (pin) · bases `CPtred` (source) · vftable `0x142e0b6f8` · source `src/ms2/unnamed/unit_140c5d230.h:114` · status full
 
 RTTI `LapenshardSystemTabContents` · TD `0x143a725c8` · 1 RTTI vftables, 12 slots · 12 recovered slots · flags: no-fields, rtti-vftables
 
@@ -3032,7 +3032,7 @@ Vftable symbol(s): `??_7LapenshardSystemTabContents@@6B@`
 
 ## LapenshardSystemTabPanelBase
 
-**class** · size 0x28 (pin) · bases `CPtred` (source) · vftable `0x142e0b760` · source `src/ms2/unnamed/unit_140c5d230.h:55` · status full
+**class** · size 0x28 (pin) · bases `CPtred` (source) · vftable `0x142e0b760` · source `src/ms2/unnamed/unit_140c5d230.h:56` · status full
 
 RTTI `LapenshardSystemTabPanelBase` · TD `0x143a72600` · 1 RTTI vftables, 9 slots · 9 recovered slots · flags: rtti-vftables
 
@@ -3078,7 +3078,7 @@ Vftable symbol(s): `??_7LapenshardSystemTabPanelBase@@6B@`
 
 ## LapenshardUpgradeSlotPanel
 
-**class** · size 0xc8 (pin) · bases `LapenshardSystemTabPanelBase` (source) · vftable `0x142e0d368` · source `src/ms2/unnamed/unit_140c5d230.h:201` · status partial
+**class** · size 0xc8 (pin) · bases `LapenshardSystemTabPanelBase` (source) · vftable `0x142e0d368` · source `src/ms2/unnamed/unit_140c5d230.h:202` · status partial
 
 RTTI `LapenshardUpgradeSlotPanel` · TD `0x143a72a60` · 1 RTTI vftables, 9 slots · flags: rtti-vftables
 
@@ -3263,7 +3263,7 @@ flags: unit-local-view, size-unknown, offsets-incomplete
 
 ## NiShadowManager
 
-**class** · size unknown · vftable unknown · source `src/ms2/unnamed/unit_1414a1c30.cpp:417` · status partial
+**class** · size unknown · vftable unknown · source `src/ms2/unnamed/unit_1414a1c30.cpp:411` · status partial
 
 flags: unit-local-view, size-unknown, offsets-incomplete
 
@@ -3483,7 +3483,7 @@ RTTI `RemakeOptionContext` · TD `0x143a55448` · 1 RTTI vftables, 1 slots · fl
 | +0x48 | `int` | `m_value48` |  |
 | +0x4c | `int` | `m_value4c` |  |
 | +0x50 | `Unk_RemakeOptionList50` | `m_list50` |  |
-| +0x68 | `Unk_RemakeOptionList68` | `m_list68` |  |
+| +0x68 | `std::vector<MS2Ptr<`<br>`Probability::LogContext>`<br>`>` | `m_list68` | (C3: was<br>Unk_RemakeOptionList68) |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -3687,7 +3687,7 @@ COL `0x14325d358` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140ad5d00` | `StateTreeWateringData::`<br>`~StateTreeWateringData` | yes |
+| 0 | `0x140ad5d00` | `StateTreeWateringData::~StateTreeWateringData` | yes |
 | 1 | `0x140ad5330` | `StateTreeWateringData::vfunc_1` | yes |
 | 2 | `0x140ad5380` | `StateTreeWateringData::vfunc_2` | yes |
 
@@ -3787,7 +3787,7 @@ flags: unit-local-view, size-unknown, offsets-incomplete
 
 ## UIAdPushDialog
 
-**class** · size 0x3f0 (pin) · bases `UIDialog`, `UIDialogEventDispatcher` (source) · vftable `0x142e4add0` · source `src/ms2/unnamed/unit_140e3efd0.h:129` · status partial
+**class** · size 0x3f0 (pin) · bases `UIDialog`, `UIDialogEventDispatcher` (source) · vftable `0x142e4add0` · source `src/ms2/unnamed/unit_140e3efd0.h:124` · status partial
 
 TD `0x143a76158` · 3 RTTI vftables, 90 slots · flags: rtti-vftables
 
@@ -4209,7 +4209,7 @@ RTTI `UIChangeJobDialog` · TD `0x143a70050` · 2 RTTI vftables, 85 slots · fla
 | 0 | own | `~UIChangeJobDialog` | `0x140bd7eb0` | `virtual`<br>`~UIChangeJobDialog()` |
 | 1 | own | `GetTypeName` | `0x140bd7f00` | `virtual CString`<br>`GetTypeName()` |
 | 22 | own | `OnLoadComplete` | `0x140bd7f50` | `virtual void`<br>`OnLoadComplete()` |
-| 28 | own | `vfunc_28` | `0x140bd7fa0` | `virtual int vfunc_28(`<br>`const char* szMethod,`<br>`const Scaleform::GFx:`<br>`:Value* pArgs, unsigned`<br>`int nArgs)` |
+| 28 | own | `vfunc_28` | `0x140bd7fa0` | `virtual int vfunc_28(`<br>`const char* szMethod,`<br>`const Scaleform::GFx::`<br>`Value* pArgs, unsigned`<br>`int nArgs)` |
 | 48 | own | `vfunc_48` | `0x140bd8b70` | `virtual int vfunc_48()` |
 
 ### Vftable `0x142df3458` · subobject +0x0 · 84 slots
@@ -4464,8 +4464,8 @@ RTTI `UIHomeSummonDialog` · TD `0x143a84808` · 2 RTTI vftables, 85 slots · fl
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0x178 | `CString` | `m_178` | the name shown / preset |
-| +0x180 | `MS2Ptr<Unk_SumButton>` | `m_180` | "m_confirmButton" |
-| +0x190 | `MS2Ptr<Unk_SumText>` | `m_190` | "m_textInput" |
+| +0x180 | `MS2Ptr<ASButton>` | `m_180` | "m_confirmButton" |
+| +0x190 | `MS2Ptr<ASTextInput>` | `m_190` | "m_textInput" |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -4576,7 +4576,7 @@ COL `0x14328f268` · cdOffset 0
 |---:|---|---|---|
 | 0 | `0x141299dd0` | `UIHomeSummonDialog::OnMessage` | yes |
 
-*Other unit-local views:* `src/ms2/client/ms2/functioncubeobject.cpp:318`, `src/ms2/client/ms2/uiservice.cpp:2172`
+*Other unit-local views:* `src/ms2/client/ms2/functioncubeobject.cpp:314`, `src/ms2/client/ms2/uiservice.cpp:2172`
 
 ## UIHouseDemolishDialog
 
@@ -4849,7 +4849,7 @@ COL `0x143290198` · cdOffset 0
 
 ## UILapenshardEquipTab
 
-**class** · size 0x58 (pin) · bases `LapenshardSystemTabContents` (source) · vftable `0x142e0b850` · source `src/ms2/unnamed/unit_140c5d230.h:133` · status partial
+**class** · size 0x58 (pin) · bases `LapenshardSystemTabContents` (source) · vftable `0x142e0b850` · source `src/ms2/unnamed/unit_140c5d230.h:134` · status partial
 
 TD `0x143a72638` · 1 RTTI vftables, 12 slots · flags: rtti-vftables
 
@@ -4871,7 +4871,7 @@ TD `0x143a72638` · 1 RTTI vftables, 12 slots · flags: rtti-vftables
 | 2 | own | `vfunc_2` | `0x140c5dee0` | `virtual void vfunc_2(int nEvent)` |
 | 3 | own | `vfunc_3` | `0x140c5dfd0` | `virtual void vfunc_3(MS2Ptr<`<br>`ASUIComponent> ui)` |
 | 4 | own | `vfunc_4` | `0x140c5de10` | `virtual void vfunc_4()` |
-| 6 | own | `vfunc_6` | `0x140c5e140` | `virtual int vfunc_6(const char*`<br>`szMethod, const Scaleform::GFx:`<br>`:Value* pArgs, unsigned int nArgs)` |
+| 6 | own | `vfunc_6` | `0x140c5e140` | `virtual int vfunc_6(const char*`<br>`szMethod, const Scaleform::GFx::`<br>`Value* pArgs, unsigned int nArgs)` |
 | 8 | own | `vfunc_8` | `0x140c5e290` | `virtual int vfunc_8()` |
 | 9 | own | `vfunc_9` | `0x140c5e2b0` | `virtual void vfunc_9(CInPacket&`<br>`packet)` |
 | 10 | own | `vfunc_10` | `0x140c5e370` | `virtual void vfunc_10(void* a1,`<br>`bool b)` |
@@ -4897,7 +4897,7 @@ COL `0x143268d88` · cdOffset 0
 
 ## UILapenshardShieldBar
 
-**class** · size 0xa8 (pin) · bases `UIHeadUpDisplay`, `UIEntityEventListener` (source) · vftable `0x142e0bb90` · source `src/ms2/unnamed/unit_140c5d230.h:365` · status partial
+**class** · size 0xa8 (pin) · bases `UIHeadUpDisplay`, `UIEntityEventListener` (source) · vftable `0x142e0bb90` · source `src/ms2/unnamed/unit_140c5d230.h:355` · status partial
 
 TD `0x143a68830` · 3 RTTI vftables, 59 slots · flags: rtti-vftables
 
@@ -4914,8 +4914,8 @@ TD `0x143a68830` · 3 RTTI vftables, 59 slots · flags: rtti-vftables
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x78 | `MS2Ptr<Unk_LsBuff>` | `m_spBuff` |  |
-| +0x88 | `int` | `m_nPending` | the buff changed, "open" is<br>due |
+| +0x78 | `MS2Ptr<AdditionalCli>` | `m_spBuff` |  |
+| +0x88 | `int` | `m_nPending` | the buff changed, "open"<br>is due |
 | +0x90 | `CString` | `m_strBind` | the skill slot's bind id |
 | +0x98 | `Unk_IntervalTimer` | `m_tick` |  |
 | +0xa0 | `int` | `m_bImpending` |  |
@@ -5006,18 +5006,18 @@ COL `0x143269068` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140c6075c` | `UILapenshardShieldBar::`<br>`~UILapenshardShieldBar` | yes |
+| 0 | `0x140c6075c` | `UILapenshardShieldBar::~UILapenshardShieldBar` | yes |
 | 1 | `0x141930750` | `UIEntityEventListener::vfunc_1` | yes |
 | 2 | `0x141930770` | `UIEntityEventListener::vfunc_o70_2` | yes |
 | 3 | `0x141930790` | `UIEntityEventListener::vfunc_3` | yes |
 | 4 | `0x1419307c0` | `UIEntityEventListener::vfunc_4` | yes |
 | 5 | `0x1419307f0` | `UIEntityEventListener::vfunc_5` | yes |
 
-*Other unit-local views:* `src/ms2/client/ms2/additionalcli_2.cpp:99`, `src/ms2/client/ms2/uiservice.cpp:2023`, `src/ms2/client/ms2/uiupperhpbar.cpp:53`
+*Other unit-local views:* `src/ms2/client/ms2/additionalcli_2.cpp:99`, `src/ms2/client/ms2/uiservice.cpp:2023`, `src/ms2/client/ms2/uiupperhpbar.cpp:52`
 
 ## UILapenshardSystemDialog
 
-**class** · size 0x1c0 (scan) · bases `UIModalDialog`, `UIItemEventListener` (source) · vftable `0x142e0c2b8` · source `src/ms2/unnamed/unit_140c5d230.h:284` · status partial
+**class** · size 0x1c0 (scan) · bases `UIModalDialog`, `UIItemEventListener` (source) · vftable `0x142e0c2b8` · source `src/ms2/unnamed/unit_140c5d230.h:285` · status partial
 
 TD `0x143a6b058` · 3 RTTI vftables, 120 slots · flags: rtti-vftables
 
@@ -5201,7 +5201,7 @@ COL `0x143269190` · cdOffset 0
 
 ## UILapenshardUpgradeTab
 
-**class** · size 0xc8 (pin) · bases `LapenshardSystemTabContents` (source) · vftable `0x142e0b9` · source `src/ms2/unnamed/unit_140c5d230.h:237` · status partial
+**class** · size 0xc8 (pin) · bases `LapenshardSystemTabContents` (source) · vftable `0x142e0b9` · source `src/ms2/unnamed/unit_140c5d230.h:238` · status partial
 
 TD `0x143a729b8` · 1 RTTI vftables, 12 slots · flags: rtti-vftables
 
@@ -5218,7 +5218,7 @@ TD `0x143a729b8` · 1 RTTI vftables, 12 slots · flags: rtti-vftables
 | +0x48 | `int` | `m_nState` |  |
 | +0x50 | `MS2Ptr<ASUIComponent>` | `m_ui` |  |
 | +0x60 | `MS2Ptr<CItem>` | `m_spSource` |  |
-| +0x70 | `ATL::CAtlMap<unsigned`<br>`__int64, int>` | `m_ingredients` | item uid -> count |
+| +0x70 | `ATL::CAtlMap<unsigned __int64,`<br>`int>` | `m_ingredients` | item uid -> count |
 | +0xb8 | `int` | `m_nTotal` |  |
 | +0xbc | `int` | `m_n_bc` |  |
 | +0xc0 | `int` | `m_n_c0` |  |
@@ -5229,7 +5229,7 @@ TD `0x143a729b8` · 1 RTTI vftables, 12 slots · flags: rtti-vftables
 | 2 | own | `vfunc_2` | `0x140c68260` | `virtual void vfunc_2(int nEvent)` |
 | 3 | own | `vfunc_3` | `0x140c68390` | `virtual void vfunc_3(MS2Ptr<`<br>`ASUIComponent> ui)` |
 | 4 | own | `vfunc_4` | `0x140c68190` | `virtual void vfunc_4()` |
-| 6 | own | `vfunc_6` | `0x140c68500` | `virtual int vfunc_6(const char*`<br>`szMethod, const Scaleform::GFx:`<br>`:Value* pArgs, unsigned int nArgs)` |
+| 6 | own | `vfunc_6` | `0x140c68500` | `virtual int vfunc_6(const char*`<br>`szMethod, const Scaleform::GFx::`<br>`Value* pArgs, unsigned int nArgs)` |
 | 8 | own | `vfunc_8` | `0x140c68860` | `virtual int vfunc_8()` |
 | 9 | own | `vfunc_9` | `0x140c68870` | `virtual void vfunc_9(CInPacket&`<br>`packet)` |
 | 10 | own | `vfunc_10` | `0x140c68a30` | `virtual void vfunc_10(void* a1,`<br>`bool b)` |
@@ -5425,7 +5425,7 @@ RTTI `UIStanceBar` · TD `0x143a68758` · 2 RTTI vftables, 53 slots · flags: rt
 | 1 | own | `GetTypeName` | `0x140ba2290` | `virtual CString GetTypeName(`<br>`)` |
 | 3 | own | `vfunc_3` | `0x140ba22e0` | `virtual void vfunc_3()` |
 | 15 | own | `vfunc_15` | `0x140ba2380` | `virtual void vfunc_15()` |
-| 28 | own | `vfunc_28` | `0x140ba2330` | `virtual int vfunc_28(const`<br>`char* szMethod, const`<br>`Scaleform::GFx::Value*`<br>`pArgs, unsigned int nArgs)` |
+| 28 | own | `vfunc_28` | `0x140ba2330` | `virtual int vfunc_28(const`<br>`char* szMethod, const`<br>`Scaleform::GFx::Value* pArgs,`<br>`unsigned int nArgs)` |
 
 ### Vftable `0x142deab50` · subobject +0x0 · 52 slots
 
@@ -6017,15 +6017,15 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
 ## Unk_AasImage
 
-**class** · size 0x90 (comment) · bases `AScript` (source) · vftable unknown · source `src/ms2/unnamed/unit_140cff310_gfxutilwrappers.cpp:65` · status full
+**class** · size 0x90 (comment) · bases `AScript` (source) · vftable unknown · source `src/ms2/unnamed/unit_140cff310_gfxutilwrappers.cpp:48` · status full
 
 flags: placeholder-name, unit-local-view, no-fields
 
-*Other unit-local views:* `src/ms2/client/ms2/uinoticedialog.cpp:40`, `src/ms2/client/ms2/uitencentaas2dialog.cpp:27`, `src/ms2/client/ms2/uitencentcashchargedialog.cpp:23`
+*Other unit-local views:* `src/ms2/client/ms2/uinoticedialog.cpp:31`, `src/ms2/client/ms2/uitencentaas2dialog.cpp:27`, `src/ms2/client/ms2/uitencentcashchargedialog.cpp:23`
 
 ## Unk_AasImagePtrView
 
-**struct** · size unknown · vftable unknown · source `src/ms2/unnamed/unit_140cff310_gfxutilwrappers.cpp:729` · status partial
+**struct** · size unknown · vftable unknown · source `src/ms2/unnamed/unit_140cff310_gfxutilwrappers.cpp:689` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -6033,12 +6033,6 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 |---|---|---|---|
 | - | `void*` | `m_0` |  |
 | - | `Unk_AasImage*` | `m_p` |  |
-
-## Unk_AasSource
-
-**class** · size unknown · bases `CPtred` (source) · vftable unknown · source `src/ms2/unnamed/unit_140cff310_gfxutilwrappers.cpp:66` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_AdActor
 
@@ -6048,13 +6042,101 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_AdItemInfo
 
-**class** · size unknown · vftable unknown · source `src/ms2/unnamed/unit_140e3efd0.h:60` · status partial
+**class** · size unknown · vftable unknown · source `src/ms2/unnamed/unit_140e3efd0.h:55` · status partial
 
 flags: placeholder-name, size-unknown, offsets-incomplete
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | - | `char` | `m_pad_00[0x18]` |  |
+
+## Unk_AdLevelView
+
+**struct** · size unknown · vftable unknown · source `src/ms2/unnamed/unit_140e3efd0_uiadpushdialog.cpp:111` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown
+
+| Slot | Vtable | Function | Address | Signature |
+|---|---|---|---|---|
+| 0 | own | `Unk_Slot0` | - | `virtual void Unk_Slot0()` |
+| 1 | own | `Unk_Slot1` | - | `virtual void Unk_Slot1()` |
+| 2 | own | `Unk_Slot2` | - | `virtual void Unk_Slot2()` |
+| 3 | own | `Unk_Slot3` | - | `virtual void Unk_Slot3()` |
+| 4 | own | `Unk_Slot4` | - | `virtual void Unk_Slot4()` |
+| 5 | own | `Unk_Slot5` | - | `virtual void Unk_Slot5()` |
+| 6 | own | `Unk_Slot6` | - | `virtual void Unk_Slot6()` |
+| 7 | own | `Unk_Slot7` | - | `virtual void Unk_Slot7()` |
+| 8 | own | `Unk_Slot8` | - | `virtual void Unk_Slot8()` |
+| 9 | own | `Unk_Slot9` | - | `virtual void Unk_Slot9()` |
+| 10 | own | `Unk_Slot10` | - | `virtual void Unk_Slot10()` |
+| 11 | own | `Unk_Slot11` | - | `virtual void Unk_Slot11()` |
+| 12 | own | `Unk_Slot12` | - | `virtual void Unk_Slot12()` |
+| 13 | own | `Unk_Slot13` | - | `virtual void Unk_Slot13()` |
+| 14 | own | `Unk_Slot14` | - | `virtual void Unk_Slot14()` |
+| 15 | own | `Unk_Slot15` | - | `virtual void Unk_Slot15()` |
+| 16 | own | `Unk_Slot16` | - | `virtual void Unk_Slot16()` |
+| 17 | own | `Unk_Slot17` | - | `virtual void Unk_Slot17()` |
+| 18 | own | `Unk_Slot18` | - | `virtual void Unk_Slot18()` |
+| 19 | own | `Unk_Slot19` | - | `virtual void Unk_Slot19()` |
+| 20 | own | `Unk_Slot20` | - | `virtual void Unk_Slot20()` |
+| 21 | own | `Unk_Slot21` | - | `virtual void Unk_Slot21()` |
+| 22 | own | `Unk_Slot22` | - | `virtual void Unk_Slot22()` |
+| 23 | own | `Unk_Slot23` | - | `virtual void Unk_Slot23()` |
+| 24 | own | `Unk_Slot24` | - | `virtual void Unk_Slot24()` |
+| 25 | own | `Unk_Slot25` | - | `virtual void Unk_Slot25()` |
+| 26 | own | `Unk_Slot26` | - | `virtual void Unk_Slot26()` |
+| 27 | own | `Unk_Slot27` | - | `virtual void Unk_Slot27()` |
+| 28 | own | `Unk_Slot28` | - | `virtual void Unk_Slot28()` |
+| 29 | own | `Unk_Slot29` | - | `virtual void Unk_Slot29()` |
+| 30 | own | `Unk_Slot30` | - | `virtual void Unk_Slot30()` |
+| 31 | own | `Unk_Slot31` | - | `virtual void Unk_Slot31()` |
+| 32 | own | `Unk_Slot32` | - | `virtual void Unk_Slot32()` |
+| 33 | own | `Unk_Slot33` | - | `virtual void Unk_Slot33()` |
+| 34 | own | `Unk_Slot34` | - | `virtual void Unk_Slot34()` |
+| 35 | own | `Unk_Slot35` | - | `virtual void Unk_Slot35()` |
+| 36 | own | `Unk_Slot36` | - | `virtual void Unk_Slot36()` |
+| 37 | own | `Unk_Slot37` | - | `virtual void Unk_Slot37()` |
+| 38 | own | `Unk_Slot38` | - | `virtual void Unk_Slot38()` |
+| 39 | own | `Unk_Slot39` | - | `virtual void Unk_Slot39()` |
+| 40 | own | `Unk_Slot40` | - | `virtual void Unk_Slot40()` |
+| 41 | own | `Unk_Slot41` | - | `virtual void Unk_Slot41()` |
+| 42 | own | `Unk_Slot42` | - | `virtual void Unk_Slot42()` |
+| 43 | own | `Unk_Slot43` | - | `virtual void Unk_Slot43()` |
+| 44 | own | `Unk_Slot44` | - | `virtual void Unk_Slot44()` |
+| 45 | own | `Unk_Slot45` | - | `virtual void Unk_Slot45()` |
+| 46 | own | `Unk_Slot46` | - | `virtual void Unk_Slot46()` |
+| 47 | own | `Unk_Slot47` | - | `virtual void Unk_Slot47()` |
+| 48 | own | `Unk_Slot48` | - | `virtual void Unk_Slot48()` |
+| 49 | own | `Unk_Slot49` | - | `virtual void Unk_Slot49()` |
+| 50 | own | `Unk_Slot50` | - | `virtual void Unk_Slot50()` |
+| 51 | own | `Unk_Slot51` | - | `virtual void Unk_Slot51()` |
+| 52 | own | `Unk_Slot52` | - | `virtual void Unk_Slot52()` |
+| 53 | own | `Unk_Slot53` | - | `virtual void Unk_Slot53()` |
+| 54 | own | `Unk_Slot54` | - | `virtual void Unk_Slot54()` |
+| 55 | own | `Unk_Slot55` | - | `virtual void Unk_Slot55()` |
+| 56 | own | `Unk_Slot56` | - | `virtual void Unk_Slot56()` |
+| 57 | own | `Unk_Slot57` | - | `virtual void Unk_Slot57()` |
+| 58 | own | `Unk_Slot58` | - | `virtual void Unk_Slot58()` |
+| 59 | own | `Unk_Slot59` | - | `virtual void Unk_Slot59()` |
+| 60 | own | `Unk_Slot60` | - | `virtual void Unk_Slot60()` |
+| 61 | own | `Unk_Slot61` | - | `virtual void Unk_Slot61()` |
+| 62 | own | `Unk_Slot62` | - | `virtual void Unk_Slot62()` |
+| 63 | own | `Unk_Slot63` | - | `virtual void Unk_Slot63()` |
+| 64 | own | `Unk_Slot64` | - | `virtual void Unk_Slot64()` |
+| 65 | own | `Unk_Slot65` | - | `virtual void Unk_Slot65()` |
+| 66 | own | `Unk_Slot66` | - | `virtual void Unk_Slot66()` |
+| 67 | own | `Unk_Slot67` | - | `virtual void Unk_Slot67()` |
+| 68 | own | `Unk_Slot68` | - | `virtual void Unk_Slot68()` |
+| 69 | own | `Unk_Slot69` | - | `virtual void Unk_Slot69()` |
+| 70 | own | `Unk_Slot70` | - | `virtual void Unk_Slot70()` |
+| 71 | own | `Unk_Slot71` | - | `virtual void Unk_Slot71()` |
+| 72 | own | `Unk_Slot72` | - | `virtual void Unk_Slot72()` |
+| 73 | own | `Unk_Slot73` | - | `virtual void Unk_Slot73()` |
+| 74 | own | `Unk_Slot74` | - | `virtual void Unk_Slot74()` |
+| 75 | own | `Unk_Slot75` | - | `virtual void Unk_Slot75()` |
+| 76 | own | `Unk_Slot76` | - | `virtual void Unk_Slot76()` |
+| 77 | own | `Unk_Slot77` | - | `virtual void Unk_Slot77()` |
+| 78 | own | `vfunc_78` | - | `virtual unsigned short vfunc_78()` |
 
 ---
 [Class Atlas](Class-Atlas) · [Class Atlas - unnamed](Class-Atlas---unnamed)

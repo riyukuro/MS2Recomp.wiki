@@ -205,9 +205,9 @@ Vftable symbol(s): `??_7AdditionalCli@@6B@`
 | +0x00 | `Map` | `m_map` | key -> record (block<br>size 10) |
 | +0x30 | `PCBase*` | `m_pOwner` |  |
 | +0x38 | `float` | `m_fAlpha` | (1.0) |
-| +0x40 | `AdditionalLevelData:`<br>`:StatusProperty` | `m_status` |  |
-| +0xa0 | `AdditionalLevelData:`<br>`:MotionProperty` | `m_motion` |  |
-| +0x168 | `AdditionalLevelData:`<br>`:ConsumeProperty` | `m_consume` |  |
+| +0x40 | `AdditionalLevelData::`<br>`StatusProperty` | `m_status` |  |
+| +0xa0 | `AdditionalLevelData::`<br>`MotionProperty` | `m_motion` |  |
+| +0x168 | `AdditionalLevelData::`<br>`ConsumeProperty` | `m_consume` |  |
 | +0x174 | `int` | `m_nInvincible` |  |
 | +0x178 | `bool` | `m_bPvpOnOff` |  |
 | +0x179 | `bool` | `m_bDisableRevivalHere` |  |
@@ -242,8 +242,6 @@ COL `0x143253e10` · cdOffset 0
 | 0 | `0x14096e920` | `AdditionalCustomCli::~AdditionalCustomCli` | - |
 
 Vftable symbol(s): `??_7AdditionalCustomCli@@6B@`
-
-*Other unit-local views:* `src/ms2/client/ms2/uimainplayerinfo.cpp:273`
 
 ## AfterImageItem
 
@@ -609,11 +607,11 @@ COL `0x1432550c8` · cdOffset 0
 | 38 | `0x141c2f8b0` | `NiInterpController::UpdateValue` | - |
 | 39 | `0x14098a9c0` | `AlphaTourController::UpdateValue` | yes |
 | 40 | `0x141c2f900` | `NiInterpController::UpdateValue` | - |
-| 41 | `0x141c2fe80` | `NiFloatInterpController::`<br>`CreatePoseEvaluator` | - |
+| 41 | `0x141c2fe80` | `NiFloatInterpController::CreatePoseEvaluator` | - |
 | 42 | `0x141c2fee0` | `NiFloatInterpController::`<br>`CreatePoseInterpolator` | - |
 | 43 | `0x141c2fff0` | `NiFloatInterpController::`<br>`SynchronizePoseInterpolator` | - |
 | 44 | `0x141c2fe00` | `NiFloatInterpController::`<br>`CreateBlendInterpolator` | - |
-| 45 | `0x141c2faf0` | `NiSingleInterpController::`<br>`GuaranteeTimeRange` | - |
+| 45 | `0x141c2faf0` | `NiSingleInterpController::GuaranteeTimeRange` | - |
 | 46 | `0x141c2ff90` | `NiFloatInterpController::`<br>`InterpolatorIsCorrectType` | - |
 | 47 | `0x14098a990` | `AlphaTourController::`<br>`InterpTargetIsCorrectType` | yes |
 | 48 | `0x14098ab10` | `AlphaTourController::GetTargetFloatValue` | yes |
@@ -734,8 +732,8 @@ COL `0x1432af080` · cdOffset 0
 | 0 | `0x14169dde0` | `AntiAliasRenderStep::~AntiAliasRenderStep` | yes |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
 | 2 | `0x14169de50` | `AntiAliasRenderStep::GetRTTI` | yes |
-| 3 | `0x141d44560` | `NiClickRenderStep::`<br>`SetOutputRenderTargetGroup` | - |
-| 4 | `0x141d44380` | `NiClickRenderStep::`<br>`GetOutputRenderTargetGroup` | - |
+| 3 | `0x141d44560` | `NiClickRenderStep::SetOutputRenderTargetGroup` | - |
+| 4 | `0x141d44380` | `NiClickRenderStep::GetOutputRenderTargetGroup` | - |
 | 5 | `0x141d44370` | `NiClickRenderStep::GetNumObjectsDrawn` | - |
 | 6 | `0x141d44360` | `NiClickRenderStep::GetCullTime` | - |
 | 7 | `0x141d443e0` | `NiClickRenderStep::GetRenderTime` | - |
@@ -785,7 +783,7 @@ RTTI `ASAdditionalEffectSlot` · TD `0x143a69a50` · 1 RTTI vftables, 26 slots �
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~ASAdditionalEffectSlot` | - | `virtual`<br>`~ASAdditionalEffectSlot(`<br>`)` |
-| 25 | own | `vfunc_25` | - | `virtual void vfunc_25(`<br>`Scaleform::GFx::`<br>`Value** ppOut)` |
+| 25 | own | `vfunc_25` | - | `virtual void vfunc_25(`<br>`Scaleform::GFx::Value**`<br>`ppOut)` |
 
 ### Vftable `0x142db7f10` · subobject +0x0 · 26 slots
 
@@ -824,7 +822,7 @@ Vftable symbol(s): `??_7ASAdditionalEffectSlot@@6B@`
 
 ## ASCashShopBillData
 
-**class** · size 0x58 (pin) · bases `ASBillData` (source) · vftable `0x142ea2380` · source `src/ms2/client/ms2/uicashshopdialog.h:49` · status partial
+**class** · size 0x58 (pin) · bases `ASBillData` (source) · vftable `0x142ea2380` · source `src/ms2/client/ms2/uicashshopdialog.h:48` · status partial
 
 RTTI `ASCashShopBillData` · TD `0x143a815b8` · 1 RTTI vftables, 10 slots · flags: rtti-vftables
 
@@ -945,11 +943,9 @@ Vftable symbol(s): `??_7ASCountDownTimer@@6B@`
 
 ## ASEffect
 
-**class** · size 0xf0 (pin) · bases `ASMovieClip` (source) · vftable `0x142db6f30` · source `src/ms2/client/ms2/aseffect.h:49` · status partial
+**class** · size 0xf0 (pin) · bases `ASMovieClip` (source) · vftable `0x142db6f30` · source `src/ms2/client/ms2/aseffect.h:29` · status partial
 
-RTTI `base` · TD `0x143a697a8` · 1 RTTI vftables, 16 slots · flags: rtti-vftables
-
-> // The buff record (AdditionalCli, RTTI base CPtred). Only the members ASEffect reads.
+RTTI `ASEffect` · TD `0x143a697a8` · 1 RTTI vftables, 16 slots · flags: rtti-vftables
 
 **RTTI bases** (mdisp/pdisp/vdisp from the class descriptor):
 
@@ -966,7 +962,7 @@ RTTI `base` · TD `0x143a697a8` · 1 RTTI vftables, 16 slots · flags: rtti-vfta
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x80 | `MS2Ptr<Unk_AsBuff>` | `m_buff` |  |
+| +0x80 | `MS2Ptr<AdditionalCli>` | `m_buff` |  |
 | +0x90 | `int` | `m_90` | start time (ms clock) |
 | +0x94 | `Unk_AsTimer` | `m_94` | text refresh timer |
 | +0xa0 | `MS2Ptr<ASMovieClip>` | `m_a0` | m_cooldown |
@@ -1009,7 +1005,7 @@ Vftable symbol(s): `??_7ASEffect@@6B@`
 
 ## ASEffectManager
 
-**class** · size 0x120 (pin) · bases `ASMovieClip` (source) · vftable `0x142db7470` · source `src/ms2/client/ms2/aseffect.h:92` · status partial
+**class** · size 0x120 (pin) · bases `ASMovieClip` (source) · vftable `0x142db7470` · source `src/ms2/client/ms2/aseffect.h:72` · status partial
 
 RTTI `ASEffectManager` · TD `0x143a697c8` · 1 RTTI vftables, 16 slots · flags: rtti-vftables
 
@@ -1107,7 +1103,7 @@ Vftable symbol(s): `??_7ASEquipIcon@@6B@`
 
 ## ASMailAdBillData
 
-**class** · size 0x58 (pin) · bases `ASBillData` (source) · vftable `0x142fbef30` · source `src/ms2/client/ms2/uimaillistdialog.h:31` · status full
+**class** · size 0x58 (pin) · bases `ASBillData` (source) · vftable `0x142fbef30` · source `src/ms2/client/ms2/uimaillistdialog.h:30` · status full
 
 RTTI `ASMailAdBillData` · TD `0x143a9ac00` · 1 RTTI vftables, 10 slots · flags: rtti-vftables
 
@@ -1172,7 +1168,7 @@ COL `0x1432698f8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140c701c0` | `ASMentoringMenteePage::`<br>`~ASMentoringMenteePage` | yes |
+| 0 | `0x140c701c0` | `ASMentoringMenteePage::~ASMentoringMenteePage` | yes |
 
 Vftable symbol(s): `??_7ASMentoringMenteePage@@6B@`
 
@@ -1204,7 +1200,7 @@ COL `0x143269b08` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140c72710` | `ASMentoringMentorPage::`<br>`~ASMentoringMentorPage` | yes |
+| 0 | `0x140c72710` | `ASMentoringMentorPage::~ASMentoringMentorPage` | yes |
 
 Vftable symbol(s): `??_7ASMentoringMentorPage@@6B@`
 
@@ -1236,7 +1232,7 @@ COL `0x1432790c0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140e63a90` | `ASMentoringRewardPage::`<br>`~ASMentoringRewardPage` | yes |
+| 0 | `0x140e63a90` | `ASMentoringRewardPage::~ASMentoringRewardPage` | yes |
 
 Vftable symbol(s): `??_7ASMentoringRewardPage@@6B@`
 
@@ -1572,7 +1568,7 @@ COL `0x143288a60` · cdOffset 0
 
 Vftable symbol(s): `??_7AutomaticCreateCubeInfo@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/cubemapinformationservice_3.cpp:75`
+*Other unit-local views:* `src/ms2/client/ms2/cubemapinformationservice_3.cpp:77`
 
 ## AvatarCube
 
@@ -2654,7 +2650,7 @@ RTTI `BlackMarketPageMesoSearch` · TD `0x143a7da48` · 2 RTTI vftables, 40 slot
 | 1 | own | `OnInit` | `0x140f18720` | `virtual void OnInit()` |
 | 2 | own | `vfunc_2` | `0x140f19320` | `virtual void vfunc_2()` |
 | 3 | own | `vfunc_3` | `0x140f19550` | `virtual void vfunc_3()` |
-| 4 | own | `vfunc_4` | `0x140f195d0` | `virtual int vfunc_4(const`<br>`char* szMethod, const`<br>`Scaleform::GFx::Value*`<br>`pArgs, unsigned int nArgs)` |
+| 4 | own | `vfunc_4` | `0x140f195d0` | `virtual int vfunc_4(const`<br>`char* szMethod, const`<br>`Scaleform::GFx::Value* pArgs,`<br>`unsigned int nArgs)` |
 | 7 | own | `vfunc_7` | `0x140f19a80` | `virtual void vfunc_7(`<br>`NotifyObject* pNotify)` |
 | 14 | own | `vfunc_oa0_14` | `0x140f19a50` | `virtual void vfunc_oa0_14(`<br>`void* a1, int a2)` |
 
@@ -2780,8 +2776,8 @@ COL `0x1432af128` · cdOffset 0
 | 0 | `0x14169f2e0` | `BloomRenderStep::~BloomRenderStep` | yes |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
 | 2 | `0x14169f340` | `BloomRenderStep::GetRTTI` | yes |
-| 3 | `0x141d44560` | `NiClickRenderStep::`<br>`SetOutputRenderTargetGroup` | - |
-| 4 | `0x141d44380` | `NiClickRenderStep::`<br>`GetOutputRenderTargetGroup` | - |
+| 3 | `0x141d44560` | `NiClickRenderStep::SetOutputRenderTargetGroup` | - |
+| 4 | `0x141d44380` | `NiClickRenderStep::GetOutputRenderTargetGroup` | - |
 | 5 | `0x141d44370` | `NiClickRenderStep::GetNumObjectsDrawn` | - |
 | 6 | `0x141d44360` | `NiClickRenderStep::GetCullTime` | - |
 | 7 | `0x141d443e0` | `NiClickRenderStep::GetRenderTime` | - |
@@ -2841,7 +2837,7 @@ RTTI `BoneRotateInterpolator` · TD `0x143a6a748` · 1 RTTI vftables, 42 slots �
 | +0x130 | `Timer` | `m_tmAim` | smooth aim changes |
 | +0x168 | `float` | `m_fPitchBias` |  |
 | +0x16c | `float` | `m_fYawBias` |  |
-| +0x170 | `int` | `m_nObjectId` | game object whose entity owns<br>the model |
+| +0x170 | `int` | `m_nObjectId` | game object whose entity owns the<br>model |
 | +0x174 | `bool` | `m_bHasValue` | a look-at value was written |
 
 | Slot | Vtable | Function | Address | Signature |
@@ -2861,7 +2857,7 @@ COL `0x143258ee0` · cdOffset 0
 | 3 | `0x141c49af0` | `NiTransformInterpolator::CreateClone` | - |
 | 4 | `0x141c4a230` | `NiTransformInterpolator::LoadBinary` | - |
 | 5 | `0x141c4a220` | `NiTransformInterpolator::LinkObject` | - |
-| 6 | `0x141c4a2a0` | `NiTransformInterpolator::`<br>`RegisterStreamables` | - |
+| 6 | `0x141c4a2a0` | `NiTransformInterpolator::RegisterStreamables` | - |
 | 7 | `0x141c4a2f0` | `NiTransformInterpolator::SaveBinary` | - |
 | 8 | `0x141c4a150` | `NiTransformInterpolator::IsEqual` | - |
 | 9 | `0x141c4a0e0` | `NiTransformInterpolator::GetViewerStrings` | - |
@@ -3908,7 +3904,7 @@ Vftable symbol(s): `??_7CArrowFillTargetContext@@6B@`
 
 ## CashBannerInfo
 
-**class** · size 0x38 (pin) · bases `CPtred` (source) · vftable `0x142ea20b8` · source `src/ms2/client/ms2/uicashshopdialog.h:33` · status full
+**class** · size 0x38 (pin) · bases `CPtred` (source) · vftable `0x142ea20b8` · source `src/ms2/client/ms2/uicashshopdialog.h:32` · status full
 
 RTTI `CashBannerInfo` · TD `0x143a81ae0` · 1 RTTI vftables, 1 slots · flags: rtti-vftables
 
@@ -4341,7 +4337,7 @@ RTTI `CBeamEffect` · TD `0x143a6a3a0` · 1 RTTI vftables, 13 slots · 13 recove
 | +0x50 | `float` | `m_fHalfWidth` | param width / 2 |
 | +0x54 | `int` | `m_nQuality` | param quality (samples per<br>curve segment) |
 | +0x58 | `int` | `m_nUVSets` | = 1 |
-| +0x60 | `ATL::CAtlArray<`<br>`Vector3>*` | `m_pPoints` | the target's point list |
+| +0x60 | `ATL::CAtlArray<Vector3>`<br>`*` | `m_pPoints` | the target's point list |
 | +0x68 | `MS2Ptr<CBeamEffectParam>` | `m_spParam` | (pointer at +0x70) |
 
 | Slot | Vtable | Function | Address | Signature |
@@ -4744,7 +4740,7 @@ COL `0x1432594e8` · cdOffset 0
 
 Vftable symbol(s): `??_7CBossTargetCamera@@6B@`
 
-*Other unit-local views:* `src/ms2/unnamed/unit_14108e1e0_npcactorandvibrate.cpp:382`
+*Other unit-local views:* `src/ms2/unnamed/unit_14108e1e0_npcactorandvibrate.cpp:375`
 
 ## CBreedingCubeObject
 
@@ -4978,7 +4974,7 @@ Vftable symbol(s): `??_7CCameraEffect@@6B@`
 
 ## CCameraMode
 
-**class** · size 0x78 (pin) · bases `CPtred` (source) · vftable `0x142dd6ab8` · source `src/ms2/client/ms2/cameramode.h:170` · status full
+**class** · size 0x78 (pin) · bases `CPtred` (source) · vftable `0x142dd6ab8` · source `src/ms2/client/ms2/cameramode.h:147` · status full
 
 RTTI `CCameraMode` · TD `0x143a67ee0` · 1 RTTI vftables, 37 slots · 37 recovered slots · flags: offsets-incomplete, rtti-vftables
 
@@ -5088,11 +5084,11 @@ COL `0x14325dd50` · cdOffset 0
 
 Vftable symbol(s): `??_7CCameraMode@@6B@`
 
-*Other unit-local views:* `src/ms2/unnamed/unit_14108e1e0_npcactorandvibrate.cpp:380`
+*Other unit-local views:* `src/ms2/unnamed/unit_14108e1e0_npcactorandvibrate.cpp:373`
 
 ## CCameraMoveEffect
 
-**class** · size 0x30 (pin) · bases `CEffect` (source) · vftable `0x142dd6de0` · source `src/ms2/client/ms2/cameramoveeffectparam.h:73` · status full
+**class** · size 0x30 (pin) · bases `CEffect` (source) · vftable `0x142dd6de0` · source `src/ms2/client/ms2/cameramoveeffectparam.h:72` · status full
 
 RTTI `CCameraMoveEffect` · TD `0x143a6c8c0` · 1 RTTI vftables, 13 slots · 13 recovered slots · flags: no-fields, rtti-vftables
 
@@ -5138,7 +5134,7 @@ Vftable symbol(s): `??_7CCameraMoveEffect@@6B@`
 
 ## CCameraMoveEffectParam
 
-**class** · size 0x88 (scan) · bases `CEffectParam` (source) · vftable `0x142dd6d98` · source `src/ms2/client/ms2/cameramoveeffectparam.h:49` · status full
+**class** · size 0x88 (scan) · bases `CEffectParam` (source) · vftable `0x142dd6d98` · source `src/ms2/client/ms2/cameramoveeffectparam.h:48` · status full
 
 RTTI `CCameraMoveEffectParam` · TD `0x143a6c890` · 1 RTTI vftables, 8 slots · 8 recovered slots · flags: rtti-vftables
 
@@ -5213,7 +5209,7 @@ COL `0x14325de90` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140affd40` | `CCameraTargetBounding::`<br>`~CCameraTargetBounding` | yes |
+| 0 | `0x140affd40` | `CCameraTargetBounding::~CCameraTargetBounding` | yes |
 | 1 | `0x14280ef52` | `Unk_CMISAnchorSvc::DecRefCount` | - |
 | 2 | `0x14280ef52` | `Unk_CMISAnchorSvc::DecRefCount` | - |
 | 3 | `0x140afef30` | `CCameraTargetBounding::GetDistance` | yes |
@@ -5244,7 +5240,7 @@ RTTI `CCameraTargetBoundingBox` · TD `0x143a6c918` · 1 RTTI vftables, 5 slots 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~CCameraTargetBoundingBox` | `0x140aff070` | `virtual`<br>`~CCameraTargetBoundingBox(`<br>`)` |
-| 1 | own | `InitFromEntity` | - | `virtual int`<br>`InitFromEntity(egf:`<br>`:Entity* pEntity)` |
+| 1 | own | `InitFromEntity` | - | `virtual int`<br>`InitFromEntity(egf::`<br>`Entity* pEntity)` |
 | 2 | own | `Contains` | - | `virtual int Contains(`<br>`Vector3 pt)` |
 | 3 | own | `GetClosest` | - | `virtual Vector3`<br>`GetClosest(const`<br>`Vector3& pt)` |
 
@@ -5284,7 +5280,7 @@ RTTI `CCameraTargetBoundingCylinder` · TD `0x143a6c980` · 1 RTTI vftables, 5 s
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~CCameraTargetBoundingCylinder` | `0x140aff890` | `virtual`<br>`~CCameraTargetBoundingCylinder(`<br>`)` |
-| 1 | own | `InitFromEntity` | - | `virtual int`<br>`InitFromEntity(egf:`<br>`:Entity* pEntity)` |
+| 1 | own | `InitFromEntity` | - | `virtual int`<br>`InitFromEntity(egf::`<br>`Entity* pEntity)` |
 | 2 | own | `Contains` | - | `virtual int Contains(`<br>`Vector3 pt)` |
 | 3 | own | `GetClosest` | - | `virtual Vector3`<br>`GetClosest(const`<br>`Vector3& pt)` |
 
@@ -5323,7 +5319,7 @@ RTTI `CCameraTargetBoundingSphere` · TD `0x143a6c948` · 1 RTTI vftables, 5 slo
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~CCameraTargetBoundingSphere` | `0x140aff600` | `virtual`<br>`~CCameraTargetBoundingSphere(`<br>`)` |
-| 1 | own | `InitFromEntity` | - | `virtual int`<br>`InitFromEntity(egf:`<br>`:Entity* pEntity)` |
+| 1 | own | `InitFromEntity` | - | `virtual int`<br>`InitFromEntity(egf::`<br>`Entity* pEntity)` |
 | 2 | own | `Contains` | - | `virtual int Contains(`<br>`Vector3 pt)` |
 | 3 | own | `GetClosest` | - | `virtual Vector3`<br>`GetClosest(const`<br>`Vector3& pt)` |
 
@@ -5360,7 +5356,7 @@ RTTI `CCapRotationController` · TD `0x143a6c9b8` · 1 RTTI vftables, 42 slots �
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0xb8 | `efd::SmartPointer<NiMesh>` | `m_spMesh` | the cap mesh |
-| +0xc0 | `MS2Ptr<Unk_PickTarget>` | `m_spPart` | the cap attach part |
+| +0xc0 | `MS2Ptr<CEquipModel>` | `m_spPart` | the cap attach part |
 | +0xd0 | `float` | `m_fSpeed` | = 0.5 |
 | +0xd4 | `float` | `m_fRadius` |  |
 | +0xd8 | `Vector3` | `m_kDragDir` |  |
@@ -5719,7 +5715,7 @@ Vftable symbol(s): `??_7CCashUnlockDialog@@6B@`
 
 ## CCCharacterManagementPacket
 
-**class** · size 0x78 (comment) · vftable unknown · source `src/ms2/client/ms2/uicameraeditdialog.cpp:1201` · status full
+**class** · size 0x78 (comment) · vftable unknown · source `src/ms2/client/ms2/uicameraeditdialog.cpp:1202` · status full
 
 RTTI `CCCharacterManagementPacket` · flags: unit-local-view, no-fields
 
@@ -5843,7 +5839,7 @@ RTTI `CChatEmoticonCli` · TD `0x143a777e8` · 1 RTTI vftables, 1 slots · flags
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0x18 | `std::list<unsigned>` | `m_ids` |  |
-| +0x28 | `std::list<MS2Ptr<ChatEmoticonGroupInfo>`<br>`>` | `m_groups` |  |
+| +0x28 | `std::list<MS2Ptr<ChatEmoticonGroupInfo> >` | `m_groups` |  |
 | +0x38 | `std::map<unsigned, MS2Ptr<`<br>`ChatEmoticonGroupInfo> >` | `m_groupById` |  |
 
 | Slot | Vtable | Function | Address | Signature |
@@ -5860,7 +5856,7 @@ COL `0x143272b10` · cdOffset 0
 
 Vftable symbol(s): `??_7CChatEmoticonCli@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:925`
+*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:921`
 
 ## CCinematicComponent
 

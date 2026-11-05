@@ -38,8 +38,8 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `DWORD` | `nId` |  |  | `LoadMapLocalTargetCamera`<br>0x140aec0e0 | 1781 |
-| `fov` | `void*` | `setup.m_setting.m_0` |  |  | `LoadMapLocalTargetCamera`<br>0x140aec0e0 | 1800 |
-| `rotation` | `efd::`<br>`Point3` | `setup.m_setting.m_18` |  |  | `LoadMapLocalTargetCamera`<br>0x140aec0e0 | 1801 |
-| `targetDistance` | `int` | `setup.m_38` |  |  | `LoadMapLocalTargetCamera`<br>0x140aec0e0 | 1802 |
-| `offsetPosition` | `efd::`<br>`Point3` | `setup.m_40` |  |  | `LoadMapLocalTargetCamera`<br>0x140aec0e0 | 1803 |
+| `id` | `DWORD` | `nId` |  |  | `LoadMapLocalTargetCamera`<br>0x140aec0e0 | 1783 |
+| `fov` | `void*` | `setup.m_setting.m_0` |  |  | `LoadMapLocalTargetCamera`<br>0x140aec0e0 | 1802 |
+| `rotation` | `efd::Point3` | `setup.m_setting.m_18` |  |  | `LoadMapLocalTargetCamera`<br>0x140aec0e0 | 1803 |
+| `targetDistance` | `int` | `setup.m_38` |  |  | `LoadMapLocalTargetCamera`<br>0x140aec0e0 | 1804 |
+| `offsetPosition` | `efd::Point3` | `setup.m_40` |  |  | `LoadMapLocalTargetCamera`<br>0x140aec0e0 | 1805 |

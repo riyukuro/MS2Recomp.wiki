@@ -8,7 +8,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 | Source unit | `src/ms2/commonfiles/dungeonmatch.cpp` |
 | Loader | no single loader; readers: `Load` (0x140314350) |
 | Category | common |
-| Attributes | 6 (0 partial) |
+| Attributes | 8 (0 partial) |
 
 ## Element `(function parameter / root)`
 
@@ -20,3 +20,5 @@ Back to [XML Tables Index](XML-Tables-Index).
 | `worldmode` | `bool` | `worldmode` |  |  | `Load`<br>0x140314350 | 41 |
 | `worldlerp` | `bool` | `worldlerp` |  |  | `Load`<br>0x140314350 | 42 |
 | `step` | `float` | `step` |  |  | `Load`<br>0x140314350 | 43 |
+| `rotation` | `efd::Point3` | `rotation` |  |  | `Load`<br>0x140314350 | 44 |
+| `translation` | `efd::Point3` | `translation` |  |  | `Load`<br>0x140314350 | 45 |

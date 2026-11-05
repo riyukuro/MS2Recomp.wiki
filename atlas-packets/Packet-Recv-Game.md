@@ -6,7 +6,7 @@
 - KMS2 value: 0xf
 - GMS2 value: 0xf
 - Opcode status: by-model
-- Handler: `CNetworkService::FUN_14153bc00` (src/ms2/client/ms2/networkservice.cpp:930; VA 0x14153bc00)
+- Handler: `CNetworkService::FUN_14153bc00` (src/ms2/client/ms2/networkservice.cpp:928; VA 0x14153bc00)
 - Layout status: partial
 - Ordered fields: ReadUInt8 , ReadInt32  [branch/loop context], ReadInt16 , ReadInt32 , ReadInt32 
 - Opaque/helper calls: FUN_14028bd10, FUN_140d73aa0, FUN_140d86260, MyPC::FUN_1415308d0, WorldService::GetInstance
@@ -19,7 +19,7 @@
 - KMS2 value: 0x10
 - GMS2 value: 0x10
 - Opcode status: by-model
-- Handler: `CNetworkService::FUN_14153be30` (src/ms2/client/ms2/networkservice.cpp:944; VA 0x14153be30)
+- Handler: `CNetworkService::FUN_14153be30` (src/ms2/client/ms2/networkservice.cpp:942; VA 0x14153be30)
 - Layout status: partial
 - Ordered fields: ReadUInt8 , ReadInt32  [branch/loop context], ReadInt32 , ReadInt32 , ReadInt16 , ReadInt32 , ReadUInt8 
 - Opaque/helper calls: FUN_14028bd10, FUN_140d73aa0, FUN_1417e25a0, MyPC::FUN_1415308d0, WorldService::GetInstance
@@ -45,7 +45,7 @@
 - KMS2 value: 0xcb
 - GMS2 value: 0xcd
 - Opcode status: by-model
-- Handler: `CSceneStateGame::FUN_141735410` (src/ms2/client/ms2/scenestategame.cpp:3908; VA 0x141735410)
+- Handler: `CSceneStateGame::FUN_141735410` (src/ms2/client/ms2/scenestategame.cpp:3901; VA 0x141735410)
 - Layout status: partial
 - Ordered fields: —
 - Opaque/helper calls: FUN_140930fe0

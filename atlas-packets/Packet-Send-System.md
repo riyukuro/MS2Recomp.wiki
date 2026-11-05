@@ -19,7 +19,7 @@
 - KMS2 value: 0xb5
 - GMS2 value: 0xb7
 - Opcode status: by-model
-- Handler: `CNetworkService::OnSystemInfoRequest` (src/ms2/client/ms2/networkservice.cpp:1221; VA 0x14153fa20)
+- Handler: `CNetworkService::OnSystemInfoRequest` (src/ms2/client/ms2/networkservice.cpp:1219; VA 0x14153fa20)
 - Layout status: partial
 - Ordered fields: —
 - Opaque/helper calls: FUN_140710590

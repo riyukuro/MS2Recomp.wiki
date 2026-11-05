@@ -14,9 +14,9 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `int` | `m_nId` |  |  | `Read`<br>0x1401d8bc0 | 289 |
-| `prologue` | `int` | `m_nPrologue` |  |  | `Read`<br>0x1401d8bc0 | 290 |
-| `epilogue` | `int` | `m_nEpilogue` |  |  | `Read`<br>0x1401d8bc0 | 291 |
+| `id` | `int` | `m_nId` |  |  | `Read`<br>0x1401d8bc0 | 280 |
+| `prologue` | `int` | `m_nPrologue` |  |  | `Read`<br>0x1401d8bc0 | 281 |
+| `epilogue` | `int` | `m_nEpilogue` |  |  | `Read`<br>0x1401d8bc0 | 282 |
 | `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710`<br>0x14028f710 | 1048 |
 | `feature` | `CStringW` | `strFeatureA` |  |  | `FUN_14036e160`<br>0x14036e160 | 1058 |
 | `feature` | `CStringW` | `strFeatureB` |  |  | `FUN_14036e160`<br>0x14036e160 | 1059 |

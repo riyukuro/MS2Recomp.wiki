@@ -27,10 +27,10 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `isTutorial` | `int` | `m_bTutorial` |  |  | `FUN_1416e7c00`<br>0x1416e7c00 | 710 |
+| `isTutorial` | `int` | `m_bTutorial` |  |  | `FUN_1416e7c00`<br>0x1416e7c00 | 705 |
 
 ## Element `ms2 > quest`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `questID` | `int` | `m_nQuestId` | `(empty)` |  | `FUN_1416e4590`<br>0x1416e4590 | 200 |
+| `questID` | `int` | `m_nQuestId` | `(empty)` |  | `FUN_1416e4590`<br>0x1416e4590 | 195 |

@@ -21,12 +21,12 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `int` | `nId` |  |  | `LoadDescEntries`<br>0x141815a20 | 1317 |
-| `id` | `int` | `nId` |  |  | `FUN_141815b30`<br>0x141815b30 | 1331 |
-| `level` | `int` | `nLevel` |  |  | `FUN_141815b30`<br>0x141815b30 | 1333 |
+| `id` | `int` | `nId` |  |  | `LoadDescEntries`<br>0x141815a20 | 1312 |
+| `id` | `int` | `nId` |  |  | `FUN_141815b30`<br>0x141815b30 | 1326 |
+| `level` | `int` | `nLevel` |  |  | `FUN_141815b30`<br>0x141815b30 | 1328 |
 
 ## Element `ms2 > key`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `int` | `nId` |  |  | `FUN_141814a20`<br>0x141814a20 | 1168 |
+| `id` | `int` | `nId` |  |  | `FUN_141814a20`<br>0x141814a20 | 1163 |

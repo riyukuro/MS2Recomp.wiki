@@ -32,7 +32,7 @@ Back to [XML Tables Index](XML-Tables-Index).
 | `showIconOnGachaUI` | `bool` | `m_showIconOnGachaUI` |  |  | `Load`<br>0x1402e6d60 | 224 |
 | `minCount` | `unsigned` | `nMinCount` |  |  | `Load`<br>0x1402e6d60 | 227 |
 | `maxCount` | `unsigned` | `nMaxCount` |  |  | `Load`<br>0x1402e6d60 | 228 |
-| `mapDependency` | `std::`<br>`set<`<br>`unsigned>` | `m_mapDependency` |  |  | `Load`<br>0x1402e6d60 | 231 |
+| `mapDependency` | `std::set<`<br>`unsigned>` | `m_mapDependency` |  |  | `Load`<br>0x1402e6d60 | 231 |
 | `grade` | `std::`<br>`vector<`<br>`unsigned>` | `grades` |  |  | `Load`<br>0x1402e6d60 | 235 |
 | `gradeProbability` | `std::`<br>`vector<`<br>`unsigned>` | `probabilities` |  |  | `Load`<br>0x1402e6d60 | 236 |
 | `minLevel` | `unsigned`<br>`short` | `m_minLevel` |  |  | `Load`<br>0x1402e7750 | 478 |

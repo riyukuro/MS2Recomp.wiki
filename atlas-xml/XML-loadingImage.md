@@ -20,15 +20,15 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `code` | `unsigned`<br>`int` | `m_nCode` |  |  | `Load`<br>0x140d44100 | 104 |
-| `startTime` | `CMsTime` | `m_startTime` |  |  | `Load`<br>0x140d44100 | 105 |
-| `endTime` | `__int64` | `m_endTime` |  |  | `Load`<br>0x140d44100 | 106 |
-| `bgLoading` | `CString` | `strBg` |  |  | `Load`<br>0x140d44100 | 109 |
+| `code` | `unsigned`<br>`int` | `m_nCode` |  |  | `Load`<br>0x140d44100 | 92 |
+| `startTime` | `CMsTime` | `m_startTime` |  |  | `Load`<br>0x140d44100 | 93 |
+| `endTime` | `__int64` | `m_endTime` |  |  | `Load`<br>0x140d44100 | 94 |
+| `bgLoading` | `CString` | `strBg` |  |  | `Load`<br>0x140d44100 | 97 |
 | `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710`<br>0x14028f710 | 1048 |
 
 ## Element `ms2 > image`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `movieFileName` | `CString` | `strMovie` |  |  | `Load`<br>0x140d44590 | 196 |
-| `playOneTime` | `int` | `spMovie.get` |  |  | `Load`<br>0x140d44590 | 219 |
+| `movieFileName` | `CString` | `strMovie` |  |  | `Load`<br>0x140d44590 | 187 |
+| `playOneTime` | `int` | `spMovie.get` |  |  | `Load`<br>0x140d44590 | 210 |

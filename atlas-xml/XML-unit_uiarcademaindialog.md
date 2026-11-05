@@ -21,12 +21,12 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `int` | `nId` |  |  | `FUN_140ef80f0`<br>0x140ef80f0 | 650 |
+| `id` | `int` | `nId` |  |  | `FUN_140ef80f0`<br>0x140ef80f0 | 639 |
 
 ## Element `arcade > info`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `name` | `CStringW` | `strName` |  |  | `FUN_140ef80f0`<br>0x140ef80f0 | 658 |
-| `score` | `int` | `nScore` |  |  | `FUN_140ef80f0`<br>0x140ef80f0 | 659 |
-| `rank` | `int` | `nRank` |  |  | `FUN_140ef80f0`<br>0x140ef80f0 | 660 |
+| `name` | `CStringW` | `strName` |  |  | `FUN_140ef80f0`<br>0x140ef80f0 | 647 |
+| `score` | `int` | `nScore` |  |  | `FUN_140ef80f0`<br>0x140ef80f0 | 648 |
+| `rank` | `int` | `nRank` |  |  | `FUN_140ef80f0`<br>0x140ef80f0 | 649 |

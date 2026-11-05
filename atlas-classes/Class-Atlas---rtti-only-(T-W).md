@@ -2613,7 +2613,7 @@ COL `0x1432be5e0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1418f9450` | `CDeleteCharacterInfo::UICharacterListDialog:`<br>`:~UICharacterListDialog` | - |
+| 0 | `0x1418f9450` | `CDeleteCharacterInfo::UICharacterListDialog::`<br>`~UICharacterListDialog` | - |
 
 ## UIChatBalloon::Entity
 
@@ -3146,7 +3146,7 @@ COL `0x143278330` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140e499a0` | `UIItemExtractionScrollDialog::Slot::`<br>`vfunc_0` | - |
+| 0 | `0x140e499a0` | `UIItemExtractionScrollDialog::Slot::vfunc_0` | - |
 
 ## UIItemExtractionScrollDialog::SlotBag
 
@@ -3325,7 +3325,7 @@ COL `0x1432c4e30` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x141a490b0` | `TShowAttr::UIMinimapDialog::`<br>`~UIMinimapDialog` | - |
+| 0 | `0x141a490b0` | `TShowAttr::UIMinimapDialog::~UIMinimapDialog` | - |
 
 ## UIMsg
 
@@ -3410,7 +3410,7 @@ COL `0x143279d68` · cdOffset 0
 | 5 | `0x1422cc4c0` | `DragSlot::vfunc_5` | - |
 | 6 | `0x1422c8d70` | `NotifyContext::BindData::vfunc_6` | - |
 | 7 | `0x1422cc660` | `DragSlot::vfunc_7` | - |
-| 8 | `0x140e70d70` | `UIPetExtractionScrollDialog::Slot::`<br>`vfunc_8` | - |
+| 8 | `0x140e70d70` | `UIPetExtractionScrollDialog::Slot::vfunc_8` | - |
 | 9 | `0x1422c8dd0` | `NotifyContext::BindData::vfunc_9` | - |
 | 10 | `0x1422cc430` | `DragSlot::vfunc_10` | - |
 | 11 | `0x1422cc460` | `DragSlot::vfunc_11` | - |
@@ -3435,7 +3435,7 @@ COL `0x143279e10` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140e70c70` | `UIPetExtractionScrollDialog::Slot::`<br>`vfunc_0` | - |
+| 0 | `0x140e70c70` | `UIPetExtractionScrollDialog::Slot::vfunc_0` | - |
 
 ## UIPetExtractionScrollDialog::SlotBag
 
@@ -3783,7 +3783,7 @@ RTTI `UIUGCCubeBillDialog::Cost` · TD `0x143a7cae0` · 1 RTTI vftables, 3 slots
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `UIUGCCubeBillDialog:`<br>`:PendingCost` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `UIUGCCubeBillDialog::`<br>`PendingCost` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e6ae78` · subobject +0x0 · 3 slots
 

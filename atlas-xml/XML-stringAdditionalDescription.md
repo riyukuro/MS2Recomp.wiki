@@ -20,9 +20,9 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `int` | `nId` |  |  | `FUN_141814cf0`<br>0x141814cf0 | 1201 |
-| `level` | `int` | `nLevel` |  |  | `FUN_141814cf0`<br>0x141814cf0 | 1203 |
-| `name` | `CStringW` | `strText` |  |  | `FUN_141815650`<br>0x141815650 | 1269 |
+| `id` | `int` | `nId` |  |  | `FUN_141814cf0`<br>0x141814cf0 | 1196 |
+| `level` | `int` | `nLevel` |  |  | `FUN_141814cf0`<br>0x141814cf0 | 1198 |
+| `name` | `CStringW` | `strText` |  |  | `FUN_141815650`<br>0x141815650 | 1264 |
 | `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710`<br>0x14028f710 | 1048 |
 | `feature` | `CStringW` | `strFeatureA` |  |  | `FUN_14036e160`<br>0x14036e160 | 1058 |
 | `feature` | `CStringW` | `strFeatureB` |  |  | `FUN_14036e160`<br>0x14036e160 | 1059 |
@@ -33,11 +33,11 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `int` | `nId` |  |  | `Load`<br>0x141810f70 | 626 |
-| `name` | `CString` | `strName` |  |  | `Load`<br>0x141810f70 | 627 |
-| `parser` | `CString` | `strParser` |  |  | `Load`<br>0x141810f70 | 628 |
-| `parserValue` | `CString` | `strParserValue` |  |  | `Load`<br>0x141810f70 | 629 |
-| `id` | `CString` | `strId` |  |  | `FUN_141813f10`<br>0x141813f10 | 1069 |
-| `name` | `CStringW` | `strText` |  |  | `FUN_141813f10`<br>0x141813f10 | 1070 |
-| `id` | `int` | `nId` |  |  | `FUN_141814310`<br>0x141814310 | 1105 |
-| `id` | `int` | `nId` |  |  | `FUN_141814750`<br>0x141814750 | 1139 |
+| `id` | `int` | `nId` |  |  | `Load`<br>0x141810f70 | 621 |
+| `name` | `CString` | `strName` |  |  | `Load`<br>0x141810f70 | 622 |
+| `parser` | `CString` | `strParser` |  |  | `Load`<br>0x141810f70 | 623 |
+| `parserValue` | `CString` | `strParserValue` |  |  | `Load`<br>0x141810f70 | 624 |
+| `id` | `CString` | `strId` |  |  | `FUN_141813f10`<br>0x141813f10 | 1064 |
+| `name` | `CStringW` | `strText` |  |  | `FUN_141813f10`<br>0x141813f10 | 1065 |
+| `id` | `int` | `nId` |  |  | `FUN_141814310`<br>0x141814310 | 1100 |
+| `id` | `int` | `nId` |  |  | `FUN_141814750`<br>0x141814750 | 1134 |

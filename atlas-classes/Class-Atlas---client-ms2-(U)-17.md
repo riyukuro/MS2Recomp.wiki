@@ -1,1125 +1,8 @@
 # Client gameplay (src/ms2/client/ms2) (U - U)
 
-[Class Atlas](Class-Atlas) · [Class Atlas - client-ms2](Class-Atlas---client-ms2) · 519 classes.
+[Class Atlas](Class-Atlas) · [Class Atlas - client-ms2](Class-Atlas---client-ms2) · 503 classes.
 
 The vftable tables are the exe RTTI slot tables, one per subobject offset. `In source` is yes when the target VA is an explicit source slot address or the symbol names a virtual declared by the source class. Source virtual declarations are kept on their own table; inherited slots are not repeated.
-
-## Unk_PgtrGuild
-
-**struct** · size 0x38 (pin) · vftable unknown · source `src/ms2/client/ms2/uipvpguildteamresultdialog.h:14` · status full
-
-flags: placeholder-name
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| +0x00 | `__int64` | `m_nGuildId` |  |
-| +0x08 | `int` | `m_nScore` |  |
-| +0x0c | `int` | `m_nMin` |  |
-| +0x10 | `int` | `m_nSec` |  |
-| +0x18 | `CStringW` | `m_strName` |  |
-| +0x20 | `CStringW` | `m_strMark` | the guild mark file |
-| +0x28 | `CStringW` | `m_strResult` | "win" / "lose" / "draw" |
-| +0x30 | `CStringW` | `m_strTime` | the time text |
-
-## Unk_PgtrGuildSvc
-
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/uipvpguildteamresultdialog.cpp:41` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `void*` | `m_pad_00` |  |
-| - | `CGuildInfo` | `m_info` |  |
-
-## Unk_PgtrItemData
-
-**class** · size unknown · bases `CItemData` (source) · vftable unknown · source `src/ms2/client/ms2/uipvpguildteamresultdialog.cpp:57` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-## Unk_PhysAppHost
-
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/physxhelper.cpp:82` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `char` | `m_pad[8]` |  |
-| - | `char` | `m_manager[1]` |  |
-
-## Unk_PhysPropPtr
-
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/physxhelper.cpp:95` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `Unk_PhysPropObj*` | `m_p` |  |
-
-## Unk_PhysWorldSvc
-
-**class** · size unknown · bases `efd::ISystemService` (source) · vftable unknown · source `src/ms2/client/ms2/physxhelper.cpp:76` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| static | `const efd::ClassID` | `CLASS_ID` |  |
-
-## Unk_PhysXApp
-
-**class** · size unknown · bases `efd::ISystemService` (source) · vftable unknown · source `src/ms2/client/ms2/physxhelper.cpp:67` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| static | `const efd::ClassID` | `CLASS_ID` |  |
-
-## Unk_PhysXLockOwner
-
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/physxhelper.cpp:86` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `char` | `m_pad[0xf8]` |  |
-| - | `char` | `m_lock[8]` |  |
-
-## Unk_PhysXSceneHandle
-
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/ms2visualtrackermanager.cpp:138` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `char` | `m_pad[0x70]` |  |
-| - | `NxScene*` | `m_pScene` |  |
-
-## Unk_PhysXSceneView
-
-**class** · size unknown · bases `egfPhysX::SceneService` (source) · vftable unknown · source `src/ms2/client/ms2/entityworldmanager.h:59` · status partial
-
-flags: placeholder-name, size-unknown, no-fields
-
-## Unk_PiAgreeState
-
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/gameoptionpersonalinfoagreement.h:8` · status partial
-
-flags: placeholder-name, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `bool` | `m_bAgree` |  |
-| - | `char` | `m_pad[7]` |  |
-
-## Unk_PiCheck
-
-**class** · size 0x88 (comment) · bases `CPtred` (source) · vftable unknown · source `src/ms2/client/ms2/gameoptionpersonalinfoagreement.cpp:28` · status full
-
-flags: placeholder-name, unit-local-view, no-fields
-
-## Unk_PickApp
-
-**struct** · size unknown · bases `CWindowService` (source) · vftable unknown · source `src/ms2/client/ms2/itemcustomizecontroller_4.cpp:40` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown
-
-## Unk_PickMeshPtr
-
-**struct** · size 0x8 (pin) · vftable unknown · source `src/ms2/client/ms2/itempickinghelper.h:62` · status full
-
-flags: placeholder-name, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `NiAVObject*` | `m_p` |  |
-
-## Unk_PickPartInfo
-
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/itempickinghelper.h:28` · status partial
-
-flags: placeholder-name, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `char` | `m_pad_00[8]` |  |
-| +0x08 | `CString` | `m_str08` | name of the part's attach node |
-| - | `char` | `m_pad_10[0x10]` |  |
-| +0x20 | `int` | `m_n20` | nonzero: the part's node lives in its<br>loaded meshes only (unit_1411673f0) |
-| - | `char` | `m_pad_24[8]` |  |
-| - | `int` | `m_nKind` |  |
-
-## Unk_PickPartName
-
-**struct** · size unknown · bases `CString` (source) · vftable unknown · source `src/ms2/client/ms2/itemcustomizecontroller_4.cpp:72` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown
-
-## Unk_PickRenderer
-
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/itemcustomizecontroller_4.cpp:42` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `char` | `m_pad[0x850]` |  |
-| +0x850 | `bool` | `m_bFlag` |  |
-
-## Unk_PickTarget
-
-**struct** · size unknown · bases `CPtred` (source) · vftable unknown · source `src/ms2/client/ms2/itempickinghelper.h:40` · status partial
-
-flags: placeholder-name, size-unknown
-
-## Unk_PickTargetView
-
-**struct** · size unknown · bases `Unk_PickTarget` (source) · vftable unknown · source `src/ms2/client/ms2/itemcustomizecontroller_1.cpp:31` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown
-
-## Unk_PickXY
-
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/decoeditservice.cpp:141` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `float x,` | `y` |  |
-
-*Other unit-local views:* `src/ms2/client/ms2/itemcustomizecontroller_4.cpp:27`
-
-## Unk_PiClip
-
-**class** · size unknown · bases `ASMovieClip` (source) · vftable unknown · source `src/ms2/client/ms2/uiplayinstrumentdialog.cpp:279` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-## Unk_PiComp
-
-**class** · size unknown · bases `ASUIComponent` (source) · vftable unknown · source `src/ms2/client/ms2/tabcontentspetinfo.cpp:123` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-## Unk_PiCounter
-
-**class** · size unknown · bases `CInstrumentManager` (source) · vftable unknown · source `src/ms2/client/ms2/stateplayinstrumentdata.cpp:108` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-## Unk_PiDialog
-
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/gameoptionpersonalinfoagreement.cpp:68` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `char` | `m_pad[0x28]` |  |
-| +0x28 | `int` | `m_nDialogId` | , handed to each check box |
-| - | `char` | `m_pad2c[4]` |  |
-| - | `MS2Ptr<AScript>` | `m_root` |  |
-
-## Unk_PiInstrData
-
-**class** · size unknown · bases `CInstrumentData` (source) · vftable unknown · source `src/ms2/client/ms2/uiplayinstrumentdialog.cpp:377` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-## Unk_PiMgr
-
-**class** · size unknown · bases `CInstrumentManager` (source) · vftable unknown · source `src/ms2/client/ms2/uiplayinstrumentdialog.cpp:302` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-## Unk_PiNetwork
-
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/tabcontentspetinfo.cpp:230` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-| Slot | Vtable | Function | Address | Signature |
-|---|---|---|---|---|
-| 43 | own | `NV` | - | `#define NV(n) virtual void vfunc_##n();`<br>`NV(0) NV(1) NV(2) NV(3) NV(4) NV(5)`<br>`NV(6) NV(7) NV(8) NV(9) NV(10) NV(11)`<br>`NV(12) NV(13) NV(14) NV(15) NV(16) NV(`<br>`17) NV(18) NV(19) NV(20) NV(` |
-
-## Unk_PiPane
-
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/uiplayinstrumentdialog.cpp:320` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-| Slot | Vtable | Function | Address | Signature |
-|---|---|---|---|---|
-| 55 | own | `PI_V` | - | `#define PI_V(n) virtual void vfunc_##n(`<br>`); PI_V(0) PI_V(1) PI_V(2) PI_V(3) PI_V(`<br>`4) PI_V(5) PI_V(6) PI_V(7) PI_V(8) PI_V(`<br>`9) PI_V(10) PI_V(11) PI_V(12) PI_V(13)`<br>`PI_V(14) PI_V(15) PI_V` |
-
-## Unk_PiPC
-
-**class** · size unknown · bases `PCBase` (source) · vftable unknown · source `src/ms2/client/ms2/stateplayinstrumentdata.cpp:56` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-| Slot | Vtable | Function | Address | Signature |
-|---|---|---|---|---|
-| 124 | own | `vfunc_124` | - | `virtual void vfunc_124()` |
-| 125 | own | `vfunc_125` | - | `virtual void vfunc_125()` |
-| 126 | own | `vfunc_126` | - | `virtual void vfunc_126()` |
-| 127 | own | `vfunc_127` | - | `virtual void vfunc_127(CItem* pItem,`<br>`int n)` |
-| 128 | own | `vfunc_128` | - | `virtual void vfunc_128(CItem* pItem,`<br>`int n)` |
-
-## Unk_PiPetData
-
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/tabcontentspetinfo.cpp:205` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `unsigned char` | `m_pad_00[0x18]` |  |
-| +0x18 | `CStringW` | `m_strName` |  |
-| - | `unsigned char` | `m_pad_20[0x14]` |  |
-| +0x34 | `unsigned int` | `m_nState` | 0 = the pet is out |
-
-## Unk_PiPlayer
-
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/uiplayinstrumentdialog.cpp:286` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-| Slot | Vtable | Function | Address | Signature |
-|---|---|---|---|---|
-| 59 | own | `PI_V` | - | `#define PI_V(n) virtual void vfunc_##n(`<br>`); PI_V(0) PI_V(1) PI_V(2) PI_V(3) PI_V(`<br>`4) PI_V(5) PI_V(6) PI_V(7) PI_V(8) PI_V(`<br>`9) PI_V(10) PI_V(11) PI_V(12) PI_V(13)`<br>`PI_V(14) PI_V(15) PI_V` |
-
-## Unk_PiState
-
-**class** · size unknown · bases `Unk_PiAgreeState` (source) · vftable unknown · source `src/ms2/client/ms2/gameoptionpersonalinfoagreement.cpp:37` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-## Unk_PiStrings
-
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/stateplayinstrumentdata.cpp:68` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `char` | `m_pad_00[0x518]` |  |
-| +0x518 | `CString` | `m_str518` | sub state 0x7e |
-| +0x520 | `CString` | `m_str520` | sub state 0x7f |
-| +0x528 | `CString` | `m_str528` | sub state 0x80 |
-| +0x530 | `CString` | `m_str530` | sub state 0x81 |
-| +0x538 | `CString` | `m_str538` | sub state 0x7e (with a guild / group) |
-| +0x540 | `CString` | `m_str540` | sub state 0x7f (with a guild / group) |
-| +0x548 | `CString` | `m_str548` | sub state 0x81 (with a guild / group) |
-| +0x550 | `CString` | `m_str550` | sub state 0x7e (expensive instrument) |
-| +0x558 | `CString` | `m_str558` | sub state 0x7f (expensive) |
-| +0x560 | `CString` | `m_str560` | sub state 0x80 (expensive) |
-| +0x568 | `CString` | `m_str568` | sub state 0x81 (expensive) |
-| +0x570 | `CString` | `m_str570` | sub state 0x7e (expensive, with a<br>group) |
-| +0x578 | `CString` | `m_str578` | sub state 0x7f (expensive, with a<br>group) |
-| +0x580 | `CString` | `m_str580` | sub state 0x81 (expensive, with a<br>group) |
-| +0x588 | `CString` | `m_str588` | leave effect of the ready state (cheap) |
-| +0x590 | `CString` | `m_str590` | leave effect of the ready state<br>(expensive) |
-
-## Unk_PiText
-
-**class** · size unknown · bases `ASTextField` (source) · vftable unknown · source `src/ms2/client/ms2/tabcontentspetinfo.cpp:131` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-## Unk_PiUiSvc
-
-**class** · size unknown · bases `CUIService` (source) · vftable unknown · source `src/ms2/client/ms2/uiplayinstrumentdialog.cpp:315` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-## Unk_PixelRGBA
-
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/textureutil.cpp:119` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `unsigned char r, g, b,` | `a` |  |
-
-## Unk_PmCommunity
-
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/uipartydialog.cpp:1746` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-| Slot | Vtable | Function | Address | Signature |
-|---|---|---|---|---|
-| 0 | own | `s0` | - | `virtual void s0()` |
-
-## Unk_PmConfig
-
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/petmanager.cpp:113` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `char` | `m_pad_0[0x328]` |  |
-| - | `CString` | `m_strLevelUpEffect` |  |
-
-## Unk_PmCubeMap
-
-**class** · size unknown · bases `CubeMapInformationService` (source) · vftable unknown · source `src/ms2/client/ms2/uipartydialog.cpp:1731` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-## Unk_PmFixedItem
-
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/petmanager.cpp:140` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `__int64` | `m_pad_0[5]` |  |
-| - | `__int64` | `m_nUid` |  |
-
-## Unk_PmMdState
-
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/uipartydialog.cpp:1744` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `char` | `m_00[0x48]` |  |
-| - | `void*` | `m_48` |  |
-| - | `void*` | `m_50` |  |
-
-## Unk_PmPlayer
-
-**class** · size unknown · bases `PC` (source) · vftable unknown · source `src/ms2/client/ms2/petmanager.cpp:102` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-## Unk_PmSkills
-
-**class** · size unknown · bases `CSkillSystem` (source) · vftable unknown · source `src/ms2/client/ms2/petmanager.cpp:96` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-## Unk_PmTarget
-
-**struct** · size 0x40 (pin) · vftable unknown · source `src/ms2/client/ms2/uipartydialog.h:209` · status full
-
-flags: placeholder-name
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| +0x00 | `efd::Point3` | `m_pos` | world (or screen) position (assigned<br>through efd::Point3::operator=<br>0x140194470) |
-| +0x0c | `unsigned` | `m_nLevel` | "level" |
-| +0x10 | `__int64` | `m_nCharId` |  |
-| +0x18 | `int` | `m_bOnline` |  |
-| +0x1c | `int` | `m_nTrophy` | "trophy" |
-| +0x20 | `int` | `m_n20` |  |
-| +0x24 | `int` | `m_nJobCode` | "jobcode" |
-| +0x28 | `CString` | `m_strImage` | "imgpath" |
-| +0x30 | `CStringW` | `m_strName` | "name" |
-| +0x38 | `bool` | `m_b38` |  |
-
-## Unk_PmUserEntry
-
-**class** · size unknown · bases `CPtred` (source) · vftable unknown · source `src/ms2/client/ms2/uipartydialog.cpp:1755` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `Unk_UserProxy` | `m_user` |  |
-
-## Unk_PnContentPtr
-
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/uipopupnpctalkdialog.cpp:41` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `void*` | `m_00` |  |
-| - | `void*` | `m_p` |  |
-
-## Unk_PngColor
-
-**struct** · size 0x3 (pin) · vftable unknown · source `src/ms2/client/ms2/ms2pngreader.cpp:26` · status full
-
-flags: placeholder-name, unit-local-view, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `unsigned char` | `m_ucRed` |  |
-| - | `unsigned char` | `m_ucGreen` |  |
-| - | `unsigned char` | `m_ucBlue` |  |
-
-## Unk_PngInfo
-
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/ms2pngreader.cpp:34` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| +0x00 | `unsigned int` | `m_uiWidth` |  |
-| +0x04 | `unsigned int` | `m_uiHeight` |  |
-| +0x08 | `unsigned int` | `m_uiValid` |  |
-| +0x10 | `unsigned __int64` | `m_nRowBytes` |  |
-| +0x18 | `Unk_PngColor*` | `m_pPalette` |  |
-| +0x20 | `unsigned short` | `m_usNumPalette` |  |
-| +0x22 | `unsigned short` | `m_usNumTrans` |  |
-| - | `char` | `m_pad24[0xb8 - 0x24]` |  |
-| +0xb8 | `unsigned char*` | `m_pTransAlpha` |  |
-| - | `char` | `m_padc0[0x150 - 0xc0]` |  |
-| +0x150 | `unsigned char**` | `m_ppRowPointers` |  |
-
-## Unk_PnRoot
-
-**class** · size unknown · bases `AScript` (source) · vftable unknown · source `src/ms2/client/ms2/uipopupnpctalkdialog.cpp:63` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-## Unk_PnTalkScript
-
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/uipopupnpctalkdialog.cpp:48` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `char` | `m_pad[0x68]` |  |
-| +0x68 | `Unk_PnContentArray` | `m_contents` |  |
-
-## Unk_PoCameraUI
-
-**class** · size unknown · bases `UIDamageText` (source) · vftable unknown · source `src/ms2/client/ms2/uipvpobserverdialog.cpp:56` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-## Unk_PoConfig
-
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/uipvpobserverdialog.cpp:49` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `char` | `m_pad_00[0x2f0]` |  |
-| +0x2f0 | `CString` | `m_strCountdownEffect` |  |
-
-## Unk_PoEffectSvc
-
-**class** · size unknown · bases `CEffectService` (source) · vftable unknown · source `src/ms2/client/ms2/uipvpobserverdialog.cpp:34` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-## Unk_Point2
-
-**struct** · size 0x8 (pin) · vftable unknown · source `src/ms2/client/ms2/targetlookcentercameramode.h:10` · status full
-
-flags: placeholder-name, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `float x,` | `y` |  |
-
-*Other unit-local views:* `src/ms2/client/ms2/frustumcollision.cpp:29`, `src/ms2/unnamed/unit_141274d10_uihelpers.cpp:626`
-
-## Unk_PoMe
-
-**class** · size unknown · bases `MyPC` (source) · vftable unknown · source `src/ms2/client/ms2/uipvpobserverdialog.cpp:39` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-## Unk_PonyApp
-
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/ponytailphysxhelper.cpp:93` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `char` | `m_pad[8]` |  |
-| - | `char` | `m_manager[1]` |  |
-
-## Unk_PonyJoint
-
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/ponytailphysxhelper.cpp:161` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-| Slot | Vtable | Function | Address | Signature |
-|---|---|---|---|---|
-| 0 | own | `vfunc_0` | - | `virtual void vfunc_0()` |
-| 1 | own | `vfunc_1` | - | `virtual void vfunc_1()` |
-| 2 | own | `vfunc_2` | - | `virtual void vfunc_2()` |
-| 3 | own | `vfunc_3` | - | `virtual void vfunc_3()` |
-| 4 | own | `vfunc_4` | - | `virtual void vfunc_4()` |
-| 5 | own | `vfunc_5` | - | `virtual void vfunc_5()` |
-| 6 | own | `vfunc_6` | - | `virtual void vfunc_6()` |
-| 7 | own | `vfunc_7` | - | `virtual void vfunc_7()` |
-| 8 | own | `vfunc_8` | - | `virtual void vfunc_8()` |
-| 9 | own | `vfunc_9` | - | `virtual void vfunc_9()` |
-| 10 | own | `vfunc_10` | - | `virtual void vfunc_10()` |
-| 11 | own | `vfunc_11` | - | `virtual void vfunc_11()` |
-| 12 | own | `vfunc_12` | - | `virtual void vfunc_12()` |
-| 13 | own | `vfunc_13` | - | `virtual void vfunc_13()` |
-| 14 | own | `vfunc_14` | - | `virtual void vfunc_14()` |
-| 15 | own | `vfunc_15` | - | `virtual void vfunc_15()` |
-| 16 | own | `vfunc_16` | - | `virtual void vfunc_16()` |
-| 17 | own | `vfunc_17` | - | `virtual void vfunc_17()` |
-| 18 | own | `vfunc_18` | - | `virtual void vfunc_18()` |
-| 19 | own | `vfunc_19` | - | `virtual void vfunc_19()` |
-| 20 | own | `vfunc_20` | - | `virtual void vfunc_20()` |
-| 21 | own | `vfunc_21` | - | `virtual void vfunc_21()` |
-| 22 | own | `vfunc_22` | - | `virtual void vfunc_22()` |
-| 23 | own | `vfunc_23` | - | `virtual const char* vfunc_23()` |
-| 24 | own | `vfunc_24` | - | `virtual void vfunc_24()` |
-| 25 | own | `vfunc_25` | - | `virtual void vfunc_25(const`<br>`NxD6JointDesc& kDesc)` |
-| 26 | own | `vfunc_26` | - | `virtual void vfunc_26(NxD6JointDesc&`<br>`kDesc)` |
-
-## Unk_PonyJointEntry
-
-**struct** · size 0x18 (pin) · vftable unknown · source `src/ms2/client/ms2/ponytailphysxhelper.cpp:177` · status full
-
-flags: placeholder-name, unit-local-view, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `CString` | `m_strName` |  |
-| - | `float` | `m_fLimit` |  |
-| - | `float m_fEulerX, m_fEulerY,` | `m_fEulerZ` |  |
-
-## Unk_PonyListener
-
-**class** · size unknown · bases `Unk_ItemCustomizeListener` (source) · vftable unknown · source `src/ms2/client/ms2/ponytailphysxhelper.h:39` · status partial
-
-flags: placeholder-name, size-unknown, no-fields
-
-| Slot | Vtable | Function | Address | Signature |
-|---|---|---|---|---|
-| 1 | own | `vfunc_1` | - | `virtual void vfunc_1(`<br>`CItemCustomizeController* pController)`<br>`= 0` |
-| 2 | own | `vfunc_2` | - | `virtual void vfunc_2(`<br>`CItemCustomizeController* pController,`<br>`float fValue, int nIndex) = 0` |
-| 3 | own | `vfunc_3` | - | `virtual void vfunc_3() = 0` |
-| 4 | own | `vfunc_4` | - | `virtual void vfunc_4() = 0` |
-| 5 | own | `vfunc_5` | - | `virtual void vfunc_5(`<br>`CItemCustomizeController* pController,`<br>`Unk_PickTarget* pPart) = 0` |
-
-## Unk_PonyModelSlots
-
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/ponytailphysxhelper.cpp:191` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-| Slot | Vtable | Function | Address | Signature |
-|---|---|---|---|---|
-| 20 | own | `MS2_PONY_SLOTS` | - | `#define MS2_PONY_SLOTS(a,`<br>`b, c, d, e) virtual void`<br>`vfunc_##a(); virtual void`<br>`vfunc_##b(); virtual void`<br>`vfunc_##c(); \ virtual`<br>`void vfunc_##d(); virtual`<br>`void vfunc_##e();`<br>`MS2_PONY_S` |
-| 21 | own | `vfunc_21` | - | `virtual void vfunc_21()` |
-| 22 | own | `vfunc_22` | - | `virtual void vfunc_22()` |
-| 23 | own | `vfunc_23` | - | `virtual void vfunc_23()` |
-| 24 | own | `vfunc_24` | `0x141200040` | `virtual void vfunc_24(`<br>`NiPoint3 p)` |
-| 25 | own | `vfunc_25` | - | `virtual void vfunc_25()` |
-| 26 | own | `vfunc_26` | `0x1412000a0` | `virtual void vfunc_26(`<br>`NiPoint3 p)` |
-
-## Unk_PonyPart
-
-**struct** · size 0xc0 (pin) · vftable unknown · source `src/ms2/client/ms2/ponytailphysxhelper.h:20` · status full
-
-flags: placeholder-name
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| +0x00 | `float` | `m_fValue` | angle of the part (180 for<br>the first, 0 for the second) |
-| +0x04 | `NiPoint3` | `m_kAnchor` | last anchor point of the<br>drag |
-| +0x10 | `NiTransform` | `m_kRest` | rest transform of the model |
-| +0x44 | `NiTransform` | `m_kStart` | transform at the start of<br>the drag |
-| +0x78 | `NiTransform` | `m_kPose` | transform pushed to the<br>PhysX joint (rotation |
-| +0xb0 | `MS2Ptr<Unk_PickTarget>` | `m_spModel` | the hair part model (a<br>CEquipModel) |
-
-## Unk_PonyPlayer
-
-**class** · size unknown · bases `PC` (source) · vftable unknown · source `src/ms2/client/ms2/ponytailphysxhelper.cpp:86` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-## Unk_PoolEntry
-
-**struct** · size 0x70 (pin) · vftable unknown · source `src/ms2/client/ms2/ms2visualtrackermanager.cpp:139` · status full
-
-flags: placeholder-name, unit-local-view, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `char` | `m_pad0[8]` |  |
-| - | `__int64` | `m_nCount` |  |
-| - | `char` | `m_pad1[0x18]` |  |
-| - | `__int64` | `m_nSize` |  |
-| - | `char` | `m_pad2[0x40]` |  |
-
-## Unk_PopupActor
-
-**class** · size unknown · bases `PC` (source) · vftable unknown · source `src/ms2/client/ms2/uipopupprofileimage.cpp:41` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-## Unk_PopupEntity
-
-**class** · size unknown · bases `ASGameEntity` (source) · vftable unknown · source `src/ms2/client/ms2/uipopupprofileimage.cpp:24` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-## Unk_PopupMenu
-
-**class** · size unknown · bases `UIPopUpMenu` (source) · vftable unknown · source `src/ms2/client/ms2/uimentoringmenteepage.cpp:65` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-## Unk_PopupMenuInfo
-
-**class** · size 0x80 (pin) · vftable unknown · source `src/ms2/client/ms2/uiminimapentity.cpp:2566` · status full
-
-RTTI `and` · flags: placeholder-name, unit-local-view, offsets-incomplete
-
-> // The popup menu (uipartydialog.h has the full class; this unit only needs its RTTI and one entry point).
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `float m_x,` | `m_y` | the members are opaque here<br>(no array: /GS) |
-| - | `int m_a, m_b,` | `m_c` |  |
-| +0x18 | `void*` | `m_str` | CString |
-| - | `void*` | `m_p` |  |
-| +0x28 | `__int64 m_28, m_30, m_38,`<br>`m_40,` | `m_48` | info A |
-| +0x50 | `__int64 m_50, m_58, m_60,`<br>`m_68, m_70,` | `m_78` | info B |
-
-*Other unit-local views:* `src/ms2/client/ms2/uibuddyeventlistener.cpp:191`, `src/ms2/client/ms2/uigroupmessenger.cpp:176`, `src/ms2/client/ms2/uiinvitementoringdialog.cpp:76`, `src/ms2/client/ms2/uimaillistdialog.cpp:96`, `src/ms2/client/ms2/uimentoringmenteepage.cpp:55`, `src/ms2/client/ms2/uipartydialog.h:173`, `src/ms2/client/ms2/uipartysearchdialog.cpp:85`, `src/ms2/client/ms2/uipvpguildteamdialog.cpp:102`, `src/ms2/placeholder/uipopupmenu.h:19`
-
-## Unk_PopupPtr
-
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/uicommunitypopup.h:12` · status partial
-
-flags: placeholder-name, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `void*` | `m_00` |  |
-| - | `T*` | `m_p` |  |
-
-## Unk_PopupTarget
-
-**class** · size unknown · bases `CPtred` (source) · vftable unknown · source `src/ms2/client/ms2/uiepprogress.cpp:29` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-## Unk_PortalBox
-
-**struct** · size 0xb4 (pin) · vftable unknown · source `src/ms2/client/ms2/portal.h:23` · status full
-
-flags: placeholder-name
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| +0x00 | `NxBounds3` | `m_bounds` | local box |
-| +0x18 | `NxBox` | `m_obb` | the box in world space |
-| +0x54 | `Unk_CtbMat34` | `m_pose` |  |
-| +0x84 | `Unk_CtbMat34` | `m_inverse` |  |
-
-## Unk_PortalTipSlots
-
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/portal.cpp:89` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-| Slot | Vtable | Function | Address | Signature |
-|---|---|---|---|---|
-| 0 | own | `vfunc_0` | - | `virtual void vfunc_0()` |
-| 1 | own | `vfunc_1` | - | `virtual void vfunc_1()` |
-| 2 | own | `vfunc_2` | - | `virtual void vfunc_2()` |
-| 3 | own | `vfunc_3` | - | `virtual void vfunc_3()` |
-| 4 | own | `vfunc_4` | - | `virtual void vfunc_4()` |
-| 5 | own | `vfunc_5` | - | `virtual void vfunc_5()` |
-| 6 | own | `vfunc_6` | - | `virtual void vfunc_6()` |
-| 7 | own | `vfunc_7` | - | `virtual void vfunc_7()` |
-| 8 | own | `vfunc_8` | - | `virtual void vfunc_8(int bShown)` |
-
-## Unk_Pos
-
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/uibannereventlistener.cpp:41` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `float` | `m_0` |  |
-| - | `float` | `m_4` |  |
-| - | `float` | `m_8` |  |
-
-*Other unit-local views:* `src/ms2/client/ms2/uicoupledanceeventdialog.cpp:62`
-
-## Unk_PosBuf
-
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/getexp.cpp:75` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `float x, y,` | `z` |  |
-
-## Unk_PosObject
-
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/proxygameobject.cpp:56` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-| Slot | Vtable | Function | Address | Signature |
-|---|---|---|---|---|
-| 0 | own | `vfunc_0` | - | `virtual void vfunc_0()` |
-| 1 | own | `vfunc_1` | - | `virtual void vfunc_1()` |
-| 2 | own | `vfunc_2` | - | `virtual void vfunc_2()` |
-| 3 | own | `vfunc_3` | - | `virtual void vfunc_3()` |
-| 4 | own | `vfunc_4` | - | `virtual void vfunc_4()` |
-| 5 | own | `vfunc_5` | - | `virtual void vfunc_5()` |
-| 6 | own | `vfunc_6` | - | `virtual void vfunc_6()` |
-| 7 | own | `vfunc_7` | - | `virtual void vfunc_7()` |
-| 8 | own | `vfunc_8` | - | `virtual void vfunc_8()` |
-| 9 | own | `vfunc_9` | - | `virtual void vfunc_9()` |
-| 10 | own | `vfunc_10` | - | `virtual void vfunc_10()` |
-| 11 | own | `vfunc_11` | - | `virtual void vfunc_11()` |
-| 12 | own | `vfunc_12` | - | `virtual void vfunc_12()` |
-| 13 | own | `vfunc_13` | - | `virtual void vfunc_13()` |
-| 14 | own | `vfunc_14` | - | `virtual void vfunc_14()` |
-| 15 | own | `vfunc_15` | - | `virtual void vfunc_15()` |
-| 16 | own | `vfunc_16` | - | `virtual void vfunc_16()` |
-| 17 | own | `vfunc_17` | - | `virtual void vfunc_17()` |
-| 18 | own | `vfunc_18` | - | `virtual Vector3 vfunc_18()` |
-
-## Unk_PostEffectMgr
-
-**class** · size unknown · bases `ApplyEffect` (source) · vftable unknown · source `src/ms2/client/ms2/uiupperhuddialog.cpp:1345` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-## Unk_PostProcessSvc
-
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/statuseffectparam.cpp:63` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `void*` | `m_pad_00` |  |
-| - | `void*` | `m_pad_08` |  |
-| - | `void*` | `m_pad_10` |  |
-| - | `void*` | `m_pad_18` |  |
-| - | `void*` | `m_pad_20` |  |
-| - | `void*` | `m_pad_28` |  |
-| - | `void*` | `m_pad_30` |  |
-| - | `void*` | `m_pad_38` |  |
-| - | `void*` | `m_pad_40` |  |
-| - | `void*` | `m_pad_48` |  |
-| - | `void*` | `m_pad_50` |  |
-| - | `void*` | `m_pad_58` |  |
-| - | `void*` | `m_pad_60` |  |
-| +0x68 | `Unk_NodeIntMap` | `m_mapKind` |  |
-| +0x78 | `Unk_NodeIntMap` | `m_mapCount` |  |
-
-*Other unit-local views:* `src/ms2/client/ms2/gaussianblureffectparam.cpp:18`, `src/ms2/client/ms2/uiupperhuddialog.cpp:1335`, `src/ms2/client/ms2/postprocessing/postshimmerrenderstep.cpp:40`
-
-## Unk_PpConst
-
-**struct** · size 0x58 (pin) · vftable unknown · source `src/ms2/client/ms2/popupprofileimagedata.cpp:28` · status full
-
-flags: placeholder-name, unit-local-view, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `void*` | `m_p[11]` |  |
-
-## Unk_PpConstants
-
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/popupprofileimagedata.cpp:30` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `char` | `m_pad_00[0xb60]` |  |
-| +0xb60 | `Unk_PpConst` | `m_expire` | ticks a popup stays |
-| +0xbb8 | `Unk_PpConst` | `m_maxCount` | how many characters are kept |
-| +0xc10 | `Unk_PpConst` | `m_expireA` | extra delay |
-| +0xc68 | `Unk_PpConst` | `m_expireB` | extra delay (state 1) |
-
-## Unk_PPEffectServiceDep
-
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/postprocessing/postprocessingservice.cpp:1305` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| static | `const efd::ClassID` | `CLASS_ID` |  |
-
-## Unk_PpEntity
-
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/popupprofileimagedata.cpp:59` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-| Slot | Vtable | Function | Address | Signature |
-|---|---|---|---|---|
-| 0 | own | `~Unk_PpEntity` | - | `virtual ~Unk_PpEntity()` |
-| 1 | own | `vfunc_1` | - | `virtual void vfunc_1()` |
-| 2 | own | `vfunc_2` | - | `virtual void vfunc_2()` |
-| 3 | own | `vfunc_3` | - | `virtual void vfunc_3()` |
-| 4 | own | `vfunc_4` | - | `virtual void vfunc_4()` |
-| 5 | own | `vfunc_5` | - | `virtual void vfunc_5()` |
-| 6 | own | `vfunc_6` | - | `virtual void vfunc_6()` |
-| 7 | own | `vfunc_7` | - | `virtual void vfunc_7()` |
-| 8 | own | `vfunc_8` | - | `virtual void vfunc_8()` |
-| 9 | own | `vfunc_9` | - | `virtual void vfunc_9()` |
-| 10 | own | `vfunc_10` | - | `virtual void vfunc_10()` |
-| 11 | own | `vfunc_11` | - | `virtual void vfunc_11()` |
-| 12 | own | `vfunc_12` | - | `virtual void vfunc_12()` |
-| 13 | own | `vfunc_13` | - | `virtual void vfunc_13()` |
-| 14 | own | `vfunc_14` | - | `virtual void vfunc_14()` |
-| 15 | own | `vfunc_15` | - | `virtual void vfunc_15()` |
-| 16 | own | `vfunc_16` | - | `virtual void vfunc_16()` |
-| 17 | own | `vfunc_17` | - | `virtual void vfunc_17()` |
-| 18 | own | `vfunc_18` | - | `virtual void vfunc_18()` |
-| 19 | own | `vfunc_19` | - | `virtual void vfunc_19()` |
-| 20 | own | `vfunc_20` | - | `virtual void vfunc_20()` |
-| 21 | own | `vfunc_21` | - | `virtual void vfunc_21()` |
-| 22 | own | `vfunc_22` | - | `virtual void vfunc_22()` |
-| 23 | own | `vfunc_23` | - | `virtual void vfunc_23()` |
-| 24 | own | `vfunc_24` | - | `virtual void vfunc_24()` |
-| 25 | own | `vfunc_25` | - | `virtual void vfunc_25()` |
-| 26 | own | `vfunc_26` | - | `virtual void vfunc_26()` |
-| 27 | own | `vfunc_27` | - | `virtual void vfunc_27()` |
-| 28 | own | `vfunc_28` | - | `virtual void vfunc_28()` |
-| 29 | own | `vfunc_29` | - | `virtual void vfunc_29()` |
-| 30 | own | `vfunc_30` | - | `virtual void vfunc_30()` |
-| 31 | own | `vfunc_31` | - | `virtual void vfunc_31()` |
-| 32 | own | `vfunc_32` | - | `virtual void vfunc_32()` |
-| 33 | own | `vfunc_33` | - | `virtual void vfunc_33()` |
-| 34 | own | `vfunc_34` | - | `virtual void vfunc_34()` |
-| 35 | own | `vfunc_35` | - | `virtual void vfunc_35()` |
-| 36 | own | `vfunc_36` | - | `virtual void vfunc_36()` |
-| 37 | own | `vfunc_37` | - | `virtual void vfunc_37()` |
-| 38 | own | `vfunc_38` | - | `virtual void vfunc_38()` |
-| 39 | own | `vfunc_39` | - | `virtual void vfunc_39()` |
-| 40 | own | `vfunc_40` | - | `virtual void vfunc_40()` |
-| 41 | own | `vfunc_41` | - | `virtual void vfunc_41()` |
-| 42 | own | `vfunc_42` | - | `virtual void vfunc_42()` |
-| 43 | own | `vfunc_43` | - | `virtual void vfunc_43()` |
-| 44 | own | `vfunc_44` | - | `virtual void vfunc_44()` |
-| 45 | own | `vfunc_45` | - | `virtual void vfunc_45()` |
-| 46 | own | `vfunc_46` | - | `virtual void vfunc_46()` |
-| 47 | own | `vfunc_47` | - | `virtual void vfunc_47()` |
-| 48 | own | `vfunc_48` | - | `virtual void vfunc_48()` |
-| 49 | own | `vfunc_49` | - | `virtual void vfunc_49()` |
-| 50 | own | `vfunc_50` | - | `virtual void vfunc_50()` |
-| 51 | own | `vfunc_51` | - | `virtual void vfunc_51()` |
-| 52 | own | `vfunc_52` | - | `virtual void vfunc_52()` |
-| 53 | own | `vfunc_53` | - | `virtual void vfunc_53()` |
-| 54 | own | `vfunc_54` | - | `virtual void vfunc_54()` |
-| 55 | own | `vfunc_55` | - | `virtual void vfunc_55()` |
-| 56 | own | `vfunc_56` | - | `virtual void vfunc_56()` |
-| 57 | own | `vfunc_57` | - | `virtual void vfunc_57()` |
-| 58 | own | `vfunc_58` | - | `virtual void vfunc_58()` |
-| 59 | own | `vfunc_59` | - | `virtual void vfunc_59()` |
-| 60 | own | `vfunc_60` | - | `virtual void vfunc_60()` |
-| 61 | own | `vfunc_61` | - | `virtual void vfunc_61()` |
-| 62 | own | `vfunc_62` | - | `virtual void vfunc_62()` |
-| 63 | own | `vfunc_63` | - | `virtual void vfunc_63()` |
-| 64 | own | `vfunc_64` | - | `virtual void vfunc_64()` |
-| 65 | own | `vfunc_65` | - | `virtual void vfunc_65()` |
-| 66 | own | `vfunc_66` | - | `virtual void vfunc_66()` |
-| 67 | own | `vfunc_67` | - | `virtual void vfunc_67()` |
-| 68 | own | `vfunc_68` | - | `virtual void vfunc_68()` |
-| 69 | own | `vfunc_69` | - | `virtual void vfunc_69()` |
-| 70 | own | `vfunc_70` | - | `virtual void vfunc_70()` |
-| 71 | own | `vfunc_71` | - | `virtual void vfunc_71()` |
-| 72 | own | `vfunc_72` | - | `virtual void vfunc_72()` |
-| 73 | own | `vfunc_73` | - | `virtual void vfunc_73()` |
-| 74 | own | `vfunc_74` | - | `virtual void vfunc_74()` |
-| 75 | own | `vfunc_75` | - | `virtual void vfunc_75()` |
-| 76 | own | `vfunc_76` | - | `virtual void vfunc_76()` |
-| 77 | own | `vfunc_77` | - | `virtual void vfunc_77()` |
-| 78 | own | `vfunc_78` | - | `virtual void vfunc_78()` |
-| 79 | own | `vfunc_79` | - | `virtual void vfunc_79()` |
-| 80 | own | `vfunc_80` | - | `virtual void vfunc_80()` |
-| 81 | own | `vfunc_81` | - | `virtual void vfunc_81()` |
-| 82 | own | `vfunc_82` | - | `virtual void vfunc_82()` |
-| 83 | own | `vfunc_83` | - | `virtual void vfunc_83()` |
-| 84 | own | `vfunc_84` | - | `virtual void vfunc_84()` |
-| 85 | own | `vfunc_85` | - | `virtual void vfunc_85()` |
-| 86 | own | `vfunc_86` | - | `virtual Unk_PpHandle vfunc_86()` |
-
-## Unk_PPGraphicsOptions
-
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/postprocessing/postprocessingservice.cpp:1242` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `char` | `m_pad_0[0x1b]` |  |
-| +0x1b | `bool` | `m_b1b` |  |
-| +0x1c | `bool` | `m_bOuterBlur` |  |
-| - | `char` | `m_pad_1d[2]` |  |
-| +0x1f | `bool` | `m_bReflection` |  |
-
-## Unk_PpHandle
-
-**class** · size 0x10 (pin) · vftable unknown · source `src/ms2/client/ms2/popupprofileimagedata.cpp:49` · status full
-
-flags: placeholder-name, unit-local-view, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `void*` | `m_p` |  |
-| - | `void*` | `m_pad_08` |  |
-
-## Unk_PpInteract
-
-**struct** · size unknown · bases `CInteractObjectData` (source) · vftable unknown · source `src/ms2/client/ms2/uipartydialog.cpp:3564` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown
-
-## Unk_PPPostEffectMgr
-
-**class** · size unknown · bases `ApplyEffect` (source) · vftable unknown · source `src/ms2/client/ms2/postprocessing/postprocessingservice.cpp:1261` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-## Unk_PPSecondView
-
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/softparticlesmanager.cpp:32` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `char` | `m_pad_00[0x10]` |  |
-| +0x10 | `NiViewRenderClickPtr` | `m_spClick` |  |
-| +0x18 | `Ni3DRenderViewPtr` | `m_spView` |  |
-| +0x20 | `NiMaterialPtr` | `m_spMaterial` |  |
-
-## Unk_PpTarget
-
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/popupprofileimagedata.cpp:48` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-| Slot | Vtable | Function | Address | Signature |
-|---|---|---|---|---|
-| 0 | own | `vfunc_0` | - | `virtual void vfunc_0()` |
-| 1 | own | `vfunc_1` | - | `virtual void vfunc_1()` |
-| 2 | own | `vfunc_2` | - | `virtual void vfunc_2()` |
-| 3 | own | `vfunc_3` | - | `virtual void vfunc_3()` |
-
-## Unk_PPTargets
-
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/postprocessing/postprocessingservice.h:187` · status partial
-
-flags: placeholder-name, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `void*` | `m_0` |  |
-| - | `efd::SmartPointer<NiRenderedTexture>` | `m_8` |  |
-| - | `efd::SmartPointer<NiRenderedTexture>` | `m_10` |  |
-
-## Unk_PrdItemData
-
-**class** · size unknown · bases `CItemData` (source) · vftable unknown · source `src/ms2/client/ms2/uipvprankduelresultdialog.cpp:51` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-## Unk_PrdResult
-
-**struct** · size 0x48 (pin) · vftable unknown · source `src/ms2/client/ms2/uipvprankduelresultdialog.h:13` · status full
-
-flags: placeholder-name
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| +0x00 | `CStringW` | `m_strNameL` |  |
-| +0x08 | `CStringW` | `m_strNameR` |  |
-| +0x10 | `int` | `m_nScoreL` |  |
-| +0x14 | `int` | `m_nScoreR` |  |
-| +0x18 | `int` | `m_nMinL` |  |
-| +0x1c | `int` | `m_nMinR` |  |
-| +0x20 | `int` | `m_nSecL` |  |
-| +0x24 | `int` | `m_nSecR` |  |
-| +0x28 | `__int64` | `m_nCharIdL` |  |
-| +0x30 | `__int64` | `m_nCharIdR` |  |
-| +0x38 | `__int64` | `m_nWinnerId` | the character id of the winner |
-| +0x40 | `int` | `m_nRewardL` |  |
-| +0x44 | `int` | `m_nRewardR` |  |
-
-## Unk_PrdScript
-
-**class** · size unknown · bases `AScript` (source) · vftable unknown · source `src/ms2/client/ms2/uipvprankduelresultdialog.cpp:55` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-## Unk_PreloadId
-
-**struct** · size 0xc (pin) · vftable unknown · source `src/ms2/client/ms2/filepreload_1.h:18` · status full
-
-flags: placeholder-name, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `Unk_PreloadKey` | `key` |  |
-
-## Unk_PreloadPath
-
-**struct** · size 0x10 (pin) · vftable unknown · source `src/ms2/client/ms2/filepreload_1.h:25` · status full
-
-flags: placeholder-name, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `CString` | `path` |  |
-
-## Unk_PremiumOptionLess
-
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/asbilldata.cpp:82` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `bool` | `m_bDay` |  |
-
-## Unk_PrItemData
-
-**class** · size unknown · bases `CItemData` (source) · vftable unknown · source `src/ms2/client/ms2/uipvpresultdialog.cpp:69` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-## Unk_PrizeDialogAS
-
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/uiprizemoneydialog.cpp:32` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `char` | `m_pad_00[0x30]` |  |
-| - | `MS2Ptr<AScript>` | `m_30` |  |
 
 ## Unk_ProdPremium
 
@@ -1145,7 +28,7 @@ flags: placeholder-name, offsets-incomplete
 | - | `void*` | `m_pValue` |  |
 | - | `unsigned` | `m_type` |  |
 
-*Other unit-local views:* `src/ms2/client/ms2/alphaanimation.cpp:135`, `src/ms2/client/ms2/bosstargetcamera.cpp:71`, `src/ms2/client/ms2/scenestategame.cpp:11840`, `src/ms2/placeholder/propertycache.h:22`
+*Other unit-local views:* `src/ms2/client/ms2/alphaanimation.cpp:135`, `src/ms2/client/ms2/bosstargetcamera.cpp:72`, `src/ms2/client/ms2/fieldpropertycli.cpp:256`, `src/ms2/client/ms2/scenestategame.cpp:11825`, `src/ms2/placeholder/propertycache.h:22`
 
 ## Unk_PropertyCacheIter
 
@@ -1157,7 +40,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 |---|---|---|---|
 | - | `void*` | `m_p` |  |
 
-*Other unit-local views:* `src/ms2/client/ms2/bosstargetcamera.cpp:82`
+*Other unit-local views:* `src/ms2/client/ms2/bosstargetcamera.cpp:83`
 
 ## Unk_PropertyCacheMap
 
@@ -1170,7 +53,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 | - | `void*` | `m_pHead` | std::map: head node and size |
 | - | `size_t` | `m_nSize` |  |
 
-*Other unit-local views:* `src/ms2/client/ms2/bosstargetcamera.cpp:91`
+*Other unit-local views:* `src/ms2/client/ms2/bosstargetcamera.cpp:92`
 
 ## Unk_ProxyCollisionSlots
 
@@ -1543,7 +426,7 @@ flags: placeholder-name
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0x00 | `int` | `m_nRound` | 0 = no round yet |
-| +0x04 | `unsigned` | `m_nEndTime` | the tick the round ends<br>at; 0 = no timer |
+| +0x04 | `unsigned` | `m_nEndTime` | the tick the round ends at;<br>0 = no timer |
 | +0x08 | `int` | `m_n8` |  |
 | +0x0c | `int` | `m_nC` |  |
 | +0x10 | `std::vector<__int64>` | `m_characters` | the fighting characters of<br>both guilds |
@@ -1790,12 +673,6 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 77 | own | `Unk_Slot77` | - | `virtual void Unk_Slot77()` |
 | 78 | own | `vfunc_78` | - | `virtual unsigned short vfunc_78()` |
 
-## Unk_QdCheck
-
-**class** · size unknown · bases `Unk_QdCtl` (source) · vftable unknown · source `src/ms2/client/ms2/uiquestdialog.cpp:270` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
 ## Unk_QdCtl
 
 **class** · size unknown · bases `AScript` (source) · vftable unknown · source `src/ms2/client/ms2/uiquestdialog.cpp:256` · status partial
@@ -1831,7 +708,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_QdFlags
 
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/uiquestdialog.cpp:281` · status partial
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/uiquestdialog.cpp:276` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -1844,7 +721,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
 ## Unk_QdGuide
 
-**class** · size unknown · bases `UIWorldMapDialog` (source) · vftable unknown · source `src/ms2/client/ms2/uiquestdialog.cpp:288` · status partial
+**class** · size unknown · bases `UIWorldMapDialog` (source) · vftable unknown · source `src/ms2/client/ms2/uiquestdialog.cpp:282` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
@@ -1856,7 +733,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_QdLevelSet
 
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/uiquestdialog.cpp:1636` · status partial
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/uiquestdialog.cpp:1630` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -1866,19 +743,19 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
 ## Unk_QdMap
 
-**class** · size unknown · bases `UIMinimapDialog` (source) · vftable unknown · source `src/ms2/client/ms2/uiquestdialog.cpp:289` · status partial
+**class** · size unknown · bases `UIMinimapDialog` (source) · vftable unknown · source `src/ms2/client/ms2/uiquestdialog.cpp:283` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_QdOptions
 
-**class** · size unknown · bases `CGameOption` (source) · vftable unknown · source `src/ms2/client/ms2/uiquestdialog.cpp:282` · status partial
+**class** · size unknown · bases `CGameOption` (source) · vftable unknown · source `src/ms2/client/ms2/uiquestdialog.cpp:277` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_QdPane
 
-**class** · size unknown · bases `UIDialog` (source) · vftable unknown · source `src/ms2/client/ms2/uiquestdialog.cpp:287` · status partial
+**class** · size unknown · bases `UIDialog` (source) · vftable unknown · source `src/ms2/client/ms2/uiquestdialog.cpp:281` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
@@ -1913,7 +790,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
 ## Unk_QgNavi
 
-**class** · size unknown · bases `CQuestNavigator` (source) · vftable unknown · source `src/ms2/client/ms2/mypc.cpp:488` · status partial
+**class** · size unknown · bases `CQuestNavigator` (source) · vftable unknown · source `src/ms2/client/ms2/mypc.cpp:475` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
@@ -1921,7 +798,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_QgQuestTable
 
-**class** · size unknown · bases `QuestDataTable` (source) · vftable unknown · source `src/ms2/client/ms2/questmanager_2.cpp:189` · status partial
+**class** · size unknown · bases `QuestDataTable` (source) · vftable unknown · source `src/ms2/client/ms2/questmanager_2.cpp:202` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
@@ -1938,7 +815,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
 ## Unk_QmClientConfig
 
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/questmanager_2.cpp:253` · status partial
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/questmanager_2.cpp:266` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -1949,7 +826,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
 ## Unk_QmEffectCfg
 
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/questmanager_2.cpp:298` · status partial
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/questmanager_2.cpp:311` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -1962,7 +839,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
 ## Unk_QmFieldObject
 
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/questmanager_2.cpp:247` · status partial
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/questmanager_2.cpp:260` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -1973,7 +850,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
 ## Unk_QmGroupReward
 
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/questmanager_2.cpp:168` · status partial
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/questmanager_2.cpp:181` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -2014,7 +891,7 @@ flags: placeholder-name
 
 ## Unk_QmRewardGrade
 
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/questmanager_2.cpp:167` · status partial
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/questmanager_2.cpp:180` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
@@ -2025,7 +902,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_QmTalkManager
 
-**class** · size unknown · bases `UITalkManager` (source) · vftable unknown · source `src/ms2/client/ms2/questmanager_2.cpp:160` · status partial
+**class** · size unknown · bases `UITalkManager` (source) · vftable unknown · source `src/ms2/client/ms2/questmanager_2.cpp:178` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
@@ -2056,28 +933,6 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 16 | own | `v16` | - | `virtual void v16()` |
 | 17 | own | `v17` | - | `virtual void v17()` |
 | 18 | own | `vfunc_18` | - | `virtual Vector3 vfunc_18()` |
-
-## Unk_QnState
-
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/questnavigator.cpp:56` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `char` | `m_pad_00[0x160]` |  |
-| - | `Unk_QnTracking` | `m_160` |  |
-
-## Unk_QnTracking
-
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/questnavigator.cpp:55` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `char` | `m_pad_00[0x30]` |  |
-| - | `int` | `m_30` |  |
 
 ## Unk_QoCombo
 
@@ -2115,7 +970,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_QueryMgr
 
-**class** · size unknown · bases `CameraMgr` (source) · vftable unknown · source `src/ms2/client/ms2/scenestatemulti.cpp:192` · status partial
+**class** · size unknown · bases `CameraMgr` (source) · vftable unknown · source `src/ms2/client/ms2/scenestatemulti.cpp:190` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
@@ -2175,12 +1030,6 @@ flags: placeholder-name, offsets-incomplete
 | - | `unsigned` | `m_questId` |  |
 | - | `int` | `m_state` | 4 = not offered |
 | - | `int` | `m_kind` | 0 start item, 1 progress item |
-
-## Unk_QuestSkill
-
-**class** · size unknown · bases `CPtred` (source) · vftable unknown · source `src/ms2/client/ms2/questmanager_1.cpp:61` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_QuiLoader
 
@@ -2263,11 +1112,11 @@ flags: placeholder-name, offsets-incomplete
 | - | `unsigned` | `m_pad_0c` |  |
 | +0x10 | `CLockCriticalSection` | `m_lock` |  |
 
-*Other unit-local views:* `src/ms2/client/ms2/magicdata.cpp:606`, `src/ms2/commonfiles/buffercryptmanager.cpp:31`, `src/ms2/commonfiles/itemdata.cpp:137`, `src/ms2/commonfiles/questdata.cpp:170`
+*Other unit-local views:* `src/ms2/client/ms2/magicdata.cpp:607`, `src/ms2/commonfiles/buffercryptmanager.cpp:31`, `src/ms2/commonfiles/itemdata.cpp:138`, `src/ms2/commonfiles/questdata.cpp:170`
 
 ## Unk_RankActor
 
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/pvprankduelcomponent.cpp:124` · status partial
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/pvprankduelcomponent.cpp:126` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
@@ -2299,13 +1148,13 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_RankArr
 
-**class** · size unknown · bases `ASArray` (source) · vftable unknown · source `src/ms2/client/ms2/uigamerankingdialog.cpp:142` · status partial
+**class** · size unknown · bases `ASArray` (source) · vftable unknown · source `src/ms2/client/ms2/uigamerankingdialog.cpp:135` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_RankAS
 
-**class** · size unknown · bases `AScript` (source) · vftable unknown · source `src/ms2/client/ms2/uigamerankingdialog.cpp:150` · status partial
+**class** · size unknown · bases `AScript` (source) · vftable unknown · source `src/ms2/client/ms2/uigamerankingdialog.cpp:143` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
@@ -2322,7 +1171,7 @@ flags: placeholder-name, offsets-incomplete
 
 ## Unk_RankClientFlags
 
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/pvprankduelcomponent.cpp:98` · status partial
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/pvprankduelcomponent.cpp:100` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -2335,7 +1184,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
 ## Unk_RankComPtr
 
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/pvprankduelcomponent.cpp:136` · status partial
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/pvprankduelcomponent.cpp:138` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -2345,7 +1194,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
 ## Unk_RankCtl
 
-**class** · size unknown · bases `AScript` (source) · vftable unknown · source `src/ms2/client/ms2/uigamerankingdialog.cpp:124` · status partial
+**class** · size unknown · bases `AScript` (source) · vftable unknown · source `src/ms2/client/ms2/uigamerankingdialog.cpp:122` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
@@ -2378,7 +1227,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_RankEntry
 
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/pvprankduelcomponent.cpp:107` · status partial
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/pvprankduelcomponent.cpp:109` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -2389,7 +1238,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
 ## Unk_RankFlags
 
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/uigamerankingdialog.cpp:166` · status partial
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/uigamerankingdialog.cpp:154` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -2400,15 +1249,13 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
 ## Unk_RankInput
 
-**class** · size unknown · bases `ASDisplayObject` (source) · vftable unknown · source `src/ms2/client/ms2/uigamerankingdialog.cpp:136` · status partial
+**class** · size unknown · bases `ASTextInput` (source) · vftable unknown · source `src/ms2/client/ms2/uigroupmessenger.cpp:130` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
-*Other unit-local views:* `src/ms2/client/ms2/uigroupmessenger.cpp:130`, `src/ms2/client/ms2/uihairphysxdialog.cpp:66`
-
 ## Unk_RankInputState
 
-**class** · size unknown · bases `CInputKeyHandler` (source) · vftable unknown · source `src/ms2/client/ms2/uigamerankingdialog.cpp:164` · status partial
+**class** · size unknown · bases `CInputKeyHandler` (source) · vftable unknown · source `src/ms2/client/ms2/uigamerankingdialog.cpp:152` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
@@ -2417,12 +1264,6 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 **struct** · size unknown · bases `ATL::CElementTraits<int>` (source) · vftable unknown · source `src/ms2/client/ms2/uigamerankingdialog.h:212` · status partial
 
 flags: placeholder-name, size-unknown
-
-## Unk_RankMovie
-
-**class** · size unknown · bases `AScript` (source) · vftable unknown · source `src/ms2/client/ms2/uigamerankingdialog.cpp:155` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_RankNewTag
 
@@ -2445,7 +1286,7 @@ flags: placeholder-name, size-unknown, offsets-incomplete
 
 ## Unk_RankVec3
 
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/pvprankduelcomponent.cpp:114` · status partial
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/pvprankduelcomponent.cpp:116` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -2474,7 +1315,7 @@ flags: placeholder-name
 | +0x4c | `Vector3` | `m_hitPoint` |  |
 | +0x58 | `Vector3` | `m_hitNormal` |  |
 
-*Other unit-local views:* `src/ms2/client/ms2/effectservice.cpp:858`, `src/ms2/client/ms2/fishingmanager.cpp:894`, `src/ms2/client/ms2/pc.cpp:401`, `src/ms2/client/ms2/state.cpp:247`, `src/ms2/client/ms2/statecoupleemotion.cpp:139`, `src/ms2/client/ms2/stateladder.cpp:41`, `src/ms2/client/ms2/statemicrogame.cpp:162`
+*Other unit-local views:* `src/ms2/client/ms2/effectservice.cpp:858`, `src/ms2/client/ms2/fishingmanager.cpp:894`, `src/ms2/client/ms2/pc.cpp:405`, `src/ms2/client/ms2/state.cpp:247`, `src/ms2/client/ms2/statecoupleemotion.cpp:133`, `src/ms2/client/ms2/stateladder.cpp:41`, `src/ms2/client/ms2/statemicrogame.cpp:149`
 
 ## Unk_RcKeys
 
@@ -2514,7 +1355,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_Rec24
 
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/fieldpropertycli.cpp:43` · status partial
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/fieldpropertycli.cpp:48` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -2555,7 +1396,7 @@ flags: placeholder-name, size-unknown, offsets-incomplete
 
 ## Unk_Ref
 
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/tableexporter.cpp:240` · status partial
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/tableexporter.cpp:239` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -2564,11 +1405,11 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 | - | `void*` | `m_pObj` |  |
 | - | `void*` | `m_pCtrl` |  |
 
-*Other unit-local views:* `src/ms2/client/ms2/uiugccubepalettedialog.cpp:128`
+*Other unit-local views:* `src/ms2/client/ms2/uiugccubepalettedialog.cpp:129`
 
 ## Unk_RefArrayA
 
-**struct** · size 0x10 (comment) · vftable unknown · source `src/ms2/client/ms2/tableexporter.cpp:251` · status full
+**struct** · size 0x10 (comment) · vftable unknown · source `src/ms2/client/ms2/tableexporter.cpp:250` · status full
 
 flags: placeholder-name, unit-local-view, offsets-incomplete
 
@@ -2581,7 +1422,7 @@ flags: placeholder-name, unit-local-view, offsets-incomplete
 
 ## Unk_RefArrayB
 
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/tableexporter.cpp:261` · status partial
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/tableexporter.cpp:260` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -2606,7 +1447,7 @@ flags: placeholder-name, unit-local-view, size-unknown
 
 ## Unk_ReObj
 
-**class** · size unknown · bases `ASObj` (source) · vftable unknown · source `src/ms2/client/ms2/uirealestatedialog.cpp:114` · status partial
+**class** · size unknown · bases `ASObj` (source) · vftable unknown · source `src/ms2/client/ms2/uirealestatedialog.cpp:117` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
@@ -2713,7 +1554,7 @@ flags: placeholder-name, unit-local-view, size-unknown
 
 ## Unk_ResourceMgr
 
-**class** · size unknown · bases `CNifLoadingService` (source) · vftable unknown · source `src/ms2/client/ms2/ribboneffectparam.cpp:97` · status partial
+**class** · size unknown · bases `CNifLoadingService` (source) · vftable unknown · source `src/ms2/client/ms2/ribboneffectparam.cpp:99` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
@@ -2740,7 +1581,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
 ## Unk_RevEntity
 
-**class** · size unknown · bases `ASGameEntity` (source) · vftable unknown · source `src/ms2/client/ms2/uirevivaldialog.cpp:114` · status partial
+**class** · size unknown · bases `ASGameEntity` (source) · vftable unknown · source `src/ms2/client/ms2/uirevivaldialog.cpp:108` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
@@ -2830,7 +1671,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 24 | own | `vfunc_24` | - | `virtual Unk_RewardActor* vfunc_24()` |
 | 25 | own | `vfunc_25` | - | `virtual void vfunc_25()` |
 | 26 | own | `vfunc_26` | - | `virtual void vfunc_26()` |
-| 27 | own | `vfunc_27` | - | `virtual int vfunc_27(const char*, const`<br>`Scaleform::GFx::Value*, unsigned`<br>`int)` |
+| 27 | own | `vfunc_27` | - | `virtual int vfunc_27(const char*, const`<br>`Scaleform::GFx::Value*, unsigned int)` |
 | 28 | own | `vfunc_28` | - | `virtual void vfunc_28(void*, TPtr<`<br>`Unk_UISwfEntity_25>, void*, void*)` |
 
 ## Unk_RewardBits
@@ -2874,7 +1715,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
-*Other unit-local views:* `src/ms2/client/ms2/uidungeonroomdialog.cpp:249`
+*Other unit-local views:* `src/ms2/client/ms2/uidungeonroomdialog.cpp:250`
 
 ## Unk_RewardMissionPtr
 
@@ -2893,7 +1734,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
-*Other unit-local views:* `src/ms2/client/ms2/uipvpguildteamdialog.cpp:99`
+*Other unit-local views:* `src/ms2/client/ms2/uipvpguildteamdialog.cpp:97`
 
 ## Unk_RewardPActor
 
@@ -3016,50 +1857,39 @@ flags: placeholder-name, size-unknown, offsets-incomplete
 
 ## Unk_RideeCamera
 
-**class** · size unknown · bases `CameraMgr` (source) · vftable unknown · source `src/ms2/client/ms2/ridee.cpp:230` · status partial
+**class** · size unknown · bases `CameraMgr` (source) · vftable unknown · source `src/ms2/client/ms2/ridee.cpp:226` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_RideeClock
 
-**class** · size unknown · bases `CMainSystem` (source) · vftable unknown · source `src/ms2/client/ms2/ridee.cpp:224` · status partial
+**class** · size unknown · bases `CMainSystem` (source) · vftable unknown · source `src/ms2/client/ms2/ridee.cpp:220` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_RideeFieldObj
 
-**class** · size unknown · bases `CPtred` (source) · vftable unknown · source `src/ms2/client/ms2/pcbase.cpp:454` · status partial
+**class** · size unknown · bases `CPtred` (source) · vftable unknown · source `src/ms2/client/ms2/pcbase.cpp:453` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
-*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:208`, `src/ms2/client/ms2/worldservice_1.cpp:171`, `src/ms2/client/ms2/worldservice_3.cpp:416`, `src/ms2/client/ms2/worldservice_4.cpp:216`
-
-## Unk_RideeOption
-
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/ridee.cpp:235` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `char` | `m_pad_00[0xc]` |  |
-| +0x0c | `bool` | `m_bShowHpBar` |  |
+*Other unit-local views:* `src/ms2/client/ms2/worldservice_1.cpp:175`, `src/ms2/client/ms2/worldservice_3.cpp:416`, `src/ms2/client/ms2/worldservice_4.cpp:216`
 
 ## Unk_RideePC
 
-**class** · size unknown · bases `PCBase` (source) · vftable unknown · source `src/ms2/client/ms2/ridee.cpp:275` · status partial
+**class** · size unknown · bases `PCBase` (source) · vftable unknown · source `src/ms2/client/ms2/ridee.cpp:266` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_RideePhysX
 
-**class** · size unknown · bases `CPhysXHelper` (source) · vftable unknown · source `src/ms2/client/ms2/ridee.cpp:216` · status partial
+**class** · size unknown · bases `CPhysXHelper` (source) · vftable unknown · source `src/ms2/client/ms2/ridee.cpp:212` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_RideeWorld
 
-**class** · size unknown · bases `WorldService` (source) · vftable unknown · source `src/ms2/client/ms2/ridee.cpp:183` · status partial
+**class** · size unknown · bases `WorldService` (source) · vftable unknown · source `src/ms2/client/ms2/ridee.cpp:181` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
@@ -3076,7 +1906,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 | static | `Unk_Color3` | `s_sssColor` |  |
 | static | `float` | `s_fSSSPower` |  |
 
-*Other unit-local views:* `src/ms2/unnamed/unit_14107ac30_tcreatecharinfo.cpp:74`
+*Other unit-local views:* `src/ms2/unnamed/unit_14107ac30_tcreatecharinfo.cpp:76`
 
 ## Unk_RiObj
 
@@ -3179,17 +2009,6 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 55 | own | `vfunc_55` | - | `virtual void vfunc_55()` |
 | 56 | own | `vfunc_56` | - | `virtual void vfunc_56()` |
 | 57 | own | `vfunc_57` | - | `virtual void vfunc_57(ATL::CAtlArray<`<br>`Unk_RlPtr>* pOut)` |
-
-## Unk_RmEnchant
-
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/uiitemremakescrolldialog.cpp:113` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `char` | `m_pad_00[0x18]` |  |
-| - | `MS2Ptr<Unk_PetData>` | `m_spPet` |  |
 
 ## Unk_RmMutex
 
@@ -3311,7 +2130,7 @@ flags: placeholder-name, offsets-incomplete
 
 ## Unk_RpgActor
 
-**class** · size unknown · bases `Unk_CameraTargetEntity` (source) · vftable unknown · source `src/ms2/client/ms2/fpscameramode.cpp:27` · status partial
+**class** · size unknown · bases `Unk_CameraTargetEntity` (source) · vftable unknown · source `src/ms2/client/ms2/fpscameramode.cpp:30` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
@@ -3323,7 +2142,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 22 | own | `vfunc_22` | - | `virtual void vfunc_22()` |
 | 23 | own | `vfunc_23` | - | `virtual void vfunc_23(int bVisible)` |
 
-*Other unit-local views:* `src/ms2/client/ms2/consolecameramode.cpp:48`, `src/ms2/client/ms2/rpgcameramode.cpp:73`, `src/ms2/client/ms2/toolsmoothcameramode.cpp:54`, `src/ms2/client/ms2/tpscameramode.cpp:33`
+*Other unit-local views:* `src/ms2/client/ms2/consolecameramode.cpp:50`, `src/ms2/client/ms2/rpgcameramode.cpp:67`, `src/ms2/client/ms2/toolsmoothcameramode.cpp:54`, `src/ms2/client/ms2/tpscameramode.cpp:33`
 
 ## Unk_RpItemData
 
@@ -3594,7 +2413,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
 ## Unk_RsScript
 
-**class** · size unknown · bases `AScript` (source) · vftable unknown · source `src/ms2/client/ms2/uirevivaldialog.cpp:103` · status partial
+**class** · size unknown · bases `AScript` (source) · vftable unknown · source `src/ms2/client/ms2/uirevivaldialog.cpp:97` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
@@ -3896,21 +2715,9 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
-## Unk_ScButtonView
-
-**class** · size unknown · bases `AScript` (source) · vftable unknown · source `src/ms2/client/ms2/uiskillcompactcontroldialog.cpp:88` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-## Unk_SchedScript
-
-**class** · size unknown · bases `AScript` (source) · vftable unknown · source `src/ms2/client/ms2/uiweddinghallreservationpageschedule.cpp:92` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
 ## Unk_SchedTarget
 
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/uiweddinghallreservationpageschedule.cpp:44` · status partial
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/uiweddinghallreservationpageschedule.cpp:48` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -3974,21 +2781,13 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SdRadio
 
-**class** · size unknown · bases `Unk_SdToggle` (source) · vftable unknown · source `src/ms2/client/ms2/uidungeonsearchselectdialog.cpp:47` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-*Other unit-local views:* `src/ms2/client/ms2/uitalkpanelsettingdialog.cpp:38`
-
-## Unk_SdToggle
-
-**class** · size unknown · bases `ASButton` (source) · vftable unknown · source `src/ms2/client/ms2/uidungeonsearchselectdialog.cpp:44` · status partial
+**class** · size unknown · bases `ASButton` (source) · vftable unknown · source `src/ms2/client/ms2/uitalkpanelsettingdialog.cpp:38` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SeiPoint
 
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/stateemotionidle.cpp:106` · status partial
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/stateemotionidle.cpp:100` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -3998,7 +2797,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
 ## Unk_SeiSlots
 
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/stateemotionidle.cpp:139` · status partial
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/stateemotionidle.cpp:133` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
@@ -4007,9 +2806,9 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 15 | own | `MS2_SEI_SLOTS` | - | `#define MS2_SEI_SLOTS(a, b,`<br>`c, d, e) virtual void`<br>`vfunc_##a(); virtual void`<br>`vfunc_##b(); virtual void`<br>`vfunc_##c(); \ virtual void`<br>`vfunc_##d(); virtual void`<br>`vfunc_##e(); MS2_SEI_SLO` |
 | 16 | own | `vfunc_16` | - | `virtual void vfunc_16()` |
 | 17 | own | `vfunc_17` | - | `virtual void vfunc_17()` |
-| 18 | own | `vfunc_18` | `0x14166bbe0` | `virtual efd::Point3`<br>`vfunc_18()` |
+| 18 | own | `vfunc_18` | `0x14166bbe0` | `virtual efd::Point3 vfunc_18(`<br>`)` |
 | 19 | own | `vfunc_19` | - | `virtual void vfunc_19()` |
-| 20 | own | `vfunc_20` | `0x14166bc50` | `virtual efd::Point3`<br>`vfunc_20()` |
+| 20 | own | `vfunc_20` | `0x14166bc50` | `virtual efd::Point3 vfunc_20(`<br>`)` |
 | 21 | own | `vfunc_21` | - | `virtual void vfunc_21()` |
 | 22 | own | `vfunc_22` | - | `virtual void vfunc_22(`<br>`Unk_SeiPoint kPos)` |
 | 68 | own | `MS2_SEI_SLOTS` | `0x14166e100` | `#define MS2_SEI_SLOTS(a, b,`<br>`c, d, e) virtual void`<br>`vfunc_##a(); virtual void`<br>`vfunc_##b(); virtual void`<br>`vfunc_##c(); \ virtual void`<br>`vfunc_##d(); virtual void`<br>`vfunc_##e(); MS2_SEI_SLO` |
@@ -4022,11 +2821,11 @@ flags: placeholder-name, unit-local-view, vtable-slots-unknown, no-fields
 
 Vftable symbol(s): `??_7Unk_SeparateNode@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/lighteffectparam.cpp:127`, `src/ms2/client/ms2/nifeffectparam.cpp:588`, `src/ms2/client/ms2/swoosheffectparam.cpp:174`
+*Other unit-local views:* `src/ms2/client/ms2/lighteffectparam.cpp:126`, `src/ms2/client/ms2/nifeffectparam.cpp:588`, `src/ms2/client/ms2/swoosheffectparam.cpp:174`
 
 ## Unk_SeqAccess
 
-**struct** · size unknown · bases `NiControllerSequence` (source) · vftable unknown · source `src/ms2/client/ms2/effectobject.cpp:86` · status partial
+**struct** · size unknown · bases `NiControllerSequence` (source) · vftable unknown · source `src/ms2/client/ms2/effectobject.cpp:81` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown
 
@@ -4045,7 +2844,7 @@ flags: placeholder-name, unit-local-view, size-unknown
 
 ## Unk_Service6100017
 
-**class** · size unknown · bases `efd::ISystemService` (source) · vftable unknown · source `src/ms2/client/ms2/ridee.cpp:311` · status partial
+**class** · size unknown · bases `efd::ISystemService` (source) · vftable unknown · source `src/ms2/client/ms2/ridee.cpp:302` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -4053,11 +2852,11 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 |---|---|---|---|
 | static | `const efd::ClassID` | `CLASS_ID` |  |
 
-*Other unit-local views:* `src/ms2/client/ms2/actionkeyobject.cpp:200`, `src/ms2/client/ms2/cinematiccomponent.cpp:118`, `src/ms2/client/ms2/cubecraft_2.cpp:91`, `src/ms2/client/ms2/entityvibrator.cpp:38`, `src/ms2/client/ms2/proxygameobject.cpp:69`, `src/ms2/client/ms2/scenestategame.cpp:527`, `src/ms2/client/ms2/uiitembillboarddialog.cpp:162`, `src/ms2/client/ms2/weddingmanager.cpp:162`, `src/ms2/commonfiles/buddy.cpp:30`, `src/ms2/commonfiles/ugcbuildvalidator.cpp:47`, `src/ms2/unnamed/unit_140ad1860_mousecontroller.cpp:61`, `src/ms2/unnamed/unit_140fa9eb0_uihomesaveslotdialog.cpp:87`
+*Other unit-local views:* `src/ms2/client/ms2/actionkeyobject.cpp:200`, `src/ms2/client/ms2/cinematiccomponent.cpp:113`, `src/ms2/client/ms2/cubecraft_2.cpp:91`, `src/ms2/client/ms2/entityvibrator.cpp:38`, `src/ms2/client/ms2/proxygameobject.cpp:69`, `src/ms2/client/ms2/scenestategame.cpp:531`, `src/ms2/client/ms2/uiitembillboarddialog.cpp:162`, `src/ms2/client/ms2/weddingmanager.cpp:161`, `src/ms2/commonfiles/buddy.cpp:36`, `src/ms2/commonfiles/ugcbuildvalidator.cpp:47`, `src/ms2/unnamed/unit_140ad1860_mousecontroller.cpp:61`, `src/ms2/unnamed/unit_140fa9eb0_uihomesaveslotdialog.cpp:87`
 
 ## Unk_SetEffectBits
 
-**class** · size 0x1 (pin) · vftable unknown · source `src/ms2/client/ms2/equipment.cpp:239` · status full
+**class** · size 0x1 (pin) · vftable unknown · source `src/ms2/client/ms2/equipment.cpp:233` · status full
 
 flags: placeholder-name, unit-local-view, offsets-incomplete
 
@@ -4077,7 +2876,7 @@ flags: placeholder-name, assumed-names, unit-local-view, size-unknown, offsets-i
 
 ## Unk_Settings
 
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/scenestatemulti.cpp:168` · status partial
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/scenestatemulti.cpp:166` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -4110,9 +2909,11 @@ flags: placeholder-name, unit-local-view, size-unknown
 
 ## Unk_SGCacheView
 
-**struct** · size unknown · bases `ecr::SceneGraphCache` (source) · vftable unknown · source `src/ms2/client/ms2/ms2animationservice.cpp:515` · status partial
+**struct** · size unknown · bases `ecr::SceneGraphCache` (source) · vftable unknown · source `src/ms2/client/ms2/ms2animationservice.cpp:507` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown
+
+*Other unit-local views:* `src/ms2/unnamed/unit_14149fd50.cpp:190`
 
 ## Unk_SgRidee
 
@@ -4128,7 +2929,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_ShaderColor
 
-**class** · size 0x10 (pin) · bases `Unk_ShaderVec4` (source) · vftable unknown · source `src/ms2/client/ms2/uiupperhuddialog.cpp:1394` · status full
+**class** · size 0x10 (pin) · bases `Unk_ShaderVec4` (source) · vftable unknown · source `src/ms2/client/ms2/uiupperhuddialog.cpp:1379` · status full
 
 flags: placeholder-name, unit-local-view, no-fields
 
@@ -4147,11 +2948,11 @@ flags: placeholder-name, unit-local-view, offsets-incomplete
 | - | `float` | `m_c` |  |
 | - | `float` | `m_d` |  |
 
-*Other unit-local views:* `src/ms2/client/ms2/meshuvpicker.h:29`, `src/ms2/client/ms2/uiupperhuddialog.cpp:1373`, `src/ms2/client/ms2/postprocessing/postprocessingservice.cpp:163`
+*Other unit-local views:* `src/ms2/client/ms2/meshuvpicker.h:29`, `src/ms2/client/ms2/uiupperhuddialog.cpp:1358`, `src/ms2/client/ms2/postprocessing/postprocessingservice.cpp:163`
 
 ## Unk_ShadowModelNode
 
-**class** · size unknown · bases `NiNode` (source) · vftable unknown · source `src/ms2/client/ms2/ms2shadowclickgenerator.cpp:110` · status partial
+**class** · size unknown · bases `NiNode` (source) · vftable unknown · source `src/ms2/client/ms2/ms2shadowclickgenerator.cpp:113` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -4250,19 +3051,9 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
-## Unk_ShList
-
-**class** · size 0x30 (pin) · vftable unknown · source `src/ms2/client/ms2/ms2animationservice.cpp:110` · status full
-
-flags: placeholder-name, unit-local-view, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `void*` | `m_pad[6]` |  |
-
 ## Unk_ShopAvatarView
 
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/uishopdialog.cpp:428` · status partial
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/uishopdialog.cpp:427` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
@@ -4283,7 +3074,7 @@ flags: placeholder-name, assumed-names
 
 ## Unk_ShopConfig
 
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/uishopdialog.cpp:282` · status partial
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/uishopdialog.cpp:281` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -4294,19 +3085,19 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
 ## Unk_ShopMarket
 
-**class** · size unknown · bases `CMeratMarketMan` (source) · vftable unknown · source `src/ms2/client/ms2/uishopdialog.cpp:186` · status partial
+**class** · size unknown · bases `CMeratMarketMan` (source) · vftable unknown · source `src/ms2/client/ms2/uishopdialog.cpp:185` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_ShopPtrBits
 
-**struct** · size 0x10 (comment) · vftable unknown · source `src/ms2/client/ms2/uishopdialog.cpp:2154` · status full
+**struct** · size 0x10 (comment) · vftable unknown · source `src/ms2/client/ms2/uishopdialog.cpp:2153` · status full
 
 flags: placeholder-name, unit-local-view
 
 ## Unk_ShopRequestCheck
 
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/uishopdialog.cpp:264` · status partial
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/uishopdialog.cpp:263` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
@@ -4317,7 +3108,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_ShopRowObj
 
-**struct** · size unknown · bases `ASObj` (source) · vftable unknown · source `src/ms2/client/ms2/uishopdialog.cpp:384` · status partial
+**struct** · size unknown · bases `ASObj` (source) · vftable unknown · source `src/ms2/client/ms2/uishopdialog.cpp:383` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown
 
@@ -4335,15 +3126,9 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 | 21 | own | `vfunc_21` | - | `virtual void vfunc_21()` |
 | 22 | own | `vfunc_22` | - | `virtual void vfunc_22(efd::`<br>`Point3 kDir)` |
 
-## Unk_SibButton
-
-**class** · size unknown · bases `AScript` (source) · vftable unknown · source `src/ms2/client/ms2/uiselectitemboxdialog.h:24` · status partial
-
-flags: placeholder-name, assumed-names, size-unknown, no-fields
-
 ## Unk_SibItemData
 
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/uiselectitemboxdialog.cpp:66` · status partial
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/uiselectitemboxdialog.cpp:61` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -4354,61 +3139,15 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 | - | `char` | `m_pad_2b1[0x320 - 0x2b0 - 1]` |  |
 | +0x320 | `Unk_SibProps` | `m_props` |  |
 
-## Unk_SibList
-
-**class** · size unknown · bases `AScript` (source) · vftable unknown · source `src/ms2/client/ms2/uiselectitemboxdialog.h:33` · status partial
-
-flags: placeholder-name, size-unknown, no-fields
-
-| Slot | Vtable | Function | Address | Signature |
-|---|---|---|---|---|
-| 1 | own | `vfunc_1` | - | `virtual void vfunc_1()` |
-| 2 | own | `vfunc_2` | - | `virtual void vfunc_2()` |
-| 3 | own | `vfunc_3` | - | `virtual void vfunc_3()` |
-| 4 | own | `vfunc_4` | - | `virtual void vfunc_4()` |
-| 5 | own | `vfunc_5` | - | `virtual void vfunc_5()` |
-| 6 | own | `vfunc_6` | - | `virtual void vfunc_6()` |
-| 7 | own | `vfunc_7` | - | `virtual void vfunc_7()` |
-| 8 | own | `vfunc_8` | - | `virtual void vfunc_8()` |
-| 9 | own | `vfunc_9` | - | `virtual void vfunc_9()` |
-| 10 | own | `vfunc_10` | - | `virtual void vfunc_10()` |
-| 11 | own | `vfunc_11` | - | `virtual void vfunc_11()` |
-| 12 | own | `vfunc_12` | - | `virtual void vfunc_12()` |
-| 13 | own | `vfunc_13` | - | `virtual void vfunc_13()` |
-| 14 | own | `vfunc_14` | - | `virtual void vfunc_14()` |
-| 15 | own | `vfunc_15` | - | `virtual void vfunc_15()` |
-| 16 | own | `vfunc_16` | - | `virtual void vfunc_16()` |
-| 17 | own | `vfunc_17` | - | `virtual void vfunc_17()` |
-| 18 | own | `vfunc_18` | - | `virtual void vfunc_18()` |
-| 19 | own | `vfunc_19` | - | `virtual void vfunc_19()` |
-| 20 | own | `vfunc_20` | - | `virtual void vfunc_20()` |
-| 21 | own | `vfunc_21` | - | `virtual void vfunc_21()` |
-| 22 | own | `vfunc_22` | - | `virtual void vfunc_22()` |
-| 23 | own | `vfunc_23` | - | `virtual void vfunc_23()` |
-| 24 | own | `vfunc_24` | - | `virtual void vfunc_24(bool bRefresh)` |
-| 25 | own | `vfunc_25` | - | `virtual void vfunc_25(const Scaleform:`<br>`:GFx::Value& data)` |
-
 ## Unk_SibPlayer
 
-**class** · size unknown · bases `PC` (source) · vftable unknown · source `src/ms2/client/ms2/uiselectitemboxdialog.cpp:80` · status partial
+**class** · size unknown · bases `PC` (source) · vftable unknown · source `src/ms2/client/ms2/uiselectitemboxdialog.cpp:75` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SibSlot
 
-**class** · size unknown · bases `AScript` (source) · vftable unknown · source `src/ms2/client/ms2/uiselectitemboxdialog.h:51` · status partial
-
-flags: placeholder-name, size-unknown, no-fields
-
-| Slot | Vtable | Function | Address | Signature |
-|---|---|---|---|---|
-| 1 | own | `vfunc_1` | - | `virtual void vfunc_1()` |
-| 2 | own | `vfunc_2` | - | `virtual void vfunc_2()` |
-| 3 | own | `vfunc_3` | - | `virtual void vfunc_3(int bVisible)` |
-
-## Unk_SibText
-
-**class** · size unknown · bases `AScript` (source) · vftable unknown · source `src/ms2/client/ms2/uiselectitemboxdialog.h:56` · status partial
+**class** · size unknown · bases `AScript` (source) · vftable unknown · source `src/ms2/client/ms2/uiselectitemboxdialog.h:30` · status partial
 
 flags: placeholder-name, size-unknown, no-fields
 
@@ -4613,7 +3352,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SkColView
 
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/skillcollisionmanager.cpp:378` · status partial
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/skillcollisionmanager.cpp:368` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown
 
@@ -4649,7 +3388,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SkillMagicInfo
 
-**class** · size 0x68 (pin) · bases `CPtred` (source) · vftable `0x142f5fb08` · source `src/ms2/client/ms2/scenestategame.cpp:11759` · status full
+**class** · size 0x68 (pin) · bases `CPtred` (source) · vftable `0x142f5fb08` · source `src/ms2/client/ms2/scenestategame.cpp:11744` · status full
 
 flags: placeholder-name, unit-local-view, vtable-slots-unknown
 
@@ -4667,7 +3406,7 @@ flags: placeholder-name, unit-local-view, vtable-slots-unknown
 
 Vftable symbol(s): `??_7Unk_SkillMagicInfo@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/cubecraft_1.cpp:197`
+*Other unit-local views:* `src/ms2/client/ms2/cubecraft_1.cpp:188`
 
 ## Unk_SkillPacketView
 
@@ -4687,32 +3426,6 @@ flags: placeholder-name, offsets-incomplete
 | +0x04 | `float` | `m_fPending` | a start time before the arm |
 | - | `char` | `m_pad08[8]` |  |
 | +0x10 | `SkillAttackData*` | `m_pAttack` |  |
-
-## Unk_SkillRow
-
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/cubecraft_1.cpp:211` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `char` | `m_pad_00[0x154]` |  |
-| - | `float` | `m_fDc8Src` |  |
-| - | `char` | `m_pad_158[4]` |  |
-| - | `float` | `m_fDccSrc` |  |
-
-*Other unit-local views:* `src/ms2/client/ms2/statemanager.cpp:159`
-
-## Unk_SkillRowRef
-
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/cubecraft_1.cpp:212` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `void*` | `m_pad_00` | a 16-byte MS2Ptr<SkillData> |
-| - | `void*` | `m_p` | a 16-byte MS2Ptr<SkillData> |
 
 ## Unk_SkillService
 
@@ -4775,26 +3488,9 @@ flags: placeholder-name, size-unknown
 
 ## Unk_SkillSrc
 
-**class** · size unknown · bases `SkillLevelData` (source) · vftable unknown · source `src/ms2/client/ms2/skillcollisionmanager.cpp:46` · status partial
+**class** · size unknown · bases `SkillLevelData` (source) · vftable unknown · source `src/ms2/client/ms2/skillcollisionmanager.cpp:47` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-## Unk_SkillState
-
-**class** · size unknown · bases `SkillData` (source) · vftable unknown · source `src/ms2/client/ms2/avatarpc.cpp:254` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-## Unk_SkillStateRef
-
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/avatarpc.cpp:255` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `void*` | `m_pad_00` |  |
-| - | `Unk_SkillState*` | `m_p` |  |
 
 ## Unk_SkipActor
 
@@ -4886,16 +3582,6 @@ flags: placeholder-name, offsets-incomplete
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | - | `std::vector<float>` | `m_dist` |  |
-
-## Unk_SkPoint
-
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/skillcollisionmanager.cpp:62` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `float x, y,` | `z` |  |
 
 ## Unk_SlEnterRequest
 
@@ -5039,7 +3725,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
 ## Unk_SlotInventoryDialog
 
-**class** · size unknown · bases `UIDialog` (source) · vftable unknown · source `src/ms2/client/ms2/asitemslot.cpp:706` · status partial
+**class** · size unknown · bases `UIDialog` (source) · vftable unknown · source `src/ms2/client/ms2/asitemslot.cpp:705` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -5108,14 +3794,6 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 |---|---|---|---|
 | - | `int` | `m_pad_178` |  |
 | +0x17c | `int` | `m_bCooldown` | the skill has a cooldown |
-
-## Unk_SlotSkillRowEx
-
-**class** · size unknown · bases `SkillData` (source) · vftable unknown · source `src/ms2/client/ms2/asitemslot.cpp:603` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, no-fields
-
-*Other unit-local views:* `src/ms2/client/ms2/invenslot.cpp:444`
 
 ## Unk_SlScript
 
@@ -5337,7 +4015,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
 ## Unk_SmPointSlots
 
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/statesummon.cpp:142` · status partial
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/statesummon.cpp:138` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
@@ -5436,13 +4114,13 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SndMessageList
 
-**struct** · size unknown · bases `std::list<CStringW>` (source) · vftable unknown · source `src/ms2/client/ms2/soundservice.cpp:274` · status partial
+**struct** · size unknown · bases `std::list<CStringW>` (source) · vftable unknown · source `src/ms2/client/ms2/soundservice.cpp:270` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown
 
 ## Unk_SndMgr
 
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/uiugccubepalettedialog.cpp:165` · status partial
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/uiugccubepalettedialog.cpp:166` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
@@ -5495,24 +4173,13 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SndRevIt
 
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/soundservice.cpp:268` · status partial
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/soundservice.cpp:264` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | - | `void*` | `m_pNode` |  |
-
-## Unk_SnowmanContext
-
-**class** · size unknown · bases `CPtred` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:9283` · status partial
-
-flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
-
-| Offset | Type | Name | Notes |
-|---|---|---|---|
-| - | `char` | `m_pad_18[0x40 - 0x18]` |  |
-| +0x40 | `CStringW` | `m_strName` |  |
 
 ## Unk_SnowmanDisplay
 
@@ -5566,13 +4233,7 @@ flags: placeholder-name, size-unknown, no-fields
 | 22 | own | `vfunc_22` | - | `virtual void vfunc_22()` |
 | 23 | own | `vfunc_23` | - | `virtual void vfunc_23()` |
 | 24 | own | `vfunc_24` | - | `virtual void vfunc_24(bool)` |
-| 25 | own | `vfunc_25` | - | `virtual void vfunc_25(const Scaleform:`<br>`:GFx::Value&)` |
-
-## Unk_SocketPageButton
-
-**class** · size unknown · bases `ASUIComponent` (source) · vftable unknown · source `src/ms2/client/ms2/itemsocketsystempagegemstonemanage.h:8` · status partial
-
-flags: placeholder-name, size-unknown, no-fields
+| 25 | own | `vfunc_25` | - | `virtual void vfunc_25(const Scaleform::`<br>`GFx::Value&)` |
 
 ## Unk_SocketRef
 
@@ -5580,7 +4241,7 @@ flags: placeholder-name, size-unknown, no-fields
 
 flags: placeholder-name
 
-*Other unit-local views:* `src/ms2/client/ms2/addresstable.h:60`, `src/ms2/client/ms2/astooltip_local.h:285`, `src/ms2/client/ms2/homeblockmanager.h:13`, `src/ms2/client/ms2/magicdata.h:65`, `src/ms2/client/ms2/magicdata.h:282`, `src/ms2/commonfiles/changejobtable.h:46`, `src/ms2/commonfiles/commonstringtable.h:48`, `src/ms2/commonfiles/skillcompactcontroltable.h:35`, `src/ms2/unnamed/unit_1401b6d10.h:86`, `src/ms2/placeholder/crideedata.h:57`, `src/ms2/placeholder/fieldspawn.h:73`, `src/ms2/placeholder/socketptr.h:10`
+*Other unit-local views:* `src/ms2/client/ms2/addresstable.h:60`, `src/ms2/client/ms2/astooltip_local.h:281`, `src/ms2/client/ms2/homeblockmanager.h:13`, `src/ms2/client/ms2/magicdata.h:65`, `src/ms2/client/ms2/magicdata.h:282`, `src/ms2/commonfiles/changejobtable.h:46`, `src/ms2/commonfiles/commonstringtable.h:48`, `src/ms2/commonfiles/skillcompactcontroltable.h:35`, `src/ms2/unnamed/unit_1401b6d10.h:86`, `src/ms2/placeholder/crideedata.h:57`, `src/ms2/placeholder/fieldspawn.h:73`, `src/ms2/placeholder/socketptr.h:10`
 
 ## Unk_SoundCfg
 
@@ -5619,13 +4280,13 @@ flags: placeholder-name, size-unknown
 
 ## Unk_SoundMgr
 
-**class** · size unknown · bases `CSoundEventMgr` (source) · vftable unknown · source `src/ms2/client/ms2/tableexporter.cpp:130` · status partial
+**class** · size unknown · bases `CSoundEventMgr` (source) · vftable unknown · source `src/ms2/client/ms2/tableexporter.cpp:129` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SoundParam
 
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/uifishingfloatdialog.cpp:62` · status partial
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/uifishingfloatdialog.cpp:64` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -5687,7 +4348,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
 ## Unk_SpawnGroup
 
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/tableexporter.cpp:244` · status partial
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/tableexporter.cpp:243` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -5698,7 +4359,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
 ## Unk_SpawnMgr
 
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/tableexporter.cpp:294` · status partial
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/tableexporter.cpp:293` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -5885,7 +4546,7 @@ flags: placeholder-name, unit-local-view, size-unknown
 
 ## Unk_SPtr
 
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/cubecraft_1.cpp:1631` · status partial
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/cubecraft_1.cpp:1613` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -5954,7 +4615,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SsConst
 
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/skillslot.cpp:2235` · status partial
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/skillslot.cpp:2236` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -6044,19 +4705,19 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SSG1c0d90
 
-**class** · size unknown · bases `CGameRule` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:488` · status partial
+**class** · size unknown · bases `CGameRule` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:492` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SSG535320
 
-**class** · size unknown · bases `CPetManager` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:2619` · status partial
+**class** · size unknown · bases `CPetManager` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:2611` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SSG5b5dd0
 
-**class** · size 0x18 (pin) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:1152` · status full
+**class** · size 0x18 (pin) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:1144` · status full
 
 flags: placeholder-name, unit-local-view, offsets-incomplete
 
@@ -6068,7 +4729,7 @@ flags: placeholder-name, unit-local-view, offsets-incomplete
 
 ## Unk_SSG5b5e70
 
-**class** · size 0x4 (pin) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:1168` · status full
+**class** · size 0x4 (pin) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:1160` · status full
 
 flags: placeholder-name, unit-local-view, offsets-incomplete
 
@@ -6078,43 +4739,43 @@ flags: placeholder-name, unit-local-view, offsets-incomplete
 
 ## Unk_SSG931510
 
-**class** · size unknown · bases `CMyCharacter` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:562` · status partial
+**class** · size unknown · bases `CMyCharacter` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:565` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SSG9331e0
 
-**class** · size unknown · bases `CGuideManager` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:558` · status partial
+**class** · size unknown · bases `CGuideManager` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:561` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SSG9670b0
 
-**class** · size unknown · bases `CFunctionCubeService` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:847` · status partial
+**class** · size unknown · bases `CFunctionCubeService` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:843` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SSG9670e0
 
-**class** · size unknown · bases `CubeMapInformationService` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:8194` · status partial
+**class** · size unknown · bases `CubeMapInformationService` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:8186` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SSG97a780
 
-**class** · size unknown · bases `CBuddyManager` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:849` · status partial
+**class** · size unknown · bases `CBuddyManager` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:845` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SSGad4b90
 
-**class** · size unknown · bases `CTriggerService` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:845` · status partial
+**class** · size unknown · bases `CTriggerService` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:841` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SSGArcadePCSlots
 
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:8204` · status partial
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:8196` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
@@ -6146,7 +4807,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SSGBeautyReq
 
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:1128` · status partial
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:1120` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -6157,13 +4818,13 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
 ## Unk_SSGc8dac0
 
-**class** · size unknown · bases `CInstrumentManager` (source) · vftable unknown · source `src/ms2/client/ms2/mypc.cpp:484` · status partial
+**class** · size unknown · bases `CInstrumentManager` (source) · vftable unknown · source `src/ms2/client/ms2/mypc.cpp:471` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SSGCachedEntity
 
-**class** · size unknown · bases `egf::Entity` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:11849` · status partial
+**class** · size unknown · bases `egf::Entity` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:11834` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown
 
@@ -6175,13 +4836,13 @@ flags: placeholder-name, unit-local-view, size-unknown
 
 ## Unk_SSGcea070
 
-**class** · size unknown · bases `CSmartPushManager` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:999` · status partial
+**class** · size unknown · bases `CSmartPushManager` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:995` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SSGCharNameResult
 
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:4691` · status partial
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:4684` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown
 
@@ -6193,7 +4854,7 @@ flags: placeholder-name, unit-local-view, size-unknown
 
 ## Unk_SSGChatHolder
 
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:468` · status partial
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:472` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -6205,13 +4866,13 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
 ## Unk_SSGChatTab
 
-**class** · size unknown · bases `CPvpRankDuelComponent` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:458` · status partial
+**class** · size unknown · bases `CPvpRankDuelComponent` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:462` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SSGCodiTabInfo
 
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:8586` · status partial
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:8578` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown
 
@@ -6225,25 +4886,25 @@ flags: placeholder-name, unit-local-view, size-unknown
 
 ## Unk_SSGCommandLog
 
-**class** · size unknown · bases `CLogString` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:957` · status partial
+**class** · size unknown · bases `CLogString` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:954` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SSGCommunityPopup
 
-**class** · size unknown · bases `UICommunityPopup` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:1125` · status partial
+**class** · size unknown · bases `UICommunityPopup` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:1117` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SSGDialog4edc
 
-**class** · size unknown · bases `UISystemMailNotifyDialog` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:376` · status partial
+**class** · size unknown · bases `UISystemMailNotifyDialog` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:380` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SSGDlg2711
 
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:991` · status partial
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:987` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
@@ -6361,17 +5022,17 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 | - | `char` | `m_pad_178[0x1a0 - 0x178]` |  |
 | - | `int` | `m_nDirty` |  |
 
-*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:903`
+*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:899`
 
 ## Unk_SSGDlg4e29
 
-**class** · size unknown · bases `UIMinimapDialog` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:946` · status partial
+**class** · size unknown · bases `UIMinimapDialog` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:942` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SSGDlg4e47
 
-**class** · size unknown · bases `UIStoreDialog` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:940` · status partial
+**class** · size unknown · bases `UIStoreDialog` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:936` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
@@ -6379,19 +5040,19 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SSGDlg4ed8
 
-**class** · size unknown · bases `UIHomeInfoDialog` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:942` · status partial
+**class** · size unknown · bases `UIHomeInfoDialog` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:938` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SSGDlgInv
 
-**class** · size unknown · bases `UIInventoryDialog` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:1039` · status partial
+**class** · size unknown · bases `UIInventoryDialog` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:1031` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SSGDropItem
 
-**class** · size unknown · bases `GameObject` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:652` · status partial
+**class** · size unknown · bases `GameObject` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:649` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -6407,7 +5068,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
 ## Unk_SSGEffectCfg
 
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:1003` · status partial
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:999` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -6431,7 +5092,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
 ## Unk_SSGEnterRequest
 
-**class** · size 0x20 (pin) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:411` · status full
+**class** · size 0x20 (pin) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:415` · status full
 
 flags: placeholder-name, unit-local-view
 
@@ -6444,7 +5105,7 @@ flags: placeholder-name, unit-local-view
 
 ## Unk_SSGEntListPtr
 
-**struct** · size 0x10 (comment) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:11801` · status full
+**struct** · size 0x10 (comment) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:11786` · status full
 
 flags: placeholder-name, unit-local-view, offsets-incomplete
 
@@ -6455,13 +5116,13 @@ flags: placeholder-name, unit-local-view, offsets-incomplete
 
 ## Unk_SSGExpDlg
 
-**class** · size unknown · bases `UIDialog` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:4130` · status partial
+**class** · size unknown · bases `UIDialog` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:4123` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SSGGameOpt
 
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:6613` · status partial
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:6605` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -6472,7 +5133,7 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
 ## Unk_SSGGemEquip
 
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:4808` · status partial
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:4801` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -6482,11 +5143,11 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 | - | `int` | `m_nSlot` |  |
 | - | `MS2Ptr<TSocketGemStoneInfo>` | `m_spGem` |  |
 
-*Other unit-local views:* `src/ms2/commonfiles/itemsocketsystemutil.cpp:604`, `src/ms2/unnamed/unit_140c47c80_gemstoneswappage.cpp:104`, `src/ms2/unnamed/unit_140f6c680_itemsocketsystempagesbase.cpp:296`
+*Other unit-local views:* `src/ms2/commonfiles/itemsocketsystemutil.cpp:604`, `src/ms2/unnamed/unit_140c47c80_gemstoneswappage.cpp:104`, `src/ms2/unnamed/unit_140f6c680_itemsocketsystempagesbase.cpp:295`
 
 ## Unk_SSGGemUnequip
 
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:4812` · status partial
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:4805` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -6496,35 +5157,35 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 | - | `__int64` | `m_nGemUid` |  |
 | - | `int` | `m_nSlot` |  |
 
-*Other unit-local views:* `src/ms2/commonfiles/itemsocketsystemutil.cpp:610`, `src/ms2/unnamed/unit_140c47c80_gemstoneswappage.cpp:111`, `src/ms2/unnamed/unit_140f6c680_itemsocketsystempagesbase.cpp:303`
+*Other unit-local views:* `src/ms2/commonfiles/itemsocketsystemutil.cpp:610`, `src/ms2/unnamed/unit_140c47c80_gemstoneswappage.cpp:111`, `src/ms2/unnamed/unit_140f6c680_itemsocketsystempagesbase.cpp:302`
 
 ## Unk_SSGGrabState
 
-**class** · size unknown · bases `StateGrabTarget` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:985` · status partial
+**class** · size unknown · bases `StateGrabTarget` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:981` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SSGGuildMgr
 
-**class** · size unknown · bases `CGuildManager` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:230` · status partial
+**class** · size unknown · bases `CGuildManager` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:232` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SSGHitReport
 
-**class** · size unknown · bases `GameObjectControllerHitReport` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:751` · status partial
+**class** · size unknown · bases `GameObjectControllerHitReport` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:747` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SSGHouseCfg
 
-**class** · size unknown · bases `CPersonalInfoAgreement` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:9834` · status partial
+**class** · size unknown · bases `CPersonalInfoAgreement` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:9823` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SSGHouseKey
 
-**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/astooltip_local.h:170` · status partial
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/astooltip_local.h:168` · status partial
 
 flags: placeholder-name, size-unknown, offsets-incomplete
 
@@ -6533,11 +5194,11 @@ flags: placeholder-name, size-unknown, offsets-incomplete
 | - | `unsigned int` | `m_nA` |  |
 | - | `unsigned int` | `m_nB` |  |
 
-*Other unit-local views:* `src/ms2/client/ms2/mypc.cpp:4448`, `src/ms2/client/ms2/scenestategame.cpp:9861`
+*Other unit-local views:* `src/ms2/client/ms2/mypc.cpp:4424`, `src/ms2/client/ms2/scenestategame.cpp:9850`
 
 ## Unk_SSGHouseRule
 
-**class** · size 0x3 (pin) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:514` · status full
+**class** · size 0x3 (pin) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:518` · status full
 
 flags: placeholder-name, unit-local-view, offsets-incomplete
 
@@ -6547,13 +5208,13 @@ flags: placeholder-name, unit-local-view, offsets-incomplete
 
 ## Unk_SSGInput
 
-**class** · size unknown · bases `CMouseController` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:235` · status partial
+**class** · size unknown · bases `CMouseController` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:237` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SSGItemHub
 
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:698` · status partial
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:694` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
@@ -6593,7 +5254,7 @@ flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SSGItemUgc
 
-**class** · size unknown · bases `CPtred` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:11504` · status partial
+**class** · size unknown · bases `CPtred` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:11489` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -6603,13 +5264,13 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
 ## Unk_SSGLinkedActor
 
-**class** · size unknown · bases `PCBase` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:3299` · status partial
+**class** · size unknown · bases `PCBase` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:3291` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SSGMachineId
 
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:406` · status partial
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:410` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -6619,19 +5280,19 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
 ## Unk_SSGMagicService
 
-**class** · size unknown · bases `CMagicService` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:645` · status partial
+**class** · size unknown · bases `CMagicService` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:642` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SSGMessengerBrowser
 
-**class** · size unknown · bases `UIMessengerBrowser` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:971` · status partial
+**class** · size unknown · bases `UIMessengerBrowser` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:967` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, no-fields
 
 ## Unk_SSGMyPCScore
 
-**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:1242` · status partial
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:1234` · status partial
 
 flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 
@@ -6639,6 +5300,1335 @@ flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
 |---|---|---|---|
 | - | `char` | `m_pad_0[0x179c]` |  |
 | - | `int` | `m_n179c` |  |
+
+## Unk_SSGMyPCSlots
+
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:1248` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+| Slot | Vtable | Function | Address | Signature |
+|---|---|---|---|---|
+| 0 | own | `vfunc_0` | - | `virtual void vfunc_0()` |
+| 1 | own | `vfunc_1` | - | `virtual void vfunc_1()` |
+| 2 | own | `vfunc_2` | - | `virtual void vfunc_2()` |
+| 3 | own | `vfunc_3` | - | `virtual void vfunc_3()` |
+| 4 | own | `vfunc_4` | - | `virtual void vfunc_4()` |
+| 5 | own | `vfunc_5` | - | `virtual void vfunc_5()` |
+| 6 | own | `vfunc_6` | - | `virtual void vfunc_6()` |
+| 7 | own | `vfunc_7` | - | `virtual void vfunc_7()` |
+| 8 | own | `vfunc_8` | - | `virtual void vfunc_8()` |
+| 9 | own | `vfunc_9` | - | `virtual void vfunc_9()` |
+| 10 | own | `vfunc_10` | - | `virtual void vfunc_10()` |
+| 11 | own | `vfunc_11` | - | `virtual void vfunc_11()` |
+| 12 | own | `vfunc_12` | - | `virtual void vfunc_12()` |
+| 13 | own | `vfunc_13` | - | `virtual void vfunc_13()` |
+| 14 | own | `vfunc_14` | - | `virtual void vfunc_14()` |
+| 15 | own | `vfunc_15` | - | `virtual void vfunc_15()` |
+| 16 | own | `vfunc_16` | - | `virtual void vfunc_16()` |
+| 17 | own | `vfunc_17` | - | `virtual void vfunc_17()` |
+| 18 | own | `vfunc_18` | - | `virtual void vfunc_18()` |
+| 19 | own | `vfunc_19` | - | `virtual void vfunc_19()` |
+| 20 | own | `vfunc_20` | - | `virtual void vfunc_20()` |
+| 21 | own | `vfunc_21` | - | `virtual void vfunc_21()` |
+| 22 | own | `vfunc_22` | - | `virtual void vfunc_22()` |
+| 23 | own | `vfunc_23` | - | `virtual void vfunc_23()` |
+| 24 | own | `vfunc_24` | - | `virtual void vfunc_24()` |
+| 25 | own | `vfunc_25` | - | `virtual void vfunc_25()` |
+| 26 | own | `vfunc_26` | - | `virtual void vfunc_26()` |
+| 27 | own | `vfunc_27` | - | `virtual void vfunc_27()` |
+| 28 | own | `vfunc_28` | - | `virtual void vfunc_28()` |
+| 29 | own | `vfunc_29` | - | `virtual void vfunc_29()` |
+| 30 | own | `vfunc_30` | - | `virtual void vfunc_30()` |
+| 31 | own | `vfunc_31` | - | `virtual void vfunc_31()` |
+| 32 | own | `vfunc_32` | - | `virtual void vfunc_32()` |
+| 33 | own | `vfunc_33` | - | `virtual void vfunc_33()` |
+| 34 | own | `vfunc_34` | - | `virtual void vfunc_34()` |
+| 35 | own | `vfunc_35` | - | `virtual void vfunc_35()` |
+| 36 | own | `vfunc_36` | - | `virtual void vfunc_36()` |
+| 37 | own | `vfunc_37` | - | `virtual void vfunc_37()` |
+| 38 | own | `vfunc_38` | - | `virtual void vfunc_38()` |
+| 39 | own | `vfunc_39` | - | `virtual void vfunc_39()` |
+| 40 | own | `vfunc_40` | - | `virtual void vfunc_40()` |
+| 41 | own | `vfunc_41` | - | `virtual void vfunc_41()` |
+| 42 | own | `vfunc_42` | - | `virtual void vfunc_42()` |
+| 43 | own | `vfunc_43` | - | `virtual void vfunc_43()` |
+| 44 | own | `vfunc_44` | - | `virtual void vfunc_44()` |
+| 45 | own | `vfunc_45` | - | `virtual void vfunc_45()` |
+| 46 | own | `vfunc_46` | - | `virtual void vfunc_46()` |
+| 47 | own | `vfunc_47` | - | `virtual void vfunc_47()` |
+| 48 | own | `vfunc_48` | - | `virtual void vfunc_48()` |
+| 49 | own | `vfunc_49` | - | `virtual void vfunc_49()` |
+| 50 | own | `vfunc_50` | - | `virtual void vfunc_50()` |
+| 51 | own | `vfunc_51` | - | `virtual void vfunc_51()` |
+| 52 | own | `vfunc_52` | - | `virtual void vfunc_52()` |
+| 53 | own | `vfunc_53` | - | `virtual void vfunc_53()` |
+| 54 | own | `vfunc_54` | - | `virtual void vfunc_54()` |
+| 55 | own | `vfunc_55` | - | `virtual void vfunc_55()` |
+| 56 | own | `vfunc_56` | - | `virtual void vfunc_56()` |
+| 57 | own | `vfunc_57` | - | `virtual void vfunc_57()` |
+| 58 | own | `vfunc_58` | - | `virtual void vfunc_58()` |
+| 59 | own | `vfunc_59` | - | `virtual void vfunc_59()` |
+| 60 | own | `vfunc_60` | - | `virtual void vfunc_60()` |
+| 61 | own | `vfunc_61` | - | `virtual void vfunc_61()` |
+| 62 | own | `vfunc_62` | - | `virtual void vfunc_62()` |
+| 63 | own | `vfunc_63` | - | `virtual void vfunc_63()` |
+| 64 | own | `vfunc_64` | - | `virtual void vfunc_64()` |
+| 65 | own | `vfunc_65` | - | `virtual void vfunc_65()` |
+| 66 | own | `vfunc_66` | - | `virtual void vfunc_66()` |
+| 67 | own | `vfunc_67` | - | `virtual void vfunc_67()` |
+| 68 | own | `vfunc_68` | - | `virtual void vfunc_68()` |
+| 69 | own | `vfunc_69` | - | `virtual void vfunc_69()` |
+| 70 | own | `vfunc_70` | - | `virtual void vfunc_70()` |
+| 71 | own | `vfunc_71` | - | `virtual void vfunc_71()` |
+| 72 | own | `vfunc_72` | - | `virtual void vfunc_72()` |
+| 73 | own | `vfunc_73` | - | `virtual void vfunc_73()` |
+| 74 | own | `vfunc_74` | - | `virtual void vfunc_74()` |
+| 75 | own | `vfunc_75` | - | `virtual void vfunc_75()` |
+| 76 | own | `vfunc_76` | - | `virtual void vfunc_76()` |
+| 77 | own | `vfunc_77` | - | `virtual void vfunc_77()` |
+| 78 | own | `vfunc_78` | - | `virtual void vfunc_78()` |
+| 79 | own | `vfunc_79` | - | `virtual void vfunc_79()` |
+| 80 | own | `vfunc_80` | - | `virtual void vfunc_80()` |
+| 81 | own | `vfunc_81` | - | `virtual void vfunc_81()` |
+| 82 | own | `vfunc_82` | - | `virtual void vfunc_82()` |
+| 83 | own | `vfunc_83` | - | `virtual void vfunc_83()` |
+| 84 | own | `vfunc_84` | - | `virtual void vfunc_84()` |
+| 85 | own | `vfunc_85` | - | `virtual void vfunc_85()` |
+| 86 | own | `vfunc_86` | - | `virtual void vfunc_86()` |
+| 87 | own | `vfunc_87` | - | `virtual void vfunc_87()` |
+| 88 | own | `vfunc_88` | - | `virtual UIEpProgress* vfunc_88()` |
+
+## Unk_SSGMyPCV
+
+**class** · size unknown · bases `PC` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:1015` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+| Slot | Vtable | Function | Address | Signature |
+|---|---|---|---|---|
+| 147 | own | `vfunc_147` | - | `virtual void vfunc_147()` |
+| 148 | own | `vfunc_148` | - | `virtual void vfunc_148()` |
+| 149 | own | `vfunc_149` | - | `virtual void vfunc_149()` |
+
+## Unk_SSGMyPCView
+
+**class** · size unknown · bases `PC`, `IMessageListener` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:4569` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `char` | `m_pad12e8[0x17a0 - 0x12e8]` |  |
+| +0x17a0 | `Unk_SSGPortalMove` | `m_kPortalMove` |  |
+
+## Unk_SSGNamedObj
+
+**class** · size unknown · bases `CPtred` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:11781` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+*Other unit-local views:* `src/ms2/client/ms2/uiquestnavigation.cpp:52`
+
+## Unk_SSGNpc
+
+**class** · size unknown · bases `PCBase` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:662` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `char` | `m_pad_d40[0xe50 - 0xd40]` |  |
+| +0xe50 | `char` | `m_ce50` |  |
+| - | `char` | `m_pad_e51[0xe58 - 0xe51]` |  |
+| +0xe58 | `int` | `m_ne58` |  |
+| - | `char` | `m_pad_e5c[0xea8 - 0xe5c]` |  |
+| +0xea8 | `int` | `m_nea8` |  |
+
+| Slot | Vtable | Function | Address | Signature |
+|---|---|---|---|---|
+| 124 | own | `vfunc_124` | - | `virtual int vfunc_124(int nNpcId)` |
+| 125 | own | `vfunc_125` | - | `virtual void vfunc_125(int n)` |
+
+*Other unit-local views:* `src/ms2/client/ms2/uiquestnavigation.cpp:40`
+
+## Unk_SSGPatchMgr
+
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:9130` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `char` | `m_pad0[0xd0]` |  |
+| +0xd0 | `Unk_SSGTextFilter` | `m_kFilter` |  |
+
+## Unk_SSGPortalMove
+
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:4559` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| +0x00 | `int` | `m_nPortalId` |  |
+| +0x04 | `int` | `m_nA` |  |
+| +0x08 | `int` | `m_nB` |  |
+| +0x10 | `__int64` | `m_nC` |  |
+| +0x18 | `int` | `m_nD` |  |
+| +0x1c | `int` | `m_bWithPwd` |  |
+
+## Unk_SSGProxyListener
+
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:11324` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+| Slot | Vtable | Function | Address | Signature |
+|---|---|---|---|---|
+| 0 | own | `vfunc_0` | - | `virtual void vfunc_0()` |
+| 1 | own | `vfunc_1` | - | `virtual void vfunc_1()` |
+| 2 | own | `vfunc_2` | - | `virtual void vfunc_2()` |
+| 3 | own | `vfunc_3` | - | `virtual void vfunc_3()` |
+| 4 | own | `vfunc_4` | - | `virtual void vfunc_4()` |
+| 5 | own | `vfunc_5` | - | `virtual void vfunc_5(MS2Ptr<`<br>`CProxyGameObject> spProxy, int nFlags)` |
+
+## Unk_SSGPt3
+
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:6033` · status partial
+
+flags: placeholder-name, assumed-names, unit-local-view, size-unknown, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `float x, y,` | `z` |  |
+
+## Unk_SSGQuery
+
+**class** · size unknown · bases `CameraMgr` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:251` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+## Unk_SSGRecallDlg
+
+**class** · size unknown · bases `UIRecallScrollNotifyDialog` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:8032` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+## Unk_SSGSidePopupTalk
+
+**class** · size unknown · bases `UISidePopupTalk` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:9095` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+## Unk_SSGSkillBook
+
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:7416` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+| Slot | Vtable | Function | Address | Signature |
+|---|---|---|---|---|
+| 0 | own | `vfunc_0` | - | `virtual void vfunc_0()` |
+| 1 | own | `vfunc_1` | - | `virtual void vfunc_1()` |
+| 2 | own | `vfunc_2` | - | `virtual void vfunc_2()` |
+| 3 | own | `vfunc_3` | - | `virtual void vfunc_3()` |
+| 4 | own | `vfunc_4` | - | `virtual void vfunc_4(unsigned short`<br>`nLevel)` |
+| 5 | own | `vfunc_5` | - | `virtual void vfunc_5()` |
+| 6 | own | `vfunc_6` | - | `virtual void vfunc_6()` |
+| 7 | own | `vfunc_7` | - | `virtual void vfunc_7(CInPacket& packet)` |
+
+## Unk_SSGSkillLevel
+
+**class** · size 0x10 (comment) · bases `CPtred` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:5475` · status full
+
+RTTI `SkillTargetRecord` · flags: placeholder-name, unit-local-view, no-fields
+
+> // The cast record (RTTI SkillTargetRecord, new(0xd8); ?\skillrecord.cpp owns its members). magicdata.h hands it out
+
+## Unk_SSGSpecialNpcUI
+
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:9750` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+| Slot | Vtable | Function | Address | Signature |
+|---|---|---|---|---|
+| 0 | own | `vfunc_0` | - | `virtual void vfunc_0()` |
+| 1 | own | `vfunc_1` | - | `virtual void vfunc_1(SpecialNPCInfo*`<br>`pInfo, int nA, int nB)` |
+
+## Unk_SSGStBody
+
+**class** · size unknown · bases `GameObjectController` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:748` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+## Unk_SSGStorage
+
+**class** · size unknown · bases `CPetInventory` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:2607` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+## Unk_SSGSubActor
+
+**class** · size unknown · bases `PCBase` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:315` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+| Slot | Vtable | Function | Address | Signature |
+|---|---|---|---|---|
+| 124 | own | `vfunc_124` | - | `virtual void vfunc_124()` |
+| 125 | own | `vfunc_125` | - | `virtual void vfunc_125()` |
+| 126 | own | `vfunc_126` | - | `virtual void vfunc_126()` |
+
+## Unk_SSGUgcEvents
+
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:9809` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+| Slot | Vtable | Function | Address | Signature |
+|---|---|---|---|---|
+| 0 | own | `vfunc_0` | - | `virtual void vfunc_0()` |
+| 1 | own | `vfunc_1` | - | `virtual void vfunc_1()` |
+| 2 | own | `vfunc_2` | - | `virtual void vfunc_2()` |
+| 3 | own | `vfunc_3` | - | `virtual void vfunc_3()` |
+| 4 | own | `vfunc_4` | - | `virtual void vfunc_4()` |
+| 5 | own | `vfunc_5` | - | `virtual void vfunc_5()` |
+| 6 | own | `vfunc_6` | - | `virtual void vfunc_6()` |
+| 7 | own | `vfunc_7` | - | `virtual void vfunc_7(int bChanged)` |
+
+## Unk_SSGUIMgr
+
+**class** · size unknown · bases `CUIService` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:227` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+## Unk_SSGUserChat
+
+**struct** · size 0x20 (pin) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:8151` · status full
+
+flags: placeholder-name, unit-local-view, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `__int64` | `m_nCharId` |  |
+| - | `CStringW` | `m_strName` |  |
+| - | `unsigned char` | `m_nType` |  |
+| - | `CStringW` | `m_strMsg` |  |
+
+## Unk_SSGWorld
+
+**class** · size unknown · bases `WorldService` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:212` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+*Other unit-local views:* `src/ms2/client/ms2/uiquestnavigation.cpp:53`
+
+## Unk_SSGXform
+
+**struct** · size 0x34 (pin) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:6035` · status full
+
+flags: placeholder-name, unit-local-view
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| +0x00 | `Unk_SSGRot` | `m_rotate` |  |
+| +0x24 | `Unk_SSGPt3` | `m_translate` |  |
+| +0x30 | `float` | `m_fScale` |  |
+
+## Unk_SsHeldItem
+
+**class** · size unknown · bases `CItem` (source) · vftable unknown · source `src/ms2/client/ms2/stateskill.cpp:158` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+## Unk_SsInvSlot
+
+**class** · size unknown · bases `MS2DragSlot` (source) · vftable unknown · source `src/ms2/client/ms2/skillslot.cpp:198` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+## Unk_SsItemSlot
+
+**class** · size unknown · bases `MS2DragSlot` (source) · vftable unknown · source `src/ms2/client/ms2/skillslot.cpp:199` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+## Unk_SsMove
+
+**class** · size unknown · bases `Unk_PCMove` (source) · vftable unknown · source `src/ms2/client/ms2/stateskill.cpp:152` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+## Unk_SsNode
+
+**class** · size unknown · bases `ASDisplayObjectContainer` (source) · vftable unknown · source `src/ms2/client/ms2/uidungeonsearchsettingdialog.cpp:37` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+## Unk_SsOwnerSlots
+
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/stateskill.cpp:2827` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+| Slot | Vtable | Function | Address | Signature |
+|---|---|---|---|---|
+| 65 | own | `MS2_SS_SLOTS` | - | `#define MS2_SS_SLOTS(a, b, c,`<br>`d, e) virtual void vfunc_##a(`<br>`); virtual void vfunc_##b();`<br>`virtual void vfunc_##c(); \`<br>`virtual void vfunc_##d();`<br>`virtual void vfunc_##e();`<br>`MS2_SS_SLOTS` |
+| 66 | own | `vfunc_66` | - | `virtual void vfunc_66()` |
+| 67 | own | `vfunc_67` | - | `virtual void vfunc_67()` |
+| 68 | own | `vfunc_68` | `0x14166e100` | `#undef MS2_SS_SLOTS virtual`<br>`bool vfunc_68(efd::Point3`<br>`kMove, double fTime, int b,`<br>`unsigned c, int d)` |
+
+## Unk_SsPc
+
+**class** · size unknown · bases `PC` (source) · vftable unknown · source `src/ms2/client/ms2/skillslot.cpp:156` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+## Unk_SsPlayer
+
+**class** · size unknown · bases `PCBase` (source) · vftable unknown · source `src/ms2/client/ms2/storeslot.cpp:51` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+## Unk_SsPushMgr
+
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/uisystemshopdialog.cpp:99` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `void*` | `m_vfptr` |  |
+| +0x08 | `unsigned` | `m_nLastTick` |  |
+| +0x10 | `PushMap` | `m_pushes` | id -> push |
+
+## Unk_SsSkillBook
+
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/skillslot.cpp:160` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+| Slot | Vtable | Function | Address | Signature |
+|---|---|---|---|---|
+| 0 | own | `v0` | - | `virtual void v0()` |
+| 1 | own | `vfunc_1` | - | `virtual MS2Ptr<SkillLevelData>`<br>`vfunc_1(int nSkillId)` |
+| 2 | own | `vfunc_2` | - | `virtual bool vfunc_2(int nSkillId)` |
+
+## Unk_SsValueF
+
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/skillslot.cpp:2234` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `float` | `m_f` |  |
+
+## Unk_SsValueI
+
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/skillslot.cpp:2232` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `int` | `m_n` |  |
+
+## Unk_SsWorld
+
+**class** · size unknown · bases `WorldService` (source) · vftable unknown · source `src/ms2/client/ms2/skillslot.cpp:168` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+*Other unit-local views:* `src/ms2/client/ms2/stateskill.cpp:137`
+
+## Unk_StActor
+
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/uistatuseventlistener.cpp:249` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown
+
+| Slot | Vtable | Function | Address | Signature |
+|---|---|---|---|---|
+| 0 | own | `Unk_Slot0` | - | `virtual void Unk_Slot0()` |
+| 1 | own | `Unk_Slot1` | - | `virtual void Unk_Slot1()` |
+| 2 | own | `Unk_Slot2` | - | `virtual void Unk_Slot2()` |
+| 3 | own | `Unk_Slot3` | - | `virtual void Unk_Slot3()` |
+| 4 | own | `Unk_Slot4` | - | `virtual void Unk_Slot4()` |
+| 5 | own | `Unk_Slot5` | - | `virtual void Unk_Slot5()` |
+| 6 | own | `Unk_Slot6` | - | `virtual void Unk_Slot6()` |
+| 7 | own | `Unk_Slot7` | - | `virtual void Unk_Slot7()` |
+| 8 | own | `Unk_Slot8` | - | `virtual void Unk_Slot8()` |
+| 9 | own | `Unk_Slot9` | - | `virtual void Unk_Slot9()` |
+| 10 | own | `Unk_Slot10` | - | `virtual void Unk_Slot10()` |
+| 11 | own | `Unk_Slot11` | - | `virtual void Unk_Slot11()` |
+| 12 | own | `Unk_Slot12` | - | `virtual void Unk_Slot12()` |
+| 13 | own | `Unk_Slot13` | - | `virtual void Unk_Slot13()` |
+| 14 | own | `Unk_Slot14` | - | `virtual void Unk_Slot14()` |
+| 15 | own | `Unk_Slot15` | - | `virtual void Unk_Slot15()` |
+| 16 | own | `Unk_Slot16` | - | `virtual void Unk_Slot16()` |
+| 17 | own | `Unk_Slot17` | - | `virtual void Unk_Slot17()` |
+| 18 | own | `Unk_Slot18` | - | `virtual void Unk_Slot18()` |
+| 19 | own | `Unk_Slot19` | - | `virtual void Unk_Slot19()` |
+| 20 | own | `Unk_Slot20` | - | `virtual void Unk_Slot20()` |
+| 21 | own | `Unk_Slot21` | - | `virtual void Unk_Slot21()` |
+| 22 | own | `Unk_Slot22` | - | `virtual void Unk_Slot22()` |
+| 23 | own | `Unk_Slot23` | - | `virtual void Unk_Slot23()` |
+| 24 | own | `Unk_Slot24` | - | `virtual void Unk_Slot24()` |
+| 25 | own | `Unk_Slot25` | - | `virtual void Unk_Slot25()` |
+| 26 | own | `Unk_Slot26` | - | `virtual void Unk_Slot26()` |
+| 27 | own | `Unk_Slot27` | - | `virtual void Unk_Slot27()` |
+| 28 | own | `Unk_Slot28` | - | `virtual void Unk_Slot28()` |
+| 29 | own | `Unk_Slot29` | - | `virtual void Unk_Slot29()` |
+| 30 | own | `Unk_Slot30` | - | `virtual void Unk_Slot30()` |
+| 31 | own | `Unk_Slot31` | - | `virtual void Unk_Slot31()` |
+| 32 | own | `Unk_Slot32` | - | `virtual void Unk_Slot32()` |
+| 33 | own | `Unk_Slot33` | - | `virtual void Unk_Slot33()` |
+| 34 | own | `Unk_Slot34` | - | `virtual void Unk_Slot34()` |
+| 35 | own | `Unk_Slot35` | - | `virtual void Unk_Slot35()` |
+| 36 | own | `Unk_Slot36` | - | `virtual void Unk_Slot36()` |
+| 37 | own | `Unk_Slot37` | - | `virtual void Unk_Slot37()` |
+| 38 | own | `Unk_Slot38` | - | `virtual void Unk_Slot38()` |
+| 39 | own | `Unk_Slot39` | - | `virtual void Unk_Slot39()` |
+| 40 | own | `Unk_Slot40` | - | `virtual void Unk_Slot40()` |
+| 41 | own | `Unk_Slot41` | - | `virtual void Unk_Slot41()` |
+| 42 | own | `Unk_Slot42` | - | `virtual void Unk_Slot42()` |
+| 43 | own | `Unk_Slot43` | - | `virtual void Unk_Slot43()` |
+| 44 | own | `Unk_Slot44` | - | `virtual void Unk_Slot44()` |
+| 45 | own | `Unk_Slot45` | - | `virtual void Unk_Slot45()` |
+| 46 | own | `Unk_Slot46` | - | `virtual void Unk_Slot46()` |
+| 47 | own | `Unk_Slot47` | - | `virtual void Unk_Slot47()` |
+| 48 | own | `Unk_Slot48` | - | `virtual void Unk_Slot48()` |
+| 49 | own | `Unk_Slot49` | - | `virtual void Unk_Slot49()` |
+| 50 | own | `Unk_Slot50` | - | `virtual void Unk_Slot50()` |
+| 51 | own | `Unk_Slot51` | - | `virtual void Unk_Slot51()` |
+| 52 | own | `Unk_Slot52` | - | `virtual void Unk_Slot52()` |
+| 53 | own | `Unk_Slot53` | - | `virtual void Unk_Slot53()` |
+| 54 | own | `Unk_Slot54` | - | `virtual void Unk_Slot54()` |
+| 55 | own | `Unk_Slot55` | - | `virtual void Unk_Slot55()` |
+| 56 | own | `Unk_Slot56` | - | `virtual void Unk_Slot56()` |
+| 57 | own | `Unk_Slot57` | - | `virtual void Unk_Slot57()` |
+| 58 | own | `Unk_Slot58` | - | `virtual void Unk_Slot58()` |
+| 59 | own | `Unk_Slot59` | - | `virtual void Unk_Slot59()` |
+| 60 | own | `Unk_Slot60` | - | `virtual void Unk_Slot60()` |
+| 61 | own | `Unk_Slot61` | - | `virtual void Unk_Slot61()` |
+| 62 | own | `Unk_Slot62` | - | `virtual void Unk_Slot62()` |
+| 63 | own | `Unk_Slot63` | - | `virtual void Unk_Slot63()` |
+| 64 | own | `Unk_Slot64` | - | `virtual void Unk_Slot64()` |
+| 65 | own | `Unk_Slot65` | - | `virtual void Unk_Slot65()` |
+| 66 | own | `Unk_Slot66` | - | `virtual void Unk_Slot66()` |
+| 67 | own | `Unk_Slot67` | - | `virtual void Unk_Slot67()` |
+| 68 | own | `Unk_Slot68` | - | `virtual void Unk_Slot68()` |
+| 69 | own | `Unk_Slot69` | - | `virtual void Unk_Slot69()` |
+| 70 | own | `Unk_Slot70` | - | `virtual void Unk_Slot70()` |
+| 71 | own | `Unk_Slot71` | - | `virtual void Unk_Slot71()` |
+| 72 | own | `Unk_Slot72` | - | `virtual void Unk_Slot72()` |
+| 73 | own | `Unk_Slot73` | - | `virtual void Unk_Slot73()` |
+| 74 | own | `Unk_Slot74` | - | `virtual void Unk_Slot74()` |
+| 75 | own | `Unk_Slot75` | - | `virtual void Unk_Slot75()` |
+| 76 | own | `Unk_Slot76` | - | `virtual void Unk_Slot76()` |
+| 77 | own | `Unk_Slot77` | - | `virtual void Unk_Slot77()` |
+| 78 | own | `vfunc_78` | - | `virtual unsigned short vfunc_78()` |
+| 79 | own | `Unk_Slot79` | - | `virtual void Unk_Slot79()` |
+| 80 | own | `Unk_Slot80` | - | `virtual void Unk_Slot80()` |
+| 81 | own | `Unk_Slot81` | - | `virtual void Unk_Slot81()` |
+| 82 | own | `Unk_Slot82` | - | `virtual void Unk_Slot82()` |
+| 83 | own | `Unk_Slot83` | - | `virtual void Unk_Slot83()` |
+| 84 | own | `Unk_Slot84` | - | `virtual void Unk_Slot84()` |
+| 85 | own | `Unk_Slot85` | - | `virtual void Unk_Slot85()` |
+| 86 | own | `Unk_Slot86` | - | `virtual void Unk_Slot86()` |
+| 87 | own | `Unk_Slot87` | - | `virtual void Unk_Slot87()` |
+| 88 | own | `Unk_Slot88` | - | `virtual void Unk_Slot88()` |
+| 89 | own | `Unk_Slot89` | - | `virtual void Unk_Slot89()` |
+| 90 | own | `Unk_Slot90` | - | `virtual void Unk_Slot90()` |
+| 91 | own | `Unk_Slot91` | - | `virtual void Unk_Slot91()` |
+| 92 | own | `Unk_Slot92` | - | `virtual void Unk_Slot92()` |
+| 93 | own | `Unk_Slot93` | - | `virtual void Unk_Slot93()` |
+| 94 | own | `Unk_Slot94` | - | `virtual void Unk_Slot94()` |
+| 95 | own | `Unk_Slot95` | - | `virtual void Unk_Slot95()` |
+| 96 | own | `Unk_Slot96` | - | `virtual void Unk_Slot96()` |
+| 97 | own | `Unk_Slot97` | - | `virtual void Unk_Slot97()` |
+| 98 | own | `Unk_Slot98` | - | `virtual void Unk_Slot98()` |
+| 99 | own | `Unk_Slot99` | - | `virtual void Unk_Slot99()` |
+| 100 | own | `Unk_Slot100` | - | `virtual void Unk_Slot100()` |
+| 101 | own | `Unk_Slot101` | - | `virtual void Unk_Slot101()` |
+| 102 | own | `Unk_Slot102` | - | `virtual void Unk_Slot102()` |
+| 103 | own | `Unk_Slot103` | - | `virtual void Unk_Slot103()` |
+| 104 | own | `Unk_Slot104` | - | `virtual void Unk_Slot104()` |
+| 105 | own | `Unk_Slot105` | - | `virtual void Unk_Slot105()` |
+| 106 | own | `Unk_Slot106` | - | `virtual void Unk_Slot106()` |
+| 107 | own | `Unk_Slot107` | - | `virtual void Unk_Slot107()` |
+| 108 | own | `Unk_Slot108` | - | `virtual void Unk_Slot108()` |
+| 109 | own | `Unk_Slot109` | - | `virtual void Unk_Slot109()` |
+| 110 | own | `Unk_Slot110` | - | `virtual void Unk_Slot110()` |
+| 111 | own | `Unk_Slot111` | - | `virtual void Unk_Slot111()` |
+| 112 | own | `Unk_Slot112` | - | `virtual void Unk_Slot112()` |
+| 113 | own | `Unk_Slot113` | - | `virtual void Unk_Slot113()` |
+| 114 | own | `Unk_Slot114` | - | `virtual void Unk_Slot114()` |
+| 115 | own | `Unk_Slot115` | - | `virtual void Unk_Slot115()` |
+| 116 | own | `Unk_Slot116` | - | `virtual void Unk_Slot116()` |
+| 117 | own | `Unk_Slot117` | - | `virtual void Unk_Slot117()` |
+| 118 | own | `Unk_Slot118` | - | `virtual void Unk_Slot118()` |
+| 119 | own | `Unk_Slot119` | - | `virtual void Unk_Slot119()` |
+| 120 | own | `Unk_Slot120` | - | `virtual void Unk_Slot120()` |
+| 121 | own | `Unk_Slot121` | - | `virtual void Unk_Slot121()` |
+| 122 | own | `Unk_Slot122` | - | `virtual void Unk_Slot122()` |
+| 123 | own | `Unk_Slot123` | - | `virtual void Unk_Slot123()` |
+| 124 | own | `Unk_Slot124` | - | `virtual void Unk_Slot124()` |
+| 125 | own | `Unk_Slot125` | - | `virtual void Unk_Slot125()` |
+| 126 | own | `Unk_Slot126` | - | `virtual void Unk_Slot126()` |
+| 127 | own | `Unk_Slot127` | - | `virtual void Unk_Slot127()` |
+| 128 | own | `Unk_Slot128` | - | `virtual void Unk_Slot128()` |
+| 129 | own | `Unk_Slot129` | - | `virtual void Unk_Slot129()` |
+| 130 | own | `Unk_Slot130` | - | `virtual void Unk_Slot130()` |
+| 131 | own | `Unk_Slot131` | - | `virtual void Unk_Slot131()` |
+| 132 | own | `Unk_Slot132` | - | `virtual void Unk_Slot132()` |
+| 133 | own | `Unk_Slot133` | - | `virtual void Unk_Slot133()` |
+| 134 | own | `Unk_Slot134` | - | `virtual void Unk_Slot134()` |
+| 135 | own | `Unk_Slot135` | - | `virtual void Unk_Slot135()` |
+| 136 | own | `Unk_Slot136` | - | `virtual void Unk_Slot136()` |
+| 137 | own | `Unk_Slot137` | - | `virtual void Unk_Slot137()` |
+| 138 | own | `Unk_Slot138` | - | `virtual void Unk_Slot138()` |
+| 139 | own | `Unk_Slot139` | - | `virtual void Unk_Slot139()` |
+| 140 | own | `Unk_Slot140` | - | `virtual void Unk_Slot140()` |
+| 141 | own | `vfunc_141` | - | `virtual int vfunc_141()` |
+
+## Unk_StatActor
+
+**class** · size unknown · bases `PCBase` (source) · vftable unknown · source `src/ms2/client/ms2/uistatcontroldialog.cpp:35` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+## Unk_StateArg22
+
+**class** · size 0xb8 (pin) · bases `CPtred` (source) · vftable `0x142d97a28` · source `src/ms2/client/ms2/statemanager.h:36` · status partial
+
+flags: placeholder-name
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| +0x18 | `int` | `m_nState` | state id |
+| +0x1c | `int` | `m_nSub` | sub state id |
+| +0x20 | `efd::Point3` | `m_pos20` | position |
+| +0x2c | `efd::Point3` | `m_dir2c` | direction |
+| +0x38 | `unsigned char` | `m_nDirFlags` | m_vel3c x/y packed as -1/0/1 (bits<br>0-1, 2-3), 0x80 = sent as floats |
+| +0x3c | `efd::Point3` | `m_vel3c` | velocity (actor slot 22) |
+| +0x48 | `efd::Point3` | `m_pos48` |  |
+| +0x54 | `int` | `m_n54` |  |
+| +0x58 | `float` | `m_f58` | (PCBase +0x934) |
+| +0x5c | `float` | `m_fTime` | remaining time of the request |
+| +0x60 | `Unk_PartyBits` | `m_optional` | which of the optional fields below<br>are sent |
+| +0x64 | `int` | `m_n64` | (bit 0) |
+| +0x68 | `int` | `m_n68` | (bit 1) |
+| +0x6c | `unsigned short` | `m_n6c` | (bit 2) |
+| +0x70 | `CStringA` | `m_str70` | (bit 3) |
+| +0x78 | `efd::Point3` | `m_pos78` | (bit 4) |
+| +0x88 | `CStringA` | `m_str88` | object name (bit 4) |
+| +0x90 | `int` | `m_n90` | (bit 5) |
+| +0x98 | `CStringA` | `m_str98` | (bit 5) |
+| +0xa0 | `int` | `m_nA0` | (0x7fffffff = unset) |
+| +0xa4 | `float` | `m_fA4` |  |
+| +0xa8 | `int` | `m_nA8` | already-fired flag |
+| +0xac | `int` | `m_nAC` | server tick (Ridee::FUN_141706650) |
+| +0xb0 | `void*` | `m_pB0` |  |
+
+| Slot | Vtable | Function | Address | Signature |
+|---|---|---|---|---|
+| 0 | own | `~Unk_StateArg22` | `0x1408353e0` | `virtual ~Unk_StateArg22(`<br>`)` |
+| 1 | own | `vfunc_1` | - | `virtual void vfunc_1(`<br>`COutputStream& kOut)` |
+| 2 | own | `vfunc_2` | - | `virtual void vfunc_2(`<br>`CInPacket& kIn)` |
+
+Vftable symbol(s): `??_7Unk_StateArg22@@6B@`
+
+*Other unit-local views:* `src/ms2/client/ms2/cubecraft_1.cpp:257`, `src/ms2/client/ms2/statedatagrabtarget.cpp:36`, `src/ms2/client/ms2/stateemotionidle.cpp:73`, `src/ms2/client/ms2/stateobserver.cpp:70`, `src/ms2/placeholder/stateweddingemotion.h:50`
+
+## Unk_StateArg29
+
+**class** · size unknown · bases `CItem` (source) · vftable unknown · source `src/ms2/client/ms2/scenestategame.cpp:10998` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+*Other unit-local views:* `src/ms2/client/ms2/stateidle.cpp:49`, `src/ms2/client/ms2/stateswim.cpp:73`
+
+## Unk_StateDataArgDance
+
+**class** · size unknown · bases `Unk_StateDataArg` (source) · vftable unknown · source `src/ms2/client/ms2/state.cpp:164` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `int` | `m_nB8` |  |
+| - | `bool` | `m_bBC` |  |
+| +0xc0 | `CStringA` | `m_strC0` |  |
+
+## Unk_StateDataArgRps
+
+**class** · size unknown · bases `Unk_StateDataArg` (source) · vftable unknown · source `src/ms2/client/ms2/state.cpp:155` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `int` | `m_nB8` |  |
+| - | `int` | `m_nBC` |  |
+| - | `int` | `m_nC0` |  |
+| +0xc8 | `CStringW` | `m_strC8` |  |
+
+## Unk_StateEffectIdList
+
+**class** · size unknown · bases `std::list<unsigned>` (source) · vftable unknown · source `src/ms2/client/ms2/stateeffectmgr.h:32` · status partial
+
+flags: placeholder-name, size-unknown, no-fields
+
+## Unk_StatusFlag
+
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/gameoptionstatus.h:43` · status partial
+
+flags: placeholder-name, size-unknown
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| +0x00 | `bool` | `m_b` | (default 0) |
+
+## Unk_StatusState
+
+**struct** · size 0x1c (pin) · vftable unknown · source `src/ms2/client/ms2/gameoptionstatus.h:7` · status full
+
+flags: placeholder-name, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `short` | `m_pad16` |  |
+| +0x18 | `int` | `m_n18` | (default 0) |
+
+## Unk_StatusTarget
+
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/statuseffectparam.cpp:80` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `void*` | `m_pad_00` |  |
+| - | `void*` | `m_pad_08` |  |
+| +0x10 | `void*` | `m_hNode` |  |
+
+## Unk_StBagCtl
+
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/uistatuseventlistener.cpp:114` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+| Slot | Vtable | Function | Address | Signature |
+|---|---|---|---|---|
+| 0 | own | `vfunc_0` | - | `virtual void vfunc_0()` |
+| 1 | own | `vfunc_1` | - | `virtual void vfunc_1()` |
+| 2 | own | `vfunc_2` | - | `virtual void vfunc_2()` |
+| 3 | own | `vfunc_3` | - | `virtual void vfunc_3()` |
+| 4 | own | `vfunc_4` | - | `virtual void vfunc_4()` |
+| 5 | own | `vfunc_5` | - | `virtual void vfunc_5()` |
+| 6 | own | `vfunc_6` | - | `virtual void vfunc_6()` |
+| 7 | own | `vfunc_7` | - | `virtual void vfunc_7()` |
+| 8 | own | `vfunc_8` | - | `virtual void vfunc_8()` |
+| 9 | own | `vfunc_9` | - | `virtual void vfunc_9()` |
+| 10 | own | `vfunc_10` | - | `virtual void vfunc_10()` |
+| 11 | own | `vfunc_11` | - | `virtual void vfunc_11(void* p)` |
+| 12 | own | `vfunc_12` | - | `virtual void vfunc_12(void* p)` |
+
+## Unk_StCandList
+
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/uistatuseventlistener.cpp:189` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `char` | `m_pad[0x40]` |  |
+
+## Unk_StConsts
+
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/state.cpp:227` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `char` | `m_pad_0[0x1a80]` |  |
+| +0x1a80 | `Unk_StCfgValue` | `m_climbOverShake` |  |
+| - | `char` | `m_pad_1[0x28c0 - 0x1a81]` |  |
+| +0x28c0 | `Unk_StCfgValue` | `m_climbSpeedV` |  |
+| - | `char` | `m_pad_2[0x2918 - 0x28c1]` |  |
+| +0x2918 | `Unk_StCfgValue` | `m_climbSpeedH` |  |
+
+## Unk_StEntity
+
+**class** · size unknown · bases `ASGameEntity` (source) · vftable unknown · source `src/ms2/client/ms2/uisystemtext.cpp:120` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+## Unk_StepProfiler
+
+**class** · size 0x58 (pin) · vftable unknown · source `src/ms2/client/ms2/ms2.h:92` · status full
+
+flags: placeholder-name
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| +0x00 | `CLockCriticalSection` | `m_lock` |  |
+| +0x30 | `CString` | `m_strName` |  |
+| +0x38 | `CString` | `m_strStep` |  |
+| +0x40 | `unsigned int` | `m_uiStepStart` |  |
+| +0x44 | `unsigned int` | `m_uiStart` |  |
+| +0x48 | `int` | `m_nStep` |  |
+| +0x50 | `void*` | `m_pListener` |  |
+
+## Unk_StFmtArg
+
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/stringtable.cpp:979` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `unsigned long long` | `m_a` |  |
+| - | `unsigned long long` | `m_b` |  |
+
+*Other unit-local views:* `src/ms2/client/ms2/uiservice.cpp:3253`
+
+## Unk_StInput
+
+**class** · size unknown · bases `ASDisplayObject` (source) · vftable unknown · source `src/ms2/client/ms2/uistatuseventlistener.cpp:127` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+| Slot | Vtable | Function | Address | Signature |
+|---|---|---|---|---|
+| 0 | own | `s6` | - | `virtual void s6()` |
+| 1 | own | `s7` | - | `virtual void s7()` |
+| 2 | own | `s8` | - | `virtual void s8()` |
+| 3 | own | `s9` | - | `virtual void s9()` |
+| 4 | own | `s10` | - | `virtual void s10()` |
+| 5 | own | `s11` | - | `virtual void s11()` |
+| 6 | own | `s12` | - | `virtual void s12()` |
+| 7 | own | `s13` | - | `virtual void s13()` |
+| 8 | own | `s14` | - | `virtual void s14()` |
+| 9 | own | `s15` | - | `virtual void s15()` |
+| 10 | own | `s16` | - | `virtual void s16()` |
+| 11 | own | `s17` | - | `virtual void s17()` |
+| 12 | own | `s18` | - | `virtual void s18()` |
+| 13 | own | `s19` | - | `virtual void s19()` |
+| 14 | own | `s20` | - | `virtual void s20()` |
+| 15 | own | `s21` | - | `virtual void s21()` |
+| 16 | own | `s22` | - | `virtual void s22()` |
+| 17 | own | `s23` | - | `virtual void s23()` |
+| 24 | own | `vfunc_24` | - | `virtual void vfunc_24(bool bFocus)` |
+
+## Unk_StInputState
+
+**class** · size unknown · bases `CInputKeyHandler` (source) · vftable unknown · source `src/ms2/client/ms2/uistatuseventlistener.cpp:154` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+## Unk_StoreEvents
+
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/store.cpp:34` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown
+
+| Slot | Vtable | Function | Address | Signature |
+|---|---|---|---|---|
+| 0 | own | `vfunc_0` | - | `virtual void vfunc_0() = 0` |
+| 1 | own | `vfunc_1` | - | `virtual void vfunc_1() = 0` |
+| 2 | own | `vfunc_2` | - | `virtual void vfunc_2() = 0` |
+| 3 | own | `vfunc_3` | - | `virtual void vfunc_3() = 0` |
+| 4 | own | `vfunc_4` | - | `virtual void vfunc_4() = 0` |
+| 5 | own | `vfunc_5` | - | `virtual void vfunc_5() = 0` |
+| 6 | own | `vfunc_6` | - | `virtual void vfunc_6() = 0` |
+| 7 | own | `vfunc_7` | - | `virtual void vfunc_7() = 0` |
+| 8 | own | `vfunc_8` | - | `virtual void vfunc_8(CItem* pItem) = 0` |
+| 9 | own | `vfunc_9` | - | `virtual void vfunc_9(CItem* pItem) = 0` |
+| 10 | own | `vfunc_10` | - | `virtual void vfunc_10(CItem* pItem) = 0` |
+| 11 | own | `vfunc_11` | - | `virtual void vfunc_11() = 0` |
+| 12 | own | `vfunc_12` | - | `virtual void vfunc_12() = 0` |
+
+## Unk_StoreUIMgr
+
+**struct** · size unknown · bases `CUIService` (source) · vftable unknown · source `src/ms2/client/ms2/store.cpp:30` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown
+
+## Unk_StOwnerSlots
+
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/state.cpp:353` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+| Slot | Vtable | Function | Address | Signature |
+|---|---|---|---|---|
+| 20 | own | `MS2_ST_SLOTS` | - | `#define MS2_ST_SLOTS(a, b, c,`<br>`d, e) virtual void vfunc_##a(`<br>`); virtual void vfunc_##b();`<br>`virtual void vfunc_##c(); \`<br>`virtual void vfunc_##d();`<br>`virtual void vfunc_##e();`<br>`MS2_ST_SLOTS` |
+| 21 | own | `vfunc_21` | - | `virtual void vfunc_21()` |
+| 22 | own | `vfunc_22` | `0x14123c3a0` | `virtual void vfunc_22(efd::`<br>`Point3 kVel)` |
+| 23 | own | `vfunc_23` | - | `virtual void vfunc_23()` |
+| 24 | own | `vfunc_24` | - | `virtual void vfunc_24()` |
+| 65 | own | `MS2_ST_SLOTS` | - | `MS2_ST_SLOTS(25, 26, 27, 28,`<br>`29) MS2_ST_SLOTS(30, 31, 32,`<br>`33, 34) MS2_ST_SLOTS(35, 36,`<br>`37, 38, 39) MS2_ST_SLOTS(40,`<br>`41, 42, 43, 44) MS2_ST_SLOTS(`<br>`45, 46, 47, 48, 49)`<br>`MS2_ST_SLOTS(50` |
+| 66 | own | `vfunc_66` | - | `virtual void vfunc_66()` |
+| 67 | own | `vfunc_67` | - | `virtual void vfunc_67()` |
+| 68 | own | `vfunc_68` | `0x14166e100` | `#undef MS2_ST_SLOTS virtual`<br>`bool vfunc_68(efd::Point3`<br>`kMove, double fTime, int b,`<br>`unsigned c, int d)` |
+
+## Unk_StPC
+
+**class** · size unknown · bases `PCBase` (source) · vftable unknown · source `src/ms2/client/ms2/state.cpp:338` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+## Unk_StPhysObj
+
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/state.cpp:273` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `char` | `m_pad_00[0x20]` |  |
+| +0x20 | `efd::SmartPointer<egf::Entity>` | `m_spEntity` |  |
+
+## Unk_StPlayer
+
+**class** · size unknown · bases `PC` (source) · vftable unknown · source `src/ms2/client/ms2/stringtable.cpp:672` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+## Unk_STPResMgr
+
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/ms2searchtexturepath.h:34` · status stub
+
+flags: placeholder-name, size-unknown, no-fields
+
+## Unk_StreamElementDesc
+
+**struct** · size 0x10 (pin) · vftable unknown · source `src/ms2/client/ms2/charactermeshmerger.cpp:695` · status full
+
+flags: placeholder-name, unit-local-view, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `NiFixedString` | `m_kSemantic` |  |
+| - | `unsigned int` | `m_uiIndex` |  |
+| - | `NiDataStreamElement::Format` | `m_eFormat` |  |
+
+*Other unit-local views:* `src/ms2/unnamed/unit_141073440_charactermeshmergercomdattail.cpp:155`, `src/ms2/unnamed/unit_1410799d0_charactermeshmergercomdattail2.cpp:29`
+
+## Unk_StringArgFormatter
+
+**class** · size 0x10 (pin) · bases `Unk_TextFormat` (source) · vftable unknown · source `src/ms2/client/ms2/string/stringidinterface.cpp:46` · status full
+
+flags: placeholder-name, unit-local-view
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| +0x00 | `CStringW` | `m_strFormat` |  |
+| +0x08 | `int` | `m_nCount` |  |
+| +0x0c | `int` | `m_nPad` |  |
+
+## Unk_StSpeedCfg
+
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/state.cpp:369` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `float` | `m_f0` |  |
+| - | `float` | `m_f4` |  |
+| - | `float` | `m_f8` |  |
+
+## Unk_StunSlots
+
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/statestun.cpp:41` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+| Slot | Vtable | Function | Address | Signature |
+|---|---|---|---|---|
+| 65 | own | `MS2_SS_SLOTS` | - | `#define MS2_SS_SLOTS(a, b, c,`<br>`d, e) virtual void vfunc_##a(`<br>`); virtual void vfunc_##b();`<br>`virtual void vfunc_##c(); \`<br>`virtual void vfunc_##d();`<br>`virtual void vfunc_##e();`<br>`MS2_SS_SLOTS` |
+| 66 | own | `vfunc_66` | - | `virtual void vfunc_66()` |
+| 67 | own | `vfunc_67` | - | `virtual void vfunc_67()` |
+| 68 | own | `vfunc_68` | `0x14166e100` | `virtual bool vfunc_68(efd::`<br>`Point3 kMove, double fTime, int`<br>`b, unsigned c, int d)` |
+
+## Unk_SummonUid0
+
+**struct** · size 0x8 (pin) · vftable unknown · source `src/ms2/client/ms2/statesummon.cpp:161` · status full
+
+flags: placeholder-name, unit-local-view, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `__int64` | `m_nUid` |  |
+
+## Unk_SummonUid3
+
+**struct** · size 0x8 (pin) · vftable unknown · source `src/ms2/client/ms2/statesummon.cpp:162` · status full
+
+flags: placeholder-name, unit-local-view, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `__int64` | `m_nUid` |  |
+
+## Unk_SwimConsts
+
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/stateswimdash.cpp:42` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `char` | `m_pad[0x56a8]` |  |
+| - | `Unk_SwimScale` | `m_scale` |  |
+
+## Unk_SwimHitReport
+
+**class** · size unknown · bases `GameObjectControllerHitReport` (source) · vftable unknown · source `src/ms2/client/ms2/stateswim.cpp:62` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+## Unk_SwimSkillTbl
+
+**class** · size unknown · bases `CKeyTable` (source) · vftable unknown · source `src/ms2/client/ms2/stateswimdash.cpp:56` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+## Unk_SwooshTarget
+
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/swoosheffectparam.cpp:182` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `char` | `m_pad_00[0x10]` |  |
+| +0x10 | `void*` | `m_hNode` |  |
+
+## Unk_SwOwnerSlots
+
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/stateswim.cpp:46` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+| Slot | Vtable | Function | Address | Signature |
+|---|---|---|---|---|
+| 20 | own | `MS2_SW_SLOTS` | - | `#define MS2_SW_SLOTS(a, b, c,`<br>`d, e) virtual void vfunc_##a(`<br>`); virtual void vfunc_##b();`<br>`virtual void vfunc_##c(); \`<br>`virtual void vfunc_##d();`<br>`virtual void vfunc_##e();`<br>`MS2_SW_SLOTS` |
+| 21 | own | `vfunc_21` | - | `virtual void vfunc_21()` |
+| 22 | own | `vfunc_22` | - | `virtual void vfunc_22(efd::`<br>`Point3 kDir)` |
+| 23 | own | `vfunc_23` | - | `virtual void vfunc_23()` |
+| 24 | own | `vfunc_24` | - | `virtual void vfunc_24()` |
+| 65 | own | `MS2_SW_SLOTS` | - | `MS2_SW_SLOTS(25, 26, 27, 28,`<br>`29) MS2_SW_SLOTS(30, 31, 32,`<br>`33, 34) MS2_SW_SLOTS(35, 36,`<br>`37, 38, 39) MS2_SW_SLOTS(40,`<br>`41, 42, 43, 44) MS2_SW_SLOTS(`<br>`45, 46, 47, 48, 49)`<br>`MS2_SW_SLOTS(50` |
+| 66 | own | `vfunc_66` | - | `virtual void vfunc_66()` |
+| 67 | own | `vfunc_67` | - | `virtual void vfunc_67()` |
+| 68 | own | `vfunc_68` | `0x14166e100` | `#undef MS2_SW_SLOTS virtual`<br>`bool vfunc_68(efd::Point3`<br>`kMove, double fTime, int b,`<br>`unsigned c, int d)` |
+
+## Unk_T14IBase
+
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/cubemapinformationservice_tail14.cpp:952` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `void*` | `vptr` |  |
+
+## Unk_T14ISystemService
+
+**struct** · size unknown · bases `Unk_T14IBase` (source) · vftable unknown · source `src/ms2/client/ms2/cubemapinformationservice_tail14.cpp:953` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown
+
+## Unk_T14Service
+
+**struct** · size unknown · bases `Unk_T14ISystemService` (source) · vftable unknown · source `src/ms2/client/ms2/cubemapinformationservice_tail14.cpp:954` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown
+
+## Unk_TableExporter::_NpcInfo
+
+**struct** · size unknown · namespace `Unk_TableExporter` · vftable unknown · source `src/ms2/client/ms2/tableexporter.cpp:210` · status partial
+
+flags: unit-local-view, size-unknown, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `unsigned int` | `m_nFieldId` |  |
+| - | `D3DXVECTOR3` | `m_pos` | spawn position |
+| - | `CStringW` | `m_strStart` | event start / end (gameEvent spawns) |
+| - | `CStringW` | `m_strEnd` |  |
+
+## Unk_TableExporter::PortalInfo
+
+**struct** · size unknown · namespace `Unk_TableExporter` · vftable unknown · source `src/ms2/client/ms2/tableexporter.cpp:201` · status partial
+
+flags: unit-local-view, size-unknown, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `unsigned int` | `m_nId` |  |
+| - | `unsigned int` | `m_nTargetField` |  |
+| - | `unsigned int` | `m_nTargetPortal` |  |
+| - | `int` | `m_nType` |  |
+
+## Unk_TalkNpcData
+
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/statetalk.cpp:49` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `char` | `m_pad_00[0x8a]` |  |
+| +0x8a | `unsigned char` | `m_bTalkable` |  |
+
+## Unk_TalkUi
+
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/mouseinteract.cpp:592` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `char` | `m_pad[8]` |  |
+
+## Unk_TamingActor
+
+**class** · size unknown · bases `PCBase` (source) · vftable unknown · source `src/ms2/client/ms2/uitamingbar.cpp:51` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+## Unk_TamingCfg
+
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/uitamingbar.cpp:34` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `char` | `m_pad_0000[0x2c8]` |  |
+| - | `Unk_TamingCfgFloat` | `m_2c8` |  |
+| - | `Unk_AdvCfgExp` | `m_8468` |  |
+
+## Unk_TamingCfgFloat
+
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/uitamingbar.cpp:32` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `char` | `m_pad[0x58]` |  |
+
+## Unk_TamingClip
+
+**class** · size unknown · bases `ASMovieClip` (source) · vftable unknown · source `src/ms2/client/ms2/uitamingbar.cpp:20` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+## Unk_TamingEntity
+
+**class** · size unknown · bases `ASGameEntity` (source) · vftable unknown · source `src/ms2/client/ms2/uitamingbar.cpp:23` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+## Unk_TamingPlayer
+
+**class** · size unknown · bases `GameObject` (source) · vftable unknown · source `src/ms2/client/ms2/uitamingbar.cpp:55` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+## Unk_TamingTamed
+
+**class** · size unknown · bases `CPet` (source) · vftable unknown · source `src/ms2/client/ms2/uitamingbar.cpp:50` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+## Unk_Target2DPose
+
+**struct** · size 0x18 (pin) · vftable unknown · source `src/ms2/client/ms2/target2dcameramode.h:11` · status full
+
+flags: placeholder-name, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `Vector3` | `m_rot` |  |
+| - | `Vector3` | `m_pos` |  |
+
+## Unk_TargetEnt
+
+**class** · size unknown · bases `Unk_CameraTargetEntity` (source) · vftable unknown · source `src/ms2/client/ms2/localtargetcameramode.cpp:45` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+| Slot | Vtable | Function | Address | Signature |
+|---|---|---|---|---|
+| 19 | own | `vfunc_19` | - | `virtual void vfunc_19()` |
+| 20 | own | `vfunc_20` | - | `virtual void vfunc_20()` |
+| 21 | own | `vfunc_21` | - | `virtual void vfunc_21(Vector3 pt)` |
+
+## Unk_TargetRpg
+
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/localtargetcameramode.cpp:54` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+| Slot | Vtable | Function | Address | Signature |
+|---|---|---|---|---|
+| 0 | own | `vfunc_0` | - | `virtual void vfunc_0()` |
+| 1 | own | `vfunc_1` | - | `virtual void vfunc_1()` |
+| 2 | own | `vfunc_2` | - | `virtual void vfunc_2()` |
+| 3 | own | `vfunc_3` | - | `virtual void vfunc_3()` |
+| 4 | own | `vfunc_4` | - | `virtual void vfunc_4()` |
+| 5 | own | `vfunc_5` | - | `virtual void vfunc_5()` |
+| 6 | own | `vfunc_6` | - | `virtual void vfunc_6()` |
+| 7 | own | `vfunc_7` | - | `virtual void vfunc_7()` |
+| 8 | own | `vfunc_8` | - | `virtual void vfunc_8()` |
+| 9 | own | `vfunc_9` | - | `virtual void vfunc_9()` |
+| 10 | own | `vfunc_10` | - | `virtual void vfunc_10()` |
+| 11 | own | `vfunc_11` | - | `virtual void vfunc_11()` |
+| 12 | own | `vfunc_12` | - | `virtual void vfunc_12()` |
+| 13 | own | `vfunc_13` | - | `virtual void vfunc_13()` |
+| 14 | own | `vfunc_14` | - | `virtual void vfunc_14()` |
+| 15 | own | `vfunc_15` | - | `virtual void vfunc_15()` |
+| 16 | own | `vfunc_16` | - | `virtual void vfunc_16()` |
+| 17 | own | `vfunc_17` | - | `virtual void vfunc_17()` |
+| 18 | own | `vfunc_18` | - | `virtual void vfunc_18()` |
+| 19 | own | `vfunc_19` | - | `virtual void vfunc_19()` |
+| 20 | own | `vfunc_20` | - | `virtual Vector3 vfunc_20()` |
+
+## Unk_TaxiEntRef
+
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/autofindtaxistation.cpp:41` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `void*` | `m_p` |  |
+
+## Unk_TaxiInfo
+
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/autofindtaxistation.cpp:96` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `char` | `m_pad[0xb8]` |  |
+| - | `int` | `m_nValue` |  |
+
+## Unk_TaxiPtr
+
+**class** · size 0x18 (comment) · vftable unknown · source `src/ms2/client/ms2/autofindtaxistation.cpp:52` · status full
+
+flags: placeholder-name, unit-local-view, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `void*` | `m_00` |  |
+| - | `T*` | `m_p` |  |
+
+*Other unit-local views:* `src/ms2/commonfiles/taximanager.cpp:41`
+
+## Unk_TaxiReq
+
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/statetaxicalldata.h:28` · status partial
+
+flags: placeholder-name, size-unknown, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `int` | `m_nTaxiId` |  |
+| - | `int` | `m_nCost` |  |
+
+## Unk_TcBstrHolder
+
+**struct** · size 0x10 (comment) · vftable unknown · source `src/ms2/client/ms2/ms2clientplatformtencent.cpp:442` · status full
+
+flags: placeholder-name, unit-local-view, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `BSTR` | `m_bstr` |  |
+| - | `void*` | `m_8` |  |
+
+## Unk_TcConstValue
+
+**class** · size unknown · bases `Unk_SSGConstValue` (source) · vftable unknown · source `src/ms2/client/ms2/statetaxicalldata.cpp:67` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+## Unk_TcEntity
+
+**class** · size unknown · bases `ASGameEntity` (source) · vftable unknown · source `src/ms2/client/ms2/uitalkcinematic.cpp:87` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+| Slot | Vtable | Function | Address | Signature |
+|---|---|---|---|---|
+| 6 | own | `vfunc_6` | - | `virtual void vfunc_6()` |
+| 7 | own | `vfunc_7` | - | `virtual void vfunc_7()` |
+| 8 | own | `vfunc_8` | - | `virtual void vfunc_8()` |
+| 9 | own | `vfunc_9` | - | `virtual void vfunc_9()` |
+| 10 | own | `vfunc_10` | - | `virtual void vfunc_10()` |
+| 11 | own | `vfunc_11` | - | `virtual void vfunc_11()` |
+| 12 | own | `vfunc_12` | - | `virtual void vfunc_12()` |
+| 13 | own | `vfunc_13` | - | `virtual void vfunc_13(const CString&`<br>`strCall)` |
+
+## Unk_TcInt
+
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/uitalkcinematic.cpp:778` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `int` | `m_n` |  |
+
+## Unk_TcNpc
+
+**class** · size unknown · bases `CNpc` (source) · vftable unknown · source `src/ms2/client/ms2/uitalkcinematic.cpp:166` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, no-fields
+
+## Unk_TcOpt
+
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/uitalkcinematic.cpp:141` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `char` | `m_pad[6]` |  |
+| - | `unsigned char` | `m_6` |  |
+
+## Unk_TcRot
+
+**struct** · size unknown · vftable unknown · source `src/ms2/client/ms2/statetaxicalldata.cpp:102` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `float` | `m_af[9]` |  |
+
+## Unk_TcSettings
+
+**class** · size unknown · vftable unknown · source `src/ms2/client/ms2/uitalkcinematic.cpp:132` · status partial
+
+flags: placeholder-name, unit-local-view, size-unknown, offsets-incomplete
+
+| Offset | Type | Name | Notes |
+|---|---|---|---|
+| - | `char` | `m_pad[0xe0f8]` |  |
 
 ---
 [Class Atlas](Class-Atlas) · [Class Atlas - client-ms2](Class-Atlas---client-ms2)

@@ -6,7 +6,7 @@
 - KMS2 value: 0x11
 - GMS2 value: 0x11
 - Opcode status: by-model
-- Handler: `UIDebugPacketDialog::OnPacketCount` (src/ms2/client/ms2/uidebugpacketdialog.cpp:257; VA 0x141291240)
+- Handler: `UIDebugPacketDialog::OnPacketCount` (src/ms2/client/ms2/uidebugpacketdialog.cpp:251; VA 0x141291240)
 - Layout status: partial
 - Ordered fields: —
 - Opaque/helper calls: FUN_1401fa700, FUN_140710590

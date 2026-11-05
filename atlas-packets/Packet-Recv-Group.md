@@ -6,7 +6,7 @@
 - KMS2 value: 0x8b
 - GMS2 value: 0x8d
 - Opcode status: confirmed
-- Handler: `CGroupChatManager::Create` (src/ms2/client/ms2/groupchatmanager.cpp:487; VA 0x14137e8a0)
+- Handler: `CGroupChatManager::Create` (src/ms2/client/ms2/groupchatmanager.cpp:485; VA 0x14137e8a0)
 - Layout status: partial
 - Ordered fields: —
 - Opaque/helper calls: FUN_140710590, FUN_140d73d20

@@ -14,4 +14,4 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `tick` | `unsigned int` | `m_nTick` |  |  | `vfunc_2`<br>0x1413a6670 | 98 |
+| `tick` | `unsigned int` | `m_nTick` |  |  | `vfunc_2`<br>0x1413a6670 | 99 |

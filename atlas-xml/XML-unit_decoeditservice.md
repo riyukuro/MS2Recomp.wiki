@@ -20,5 +20,5 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `name` | `CString` | `strName` |  |  | `LoadXml`<br>0x14116fef0 | 306 |
-| `asset` | `CString` | `strAsset` |  |  | `LoadXml`<br>0x14116fef0 | 307 |
+| `name` | `CString` | `strName` |  |  | `LoadXml`<br>0x14116fef0 | 302 |
+| `asset` | `CString` | `strAsset` |  |  | `LoadXml`<br>0x14116fef0 | 303 |

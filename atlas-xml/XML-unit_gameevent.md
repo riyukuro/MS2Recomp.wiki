@@ -42,7 +42,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 | `maxLevel` | `unsigned`<br>`short` | `m_maxLevel` |  |  | `vfunc_2`<br>0x1403c1f30 | 2154 |
 | `fieldId` | `unsigned`<br>`int` | `m_fieldId` |  |  | `vfunc_2`<br>0x1403c1f30 | 2155 |
 | `npcRank` | `Unk_NpcRank` | `m_npcRank` |  | `Unk_NpcRank`<br>(values not<br>recovered) | `vfunc_2`<br>0x1403c1f30 | 2156 |
-| `customNpcId` | `std::`<br>`set<`<br>`unsigned>` | `m_customNpcIds` |  |  | `vfunc_2`<br>0x1403c1f30 | 2157 |
+| `customNpcId` | `std::set<`<br>`unsigned>` | `m_customNpcIds` |  |  | `vfunc_2`<br>0x1403c1f30 | 2157 |
 | `isShow` | `bool` | `m_isShow` |  |  | `vfunc_2`<br>0x1403c1f30 | 2158 |
 | `dropId` | `std::`<br>`vector<`<br>`unsigned>` | `m_dropIds` |  |  | `vfunc_2`<br>0x1403c1f30 | 2159 |
 | `dungeonID` | `unsigned`<br>`int` | `m_dungeonId` |  |  | `FUN_1403c31c0`<br>0x1403c31c0 | 2382 |

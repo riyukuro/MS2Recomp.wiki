@@ -1,6 +1,6 @@
 # Recovered placeholders (src/ms2/placeholder)
 
-[Class Atlas](Class-Atlas) · 1088 classes/structs · 991 with a size · 865 with a vftable · 936 RTTI vftables · 7855 RTTI slots.
+[Class Atlas](Class-Atlas) · 1081 classes/structs · 989 with a size · 865 with a vftable · 936 RTTI vftables · 7855 RTTI slots.
 
 Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but not a recovered source class; **(scan)** size comes from the RTTI dump, not an `MS2_CHECK_SIZE` pin. Class names link to the detail pages.
 
@@ -743,8 +743,8 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [EmptyParam](Class-Atlas---placeholder-%28C-T%29#emptyparam) | - | - | source |
 | [EquipColorInfo](Class-Atlas---placeholder-%28C-T%29#equipcolorinfo) | 0x30 (pin) | CPtred | source |
 | [FittingDollPC](Class-Atlas---placeholder-%28C-T%29#fittingdollpc) | 0x1300 (pin) | PC | source |
-| [fmt::Unk_WcArgType](Class-Atlas---placeholder-%28C-T%29#fmtunk_wcargtype) | - | - | source |
-| [fmt::Unk_WcFormatter](Class-Atlas---placeholder-%28C-T%29#fmtunk_wcformatter) | - | BasicFormatter<wchar_t> | source |
+| [fmt::Unk\_WcArgType](Class-Atlas---placeholder-%28C-T%29#fmtunk_wcargtype) | - | - | source |
+| [fmt::Unk\_WcFormatter](Class-Atlas---placeholder-%28C-T%29#fmtunk_wcformatter) | - | BasicFormatter<wchar_t> | source |
 | [FontConfig](Class-Atlas---placeholder-%28C-T%29#fontconfig) | 0x48 (scan) | Scaleform::RefCountBase<FontConfig,<br>Scaleform::Stat_Default_Mem> | source |
 | [FontConfigSet](Class-Atlas---placeholder-%28C-T%29#fontconfigset) | 0x20 (pin) | - | source |
 | [FontTranslator](Class-Atlas---placeholder-%28C-T%29#fonttranslator) | 0x28 (scan) | Scaleform::GFx::Translator | source |
@@ -928,153 +928,146 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [UIWorldShareInfoEventDispatcher](Class-Atlas---placeholder-%28T-W%29#uiworldshareinfoeventdispatcher) | 0x28 (pin) | TSingleton<UIWorldShareInfoEventDispatcher> | source |
 | [UIWorldShareInfoEventListener](Class-Atlas---placeholder-%28T-W%29#uiworldshareinfoeventlistener) | 0x8 (pin) | - | source |
 | [UniqueSwfIDCreator](Class-Atlas---placeholder-%28T-W%29#uniqueswfidcreator) | 0x118 (pin) | efd::MemObject,<br>SingletonClass<UniqueSwfIDCreator> | source |
-| [Unk_140165cf0](Class-Atlas---placeholder-%28T-W%29#unk_140165cf0) | - | - | source |
-| [Unk_140659080](Class-Atlas---placeholder-%28T-W%29#unk_140659080) | 0x30 (pin) | - | source |
-| [Unk_AppFramework](Class-Atlas---placeholder-%28T-W%29#unk_appframework) | - | - | source |
-| [Unk_ASVideoPlayer](Class-Atlas---placeholder-%28T-W%29#unk_asvideoplayer) | 0x80 (pin) | ASVideo | source |
-| [Unk_BgDispBase](Class-Atlas---placeholder-%28T-W%29#unk_bgdispbase) | - | Unk_BgHandleRef | source |
-| [Unk_BgDispHandle](Class-Atlas---placeholder-%28T-W%29#unk_bgdisphandle) | - | Unk_BgDispBase | source |
-| [Unk_BgHal](Class-Atlas---placeholder-%28T-W%29#unk_bghal) | - | - | source |
-| [Unk_BgHandleRef](Class-Atlas---placeholder-%28T-W%29#unk_bghandleref) | - | - | source |
-| [Unk_Bitset](Class-Atlas---placeholder-%28T-W%29#unk_bitset) | - | - | source |
-| [Unk_Bitset8](Class-Atlas---placeholder-%28T-W%29#unk_bitset8) | 0x1 (pin) | - | source |
-| [Unk_BlockEntry](Class-Atlas---placeholder-%28T-W%29#unk_blockentry) | 0x20 (pin) | - | source |
-| [Unk_BlockList](Class-Atlas---placeholder-%28T-W%29#unk_blocklist) | 0x28 (pin) | - | source |
-| [Unk_CaAbilityList](Class-Atlas---placeholder-%28T-W%29#unk_caabilitylist) | 0x30 (comment) | - | source |
-| [Unk_CaAbilityRow](Class-Atlas---placeholder-%28T-W%29#unk_caabilityrow) | - | CPtred | source |
-| [Unk_CaCategoryRow](Class-Atlas---placeholder-%28T-W%29#unk_cacategoryrow) | - | CPtred | source |
-| [Unk_CachedEntity](Class-Atlas---placeholder-%28T-W%29#unk_cachedentity) | 0xf0 (comment) | egf::Entity | source |
-| [Unk_CashShopRef](Class-Atlas---placeholder-%28T-W%29#unk_cashshopref) | 0x10 (pin) | - | source |
-| [Unk_CaTable](Class-Atlas---placeholder-%28T-W%29#unk_catable) | - | - | source |
-| [Unk_CharEquip](Class-Atlas---placeholder-%28T-W%29#unk_charequip) | 0xc (pin) | efd::Color | source |
-| [Unk_CommandChat](Class-Atlas---placeholder-%28T-W%29#unk_commandchat) | 0x20 (pin) | - | source |
-| [Unk_CommonPacketLogEntry](Class-Atlas---placeholder-%28T-W%29#unk_commonpacketlogentry) | 0x10 (pin) | - | source |
-| [Unk_CommonPosition](Class-Atlas---placeholder-%28T-W%29#unk_commonposition) | 0xc (pin) | - | source |
-| [Unk_ConstColor](Class-Atlas---placeholder-%28T-W%29#unk_constcolor) | 0x4 (comment) | - | source |
-| [Unk_CriticalSectionLock](Class-Atlas---placeholder-%28T-W%29#unk_criticalsectionlock) | 0x8 (pin) | - | source |
-| [Unk_CtsContentList](Class-Atlas---placeholder-%28T-W%29#unk_ctscontentlist) | 0x20 (pin) | - | source |
-| [Unk_CtsIdList](Class-Atlas---placeholder-%28T-W%29#unk_ctsidlist) | 0x20 (pin) | - | source |
-| [Unk_CubePaletteFilter](Class-Atlas---placeholder-%28T-W%29#unk_cubepalettefilter) | 0x20 (pin) | - | source |
-| [Unk_CubePoint](Class-Atlas---placeholder-%28T-W%29#unk_cubepoint) | - | Unk_Int3 | source |
-| [Unk_CubeTextRecord](Class-Atlas---placeholder-%28T-W%29#unk_cubetextrecord) | 0x20 (pin) | - | source |
-| [Unk_DayTimeRange](Class-Atlas---placeholder-%28T-W%29#unk_daytimerange) | - | - | source |
-| [Unk_DcLevelRange](Class-Atlas---placeholder-%28T-W%29#unk_dclevelrange) | 0x4 (pin) | - | source |
-| [Unk_DetectHit](Class-Atlas---placeholder-%28T-W%29#unk_detecthit) | - | - | source |
-| [Unk_DetectRange](Class-Atlas---placeholder-%28T-W%29#unk_detectrange) | - | - | source |
-| [Unk_EfdMatrix3](Class-Atlas---placeholder-%28T-W%29#unk_efdmatrix3) | 0x24 (pin) | - | source |
-| [Unk_FieldSpawnPair](Class-Atlas---placeholder-%28T-W%29#unk_fieldspawnpair) | 0x8 (pin) | - | source |
-| [Unk_FishRecord](Class-Atlas---placeholder-%28T-W%29#unk_fishrecord) | 0x58 (pin) | - | source |
-| [Unk_GameEventIntValue](Class-Atlas---placeholder-%28T-W%29#unk_gameeventintvalue) | - | - | source |
-| [Unk_GameEventLockedValue](Class-Atlas---placeholder-%28T-W%29#unk_gameeventlockedvalue) | - | - | source |
-| [Unk_GcCondList](Class-Atlas---placeholder-%28T-W%29#unk_gccondlist) | 0x20 (pin) | - | source |
-| [Unk_GcCondRef](Class-Atlas---placeholder-%28T-W%29#unk_gccondref) | 0x10 (pin) | - | source |
-| [Unk_GcOptBool](Class-Atlas---placeholder-%28T-W%29#unk_gcoptbool) | 0x2 (pin) | - | source |
-| [Unk_GcOptInt](Class-Atlas---placeholder-%28T-W%29#unk_gcoptint) | 0x8 (pin) | - | source |
-| [Unk_GcOptVec3](Class-Atlas---placeholder-%28T-W%29#unk_gcoptvec3) | 0x10 (pin) | - | source |
-| [Unk_GemEquipReq](Class-Atlas---placeholder-%28T-W%29#unk_gemequipreq) | - | - | source |
-| [Unk_GemUnequipReq](Class-Atlas---placeholder-%28T-W%29#unk_gemunequipreq) | - | - | source |
-| [Unk_GeRange](Class-Atlas---placeholder-%28T-W%29#unk_gerange) | 0x8 (pin) | - | source |
-| [Unk_GFxHandleObj](Class-Atlas---placeholder-%28T-W%29#unk_gfxhandleobj) | - | - | source |
-| [Unk_GfxImage](Class-Atlas---placeholder-%28T-W%29#unk_gfximage) | - | - | source |
-| [Unk_GfxRef](Class-Atlas---placeholder-%28T-W%29#unk_gfxref) | - | - | source |
-| [Unk_GFxUIHal](Class-Atlas---placeholder-%28T-W%29#unk_gfxuihal) | 0xa7a0 (pin) | Scaleform::RefCountBase<Unk_GFxUIHal,<br>Scaleform::StatRender_Mem> | source |
-| [Unk_GFxUIManager](Class-Atlas---placeholder-%28T-W%29#unk_gfxuimanager) | - | - | source |
-| [Unk_GFxUIRenderer2D](Class-Atlas---placeholder-%28T-W%29#unk_gfxuirenderer2d) | 0x18 (pin) | Scaleform::RefCountBase<Unk_GFxUIRenderer2D,<br>Scaleform::StatRender_Mem> | source |
-| [Unk_GoAutoLoot](Class-Atlas---placeholder-%28T-W%29#unk_goautoloot) | - | - | source |
-| [Unk_GoChroma](Class-Atlas---placeholder-%28T-W%29#unk_gochroma) | - | - | source |
-| [Unk_GoConnect](Class-Atlas---placeholder-%28T-W%29#unk_goconnect) | 0x58 (pin) | - | source |
-| [Unk_GoEtc](Class-Atlas---placeholder-%28T-W%29#unk_goetc) | - | - | source |
-| [Unk_GrNewTag](Class-Atlas---placeholder-%28T-W%29#unk_grnewtag) | - | - | source |
-| [Unk_GuideCube](Class-Atlas---placeholder-%28T-W%29#unk_guidecube) | 0x10 (pin) | - | source |
-| [Unk_ImgPtr](Class-Atlas---placeholder-%28T-W%29#unk_imgptr) | 0x10 (comment) | - | source |
-| [Unk_ImgSize](Class-Atlas---placeholder-%28T-W%29#unk_imgsize) | - | - | source |
-| [Unk_InstanceIdList](Class-Atlas---placeholder-%28T-W%29#unk_instanceidlist) | 0x10 (pin) | - | source |
-| [Unk_InstancingCell](Class-Atlas---placeholder-%28T-W%29#unk_instancingcell) | 0x10 (pin) | - | source |
-| [Unk_InstancingScale](Class-Atlas---placeholder-%28T-W%29#unk_instancingscale) | - | - | source |
-| [Unk_InteractReqItem](Class-Atlas---placeholder-%28T-W%29#unk_interactreqitem) | 0x8 (pin) | std::pair<unsigned,<br>unsigned short> | source |
-| [Unk_IntervalTimer](Class-Atlas---placeholder-%28T-W%29#unk_intervaltimer) | 0x8 (pin) | - | source |
-| [Unk_InventoryItemKey](Class-Atlas---placeholder-%28T-W%29#unk_inventoryitemkey) | 0xc (pin) | - | source |
-| [Unk_ItemUgcInfo](Class-Atlas---placeholder-%28T-W%29#unk_itemugcinfo) | - | - | source |
-| [Unk_LdRowPtr](Class-Atlas---placeholder-%28T-W%29#unk_ldrowptr) | 0x10 (comment) | - | source |
-| [Unk_LockGuard](Class-Atlas---placeholder-%28T-W%29#unk_lockguard) | 0x8 (pin) | - | source |
-| [Unk_MailAttachPtr](Class-Atlas---placeholder-%28T-W%29#unk_mailattachptr) | 0x10 (pin) | - | source |
-| [Unk_MailBenefit](Class-Atlas---placeholder-%28T-W%29#unk_mailbenefit) | 0x18 (pin) | - | source |
-| [Unk_MailBenefitList](Class-Atlas---placeholder-%28T-W%29#unk_mailbenefitlist) | 0x20 (pin) | - | source |
-| [Unk_MailTimeRange](Class-Atlas---placeholder-%28T-W%29#unk_mailtimerange) | 0x10 (pin) | - | source |
-| [Unk_MailTpl](Class-Atlas---placeholder-%28T-W%29#unk_mailtpl) | - | CPtred | source |
-| [Unk_MeratViewOpt](Class-Atlas---placeholder-%28T-W%29#unk_meratviewopt) | - | - | source |
-| [Unk_MergeNormalMap](Class-Atlas---placeholder-%28T-W%29#unk_mergenormalmap) | 0x48 (pin) | ATL::CAtlMap<MergeNormalOption,<br>CItemMergeOptionVariation> | source |
-| [Unk_MergeRange](Class-Atlas---placeholder-%28T-W%29#unk_mergerange) | 0x8 (pin) | - | source |
-| [Unk_MergeSpecialMap](Class-Atlas---placeholder-%28T-W%29#unk_mergespecialmap) | 0x48 (pin) | ATL::CAtlMap<MergeSpecialOption,<br>CItemMergeOptionVariation> | source |
-| [Unk_MeshInstanceEntry](Class-Atlas---placeholder-%28T-W%29#unk_meshinstanceentry) | 0x30 (pin) | - | source |
-| [Unk_MeshInstancingConfig](Class-Atlas---placeholder-%28T-W%29#unk_meshinstancingconfig) | 0x70 (pin) | - | source |
-| [Unk_MesoLimits](Class-Atlas---placeholder-%28T-W%29#unk_mesolimits) | - | - | source |
-| [Unk_NiMatrix3](Class-Atlas---placeholder-%28T-W%29#unk_nimatrix3) | 0x24 (pin) | Unk_EfdMatrix3 | source |
-| [Unk_NiPoint3](Class-Atlas---placeholder-%28T-W%29#unk_nipoint3) | 0xc (pin) | - | source |
-| [Unk_NoticeCallback](Class-Atlas---placeholder-%28T-W%29#unk_noticecallback) | - | - | source |
-| [Unk_NoticeCallbackPtr](Class-Atlas---placeholder-%28T-W%29#unk_noticecallbackptr) | - | - | source |
-| [Unk_NpcBeam](Class-Atlas---placeholder-%28T-W%29#unk_npcbeam) | 0x30 (pin) | - | source |
-| [Unk_PartyBitRef](Class-Atlas---placeholder-%28T-W%29#unk_partybitref) | - | - | source |
-| [Unk_PartyBits](Class-Atlas---placeholder-%28T-W%29#unk_partybits) | 0x1 (pin) | Unk_Bitset8 | source |
-| [Unk_PartyRecruitRequest](Class-Atlas---placeholder-%28T-W%29#unk_partyrecruitrequest) | 0x10 (pin) | - | source |
-| [Unk_PCEquipSet](Class-Atlas---placeholder-%28T-W%29#unk_pcequipset) | 0x198 (pin) | - | source |
-| [Unk_PCItemSlots4](Class-Atlas---placeholder-%28T-W%29#unk_pcitemslots4) | 0x40 (pin) | - | source |
-| [Unk_PetFlags](Class-Atlas---placeholder-%28T-W%29#unk_petflags) | 0x28 (pin) | - | source |
-| [Unk_PetIdentity](Class-Atlas---placeholder-%28T-W%29#unk_petidentity) | 0x50 (pin) | - | source |
-| [Unk_PetManagerEmpty](Class-Atlas---placeholder-%28T-W%29#unk_petmanagerempty) | - | - | source |
-| [Unk_PetOption](Class-Atlas---placeholder-%28T-W%29#unk_petoption) | 0xc (pin) | - | source |
-| [Unk_PetOptions](Class-Atlas---placeholder-%28T-W%29#unk_petoptions) | 0x48 (pin) | - | source |
-| [Unk_PetRow](Class-Atlas---placeholder-%28T-W%29#unk_petrow) | - | CPtred | source |
-| [Unk_PodArray](Class-Atlas---placeholder-%28T-W%29#unk_podarray) | - | - | source |
-| [Unk_PopupOwner](Class-Atlas---placeholder-%28T-W%29#unk_popupowner) | - | - | source |
-| [Unk_PopupPos](Class-Atlas---placeholder-%28T-W%29#unk_popuppos) | 0xc (pin) | - | source |
-| [Unk_PPRes](Class-Atlas---placeholder-%28T-W%29#unk_ppres) | 0x8 (pin) | - | source |
-| [Unk_ProxyValue88](Class-Atlas---placeholder-%28T-W%29#unk_proxyvalue88) | 0x1c (pin) | - | source |
-| [Unk_ProxyValueD0](Class-Atlas---placeholder-%28T-W%29#unk_proxyvalued0) | 0xc (pin) | - | source |
-| [Unk_RankData](Class-Atlas---placeholder-%28T-W%29#unk_rankdata) | - | - | source |
-| [Unk_RankDataPtr](Class-Atlas---placeholder-%28T-W%29#unk_rankdataptr) | - | - | source |
-| [Unk_RankInfoPtr](Class-Atlas---placeholder-%28T-W%29#unk_rankinfoptr) | 0x10 (comment) | - | source |
-| [Unk_RankJson](Class-Atlas---placeholder-%28T-W%29#unk_rankjson) | - | - | source |
-| [Unk_RankKey](Class-Atlas---placeholder-%28T-W%29#unk_rankkey) | 0xc (pin) | - | source |
-| [Unk_RankListHandle](Class-Atlas---placeholder-%28T-W%29#unk_ranklisthandle) | - | - | source |
-| [Unk_RankMember](Class-Atlas---placeholder-%28T-W%29#unk_rankmember) | 0x40 (pin) | - | source |
-| [Unk_RankPageReq](Class-Atlas---placeholder-%28T-W%29#unk_rankpagereq) | - | - | source |
-| [Unk_RankReply](Class-Atlas---placeholder-%28T-W%29#unk_rankreply) | - | - | source |
-| [Unk_RemakeLockOpt](Class-Atlas---placeholder-%28T-W%29#unk_remakelockopt) | 0x8 (pin) | - | source |
-| [Unk_RemakeOptionList50](Class-Atlas---placeholder-%28T-W%29#unk_remakeoptionlist50) | 0x18 (pin) | - | source |
-| [Unk_RemakeStat](Class-Atlas---placeholder-%28T-W%29#unk_remakestat) | 0x20 (pin) | - | source |
-| [Unk_ScenePtr](Class-Atlas---placeholder-%28T-W%29#unk_sceneptr) | 0x10 (comment) | - | source |
-| [Unk_SEAttrMap](Class-Atlas---placeholder-%28T-W%29#unk_seattrmap) | - | - | source |
-| [Unk_SEParam](Class-Atlas---placeholder-%28T-W%29#unk_separam) | - | - | source |
-| [Unk_ServiceManager](Class-Atlas---placeholder-%28T-W%29#unk_servicemanager) | - | - | source |
-| [Unk_<br>ShutdownEventVftableTag](Class-Atlas---placeholder-%28T-W%29#unk_shutdowneventvftabletag) | - | - | source |
-| [Unk_ShutdownUGCUploadInfo](Class-Atlas---placeholder-%28T-W%29#unk_shutdownugcuploadinfo) | - | - | source |
-| [Unk_SingletonObj1](Class-Atlas---placeholder-%28T-W%29#unk_singletonobj1) | - | Client::Constants | source |
-| [Unk_SkillUsePayload](Class-Atlas---placeholder-%28T-W%29#unk_skillusepayload) | 0x68 (pin) | - | source |
-| [Unk_SkillUseVec3](Class-Atlas---placeholder-%28T-W%29#unk_skillusevec3) | 0xc (pin) | - | source |
-| [Unk_SmartRecommendShops](Class-Atlas---placeholder-%28T-W%29#unk_smartrecommendshops) | 0xa0 (pin) | CCacheData | source |
-| [Unk_SocketNew](Class-Atlas---placeholder-%28T-W%29#unk_socketnew) | - | - | source |
-| [Unk_SocketPtr](Class-Atlas---placeholder-%28T-W%29#unk_socketptr) | - | - | source |
-| [Unk_SsQuickEntry](Class-Atlas---placeholder-%28T-W%29#unk_ssquickentry) | 0x18 (pin) | - | source |
-| [Unk_StateDataArg](Class-Atlas---placeholder-%28T-W%29#unk_statedataarg) | 0xb8 (pin) | CPtred | source |
-| [Unk_SyncWeddingEmotion](Class-Atlas---placeholder-%28T-W%29#unk_syncweddingemotion) | - | Unk_StateDataArg | source |
-| [Unk_TalkIdList](Class-Atlas---placeholder-%28T-W%29#unk_talkidlist) | 0x20 (pin) | ATL::CAtlArray<unsigned> | source |
-| [Unk_TalkIdState](Class-Atlas---placeholder-%28T-W%29#unk_talkidstate) | 0x28 (pin) | - | source |
-| [Unk_TalkItemList](Class-Atlas---placeholder-%28T-W%29#unk_talkitemlist) | 0x20 (pin) | ATL::CAtlArray<MS2Ptr<CItem><br>> | source |
-| [Unk_TargetPtr](Class-Atlas---placeholder-%28T-W%29#unk_targetptr) | 0x8 (pin) | - | source |
-| [Unk_TextFormat](Class-Atlas---placeholder-%28T-W%29#unk_textformat) | 0x10 (pin) | - | source |
-| [Unk_TiXmlString](Class-Atlas---placeholder-%28T-W%29#unk_tixmlstring) | 0x12 (comment) | - | source |
-| [Unk_UgcBoxPtr](Class-Atlas---placeholder-%28T-W%29#unk_ugcboxptr) | - | - | source |
-| [Unk_UgcNewTag](Class-Atlas---placeholder-%28T-W%29#unk_ugcnewtag) | - | - | source |
-| [Unk_UtilFloat3](Class-Atlas---placeholder-%28T-W%29#unk_utilfloat3) | 0xc (comment) | - | source |
-| [Unk_Vec4](Class-Atlas---placeholder-%28T-W%29#unk_vec4) | - | - | source |
-| [Unk_Vec7](Class-Atlas---placeholder-%28T-W%29#unk_vec7) | - | - | source |
-| [Unk_WebBrowserMessage](Class-Atlas---placeholder-%28T-W%29#unk_webbrowsermessage) | 0x10 (pin) | - | source |
-| [Unk_WeddingLog](Class-Atlas---placeholder-%28T-W%29#unk_weddinglog) | 0x18 (pin) | - | source |
-| [Unk_WeddingLogList](Class-Atlas---placeholder-%28T-W%29#unk_weddingloglist) | 0x10 (pin) | - | source |
-| [Unk_WeddingPartner](Class-Atlas---placeholder-%28T-W%29#unk_weddingpartner) | 0x50 (pin) | - | source |
-| [Unk_XmlElementIterator](Class-Atlas---placeholder-%28T-W%29#unk_xmlelementiterator) | 0x8 (pin) | - | source |
-| [Unk_XmlNode](Class-Atlas---placeholder-%28T-W%29#unk_xmlnode) | - | - | source |
+| [Unk\_140165cf0](Class-Atlas---placeholder-%28T-W%29#unk_140165cf0) | - | - | source |
+| [Unk\_140659080](Class-Atlas---placeholder-%28T-W%29#unk_140659080) | 0x30 (pin) | - | source |
+| [Unk\_AppFramework](Class-Atlas---placeholder-%28T-W%29#unk_appframework) | - | - | source |
+| [Unk\_ASVideoPlayer](Class-Atlas---placeholder-%28T-W%29#unk_asvideoplayer) | 0x80 (pin) | ASVideo | source |
+| [Unk\_BgDispBase](Class-Atlas---placeholder-%28T-W%29#unk_bgdispbase) | - | Unk_BgHandleRef | source |
+| [Unk\_BgDispHandle](Class-Atlas---placeholder-%28T-W%29#unk_bgdisphandle) | - | Unk_BgDispBase | source |
+| [Unk\_BgHal](Class-Atlas---placeholder-%28T-W%29#unk_bghal) | - | - | source |
+| [Unk\_BgHandleRef](Class-Atlas---placeholder-%28T-W%29#unk_bghandleref) | - | - | source |
+| [Unk\_Bitset](Class-Atlas---placeholder-%28T-W%29#unk_bitset) | - | - | source |
+| [Unk\_Bitset8](Class-Atlas---placeholder-%28T-W%29#unk_bitset8) | 0x1 (pin) | - | source |
+| [Unk\_BlockEntry](Class-Atlas---placeholder-%28T-W%29#unk_blockentry) | 0x20 (pin) | - | source |
+| [Unk\_BlockList](Class-Atlas---placeholder-%28T-W%29#unk_blocklist) | 0x28 (pin) | - | source |
+| [Unk\_CachedEntity](Class-Atlas---placeholder-%28T-W%29#unk_cachedentity) | 0xf0 (comment) | egf::Entity | source |
+| [Unk\_CashShopRef](Class-Atlas---placeholder-%28T-W%29#unk_cashshopref) | 0x10 (pin) | - | source |
+| [Unk\_CharEquip](Class-Atlas---placeholder-%28T-W%29#unk_charequip) | 0xc (pin) | efd::Color | source |
+| [Unk\_CommandChat](Class-Atlas---placeholder-%28T-W%29#unk_commandchat) | 0x20 (pin) | - | source |
+| [Unk\_CommonPacketLogEntry](Class-Atlas---placeholder-%28T-W%29#unk_commonpacketlogentry) | 0x10 (pin) | - | source |
+| [Unk\_CommonPosition](Class-Atlas---placeholder-%28T-W%29#unk_commonposition) | 0xc (pin) | - | source |
+| [Unk\_ConstColor](Class-Atlas---placeholder-%28T-W%29#unk_constcolor) | 0x4 (comment) | - | source |
+| [Unk\_CriticalSectionLock](Class-Atlas---placeholder-%28T-W%29#unk_criticalsectionlock) | 0x8 (pin) | - | source |
+| [Unk\_CtsContentList](Class-Atlas---placeholder-%28T-W%29#unk_ctscontentlist) | 0x20 (pin) | - | source |
+| [Unk\_CtsIdList](Class-Atlas---placeholder-%28T-W%29#unk_ctsidlist) | 0x20 (pin) | - | source |
+| [Unk\_CubePaletteFilter](Class-Atlas---placeholder-%28T-W%29#unk_cubepalettefilter) | 0x20 (pin) | - | source |
+| [Unk\_CubePoint](Class-Atlas---placeholder-%28T-W%29#unk_cubepoint) | - | Unk_Int3 | source |
+| [Unk\_CubeTextRecord](Class-Atlas---placeholder-%28T-W%29#unk_cubetextrecord) | 0x20 (pin) | - | source |
+| [Unk\_DayTimeRange](Class-Atlas---placeholder-%28T-W%29#unk_daytimerange) | - | - | source |
+| [Unk\_DcLevelRange](Class-Atlas---placeholder-%28T-W%29#unk_dclevelrange) | 0x4 (pin) | - | source |
+| [Unk\_DetectHit](Class-Atlas---placeholder-%28T-W%29#unk_detecthit) | - | - | source |
+| [Unk\_DetectRange](Class-Atlas---placeholder-%28T-W%29#unk_detectrange) | - | - | source |
+| [Unk\_EfdMatrix3](Class-Atlas---placeholder-%28T-W%29#unk_efdmatrix3) | 0x24 (pin) | - | source |
+| [Unk\_FieldSpawnPair](Class-Atlas---placeholder-%28T-W%29#unk_fieldspawnpair) | 0x8 (pin) | - | source |
+| [Unk\_FishRecord](Class-Atlas---placeholder-%28T-W%29#unk_fishrecord) | 0x58 (pin) | - | source |
+| [Unk\_GameEventIntValue](Class-Atlas---placeholder-%28T-W%29#unk_gameeventintvalue) | - | - | source |
+| [Unk\_GameEventLockedValue](Class-Atlas---placeholder-%28T-W%29#unk_gameeventlockedvalue) | - | - | source |
+| [Unk\_GcCondList](Class-Atlas---placeholder-%28T-W%29#unk_gccondlist) | 0x20 (pin) | - | source |
+| [Unk\_GcOptBool](Class-Atlas---placeholder-%28T-W%29#unk_gcoptbool) | 0x2 (pin) | - | source |
+| [Unk\_GcOptInt](Class-Atlas---placeholder-%28T-W%29#unk_gcoptint) | 0x8 (pin) | - | source |
+| [Unk\_GcOptVec3](Class-Atlas---placeholder-%28T-W%29#unk_gcoptvec3) | 0x10 (pin) | - | source |
+| [Unk\_GemEquipReq](Class-Atlas---placeholder-%28T-W%29#unk_gemequipreq) | - | - | source |
+| [Unk\_GemUnequipReq](Class-Atlas---placeholder-%28T-W%29#unk_gemunequipreq) | - | - | source |
+| [Unk\_GeRange](Class-Atlas---placeholder-%28T-W%29#unk_gerange) | 0x8 (pin) | - | source |
+| [Unk\_GFxHandleObj](Class-Atlas---placeholder-%28T-W%29#unk_gfxhandleobj) | - | - | source |
+| [Unk\_GfxImage](Class-Atlas---placeholder-%28T-W%29#unk_gfximage) | - | - | source |
+| [Unk\_GfxRef](Class-Atlas---placeholder-%28T-W%29#unk_gfxref) | - | - | source |
+| [Unk\_GFxUIHal](Class-Atlas---placeholder-%28T-W%29#unk_gfxuihal) | 0xa7a0 (pin) | Scaleform::RefCountBase<Unk_GFxUIHal,<br>Scaleform::StatRender_Mem> | source |
+| [Unk\_GFxUIRenderer2D](Class-Atlas---placeholder-%28T-W%29#unk_gfxuirenderer2d) | 0x18 (pin) | Scaleform::RefCountBase<Unk_GFxUIRenderer2D,<br>Scaleform::StatRender_Mem> | source |
+| [Unk\_GoAutoLoot](Class-Atlas---placeholder-%28T-W%29#unk_goautoloot) | - | - | source |
+| [Unk\_GoChroma](Class-Atlas---placeholder-%28T-W%29#unk_gochroma) | - | - | source |
+| [Unk\_GoConnect](Class-Atlas---placeholder-%28T-W%29#unk_goconnect) | 0x58 (pin) | - | source |
+| [Unk\_GoEtc](Class-Atlas---placeholder-%28T-W%29#unk_goetc) | - | - | source |
+| [Unk\_GrNewTag](Class-Atlas---placeholder-%28T-W%29#unk_grnewtag) | - | - | source |
+| [Unk\_GuideCube](Class-Atlas---placeholder-%28T-W%29#unk_guidecube) | 0x10 (pin) | - | source |
+| [Unk\_ImgPtr](Class-Atlas---placeholder-%28T-W%29#unk_imgptr) | 0x10 (comment) | - | source |
+| [Unk\_ImgSize](Class-Atlas---placeholder-%28T-W%29#unk_imgsize) | - | - | source |
+| [Unk\_InstanceIdList](Class-Atlas---placeholder-%28T-W%29#unk_instanceidlist) | 0x10 (pin) | - | source |
+| [Unk\_InstancingCell](Class-Atlas---placeholder-%28T-W%29#unk_instancingcell) | 0x10 (pin) | - | source |
+| [Unk\_InstancingScale](Class-Atlas---placeholder-%28T-W%29#unk_instancingscale) | - | - | source |
+| [Unk\_InteractReqItem](Class-Atlas---placeholder-%28T-W%29#unk_interactreqitem) | 0x8 (pin) | std::pair<unsigned,<br>unsigned short> | source |
+| [Unk\_IntervalTimer](Class-Atlas---placeholder-%28T-W%29#unk_intervaltimer) | 0x8 (pin) | - | source |
+| [Unk\_InventoryItemKey](Class-Atlas---placeholder-%28T-W%29#unk_inventoryitemkey) | 0xc (pin) | - | source |
+| [Unk\_ItemUgcInfo](Class-Atlas---placeholder-%28T-W%29#unk_itemugcinfo) | - | - | source |
+| [Unk\_LdRowPtr](Class-Atlas---placeholder-%28T-W%29#unk_ldrowptr) | 0x10 (comment) | - | source |
+| [Unk\_LockGuard](Class-Atlas---placeholder-%28T-W%29#unk_lockguard) | 0x8 (pin) | - | source |
+| [Unk\_MailAttachPtr](Class-Atlas---placeholder-%28T-W%29#unk_mailattachptr) | 0x10 (pin) | - | source |
+| [Unk\_MailBenefit](Class-Atlas---placeholder-%28T-W%29#unk_mailbenefit) | 0x18 (pin) | - | source |
+| [Unk\_MailBenefitList](Class-Atlas---placeholder-%28T-W%29#unk_mailbenefitlist) | 0x20 (pin) | - | source |
+| [Unk\_MailTimeRange](Class-Atlas---placeholder-%28T-W%29#unk_mailtimerange) | 0x10 (pin) | - | source |
+| [Unk\_MailTpl](Class-Atlas---placeholder-%28T-W%29#unk_mailtpl) | - | CPtred | source |
+| [Unk\_MeratViewOpt](Class-Atlas---placeholder-%28T-W%29#unk_meratviewopt) | - | - | source |
+| [Unk\_MergeNormalMap](Class-Atlas---placeholder-%28T-W%29#unk_mergenormalmap) | 0x48 (pin) | ATL::CAtlMap<MergeNormalOption,<br>CItemMergeOptionVariation> | source |
+| [Unk\_MergeRange](Class-Atlas---placeholder-%28T-W%29#unk_mergerange) | 0x8 (pin) | - | source |
+| [Unk\_MergeSpecialMap](Class-Atlas---placeholder-%28T-W%29#unk_mergespecialmap) | 0x48 (pin) | ATL::CAtlMap<MergeSpecialOption,<br>CItemMergeOptionVariation> | source |
+| [Unk\_MeshInstanceEntry](Class-Atlas---placeholder-%28T-W%29#unk_meshinstanceentry) | 0x30 (pin) | - | source |
+| [Unk\_MeshInstancingConfig](Class-Atlas---placeholder-%28T-W%29#unk_meshinstancingconfig) | 0x70 (pin) | - | source |
+| [Unk\_MesoLimits](Class-Atlas---placeholder-%28T-W%29#unk_mesolimits) | - | - | source |
+| [Unk\_NiMatrix3](Class-Atlas---placeholder-%28T-W%29#unk_nimatrix3) | 0x24 (pin) | Unk_EfdMatrix3 | source |
+| [Unk\_NiPoint3](Class-Atlas---placeholder-%28T-W%29#unk_nipoint3) | 0xc (pin) | - | source |
+| [Unk\_NoticeCallback](Class-Atlas---placeholder-%28T-W%29#unk_noticecallback) | - | - | source |
+| [Unk\_NoticeCallbackPtr](Class-Atlas---placeholder-%28T-W%29#unk_noticecallbackptr) | - | - | source |
+| [Unk\_NpcBeam](Class-Atlas---placeholder-%28T-W%29#unk_npcbeam) | 0x30 (pin) | - | source |
+| [Unk\_PartyBitRef](Class-Atlas---placeholder-%28T-W%29#unk_partybitref) | - | - | source |
+| [Unk\_PartyBits](Class-Atlas---placeholder-%28T-W%29#unk_partybits) | 0x1 (pin) | Unk_Bitset8 | source |
+| [Unk\_PartyRecruitRequest](Class-Atlas---placeholder-%28T-W%29#unk_partyrecruitrequest) | 0x10 (pin) | - | source |
+| [Unk\_PCEquipSet](Class-Atlas---placeholder-%28T-W%29#unk_pcequipset) | 0x198 (pin) | - | source |
+| [Unk\_PCItemSlots4](Class-Atlas---placeholder-%28T-W%29#unk_pcitemslots4) | 0x40 (pin) | - | source |
+| [Unk\_PetFlags](Class-Atlas---placeholder-%28T-W%29#unk_petflags) | 0x28 (pin) | - | source |
+| [Unk\_PetIdentity](Class-Atlas---placeholder-%28T-W%29#unk_petidentity) | 0x50 (pin) | - | source |
+| [Unk\_PetManagerEmpty](Class-Atlas---placeholder-%28T-W%29#unk_petmanagerempty) | - | - | source |
+| [Unk\_PetOption](Class-Atlas---placeholder-%28T-W%29#unk_petoption) | 0xc (pin) | - | source |
+| [Unk\_PetOptions](Class-Atlas---placeholder-%28T-W%29#unk_petoptions) | 0x48 (pin) | - | source |
+| [Unk\_PodArray](Class-Atlas---placeholder-%28T-W%29#unk_podarray) | - | - | source |
+| [Unk\_PopupOwner](Class-Atlas---placeholder-%28T-W%29#unk_popupowner) | - | - | source |
+| [Unk\_PopupPos](Class-Atlas---placeholder-%28T-W%29#unk_popuppos) | 0xc (pin) | - | source |
+| [Unk\_PPRes](Class-Atlas---placeholder-%28T-W%29#unk_ppres) | 0x8 (pin) | - | source |
+| [Unk\_ProxyValue88](Class-Atlas---placeholder-%28T-W%29#unk_proxyvalue88) | 0x1c (pin) | - | source |
+| [Unk\_ProxyValueD0](Class-Atlas---placeholder-%28T-W%29#unk_proxyvalued0) | 0xc (pin) | - | source |
+| [Unk\_RankData](Class-Atlas---placeholder-%28T-W%29#unk_rankdata) | - | - | source |
+| [Unk\_RankDataPtr](Class-Atlas---placeholder-%28T-W%29#unk_rankdataptr) | - | - | source |
+| [Unk\_RankInfoPtr](Class-Atlas---placeholder-%28T-W%29#unk_rankinfoptr) | 0x10 (comment) | - | source |
+| [Unk\_RankJson](Class-Atlas---placeholder-%28T-W%29#unk_rankjson) | - | - | source |
+| [Unk\_RankKey](Class-Atlas---placeholder-%28T-W%29#unk_rankkey) | 0xc (pin) | - | source |
+| [Unk\_RankListHandle](Class-Atlas---placeholder-%28T-W%29#unk_ranklisthandle) | - | - | source |
+| [Unk\_RankMember](Class-Atlas---placeholder-%28T-W%29#unk_rankmember) | 0x40 (pin) | - | source |
+| [Unk\_RankPageReq](Class-Atlas---placeholder-%28T-W%29#unk_rankpagereq) | - | - | source |
+| [Unk\_RankReply](Class-Atlas---placeholder-%28T-W%29#unk_rankreply) | - | - | source |
+| [Unk\_RemakeLockOpt](Class-Atlas---placeholder-%28T-W%29#unk_remakelockopt) | 0x8 (pin) | - | source |
+| [Unk\_RemakeOptionList50](Class-Atlas---placeholder-%28T-W%29#unk_remakeoptionlist50) | 0x18 (pin) | - | source |
+| [Unk\_RemakeStat](Class-Atlas---placeholder-%28T-W%29#unk_remakestat) | 0x20 (pin) | - | source |
+| [Unk\_ScenePtr](Class-Atlas---placeholder-%28T-W%29#unk_sceneptr) | 0x10 (comment) | - | source |
+| [Unk\_SEAttrMap](Class-Atlas---placeholder-%28T-W%29#unk_seattrmap) | - | - | source |
+| [Unk\_SEParam](Class-Atlas---placeholder-%28T-W%29#unk_separam) | - | - | source |
+| [Unk\_ServiceManager](Class-Atlas---placeholder-%28T-W%29#unk_servicemanager) | - | - | source |
+| [Unk\_<br>ShutdownEventVftableTag](Class-Atlas---placeholder-%28T-W%29#unk_shutdowneventvftabletag) | - | - | source |
+| [Unk\_ShutdownUGCUploadInfo](Class-Atlas---placeholder-%28T-W%29#unk_shutdownugcuploadinfo) | - | - | source |
+| [Unk\_SingletonObj1](Class-Atlas---placeholder-%28T-W%29#unk_singletonobj1) | - | Client::Constants | source |
+| [Unk\_SkillUsePayload](Class-Atlas---placeholder-%28T-W%29#unk_skillusepayload) | 0x68 (pin) | - | source |
+| [Unk\_SkillUseVec3](Class-Atlas---placeholder-%28T-W%29#unk_skillusevec3) | 0xc (pin) | - | source |
+| [Unk\_SmartRecommendShops](Class-Atlas---placeholder-%28T-W%29#unk_smartrecommendshops) | 0xa0 (pin) | CCacheData | source |
+| [Unk\_SocketNew](Class-Atlas---placeholder-%28T-W%29#unk_socketnew) | - | - | source |
+| [Unk\_SocketPtr](Class-Atlas---placeholder-%28T-W%29#unk_socketptr) | - | - | source |
+| [Unk\_SsQuickEntry](Class-Atlas---placeholder-%28T-W%29#unk_ssquickentry) | 0x18 (pin) | - | source |
+| [Unk\_StateDataArg](Class-Atlas---placeholder-%28T-W%29#unk_statedataarg) | 0xb8 (pin) | CPtred | source |
+| [Unk\_SyncWeddingEmotion](Class-Atlas---placeholder-%28T-W%29#unk_syncweddingemotion) | - | Unk_StateDataArg | source |
+| [Unk\_TalkIdList](Class-Atlas---placeholder-%28T-W%29#unk_talkidlist) | 0x20 (pin) | ATL::CAtlArray<unsigned> | source |
+| [Unk\_TalkIdState](Class-Atlas---placeholder-%28T-W%29#unk_talkidstate) | 0x28 (pin) | - | source |
+| [Unk\_TalkItemList](Class-Atlas---placeholder-%28T-W%29#unk_talkitemlist) | 0x20 (pin) | ATL::CAtlArray<MS2Ptr<CItem><br>> | source |
+| [Unk\_TargetPtr](Class-Atlas---placeholder-%28T-W%29#unk_targetptr) | 0x8 (pin) | - | source |
+| [Unk\_TextFormat](Class-Atlas---placeholder-%28T-W%29#unk_textformat) | 0x10 (pin) | - | source |
+| [Unk\_TiXmlString](Class-Atlas---placeholder-%28T-W%29#unk_tixmlstring) | 0x12 (comment) | - | source |
+| [Unk\_UgcBoxPtr](Class-Atlas---placeholder-%28T-W%29#unk_ugcboxptr) | - | - | source |
+| [Unk\_UgcNewTag](Class-Atlas---placeholder-%28T-W%29#unk_ugcnewtag) | - | - | source |
+| [Unk\_UtilFloat3](Class-Atlas---placeholder-%28T-W%29#unk_utilfloat3) | 0xc (comment) | - | source |
+| [Unk\_Vec4](Class-Atlas---placeholder-%28T-W%29#unk_vec4) | - | - | source |
+| [Unk\_Vec7](Class-Atlas---placeholder-%28T-W%29#unk_vec7) | - | - | source |
+| [Unk\_WebBrowserMessage](Class-Atlas---placeholder-%28T-W%29#unk_webbrowsermessage) | 0x10 (pin) | - | source |
+| [Unk\_WeddingLog](Class-Atlas---placeholder-%28T-W%29#unk_weddinglog) | 0x18 (pin) | - | source |
+| [Unk\_WeddingLogList](Class-Atlas---placeholder-%28T-W%29#unk_weddingloglist) | 0x10 (pin) | - | source |
+| [Unk\_WeddingPartner](Class-Atlas---placeholder-%28T-W%29#unk_weddingpartner) | 0x50 (pin) | - | source |
+| [Unk\_XmlElementIterator](Class-Atlas---placeholder-%28T-W%29#unk_xmlelementiterator) | 0x8 (pin) | - | source |
+| [Unk\_XmlNode](Class-Atlas---placeholder-%28T-W%29#unk_xmlnode) | - | - | source |
 | [UnlimitedEnchantInfo](Class-Atlas---placeholder-%28T-W%29#unlimitedenchantinfo) | 0x48 (pin) | CPtred | source |
 | [UserPlayCommonInfoData](Class-Atlas---placeholder-%28T-W%29#userplaycommoninfodata) | 0xc0 (pin) | CPtred | source |
 | [UserUGCMapInfo](Class-Atlas---placeholder-%28T-W%29#userugcmapinfo) | 0x48 (pin) | CPtred | source |
@@ -1107,7 +1100,7 @@ Rows use `-` for unknown layout. **RTTI only** means the type is in the exe but 
 | [Class Atlas - placeholder (C) 3](Class-Atlas---placeholder-%28C%29-3) | C - C | 158 |
 | [Class Atlas - placeholder (C) 4](Class-Atlas---placeholder-%28C%29-4) | C - C | 123 |
 | [Class Atlas - placeholder (C-T)](Class-Atlas---placeholder-%28C-T%29) | C - T | 173 |
-| [Class Atlas - placeholder (T-W)](Class-Atlas---placeholder-%28T-W%29) | T - W | 210 |
+| [Class Atlas - placeholder (T-W)](Class-Atlas---placeholder-%28T-W%29) | T - W | 203 |
 
 ---
 [Class Atlas](Class-Atlas)

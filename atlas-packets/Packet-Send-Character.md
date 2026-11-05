@@ -6,7 +6,7 @@
 - KMS2 value: 0x9
 - GMS2 value: 0x9
 - Opcode status: confirmed
-- Handler: `UICharacterCreateDialog::FUN_1418e3f50` (src/ms2/client/ms2/uicameraeditdialog.cpp:1688; VA 0x1418e3f50)
+- Handler: `UICharacterCreateDialog::FUN_1418e3f50` (src/ms2/client/ms2/uicameraeditdialog.cpp:1689; VA 0x1418e3f50)
 - Layout status: partial
 - Ordered fields: WriteUInt8 1
 - Opaque/helper calls: FUN_1401f9f20, FUN_140526c30, FUN_1405276c0, FUN_140527870, FUN_140710590, FUN_140d86260, FUN_141654700, FUN_1416561a0, FUN_141658e60, FUN_141b6df90, WorldService::GetInstance
@@ -19,7 +19,7 @@
 - KMS2 value: 0x1e
 - GMS2 value: 0x1e
 - Opcode status: confirmed
-- Handler: `UIPopUpMenu::SendCharacterInfo` (src/ms2/client/ms2/uipartydialog.cpp:3136; VA 0x141a84df0)
+- Handler: `UIPopUpMenu::SendCharacterInfo` (src/ms2/client/ms2/uipartydialog.cpp:3134; VA 0x141a84df0)
 - Layout status: partial
 - Ordered fields: Encode8 m_a8
 - Opaque/helper calls: FUN_140710590, FUN_140d73aa0, FUN_141adc690

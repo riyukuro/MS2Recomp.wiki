@@ -19,7 +19,7 @@
 - KMS2 value: 0x7b
 - GMS2 value: 0x7c
 - Opcode status: confirmed
-- Handler: `UISkillCompactControlDialog::SendSkillMacroMode1` (src/ms2/client/ms2/uiskillcompactcontroldialog.cpp:669; VA 0x140fa1240)
+- Handler: `UISkillCompactControlDialog::SendSkillMacroMode1` (src/ms2/client/ms2/uiskillcompactcontroldialog.cpp:667; VA 0x140fa1240)
 - Layout status: partial
 - Ordered fields: Encode1 1, WriteUnicodeString , Encode8 , Encode4 *it
 - Opaque/helper calls: FUN_140710590

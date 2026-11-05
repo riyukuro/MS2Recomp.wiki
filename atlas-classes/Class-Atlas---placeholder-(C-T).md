@@ -128,9 +128,9 @@ RTTI `CUserEventManager` · TD `0x143a67580` · 1 RTTI vftables, 1 slots · flag
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | - | `CLockCriticalSection` | `m_lock38` |  |
-| +0x38 | `ATL::CAtlMap<int, MS2Ptr<Context38>`<br>`>` | `m_map38` |  |
+| +0x38 | `ATL::CAtlMap<int, MS2Ptr<Context38> >` | `m_map38` |  |
 | - | `CLockCriticalSection` | `m_lockB0` |  |
-| +0xb0 | `ATL::CAtlMap<int, MS2Ptr<ContextB0>`<br>`>` | `m_mapB0` |  |
+| +0xb0 | `ATL::CAtlMap<int, MS2Ptr<ContextB0> >` | `m_mapB0` |  |
 | - | `CLockCriticalSection` | `m_lockMentoring` |  |
 | +0x128 | `ATL::CAtlMap<int, MS2Ptr<`<br>`ContextMentoring> >` | `m_mentoring` |  |
 | - | `CLockCriticalSection` | `m_lock1A0` |  |
@@ -804,7 +804,7 @@ RTTI `SchedulerLua::egf` · flags: assumed-names, no-fields
 | 1 | own | `GetLuaState` | - | `virtual lua_State*`<br>`GetLuaState() const` |
 | 2 | own | `GetAssetLoadCategory` | - | `virtual efd::Category`<br>`GetAssetLoadCategory()`<br>`const` |
 | 3 | own | `InitForScripting` | - | `virtual bool`<br>`InitForScripting(`<br>`Scheduler* pScheduler)` |
-| 4 | own | `PreloadModule` | - | `virtual void PreloadModule(`<br>`const char* moduleName, efd:`<br>`:Category callback = efd:`<br>`:kCAT_INVALID)` |
+| 4 | own | `PreloadModule` | - | `virtual void PreloadModule(`<br>`const char* moduleName,`<br>`efd::Category callback =`<br>`efd::kCAT_INVALID)` |
 | 5 | own | `ReloadModule` | - | `virtual bool ReloadModule(`<br>`const char* moduleName)` |
 | 6 | own | `DoScriptBehavior` | - | `virtual bool`<br>`DoScriptBehavior(egf::`<br>`PendingBehavior*`<br>`pPendBehavior)` |
 | 7 | own | `Shutdown` | - | `virtual void Shutdown()` |
@@ -889,7 +889,7 @@ RTTI `FittingDollPC` · TD `0x143a844a8` · 2 RTTI vftables, 153 slots · 147 re
 | 9 | own | `vfunc_9` | `0x14121c140` | `virtual void vfunc_9(void*`<br>`p)` |
 | 10 | own | `vfunc_10` | `0x14121bec0` | `virtual int vfunc_10()` |
 | 12 | own | `vfunc_12` | `0x14121bf10` | `virtual void vfunc_12()` |
-| 19 | own | `vfunc_19` | `0x14121c1c0` | `virtual void vfunc_19(efd:`<br>`:Point3 kPos)` |
+| 19 | own | `vfunc_19` | `0x14121c1c0` | `virtual void vfunc_19(`<br>`efd::Point3 kPos)` |
 | 53 | own | `vfunc_53` | `0x14121bf80` | `virtual void vfunc_53(`<br>`float f)` |
 | 68 | own | `vfunc_68` | `0x14121bf60` | `virtual bool vfunc_68(`<br>`void* a, double t, int b,`<br>`unsigned c, int d)` |
 | 80 | own | `vfunc_80` | `0x14121ce10` | `virtual MS2Ptr<`<br>`Unk_PCBaseComp_a58>`<br>`vfunc_80()` |
@@ -1071,7 +1071,7 @@ COL `0x14328c508` · cdOffset 0
 
 Vftable symbol(s): `??_7FittingDollPC@@6BIBase@efd@@@`, `??_7FittingDollPC@@6BCallbackObject@NiActorManager@@@`
 
-*Other unit-local views:* `src/ms2/client/ms2/cubemapinformationservice_3.cpp:228`
+*Other unit-local views:* `src/ms2/client/ms2/cubemapinformationservice_3.cpp:230`
 
 ## fmt::Unk_WcArgType
 
@@ -1083,7 +1083,7 @@ flags: placeholder-name, size-unknown, offsets-incomplete
 |---|---|---|---|
 | - | `ULongLong` | `type` |  |
 
-*Other unit-local views:* `src/ms2/client/ms2/achievemanager.cpp:182`, `src/ms2/client/ms2/uiitembillboarddialog.cpp:108`, `src/ms2/client/ms2/uiitemenchantdialog.cpp:93`, `src/ms2/client/ms2/uimentoringmenteeregisterpage.cpp:60`, `src/ms2/client/ms2/uiworldchampionrewarddialog.cpp:72`, `src/ms2/commonfiles/item.cpp:2175`
+*Other unit-local views:* `src/ms2/client/ms2/achievemanager.cpp:186`, `src/ms2/client/ms2/uiitembillboarddialog.cpp:108`, `src/ms2/client/ms2/uiitemenchantdialog.cpp:93`, `src/ms2/client/ms2/uimentoringmenteeregisterpage.cpp:60`, `src/ms2/client/ms2/uiworldchampionrewarddialog.cpp:68`, `src/ms2/commonfiles/item.cpp:2174`
 
 ## fmt::Unk_WcFormatter
 
@@ -1113,7 +1113,7 @@ RTTI `FontConfig` · TD `0x143aa0918` · 1 RTTI vftables, 1 slots · flags: assu
 | +0x10 | `Scaleform::String` | `ConfigName` |  |
 | +0x18 | `ProviderType` | `Provider` |  |
 | +0x20 | `Scaleform::ArrayLH<Scaleform::String>` | `FontLibFiles` |  |
-| +0x38 | `Scaleform::Ptr<Scaleform::GFx::`<br>`FontMap>` | `pFontMap` |  |
+| +0x38 | `Scaleform::Ptr<Scaleform::GFx::FontMap>` | `pFontMap` |  |
 | +0x40 | `Scaleform::Ptr<FontTranslator>` | `pTranslation` |  |
 
 ### Vftable `0x14311af58` · subobject +0x0 · 1 slots
@@ -1169,7 +1169,7 @@ COL `0x1432d1ac0` · cdOffset 0
 | 0 | `0x1422fc660` | `FontTranslator::~FontTranslator` | - |
 | 1 | `0x1422fce40` | `FontTranslator::GetCaps` | - |
 | 2 | `0x1422f9d10` | `FontTranslator::Translate` | yes |
-| 3 | `0x1425ab880` | `Scaleform::GFx::Translator::`<br>`OnWordWrapping` | - |
+| 3 | `0x1425ab880` | `Scaleform::GFx::Translator::OnWordWrapping` | - |
 
 Vftable symbol(s): `??_7FontTranslator@@6B@`
 
@@ -1258,7 +1258,7 @@ COL `0x143232618` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1403b8aa0` | `GameDictionaryManager::`<br>`~GameDictionaryManager` | yes |
+| 0 | `0x1403b8aa0` | `GameDictionaryManager::~GameDictionaryManager` | yes |
 
 Vftable symbol(s): `??_7GameDictionaryManager@@6B@`
 
@@ -1278,7 +1278,7 @@ RTTI `GameEventManagerCli` · TD `0x143a74e48` · 1 RTTI vftables, 1 slots · fl
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x08 | `ATL::CAtlMap<int,`<br>`MS2Ptr<GameEvent> >` | `m_events` | id -> event |
+| +0x08 | `ATL::CAtlMap<int, MS2Ptr<`<br>`GameEvent> >` | `m_events` | id -> event |
 | +0x50 | `std::map<CStringW,`<br>`unsigned int>` | `m_states` | event name -> number of<br>running events |
 
 | Slot | Vtable | Function | Address | Signature |
@@ -1514,7 +1514,7 @@ RTTI `GFxImageLoader` · TD `0x143aa05d0` · 1 RTTI vftables, 6 slots · flags: 
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
-| 1 | own | `LoadProtocolImage` | `0x1422ed950` | `virtual Scaleform::`<br>`Render::Image*`<br>`LoadProtocolImage(const`<br>`Scaleform::GFx::`<br>`ImageCreateInfo& info,`<br>`const Scaleform::`<br>`String& url)` |
+| 1 | own | `LoadProtocolImage` | `0x1422ed950` | `virtual Scaleform::`<br>`Render::Image*`<br>`LoadProtocolImage(const`<br>`Scaleform::GFx::`<br>`ImageCreateInfo& info,`<br>`const Scaleform::String&`<br>`url)` |
 
 ### Vftable `0x1431170b0` · subobject +0x0 · 6 slots
 
@@ -1524,7 +1524,7 @@ COL `0x1432d1000` · cdOffset 0
 |---:|---|---|---|
 | 0 | `0x1422eecb0` | `GFxImageLoader::~GFxImageLoader` | - |
 | 1 | `0x1422ed950` | `GFxImageLoader::LoadProtocolImage` | yes |
-| 2 | `0x142592ec0` | `Scaleform::GFx::ImageCreator::`<br>`LoadImageFile` | - |
+| 2 | `0x142592ec0` | `Scaleform::GFx::ImageCreator::LoadImageFile` | - |
 | 3 | `0x142592d40` | `Scaleform::GFx::ImageCreator::`<br>`LoadExportedImage` | - |
 | 4 | `0x142592cf0` | `Scaleform::GFx::ImageCreator::CreateImage` | - |
 | 5 | `0x1422eee80` | `Scaleform::GFx::ImageCreator::GetBindKey` | - |
@@ -1578,7 +1578,7 @@ RTTI `GFxManager` · TD `0x143a9fae8` · 1 RTTI vftables, 1 slots · flags: rtti
 | +0x180 | `int` | `m_180` | render device ready |
 | +0x184 | `int` | `m_184` |  |
 | +0x188 | `Scaleform::Lock` | `m_lockFiles` | guards m_mapFiles |
-| +0x1b0 | `CRBMap<Scaleform::`<br>`String, Scaleform::`<br>`Ptr<Scaleform::`<br>`File> >` | `m_mapFiles` |  |
+| +0x1b0 | `CRBMap<Scaleform::`<br>`String, Scaleform::`<br>`Ptr<Scaleform::File>`<br>`>` | `m_mapFiles` |  |
 | +0x1e0 | `CStringW` | `m_strComposition` | the last IME<br>composition string |
 | +0x1e8 | `bool` | `m_1e8` | movies reloaded |
 
@@ -1595,6 +1595,8 @@ COL `0x1432ce378` · cdOffset 0
 | 0 | `0x1422b4d60` | `GFxManager::~GFxManager` | yes |
 
 Vftable symbol(s): `??_7GFxManager@@6B@`
+
+*Other unit-local views:* `src/ms2/placeholder/gfxrenderhelpers.h:17`
 
 ## GFxMovie
 
@@ -1630,7 +1632,7 @@ RTTI `GFxMovie` · TD `0x143a6df40` · 1 RTTI vftables, 16 slots · 16 recovered
 |---|---|---|---|---|
 | 0 | own | `~GFxMovie` | `0x1422bcfe0` | `virtual ~GFxMovie()` |
 | 2 | own | `vfunc_2` | `0x1422bf590` | `virtual void* vfunc_2()` |
-| 3 | own | `vfunc_3` | - | `virtual void vfunc_3(const char*`<br>`szEvent, const Scaleform::GFx:`<br>`:Value* pArgs, unsigned nArgs)` |
+| 3 | own | `vfunc_3` | - | `virtual void vfunc_3(const char*`<br>`szEvent, const Scaleform::GFx::`<br>`Value* pArgs, unsigned nArgs)` |
 | 4 | own | `vfunc_4` | `0x1422bd370` | `virtual void vfunc_4(void*,`<br>`const char*, const Scaleform::`<br>`GFx::Value*, unsigned)` |
 | 5 | own | `vfunc_5` | `0x1422bd390` | `virtual void vfunc_5(bool)` |
 | 6 | own | `vfunc_6` | - | `virtual int vfunc_6(`<br>`MS2_GFX_LOADER* pLoader, CString`<br>`strPath, int nLoadFlags)` |
@@ -1913,7 +1915,7 @@ RTTI `GFxSysAlloc` · TD `0x143aa0530` · 1 RTTI vftables, 6 slots · flags: ass
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~GFxSysAlloc` | `0x1422eabd0` | `virtual ~GFxSysAlloc()` |
-| 1 | own | `Alloc` | - | `virtual void* Alloc(Scaleform:`<br>`:UPInt size, Scaleform::`<br>`UPInt align)` |
+| 1 | own | `Alloc` | - | `virtual void* Alloc(`<br>`Scaleform::UPInt size,`<br>`Scaleform::UPInt align)` |
 | 2 | own | `Free` | - | `virtual void Free(void* ptr,`<br>`Scaleform::UPInt size,`<br>`Scaleform::UPInt align)` |
 | 3 | own | `Realloc` | - | `virtual void* Realloc(void*`<br>`oldPtr, Scaleform::UPInt`<br>`oldSize, Scaleform::UPInt`<br>`newSize, Scaleform::UPInt`<br>`align)` |
 
@@ -2666,7 +2668,7 @@ flags: offsets-incomplete
 | +0x48 | `unsigned` | `socketDataId` |  |
 | +0x4c | `int` | `rePackingLimitCount` |  |
 | +0x50 | `int` | `rePackingItemConsumeCount` |  |
-| +0x58 | `ATL::CAtlArray<`<br>`int>` | `rePackingScrollID` |  |
+| +0x58 | `ATL::CAtlArray<int>` | `rePackingScrollID` |  |
 | +0x78 | `bool` | `moveDisable` |  |
 | +0x80 | `std::vector<`<br>`__int64>` | `sellPrice` | <sell price>: one<br>value or six |
 
@@ -2905,7 +2907,7 @@ RTTI `MeshInstancing` · TD `0x143a828a8` · 1 RTTI vftables, 2 slots · flags: 
 | +0x30 | `NiPointer<NiNode>` | `root` |  |
 | +0x38 | `Unk_MeshInstancingConfig` | `config` |  |
 | +0xa8 | `efd::vector<NiMesh*>` | `meshes` |  |
-| +0xc0 | `std::map<egf::EntityID,`<br>`Unk_MeshInstanceEntry>` | `entries` |  |
+| +0xc0 | `std::map<egf::EntityID, Unk_MeshInstanceEntry>` | `entries` |  |
 | - | `int` | `mode` |  |
 
 | Slot | Vtable | Function | Address | Signature |
@@ -3098,7 +3100,7 @@ COL `0x1432afe50` · cdOffset 0
 | 0 | `0x1416b0150` | `MS2ShimmerSortProcessor::`<br>`~MS2ShimmerSortProcessor` | - |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
 | 2 | `0x1416b0e30` | `MS2ShimmerSortProcessor::GetRTTI` | - |
-| 3 | `0x14150c5e0` | `MS2ShimmerSortProcessor::`<br>`PreRenderProcessList` | yes |
+| 3 | `0x14150c5e0` | `MS2ShimmerSortProcessor::PreRenderProcessList` | yes |
 | 4 | `0x141d28230` | `NiRenderListProcessor::PostRenderProcessList` | - |
 | 5 | `0x141d2b140` | `NiShaderSortProcessor::ReleaseCaches` | - |
 
@@ -3161,7 +3163,7 @@ COL `0x1432afdb8` · cdOffset 0
 
 Vftable symbol(s): `??_7MS2VelocityMaterialSwapProcessor@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/uiupperhuddialog.cpp:1367`
+*Other unit-local views:* `src/ms2/client/ms2/uiupperhuddialog.cpp:1352`
 
 ## NiGFxExternalInterfaceDelegate
 
@@ -3297,7 +3299,7 @@ flags: assumed-names
 | +0x60 | `int` | `m_nLookupId` | (WorldService<br>FUN_141bd1180) |
 | +0x68 | `double` | `m_dTimestamp` |  |
 
-*Other unit-local views:* `src/ms2/client/ms2/additionalcli_1.cpp:37`, `src/ms2/client/ms2/avatarpc.cpp:192`, `src/ms2/client/ms2/breakableobject.cpp:42`, `src/ms2/client/ms2/cubemapinformationservice_3.cpp:2492`, `src/ms2/client/ms2/dropitem.cpp:153`, `src/ms2/client/ms2/entityvibrator.cpp:28`, `src/ms2/client/ms2/functioncubeobject.cpp:354`, `src/ms2/client/ms2/getexp.cpp:46`, `src/ms2/client/ms2/guideaction.cpp:59`, `src/ms2/client/ms2/liftableobject.cpp:19`, `src/ms2/client/ms2/magicdata.cpp:645`, `src/ms2/client/ms2/pcbase.cpp:328`
+*Other unit-local views:* `src/ms2/client/ms2/additionalcli_1.cpp:37`, `src/ms2/client/ms2/avatarpc.cpp:189`, `src/ms2/client/ms2/breakableobject.cpp:42`, `src/ms2/client/ms2/cubemapinformationservice_3.cpp:2491`, `src/ms2/client/ms2/dropitem.cpp:152`, `src/ms2/client/ms2/entityvibrator.cpp:28`, `src/ms2/client/ms2/functioncubeobject.cpp:350`, `src/ms2/client/ms2/getexp.cpp:46`, `src/ms2/client/ms2/guideaction.cpp:59`, `src/ms2/client/ms2/liftableobject.cpp:19`, `src/ms2/client/ms2/magicdata.cpp:646`, `src/ms2/client/ms2/pc.cpp:258`
 
 ## NotifyChangeActiveMyCodiTab
 
@@ -3374,7 +3376,7 @@ COL `0x1432b31f8` · cdOffset 0
 
 Vftable symbol(s): `??_7NotifyChangedTokenMoney@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:823`, `src/ms2/client/ms2/uishopdialog.cpp:160`, `src/ms2/unnamed/unit_140da50e0_observermanagers.cpp:303`
+*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:819`, `src/ms2/client/ms2/uishopdialog.cpp:160`, `src/ms2/unnamed/unit_140da50e0_observermanagers.cpp:303`
 
 ## NotifyChangeServer
 
@@ -3536,7 +3538,7 @@ COL `0x143252340` · cdOffset 0
 
 Vftable symbol(s): `??_7NotifyObject@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/uinoticedialog.cpp:68`, `src/ms2/client/ms2/uireportdialog.cpp:48`, `src/ms2/client/ms2/uitencentuserreportdialog.cpp:137`, `src/ms2/unnamed/unit_141121cf0_cubemapinformationserviceconstructorcomdats.cpp:254`
+*Other unit-local views:* `src/ms2/client/ms2/uinoticedialog.cpp:59`, `src/ms2/client/ms2/uireportdialog.cpp:48`, `src/ms2/client/ms2/uitencentuserreportdialog.cpp:137`, `src/ms2/unnamed/unit_141121cf0_cubemapinformationserviceconstructorcomdats.cpp:253`
 
 ## NotifyRemoveGameObject
 
@@ -4042,7 +4044,7 @@ RTTI `PC` · TD `0x143a6a068` · 2 RTTI vftables, 153 slots · flags: vtable-bas
 | +0x1224 | `bool` | `m_b1224` | (FUN_1416642c0) |
 | +0x1228 | `efd::SmartPointer<`<br>`CGuideObject>` | `m_spGuide1228[3]` | the cube guides<br>(SetGuide) |
 | +0x1240 | `MS2Ptr<CPvPInfo>` | `m_spInteractMode` | the pvp point / team /<br>mode |
-| +0x1250 | `MS2Ptr<HideAndSeek:`<br>`:Info>` | `m_spHideAndSeek1250` |  |
+| +0x1250 | `MS2Ptr<HideAndSeek::`<br>`Info>` | `m_spHideAndSeek1250` |  |
 | +0x1260 | `MS2Ptr<`<br>`WaterGunBattleInfo>` | `m_spWaterGun1260` |  |
 | +0x1270 | `MS2Ptr<`<br>`CTailEffectObject>` | `m_spTailEffect1270` |  |
 | +0x1280 | `ATL::CAtlMap<int,`<br>`MS2Ptr<`<br>`CTailEffectObjectFromAdditional>`<br>`>` | `m_mapTail1280` | additional-effect<br>tails (a separate<br>MS2Ptr instantiation<br>from +0x1270's) |
@@ -4471,8 +4473,8 @@ COL `0x1432af870` · cdOffset 0
 | 0 | `0x14280ef52` | `Unk_CMISAnchorSvc::DecRefCount` | - |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
 | 2 | `0x1416a2e90` | `PostProcessEffect::GetRTTI` | yes |
-| 3 | `0x141d44560` | `NiClickRenderStep::`<br>`SetOutputRenderTargetGroup` | - |
-| 4 | `0x141d44380` | `NiClickRenderStep::`<br>`GetOutputRenderTargetGroup` | - |
+| 3 | `0x141d44560` | `NiClickRenderStep::SetOutputRenderTargetGroup` | - |
+| 4 | `0x141d44380` | `NiClickRenderStep::GetOutputRenderTargetGroup` | - |
 | 5 | `0x141d44370` | `NiClickRenderStep::GetNumObjectsDrawn` | - |
 | 6 | `0x141d44360` | `NiClickRenderStep::GetCullTime` | - |
 | 7 | `0x141d443e0` | `NiClickRenderStep::GetRenderTime` | - |
@@ -4791,8 +4793,8 @@ COL `0x1432af898` · cdOffset 0
 | 0 | `0x1416a2dd0` | `ReloadablePostProcess::`<br>`~ReloadablePostProcess` | - |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
 | 2 | `0x1416a2ea0` | `ReloadablePostProcess::GetRTTI` | yes |
-| 3 | `0x141d44560` | `NiClickRenderStep::`<br>`SetOutputRenderTargetGroup` | - |
-| 4 | `0x141d44380` | `NiClickRenderStep::`<br>`GetOutputRenderTargetGroup` | - |
+| 3 | `0x141d44560` | `NiClickRenderStep::SetOutputRenderTargetGroup` | - |
+| 4 | `0x141d44380` | `NiClickRenderStep::GetOutputRenderTargetGroup` | - |
 | 5 | `0x141d44370` | `NiClickRenderStep::GetNumObjectsDrawn` | - |
 | 6 | `0x141d44360` | `NiClickRenderStep::GetCullTime` | - |
 | 7 | `0x141d443e0` | `NiClickRenderStep::GetRenderTime` | - |
@@ -5113,6 +5115,8 @@ RTTI `Renderer2D` · flags: vtable-slots-unknown, size-unknown, no-fields
 
 Vftable symbol(s): `??_7Renderer2D@Render@Scaleform@@6B@`
 
+*Other unit-local views:* `src/ms2/placeholder/gfxrenderhelpers.h:28`
+
 ## Scaleform::RTHandle
 
 **class** · size unknown · namespace `Scaleform` · vftable unknown · source `src/ms2/placeholder/gfxrenderhandle.h:93` · status partial
@@ -5197,7 +5201,7 @@ RTTI `SidePopupTalkParam` · TD `0x143a7bc60` · 1 RTTI vftables, 1 slots · fla
 | +0x70 | `CStringW` | `m_str70` | "mapName" display name |
 | +0x78 | `CStringA` | `m_str78` | "expire" |
 | +0x80 | `CStringW` | `m_strUserValue` | "userValue" |
-| +0x88 | `ATL::CAtlMap<`<br>`CStringA, CStringW,`<br>`ATL::`<br>`CStringElementTraits<`<br>`CStringA> >` | `m_extra` | extra AS members (name<br>-> value) |
+| +0x88 | `ATL::CAtlMap<CStringA,`<br>`CStringW, ATL::`<br>`CStringElementTraits<`<br>`CStringA> >` | `m_extra` | extra AS members (name<br>-> value) |
 
 ### Vftable `0x142e5b3a0` · subobject +0x0 · 1 slots
 
@@ -5221,7 +5225,7 @@ RTTI `V?$SingletonClass::V<T>` · flags: assumed-names, size-unknown, offsets-in
 |---|---|---|---|
 | static | `T*` | `ms_pSingleton` |  |
 
-*Other unit-local views:* `src/ms2/unnamed/unit_1414a1c30.cpp:309`
+*Other unit-local views:* `src/ms2/unnamed/unit_1414a1c30.cpp:308`
 
 ## SoftParticlesManager
 
@@ -5318,7 +5322,7 @@ RTTI `of` · flags: assumed-names
 | +0x10 | `__int64` | `m_n10` |  |
 | +0x18 | `int` | `m_n18` |  |
 
-*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:9745`
+*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:9734`
 
 ## State
 
@@ -5419,7 +5423,7 @@ COL `0x1432b54f0` · cdOffset 0
 
 Vftable symbol(s): `??_7State@@6B@`, `??_7State@GFx@Scaleform@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/uimicrogamecoupledance.cpp:852`
+*Other unit-local views:* `src/ms2/client/ms2/uimicrogamecoupledance.cpp:854`
 
 ## StateCoupleEmotion
 
@@ -5778,7 +5782,7 @@ COL `0x14324a0e8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1407ab5c0` | `StringIdInterfaceBase::`<br>`~StringIdInterfaceBase` | yes |
+| 0 | `0x1407ab5c0` | `StringIdInterfaceBase::~StringIdInterfaceBase` | yes |
 
 Vftable symbol(s): `??_7StringIdInterfaceBase@@6B@`
 

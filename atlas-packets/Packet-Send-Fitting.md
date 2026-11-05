@@ -6,7 +6,7 @@
 - KMS2 value: 0x42
 - GMS2 value: 0x43
 - Opcode status: confirmed
-- Handler: `CNetworkService::SendFittingDoll` (src/ms2/client/ms2/networkservice.cpp:522; VA 0x141538a90)
+- Handler: `CNetworkService::SendFittingDoll` (src/ms2/client/ms2/networkservice.cpp:520; VA 0x141538a90)
 - Layout status: partial
 - Ordered fields: WriteUInt8 9, WriteInt64 first, WriteInt64 second
 - Opaque/helper calls: FUN_140710590

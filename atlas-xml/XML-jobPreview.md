@@ -21,12 +21,12 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `code` | `int` | `nJob` |  |  | `LoadJobPreview`<br>0x1419db630 | 223 |
-| `difficulty` | `int` | `nDifficulty` |  |  | `LoadJobPreview`<br>0x1419db630 | 224 |
+| `code` | `int` | `nJob` |  |  | `LoadJobPreview`<br>0x1419db630 | 221 |
+| `difficulty` | `int` | `nDifficulty` |  |  | `LoadJobPreview`<br>0x1419db630 | 222 |
 
 ## Element `ms2 > job > skill`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `int` | `nSkill` |  |  | `LoadJobPreview`<br>0x1419db630 | 232 |
-| `level` | `int` | `nLevel` |  |  | `LoadJobPreview`<br>0x1419db630 | 233 |
+| `id` | `int` | `nSkill` |  |  | `LoadJobPreview`<br>0x1419db630 | 230 |
+| `level` | `int` | `nLevel` |  |  | `LoadJobPreview`<br>0x1419db630 | 231 |

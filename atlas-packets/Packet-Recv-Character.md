@@ -6,7 +6,7 @@
 - KMS2 value: 0xc
 - GMS2 value: 0xc
 - Opcode status: by-model
-- Handler: `CSceneStateGame::OnCharacterList` (src/ms2/client/ms2/scenestategame.cpp:6515; VA 0x141731b20)
+- Handler: `CSceneStateGame::OnCharacterList` (src/ms2/client/ms2/scenestategame.cpp:6507; VA 0x141731b20)
 - Layout status: partial
 - Ordered fields: ReadUInt8 , ReadInt32  [branch/loop context]
 - Opaque/helper calls: FUN_140714f90, FUN_140d73bc0, FUN_1417e25a0
@@ -32,7 +32,7 @@
 - KMS2 value: 0x78
 - GMS2 value: 0x7a
 - Opcode status: by-model
-- Handler: `UIPopUpMenu::SendCharacterInfo` (src/ms2/client/ms2/uipartydialog.cpp:3136; VA 0x141a84df0)
+- Handler: `UIPopUpMenu::SendCharacterInfo` (src/ms2/client/ms2/uipartydialog.cpp:3134; VA 0x141a84df0)
 - Layout status: partial
 - Ordered fields: —
 - Opaque/helper calls: FUN_140710590, FUN_140d73aa0, FUN_141adc690

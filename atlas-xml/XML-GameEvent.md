@@ -28,18 +28,18 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `unsigned`<br>`int` | `nFieldId` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 720 |
-| `id` | `int` | `nEventId` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 862 |
-| `type` | `int` | `nType` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 863 |
-| `targetFields` | `CString` | `strFields` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 867 |
-| `npcIDs` | `CString` | `strNpcs` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 868 |
-| `targetFields` | `CString` | `strFields` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 883 |
-| `interactID` | `int` | `nInteract` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 884 |
-| `value1` | `CStringW` | `strNpcFile` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 910 |
-| `npcID` | `unsigned`<br>`int` | `nNpcId` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 919 |
-| `fieldID` | `int` | `npc.m_nFieldId` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 920 |
-| `eventStart` | `CString` | `npc.m_strStart` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 921 |
-| `eventEnd` | `CStringW` | `npc.m_strEnd` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 922 |
+| `id` | `unsigned`<br>`int` | `nFieldId` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 718 |
+| `id` | `int` | `nEventId` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 860 |
+| `type` | `int` | `nType` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 861 |
+| `targetFields` | `CString` | `strFields` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 865 |
+| `npcIDs` | `CString` | `strNpcs` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 866 |
+| `targetFields` | `CString` | `strFields` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 881 |
+| `interactID` | `int` | `nInteract` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 882 |
+| `value1` | `CStringW` | `strNpcFile` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 908 |
+| `npcID` | `unsigned`<br>`int` | `nNpcId` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 917 |
+| `fieldID` | `int` | `npc.m_nFieldId` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 918 |
+| `eventStart` | `CString` | `npc.m_strStart` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 919 |
+| `eventEnd` | `CStringW` | `npc.m_strEnd` |  |  | `FUN_1418226b0`<br>0x1418226b0 | 920 |
 | `locale` | `CString` | `strLocale` | `(empty)` |  | `FUN_14028f710`<br>0x14028f710 | 1048 |
 | `feature` | `CStringW` | `strFeatureA` |  |  | `FUN_14036e160`<br>0x14036e160 | 1058 |
 | `feature` | `CStringW` | `strFeatureB` |  |  | `FUN_14036e160`<br>0x14036e160 | 1059 |

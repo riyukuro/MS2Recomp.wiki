@@ -45,7 +45,7 @@
 - KMS2 value: 0x91
 - GMS2 value: 0x93
 - Opcode status: by-model
-- Handler: `CSceneStateGame::OnAppendClientLog` (src/ms2/client/ms2/scenestategame.cpp:6824; VA 0x14173def0)
+- Handler: `CSceneStateGame::OnAppendClientLog` (src/ms2/client/ms2/scenestategame.cpp:6816; VA 0x14173def0)
 - Layout status: partial
 - Ordered fields: ReadUInt8 , ReadInt32 , ReadUnicodeString 
 - Opaque/helper calls: Unk_AdditionalLog

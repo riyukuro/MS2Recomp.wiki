@@ -4,6 +4,41 @@
 
 The vftable tables are the exe RTTI slot tables, one per subobject offset. `In source` is yes when the target VA is an explicit source slot address or the symbol names a virtual declared by the source class. Source virtual declarations are kept on their own table; inherited slots are not repeated.
 
+## CPaneltyResolveCinematicComponent
+
+**class** · size 0x38 (scan) · bases `CCinematicComponent` (source) · vftable `0x142ea6d70` · source `src/ms2/client/ms2/cinematiccomponent.h:201` · status partial
+
+RTTI `CPaneltyResolveCinematicComponent` · TD `0x143a821f8` · 1 RTTI vftables, 6 slots · flags: no-fields, rtti-vftables
+
+**RTTI bases** (mdisp/pdisp/vdisp from the class descriptor):
+
+| # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
+|---:|---|---:|---:|---:|---:|---:|---|
+| 1 | `CCinematicComponent` | 0 | -1 | 0 | 1 | 64 | yes |
+| 2 | `CPtred` | 0 | -1 | 0 | 0 | 64 | - |
+
+| Slot | Vtable | Function | Address | Signature |
+|---|---|---|---|---|
+| 0 | own | `~CPaneltyResolveCinematicComponent` | `0x141080cd0` | `virtual`<br>`~CPaneltyResolveCinemat`<br>`icComponent()` |
+| 2 | own | `vfunc_2` | `0x141080d00` | `virtual int vfunc_2(`<br>`int nMsg)` |
+| 3 | own | `vfunc_3` | `0x141082df0` | `virtual int vfunc_3(`<br>`)` |
+| 5 | own | `vfunc_5` | `0x141080f10` | `virtual void vfunc_5(`<br>`ASObj& obj)` |
+
+### Vftable `0x142ea6d70` · subobject +0x0 · 6 slots
+
+COL `0x143287148` · cdOffset 0
+
+| # | Target | Current name | In source |
+|---:|---|---|---|
+| 0 | `0x1410828c0` | `CPaneltyResolveCinematicComponent::`<br>`~CPaneltyResolveCinematicComponent` | yes |
+| 1 | `0x141083070` | `CCinematicComponent::vfunc_1` | yes |
+| 2 | `0x141080d00` | `CPaneltyResolveCinematicComponent::vfunc_2` | yes |
+| 3 | `0x141082df0` | `CPaneltyResolveCinematicComponent::vfunc_3` | yes |
+| 4 | `0x1410830c0` | `CCinematicComponent::vfunc_4` | yes |
+| 5 | `0x141080f10` | `CPaneltyResolveCinematicComponent::vfunc_5` | yes |
+
+Vftable symbol(s): `??_7CPaneltyResolveCinematicComponent@@6B@`
+
 ## CPartyManager
 
 **class** · size 0x160 (pin) · bases `TSingleton<CPartyManager>` (source) · vftable `0x142f48100` · source `src/ms2/client/ms2/partymanager.h:18` · status partial
@@ -99,7 +134,7 @@ Vftable symbol(s): `??_7CPendingBuyBase@@6B@`
 
 ## CPersonalInfoAgreement
 
-**class** · size 0xc (pin) · vftable unknown · source `src/ms2/client/ms2/gameoptionstruct.cpp:3362` · status full
+**class** · size 0xc (pin) · vftable unknown · source `src/ms2/client/ms2/gameoptionstruct.cpp:3363` · status full
 
 flags: unit-local-view
 
@@ -452,7 +487,7 @@ COL `0x1432af000` · cdOffset 0
 
 Vftable symbol(s): `??_7CPortal@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:7191`, `src/ms2/client/ms2/worldservice_4.cpp:207`
+*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:7183`, `src/ms2/client/ms2/worldservice_4.cpp:207`
 
 ## CPostEffect
 
@@ -909,7 +944,7 @@ COL `0x1432b1810` · cdOffset 0
 
 Vftable symbol(s): `??_7CQuest@@6BCPtred@@@`, `??_7CQuest@@6BCQuestCommon@@@`
 
-*Other unit-local views:* `src/ms2/client/ms2/uiminimapentity.cpp:217`
+*Other unit-local views:* `src/ms2/client/ms2/uiminimapentity.cpp:218`
 
 ## CQuestAcceptCinematicComponent
 
@@ -1054,7 +1089,7 @@ RTTI `CQuestManager` · TD `0x143a94540` · 3 RTTI vftables, 61 slots · flags: 
 | +0x1c0 | `ATL::CAtlMap<int,`<br>`int>` | `m_dailyCounts` | +1c0 |
 | +0x208 | `ATL::CAtlMap<int,`<br>`int>` | `m_weeklyCounts` | +208 |
 | +0x250 | `std::map<unsigned,`<br>`std::set<unsigned`<br>`__int64>>` | `m_targets250` | key unsigned: the exe<br>tree calls<br>less<unsigned> |
-| +0x260 | `std::map<int,`<br>`Unk_PayloadPtr<`<br>`CQuest>>` | `m_quests260` |  |
+| +0x260 | `std::map<int, MS2Ptr<`<br>`CQuest>>` | `m_quests260` |  |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -1546,7 +1581,7 @@ Vftable symbol(s): `??_7CReconnectionManagerCli@@6B@`
 
 ## CRegionSkillObject
 
-**class** · size 0x158 (pin) · bases `CPtred` (source) · vftable `0x142f593e0` · source `src/ms2/client/ms2/scenestategame.cpp:7708` · status partial
+**class** · size 0x158 (pin) · bases `CPtred` (source) · vftable `0x142f593e0` · source `src/ms2/client/ms2/scenestategame.cpp:7700` · status partial
 
 RTTI `CRegionSkillObject` · TD `0x143a948a0` · 1 RTTI vftables, 1 slots · flags: unit-local-view, offsets-incomplete, rtti-vftables
 
@@ -1821,7 +1856,7 @@ RTTI `CRibbonEffect` · TD `0x143a949d0` · 1 RTTI vftables, 13 slots · 13 reco
 | +0x68 | `float` | `m_fFadeEnd` | = 1 alpha ramp: end |
 | +0x6c | `float` | `m_fAlphaFrom` | = 1 |
 | +0x70 | `float` | `m_fAlphaTo` | = 1 |
-| +0x78 | `ATL::CAtlArray<`<br>`Vector3>*` | `m_pPoints` | the target's point list |
+| +0x78 | `ATL::CAtlArray<Vector3>`<br>`*` | `m_pPoints` | the target's point list |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -3545,7 +3580,7 @@ COL `0x1432b4090` · cdOffset 0
 
 Vftable symbol(s): `??_7CSkillRecord@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/avatarpc.cpp:256`, `src/ms2/client/ms2/mypc.cpp:567`, `src/ms2/client/ms2/pcbase.cpp:506`, `src/ms2/client/ms2/petmanager.cpp:79`, `src/ms2/client/ms2/statefall.cpp:78`, `src/ms2/client/ms2/stateholddata.cpp:87`, `src/ms2/client/ms2/stateusefurnituredata.cpp:58`, `src/ms2/client/ms2/statewaitingselect.cpp:43`, `src/ms2/client/ms2/uimessagebox.cpp:312`
+*Other unit-local views:* `src/ms2/client/ms2/avatarpc.cpp:249`, `src/ms2/client/ms2/mypc.cpp:554`, `src/ms2/client/ms2/pcbase.cpp:505`, `src/ms2/client/ms2/petmanager.cpp:79`, `src/ms2/client/ms2/statefall.cpp:77`, `src/ms2/client/ms2/stateholddata.cpp:87`, `src/ms2/client/ms2/stateusefurnituredata.cpp:58`, `src/ms2/client/ms2/statewaitingselect.cpp:43`, `src/ms2/client/ms2/uimessagebox.cpp:312`
 
 ## CSkillSystem
 
@@ -3875,7 +3910,7 @@ COL `0x143274fd8` · cdOffset 0
 | 0 | `0x140dd74d0` | `CSmartPushAutoBreedingBuff::`<br>`~CSmartPushAutoBreedingBuff` | - |
 | 1 | `0x140dd5240` | `CSmartPushAutoBreedingBuff::GetTypeName` | yes |
 | 2 | `0x140dd7930` | `CSmartPush::vfunc_2` | yes |
-| 3 | `0x140dd4c00` | `CSmartPushAutoFunctionCubeObjectBuffItem:`<br>`:vfunc_3` | yes |
+| 3 | `0x140dd4c00` | `CSmartPushAutoFunctionCubeObjectBuffItem::`<br>`vfunc_3` | yes |
 | 4 | `0x140dd2da0` | `CSmartPushAutoInteraction::vfunc_4` | yes |
 | 5 | `0x140dcf590` | `CSmartPush::vfunc_5` | yes |
 | 6 | `0x140dd40a0` | `CSmartPushAutoFunctionCubeObject::vfunc_6` | yes |
@@ -3886,7 +3921,7 @@ COL `0x143274fd8` · cdOffset 0
 | 11 | `0x140dcf7e0` | `CSmartPush::vfunc_11` | yes |
 | 12 | `0x140dcf7f0` | `CSmartPush::vfunc_12` | yes |
 | 13 | `0x140dd4130` | `CSmartPushAutoFunctionCubeObject::vfunc_13` | yes |
-| 14 | `0x140dd4fc0` | `CSmartPushAutoFunctionCubeObjectBuffItem:`<br>`:vfunc_14` | yes |
+| 14 | `0x140dd4fc0` | `CSmartPushAutoFunctionCubeObjectBuffItem::`<br>`vfunc_14` | yes |
 
 Vftable symbol(s): `??_7CSmartPushAutoBreedingBuff@@6B@`
 
@@ -3964,7 +3999,7 @@ COL `0x143275080` · cdOffset 0
 | 0 | `0x140dd7550` | `CSmartPushAutoFarmingBuff::`<br>`~CSmartPushAutoFarmingBuff` | - |
 | 1 | `0x140dd52f0` | `CSmartPushAutoFarmingBuff::GetTypeName` | yes |
 | 2 | `0x140dd7930` | `CSmartPush::vfunc_2` | yes |
-| 3 | `0x140dd4c00` | `CSmartPushAutoFunctionCubeObjectBuffItem:`<br>`:vfunc_3` | yes |
+| 3 | `0x140dd4c00` | `CSmartPushAutoFunctionCubeObjectBuffItem::`<br>`vfunc_3` | yes |
 | 4 | `0x140dd2da0` | `CSmartPushAutoInteraction::vfunc_4` | yes |
 | 5 | `0x140dcf590` | `CSmartPush::vfunc_5` | yes |
 | 6 | `0x140dd40a0` | `CSmartPushAutoFunctionCubeObject::vfunc_6` | yes |
@@ -3975,7 +4010,7 @@ COL `0x143275080` · cdOffset 0
 | 11 | `0x140dcf7e0` | `CSmartPush::vfunc_11` | yes |
 | 12 | `0x140dcf7f0` | `CSmartPush::vfunc_12` | yes |
 | 13 | `0x140dd4130` | `CSmartPushAutoFunctionCubeObject::vfunc_13` | yes |
-| 14 | `0x140dd4fc0` | `CSmartPushAutoFunctionCubeObjectBuffItem:`<br>`:vfunc_14` | yes |
+| 14 | `0x140dd4fc0` | `CSmartPushAutoFunctionCubeObjectBuffItem::`<br>`vfunc_14` | yes |
 
 Vftable symbol(s): `??_7CSmartPushAutoFarmingBuff@@6B@`
 
@@ -4107,10 +4142,10 @@ COL `0x143274de8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140dd7610` | `CSmartPushAutoFunctionCubeObjectBuffItem:`<br>`:~CSmartPushAutoFunctionCubeObjectBuffItem` | - |
+| 0 | `0x140dd7610` | `CSmartPushAutoFunctionCubeObjectBuffItem::`<br>`~CSmartPushAutoFunctionCubeObjectBuffItem` | - |
 | 1 | `0x1401f8450` | `ClassObject::GetTypeName` | yes |
 | 2 | `0x140dd7930` | `CSmartPush::vfunc_2` | yes |
-| 3 | `0x140dd4c00` | `CSmartPushAutoFunctionCubeObjectBuffItem:`<br>`:vfunc_3` | yes |
+| 3 | `0x140dd4c00` | `CSmartPushAutoFunctionCubeObjectBuffItem::`<br>`vfunc_3` | yes |
 | 4 | `0x140dd2da0` | `CSmartPushAutoInteraction::vfunc_4` | yes |
 | 5 | `0x140dcf590` | `CSmartPush::vfunc_5` | yes |
 | 6 | `0x140dd40a0` | `CSmartPushAutoFunctionCubeObject::vfunc_6` | yes |
@@ -4121,7 +4156,7 @@ COL `0x143274de8` · cdOffset 0
 | 11 | `0x140dcf7e0` | `CSmartPush::vfunc_11` | yes |
 | 12 | `0x140dcf7f0` | `CSmartPush::vfunc_12` | yes |
 | 13 | `0x140dd4130` | `CSmartPushAutoFunctionCubeObject::vfunc_13` | yes |
-| 14 | `0x140dd4fc0` | `CSmartPushAutoFunctionCubeObjectBuffItem:`<br>`:vfunc_14` | yes |
+| 14 | `0x140dd4fc0` | `CSmartPushAutoFunctionCubeObjectBuffItem::`<br>`vfunc_14` | yes |
 
 Vftable symbol(s): `??_7CSmartPushAutoFunctionCubeObjectBuffItem@@6B@`
 
@@ -5359,7 +5394,7 @@ Vftable symbol(s): `??_7CSoundService@@6B?$TSingleton@VCSoundService@@@@@`, `??_
 
 ## CSplashDamageRecord
 
-**class** · size 0xd8 (pin) · bases `CDamageRecord` (source) · vftable `0x142f61730` · source `src/ms2/client/ms2/pcbase.cpp:424` · status partial
+**class** · size 0xd8 (pin) · bases `CDamageRecord` (source) · vftable `0x142f61730` · source `src/ms2/client/ms2/pcbase.cpp:423` · status partial
 
 RTTI `CSplashDamageRecord` · TD `0x143a95340` · 1 RTTI vftables, 2 slots · flags: unit-local-view, no-fields, rtti-vftables
 
@@ -5385,7 +5420,7 @@ COL `0x1432b4218` · cdOffset 0
 
 Vftable symbol(s): `??_7CSplashDamageRecord@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:631`, `src/ms2/client/ms2/skillrecord.h:234`
+*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:627`, `src/ms2/client/ms2/skillrecord.h:234`
 
 ## CStateManager
 
@@ -5424,7 +5459,7 @@ COL `0x1432b72a0` · cdOffset 0
 
 Vftable symbol(s): `??_7CStateManager@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/cubecraft_1.cpp:246`, `src/ms2/client/ms2/cubespawnobject.cpp:81`
+*Other unit-local views:* `src/ms2/client/ms2/cubecraft_1.cpp:228`, `src/ms2/client/ms2/cubespawnobject.cpp:81`
 
 ## CStateService
 
@@ -5971,41 +6006,6 @@ COL `0x14325d490` · cdOffset 0
 | 1 | `0x140ad5eb0` | `CTailEffectObjectFromAdditional::vfunc_1` | - |
 
 Vftable symbol(s): `??_7CTailEffectObjectFromAdditional@@6B@`
-
-## CTakeBoatCinematicComponent
-
-**class** · size 0x38 (scan) · bases `CCinematicComponent` (source) · vftable `0x142ea6de0` · source `src/ms2/client/ms2/cinematiccomponent.h:221` · status partial
-
-RTTI `CTakeBoatCinematicComponent` · TD `0x143a82268` · 1 RTTI vftables, 6 slots · flags: no-fields, rtti-vftables
-
-**RTTI bases** (mdisp/pdisp/vdisp from the class descriptor):
-
-| # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
-|---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CCinematicComponent` | 0 | -1 | 0 | 1 | 64 | yes |
-| 2 | `CPtred` | 0 | -1 | 0 | 0 | 64 | - |
-
-| Slot | Vtable | Function | Address | Signature |
-|---|---|---|---|---|
-| 0 | own | `~CTakeBoatCinematicComponent` | `0x141081290` | `virtual`<br>`~CTakeBoatCinematicComponent(`<br>`)` |
-| 2 | own | `vfunc_2` | `0x1410812c0` | `virtual int vfunc_2(`<br>`int nMsg)` |
-| 3 | own | `vfunc_3` | `0x141082ea0` | `virtual int vfunc_3(`<br>`)` |
-| 5 | own | `vfunc_5` | `0x1410813a0` | `virtual void vfunc_5(`<br>`ASObj& obj)` |
-
-### Vftable `0x142ea6de0` · subobject +0x0 · 6 slots
-
-COL `0x143287258` · cdOffset 0
-
-| # | Target | Current name | In source |
-|---:|---|---|---|
-| 0 | `0x141082b80` | `CTakeBoatCinematicComponent::`<br>`~CTakeBoatCinematicComponent` | yes |
-| 1 | `0x141083070` | `CCinematicComponent::vfunc_1` | yes |
-| 2 | `0x1410812c0` | `CTakeBoatCinematicComponent::vfunc_2` | yes |
-| 3 | `0x141082ea0` | `CTakeBoatCinematicComponent::vfunc_3` | yes |
-| 4 | `0x1410830c0` | `CCinematicComponent::vfunc_4` | yes |
-| 5 | `0x1410813a0` | `CTakeBoatCinematicComponent::vfunc_5` | yes |
-
-Vftable symbol(s): `??_7CTakeBoatCinematicComponent@@6B@`
 
 ---
 [Class Atlas](Class-Atlas) · [Class Atlas - client-ms2](Class-Atlas---client-ms2)

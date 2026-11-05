@@ -26,4 +26,4 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `ItemID` | `unsigned` | `nItemId` |  |  | `LoadBreakItems`<br>0x14052e010 | 2937 |
+| `ItemID` | `unsigned` | `nItemId` |  |  | `LoadBreakItems`<br>0x14052e010 | 2936 |

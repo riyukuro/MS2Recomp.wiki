@@ -32,14 +32,14 @@ RTTI `UIWeddingHallReservationDialog` · TD `0x143a807d8` · 2 RTTI vftables, 85
 | +0x1b8 | `int` | `m_nHall` | the hall id |
 | +0x1c0 | `__int64` | `m_nTime` | the reserved time |
 | +0x1c8 | `bool` | `m_bNight` |  |
-| +0x1cc | `int` | `m_nMode` | 0 reserve, 1 change, 2<br>cancel |
+| +0x1cc | `int` | `m_nMode` | 0 reserve, 1 change, 2 cancel |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 0 | own | `~UIWeddingHallReservationDialog` | `0x140fdb460` | `virtual`<br>`~UIWeddingHallReservationDialog(`<br>`)` |
 | 1 | own | `GetTypeName` | `0x140fdb4f0` | `virtual CString`<br>`GetTypeName()` |
 | 22 | own | `OnLoadComplete` | `0x140fdb620` | `virtual void`<br>`OnLoadComplete(`<br>`)` |
-| 28 | own | `vfunc_28` | - | `virtual int`<br>`vfunc_28(const`<br>`char* szMethod,`<br>`const Scaleform:`<br>`:GFx::Value*`<br>`pArgs, unsigned`<br>`int nArgs)` |
+| 28 | own | `vfunc_28` | - | `virtual int`<br>`vfunc_28(const`<br>`char* szMethod,`<br>`const Scaleform::`<br>`GFx::Value*`<br>`pArgs, unsigned`<br>`int nArgs)` |
 | 43 | own | `vfunc_43` | `0x140fdb860` | `virtual void`<br>`vfunc_43()` |
 | 65 | own | `vfunc_65` | `0x140fdb540` | `virtual int`<br>`vfunc_65()` |
 | 67 | own | `vfunc_67` | `0x140fdb5f0` | `virtual void`<br>`vfunc_67()` |
@@ -52,7 +52,7 @@ COL `0x1432843b8` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x140fe0530` | `UIWeddingHallReservationDialog::`<br>`~UIWeddingHallReservationDialog` | yes |
-| 1 | `0x140fdb4f0` | `UIWeddingHallReservationDialog::`<br>`GetTypeName` | yes |
+| 1 | `0x140fdb4f0` | `UIWeddingHallReservationDialog::GetTypeName` | yes |
 | 2 | `0x1422db6c0` | `UISwfEntity::vfunc_2` | - |
 | 3 | `0x1422db6d0` | `UISwfEntity::vfunc_3` | - |
 | 4 | `0x1419237c0` | `UIDialog::vfunc_4` | yes |
@@ -336,7 +336,7 @@ COL `0x143284610` · cdOffset 0
 
 ## UIWeddingHallReservationPageSchedule
 
-**class** · size 0x50 (pin) · bases `UIWeddingHallReservationPage` (source) · vftable `0x142e963f0` · source `src/ms2/client/ms2/uiweddinghallreservationpageschedule.cpp:98` · status partial
+**class** · size 0x50 (pin) · bases `UIWeddingHallReservationPage` (source) · vftable `0x142e963f0` · source `src/ms2/client/ms2/uiweddinghallreservationpageschedule.cpp:74` · status partial
 
 TD `0x143a80908` · 1 RTTI vftables, 13 slots · flags: unit-local-view, rtti-vftables
 
@@ -639,7 +639,7 @@ TD `0x143a80af0` · 1 RTTI vftables, 8 slots · flags: no-fields, rtti-vftables
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 1 | own | `vfunc_1` | - | `virtual bool vfunc_1()` |
-| 3 | own | `vfunc_3` | - | `virtual bool vfunc_3(const char*`<br>`szMethod, const Scaleform::GFx::`<br>`Value* pArgs, unsigned int nArgs)` |
+| 3 | own | `vfunc_3` | - | `virtual bool vfunc_3(const char*`<br>`szMethod, const Scaleform::GFx::Value*`<br>`pArgs, unsigned int nArgs)` |
 | 6 | own | `vfunc_6` | - | `virtual CString vfunc_6()` |
 | 7 | own | `vfunc_7` | - | `virtual CStringW vfunc_7()` |
 
@@ -737,8 +737,8 @@ TD `0x143a80b20` · 1 RTTI vftables, 8 slots · flags: no-fields, rtti-vftables
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
 | 1 | own | `vfunc_1` | - | `virtual bool vfunc_1()` |
-| 3 | own | `vfunc_3` | - | `virtual bool vfunc_3(const char*`<br>`szMethod, const Scaleform::GFx::`<br>`Value* pArgs, unsigned int nArgs)` |
-| 5 | own | `vfunc_5` | - | `virtual void vfunc_5(Scaleform::GFx:`<br>`:Value* pRetVal, ASData* pArgs)` |
+| 3 | own | `vfunc_3` | - | `virtual bool vfunc_3(const char*`<br>`szMethod, const Scaleform::GFx::Value*`<br>`pArgs, unsigned int nArgs)` |
+| 5 | own | `vfunc_5` | - | `virtual void vfunc_5(Scaleform::GFx::`<br>`Value* pRetVal, ASData* pArgs)` |
 | 6 | own | `vfunc_6` | - | `virtual CString vfunc_6()` |
 | 7 | own | `vfunc_7` | - | `virtual CStringW vfunc_7()` |
 
@@ -779,7 +779,7 @@ RTTI `UIWhisperNotifyDialog` · TD `0x143a7ba40` · 3 RTTI vftables, 93 slots ·
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0x180 | `ATL::CAtlMap<unsigned`<br>`__int64, int>` | `m_whisperTimes` | sender id -> time |
-| +0x1c8 | `ATL::CAtlMap<int,`<br>`int>` | `m_systemTimes` | system sender id -> time |
+| +0x1c8 | `ATL::CAtlMap<int, int>` | `m_systemTimes` | system sender id -> time |
 | +0x210 | `unsigned` | `m_nCooldown` | (client constant) |
 
 | Slot | Vtable | Function | Address | Signature |
@@ -900,7 +900,7 @@ COL `0x1432cad18` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x141b52f84` | `UIWhisperNotifyDialog::`<br>`~UIWhisperNotifyDialog` | yes |
+| 0 | `0x141b52f84` | `UIWhisperNotifyDialog::~UIWhisperNotifyDialog` | yes |
 | 1 | `0x141b51b80` | `UIWhisperNotifyDialog::vfunc_ugc_1` | yes |
 | 2 | `0x141b51cd0` | `UIWhisperNotifyDialog::vfunc_ugc_2` | yes |
 | 3 | `0x1413391e0` | `UIUGCEventListener::vfunc_ugc_3` | - |
@@ -909,7 +909,7 @@ COL `0x1432cad18` · cdOffset 0
 | 6 | `0x140bc0af0` | `UIUGCEventListener::vfunc_ugc_6` | - |
 | 7 | `0x140bc0b00` | `UIUGCEventListener::vfunc_ugc_7` | - |
 
-*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:11502`, `src/ms2/client/ms2/uiservice.cpp:2094`
+*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:11487`, `src/ms2/client/ms2/uiservice.cpp:2094`
 
 ## UIWorldChampionRewardDialog
 
@@ -938,9 +938,9 @@ TD `0x143a80d88` · 2 RTTI vftables, 85 slots · flags: offsets-incomplete, rtti
 | - | `std::vector<MS2Ptr<`<br>`ASMovieClip>>` | `m_stepSlotVecotr` |  |
 | - | `std::vector<MS2Ptr<ASButton>`<br>`>` | `m_stepSlotButtonVecotr` |  |
 | - | `MS2Ptr<ASButton> m_prev,`<br>`m_next,` | `m_move` |  |
-| +0x228 | `MS2Ptr<Unk_WcTitle>` | `m_title` |  |
+| +0x228 | `MS2Ptr<ASLabel>` | `m_title` |  |
 | - | `MS2Ptr<ASMovieClip>` | `m_area` |  |
-| +0x248 | `std::vector<MS2Ptr<`<br>`ASItemSlot>>` | `m_items` |  |
+| +0x248 | `std::vector<MS2Ptr<ASItemSlot>`<br>`>` | `m_items` |  |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -977,7 +977,7 @@ COL `0x143284bb8` · cdOffset 0
 | 19 | `0x1422dc580` | `UISwfEntity::vfunc_19` | - |
 | 20 | `0x14131eae0` | `UIObject::OnLoadInit` | yes |
 | 21 | `0x1422dc620` | `UISwfEntity::vfunc_21` | - |
-| 22 | `0x140fea140` | `UIWorldChampionRewardDialog::`<br>`OnLoadComplete` | yes |
+| 22 | `0x140fea140` | `UIWorldChampionRewardDialog::OnLoadComplete` | yes |
 | 23 | `0x1422dc680` | `UISwfEntity::vfunc_23` | - |
 | 24 | `0x1422dc6a0` | `UISwfEntity::vfunc_24` | - |
 | 25 | `0x1422dc6c0` | `UISwfEntity::vfunc_25` | - |
@@ -1098,7 +1098,7 @@ RTTI `UIWorldMapDialog` · TD `0x143a68208` · 2 RTTI vftables, 85 slots · flag
 | 1 | own | `GetTypeName` | `0x141b54350` | `virtual CString`<br>`GetTypeName()` |
 | 13 | own | `vfunc_13` | `0x141b54650` | `virtual int`<br>`vfunc_13()` |
 | 22 | own | `OnLoadComplete` | `0x141b54920` | `virtual void`<br>`OnLoadComplete(`<br>`)` |
-| 28 | own | `vfunc_28` | `0x141b55300` | `virtual int`<br>`vfunc_28(const`<br>`char* szMethod,`<br>`const Scaleform:`<br>`:GFx::Value*`<br>`pArgs, unsigned`<br>`int nArgs)` |
+| 28 | own | `vfunc_28` | `0x141b55300` | `virtual int`<br>`vfunc_28(const`<br>`char* szMethod,`<br>`const Scaleform::`<br>`GFx::Value*`<br>`pArgs, unsigned`<br>`int nArgs)` |
 | 53 | own | `vfunc_53` | `0x141b55120` | `virtual int`<br>`vfunc_53(void*`<br>`pCfg)` |
 | 54 | own | `vfunc_54` | `0x141b551c0` | `virtual int`<br>`vfunc_54(void*`<br>`pCfg)` |
 | 65 | own | `vfunc_65` | `0x141b543a0` | `virtual int`<br>`vfunc_65()` |
@@ -1207,7 +1207,7 @@ COL `0x1432cade0` · cdOffset 0
 |---:|---|---|---|
 | 0 | `0x141b56a20` | `UIWorldMapDialog::OnMessage` | yes |
 
-*Other unit-local views:* `src/ms2/client/ms2/actionkeyobject.cpp:487`, `src/ms2/client/ms2/questmanager_2.cpp:287`, `src/ms2/client/ms2/uiservice.cpp:2084`
+*Other unit-local views:* `src/ms2/client/ms2/actionkeyobject.cpp:476`, `src/ms2/client/ms2/questmanager_2.cpp:300`, `src/ms2/client/ms2/uiservice.cpp:2084`
 
 ## UIWriteMusicDialog
 
@@ -1236,7 +1236,7 @@ RTTI `UIWriteMusicDialog` · TD `0x143a75668` · 2 RTTI vftables, 85 slots · fl
 | +0x188 | `MS2Ptr<CItem>` | `m_spItem` | the score item |
 | +0x198 | `MS2Ptr<ASTextField>` | `m_spTimer` | "m_playingMusic.m_timer" |
 | +0x1a8 | `MS2Ptr<ASTextField>` | `m_spTotalTimer` | "m_playingMusic.m_totalTimer" |
-| +0x1b8 | `MS2Ptr<Unk_WmSlider>` | `m_spPlayBar` | "m_playBar" |
+| +0x1b8 | `MS2Ptr<ASSlider>` | `m_spPlayBar` | "m_playBar" |
 | +0x1c8 | `MS2Ptr<ASButtonBar>` | `m_spTabs` | "m_tabMusic" |
 | +0x1d8 | `MS2Ptr<ASMovieClip>` | `m_spPlayLine` | "m_playLine" |
 | +0x1e8 | `int` | `m_nMode` | 0 none, 1 write, 2 view |
@@ -1255,7 +1255,7 @@ RTTI `UIWriteMusicDialog` · TD `0x143a75668` · 2 RTTI vftables, 85 slots · fl
 | 1 | own | `GetTypeName` | `0x140fedd90` | `virtual CString`<br>`GetTypeName()` |
 | 22 | own | `OnLoadComplete` | `0x140fedde0` | `virtual void`<br>`OnLoadComplete(`<br>`)` |
 | 26 | own | `vfunc_26` | `0x140fee700` | `virtual void`<br>`vfunc_26()` |
-| 28 | own | `vfunc_28` | `0x140fee900` | `virtual int`<br>`vfunc_28(const`<br>`char* szMethod,`<br>`const Scaleform:`<br>`:GFx::Value*`<br>`pArgs, unsigned`<br>`int nArgs)` |
+| 28 | own | `vfunc_28` | `0x140fee900` | `virtual int`<br>`vfunc_28(const`<br>`char* szMethod,`<br>`const Scaleform::`<br>`GFx::Value*`<br>`pArgs, unsigned`<br>`int nArgs)` |
 | 67 | own | `vfunc_67` | `0x140fee720` | `virtual void`<br>`vfunc_67()` |
 | 71 | own | `vfunc_71` | `0x140fef5d0` | `virtual int`<br>`vfunc_71()` |
 | 72 | own | `vfunc_72` | `0x140fef6c0` | `virtual void`<br>`vfunc_72()` |
@@ -1380,7 +1380,7 @@ flags: placeholder-name, unit-local-view, offsets-incomplete
 |---|---|---|---|
 | - | `void*` | `m_p` |  |
 
-*Other unit-local views:* `src/ms2/client/ms2/aidebugdialog.cpp:27`, `src/ms2/client/ms2/emotiondata.cpp:26`, `src/ms2/client/ms2/inventory.cpp:270`, `src/ms2/client/ms2/jobsystemcli.cpp:22`, `src/ms2/client/ms2/logdialog.cpp:212`, `src/ms2/client/ms2/magicdata.cpp:144`, `src/ms2/client/ms2/meratmarketman.cpp:157`, `src/ms2/client/ms2/mesomarketproductcli.cpp:23`, `src/ms2/client/ms2/messageboxqueue.cpp:21`, `src/ms2/client/ms2/midimessage.cpp:49`, `src/ms2/client/ms2/mypc.cpp:2431`, `src/ms2/client/ms2/npcdatacli.cpp:48`
+*Other unit-local views:* `src/ms2/client/ms2/aidebugdialog.cpp:27`, `src/ms2/client/ms2/emotiondata.cpp:26`, `src/ms2/client/ms2/inventory.cpp:269`, `src/ms2/client/ms2/jobsystemcli.cpp:22`, `src/ms2/client/ms2/logdialog.cpp:212`, `src/ms2/client/ms2/magicdata.cpp:144`, `src/ms2/client/ms2/meratmarketman.cpp:146`, `src/ms2/client/ms2/mesomarketproductcli.cpp:23`, `src/ms2/client/ms2/messageboxqueue.cpp:21`, `src/ms2/client/ms2/midimessage.cpp:49`, `src/ms2/client/ms2/mypc.cpp:2407`, `src/ms2/client/ms2/npcdatacli.cpp:53`
 
 ## Unk_1401cd100
 
@@ -1392,7 +1392,7 @@ flags: placeholder-name, size-unknown, offsets-incomplete
 |---|---|---|---|
 | - | `void*` | `m_p` |  |
 
-*Other unit-local views:* `src/ms2/client/ms2/addresstable.cpp:65`, `src/ms2/client/ms2/decoeditservice_statics.h:7`, `src/ms2/client/ms2/equipmodel.cpp:1473`, `src/ms2/client/ms2/gameoption.cpp:103`, `src/ms2/client/ms2/gameoptionstruct.cpp:84`, `src/ms2/client/ms2/rpgcameramode.cpp:30`, `src/ms2/client/ms2/scenestatemulti.cpp:66`, `src/ms2/client/ms2/soundservice.cpp:178`, `src/ms2/client/ms2/uicameraeditdialog.cpp:104`, `src/ms2/client/ms2/uifittingdolldialog.cpp:43`, `src/ms2/client/ms2/worldservice_1.cpp:286`, `src/ms2/unnamed/unit_140107420_globalheaderstatics.cpp:47`
+*Other unit-local views:* `src/ms2/client/ms2/addresstable.cpp:65`, `src/ms2/client/ms2/gameoptionstruct.cpp:85`, `src/ms2/client/ms2/rpgcameramode.cpp:33`, `src/ms2/client/ms2/scenestatemulti.cpp:66`, `src/ms2/client/ms2/soundservice.cpp:174`, `src/ms2/client/ms2/uicameraeditdialog.cpp:104`, `src/ms2/client/ms2/uifittingdolldialog.cpp:44`, `src/ms2/client/ms2/worldservice_1.cpp:290`, `src/ms2/unnamed/unit_140107420_globalheaderstatics.cpp:47`
 
 ---
 [Class Atlas](Class-Atlas) · [Class Atlas - client-ms2](Class-Atlas---client-ms2)

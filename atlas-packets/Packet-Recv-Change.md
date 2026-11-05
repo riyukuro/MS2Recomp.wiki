@@ -6,7 +6,7 @@
 - KMS2 value: 0xc8
 - GMS2 value: 0xca
 - Opcode status: by-model
-- Handler: `PetRemakeOptionBoard::vfunc_7` (src/ms2/client/ms2/tabcontentspetremakeoption.cpp:501; VA 0x140b92740)
+- Handler: `PetRemakeOptionBoard::vfunc_7` (src/ms2/client/ms2/tabcontentspetremakeoption.cpp:481; VA 0x140b92740)
 - Layout status: partial
 - Ordered fields: —
 - Opaque/helper calls: FUN_14028dfa0, FUN_140527300, FUN_140617ef0, FUN_140710590, FUN_1407cbb20, FUN_140b96960, FUN_1422bb870, FUN_1422cdfb0
@@ -32,7 +32,7 @@
 - KMS2 value: 0xfe
 - GMS2 value: 0x100
 - Opcode status: by-model
-- Handler: `CSceneStateGame::OnChangeBackground` (src/ms2/client/ms2/scenestategame.cpp:6681; VA 0x14173b380)
+- Handler: `CSceneStateGame::OnChangeBackground` (src/ms2/client/ms2/scenestategame.cpp:6673; VA 0x14173b380)
 - Layout status: full
 - Ordered fields: ReadString 
 - Opaque/helper calls: —

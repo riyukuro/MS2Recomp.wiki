@@ -352,7 +352,7 @@ COL `0x1432d0af0` · cdOffset 0
 
 Vftable symbol(s): `??_7ASButtonGroup@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/uiweddinghallreservationpageschedule.cpp:61`
+*Other unit-local views:* `src/ms2/client/ms2/uiweddinghallreservationpageschedule.cpp:65`
 
 ## ASCheckBox
 
@@ -629,7 +629,7 @@ COL `0x1432d0848` · cdOffset 0
 
 Vftable symbol(s): `??_7ASDialog@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/uiadpushlimiteddialog.cpp:57`, `src/ms2/client/ms2/uibeautyshopdialog.cpp:2287`, `src/ms2/client/ms2/uibingoeventdialog.cpp:142`, `src/ms2/client/ms2/uibossrewardpreviewdialog.cpp:32`, `src/ms2/client/ms2/uibuddyeventlistener.cpp:89`, `src/ms2/client/ms2/uicameraeditdialog.cpp:568`, `src/ms2/client/ms2/uicharacterlistdialog.cpp:232`, `src/ms2/client/ms2/uichatemoticondialog.cpp:105`, `src/ms2/client/ms2/uicommon.cpp:1455`, `src/ms2/client/ms2/uicoupleactiondialog.cpp:152`, `src/ms2/client/ms2/uidecoeditdialog.cpp:32`, `src/ms2/client/ms2/uidialog.cpp:79`
+*Other unit-local views:* `src/ms2/client/ms2/uiadpushlimiteddialog.cpp:57`, `src/ms2/client/ms2/uibeautyshopdialog.cpp:2287`, `src/ms2/client/ms2/uibingoeventdialog.cpp:141`, `src/ms2/client/ms2/uibossrewardpreviewdialog.cpp:32`, `src/ms2/client/ms2/uibuddyeventlistener.cpp:90`, `src/ms2/client/ms2/uicameraeditdialog.cpp:569`, `src/ms2/client/ms2/uicharacterlistdialog.cpp:233`, `src/ms2/client/ms2/uichatemoticondialog.cpp:105`, `src/ms2/client/ms2/uicommon.cpp:1447`, `src/ms2/client/ms2/uicoupleactiondialog.cpp:152`, `src/ms2/client/ms2/uidecoeditdialog.cpp:32`, `src/ms2/client/ms2/uidialog.cpp:79`
 
 ## ASDisplayObject
 
@@ -763,7 +763,7 @@ COL `0x1432cf9f8` · cdOffset 0
 
 Vftable symbol(s): `??_7ASDropdownMenu@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/uimessenger.cpp:449`, `src/ms2/placeholder/asdropdownmenu.h:12`
+*Other unit-local views:* `src/ms2/client/ms2/uimessenger.cpp:450`, `src/ms2/placeholder/asdropdownmenu.h:12`
 
 ## ASEvent
 
@@ -898,7 +898,7 @@ COL `0x1432cec50` · cdOffset 0
 
 Vftable symbol(s): `??_7ASFunction@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/asitemslot.cpp:268`, `src/ms2/client/ms2/uiitemcoloringdialog.cpp:100`, `src/ms2/client/ms2/uiitemexchangescrolldialog.cpp:49`, `src/ms2/client/ms2/uimeratmarketdialog.cpp:277`, `src/ms2/client/ms2/uiminimapentity.cpp:237`, `src/ms2/client/ms2/uiquesteventlistener.cpp:96`, `src/ms2/client/ms2/uiservice.cpp:3142`, `src/ms2/client/ms2/uishopdialog.cpp:470`, `src/ms2/client/ms2/uiugcitemeditdialog.cpp:129`, `src/ms2/client/ms2/uiworldmapdialog.cpp:138`, `src/ms2/client/ms2/uiwritemusicdialog.cpp:265`
+*Other unit-local views:* `src/ms2/client/ms2/asitemslot.cpp:268`, `src/ms2/client/ms2/uiitemcoloringdialog.cpp:100`, `src/ms2/client/ms2/uiitemexchangescrolldialog.cpp:49`, `src/ms2/client/ms2/uimeratmarketdialog.cpp:277`, `src/ms2/client/ms2/uiminimapentity.cpp:238`, `src/ms2/client/ms2/uiquesteventlistener.cpp:96`, `src/ms2/client/ms2/uiservice.cpp:3142`, `src/ms2/client/ms2/uishopdialog.cpp:469`, `src/ms2/client/ms2/uiugcitemeditdialog.cpp:129`, `src/ms2/client/ms2/uiworldmapdialog.cpp:138`, `src/ms2/client/ms2/uiwritemusicdialog.cpp:257`
 
 ## ASFunctionHandlerCtx
 
@@ -1003,7 +1003,7 @@ COL `0x1432cf9a8` · cdOffset 0
 
 Vftable symbol(s): `??_7ASGameEntity@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/uiattendgiftdialog.cpp:191`, `src/ms2/client/ms2/uicameramodehelpdialog.cpp:18`, `src/ms2/client/ms2/uicommunitypopup.cpp:26`, `src/ms2/client/ms2/uidarkstreamscoredialog.cpp:24`, `src/ms2/client/ms2/uihomepassworddialog.cpp:25`, `src/ms2/client/ms2/uipvpguildteamdialog.cpp:97`, `src/ms2/client/ms2/uipvpguildteamresultdialog.cpp:39`, `src/ms2/client/ms2/uipvprankduelresultdialog.cpp:42`, `src/ms2/client/ms2/uipvprankingdialog.cpp:31`, `src/ms2/client/ms2/uipvpresultdialog.cpp:31`, `src/ms2/client/ms2/uipvpteamresultdialog.cpp:40`, `src/ms2/client/ms2/uipvpteamscoredialog.cpp:24`
+*Other unit-local views:* `src/ms2/client/ms2/uiattendgiftdialog.cpp:183`, `src/ms2/client/ms2/uicameramodehelpdialog.cpp:18`, `src/ms2/client/ms2/uicommunitypopup.cpp:26`, `src/ms2/client/ms2/uidarkstreamscoredialog.cpp:24`, `src/ms2/client/ms2/uihomepassworddialog.cpp:25`, `src/ms2/client/ms2/uipvpguildteamdialog.cpp:95`, `src/ms2/client/ms2/uipvpguildteamresultdialog.cpp:39`, `src/ms2/client/ms2/uipvprankduelresultdialog.cpp:42`, `src/ms2/client/ms2/uipvprankingdialog.cpp:31`, `src/ms2/client/ms2/uipvpresultdialog.cpp:31`, `src/ms2/client/ms2/uipvpteamresultdialog.cpp:40`, `src/ms2/client/ms2/uipvpteamscoredialog.cpp:24`
 
 ## ASGaugeControl
 
@@ -1191,7 +1191,7 @@ COL `0x1432cf510` · cdOffset 0
 
 Vftable symbol(s): `??_7ASItemBag@@6B@`
 
-*Other unit-local views:* `src/ms2/unnamed/unit_140f7d060_itemsocketsystempagesocketunlock.cpp:134`
+*Other unit-local views:* `src/ms2/unnamed/unit_140f7d060_itemsocketsystempagesocketunlock.cpp:133`
 
 ## ASItemRendererBase
 
@@ -1424,8 +1424,6 @@ COL `0x1432d0028` · cdOffset 0
 | 0 | `0x1422e2c50` | `ASListEvent::~ASListEvent` | - |
 
 Vftable symbol(s): `??_7ASListEvent@@6B@`
-
-*Other unit-local views:* `src/ms2/client/ms2/uiadditionalcontroldialog.cpp:57`, `src/ms2/client/ms2/uiselectitemboxdialog.cpp:53`
 
 ## ASListItemRenderer
 
@@ -1721,7 +1719,7 @@ RTTI `ASMeratMarketHomeProduct` · TD `0x143a69aa0` · 1 RTTI vftables, 7 slots 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
 | +0x40 | `int` | `m_nIndex` |  |
-| +0x48 | `MS2Ptr<Unk_MeratBanner>` | `m_spBanner` |  |
+| +0x48 | `MS2Ptr<ShopBannerInfo>` | `m_spBanner` |  |
 | +0x58 | `int` | `m_nProductType` | 0 plain, 1 limited, 2<br>home |
 
 | Slot | Vtable | Function | Address | Signature |
@@ -1976,7 +1974,7 @@ COL `0x1432cf5e8` · cdOffset 0
 
 Vftable symbol(s): `??_7ASMultiSelectTileCacheList@@6B@`
 
-*Other unit-local views:* `src/ms2/unnamed/unit_140f7d060_itemsocketsystempagesocketunlock.cpp:137`
+*Other unit-local views:* `src/ms2/unnamed/unit_140f7d060_itemsocketsystempagesocketunlock.cpp:136`
 
 ## ASObj
 
@@ -2274,7 +2272,7 @@ COL `0x143256d30` · cdOffset 0
 
 Vftable symbol(s): `??_7ASSlot@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/uiattendgiftdialog.cpp:142`
+*Other unit-local views:* `src/ms2/client/ms2/uiattendgiftdialog.cpp:134`
 
 ## ASSprite
 
@@ -2572,7 +2570,7 @@ COL `0x1432cfac8` · cdOffset 0
 
 Vftable symbol(s): `??_7ASTextInput@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/uiugccubepalettedialog.cpp:423`
+*Other unit-local views:* `src/ms2/client/ms2/uiugccubepalettedialog.cpp:411`
 
 ## ASTileCacheList
 
@@ -3375,7 +3373,7 @@ RTTI `CBaseCollision` · TD `0x143a6a1d8` · 1 RTTI vftables, 8 slots · 8 recov
 | 4 | own | `vfunc_4` | `0x1409fc040` | `virtual void vfunc_4()` |
 | 5 | own | `vfunc_5` | - | `virtual void vfunc_5() =`<br>`0` |
 | 6 | own | `vfunc_6` | - | `virtual float vfunc_6() =`<br>`0` |
-| 7 | own | `vfunc_7` | `0x1409fc050` | `virtual int vfunc_7(efd:`<br>`:SmartPointer<GameObject>`<br>`spSelf, efd::`<br>`SmartPointer<GameObject>`<br>`spTarget)` |
+| 7 | own | `vfunc_7` | `0x1409fc050` | `virtual int vfunc_7(efd::`<br>`SmartPointer<GameObject>`<br>`spSelf, efd::SmartPointer<`<br>`GameObject> spTarget)` |
 
 ### Vftable `0x142dc1928` · subobject +0x0 · 8 slots
 
@@ -3510,7 +3508,7 @@ COL `0x14325dac8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140ae92f0` | `CBossTargetCameraData::`<br>`~CBossTargetCameraData` | yes |
+| 0 | `0x140ae92f0` | `CBossTargetCameraData::~CBossTargetCameraData` | yes |
 | 1 | `0x140ae9070` | `CBossTargetCameraData::vfunc_1` | yes |
 
 Vftable symbol(s): `??_7CBossTargetCameraData@@6B@`
@@ -3565,7 +3563,7 @@ COL `0x14325d598` · cdOffset 0
 
 Vftable symbol(s): `??_7CBoxCollision@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/skillcollisionmanager.cpp:65`, `src/ms2/client/ms2/worldservice_4.cpp:210`
+*Other unit-local views:* `src/ms2/client/ms2/skillcollisionmanager.cpp:55`, `src/ms2/client/ms2/worldservice_4.cpp:210`
 
 ## CBreakableObject
 
@@ -3831,7 +3829,7 @@ RTTI `CCashMarketMan` · TD `0x143a6cc40` · 1 RTTI vftables, 1 slots · flags: 
 | +0x08 | `int` | `m_nPage` | page of the cash inventory |
 | - | `int` | `m_pad_c` |  |
 | +0x10 | `CLockCriticalSection` | `m_lock` |  |
-| +0x40 | `ATL::CAtlMap<int,`<br>`MS2Ptr<CCashSaleProduct>`<br>`>` | `m_mapSale` | by product id |
+| +0x40 | `ATL::CAtlMap<int, MS2Ptr<`<br>`CCashSaleProduct> >` | `m_mapSale` | by product id |
 | +0x88 | `ATL::CAtlArray<MS2Ptr<`<br>`CCashSaleProduct> >` | `m_aSale` |  |
 | +0xa8 | `ATL::CAtlArray<MS2Ptr<`<br>`CCashInventoryProduct> >` | `m_aInv` |  |
 | +0xc8 | `bool` | `m_bFlag` |  |
@@ -3992,7 +3990,7 @@ Vftable symbol(s): `??_7CCefMS2ClientApp@@6BCefApp@@@`, `??_7CCefMS2ClientApp@@6
 
 ## CCharacterAbilityManager
 
-**class** · size 0x48 (pin) · bases `TSingleton<CCharacterAbilityManager>` (source) · vftable `0x142e74e08` · source `src/ms2/placeholder/ccharacterabilitymanager.h:17` · status partial
+**class** · size 0x48 (pin) · bases `TSingleton<CCharacterAbilityManager>` (source) · vftable `0x142e74e08` · source `src/ms2/placeholder/ccharacterabilitymanager.h:18` · status partial
 
 RTTI `CCharacterAbilityManager` · TD `0x143a7dd58` · 1 RTTI vftables, 1 slots · flags: assumed-names, offsets-incomplete, rtti-vftables
 
@@ -4125,7 +4123,7 @@ COL `0x143280678` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x140f568a0` | `ExchangeRequest::CCItemExchangeScrollPacket:`<br>`:~CCItemExchangeScrollPacket` | - |
+| 0 | `0x140f568a0` | `ExchangeRequest::CCItemExchangeScrollPacket::`<br>`~CCItemExchangeScrollPacket` | - |
 
 Vftable symbol(s): `??_7ExchangeRequest@CCItemExchangeScrollPacket@@6B@`
 
@@ -4183,9 +4181,9 @@ COL `0x143240350` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x14061aed0` | `ApplyOptionBase::CCItemRemakeOptionPacket:`<br>`:~CCItemRemakeOptionPacket` | - |
-| 1 | `0x1406176e0` | `CCItemRemakeOptionPacket::ApplyOptionBase:`<br>`:vfunc_1` | yes |
-| 2 | `0x140617720` | `CCItemRemakeOptionPacket::ApplyOptionBase:`<br>`:vfunc_2` | yes |
+| 0 | `0x14061aed0` | `ApplyOptionBase::CCItemRemakeOptionPacket::`<br>`~CCItemRemakeOptionPacket` | - |
+| 1 | `0x1406176e0` | `CCItemRemakeOptionPacket::ApplyOptionBase::`<br>`vfunc_1` | yes |
+| 2 | `0x140617720` | `CCItemRemakeOptionPacket::ApplyOptionBase::`<br>`vfunc_2` | yes |
 
 Vftable symbol(s): `??_7ApplyOptionBase@CCItemRemakeOptionPacket@@6B@`
 
@@ -4199,7 +4197,7 @@ RTTI `ApplyOptionClient` · TD `0x143a5fe50` · 1 RTTI vftables, 3 slots · flag
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CCItemRemakeOptionPacket:`<br>`:ApplyOptionBase` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `CCItemRemakeOptionPacket::`<br>`ApplyOptionBase` | 0 | -1 | 0 | 0 | 64 | - |
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
@@ -4217,9 +4215,9 @@ COL `0x143240440` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x14061af10` | `ApplyOptionClient::CCItemRemakeOptionPacket:`<br>`:~CCItemRemakeOptionPacket` | - |
-| 1 | `0x140617940` | `CCItemRemakeOptionPacket::ApplyOptionClient:`<br>`:vfunc_1` | yes |
-| 2 | `0x140617970` | `CCItemRemakeOptionPacket::ApplyOptionClient:`<br>`:vfunc_2` | yes |
+| 0 | `0x14061af10` | `ApplyOptionClient::CCItemRemakeOptionPacket::`<br>`~CCItemRemakeOptionPacket` | - |
+| 1 | `0x140617940` | `CCItemRemakeOptionPacket::ApplyOptionClient::`<br>`vfunc_1` | yes |
+| 2 | `0x140617970` | `CCItemRemakeOptionPacket::ApplyOptionClient::`<br>`vfunc_2` | yes |
 
 Vftable symbol(s): `??_7ApplyOptionClient@CCItemRemakeOptionPacket@@6B@`
 
@@ -4262,7 +4260,7 @@ RTTI `RemakeOption` · TD `0x143a5fd30` · 1 RTTI vftables, 3 slots · flags: rt
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CCItemRemakeOptionPacket:`<br>`:RemakeOptionBase` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `CCItemRemakeOptionPacket::`<br>`RemakeOptionBase` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `CPtred` | 0 | -1 | 0 | 0 | 64 | - |
 
 | Offset | Type | Name | Notes |
@@ -4316,9 +4314,9 @@ COL `0x1432401b8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x14061b110` | `RemakeOptionBase::CCItemRemakeOptionPacket:`<br>`:~CCItemRemakeOptionPacket` | - |
-| 1 | `0x140617230` | `CCItemRemakeOptionPacket::RemakeOptionBase:`<br>`:vfunc_1` | yes |
-| 2 | `0x140617280` | `CCItemRemakeOptionPacket::RemakeOptionBase:`<br>`:vfunc_2` | yes |
+| 0 | `0x14061b110` | `RemakeOptionBase::CCItemRemakeOptionPacket::`<br>`~CCItemRemakeOptionPacket` | - |
+| 1 | `0x140617230` | `CCItemRemakeOptionPacket::RemakeOptionBase::`<br>`vfunc_1` | yes |
+| 2 | `0x140617280` | `CCItemRemakeOptionPacket::RemakeOptionBase::`<br>`vfunc_2` | yes |
 
 Vftable symbol(s): `??_7RemakeOptionBase@CCItemRemakeOptionPacket@@6B@`
 
@@ -4332,8 +4330,8 @@ RTTI `RemakeOptionDebug` · TD `0x143a5fd70` · 1 RTTI vftables, 3 slots · flag
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `CCItemRemakeOptionPacket:`<br>`:RemakeOption` | 0 | -1 | 0 | 2 | 64 | - |
-| 2 | `CCItemRemakeOptionPacket:`<br>`:RemakeOptionBase` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `CCItemRemakeOptionPacket::`<br>`RemakeOption` | 0 | -1 | 0 | 2 | 64 | - |
+| 2 | `CCItemRemakeOptionPacket::`<br>`RemakeOptionBase` | 0 | -1 | 0 | 1 | 64 | - |
 | 3 | `CPtred` | 0 | -1 | 0 | 0 | 64 | - |
 
 | Offset | Type | Name | Notes |
@@ -4352,9 +4350,9 @@ COL `0x1432402c0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x14061b150` | `RemakeOptionDebug::CCItemRemakeOptionPacket:`<br>`:~CCItemRemakeOptionPacket` | - |
-| 1 | `0x1406175b0` | `CCItemRemakeOptionPacket::RemakeOptionDebug:`<br>`:vfunc_1` | yes |
-| 2 | `0x140617610` | `CCItemRemakeOptionPacket::RemakeOptionDebug:`<br>`:vfunc_2` | yes |
+| 0 | `0x14061b150` | `RemakeOptionDebug::CCItemRemakeOptionPacket::`<br>`~CCItemRemakeOptionPacket` | - |
+| 1 | `0x1406175b0` | `CCItemRemakeOptionPacket::RemakeOptionDebug::`<br>`vfunc_1` | yes |
+| 2 | `0x140617610` | `CCItemRemakeOptionPacket::RemakeOptionDebug::`<br>`vfunc_2` | yes |
 
 Vftable symbol(s): `??_7RemakeOptionDebug@CCItemRemakeOptionPacket@@6B@`
 
@@ -4384,7 +4382,7 @@ COL `0x1432404c0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x14061b0d0` | `RemakeOption::CCItemRemakeOptionScrollPacket:`<br>`:~CCItemRemakeOptionScrollPacket` | - |
+| 0 | `0x14061b0d0` | `RemakeOption::CCItemRemakeOptionScrollPacket::`<br>`~CCItemRemakeOptionScrollPacket` | - |
 | 1 | `0x140617a90` | `CCItemRemakeOptionScrollPacket::`<br>`RemakeOption::vfunc_1` | yes |
 | 2 | `0x140617bb0` | `CCItemRemakeOptionScrollPacket::`<br>`RemakeOption::vfunc_2` | yes |
 
@@ -4857,7 +4855,7 @@ COL `0x143287610` · cdOffset 0
 
 Vftable symbol(s): `??_7CCylinderCollision@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/pcbase.cpp:552`, `src/ms2/client/ms2/skillcollisionmanager.cpp:76`, `src/ms2/client/ms2/stateskill.cpp:2655`, `src/ms2/unnamed/unit_141083230_cylindercollision.cpp:19`
+*Other unit-local views:* `src/ms2/client/ms2/pcbase.cpp:551`, `src/ms2/client/ms2/skillcollisionmanager.cpp:66`, `src/ms2/client/ms2/stateskill.cpp:2655`, `src/ms2/unnamed/unit_141083230_cylindercollision.cpp:19`
 
 ## CDailyMission
 
@@ -5021,12 +5019,12 @@ RTTI `CDetectContext` · TD `0x143a6a1b0` · 1 RTTI vftables, 1 slots · flags: 
 | +0x28 | `efd::Point3` | `m_kPos` | search origin |
 | +0x34 | `efd::Point3` | `m_kRight` | side axis (set by the<br>shape) |
 | +0x40 | `efd::Point3` | `m_kDir` | forward axis (set by<br>the shape) |
-| +0x50 | `ATL::CAtlArray<efd:`<br>`:SmartPointer<`<br>`GameObject> >` | `m_arrTargets` | the hits |
+| +0x50 | `ATL::CAtlArray<efd::`<br>`SmartPointer<`<br>`GameObject> >` | `m_arrTargets` | the hits |
 | +0x70 | `int` | `m_nTargetKind` | world query kind |
 | +0x74 | `int` | `m_nSortMode` | 0 shuffle, 1/2 lateral,<br>3/4 forward, 5/6 facing |
 | +0x78 | `int` | `m_n78` |  |
 | +0x7c | `int` | `m_bRideToRider` | a hit mount counts as<br>its rider (put first) |
-| +0x80 | `ATL::CAtlMap<`<br>`unsigned int, float>*` | `m_pExclude` | object ids to skip |
+| +0x80 | `ATL::CAtlMap<unsigned`<br>`int, float>*` | `m_pExclude` | object ids to skip |
 | +0x88 | `int` | `m_bUseAllAnchors` | test every anchor box<br>(GameObject::vfunc_28) |
 
 ### Vftable `0x142dc1918` · subobject +0x0 · 1 slots
@@ -5039,7 +5037,7 @@ COL `0x143257fc0` · cdOffset 0
 
 Vftable symbol(s): `??_7CDetectContext@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/pcbase.cpp:533`
+*Other unit-local views:* `src/ms2/client/ms2/pcbase.cpp:532`
 
 ## CDirWatcher
 
@@ -5565,7 +5563,7 @@ RTTI `CFieldMaidManager` · TD `0x143a85340` · 1 RTTI vftables, 1 slots · flag
 
 | Offset | Type | Name | Notes |
 |---|---|---|---|
-| +0x08 | `ATL::CRBMap<unsigned __int64, MS2Ptr<`<br>`CMaid>>` | `m_mapMaid` |  |
+| +0x08 | `ATL::CRBMap<unsigned __int64, MS2Ptr<CMaid>`<br>`>` | `m_mapMaid` |  |
 
 | Slot | Vtable | Function | Address | Signature |
 |---|---|---|---|---|
@@ -5798,8 +5796,8 @@ RTTI `CFishingManager` · TD `0x143a744d0` · 2 RTTI vftables, 3 slots · flags:
 |---|---|---|---|
 | +0x10 | `int` | `m_bFishing` | the player is in fishing<br>mode |
 | +0x18 | `ATL::CAtlArray<`<br>`unsigned>` | `m_marks` | the cube mark effects |
-| +0x38 | `ATL::CAtlMap<`<br>`unsigned, MS2Ptr<`<br>`CFishCube> >` | `m_cubes` | the fishing cubes by<br>grid cell |
-| +0x80 | `ATL::CAtlMap<`<br>`unsigned, MS2Ptr<`<br>`CFish> >` | `m_fishes` | the fishes of the spot<br>by id |
+| +0x38 | `ATL::CAtlMap<unsigned,`<br>`MS2Ptr<CFishCube> >` | `m_cubes` | the fishing cubes by<br>grid cell |
+| +0x80 | `ATL::CAtlMap<unsigned,`<br>`MS2Ptr<CFish> >` | `m_fishes` | the fishes of the spot<br>by id |
 | +0xc8 | `int` | `m_bAutoFishing` |  |
 | +0xcc | `int` | `m_bGreat` | the bite is a great one |
 | +0xd0 | `unsigned` | `m_nBiteEnd` | the bite window ends<br>(server time) |

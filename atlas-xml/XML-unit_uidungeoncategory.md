@@ -14,4 +14,4 @@ Back to [XML Tables Index](XML-Tables-Index).
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `dungeon` | `std::vector<`<br>`unsigned int>` | `ids` |  |  | `vfunc_54`<br>0x140c0b920 | 448 |
+| `dungeon` | `std::vector<`<br>`unsigned int>` | `ids` |  |  | `vfunc_54`<br>0x140c0b920 | 441 |

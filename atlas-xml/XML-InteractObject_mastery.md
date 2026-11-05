@@ -69,7 +69,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 |---|---|---|---|---|---|---:|
 | `id` | `CString` | `strId` |  |  | `Load`<br>0x14051ce70 | 189 |
 | `id` | `std::vector<`<br>`unsigned>` | `aId` |  |  | `Load`<br>0x14051ce70 | 194 |
-| `level` | `ATL::`<br>`CAtlArray<int>` | `aLevel` |  |  | `Load`<br>0x14051ce70 | 195 |
+| `level` | `ATL::CAtlArray<`<br>`int>` | `aLevel` |  |  | `Load`<br>0x14051ce70 | 195 |
 
 ## Element `display`
 

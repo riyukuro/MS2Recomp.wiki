@@ -3286,10 +3286,10 @@ COL `0x1432a7be0` · cdOffset 0
 | 0 | `0x1415f6d90` | `NMScalarDelete_1415f6d90` | - |
 | 1 | `0x1415a0310` | `CNMGSSetServingProcessIDFunc::Encode` | - |
 | 2 | `0x1415a0250` | `CNMGSSetServingProcessIDFunc::EncodeFramed` | - |
-| 3 | `0x1415a02b0` | `CNMGSSetServingProcessIDFunc::`<br>`EncodeDispatch` | - |
+| 3 | `0x1415a02b0` | `CNMGSSetServingProcessIDFunc::EncodeDispatch` | - |
 | 4 | `0x1415a0470` | `CNMGSSetServingProcessIDFunc::Decode` | - |
 | 5 | `0x1415a0380` | `CNMGSSetServingProcessIDFunc::DecodeFramed` | - |
-| 6 | `0x1415a0410` | `CNMGSSetServingProcessIDFunc::`<br>`DecodeDispatch` | - |
+| 6 | `0x1415a0410` | `CNMGSSetServingProcessIDFunc::DecodeDispatch` | - |
 | 7 | `0x14156c9d0` | `CNMSerializable::CopyFrom` | - |
 | 8 | `0x1415fab10` | `CNMGSSetServingProcessIDFunc::vfunc_8` | - |
 
@@ -4796,10 +4796,10 @@ COL `0x1432a9910` · cdOffset 0
 | 0 | `0x1415f80d0` | `NMScalarDelete_1415f80d0` | - |
 | 1 | `0x1415b2590` | `CNMMsgConnectionClosedEvent::Encode` | - |
 | 2 | `0x1415b24d0` | `CNMMsgConnectionClosedEvent::EncodeFramed` | - |
-| 3 | `0x1415b2530` | `CNMMsgConnectionClosedEvent::`<br>`EncodeDispatch` | - |
+| 3 | `0x1415b2530` | `CNMMsgConnectionClosedEvent::EncodeDispatch` | - |
 | 4 | `0x1415b26e0` | `CNMMsgConnectionClosedEvent::Decode` | - |
 | 5 | `0x1415b25f0` | `CNMMsgConnectionClosedEvent::DecodeFramed` | - |
-| 6 | `0x1415b2680` | `CNMMsgConnectionClosedEvent::`<br>`DecodeDispatch` | - |
+| 6 | `0x1415b2680` | `CNMMsgConnectionClosedEvent::DecodeDispatch` | - |
 | 7 | `0x14156c9d0` | `CNMSerializable::CopyFrom` | - |
 | 8 | `0x1415faf20` | `CNMMsgConnectionClosedEvent::vfunc_8` | - |
 | 9 | `0x1415fb4e0` | `CNMEvent::vfunc_9` | - |
@@ -5307,10 +5307,10 @@ COL `0x1432aa328` · cdOffset 0
 |---:|---|---|---|
 | 0 | `0x1415f83d0` | `NMScalarDelete_1415f83d0` | - |
 | 1 | `0x1415b6b20` | `CNMRealFriendInfoChangedEvent::Encode` | - |
-| 2 | `0x1415b6a60` | `CNMRealFriendInfoChangedEvent::`<br>`EncodeFramed` | - |
+| 2 | `0x1415b6a60` | `CNMRealFriendInfoChangedEvent::EncodeFramed` | - |
 | 3 | `0x1415b6ac0` | `CNMRealFriendInfoChangedEvent::`<br>`EncodeDispatch` | - |
 | 4 | `0x1415b6ce0` | `CNMRealFriendInfoChangedEvent::Decode` | - |
-| 5 | `0x1415b6bf0` | `CNMRealFriendInfoChangedEvent::`<br>`DecodeFramed` | - |
+| 5 | `0x1415b6bf0` | `CNMRealFriendInfoChangedEvent::DecodeFramed` | - |
 | 6 | `0x1415b6c80` | `CNMRealFriendInfoChangedEvent::`<br>`DecodeDispatch` | - |
 | 7 | `0x14156c9d0` | `CNMSerializable::CopyFrom` | - |
 | 8 | `0x1415faf90` | `CNMRealFriendInfoChangedEvent::vfunc_8` | - |
@@ -6011,10 +6011,10 @@ COL `0x1432a6c78` · cdOffset 0
 |---:|---|---|---|
 | 0 | `0x1415f87d0` | `NMScalarDelete_1415f87d0` | - |
 | 1 | `0x1415973e0` | `CNMRequestMultiChatSessionFunc::Encode` | - |
-| 2 | `0x141597320` | `CNMRequestMultiChatSessionFunc::`<br>`EncodeFramed` | - |
+| 2 | `0x141597320` | `CNMRequestMultiChatSessionFunc::EncodeFramed` | - |
 | 3 | `0x141597380` | `CNMRequestMultiChatSessionFunc::`<br>`EncodeDispatch` | - |
 | 4 | `0x141597640` | `CNMRequestMultiChatSessionFunc::Decode` | - |
-| 5 | `0x141597550` | `CNMRequestMultiChatSessionFunc::`<br>`DecodeFramed` | - |
+| 5 | `0x141597550` | `CNMRequestMultiChatSessionFunc::DecodeFramed` | - |
 | 6 | `0x1415975e0` | `CNMRequestMultiChatSessionFunc::`<br>`DecodeDispatch` | - |
 | 7 | `0x14156c9d0` | `CNMSerializable::CopyFrom` | - |
 | 8 | `0x1415fb060` | `CNMRequestMultiChatSessionFunc::vfunc_8` | - |
@@ -6252,7 +6252,7 @@ RTTI `CNMRequestSessionToOtherFunc` · TD `0x143a8fd48` · 1 RTTI vftables, 9 sl
 | - | `NMKey64` | `m_3c` | inferred: single qword<br>assignment at 0x14159b8df;<br>4-byte alignment preserves<br>+0x3c. |
 | - | `char` | `m_44[0x40]` |  |
 | - | `unsigned int` | `m_84` |  |
-| +0x88 | `std::vector<`<br>`CNMFilePath>` | `m_files` | (exe serializer decodes<br>CNMFilePath records) |
+| +0x88 | `std::vector<CNMFilePath>` | `m_files` | (exe serializer decodes<br>CNMFilePath records) |
 | - | `unsigned int m_a0, m_a4,` | `m_a8` |  |
 
 | Slot | Vtable | Function | Address | Signature |
@@ -6268,10 +6268,10 @@ COL `0x1432a72d8` · cdOffset 0
 | 0 | `0x1415f8950` | `NMScalarDelete_1415f8950` | - |
 | 1 | `0x14159bb70` | `CNMRequestSessionToOtherFunc::Encode` | - |
 | 2 | `0x14159bab0` | `CNMRequestSessionToOtherFunc::EncodeFramed` | - |
-| 3 | `0x14159bb10` | `CNMRequestSessionToOtherFunc::`<br>`EncodeDispatch` | - |
+| 3 | `0x14159bb10` | `CNMRequestSessionToOtherFunc::EncodeDispatch` | - |
 | 4 | `0x14159be20` | `CNMRequestSessionToOtherFunc::Decode` | - |
 | 5 | `0x14159bd30` | `CNMRequestSessionToOtherFunc::DecodeFramed` | - |
-| 6 | `0x14159bdc0` | `CNMRequestSessionToOtherFunc::`<br>`DecodeDispatch` | - |
+| 6 | `0x14159bdc0` | `CNMRequestSessionToOtherFunc::DecodeDispatch` | - |
 | 7 | `0x14156c9d0` | `CNMSerializable::CopyFrom` | - |
 | 8 | `0x1415fb0a0` | `CNMRequestSessionToOtherFunc::vfunc_8` | - |
 

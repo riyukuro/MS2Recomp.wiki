@@ -77,7 +77,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 | `targetAdditionalCount` | `unsigned`<br>`int` | `m_nTargetAdditionalCount` |  |  | `Load`<br>0x140170160 | 623 |
 | `targetAdditionalMine` | `bool` | `m_bTargetAdditionalMine` |  |  | `Load`<br>0x140170160 | 624 |
 | `targetNoAdditionalID` | `unsigned`<br>`int` | `m_nTargetNoAdditionalID` |  |  | `Load`<br>0x140170160 | 625 |
-| `targetNpcIDs` | `std::`<br>`set<`<br>`unsigned>` | `m_setTargetNpcIDs` |  |  | `Load`<br>0x140170160 | 626 |
+| `targetNpcIDs` | `std::set<`<br>`unsigned>` | `m_setTargetNpcIDs` |  |  | `Load`<br>0x140170160 | 626 |
 | `targetHpLess` | `float` | `m_fTargetHpLess` |  |  | `Load`<br>0x140170160 | 627 |
 | `targetNpcOnly` | `bool` | `m_bTargetNpcOnly` |  |  | `Load`<br>0x140170160 | 628 |
 | `skillID` | `unsigned`<br>`int` | `m_nSkillID` |  |  | `Load`<br>0x140170a10 | 672 |
@@ -107,8 +107,8 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 | `jobCode` | `unsigned`<br>`int` | `m_nJobCode` |  |  | `LoadCondition`<br>0x1401757f0 | 1586 |
 | `mapCategory` | `unsigned`<br>`int` | `m_nMapCategory` |  |  | `LoadCondition`<br>0x1401757f0 | 1587 |
 | `mapContinent` | `int` | `m_nMapContinent` |  |  | `LoadCondition`<br>0x1401757f0 | 1588 |
-| `fieldIDs` | `std::`<br>`set<`<br>`unsigned>` | `m_setFieldIDs` |  |  | `LoadCondition`<br>0x1401757f0 | 1590 |
-| `usedSkillIDs` | `std::`<br>`set<`<br>`unsigned>` | `m_setUsedSkillIDs` |  |  | `LoadCondition`<br>0x1401757f0 | 1591 |
+| `fieldIDs` | `std::set<`<br>`unsigned>` | `m_setFieldIDs` |  |  | `LoadCondition`<br>0x1401757f0 | 1590 |
+| `usedSkillIDs` | `std::set<`<br>`unsigned>` | `m_setUsedSkillIDs` |  |  | `LoadCondition`<br>0x1401757f0 | 1591 |
 | `equipHandL` | `int` | `m_nEquipHandL` |  |  | `LoadCondition`<br>0x1401757f0 | 1592 |
 | `equipHandR` | `int` | `m_nEquipHandR` |  |  | `LoadCondition`<br>0x1401757f0 | 1593 |
 | `hasBuffID` | `unsigned`<br>`int` | `m_nHasBuffID` |  |  | `LoadCondition`<br>0x1401757f0 | 1594 |
@@ -288,7 +288,7 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 | `superArmorApplyFieldType` | `ApplyFieldType` | `m_motion.m_`<br>`eSuperArmor`<br>`ApplyFieldT`<br>`ype` |  | `ApplyFieldType`<br>(ApplyFieldType_None) | `Load`<br>0x140172a30 | 1113 |
 | `skillUseDisable` | `unsigned`<br>`int` | `m_motion.m_nSkillUseDisable` |  |  | `Load`<br>0x140172a30 | 1114 |
 | `fixedZRotation` | `float` | `m_motion.m_fFixedZRotation` |  |  | `Load`<br>0x140172a30 | 1115 |
-| `skillUseDisableIDs` | `std::`<br>`set<`<br>`unsigned>` | `m_motion.m_setSkillUseDisableIDs` |  |  | `Load`<br>0x140172a30 | 1116 |
+| `skillUseDisableIDs` | `std::set<`<br>`unsigned>` | `m_motion.m_setSkillUseDisableIDs` |  |  | `Load`<br>0x140172a30 | 1116 |
 
 ## Element `Offensive`
 

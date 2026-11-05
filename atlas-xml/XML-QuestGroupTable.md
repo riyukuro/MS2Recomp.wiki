@@ -26,5 +26,5 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `int` | `m_18` |  |  | `LoadQuestGroupTable`<br>0x140750120 | 2561 |
-| `pickCount` | `int` | `m_count` |  |  | `LoadQuestGroupTable`<br>0x140750120 | 2562 |
+| `id` | `int` | `m_18` |  |  | `LoadQuestGroupTable`<br>0x140750120 | 2560 |
+| `pickCount` | `int` | `m_count` |  |  | `LoadQuestGroupTable`<br>0x140750120 | 2561 |

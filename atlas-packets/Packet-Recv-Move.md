@@ -6,7 +6,7 @@
 - KMS2 value: 0xd
 - GMS2 value: 0xd
 - Opcode status: by-model
-- Handler: `CNetworkService::FUN_14153b440` (src/ms2/client/ms2/networkservice.cpp:899; VA 0x14153b440)
+- Handler: `CNetworkService::FUN_14153b440` (src/ms2/client/ms2/networkservice.cpp:897; VA 0x14153b440)
 - Layout status: partial
 - Ordered fields: ReadUInt8 
 - Opaque/helper calls: FUN_140d73aa0, FUN_140d86260, FUN_1417e25a0

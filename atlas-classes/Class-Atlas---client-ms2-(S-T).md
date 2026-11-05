@@ -256,7 +256,7 @@ COL `0x1432b5bf0` · cdOffset 0
 
 Vftable symbol(s): `??_7StateGlideData@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/avatarpc.cpp:270`
+*Other unit-local views:* `src/ms2/client/ms2/avatarpc.cpp:263`
 
 ## StateGoToHome
 
@@ -2233,7 +2233,7 @@ COL `0x143262728` · cdOffset 0
 
 Vftable symbol(s): `??_7StateMicroGameCoupleDance@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/uimicrogamecoupledance.cpp:853`
+*Other unit-local views:* `src/ms2/client/ms2/uimicrogamecoupledance.cpp:855`
 
 ## StateMicroGameCoupleDanceData
 
@@ -2384,7 +2384,7 @@ COL `0x1432b6038` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1417c20c0` | `StateMicroGameRpsData::`<br>`~StateMicroGameRpsData` | yes |
+| 0 | `0x1417c20c0` | `StateMicroGameRpsData::~StateMicroGameRpsData` | yes |
 | 1 | `0x1417c1590` | `StateMicroGameRpsData::vfunc_1` | yes |
 | 2 | `0x1417c1620` | `StateMicroGameRpsData::vfunc_2` | yes |
 
@@ -2722,7 +2722,7 @@ COL `0x14325c8b0` · cdOffset 0
 
 Vftable symbol(s): `??_7StateObserverData@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:1139`
+*Other unit-local views:* `src/ms2/client/ms2/scenestategame.cpp:1131`
 
 ## StatePcGuideObjectController
 
@@ -2876,7 +2876,7 @@ COL `0x1432757b0` · cdOffset 0
 
 Vftable symbol(s): `??_7StatePlayInstrumentData@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/avatarpc.cpp:291`
+*Other unit-local views:* `src/ms2/client/ms2/avatarpc.cpp:284`
 
 ## StatePuppetNpc
 
@@ -3757,7 +3757,7 @@ COL `0x1432b79a0` · cdOffset 0
 
 Vftable symbol(s): `??_7StateSkill@@6BState@@@`, `??_7StateSkill@@6BICastingEventListener@@@`
 
-*Other unit-local views:* `src/ms2/client/ms2/mypc.cpp:1155`, `src/ms2/client/ms2/ridee.cpp:97`, `src/ms2/client/ms2/scenestategame.cpp:3362`
+*Other unit-local views:* `src/ms2/client/ms2/mypc.cpp:1131`, `src/ms2/client/ms2/ridee.cpp:97`, `src/ms2/client/ms2/scenestategame.cpp:3354`
 
 ## StateSkillData
 
@@ -3795,7 +3795,7 @@ COL `0x1432b5b68` · cdOffset 0
 
 Vftable symbol(s): `??_7StateSkillData@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/avatarpc.cpp:278`, `src/ms2/client/ms2/statemanager.cpp:769`
+*Other unit-local views:* `src/ms2/client/ms2/avatarpc.cpp:271`, `src/ms2/client/ms2/statemanager.cpp:769`
 
 ## StateSkillMagicControl
 
@@ -4915,7 +4915,7 @@ COL `0x1432b8160` · cdOffset 0
 
 Vftable symbol(s): `??_7StateTaxiCallData@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/mypc.cpp:3351`
+*Other unit-local views:* `src/ms2/client/ms2/mypc.cpp:3327`
 
 ## StateTransform
 
@@ -5321,7 +5321,7 @@ COL `0x14328e940` · cdOffset 0
 
 Vftable symbol(s): `??_7StateUseFurniture@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/mypc.cpp:651`
+*Other unit-local views:* `src/ms2/client/ms2/mypc.cpp:638`
 
 ## StateUseFurnitureData
 
@@ -5351,7 +5351,7 @@ COL `0x14328e8b8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1412848e0` | `StateUseFurnitureData::`<br>`~StateUseFurnitureData` | - |
+| 0 | `0x1412848e0` | `StateUseFurnitureData::~StateUseFurnitureData` | - |
 | 1 | `0x141282b10` | `StateUseFurnitureData::vfunc_1` | yes |
 | 2 | `0x141282b60` | `StateUseFurnitureData::vfunc_2` | yes |
 
@@ -5942,7 +5942,7 @@ COL `0x14326b728` · cdOffset 0
 
 Vftable symbol(s): `??_7TabContentsPetCompose@@6B@`
 
-*Other unit-local views:* `src/ms2/client/ms2/uimessagebox.cpp:355`
+*Other unit-local views:* `src/ms2/client/ms2/uimessagebox.cpp:354`
 
 ---
 [Class Atlas](Class-Atlas) · [Class Atlas - client-ms2](Class-Atlas---client-ms2)

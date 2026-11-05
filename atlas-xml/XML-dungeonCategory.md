@@ -26,4 +26,4 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `index` | `int` | `nIndex` |  |  | `Load` 0x140c08b50 | 246 |
+| `index` | `int` | `nIndex` |  |  | `Load` 0x140c08b50 | 239 |

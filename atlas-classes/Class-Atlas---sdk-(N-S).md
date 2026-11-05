@@ -49,7 +49,7 @@ COL `0x1432af960` · cdOffset 0
 | 0 | `0x1416b0210` | `NiMaterialSwapProcessor::`<br>`~NiMaterialSwapProcessor` | - |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
 | 2 | `0x1416b0e50` | `NiMaterialSwapProcessor::GetRTTI` | - |
-| 3 | `0x141d73a60` | `NiMaterialSwapProcessor::`<br>`PreRenderProcessList` | - |
+| 3 | `0x141d73a60` | `NiMaterialSwapProcessor::PreRenderProcessList` | - |
 | 4 | `0x141d28230` | `NiRenderListProcessor::PostRenderProcessList` | - |
 | 5 | `0x141d282b0` | `NiRenderListProcessor::ReleaseCaches` | - |
 
@@ -584,7 +584,7 @@ COL `0x1432a0658` · cdOffset 0
 | 0 | `0x14150b2d0` | `NiTerrainShadowClickValidator::`<br>`~NiTerrainShadowClickValidator` | - |
 | 1 | `0x141d16bf0` | `NiRefObject::DeleteThis` | - |
 | 2 | `0x14150b460` | `NiTerrainShadowClickValidator::GetRTTI` | - |
-| 3 | `0x141f44c50` | `NiTerrainShadowClickValidator::`<br>`ValidateClick` | - |
+| 3 | `0x141f44c50` | `NiTerrainShadowClickValidator::ValidateClick` | - |
 
 ## NiTextKeyMatch
 
@@ -668,7 +668,7 @@ RTTI `NiTexturingProperty::ShaderMap` · TD `0x143a733d8` · 1 RTTI vftables, 4 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `NiTexturingProperty:`<br>`:Map` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `NiTexturingProperty::`<br>`Map` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142e14468` · subobject +0x0 · 4 slots
@@ -1283,7 +1283,7 @@ RTTI `NiTPointerMap<class NiDynamicEffectState *, class NiShaderSortProcessor::P
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `NiTMapBase<class`<br>`NiTPointerAllocator<`<br>`unsigned __int64>,`<br>`class`<br>`NiDynamicEffectState`<br>`*, class`<br>`NiShaderSortProcessor:`<br>`:PerEffectBucket *,`<br>`class`<br>`NiTMapHashFunctor<`<br>`class`<br>`NiDynamicEffectState`<br>`*>, class`<br>`NiTMapEqualsFunctor<`<br>`class`<br>`NiDynamicEffectState`<br>`*>>` | 0 | -1 | 0 | 1 | 64 | - |
+| 1 | `NiTMapBase<class`<br>`NiTPointerAllocator<`<br>`unsigned __int64>,`<br>`class`<br>`NiDynamicEffectState`<br>`*, class`<br>`NiShaderSortProcessor::`<br>`PerEffectBucket *,`<br>`class`<br>`NiTMapHashFunctor<`<br>`class`<br>`NiDynamicEffectState`<br>`*>, class`<br>`NiTMapEqualsFunctor<`<br>`class`<br>`NiDynamicEffectState`<br>`*>>` | 0 | -1 | 0 | 1 | 64 | - |
 | 2 | `efd::MemObject` | 8 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142f22e48` · subobject +0x0 · 5 slots
@@ -2191,7 +2191,7 @@ COL `0x1432ce6a8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1422bf3d0` | `ActionControl::GFx::Scaleform::`<br>`~Scaleform` | - |
+| 0 | `0x1422bf3d0` | `ActionControl::GFx::Scaleform::~Scaleform` | - |
 
 ## Scaleform::GFx::ExternalInterface
 
@@ -2268,7 +2268,7 @@ COL `0x1432cdca8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1422b4ca0` | `FileOpenerBase::GFx::Scaleform::`<br>`~Scaleform` | - |
+| 0 | `0x1422b4ca0` | `FileOpenerBase::GFx::Scaleform::~Scaleform` | - |
 | 1 | `0x14280ef52` | `Unk_CMISAnchorSvc::DecRefCount` | - |
 | 2 | `0x14280ef52` | `Unk_CMISAnchorSvc::DecRefCount` | - |
 | 3 | `0x14280ef52` | `Unk_CMISAnchorSvc::DecRefCount` | - |
@@ -2294,7 +2294,7 @@ COL `0x1432ce8e8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1422c4580` | `FunctionHandler::GFx::Scaleform::`<br>`~Scaleform` | - |
+| 0 | `0x1422c4580` | `FunctionHandler::GFx::Scaleform::~Scaleform` | - |
 | 1 | `0x14280ef52` | `Unk_CMISAnchorSvc::DecRefCount` | - |
 
 ## Scaleform::GFx::ImageCreator
@@ -2320,7 +2320,7 @@ RTTI `Scaleform::GFx::ImageFileHandlerRegistry` · TD `0x143a9f790` · 2 RTTI vf
 | 3 | `Scaleform::`<br>`RefCountBaseStatImpl<`<br>`class Scaleform::`<br>`RefCountImpl, 2>` | 0 | -1 | 0 | 2 | 64 | - |
 | 4 | `Scaleform::`<br>`RefCountImpl` | 0 | -1 | 0 | 1 | 64 | - |
 | 5 | `Scaleform::`<br>`RefCountImplCore` | 0 | -1 | 0 | 0 | 64 | - |
-| 6 | `Scaleform::Render:`<br>`:`<br>`ImageFileHandlerRegistry` | 24 | -1 | 0 | 0 | 64 | - |
+| 6 | `Scaleform::Render::`<br>`ImageFileHandlerRegistry` | 24 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x1431094e8` · subobject +0x0 · 1 slots
 
@@ -2328,7 +2328,7 @@ COL `0x1432cda70` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1422b4dc0` | `ImageFileHandlerRegistry::GFx::Scaleform:`<br>`:~Scaleform` | - |
+| 0 | `0x1422b4dc0` | `ImageFileHandlerRegistry::GFx::Scaleform::`<br>`~Scaleform` | - |
 
 ### Vftable `0x1431094f8` · subobject +0x18 · 2 slots
 
@@ -2336,8 +2336,8 @@ COL `0x1432cdb90` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1422b49e0` | `ImageFileHandlerRegistry::GFx::Scaleform:`<br>`:~Scaleform` | - |
-| 1 | `0x1425913c0` | `Scaleform::Render::`<br>`ImageFileHandlerRegistry::ReadImage` | - |
+| 0 | `0x1422b49e0` | `ImageFileHandlerRegistry::GFx::Scaleform::`<br>`~Scaleform` | - |
+| 1 | `0x1425913c0` | `Scaleform::Render::ImageFileHandlerRegistry::`<br>`ReadImage` | - |
 
 ## Scaleform::GFx::ParseControl
 
@@ -2419,7 +2419,7 @@ COL `0x1432d1a20` · cdOffset 0
 | 0 | `0x1422fc700` | `Translator::GFx::Scaleform::~Scaleform` | - |
 | 1 | `0x1422fce40` | `FontTranslator::GetCaps` | - |
 | 2 | `0x1422fe430` | `Scaleform::GFx::Translator::Translate` | - |
-| 3 | `0x1425ab880` | `Scaleform::GFx::Translator::`<br>`OnWordWrapping` | - |
+| 3 | `0x1425ab880` | `Scaleform::GFx::Translator::OnWordWrapping` | - |
 
 ## Scaleform::GFx::Value::ObjectInterface::ArrVisitor
 
@@ -2433,7 +2433,7 @@ COL `0x1432d1230` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1422f21e0` | `ArrVisitor::ObjectInterface::Value::GFx:`<br>`:Scaleform::~Scaleform` | - |
+| 0 | `0x1422f21e0` | `ArrVisitor::ObjectInterface::Value::GFx::`<br>`Scaleform::~Scaleform` | - |
 | 1 | `0x14280ef52` | `Unk_CMISAnchorSvc::DecRefCount` | - |
 
 ## Scaleform::GFx::Value::ObjectInterface::ObjVisitor
@@ -2448,8 +2448,8 @@ COL `0x1432d11b8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1422f2300` | `ObjVisitor::ObjectInterface::Value::GFx:`<br>`:Scaleform::~Scaleform` | - |
-| 1 | `0x1422f2430` | `Scaleform::GFx::Value::ObjectInterface:`<br>`:ObjVisitor::IncludeAS3PublicMembers` | - |
+| 0 | `0x1422f2300` | `ObjVisitor::ObjectInterface::Value::GFx::`<br>`Scaleform::~Scaleform` | - |
+| 1 | `0x1422f2430` | `Scaleform::GFx::Value::ObjectInterface::`<br>`ObjVisitor::IncludeAS3PublicMembers` | - |
 | 2 | `0x14280ef52` | `Unk_CMISAnchorSvc::DecRefCount` | - |
 
 ## Scaleform::GFx::Video::MS2VideoSoundDX8
@@ -2475,19 +2475,19 @@ COL `0x1432d1fb8` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1423001b0` | `MS2VideoSoundDX8::Video::GFx::Scaleform:`<br>`:~Scaleform` | - |
-| 1 | `0x1422febf0` | `Scaleform::GFx::Video::MS2VideoSoundDX8:`<br>`:CreateOutput` | - |
-| 2 | `0x1422ff0d0` | `Scaleform::GFx::Video::MS2VideoSoundDX8:`<br>`:DestroyOutput` | - |
-| 3 | `0x142300680` | `Scaleform::GFx::Video::MS2VideoSoundDX8:`<br>`:GetPCMFormat` | - |
-| 4 | `0x1422ff1d0` | `Scaleform::GFx::Video::MS2VideoSoundDX8:`<br>`:Start` | - |
-| 5 | `0x1422ff260` | `Scaleform::GFx::Video::MS2VideoSoundDX8:`<br>`:Stop` | - |
-| 6 | `0x1422ff2d0` | `Scaleform::GFx::Video::MS2VideoSoundDX8:`<br>`:Pause` | - |
-| 7 | `0x1423006c0` | `Scaleform::GFx::Video::MS2VideoSoundDX8:`<br>`:GetStatus` | - |
-| 8 | `0x1422ff350` | `Scaleform::GFx::Video::MS2VideoSoundDX8:`<br>`:GetTime` | - |
-| 9 | `0x140002b00` | `Scaleform::GFx::Video::VideoSoundStream:`<br>`:GetSoundChannel` | - |
-| 10 | `0x142300840` | `Scaleform::GFx::Video::VideoSoundStream:`<br>`:SetSpatialInfo` | - |
-| 11 | `0x1422ff3c0` | `Scaleform::GFx::Video::MS2VideoSoundDX8:`<br>`:SetVolume` | - |
-| 12 | `0x1423006d0` | `Scaleform::GFx::Video::MS2VideoSoundDX8:`<br>`:GetVolume` | - |
+| 0 | `0x1423001b0` | `MS2VideoSoundDX8::Video::GFx::Scaleform::`<br>`~Scaleform` | - |
+| 1 | `0x1422febf0` | `Scaleform::GFx::Video::MS2VideoSoundDX8::`<br>`CreateOutput` | - |
+| 2 | `0x1422ff0d0` | `Scaleform::GFx::Video::MS2VideoSoundDX8::`<br>`DestroyOutput` | - |
+| 3 | `0x142300680` | `Scaleform::GFx::Video::MS2VideoSoundDX8::`<br>`GetPCMFormat` | - |
+| 4 | `0x1422ff1d0` | `Scaleform::GFx::Video::MS2VideoSoundDX8::`<br>`Start` | - |
+| 5 | `0x1422ff260` | `Scaleform::GFx::Video::MS2VideoSoundDX8::`<br>`Stop` | - |
+| 6 | `0x1422ff2d0` | `Scaleform::GFx::Video::MS2VideoSoundDX8::`<br>`Pause` | - |
+| 7 | `0x1423006c0` | `Scaleform::GFx::Video::MS2VideoSoundDX8::`<br>`GetStatus` | - |
+| 8 | `0x1422ff350` | `Scaleform::GFx::Video::MS2VideoSoundDX8::`<br>`GetTime` | - |
+| 9 | `0x140002b00` | `Scaleform::GFx::Video::VideoSoundStream::`<br>`GetSoundChannel` | - |
+| 10 | `0x142300840` | `Scaleform::GFx::Video::VideoSoundStream::`<br>`SetSpatialInfo` | - |
+| 11 | `0x1422ff3c0` | `Scaleform::GFx::Video::MS2VideoSoundDX8::`<br>`SetVolume` | - |
+| 12 | `0x1423006d0` | `Scaleform::GFx::Video::MS2VideoSoundDX8::`<br>`GetVolume` | - |
 
 ## Scaleform::GFx::Video::MS2VideoSoundSystemDX8
 
@@ -2513,7 +2513,7 @@ COL `0x1432d1f18` · cdOffset 0
 |---:|---|---|---|
 | 0 | `0x142300210` | `MS2VideoSoundSystemDX8::Video::GFx::`<br>`Scaleform::~Scaleform` | - |
 | 1 | `0x1422fe920` | `Scaleform::GFx::Video::`<br>`MS2VideoSoundSystemDX8::Create` | yes |
-| 2 | `0x142300850` | `Scaleform::GFx::Video::VideoSoundSystem:`<br>`:Update` | - |
+| 2 | `0x142300850` | `Scaleform::GFx::Video::VideoSoundSystem::`<br>`Update` | - |
 
 ## Scaleform::GFx::Video::VideoSound
 
@@ -2552,9 +2552,9 @@ COL `0x1432d1df0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1423002d0` | `VideoSoundSystem::Video::GFx::Scaleform:`<br>`:~Scaleform` | - |
+| 0 | `0x1423002d0` | `VideoSoundSystem::Video::GFx::Scaleform::`<br>`~Scaleform` | - |
 | 1 | `0x14280ef52` | `Unk_CMISAnchorSvc::DecRefCount` | - |
-| 2 | `0x142300850` | `Scaleform::GFx::Video::VideoSoundSystem:`<br>`:Update` | - |
+| 2 | `0x142300850` | `Scaleform::GFx::Video::VideoSoundSystem::`<br>`Update` | - |
 
 ## Scaleform::GFx::XML::Parser
 
@@ -2604,7 +2604,7 @@ COL `0x1432ce060` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x1422b4f80` | `ParserExpat::XML::GFx::Scaleform::`<br>`~Scaleform` | - |
-| 1 | `0x1423b1920` | `Scaleform::GFx::XML::ParserExpat::`<br>`ParseFile` | - |
+| 1 | `0x1423b1920` | `Scaleform::GFx::XML::ParserExpat::ParseFile` | - |
 | 2 | `0x1423b1b60` | `Scaleform::GFx::XML::ParserExpat::`<br>`ParseString` | - |
 
 ## Scaleform::GFx::XML::Support
@@ -2630,9 +2630,9 @@ COL `0x1432ce128` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1422b5080` | `Support::XML::GFx::Scaleform::`<br>`~Scaleform` | - |
+| 0 | `0x1422b5080` | `Support::XML::GFx::Scaleform::~Scaleform` | - |
 | 1 | `0x14259d950` | `Scaleform::GFx::XML::Support::ParseFile` | - |
-| 2 | `0x14259d960` | `Scaleform::GFx::XML::Support::`<br>`ParseString` | - |
+| 2 | `0x14259d960` | `Scaleform::GFx::XML::Support::ParseString` | - |
 
 ## Scaleform::GFx::XML::SupportBase
 
@@ -2684,8 +2684,8 @@ COL `0x1432cde90` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x1422b5140` | `ZlibSupport::GFx::Scaleform::~Scaleform` | - |
-| 1 | `0x14258f1a0` | `Scaleform::GFx::ZlibSupport::`<br>`CreateZlibFile` | - |
-| 2 | `0x14258f1f0` | `Scaleform::GFx::ZlibSupport::`<br>`InflateWrapper` | - |
+| 1 | `0x14258f1a0` | `Scaleform::GFx::ZlibSupport::CreateZlibFile` | - |
+| 2 | `0x14258f1f0` | `Scaleform::GFx::ZlibSupport::InflateWrapper` | - |
 
 ## Scaleform::GFx::ZlibSupportBase
 
@@ -2709,7 +2709,7 @@ COL `0x1432cd9d0` · cdOffset 0
 
 | # | Target | Current name | In source |
 |---:|---|---|---|
-| 0 | `0x1422b51a0` | `ZlibSupportBase::GFx::Scaleform::`<br>`~Scaleform` | - |
+| 0 | `0x1422b51a0` | `ZlibSupportBase::GFx::Scaleform::~Scaleform` | - |
 | 1 | `0x14280ef52` | `Unk_CMISAnchorSvc::DecRefCount` | - |
 | 2 | `0x14280ef52` | `Unk_CMISAnchorSvc::DecRefCount` | - |
 
@@ -3087,7 +3087,7 @@ COL `0x1432cdf38` · cdOffset 0
 | # | Target | Current name | In source |
 |---:|---|---|---|
 | 0 | `0x1422b4e20` | `ImageFileHandlerRegistry::Render::`<br>`Scaleform::~Scaleform` | - |
-| 1 | `0x1425913c0` | `Scaleform::Render::`<br>`ImageFileHandlerRegistry::ReadImage` | - |
+| 1 | `0x1425913c0` | `Scaleform::Render::ImageFileHandlerRegistry::`<br>`ReadImage` | - |
 
 ## Scaleform::SysAlloc
 
@@ -3512,8 +3512,8 @@ RTTI `std::basic_ostringstream<wchar_t, struct std::char_traits<wchar_t>, class 
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `std::basic_ostream<`<br>`wchar_t, struct std:`<br>`:char_traits<`<br>`wchar_t>>` | 0 | -1 | 0 | 3 | 64 | - |
-| 2 | `std::basic_ios<`<br>`wchar_t, struct std:`<br>`:char_traits<`<br>`wchar_t>>` | 0 | 0 | 4 | 2 | 80 | - |
+| 1 | `std::basic_ostream<`<br>`wchar_t, struct std::`<br>`char_traits<wchar_t>`<br>`>` | 0 | -1 | 0 | 3 | 64 | - |
+| 2 | `std::basic_ios<`<br>`wchar_t, struct std::`<br>`char_traits<wchar_t>`<br>`>` | 0 | 0 | 4 | 2 | 80 | - |
 | 3 | `std::ios_base` | 0 | 0 | 4 | 1 | 64 | - |
 | 4 | `std::_Iosb<int>` | 8 | 0 | 4 | 0 | 64 | - |
 
@@ -3551,7 +3551,7 @@ RTTI `std::basic_stringbuf<char, struct std::char_traits<char>, class std::alloc
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `std::`<br>`basic_streambuf<`<br>`char, struct std::`<br>`char_traits<char>>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `std::basic_streambuf<`<br>`char, struct std::`<br>`char_traits<char>>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142d603f0` · subobject +0x0 · 15 slots
 
@@ -3585,7 +3585,7 @@ RTTI `std::basic_stringbuf<wchar_t, struct std::char_traits<wchar_t>, class std:
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `std::`<br>`basic_streambuf<`<br>`wchar_t, struct std:`<br>`:char_traits<`<br>`wchar_t>>` | 0 | -1 | 0 | 0 | 64 | - |
+| 1 | `std::basic_streambuf<`<br>`wchar_t, struct std::`<br>`char_traits<wchar_t>`<br>`>` | 0 | -1 | 0 | 0 | 64 | - |
 
 ### Vftable `0x142ceaaf0` · subobject +0x0 · 15 slots
 
@@ -3647,13 +3647,13 @@ RTTI `std::basic_stringstream<wchar_t, struct std::char_traits<wchar_t>, class s
 
 | # | Base | mdisp | pdisp | vdisp | contained | attr | In source |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | `std::basic_iostream<`<br>`wchar_t, struct std:`<br>`:char_traits<`<br>`wchar_t>>` | 0 | -1 | 0 | 8 | 64 | - |
-| 2 | `std::basic_istream<`<br>`wchar_t, struct std:`<br>`:char_traits<`<br>`wchar_t>>` | 0 | -1 | 0 | 3 | 64 | - |
-| 3 | `std::basic_ios<`<br>`wchar_t, struct std:`<br>`:char_traits<`<br>`wchar_t>>` | 0 | 0 | 4 | 2 | 80 | - |
+| 1 | `std::basic_iostream<`<br>`wchar_t, struct std::`<br>`char_traits<wchar_t>`<br>`>` | 0 | -1 | 0 | 8 | 64 | - |
+| 2 | `std::basic_istream<`<br>`wchar_t, struct std::`<br>`char_traits<wchar_t>`<br>`>` | 0 | -1 | 0 | 3 | 64 | - |
+| 3 | `std::basic_ios<`<br>`wchar_t, struct std::`<br>`char_traits<wchar_t>`<br>`>` | 0 | 0 | 4 | 2 | 80 | - |
 | 4 | `std::ios_base` | 0 | 0 | 4 | 1 | 64 | - |
 | 5 | `std::_Iosb<int>` | 8 | 0 | 4 | 0 | 64 | - |
-| 6 | `std::basic_ostream<`<br>`wchar_t, struct std:`<br>`:char_traits<`<br>`wchar_t>>` | 16 | -1 | 0 | 3 | 64 | - |
-| 7 | `std::basic_ios<`<br>`wchar_t, struct std:`<br>`:char_traits<`<br>`wchar_t>>` | 0 | 0 | 4 | 2 | 80 | - |
+| 6 | `std::basic_ostream<`<br>`wchar_t, struct std::`<br>`char_traits<wchar_t>`<br>`>` | 16 | -1 | 0 | 3 | 64 | - |
+| 7 | `std::basic_ios<`<br>`wchar_t, struct std::`<br>`char_traits<wchar_t>`<br>`>` | 0 | 0 | 4 | 2 | 80 | - |
 | 8 | `std::ios_base` | 0 | 0 | 4 | 1 | 64 | - |
 | 9 | `std::_Iosb<int>` | 8 | 0 | 4 | 0 | 64 | - |
 

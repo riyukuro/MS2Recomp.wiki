@@ -44,14 +44,14 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `PCBang` | `bool` | `bPCBang` |  |  | `Load` 0x14053b830 | 374 |
+| `PCBang` | `bool` | `bPCBang` |  |  | `Load` 0x14053b830 | 375 |
 
 ## Element `basic`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `originID` | `int` | `originID` |  |  | `Load`<br>0x14053b830 | 334 |
-| `stringTag` | `CString` | `strStringTag` |  |  | `Load`<br>0x14053b830 | 336 |
+| `originID` | `int` | `originID` |  |  | `Load`<br>0x14053b830 | 335 |
+| `stringTag` | `CString` | `strStringTag` |  |  | `Load`<br>0x14053b830 | 337 |
 
 ## Element `environment`
 
@@ -71,13 +71,13 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `id` | `int` | `nId` |  |  | `Load` 0x1405394c0 | 209 |
+| `id` | `int` | `nId` |  |  | `Load` 0x1405394c0 | 210 |
 
 ## Element `ms2 > $strBeauty > $strItem`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `itemID` | `int` | `nItemId` |  |  | `Load` 0x1405394c0 | 222 |
+| `itemID` | `int` | `nItemId` |  |  | `Load` 0x1405394c0 | 223 |
 
 ## Element `ms2 > item`
 
@@ -89,21 +89,21 @@ Reconstructed from `FirstChild*` / `NextSibling*` chains. A leading `$name` mark
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `constantID` | `int` | `constantID` |  |  | `Load`<br>0x14053b830 | 367 |
-| `randomID` | `int` | `randomID` |  |  | `Load`<br>0x14053b830 | 368 |
-| `optionLevel` | `int` | `optionLevel` |  |  | `Load`<br>0x14053b830 | 369 |
-| `optionLevelFactor` | `int` | `optionLevelFactor` |  |  | `Load`<br>0x14053b830 | 370 |
+| `constantID` | `int` | `constantID` |  |  | `Load`<br>0x14053b830 | 368 |
+| `randomID` | `int` | `randomID` |  |  | `Load`<br>0x14053b830 | 369 |
+| `optionLevel` | `int` | `optionLevel` |  |  | `Load`<br>0x14053b830 | 370 |
+| `optionLevelFactor` | `int` | `optionLevelFactor` |  |  | `Load`<br>0x14053b830 | 371 |
 
 ## Element `property`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `subtype` | `int` | `subtype` |  |  | `Load` 0x14053b830 | 342 |
-| `param1` | `int` | `param1` |  |  | `Load` 0x14053b830 | 347 |
-| `param2` | `int` | `param2` |  |  | `Load` 0x14053b830 | 348 |
+| `subtype` | `int` | `subtype` |  |  | `Load` 0x14053b830 | 343 |
+| `param1` | `int` | `param1` |  |  | `Load` 0x14053b830 | 348 |
+| `param2` | `int` | `param2` |  |  | `Load` 0x14053b830 | 349 |
 
 ## Element `tool`
 
 | Attribute | C++ type | Field | Default | Enum | Reader | Line |
 |---|---|---|---|---|---|---:|
-| `itemPreset` | `int` | `itemPreset` |  |  | `Load`<br>0x14053b830 | 363 |
+| `itemPreset` | `int` | `itemPreset` |  |  | `Load`<br>0x14053b830 | 364 |
