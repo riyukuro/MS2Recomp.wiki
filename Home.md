@@ -10,16 +10,16 @@ The table below is regenerated on each publish, along with the progress image.
 
 | Area | Functions | Matched | Equivalent | Done |
 |---|---:|---:|---:|---:|
-| Game · ms2 | 176,877 | 176,696 (99.9%) | 170 (0.1%) | 100.0% |
-| Runtime & middleware | 22,011 | 21,008 (95.4%) | 873 (4.0%) | 99.4% |
-| Gamebryo engine | 16,756 | 16,696 (99.6%) | 48 (0.3%) | 99.9% |
-| Game framework · egf | 12,806 | 12,762 (99.7%) | 25 (0.2%) | 99.9% |
-| Libraries | 6,704 | 6,339 (94.6%) | 28 (0.4%) | 95.0% |
-| Foundation | 12,855 | 12,819 (99.7%) | 16 (0.1%) | 99.8% |
-| Imports | 782 | 778 (99.5%) | 1 (0.1%) | 99.6% |
-| **Total** | **248,791** | 247,098 (99.3%) | 1,161 (0.5%) | 99.8% |
+| Game · ms2 | 176,763 | 176,596 (99.9%) | 162 (0.1%) | 100.0% |
+| Runtime & middleware | 24,707 | 23,546 (95.3%) | 890 (3.6%) | 98.9% |
+| Gamebryo engine | 16,733 | 16,682 (99.7%) | 34 (0.2%) | 99.9% |
+| Game framework · egf | 12,901 | 12,883 (99.9%) | 17 (0.1%) | 100.0% |
+| Libraries | 6,703 | 6,342 (94.6%) | 25 (0.4%) | 95.0% |
+| Foundation | 13,037 | 13,021 (99.9%) | 13 (0.1%) | 100.0% |
+| Imports | 782 | 780 (99.7%) | 1 (0.1%) | 99.9% |
+| **Total** | **251,626** | 249,850 (99.3%) | 1,142 (0.5%) | 99.7% |
 
-Link aliases: 535 left, down from 19,884 on 2026-10-31. An alias is a `/alternatename` line in the no-exe build's `data/fullexe/plain/alias.rsp`. The linker uses it to send a call that the recovered code makes under a placeholder name or signature to the real function. An alias goes away once every caller uses the real declaration; the goal is 0.
+Link aliases: 34 left, down from 19,884 on 2026-10-31. An alias is a `/alternatename` line in the no-exe build's `data/fullexe/plain/alias.rsp`. The linker uses it to send a call that the recovered code makes under a placeholder name or signature to the real function. An alias goes away once every caller uses the real declaration; the goal is 0.
 
 The totals exclude Nexon Messenger functions, which are stubbed by design. See the repository's [README](https://github.com/riyukuro/MS2Recomp/blob/main/README.md) for the full breakdown and notes on functions that are not counted as missing.
 
