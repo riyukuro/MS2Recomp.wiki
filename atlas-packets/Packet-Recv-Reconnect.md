@@ -9,7 +9,7 @@
 - Handler: `CNetworkService::FUN_14153b1c0` (src/ms2/client/ms2/networkservice.cpp:871; VA 0x14153b1c0)
 - Layout status: partial
 - Ordered fields: —
-- Opaque/helper calls: FUN_140e800e0
+- Opaque/helper calls: —
 - Evidence: net:FUN_14153b1c0; user; shift +0
 - Aliases: —
 

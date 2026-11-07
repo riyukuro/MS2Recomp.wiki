@@ -13,3 +13,16 @@
 - Evidence: UIMessageBox; shift +1
 - Aliases: —
 
+## CheckDeleteAccount
+
+- Direction: client->server send
+- KMS2 value: 0xbe
+- GMS2 value: 0xc0
+- Opcode status: confirmed
+- Handler: `UICharacterListDialog::CheckDeleteAccount` (src/ms2/client/ms2/uicharacterlistdialog.cpp:1728; VA 0x1418f2120)
+- Layout status: partial
+- Ordered fields: Encode8 DAT_143ab2820
+- Opaque/helper calls: FUN_140710590
+- Evidence: UICharacterListDialog::CheckDeleteAccount 0x1418f2120 sends int64 account id; KMS-only; shift +2
+- Aliases: —
+

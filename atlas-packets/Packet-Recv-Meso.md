@@ -6,7 +6,7 @@
 - KMS2 value: 0x39
 - GMS2 value: 0x3a
 - Opcode status: confirmed
-- Handler: `CSceneStateGame::OnMeso` (src/ms2/client/ms2/scenestategame.cpp:7004; VA 0x14171b630)
+- Handler: `CSceneStateGame::OnMeso` (src/ms2/client/ms2/scenestategame.cpp:7005; VA 0x14171b630)
 - Layout status: partial
 - Ordered fields: ReadInt64 , ReadInt32 
 - Opaque/helper calls: FUN_140764020, FUN_140a05550, FUN_1413612c0, FUN_141b0ce20, WorldService::GetInstance

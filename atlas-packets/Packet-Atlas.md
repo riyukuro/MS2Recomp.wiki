@@ -7,26 +7,26 @@ Each name links to its section on the opcode family page.
 | Dir | KMS2 / GMS2 | Maple2 name | Handler | Layout |
 |---|---|---|---|---|
 | recv | 0xd0 / 0xd2 | [AaErr](Packet-Recv-Aa#aaerr) | `CNetworkService::`<br>`FUN_14153e150` | partial |
-| recv | 0x5e / 0x5f | [Achieve](Packet-Recv-Achieve#achieve) | `UIAchieveDialog::`<br>`vfunc_28` | partial |
+| recv | 0x5e / 0x5f | [Achieve](Packet-Recv-Achieve#achieve) | `CAchieveManager::`<br>`OnPacket` | partial |
 | recv | 0x62 / 0x64 | [AdminBlock](Packet-Recv-Admin#adminblock) | `CSceneStateGame::`<br>`OnAdminBlock` | partial |
 | recv | 0x67 / 0x69 | [Admin](Packet-Recv-Admin#admin) | `CSceneStateGame::`<br>`OnAdmin` | partial |
 | recv | 0x32 / 0x33 | [AdventurerBar](Packet-Recv-Adventurer#adventurerbar) | `CSceneStateGame::`<br>`OnAdventurerBar` | partial |
-| recv | 0x93 / 0x95 | [Ah](Packet-Recv-Ah#ah) | `CCameraMode::vfunc_32` | partial |
+| recv | 0x93 / 0x95 | [Ah](Packet-Recv-Ah#ah) | `IClientPlatform::`<br>`vfunc_32` | partial |
 | recv | 0x8e / 0x90 | [AppendMessageCommon](Packet-Recv-Append#appendmessagecommon) | — | none |
 | recv | 0x8f / 0x91 | [AppendMessageString](Packet-Recv-Append#appendmessagestring) | — | none |
-| recv | 0x90 / 0x92 | [AppendMessageKillBoss](Packet-Recv-Append#appendmessagekillboss) | — | none |
+| recv | 0x90 / 0x92 | [AppendMessageKillBoss](Packet-Recv-Append#appendmessagekillboss) | `UIMessengerBrowser::`<br>`FUN_141a22ee0` | partial |
 | recv | 0x91 / 0x93 | [AppendClientLog](Packet-Recv-Append#appendclientlog) | `CSceneStateGame::`<br>`OnAppendClientLog` | partial |
-| recv | 0x92 / 0x94 | [AppendMessageAssistBonus](Packet-Recv-Append#appendmessageassistbonus) | — | none |
-| recv | 0xa4 / 0xa6 | [Attendance](Packet-Recv-Attendance#attendance) | `UIAttendGiftDialog::`<br>`FUN_14102f080` | partial |
+| recv | 0x92 / 0x94 | [AppendMessageAssistBonus](Packet-Recv-Append#appendmessageassistbonus) | `UIMessengerBrowser::`<br>`FUN_141a22fc0` | partial |
+| recv | 0xa4 / 0xa6 | [Attendance](Packet-Recv-Attendance#attendance) | `UIAttendGiftDialog::`<br>`OnAttendancePacket` | partial |
 | recv | 0x45 / 0x46 | [AttributePoint](Packet-Recv-Attribute#attributepoint) | `CSceneStateGame::`<br>`OnAttributePoint` | partial |
 | recv | 0xa2 / 0xa4 | [AutoRevive](Packet-Recv-Auto#autorevive) | `CSceneStateGame::`<br>`OnAutoRevive` | partial |
 | recv | 0x7f / 0x81 | [BadgeEquip](Packet-Recv-Badge#badgeequip) | `CSceneStateGame::`<br>`FUN_141730920` | partial |
 | recv | 0xb3 / 0xb5 | [BannerList](Packet-Recv-Banner#bannerlist) | `CAdBannerManagerCli::`<br>`OnBannerList` | partial |
-| recv | 0x31 / 0x32 | [Beauty](Packet-Recv-Beauty#beauty) | `Customize::`<br>`Equipment::SendColors` | partial |
+| recv | 0x31 / 0x32 | [Beauty](Packet-Recv-Beauty#beauty) | `UIBeautyShopDialog::`<br>`FUN_1418c80b0` | partial |
 | recv | 0x103 / 0x105 | [BindItem](Packet-Recv-Bind#binditem) | `CSceneStateGame::`<br>`OnBindItem` | partial |
 | recv | 0x111 / 0x113 | [BirthdayCard](Packet-Recv-Birthday#birthdaycard) | `CSceneStateGame::`<br>`OnBirthdayCard` | partial |
 | recv | 0x98 / 0x9a | [BlackMarket](Packet-Recv-Black#blackmarket) | `CBlackMarketMan::`<br>`OnBlackMarket` | partial |
-| recv | 0x7c / 0x7e | [BonusGame](Packet-Recv-Bonus#bonusgame) | `CRouletteCinematicComponent::`<br>`vfunc_2` | partial |
+| recv | 0x7c / 0x7e | [BonusGame](Packet-Recv-Bonus#bonusgame) | `UIRouletteDialog::`<br>`FUN_141ac5e70` | partial |
 | recv | 0xc0 / 0xc2 | [BossRanking](Packet-Recv-Boss#bossranking) | — | none |
 | recv | 0x4f / 0x50 | [Breakable](Packet-Recv-Breakable#breakable) | `CSceneStateGame::`<br>`FUN_1417212d0` | partial |
 | recv | 0x61 / 0x63 | [Buddy](Packet-Recv-Buddy#buddy) | `CSceneStateGame::`<br>`OnBuddy` | partial |
@@ -35,15 +35,15 @@ Each name links to its section on the opcode family page.
 | recv | 0x47 / 0x48 | [Buff](Packet-Recv-Buff#buff) | `CSceneStateGame::`<br>`OnBuff` | partial |
 | recv | 0xe6 / 0xe8 | [BypassKey](Packet-Recv-Bypass#bypasskey) | `CNetworkService::`<br>`OnBypassKey` | partial |
 | recv | 0xf2 / 0xf4 | [CameraInterpolation](Packet-Recv-Camera#camerainterpolation) | `CSceneStateGame::`<br>`FUN_14173a5b0` | partial |
-| recv | 0xda / 0xdc | [CardReverseGame](Packet-Recv-Card#cardreversegame) | `UICardReverseGameDialog::`<br>`OnLoadInit` | partial |
-| recv | 0xad / 0xaf | [Cash](Packet-Recv-Cash#cash) | `CCashMarketMan::`<br>`SendCashMode0` | partial |
-| recv | 0xc8 / 0xca | [ChangeAttributes](Packet-Recv-Change#changeattributes) | `PetRemakeOptionBoard::`<br>`vfunc_7` | partial |
-| recv | 0xc9 / 0xcb | [ChangeAttributesScroll](Packet-Recv-Change#changeattributesscroll) | `UIItemRemakeScrollDialog::`<br>`FUN_140f59ad0` | partial |
+| recv | 0xda / 0xdc | [CardReverseGame](Packet-Recv-Card#cardreversegame) | `UICardReverseGameDialog::`<br>`vfunc_79` | partial |
+| recv | 0xad / 0xaf | [Cash](Packet-Recv-Cash#cash) | `CCashMarketMan::`<br>`OnCash` | partial |
+| recv | 0xc8 / 0xca | [ChangeAttributes](Packet-Recv-Change#changeattributes) | — | none |
+| recv | 0xc9 / 0xcb | [ChangeAttributesScroll](Packet-Recv-Change#changeattributesscroll) | `UIItemRemakeScrollDialog::`<br>`FUN_140f59230` | partial |
 | recv | 0xfe / 0x100 | [ChangeBackground](Packet-Recv-Change#changebackground) | `CSceneStateGame::`<br>`OnChangeBackground` | full |
 | recv | 0xb8 / 0xba | [CharMaxCount](Packet-Recv-Char#charmaxcount) | `CNetworkService::`<br>`OnCharMaxCount` | full |
 | recv | 0xc / 0xc | [CharacterList](Packet-Recv-Character#characterlist) | `CSceneStateGame::`<br>`OnCharacterList` | partial |
-| recv | 0x46 / 0x47 | [CharacterCreate](Packet-Recv-Character#charactercreate) | — | none |
-| recv | 0x78 / 0x7a | [CharacterInfo](Packet-Recv-Character#characterinfo) | `UIPopUpMenu::`<br>`SendCharacterInfo` | partial |
+| recv | 0x46 / 0x47 | [CharacterCreate](Packet-Recv-Character#charactercreate) | `UICharacterCreateDialog::`<br>`vfunc_79` | partial |
+| recv | 0x78 / 0x7a | [CharacterInfo](Packet-Recv-Character#characterinfo) | `UIPCInfoDialog::`<br>`vfunc_79` | partial |
 | recv | 0xdf / 0xe1 | [CharacterAbility](Packet-Recv-Character#characterability) | `CCharacterAbilityManager::`<br>`OnCharacterAbility` | partial |
 | recv | 0x126 / 0x128 | [ChatStamp](Packet-Recv-Chat#chatstamp) | `CSceneStateGame::`<br>`OnChatStamp` | partial |
 | recv | 0xd3 / 0xd5 | [CheckCharNameResult](Packet-Recv-Check#checkcharnameresult) | `CSceneStateGame::`<br>`FUN_141737db0` | partial |
@@ -53,15 +53,15 @@ Each name links to its section on the opcode family page.
 | recv | 0xc5 / 0xc7 | [DarkStream](Packet-Recv-Dark#darkstream) | `CSceneStateGame::`<br>`OnDarkStream` | partial |
 | recv | 0x3 / 0x3 | [DataPatch](Packet-Recv-Data#datapatch) | `CNetworkService::`<br>`FUN_14153af40` | partial |
 | recv | 0xa6 / 0xa8 | [DeadUser](Packet-Recv-Dead#deaduser) | `CSceneStateGame::`<br>`OnDeadUser` | partial |
-| recv | 0x87 / 0x89 | [DebugMode](Packet-Recv-Debug#debugmode) | — | none |
-| recv | 0xd9 / 0xdb | [DebugState](Packet-Recv-Debug#debugstate) | — | none |
+| recv | 0x87 / 0x89 | [DebugMode](Packet-Recv-Debug#debugmode) | `UIDebugGuideDialog::`<br>`OnPacket` | partial |
+| recv | 0xd9 / 0xdb | [DebugState](Packet-Recv-Debug#debugstate) | `CMyCharacter::`<br>`OnTitlesPacket` | partial |
 | recv | 0x86 / 0x88 | [DpsStat](Packet-Recv-Dps#dpsstat) | `CSceneStateGame::`<br>`FUN_141731730` | partial |
-| recv | 0x1b / 0x1b | [DungeonReward](Packet-Recv-Dungeon#dungeonreward) | `UIDungeonRewardDialog::`<br>`SendDungeonReward` | partial |
+| recv | 0x1b / 0x1b | [DungeonReward](Packet-Recv-Dungeon#dungeonreward) | `UIDungeonRewardDialog::`<br>`OnPacket` | partial |
 | recv | 0xef / 0xf1 | [DungeonMatch](Packet-Recv-Dungeon#dungeonmatch) | `CSceneStateGame::`<br>`OnDungeonMatch` | partial |
-| recv | 0xf0 / 0xf2 | [DungeonWaiting](Packet-Recv-Dungeon#dungeonwaiting) | — | none |
+| recv | 0xf0 / 0xf2 | [DungeonWaiting](Packet-Recv-Dungeon#dungeonwaiting) | `UIDungeonLobby::`<br>`FUN_140e17930` | partial |
 | recv | 0xfb / 0xfd | [DungeonReviveCount](Packet-Recv-Dungeon#dungeonrevivecount) | `CSceneStateGame::`<br>`OnDungeonReviveCount` | full |
-| recv | 0x100 / 0x102 | [DungeonMission](Packet-Recv-Dungeon#dungeonmission) | — | none |
-| recv | 0x109 / 0x10b | [DungeonHelp](Packet-Recv-Dungeon#dungeonhelp) | — | none |
+| recv | 0x100 / 0x102 | [DungeonMission](Packet-Recv-Dungeon#dungeonmission) | `RoomStageDungeonCli::`<br>`OnPacket` | full |
+| recv | 0x109 / 0x10b | [DungeonHelp](Packet-Recv-Dungeon#dungeonhelp) | `UIMessengerBrowser::`<br>`FUN_141a23060` | partial |
 | recv | 0xa7 / 0xa9 | [DynamicChannel](Packet-Recv-Dynamic#dynamicchannel) | `CNetworkService::`<br>`FUN_14153c4b0` | partial |
 | recv | 0x124 / 0x126 | [DynamicBanword](Packet-Recv-Dynamic#dynamicbanword) | `CNetworkService::`<br>`OnDynamicBanWords` | partial |
 | recv | 0x1f / 0x1f | [Emote](Packet-Recv-Emote#emote) | `CSceneStateGame::`<br>`FUN_141712a90` | partial |
@@ -83,6 +83,7 @@ Each name links to its section on the opcode family page.
 | recv | 0x5b / 0x5c | [FieldRemovePet](Packet-Recv-Field#fieldremovepet) | `CSceneStateGame::`<br>`FUN_14171a2e0` | partial |
 | recv | 0x9d / 0x9f | [FieldMaid](Packet-Recv-Field#fieldmaid) | `CSceneStateGame::`<br>`FUN_141732ac0` | partial |
 | recv | 0xca / 0xcc | [FieldProperty](Packet-Recv-Field#fieldproperty) | `CSceneStateGame::`<br>`FUN_1417353e0` | partial |
+| recv | 0x11f / 0x121 | [FieldWar](Packet-Recv-Field#fieldwar) | `CSceneStateGame::`<br>`FUN_14173dfd0` | partial |
 | recv | 0x8 / 0x8 | [FinalizeReconnect](Packet-Recv-Finalize#finalizereconnect) | `CNetworkService::`<br>`OnRetransmitRequest` | full |
 | recv | 0x81 / 0x83 | [FindFields](Packet-Recv-Find#findfields) | `CSceneStateGame::`<br>`OnFindFields` | partial |
 | recv | 0xc4 / 0xc6 | [Fishing](Packet-Recv-Fishing#fishing) | `CSceneStateGame::`<br>`FUN_141734c70` | partial |
@@ -91,16 +92,16 @@ Each name links to its section on the opcode family page.
 | recv | 0x4d / 0x4e | [FunctionCube](Packet-Recv-Function#functioncube) | `CSceneStateGame::`<br>`FUN_1417212a0` | partial |
 | recv | 0x23 / 0x23 | [FurnishingStorage](Packet-Recv-Furnishing#furnishingstorage) | `CSceneStateGame::`<br>`FUN_141715bd0` | partial |
 | recv | 0x24 / 0x24 | [FurnishingInventory](Packet-Recv-Furnishing#furnishinginventory) | `CSceneStateGame::`<br>`OnFurnishingInventory` | partial |
-| recv | 0x9c / 0x9e | [Gamble](Packet-Recv-Gamble#gamble) | `UITalkManager::`<br>`FUN_141b1eb90` | partial |
+| recv | 0x9c / 0x9e | [Gamble](Packet-Recv-Gamble#gamble) | `UIGambleDialog::`<br>`vfunc_79` | partial |
 | recv | 0xf / 0xf | [GameToLogin](Packet-Recv-Game#gametologin) | `CNetworkService::`<br>`FUN_14153bc00` | partial |
 | recv | 0x10 / 0x10 | [GameToGame](Packet-Recv-Game#gametogame) | `CNetworkService::`<br>`FUN_14153be30` | partial |
 | recv | 0xb2 / 0xb4 | [GameEvent](Packet-Recv-Game#gameevent) | `GameEventManagerCli::`<br>`Dispatch` | full |
 | recv | 0xcb / 0xcd | [GameEventUserValue](Packet-Recv-Game#gameeventuservalue) | `CSceneStateGame::`<br>`FUN_141735410` | partial |
-| recv | 0x107 / 0x109 | [GlamourAnvil](Packet-Recv-Glamour#glamouranvil) | — | none |
+| recv | 0x107 / 0x109 | [GlamourAnvil](Packet-Recv-Glamour#glamouranvil) | `UIItemExtractionScrollDialog::`<br>`vfunc_79` | partial |
 | recv | 0xc1 / 0xc3 | [GlobalPortal](Packet-Recv-Global#globalportal) | `CSceneStateGame::`<br>`OnGlobalPortal` | partial |
 | recv | 0xd6 / 0xd8 | [GlobalFactor](Packet-Recv-Global#globalfactor) | `CSceneStateGame::`<br>`OnGlobalFactor` | partial |
 | recv | 0x106 / 0x108 | [GmCommand](Packet-Recv-Gm#gmcommand) | `CSceneStateGame::`<br>`OnGmCommand` | partial |
-| recv | 0x8b / 0x8d | [GroupChat](Packet-Recv-Group#groupchat) | `CGroupChatManager::`<br>`Create` | partial |
+| recv | 0x8b / 0x8d | [GroupChat](Packet-Recv-Group#groupchat) | `CGroupChatManager::`<br>`OnGroupChat` | partial |
 | recv | 0x6e / 0x70 | [GuideObject](Packet-Recv-Guide#guideobject) | `CSceneStateGame::`<br>`FUN_14172c170` | partial |
 | recv | 0x89 / 0x8b | [GuideRecord](Packet-Recv-Guide#guiderecord) | `CSceneStateGame::`<br>`FUN_141731160` | partial |
 | recv | 0x8a / 0x8c | [Guild](Packet-Recv-Guild#guild) | `CGuildManager::`<br>`FUN_1413b6370` | partial |
@@ -113,7 +114,7 @@ Each name links to its section on the opcode family page.
 | recv | 0xea / 0xec | [HomeAction](Packet-Recv-Home#homeaction) | `CSceneStateGame::`<br>`FUN_141738b40` | partial |
 | recv | 0xf8 / 0xfa | [HomeInvite](Packet-Recv-Home#homeinvite) | `CSceneStateGame::`<br>`OnHomeInvite` | partial |
 | recv | 0x138 / 0x13a | [HomeBlock](Packet-Recv-Home#homeblock) | `CSceneStateGame::`<br>`OnHomeBlock` | partial |
-| recv | 0xee / 0xf0 | [InGameRank](Packet-Recv-In#ingamerank) | — | none |
+| recv | 0xee / 0xf0 | [InGameRank](Packet-Recv-In#ingamerank) | `CGameRankingCli::`<br>`OnPacket` | partial |
 | recv | 0xb1 / 0xb3 | [Insignia](Packet-Recv-Insignia#insignia) | `CSceneStateGame::`<br>`OnNametag` | partial |
 | recv | 0x59 / 0x5a | [InteractNpc](Packet-Recv-Interact#interactnpc) | `CSceneStateGame::`<br>`OnInteractNpc` | partial |
 | recv | 0x63 / 0x65 | [InteractObject](Packet-Recv-Interact#interactobject) | `CSceneStateGame::`<br>`OnInteractObject` | partial |
@@ -134,10 +135,10 @@ Each name links to its section on the opcode family page.
 | recv | 0xba / 0xbc | [ItemDropNotice](Packet-Recv-Item#itemdropnotice) | `CSceneStateGame::`<br>`OnItemDropNotice` | partial |
 | recv | 0xdb / 0xdd | [ItemLock](Packet-Recv-Item#itemlock) | `CSceneStateGame::`<br>`FUN_141731af0` | partial |
 | recv | 0xde / 0xe0 | [ItemSocketSystem](Packet-Recv-Item#itemsocketsystem) | `CSceneStateGame::`<br>`OnItemSocketSystem` | partial |
-| recv | 0xe3 / 0xe5 | [ItemSocketScroll](Packet-Recv-Item#itemsocketscroll) | `UIItemSocketScrollDialog::`<br>`SendItemSocketScroll` | partial |
-| recv | 0xe4 / 0xe6 | [ItemRepackage](Packet-Recv-Item#itemrepackage) | — | none |
+| recv | 0xe3 / 0xe5 | [ItemSocketScroll](Packet-Recv-Item#itemsocketscroll) | `UIItemSocketScrollDialog::`<br>`FUN_140f64a20` | partial |
+| recv | 0xe4 / 0xe6 | [ItemRepackage](Packet-Recv-Item#itemrepackage) | `UIItemRePackingScrollDialog::`<br>`FUN_140f62020` | partial |
 | recv | 0xf5 / 0xf7 | [ItemScript](Packet-Recv-Item#itemscript) | `CSceneStateGame::`<br>`OnItemScript` | partial |
-| recv | 0x102 / 0x104 | [ItemExchange](Packet-Recv-Item#itemexchange) | — | none |
+| recv | 0x102 / 0x104 | [ItemExchange](Packet-Recv-Item#itemexchange) | `UIItemExchangeScrollDialog::`<br>`vfunc_79` | partial |
 | recv | 0x49 / 0x4a | [Job](Packet-Recv-Job#job) | `CSceneStateGame::`<br>`OnJob` | partial |
 | recv | 0x6f / 0x71 | [KeyTable](Packet-Recv-Key#keytable) | `CKeyTable::OnKeyTable` | partial |
 | recv | 0x11b / 0x11d | [Lapenshard](Packet-Recv-Lapenshard#lapenshard) | `CSceneStateGame::`<br>`OnLapenshard` | partial |
@@ -150,28 +151,28 @@ Each name links to its section on the opcode family page.
 | recv | 0xe9 / 0xeb | [LocalCamera](Packet-Recv-Local#localcamera) | `CSceneStateGame::`<br>`OnLocalCamera` | partial |
 | recv | 0xa / 0xa | [LoginResult](Packet-Recv-Login#loginresult) | `CNetworkService::`<br>`OnLoginResult` | partial |
 | recv | 0xe / 0xe | [LoginToGame](Packet-Recv-Login#logintogame) | `CNetworkService::`<br>`FUN_14153b570` | partial |
-| recv | 0xa9 / 0xab | [MaidCraftItem](Packet-Recv-Maid#maidcraftitem) | `CManufactureManager::`<br>`SendRequest4` | partial |
+| recv | 0xa9 / 0xab | [MaidCraftItem](Packet-Recv-Maid#maidcraftitem) | `CManufactureManager::`<br>`OnPacket` | partial |
 | recv | 0x54 / 0x55 | [Mail](Packet-Recv-Mail#mail) | `CSceneStateGame::`<br>`FUN_141721cd0` | partial |
 | recv | 0xe5 / 0xe7 | [Mapleopoly](Packet-Recv-Mapleopoly#mapleopoly) | `UIBlueMarbleGameDialog::`<br>`vfunc_79` | partial |
 | recv | 0x60 / 0x62 | [MassiveEvent](Packet-Recv-Massive#massiveevent) | `CSceneStateGame::`<br>`OnMassiveEvent` | partial |
 | recv | 0xcd / 0xcf | [Mastery](Packet-Recv-Mastery#mastery) | `CSceneStateGame::`<br>`OnMastery` | partial |
-| recv | 0x10a / 0x10c | [Mentor](Packet-Recv-Mentor#mentor) | `CInstrumentManager::`<br>`OnPacket` | partial |
+| recv | 0x10a / 0x10c | [Mentor](Packet-Recv-Mentor#mentor) | `CMentoringManager::`<br>`OnPacket` | full |
 | recv | 0x3a / 0x3b | [Meret](Packet-Recv-Meret#meret) | `CSceneStateGame::`<br>`OnMeret` | partial |
 | recv | 0x6c / 0x6e | [MeretMarket](Packet-Recv-Meret#meretmarket) | `CMeratMarketMan::`<br>`OnMeretMarket` | partial |
 | recv | 0x117 / 0x119 | [MeretUse](Packet-Recv-Meret#meretuse) | `CSceneStateGame::`<br>`FUN_14171bad0` | partial |
 | recv | 0x39 / 0x3a | [Meso](Packet-Recv-Meso#meso) | `CSceneStateGame::`<br>`OnMeso` | partial |
 | recv | 0x99 / 0x9b | [MesoMarket](Packet-Recv-Meso#mesomarket) | `CMesoMarketMan::`<br>`OnMesoMarket` | full |
-| recv | 0x1e / 0x1e | [MessengerBrowser](Packet-Recv-Messenger#messengerbrowser) | — | none |
+| recv | 0x1e / 0x1e | [MessengerBrowser](Packet-Recv-Messenger#messengerbrowser) | `UIMessengerBrowser::`<br>`vfunc_85` | partial |
 | recv | 0x12c / 0x12e | [MessengerBrowserStamp](Packet-Recv-Messenger#messengerbrowserstamp) | `CSceneStateGame::`<br>`OnMessengerBrowserStamp` | partial |
-| recv | 0x114 / 0x116 | [Microgame](Packet-Recv-Microgame#microgame) | `FUN_140b73d60` | partial |
+| recv | 0x114 / 0x116 | [Microgame](Packet-Recv-Microgame#microgame) | `FUN_140b73cc0` | partial |
 | recv | 0x121 / 0x123 | [MinimapPing](Packet-Recv-Minimap#minimapping) | `CSceneStateGame::`<br>`OnMinimapPing` | partial |
 | recv | 0xd / 0xd | [MoveResult](Packet-Recv-Move#moveresult) | `CNetworkService::`<br>`FUN_14153b440` | partial |
-| recv | 0x85 / 0x87 | [MoveEventField](Packet-Recv-Move#moveeventfield) | — | none |
+| recv | 0x85 / 0x87 | [MoveEventField](Packet-Recv-Move#moveeventfield) | `UIWorldMapDialog::`<br>`vfunc_79` | partial |
 | recv | 0x122 / 0x124 | [MsgBox](Packet-Recv-Msg#msgbox) | — | none |
 | recv | 0xae / 0xb0 | [MyInfo](Packet-Recv-My#myinfo) | `CSceneStateGame::`<br>`OnMyInfo` | partial |
 | recv | 0x9f / 0xa1 | [NewsNotification](Packet-Recv-News#newsnotification) | `CSceneStateGame::`<br>`FUN_141733440` | partial |
 | recv | 0x71 / 0x73 | [Notice](Packet-Recv-Notice#notice) | `CSceneStateGame::`<br>`FUN_141728c20` | partial |
-| recv | 0xcf / 0xd1 | [NoticeDialog](Packet-Recv-Notice#noticedialog) | `UILoginNotice::`<br>`SendNoticeDialog` | partial |
+| recv | 0xcf / 0xd1 | [NoticeDialog](Packet-Recv-Notice#noticedialog) | `UINoticeDialog::`<br>`OnNoticeDialog` | partial |
 | recv | 0x4a / 0x4b | [NpcMonologue](Packet-Recv-Npc#npcmonologue) | — | none |
 | recv | 0x4b / 0x4c | [NpcTalk](Packet-Recv-Npc#npctalk) | `CSceneStateGame::`<br>`FUN_141719a30` | partial |
 | recv | 0x58 / 0x59 | [NpcControl](Packet-Recv-Npc#npccontrol) | `CSceneStateGame::`<br>`OnNpcControl` | partial |
@@ -183,7 +184,7 @@ Each name links to its section on the opcode family page.
 | recv | 0x53 / 0x54 | [Party](Packet-Recv-Party#party) | `CPartyManager::`<br>`OnParty` | partial |
 | recv | 0xbb / 0xbd | [PartySearch](Packet-Recv-Party#partysearch) | `CPartyManager::`<br>`OnMatchParty` | full |
 | recv | 0x12d / 0x12f | [Payback](Packet-Recv-Payback#payback) | `PaybackManagerClient::`<br>`OnPaybackPacket` | partial |
-| recv | 0xa5 / 0xa7 | [PcBangBonus](Packet-Recv-Pc#pcbangbonus) | `UIPcBangDialog::`<br>`vfunc_28` | partial |
+| recv | 0xa5 / 0xa7 | [PcBangBonus](Packet-Recv-Pc#pcbangbonus) | `UIPcBangDialog::`<br>`OnPacket` | full |
 | recv | 0xce / 0xd0 | [PetInventory](Packet-Recv-Pet#petinventory) | `CSceneStateGame::`<br>`FUN_1417132b0` | partial |
 | recv | 0x108 / 0x10a | [PetSkinBadge](Packet-Recv-Pet#petskinbadge) | — | none |
 | recv | 0x6 / 0x6 | [Ping](Packet-Recv-Ping#ping) | `CNetworkService::`<br>`OnPingRequest` | partial |
@@ -201,7 +202,7 @@ Each name links to its section on the opcode family page.
 | recv | 0xb6 / 0xb8 | [Pvp](Packet-Recv-Pvp#pvp) | `CSceneStateGame::`<br>`OnPvp` | partial |
 | recv | 0x52 / 0x53 | [Quest](Packet-Recv-Quest#quest) | `CQuestManager::`<br>`OnQuest` | partial |
 | recv | 0xc2 / 0xc4 | [QuizEvent](Packet-Recv-Quiz#quizevent) | `CSceneStateGame::`<br>`OnQuizEvent` | partial |
-| recv | 0x8d / 0x8f | [Rank](Packet-Recv-Rank#rank) | `CInstrumentManager::`<br>`OnPacket` | partial |
+| recv | 0x8d / 0x8f | [Rank](Packet-Recv-Rank#rank) | `CRankViewer::OnPacket` | full |
 | recv | 0x115 / 0x117 | [Reactor](Packet-Recv-Reactor#reactor) | `CSceneStateGame::`<br>`OnReactor` | partial |
 | recv | 0x8c / 0x8e | [RecallUser](Packet-Recv-Recall#recalluser) | `CSceneStateGame::`<br>`FUN_141731c10` | partial |
 | recv | 0xbc / 0xbe | [RecallScroll](Packet-Recv-Recall#recallscroll) | `CSceneStateGame::`<br>`OnRecallScroll` | partial |
@@ -225,15 +226,15 @@ Each name links to its section on the opcode family page.
 | recv | 0x35 / 0x36 | [RevivalCount](Packet-Recv-Revival#revivalcount) | `CSceneStateGame::`<br>`OnRevivalCount` | partial |
 | recv | 0x7a / 0x7c | [RideSync](Packet-Recv-Ride#ridesync) | `CSceneStateGame::`<br>`OnRideSync` | partial |
 | recv | 0x1a / 0x1a | [RoomDungeon](Packet-Recv-Room#roomdungeon) | `CSceneStateGame::`<br>`OnRoomDungeon` | partial |
-| recv | 0x50 / 0x51 | [RoomTimer](Packet-Recv-Room#roomtimer) | — | none |
+| recv | 0x50 / 0x51 | [RoomTimer](Packet-Recv-Room#roomtimer) | `FUN_140ee0d10` | partial |
 | recv | 0xff / 0x101 | [RoomStageDungeon](Packet-Recv-Room#roomstagedungeon) | `CNetworkService::`<br>`FUN_14153e180` | partial |
-| recv | 0xb / 0xb | [ServerList](Packet-Recv-Server#serverlist) | — | none |
+| recv | 0xb / 0xb | [ServerList](Packet-Recv-Server#serverlist) | `CSceneStateLogin::`<br>`OnPacket` | partial |
 | recv | 0x15 / 0x15 | [ServerEnter](Packet-Recv-Server#serverenter) | `CSceneStateGame::`<br>`OnServerEnter` | partial |
 | recv | 0x68 / 0x6a | [SetCraftMode](Packet-Recv-Set#setcraftmode) | `CSceneStateGame::`<br>`OnSetCraftMode` | partial |
 | recv | 0xb5 / 0xb7 | [SetPcBang](Packet-Recv-Set#setpcbang) | `CSceneStateGame::`<br>`OnSetPcbang` | partial |
 | recv | 0xe0 / 0xe2 | [ShadowBuff](Packet-Recv-Shadow#shadowbuff) | — | none |
-| recv | 0xe1 / 0xe3 | [ShadowExpedition](Packet-Recv-Shadow#shadowexpedition) | — | none |
-| recv | 0x51 / 0x52 | [Shop](Packet-Recv-Shop#shop) | `FUN_141425fc0` | partial |
+| recv | 0xe1 / 0xe3 | [ShadowExpedition](Packet-Recv-Shadow#shadowexpedition) | `FieldGameScoreBoardCli::`<br>`FUN_140f9c300` | partial |
+| recv | 0x51 / 0x52 | [Shop](Packet-Recv-Shop#shop) | `UIShopDialog::`<br>`OnShopPacket` | full |
 | recv | 0x77 / 0x79 | [ShowVibrate](Packet-Recv-Show#showvibrate) | `CSceneStateGame::`<br>`OnShowVibrate` | partial |
 | recv | 0x3c / 0x3d | [SkillUse](Packet-Recv-Skill#skilluse) | `CSceneStateGame::`<br>`OnSkillUse` | partial |
 | recv | 0x3d / 0x3e | [SkillDamage](Packet-Recv-Skill#skilldamage) | `CSceneStateGame::`<br>`OnSkillDamage` | partial |
@@ -244,8 +245,8 @@ Each name links to its section on the opcode family page.
 | recv | 0x43 / 0x44 | [SkillResetCooldown](Packet-Recv-Skill#skillresetcooldown) | `CSceneStateGame::`<br>`OnSkillResetCooldown` | partial |
 | recv | 0x44 / 0x45 | [SkillPoint](Packet-Recv-Skill#skillpoint) | `CSceneStateGame::`<br>`FUN_14172f210` | partial |
 | recv | 0xd1 / 0xd3 | [SkillMacro](Packet-Recv-Skill#skillmacro) | `CSceneStateGame::`<br>`OnSkillMacro` | partial |
-| recv | 0x10c / 0x10e | [SkillBookTree](Packet-Recv-Skill#skillbooktree) | — | none |
-| recv | 0xa0 / 0xa2 | [SmartRecommendBilling](Packet-Recv-Smart#smartrecommendbilling) | `UISmartRecommendBillingDialog::`<br>`vfunc_28` | partial |
+| recv | 0x10c / 0x10e | [SkillBookTree](Packet-Recv-Skill#skillbooktree) | `UISkillBookTreeDialog::`<br>`vfunc_79` | partial |
+| recv | 0xa0 / 0xa2 | [SmartRecommendBilling](Packet-Recv-Smart#smartrecommendbilling) | `UISmartRecommendBillingDialog::`<br>`vfunc_79` | partial |
 | recv | 0xd7 / 0xd9 | [SmartPush](Packet-Recv-Smart#smartpush) | `CSceneStateGame::`<br>`OnSmartPush` | partial |
 | recv | 0x11a / 0x11c | [SpectateMushtopia](Packet-Recv-Spectate#spectatemushtopia) | `CSceneStateGame::`<br>`OnSpectateMushtopia` | partial |
 | recv | 0x2e / 0x2f | [Stat](Packet-Recv-Stat#stat) | `CSceneStateGame::`<br>`OnStat` | partial |
@@ -253,35 +254,35 @@ Each name links to its section on the opcode family page.
 | recv | 0x64 / 0x66 | [StateConsumeEp](Packet-Recv-State#stateconsumeep) | `CSceneStateGame::`<br>`OnStateConsumeEp` | partial |
 | recv | 0x65 / 0x67 | [StateFallDamage](Packet-Recv-State#statefalldamage) | `CSceneStateGame::`<br>`OnStateFallDamage` | partial |
 | recv | 0xfa / 0xfc | [StateFishingData](Packet-Recv-State#statefishingdata) | `CSceneStateGame::`<br>`OnStateFishingData` | partial |
-| recv | 0xed / 0xef | [SteamCashShop](Packet-Recv-Steam#steamcashshop) | `CClientPlatformTencent::`<br>`vfunc_42` | partial |
-| recv | 0x22 / 0x22 | [StorageInventory](Packet-Recv-Storage#storageinventory) | — | none |
-| recv | 0x88 / 0x8a | [StoryBook](Packet-Recv-Story#storybook) | — | none |
+| recv | 0xed / 0xef | [SteamCashShop](Packet-Recv-Steam#steamcashshop) | `IClientPlatform::`<br>`vfunc_42` | partial |
+| recv | 0x22 / 0x22 | [StorageInventory](Packet-Recv-Storage#storageinventory) | `CStore::Dispatch` | full |
+| recv | 0x88 / 0x8a | [StoryBook](Packet-Recv-Story#storybook) | `UICartoonDialog::`<br>`OnBookPacket` | partial |
 | recv | 0x112 / 0x114 | [SuperWorldChat](Packet-Recv-Super#superworldchat) | `CNetworkService::`<br>`FUN_14153f8c0` | partial |
 | recv | 0x116 / 0x118 | [SurvivalEvent](Packet-Recv-Survival#survivalevent) | — | none |
 | recv | 0x119 / 0x11b | [Survival](Packet-Recv-Survival#survival) | — | none |
 | recv | 0x14 / 0x14 | [SyncNumber](Packet-Recv-Sync#syncnumber) | `CNetworkService::`<br>`FUN_14153a820` | partial |
 | recv | 0x5c / 0x5d | [SyncPetTamingPoint](Packet-Recv-Sync#syncpettamingpoint) | `CSceneStateGame::`<br>`OnSyncPetTamingPoint` | partial |
-| recv | 0x10f / 0x111 | [SyncWorld](Packet-Recv-Sync#syncworld) | `WorldService::`<br>`SendSyncWorld` | partial |
+| recv | 0x10f / 0x111 | [SyncWorld](Packet-Recv-Sync#syncworld) | `CSceneStateMulti::`<br>`OnServerTimePacket` | partial |
 | recv | 0x120 / 0x122 | [SyncValue](Packet-Recv-Sync#syncvalue) | `CSceneStateGame::`<br>`FUN_14173ddf0` | partial |
 | recv | 0xa1 / 0xa3 | [SystemShop](Packet-Recv-System#systemshop) | `CSceneStateGame::`<br>`OnSystemShop` | partial |
 | recv | 0xf9 / 0xfb | [TaskEvent](Packet-Recv-Task#taskevent) | `CSceneStateGame::`<br>`FUN_141736240` | partial |
 | recv | 0x80 / 0x82 | [Taxi](Packet-Recv-Taxi#taxi) | `CSceneStateGame::`<br>`FUN_141731470` | partial |
 | recv | 0x9a / 0x9c | [TeamPvp](Packet-Recv-Team#teampvp) | — | none |
-| recv | 0x137 / 0x139 | [TermTag](Packet-Recv-Term#termtag) | `CInstrumentManager::`<br>`OnPacket` | partial |
+| recv | 0x137 / 0x139 | [TermTag](Packet-Recv-Term#termtag) | `TermTagManagerCli::`<br>`OnPacket` | full |
 | recv | 0xf3 / 0xf5 | [TimeScale](Packet-Recv-Time#timescale) | `CSceneStateGame::`<br>`OnTimeScale` | partial |
 | recv | 0x5d / 0x5e | [Tombstone](Packet-Recv-Tombstone#tombstone) | `CSceneStateGame::`<br>`OnTombstone` | partial |
 | recv | 0x82 / 0x84 | [Trade](Packet-Recv-Trade#trade) | `CTradeManagerEx::`<br>`OnTrade` | partial |
-| recv | 0x104 / 0x106 | [TransferEnchant](Packet-Recv-Transfer#transferenchant) | `UIItemEnchantTransformDialog::`<br>`OnSubmitTransform` | partial |
+| recv | 0x104 / 0x106 | [TransferEnchant](Packet-Recv-Transfer#transferenchant) | `UIItemEnchantTransformDialog::`<br>`vfunc_79` | partial |
 | recv | 0x118 / 0x11a | [TreeWatering](Packet-Recv-Tree#treewatering) | `CSceneStateGame::`<br>`FUN_14173ce30` | partial |
 | recv | 0x4e / 0x4f | [Trigger](Packet-Recv-Trigger#trigger) | `CSceneStateGame::`<br>`FUN_141721270` | partial |
 | recv | 0x6b / 0x6d | [Ugc](Packet-Recv-Ugc#ugc) | `CUgcManager::OnUgc` | partial |
-| recv | 0x11d / 0x11f | [Ugd](Packet-Recv-Ugd#ugd) | `UIGameMakerMainDialog::`<br>`vfunc_28` | partial |
+| recv | 0xfd / 0xff | [UgcItemTitle](Packet-Recv-Ugc#ugcitemtitle) | `CSceneStateGame::`<br>`OnUgcItemTitle` | partial |
+| recv | 0x11d / 0x11f | [Ugd](Packet-Recv-Ugd#ugd) | — | none |
 | recv | 0x94 / 0x96 | [UiText](Packet-Recv-Ui#uitext) | `CSceneStateGame::`<br>`FUN_141731190` | partial |
 | recv | 0xaf / 0xb1 | [Unnamed 0xaf](Packet-Recv-Unnamed#unnamed-0xaf) | — | none |
 | recv | 0xd2 / 0xd4 | [Unnamed 0xd2](Packet-Recv-Unnamed#unnamed-0xd2) | — | none |
 | recv | 0xd5 / 0xd7 | [Unnamed 0xd5](Packet-Recv-Unnamed#unnamed-0xd5) | — | none |
 | recv | 0xec / 0xee | [Unnamed 0xec](Packet-Recv-Unnamed#unnamed-0xec) | — | none |
-| recv | 0xfd / 0xff | [Unnamed 0xfd](Packet-Recv-Unnamed#unnamed-0xfd) | — | none |
 | recv | 0x101 / 0x103 | [Unnamed 0x101](Packet-Recv-Unnamed#unnamed-0x101) | — | none |
 | recv | 0x113 / 0x115 | [Unnamed 0x113](Packet-Recv-Unnamed#unnamed-0x113) | — | none |
 | recv | 0x127 / 0x129 | [Unnamed 0x127](Packet-Recv-Unnamed#unnamed-0x127) | — | none |
@@ -291,27 +292,27 @@ Each name links to its section on the opcode family page.
 | recv | 0x136 / 0x138 | [Unnamed 0x136](Packet-Recv-Unnamed#unnamed-0x136) | — | none |
 | recv | 0x139 / 0x13b | [Unnamed 0x139](Packet-Recv-Unnamed#unnamed-0x139) | — | none |
 | recv | 0x1c / 0x1c | [UserSync](Packet-Recv-User#usersync) | `CSceneStateGame::`<br>`OnUserSync` | partial |
-| recv | 0x1d / 0x1d | [UserChat](Packet-Recv-User#userchat) | `UIDebugPacketDialog::`<br>`OnPacketCount` | partial |
+| recv | 0x1d / 0x1d | [UserChat](Packet-Recv-User#userchat) | `UIMessengerBrowser::`<br>`vfunc_84` | partial |
 | recv | 0x2f / 0x30 | [UserBattle](Packet-Recv-User#userbattle) | `CSceneStateGame::`<br>`OnUserBattle` | partial |
 | recv | 0x30 / 0x31 | [UserSkinColor](Packet-Recv-User#userskincolor) | `CSceneStateGame::`<br>`OnUserSkinColor` | partial |
 | recv | 0x36 / 0x37 | [UserState](Packet-Recv-User#userstate) | `CSceneStateGame::`<br>`OnUserState` | partial |
 | recv | 0x5f / 0x60 | [UserMoveByPortal](Packet-Recv-User#usermovebyportal) | `CSceneStateGame::`<br>`OnUserMoveByPortal` | partial |
 | recv | 0x9e / 0xa0 | [UserMaid](Packet-Recv-User#usermaid) | `CSceneStateGame::`<br>`FUN_141732af0` | partial |
 | recv | 0xa8 / 0xaa | [UserEnv](Packet-Recv-User#userenv) | `CSceneStateGame::`<br>`FUN_141736940` | partial |
-| recv | 0xbd / 0xbf | [UserConditionEvent](Packet-Recv-User#userconditionevent) | — | none |
+| recv | 0xbd / 0xbf | [UserConditionEvent](Packet-Recv-User#userconditionevent) | `UISystemMailNotifyDialog::`<br>`FUN_1412a53e0` | partial |
 | recv | 0x2 / 0x2 | [VersionResult](Packet-Recv-Version#versionresult) | `CNetworkService::`<br>`FUN_14153af70` | partial |
 | recv | 0x75 / 0x77 | [Vibrate](Packet-Recv-Vibrate#vibrate) | `CSceneStateGame::`<br>`FUN_14172a1c0` | partial |
-| recv | 0xb4 / 0xb6 | [WaitingTicketUpdate](Packet-Recv-Waiting#waitingticketupdate) | — | none |
-| recv | 0x123 / 0x125 | [Wardrobe](Packet-Recv-Wardrobe#wardrobe) | `UIClosetDialog::`<br>`OnRenameConfirmed` | partial |
+| recv | 0xb4 / 0xb6 | [WaitingTicketUpdate](Packet-Recv-Waiting#waitingticketupdate) | `CSceneStateMulti::`<br>`OnWaitingTicketUpdate` | partial |
+| recv | 0x123 / 0x125 | [Wardrobe](Packet-Recv-Wardrobe#wardrobe) | `UIClosetDialog::`<br>`OnPacket` | full |
 | recv | 0x12f / 0x131 | [WaterGunSkill](Packet-Recv-Water#watergunskill) | `CSceneStateGame::`<br>`FUN_14173f280` | partial |
 | recv | 0x9b / 0x9d | [WebOpen](Packet-Recv-Web#webopen) | `CSceneStateGame::`<br>`OnWebOpen` | partial |
-| recv | 0x128 / 0x12a | [Wedding](Packet-Recv-Wedding#wedding) | `CInstrumentManager::`<br>`OnPacket` | partial |
-| recv | 0x12a / 0x12c | [WeddingBillboard](Packet-Recv-Wedding#weddingbillboard) | `UIWeddingBillboardDialog::`<br>`OnLoadComplete` | partial |
+| recv | 0x128 / 0x12a | [Wedding](Packet-Recv-Wedding#wedding) | `WeddingManager::`<br>`OnPacket` | partial |
+| recv | 0x12a / 0x12c | [WeddingBillboard](Packet-Recv-Wedding#weddingbillboard) | `UIWeddingBillboardDialog::`<br>`FUN_140fc3300` | partial |
 | recv | 0xb0 / 0xb2 | [WorldShareInfo](Packet-Recv-World#worldshareinfo) | `CSceneStateGame::`<br>`FUN_141733b30` | partial |
 | recv | 0xb9 / 0xbb | [World](Packet-Recv-World#world) | `CSceneStateGame::`<br>`FUN_1417343c0` | partial |
 | recv | 0x110 / 0x112 | [WorldTimeSync](Packet-Recv-World#worldtimesync) | `CNetworkService::`<br>`FUN_14153a8a0` | partial |
-| recv | 0x11f / 0x121 | [WorldChampion](Packet-Recv-World#worldchampion) | `CSceneStateGame::`<br>`FUN_14173dfd0` | partial |
-| recv | 0x84 / 0x86 | [Worldmap](Packet-Recv-Worldmap#worldmap) | — | none |
+| recv | 0x11e / 0x120 | [WorldChampion](Packet-Recv-World#worldchampion) | `UIWorldChampionRewardDialog::`<br>`OnPacket` | partial |
+| recv | 0x84 / 0x86 | [Worldmap](Packet-Recv-Worldmap#worldmap) | `UIWorldMapDialog::`<br>`vfunc_79` | partial |
 | send | 0x46 / 0x47 | [Achieve](Packet-Send-Achieve#achieve) | `UIAchieveDialog::`<br>`vfunc_28` | partial |
 | send | 0x4f / 0x50 | [Ah](Packet-Send-Ah#ah) | — | none |
 | send | 0x66 / 0x67 | [Attendance](Packet-Send-Attendance#attendance) | `UIAttendGiftDialog::`<br>`OnAttendanceMsgBox` | partial |
@@ -336,8 +337,10 @@ Each name links to its section on the opcode family page.
 | send | 0x89 / 0x8a | [CharacterAbility](Packet-Send-Character#characterability) | `UICharacterAbilityDialog::`<br>`vfunc_28` | partial |
 | send | 0xb7 / 0xb9 | [ChatSticker](Packet-Send-Chat#chatsticker) | `CChatEmoticonCli::`<br>`SendMessenger` | partial |
 | send | 0x7d / 0x7e | [CheckCharName](Packet-Send-Check#checkcharname) | `UIMessageBox::`<br>`FUN_1419feae0` | partial |
+| send | 0xbe / 0xc0 | [CheckDeleteAccount](Packet-Send-Check#checkdeleteaccount) | `UICharacterListDialog::`<br>`CheckDeleteAccount` | partial |
 | send | 0x95 / 0x96 | [Club](Packet-Send-Club#club) | `CClubCli::`<br>`FUN_140b146e0` | partial |
 | send | 0x93 / 0x94 | [ConstructShop](Packet-Send-Construct#constructshop) | — | none |
+| send | 0xbf / 0xc1 | [DeleteAccount](Packet-Send-Delete#deleteaccount) | `UICharacterListDialog::`<br>`SendDeleteAccountRequest` | partial |
 | send | 0x56 / 0x57 | [DpsMode](Packet-Send-Dps#dpsmode) | `UIDPSDialog::vfunc_65` | partial |
 | send | 0x9d / 0x9e | [DungeonReward](Packet-Send-Dungeon#dungeonreward) | `UIDungeonRewardDialog::`<br>`SendDungeonReward` | partial |
 | send | 0xe / 0xe | [DynamicBanword](Packet-Send-Dynamic#dynamicbanword) | `CSceneStateGame::`<br>`OnServerEnter` | partial |
@@ -359,6 +362,7 @@ Each name links to its section on the opcode family page.
 | send | 0x57 / 0x58 | [GuideRecord](Packet-Send-Guide#guiderecord) | `CGuideManager::`<br>`SendStates` | partial |
 | send | 0x4b / 0x4c | [Guild](Packet-Send-Guild#guild) | `CGuildManager::`<br>`FUN_1413bbc10` | partial |
 | send | 0x90 / 0x91 | [HomeAction](Packet-Send-Home#homeaction) | `FUN_140dffeb0` | partial |
+| send | 0xc1 / 0xc3 | [HomeBlock](Packet-Send-Home#homeblock) | `HomeBlockManager::`<br>`FUN_140a46f00` | partial |
 | send | 0x6b / 0x6c | [Insignia](Packet-Send-Insignia#insignia) | `UINameTagSymbolSettingDialog::`<br>`vfunc_28` | partial |
 | send | 0x31 / 0x31 | [InteractObject](Packet-Send-Interact#interactobject) | `UIObjectCreateDialog::`<br>`vfunc_28` | partial |
 | send | 0x32 / 0x32 | [InteractNpc](Packet-Send-Interact#interactnpc) | `CNpc::SendInteractNpc` | partial |
@@ -368,6 +372,7 @@ Each name links to its section on the opcode family page.
 | send | 0x88 / 0x89 | [ItemSocketSystem](Packet-Send-Item#itemsocketsystem) | `SendItemSocketSystem` | partial |
 | send | 0x8b / 0x8c | [ItemSocketScroll](Packet-Send-Item#itemsocketscroll) | `UIItemSocketScrollDialog::`<br>`SendItemSocketScroll` | partial |
 | send | 0x8c / 0x8d | [ItemRepack](Packet-Send-Item#itemrepack) | `UIItemRePackingScrollDialog::`<br>`vfunc_28` | partial |
+| send | 0x8f / 0x90 | [ItemCompare](Packet-Send-Item#itemcompare) | `UIItemCreateDialog::`<br>`FUN_1419b53d0` | partial |
 | send | 0x9a / 0x9b | [ItemRepeat](Packet-Send-Item#itemrepeat) | `UIItemCreateDialog::`<br>`FUN_1419b54a0` | partial |
 | send | 0x9b / 0x9c | [ItemExchangeScroll](Packet-Send-Item#itemexchangescroll) | `ItemExchangeSlot::`<br>`vfunc_18` | partial |
 | send | 0x9e / 0x9f | [ItemBillboard](Packet-Send-Item#itembillboard) | `UIItemBillBoardDialog::`<br>`SendItemBillboard` | partial |
@@ -400,6 +405,7 @@ Each name links to its section on the opcode family page.
 | send | 0x6e / 0x6f | [PartySearch](Packet-Send-Party#partysearch) | `CPartyManager::`<br>`SendMatchPartyMode0` | partial |
 | send | 0x2 / 0x2 | [Patch](Packet-Send-Patch#patch) | `CNetworkService::`<br>`SendPatchFileList` | partial |
 | send | 0x67 / 0x68 | [PcBangBonus](Packet-Send-Pc#pcbangbonus) | `UIPcBangDialog::`<br>`vfunc_28` | partial |
+| send | 0xc0 / 0xc2 | [PersonalInfoAgreement](Packet-Send-Personal#personalinfoagreement) | `CPersonalInfoAgreement::`<br>`SendAgreement` | partial |
 | send | 0x7e / 0x7f | [PlatformProtectPacket](Packet-Send-Platform#platformprotectpacket) | — | none |
 | send | 0x7f / 0x80 | [PlatformAccountSafe](Packet-Send-Platform#platformaccountsafe) | — | none |
 | send | 0x74 / 0x75 | [PlayInstrument](Packet-Send-Play#playinstrument) | `CInstrumentManager::`<br>`NoteOn` | partial |
@@ -417,7 +423,7 @@ Each name links to its section on the opcode family page.
 | send | 0x7 / 0x7 | [ReconnectUnk](Packet-Send-Reconnect#reconnectunk) | `COutPacketBuffer::`<br>`RetransmitClientPackets` | partial |
 | send | 0x3e / 0x3f | [RelocateWorld](Packet-Send-Relocate#relocateworld) | `CNetworkService::`<br>`FUN_14153b010` | partial |
 | send | 0xb / 0xb | [RequestTimeSync](Packet-Send-Request#requesttimesync) | `CNetworkService::`<br>`SendTimeSyncRequest` | partial |
-| send | 0xd / 0xd | [RequestQuit](Packet-Send-Request#requestquit) | `CClientPlatformNexonKorea::`<br>`vfunc_26` | partial |
+| send | 0xd / 0xd | [RequestQuit](Packet-Send-Request#requestquit) | `CNetworkService::`<br>`SendRequestQuit` | partial |
 | send | 0xf / 0xf | [RequestLoadUgcMap](Packet-Send-Request#requestloadugcmap) | `CSceneStateGame::`<br>`vfunc_1` | partial |
 | send | 0x14 / 0x14 | [RequestServerList](Packet-Send-Request#requestserverlist) | `UICharacterListDialog::`<br>`vfunc_79` | partial |
 | send | 0x15 / 0x15 | [RequestItemCreate](Packet-Send-Request#requestitemcreate) | `UIItemCreateDialog::`<br>`SendRequestItemCreate` | partial |
@@ -487,12 +493,7 @@ Each name links to its section on the opcode family page.
 | send | 0x8a / 0x8b | [Tutorial](Packet-Send-Tutorial#tutorial) | `CGuideActionClearTutorial::`<br>`vfunc_3` | partial |
 | send | 0x38 / 0x39 | [Ugc](Packet-Send-Ugc#ugc) | `CSceneStateGame::`<br>`vfunc_1` | partial |
 | send | 0xae / 0xb0 | [Ugd](Packet-Send-Ugd#ugd) | `UIGameMakerMainDialog::`<br>`vfunc_28` | partial |
-| send | 0x8f / 0x90 | [Unnamed 0x8f](Packet-Send-Unnamed#unnamed-0x8f) | — | none |
-| send | 0xbe / 0xc0 | [Unnamed 0xbe](Packet-Send-Unnamed#unnamed-0xbe) | — | none |
-| send | 0xbf / 0xc1 | [Unnamed 0xbf](Packet-Send-Unnamed#unnamed-0xbf) | — | none |
-| send | 0xc0 / 0xc2 | [Unnamed 0xc0](Packet-Send-Unnamed#unnamed-0xc0) | — | none |
-| send | 0xc1 / 0xc3 | [Unnamed 0xc1](Packet-Send-Unnamed#unnamed-0xc1) | — | none |
-| send | 0x11 / 0x11 | [UserChat](Packet-Send-User#userchat) | `UIDebugPacketDialog::`<br>`OnPacketCount` | partial |
+| send | 0x11 / 0x11 | [UserChat](Packet-Send-User#userchat) | `FUN_141276f80` | partial |
 | send | 0x12 / 0x12 | [UserSync](Packet-Send-User#usersync) | `StateLocalController::`<br>`vfunc_0` | partial |
 | send | 0x26 / 0x26 | [Vibrate](Packet-Send-Vibrate#vibrate) | `WorldService::`<br>`FUN_141bc3560` | partial |
 | send | 0x6d / 0x6e | [WaitingTicket](Packet-Send-Waiting#waitingticket) | `UIServerListDialog::`<br>`FUN_141ad3260` | partial |

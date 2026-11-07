@@ -13,3 +13,16 @@
 - Evidence: net:FUN_1418897f0; user; shift 2; CUgcManager
 - Aliases: UGC
 
+## UgcItemTitle
+
+- Direction: server->client receive
+- KMS2 value: 0xfd
+- GMS2 value: 0xff
+- Opcode status: by-model
+- Handler: `CSceneStateGame::OnUgcItemTitle` (src/ms2/client/ms2/scenestategame.cpp:8523; VA 0x14173b220)
+- Layout status: partial
+- Ordered fields: ReadInt64 , ReadInt32 , ReadUnicodeString 
+- Opaque/helper calls: FUN_140a5d680
+- Evidence: game:FUN_14173b220 (CSceneStateGame::OnUgcItemTitle): int64 uid, int, wstring -> CUgcItemLook title; name from handler semantics; shift +2
+- Aliases: —
+

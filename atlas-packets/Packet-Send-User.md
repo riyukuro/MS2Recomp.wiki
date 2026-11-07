@@ -6,10 +6,10 @@
 - KMS2 value: 0x11
 - GMS2 value: 0x11
 - Opcode status: by-model
-- Handler: `UIDebugPacketDialog::OnPacketCount` (src/ms2/client/ms2/uidebugpacketdialog.cpp:251; VA 0x141291240)
+- Handler: `FUN_141276f80` (src/ms2/unnamed/unit_141274d10_uihelpers.cpp:914; VA 0x141276f80)
 - Layout status: partial
 - Ordered fields: —
-- Opaque/helper calls: FUN_1401fa700, FUN_140710590
+- Opaque/helper calls: FUN_1401fa700, FUN_140710590, FUN_140a2fcd0, FUN_140a6a830, FUN_1412751b0, FUN_141276e00, WorldService::GetInstance
 - Evidence: FUN_141276f80,UIDebugPacketDialog,UIMeratMarketDialog; shift +0
 - Aliases: —
 

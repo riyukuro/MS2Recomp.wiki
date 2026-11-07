@@ -6,7 +6,7 @@
 - KMS2 value: 0x93
 - GMS2 value: 0x95
 - Opcode status: by-model
-- Handler: `CCameraMode::vfunc_32` (src/ms2/client/ms2/cameramode.cpp:395; VA 0x140afe320)
+- Handler: `IClientPlatform::vfunc_32` (virtual / not in recovered source)
 - Layout status: partial
 - Ordered fields: —
 - Opaque/helper calls: —

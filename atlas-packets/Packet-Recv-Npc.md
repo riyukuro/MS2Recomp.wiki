@@ -19,7 +19,7 @@
 - KMS2 value: 0x4b
 - GMS2 value: 0x4c
 - Opcode status: by-model
-- Handler: `CSceneStateGame::FUN_141719a30` (src/ms2/client/ms2/scenestategame.cpp:3645; VA 0x141719a30)
+- Handler: `CSceneStateGame::FUN_141719a30` (src/ms2/client/ms2/scenestategame.cpp:3646; VA 0x141719a30)
 - Layout status: partial
 - Ordered fields: —
 - Opaque/helper calls: FUN_141b1ddd0
@@ -32,7 +32,7 @@
 - KMS2 value: 0x58
 - GMS2 value: 0x59
 - Opcode status: confirmed
-- Handler: `CSceneStateGame::OnNpcControl` (src/ms2/client/ms2/scenestategame.cpp:3614; VA 0x141719840)
+- Handler: `CSceneStateGame::OnNpcControl` (src/ms2/client/ms2/scenestategame.cpp:3615; VA 0x141719840)
 - Layout status: partial
 - Ordered fields: ReadInt16 , ReadInt16 , ReadInt32 
 - Opaque/helper calls: CByteBuffer::ReadInt32, FUN_140204eb0, FUN_140518490, FUN_140715230, FUN_1410918e0, WorldService::GetInstance
@@ -45,7 +45,7 @@
 - KMS2 value: 0xe7
 - GMS2 value: 0xe9
 - Opcode status: by-model
-- Handler: `CSceneStateGame::OnNpcRide` (src/ms2/client/ms2/scenestategame.cpp:4870; VA 0x141738ad0)
+- Handler: `CSceneStateGame::OnNpcRide` (src/ms2/client/ms2/scenestategame.cpp:4871; VA 0x141738ad0)
 - Layout status: partial
 - Ordered fields: ReadInt32 
 - Opaque/helper calls: FUN_141092c50, WorldService::GetInstance
@@ -58,7 +58,7 @@
 - KMS2 value: 0xe8
 - GMS2 value: 0xea
 - Opcode status: by-model
-- Handler: `CSceneStateGame::FUN_141738430` (src/ms2/client/ms2/scenestategame.cpp:9143; VA 0x141738430)
+- Handler: `CSceneStateGame::FUN_141738430` (src/ms2/client/ms2/scenestategame.cpp:9144; VA 0x141738430)
 - Layout status: partial
 - Ordered fields: ReadUInt8 , ReadUnicodeString , ReadInt32 , ReadInt32  [branch/loop context], ReadInt32  [branch/loop context], ReadUInt8  [branch/loop context], ReadInt32 , ReadString , ReadString , ReadString , ReadString , ReadUnicodeString 
 - Opaque/helper calls: FUN_140e879a0, FUN_141094f90, FUN_1410951d0, FUN_1412751b0, FUN_141275360, FUN_141747b40, WorldService::GetInstance

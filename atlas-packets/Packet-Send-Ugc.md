@@ -6,7 +6,7 @@
 - KMS2 value: 0x38
 - GMS2 value: 0x39
 - Opcode status: confirmed
-- Handler: `CSceneStateGame::vfunc_1` (src/ms2/client/ms2/scenestategame.cpp:1991; VA 0x14170d9f0)
+- Handler: `CSceneStateGame::vfunc_1` (src/ms2/client/ms2/scenestategame.cpp:1992; VA 0x14170d9f0)
 - Layout status: partial
 - Ordered fields: WriteUInt8 0x12, WriteInt32 nParam
 - Opaque/helper calls: COutPacket::WriteInt32, COutPacket::WriteUInt8, FUN_140710590, FUN_141739450, FUN_141889150

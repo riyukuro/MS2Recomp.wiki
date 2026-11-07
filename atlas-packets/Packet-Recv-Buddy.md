@@ -6,7 +6,7 @@
 - KMS2 value: 0x61
 - GMS2 value: 0x63
 - Opcode status: by-model
-- Handler: `CSceneStateGame::OnBuddy` (src/ms2/client/ms2/scenestategame.cpp:3698; VA 0x141721c50)
+- Handler: `CSceneStateGame::OnBuddy` (src/ms2/client/ms2/scenestategame.cpp:3699; VA 0x141721c50)
 - Layout status: partial
 - Ordered fields: —
 - Opaque/helper calls: FUN_140ae2e90

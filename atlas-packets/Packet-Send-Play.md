@@ -6,7 +6,7 @@
 - KMS2 value: 0x74
 - GMS2 value: 0x75
 - Opcode status: confirmed
-- Handler: `CInstrumentManager::NoteOn` (src/ms2/client/ms2/instrumentmanager.cpp:596; VA 0x140d073b0)
+- Handler: `CInstrumentManager::NoteOn` (src/ms2/client/ms2/instrumentmanager.cpp:597; VA 0x140d073b0)
 - Layout status: partial
 - Ordered fields: Encode1 0, Encode1 1, Encode4 msg.m_msg
 - Opaque/helper calls: FUN_140528980, FUN_140710590, FUN_140a5d680, FUN_14123c580, FUN_141276180, WorldService::GetInstance

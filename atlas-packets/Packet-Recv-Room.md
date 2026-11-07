@@ -6,7 +6,7 @@
 - KMS2 value: 0x1a
 - GMS2 value: 0x1a
 - Opcode status: by-model
-- Handler: `CSceneStateGame::OnRoomDungeon` (src/ms2/client/ms2/scenestategame.cpp:4530; VA 0x141737360)
+- Handler: `CSceneStateGame::OnRoomDungeon` (src/ms2/client/ms2/scenestategame.cpp:4531; VA 0x141737360)
 - Layout status: partial
 - Ordered fields: —
 - Opaque/helper calls: FUN_140931510
@@ -19,8 +19,8 @@
 - KMS2 value: 0x50
 - GMS2 value: 0x51
 - Opcode status: by-model
-- Handler: unmapped
-- Layout status: none
+- Handler: `FUN_140ee0d10` (virtual / not in recovered source)
+- Layout status: partial
 - Ordered fields: —
 - Opaque/helper calls: —
 - Evidence: game:FUN_140ee0d10; user; shift +1

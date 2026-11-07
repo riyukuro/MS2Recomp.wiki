@@ -6,7 +6,7 @@
 - KMS2 value: 0xc
 - GMS2 value: 0xc
 - Opcode status: by-model
-- Handler: `CSceneStateGame::OnCharacterList` (src/ms2/client/ms2/scenestategame.cpp:6507; VA 0x141731b20)
+- Handler: `CSceneStateGame::OnCharacterList` (src/ms2/client/ms2/scenestategame.cpp:6508; VA 0x141731b20)
 - Layout status: partial
 - Ordered fields: ReadUInt8 , ReadInt32  [branch/loop context]
 - Opaque/helper calls: FUN_140714f90, FUN_140d73bc0, FUN_1417e25a0
@@ -19,10 +19,10 @@
 - KMS2 value: 0x46
 - GMS2 value: 0x47
 - Opcode status: by-model
-- Handler: unmapped
-- Layout status: none
-- Ordered fields: —
-- Opaque/helper calls: —
+- Handler: `UICharacterCreateDialog::vfunc_79` (src/ms2/client/ms2/uicameraeditdialog.cpp:1437; VA 0x1418e2f90)
+- Layout status: partial
+- Ordered fields: ReadUInt8  [branch/loop context]
+- Opaque/helper calls: FUN_14070fe80, FUN_1418e3980, UIDialog::vfunc_79
 - Evidence: no dispatcher case; user; shift +1
 - Aliases: CharCreate
 
@@ -32,10 +32,10 @@
 - KMS2 value: 0x78
 - GMS2 value: 0x7a
 - Opcode status: by-model
-- Handler: `UIPopUpMenu::SendCharacterInfo` (src/ms2/client/ms2/uipartydialog.cpp:3134; VA 0x141a84df0)
+- Handler: `UIPCInfoDialog::vfunc_79` (src/ms2/client/ms2/uipcinfodialog.cpp:505; VA 0x14132d630)
 - Layout status: partial
-- Ordered fields: —
-- Opaque/helper calls: FUN_140710590, FUN_140d73aa0, FUN_141adc690
+- Ordered fields: ReadInt64 , ReadUInt8 
+- Opaque/helper calls: FUN_14070fe80, FUN_140d73bc0, FUN_14132c330, FUN_1422dc430, UIDialog::vfunc_79
 - Evidence: no dispatcher case; user; shift +2
 - Aliases: CharInfo
 

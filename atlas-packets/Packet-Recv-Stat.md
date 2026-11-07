@@ -6,7 +6,7 @@
 - KMS2 value: 0x2e
 - GMS2 value: 0x2f
 - Opcode status: confirmed
-- Handler: `CSceneStateGame::OnStat` (src/ms2/client/ms2/scenestategame.cpp:9422; VA 0x1417176b0)
+- Handler: `CSceneStateGame::OnStat` (src/ms2/client/ms2/scenestategame.cpp:9423; VA 0x1417176b0)
 - Layout status: partial
 - Ordered fields: ReadInt32 , ReadUInt8 
 - Opaque/helper calls: FUN_140d86260, FUN_141276180, FUN_141670a00, FUN_141670a30, FUN_141b0ce20, FUN_141b0e050, FUN_141bd1200, WorldService::GetInstance

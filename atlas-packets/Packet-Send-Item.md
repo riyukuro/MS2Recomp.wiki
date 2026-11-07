@@ -78,6 +78,19 @@
 - Evidence: UIItemRePackingScrollDialog; send KMS 0x8c -> GMS 0x8d ItemRepack (shift +1); senders UIItemRePackingScrollDialog
 - Aliases: ItemRepackage
 
+## ItemCompare
+
+- Direction: client->server send
+- KMS2 value: 0x8f
+- GMS2 value: 0x90
+- Opcode status: confirmed
+- Handler: `UIItemCreateDialog::FUN_1419b53d0` (src/ms2/client/ms2/uiitemcreatedialog.cpp:482; VA 0x1419b53d0)
+- Layout status: partial
+- Ordered fields: —
+- Opaque/helper calls: FUN_14053f870, FUN_140710590
+- Evidence: UIItemCreateDialog::FUN_1419b53d0 (OnCompareItem callback) COutPacket(0x8f) CCCompareItemPacket; twin of 0x9a OnRepeatItem; shift +1
+- Aliases: —
+
 ## ItemRepeat
 
 - Direction: client->server send

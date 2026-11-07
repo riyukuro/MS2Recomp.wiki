@@ -6,7 +6,7 @@
 - KMS2 value: 0x11b
 - GMS2 value: 0x11d
 - Opcode status: confirmed
-- Handler: `CSceneStateGame::OnLapenshard` (src/ms2/client/ms2/scenestategame.cpp:8741; VA 0x14173d2e0)
+- Handler: `CSceneStateGame::OnLapenshard` (src/ms2/client/ms2/scenestategame.cpp:8742; VA 0x14173d2e0)
 - Layout status: partial
 - Ordered fields: ReadUInt8 , ReadInt32 , ReadInt32 , ReadInt32 
 - Opaque/helper calls: FUN_14152fa20, FUN_1419f37f0, WorldService::GetInstance

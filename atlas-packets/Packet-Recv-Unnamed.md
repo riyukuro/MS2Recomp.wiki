@@ -10,7 +10,7 @@
 - Layout status: none
 - Ordered fields: —
 - Opaque/helper calls: —
-- Evidence: net:FUN_140d86260; -; shift +2
+- Evidence: net:FUN_140d86260; -; shift +2; suggestion ShutdownNotice (case 0xaf -> IClientPlatform vfunc_26, CInPacket shutdown time / maintenance notice), unnamed
 - Aliases: Session
 
 ## Unnamed 0xd2
@@ -52,19 +52,6 @@
 - Evidence: game:FUN_14173a0d0; -; shift +2
 - Aliases: —
 
-## Unnamed 0xfd
-
-- Direction: server->client receive
-- KMS2 value: 0xfd
-- GMS2 value: 0xff
-- Opcode status: by-model
-- Handler: unmapped
-- Layout status: none
-- Ordered fields: —
-- Opaque/helper calls: —
-- Evidence: game:FUN_14173b220; -; shift +2
-- Aliases: —
-
 ## Unnamed 0x101
 
 - Direction: server->client receive
@@ -75,7 +62,7 @@
 - Layout status: none
 - Ordered fields: —
 - Opaque/helper calls: —
-- Evidence: game:FUN_14173a0f0; -; shift +2
+- Evidence: game:FUN_14173a0f0; -; shift +2; suggestion ItemOptionSimulator (handler drives Unk_ItemOptionSimulator modes 0/2), unnamed
 - Aliases: —
 
 ## Unnamed 0x113
@@ -114,7 +101,7 @@
 - Layout status: none
 - Ordered fields: —
 - Opaque/helper calls: —
-- Evidence: game:FUN_141720c60; -; shift +2
+- Evidence: game:FUN_141720c60; -; shift +2; suggestion SkillEffectShow (handler reads actor id, skill id, level, pos, dir and shows a skill effect), unnamed
 - Aliases: UnknownSync,Init_0x05
 
 ## Unnamed 0x131

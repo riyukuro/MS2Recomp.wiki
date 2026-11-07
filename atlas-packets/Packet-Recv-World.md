@@ -6,7 +6,7 @@
 - KMS2 value: 0xb0
 - GMS2 value: 0xb2
 - Opcode status: by-model
-- Handler: `CSceneStateGame::FUN_141733b30` (src/ms2/client/ms2/scenestategame.cpp:9754; VA 0x141733b30)
+- Handler: `CSceneStateGame::FUN_141733b30` (src/ms2/client/ms2/scenestategame.cpp:9755; VA 0x141733b30)
 - Layout status: partial
 - Ordered fields: ReadUInt8 
 - Opaque/helper calls: FUN_1406cd330, FUN_14092c190, FUN_140930b10, FUN_14125c5d0, Unk_BmNewTag
@@ -19,7 +19,7 @@
 - KMS2 value: 0xb9
 - GMS2 value: 0xbb
 - Opcode status: by-model
-- Handler: `CSceneStateGame::FUN_1417343c0` (src/ms2/client/ms2/scenestategame.cpp:3882; VA 0x1417343c0)
+- Handler: `CSceneStateGame::FUN_1417343c0` (src/ms2/client/ms2/scenestategame.cpp:3883; VA 0x1417343c0)
 - Layout status: partial
 - Ordered fields: —
 - Opaque/helper calls: WorldService::GetInstance
@@ -42,13 +42,13 @@
 ## WorldChampion
 
 - Direction: server->client receive
-- KMS2 value: 0x11f
-- GMS2 value: 0x121
-- Opcode status: by-model
-- Handler: `CSceneStateGame::FUN_14173dfd0` (src/ms2/client/ms2/scenestategame.cpp:9100; VA 0x14173dfd0)
+- KMS2 value: 0x11e
+- GMS2 value: 0x120
+- Opcode status: confirmed
+- Handler: `UIWorldChampionRewardDialog::OnPacket` (src/ms2/client/ms2/uiworldchampionrewarddialog.cpp:243; VA 0x140feb1b0)
 - Layout status: partial
-- Ordered fields: ReadUInt8 , ReadInt32  [branch/loop context], ReadInt64 
-- Opaque/helper calls: FUN_1401d31f0, FUN_140e879a0, FUN_141811980
-- Evidence: game:FUN_14173dfd0; user; shift +2
-- Aliases: FieldWar
+- Ordered fields: —
+- Opaque/helper calls: FUN_1412751f0
+- Evidence: game:UIWorldChampionRewardDialog::OnPacket RegisterHandler(0x11e) (uiworldchampionrewarddialog.cpp:195); shift +2
+- Aliases: —
 

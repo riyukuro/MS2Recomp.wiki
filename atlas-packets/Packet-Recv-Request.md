@@ -22,7 +22,7 @@
 - Handler: `CNetworkService::FUN_14153b010` (src/ms2/client/ms2/networkservice.cpp:859; VA 0x14153b010)
 - Layout status: partial
 - Ordered fields: —
-- Opaque/helper calls: FUN_1401f9d20, FUN_14067c080, FUN_140710590, FUN_140e800e0, FUN_1412672d0
+- Opaque/helper calls: FUN_1401f9d20, FUN_14067c080, FUN_140710590, FUN_1412672d0
 - Evidence: net:FUN_14153b010; user; shift +0
 - Aliases: —
 
@@ -32,7 +32,7 @@
 - KMS2 value: 0x9
 - GMS2 value: 0x9
 - Opcode status: by-model
-- Handler: `CSceneStateGame::OnRequestLogin` (src/ms2/client/ms2/scenestategame.cpp:2053; VA 0x14170dc90)
+- Handler: `CSceneStateGame::OnRequestLogin` (src/ms2/client/ms2/scenestategame.cpp:2054; VA 0x14170dc90)
 - Layout status: partial
 - Ordered fields: —
 - Opaque/helper calls: FUN_1401f9d20, FUN_14067c080, FUN_140710590
@@ -71,7 +71,7 @@
 - KMS2 value: 0x16
 - GMS2 value: 0x16
 - Opcode status: by-model
-- Handler: `CSceneStateGame::FUN_14170f930` (src/ms2/client/ms2/scenestategame.cpp:2334; VA 0x14170f930)
+- Handler: `CSceneStateGame::FUN_14170f930` (src/ms2/client/ms2/scenestategame.cpp:2335; VA 0x14170f930)
 - Layout status: partial
 - Ordered fields: ReadUInt8 , ReadInt32  [branch/loop context], ReadUInt8 , ReadUInt8 , ReadInt32 , ReadInt32 , ReadInt32 
 - Opaque/helper calls: CUserMail::FUN_1408e57f0, FUN_140930ba0, FUN_1409331e0, FUN_140d73aa0, FUN_141adc400, FUN_141b21390, WorldService::GetInstance

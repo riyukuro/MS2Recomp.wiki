@@ -45,7 +45,7 @@
 - KMS2 value: 0xcb
 - GMS2 value: 0xcd
 - Opcode status: by-model
-- Handler: `CSceneStateGame::FUN_141735410` (src/ms2/client/ms2/scenestategame.cpp:3901; VA 0x141735410)
+- Handler: `CSceneStateGame::FUN_141735410` (src/ms2/client/ms2/scenestategame.cpp:3902; VA 0x141735410)
 - Layout status: partial
 - Ordered fields: —
 - Opaque/helper calls: FUN_140930fe0

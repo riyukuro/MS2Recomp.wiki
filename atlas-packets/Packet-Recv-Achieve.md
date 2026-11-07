@@ -6,10 +6,10 @@
 - KMS2 value: 0x5e
 - GMS2 value: 0x5f
 - Opcode status: confirmed
-- Handler: `UIAchieveDialog::vfunc_28` (src/ms2/client/ms2/uiachievedialog.cpp:226; VA 0x1418a7640)
+- Handler: `CAchieveManager::OnPacket` (src/ms2/client/ms2/achievemanager.cpp:499; VA 0x140936a50)
 - Layout status: partial
-- Ordered fields: —
-- Opaque/helper calls: CAchieveData::ParseRewardType, FUN_14025a680, FUN_1406c7600, FUN_140710590, FUN_140d2cca0, FUN_141275260, FUN_141276180, FUN_1418a8ff0, FUN_1418a9800, FUN_1418aa9b0, FUN_1418acd10, FUN_1422b8f40, UIDialog::vfunc_28, WorldService::GetInstance
+- Ordered fields: ReadUInt8 , ReadInt32  [branch/loop context], ReadInt32 , ReadInt32 , ReadInt32  [branch/loop context]
+- Opaque/helper calls: FUN_140931900, FUN_140938b90, FUN_140938c30, FUN_141937ea0, FUN_1419f0bb0, FUN_141a5a560
 - Evidence: net:FUN_140936a50; user; shift 1; CAchieveManager
 - Aliases: Trophy
 

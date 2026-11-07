@@ -9,7 +9,7 @@
 - Handler: `UIItemGachaBoxDialog::OnOpenCoinShop` (src/ms2/client/ms2/uiitemgachaboxdialog.cpp:424; VA 0x140c41f20)
 - Layout status: partial
 - Ordered fields: Encode1 10, Encode1 1, Encode4 
-- Opaque/helper calls: FUN_14052d230, FUN_14053f870, FUN_140710590
+- Opaque/helper calls: FUN_14053f870, FUN_140710590
 - Evidence: CNetworkService,InvenSlot,UIItemGachaBoxDialog,UIMeratMarketDialog; shift +1
 - Aliases: —
 

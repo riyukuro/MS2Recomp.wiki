@@ -6,7 +6,7 @@
 - KMS2 value: 0x126
 - GMS2 value: 0x128
 - Opcode status: by-model
-- Handler: `CSceneStateGame::OnChatStamp` (src/ms2/client/ms2/scenestategame.cpp:5176; VA 0x14173e440)
+- Handler: `CSceneStateGame::OnChatStamp` (src/ms2/client/ms2/scenestategame.cpp:5177; VA 0x14173e440)
 - Layout status: partial
 - Ordered fields: —
 - Opaque/helper calls: FUN_140931510

@@ -19,10 +19,10 @@
 - KMS2 value: 0xd
 - GMS2 value: 0xd
 - Opcode status: by-model
-- Handler: `CClientPlatformNexonKorea::vfunc_26` (src/ms2/unnamed/unit_140c77ab0_clientplatformnexonkorea.cpp:243; VA 0x140c78260)
+- Handler: `CNetworkService::SendRequestQuit` (src/ms2/client/ms2/networkservice.cpp:501; VA 0x141538820)
 - Layout status: partial
-- Ordered fields: Encode1 2, Encode1 2, Encode1 2, Encode1 2
-- Opaque/helper calls: FUN_140710590, FUN_140d73c60, FUN_140d73d20, FUN_1412751f0
+- Ordered fields: WriteUInt8 0
+- Opaque/helper calls: FUN_140710590, WorldService::GetInstance
 - Evidence: CClientPlatformNexonKorea,CNetworkService; shift +0
 - Aliases: —
 
@@ -32,7 +32,7 @@
 - KMS2 value: 0xf
 - GMS2 value: 0xf
 - Opcode status: by-model
-- Handler: `CSceneStateGame::vfunc_1` (src/ms2/client/ms2/scenestategame.cpp:1991; VA 0x14170d9f0)
+- Handler: `CSceneStateGame::vfunc_1` (src/ms2/client/ms2/scenestategame.cpp:1992; VA 0x14170d9f0)
 - Layout status: partial
 - Ordered fields: WriteUInt8 0x12, WriteInt32 nParam
 - Opaque/helper calls: COutPacket::WriteInt32, COutPacket::WriteUInt8, FUN_140710590, FUN_141739450, FUN_141889150
@@ -113,7 +113,7 @@
 - Handler: `UIItemMultiOpenBoxDialog::vfunc_15` (src/ms2/client/ms2/uiitemmultiopenboxdialog.cpp:129; VA 0x140c3f8a0)
 - Layout status: partial
 - Ordered fields: WriteInt32 m_180, WriteInt16 m_184, WriteInt32 nCount, WriteUnicodeString m_188
-- Opaque/helper calls: FUN_1401d3200, FUN_140710590, UISwfEntity::vfunc_15
+- Opaque/helper calls: FUN_140710590, UISwfEntity::vfunc_15
 - Evidence: UIItemMultiOpenBoxDialog; shift +0
 - Aliases: RequestItemUseMultiple,ItemExtraData
 
@@ -165,7 +165,7 @@
 - Handler: `MyPC::FUN_14152feb0` (src/ms2/client/ms2/mypc.cpp:4152; VA 0x14152feb0)
 - Layout status: partial
 - Ordered fields: Encode1 1 [branch/loop context], Encode1 0 [branch/loop context]
-- Opaque/helper calls: FUN_1401cd040, FUN_140710590, FUN_1408a07b0, FUN_1408b39c0, FUN_1410b50d0, FUN_1410cd440, FUN_1410cdd80, FUN_141527960, FUN_1416764d0
+- Opaque/helper calls: FUN_140710590, FUN_1408a07b0, FUN_1408b39c0, FUN_1410b50d0, FUN_1410cd440, FUN_1410cdd80, FUN_141527960, FUN_1416764d0
 - Evidence: MyPC; shift +0
 - Aliases: RequestSetBuildMode
 
@@ -230,7 +230,7 @@
 - Handler: `StateHomeConvenient::Finish` (src/ms2/client/ms2/statehomeconvenient.cpp:187; VA 0x140ddd950)
 - Layout status: partial
 - Ordered fields: —
-- Opaque/helper calls: FUN_1401d3200, FUN_140710590, FUN_140856820, FUN_140ac2270, FUN_141661aa0, FUN_1417b84b0, FUN_1417b8560, FUN_1418e1390
+- Opaque/helper calls: FUN_140710590, FUN_140856820, FUN_140ac2270, FUN_141661aa0, FUN_1417b84b0, FUN_1417b8560, FUN_1418e1390
 - Evidence: StateHomeConvenient; send KMS 0x4d -> GMS 0x4e RequestHomeBank (shift +1); senders StateHomeConvenient
 - Aliases: —
 
@@ -253,7 +253,7 @@
 - KMS2 value: 0x51
 - GMS2 value: 0x52
 - Opcode status: by-model
-- Handler: `CSceneStateGame::SendRequestHome` (src/ms2/client/ms2/scenestategame.cpp:6993; VA 0x141740200)
+- Handler: `CSceneStateGame::SendRequestHome` (src/ms2/client/ms2/scenestategame.cpp:6994; VA 0x141740200)
 - Layout status: partial
 - Ordered fields: WriteUInt8 0, WriteUnicodeString strName, WriteUInt8 nType
 - Opaque/helper calls: COutPacket::WriteUInt8, COutPacket::WriteUnicodeString, FUN_140710590
