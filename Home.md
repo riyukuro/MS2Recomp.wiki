@@ -10,16 +10,16 @@ The table below is regenerated on each publish, along with the progress image.
 
 | Area | Functions | Matched | Equivalent | Done |
 |---|---:|---:|---:|---:|
-| Game · ms2 | 176,747 | 176,600 (99.9%) | 142 (0.1%) | 100.0% |
+| Game · ms2 | 176,747 | 176,595 (99.9%) | 147 (0.1%) | 100.0% |
 | Runtime & middleware | 24,765 | 24,009 (96.9%) | 639 (2.6%) | 99.5% |
 | Gamebryo engine | 16,881 | 16,841 (99.8%) | 27 (0.2%) | 99.9% |
-| Game framework · egf | 13,110 | 13,098 (99.9%) | 11 (0.1%) | 100.0% |
+| Game framework · egf | 13,111 | 13,099 (99.9%) | 11 (0.1%) | 100.0% |
 | Libraries | 6,731 | 6,372 (94.7%) | 22 (0.3%) | 95.0% |
-| Foundation | 13,068 | 13,064 (100.0%) | 4 (0.0%) | 100.0% |
+| Foundation | 13,067 | 13,063 (100.0%) | 4 (0.0%) | 100.0% |
 | Imports | 782 | 780 (99.7%) | 1 (0.1%) | 99.9% |
-| **Total** | **252,084** | 250,764 (99.5%) | 846 (0.3%) | 99.8% |
+| **Total** | **252,084** | 250,759 (99.5%) | 851 (0.3%) | 99.8% |
 
-Link aliases: 269 left: 8 `/alternatename` lines in the no-exe build's `data/fullexe/plain/alias.rsp` and 261 `#pragma comment(linker, "/alternatename:...")` lines in 41 source files of the same build. The linker uses an alias to send a call that the recovered code makes under a placeholder name or signature to the real function, or to bind a placeholder data name to the real object. An alias goes away once every user takes the real declaration; the goal is 0. The glue file held 19,884 on 2026-10-31. Part of the drop since then is aliases moved into the sources, not removed, which is why both places are counted.
+Link aliases: 9 left: 0 `/alternatename` lines in the no-exe build's `data/fullexe/plain/alias.rsp` and 9 `#pragma comment(linker, "/alternatename:...")` lines in 7 source files of the same build. The linker uses an alias to send a call that the recovered code makes under a placeholder name or signature to the real function, or to bind a placeholder data name to the real object. An alias goes away once every user takes the real declaration; the goal is 0. The glue file held 19,884 on 2026-10-31. The no-exe build no longer needs an alias file; the rest are in the sources.
 
 The totals exclude Nexon Messenger functions, which are stubbed by design. See the repository's [README](https://github.com/riyukuro/MS2Recomp/blob/main/README.md) for the full breakdown and notes on functions that are not counted as missing.
 
@@ -28,6 +28,8 @@ Recent fixes that the byte-match checks can't see (merge 72): Knight basic attac
 Recent fixes that the byte-match checks can't see (merge 73): equipping an item crashed the client (sword dragged onto the Character window), the Merat market search read its job and sort values from each other's keys, the tooltip texts stayed stale after a string reload, a failed Razer Chroma SDK load left the SDK half-loaded, and item event broadcasts also reloaded the character-create dialog's customize controller. The equip crash is the only one seen in the client; the other effects come from reading the code.
 
 Recent fixes that the byte-match checks can't see (merge 74): the mastery dialog's craft boxes had their Craft and Cancel labels swapped and the dungeon search page swapped its random and custom titles, four formatted strings printed large unsigned values as negative, the item trade limit came from the lowest active event instead of the highest, the world service's visible-object set held only scene-node pointers instead of whole records, a new world-service visibility entry started in the wrong group, the cube map information service mixed allocators across three maps and cleared one map's entity ids as smart pointers, an AS2 object's string hashes released some children twice on destroy, an AS3 XML `describeType` parent-type check and a MovieClip frame-script hole fill now follow the original, and a CRI audio decoder step added in double instead of float. None was seen in the client; the effects come from reading the code.
+
+Merge 75 finished the link alias removal: the recovered code now names the real functions, vftables and data objects directly, the no-exe build needs no alias file, and 9 aliases remain in the sources, down from 19,884 on 2026-10-31. The no-exe Visual Studio / CMake build also makes most of its glue from the checkout at configure time (the game object list, compile commands and flags, function order and data stub), so a commit after the last glue refresh builds without the original exe too, unless it adds an engine or library unit; two link tables still come from a maintainer's smoke-passed build and are refreshed with each publish. No new fixes the byte-match checks can't see landed in this merge. The matched count dropped by 5 and equivalent rose by 5 only because the matcher now pairs one renamed call target with a byte-identical twin; the call in the built executable is unchanged.
 
 MS2Recomp is now licensed under the GNU GPL v3 with an attribution requirement; see [LICENSE](https://github.com/riyukuro/MS2Recomp/blob/main/LICENSE) and [NOTICE](https://github.com/riyukuro/MS2Recomp/blob/main/NOTICE).
 
