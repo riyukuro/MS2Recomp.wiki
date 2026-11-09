@@ -13,9 +13,9 @@ The table below is regenerated on each publish, along with the progress image.
 | Game · ms2 | 176,747 | 176,600 (99.9%) | 142 (0.1%) | 100.0% |
 | Runtime & middleware | 24,765 | 24,009 (96.9%) | 639 (2.6%) | 99.5% |
 | Gamebryo engine | 16,881 | 16,841 (99.8%) | 27 (0.2%) | 99.9% |
-| Game framework · egf | 13,113 | 13,101 (99.9%) | 11 (0.1%) | 100.0% |
+| Game framework · egf | 13,110 | 13,098 (99.9%) | 11 (0.1%) | 100.0% |
 | Libraries | 6,731 | 6,372 (94.7%) | 22 (0.3%) | 95.0% |
-| Foundation | 13,065 | 13,061 (100.0%) | 4 (0.0%) | 100.0% |
+| Foundation | 13,068 | 13,064 (100.0%) | 4 (0.0%) | 100.0% |
 | Imports | 782 | 780 (99.7%) | 1 (0.1%) | 99.9% |
 | **Total** | **252,084** | 250,764 (99.5%) | 846 (0.3%) | 99.8% |
 
@@ -26,6 +26,10 @@ The totals exclude Nexon Messenger functions, which are stubbed by design. See t
 Recent fixes that the byte-match checks can't see (merge 72): Knight basic attacks did not hit (an inline view read the wrong flag), the IME's TSF interface IDs were 8 bytes instead of 16, the ASTriggerState vftable had 16 of its 25 slots, four MFC message-map entries were wrong, two WorldService map lookups got the reference count wrong (a leak and an over-release), a fly-by camera copied an uninitialised setting, and three float constants were 1 ULP off.
 
 Recent fixes that the byte-match checks can't see (merge 73): equipping an item crashed the client (sword dragged onto the Character window), the Merat market search read its job and sort values from each other's keys, the tooltip texts stayed stale after a string reload, a failed Razer Chroma SDK load left the SDK half-loaded, and item event broadcasts also reloaded the character-create dialog's customize controller. The equip crash is the only one seen in the client; the other effects come from reading the code.
+
+Recent fixes that the byte-match checks can't see (merge 74): the mastery dialog's craft boxes had their Craft and Cancel labels swapped and the dungeon search page swapped its random and custom titles, four formatted strings printed large unsigned values as negative, the item trade limit came from the lowest active event instead of the highest, the world service's visible-object set held only scene-node pointers instead of whole records, a new world-service visibility entry started in the wrong group, the cube map information service mixed allocators across three maps and cleared one map's entity ids as smart pointers, an AS2 object's string hashes released some children twice on destroy, an AS3 XML `describeType` parent-type check and a MovieClip frame-script hole fill now follow the original, and a CRI audio decoder step added in double instead of float. None was seen in the client; the effects come from reading the code.
+
+MS2Recomp is now licensed under the GNU GPL v3 with an attribution requirement; see [LICENSE](https://github.com/riyukuro/MS2Recomp/blob/main/LICENSE) and [NOTICE](https://github.com/riyukuro/MS2Recomp/blob/main/NOTICE).
 
 Functions rose by 458 in merge 73: 458 atexit destructors, real functions of the original that no earlier table listed, are now counted.
 
