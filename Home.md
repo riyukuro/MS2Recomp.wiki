@@ -13,9 +13,9 @@ The table below is regenerated on each publish, along with the progress image.
 | Game · ms2 | 176,747 | 176,600 (99.9%) | 142 (0.1%) | 100.0% |
 | Runtime & middleware | 24,765 | 24,009 (96.9%) | 639 (2.6%) | 99.5% |
 | Gamebryo engine | 16,881 | 16,841 (99.8%) | 27 (0.2%) | 99.9% |
-| Game framework · egf | 13,110 | 13,098 (99.9%) | 11 (0.1%) | 100.0% |
+| Game framework · egf | 13,113 | 13,101 (99.9%) | 11 (0.1%) | 100.0% |
 | Libraries | 6,731 | 6,372 (94.7%) | 22 (0.3%) | 95.0% |
-| Foundation | 13,068 | 13,064 (100.0%) | 4 (0.0%) | 100.0% |
+| Foundation | 13,065 | 13,061 (100.0%) | 4 (0.0%) | 100.0% |
 | Imports | 782 | 780 (99.7%) | 1 (0.1%) | 99.9% |
 | **Total** | **252,084** | 250,764 (99.5%) | 846 (0.3%) | 99.8% |
 
@@ -34,6 +34,8 @@ Merge 75 finished the link alias removal: the recovered code now names the real 
 Merge 76 is about names: 1,422 game functions that were still called `FUN_<address>` now have descriptive names, and three placeholder classes have real names. Two independent naming passes had to agree on each name, and a full rebuild checked the result without losing an exact match. The default build needs no original executable, and this was checked end to end: a clean checkout configured with the stock `linux` preset and no options built the whole client (3,734 steps, no unresolved symbol), and the result ran into the game field. Link aliases in the sources went from 9 to 5. The 5 functions that merge 75 moved from matched to equivalent are byte matches again. No new fixes the byte-match checks can't see landed in this merge.
 
 Merge 77 carries three more naming waves: 4,997 more game functions that were still called `FUN_<address>` now have descriptive names. Two independent naming passes had to agree on each name, and a full rebuild checked the result: no function changed state and no exact match was lost, so the table above is unchanged. 42 of the 45 small identity functions that the matcher had paired with hook-DLL helper names are now bound to the standard-library names their callers use (3 left). The no-exe default build of the merged tree was rebuilt from a clean checkout with the stock `linux` preset and no options (3,734 steps, no unresolved symbol), and the result ran into the game field. Link aliases stay at 5.
+
+Merge 78 carries one more naming wave: 1,439 more game functions that were still called `FUN_<address>` now have descriptive names. Two independent naming passes had to agree on each name, and a full rebuild checked the result: no function changed state and no exact match was lost, so the totals above are unchanged; three standard-library functions whose new names place them in the game framework moved there from Foundation. One proposed name was taken back because it clashed with Lua binding helpers in the engine code. A step back, not yet fixed: 10 small identity functions are now paired with hook-DLL helper names, against 3 at the last publish; the 7 new ones are still to be bound to the standard-library names their callers use. The no-exe default build of the merged tree was rebuilt from a clean checkout with the stock `linux` preset and no options (3,734 steps, no unresolved symbol), and the result ran into the game field. Link aliases stay at 5.
 
 MS2Recomp is now licensed under the GNU GPL v3 with an attribution requirement; see [LICENSE](https://github.com/riyukuro/MS2Recomp/blob/main/LICENSE) and [NOTICE](https://github.com/riyukuro/MS2Recomp/blob/main/NOTICE).
 
